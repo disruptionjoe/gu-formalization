@@ -4446,5 +4446,51 @@
       "new_families": 0,
       "historical_grouping": "10/4/net6/0 retained; not an all-GU numerical parameter count."
     }
+  },
+  "localized_gravity_response_2026_11_28": {
+    "evidence": [
+      "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+      "lab/process/localized-gravity-response.json"
+    ],
+    "actual_delta": "Every nonzero beta=5alpha/2 deSitter coefficient choice admits a compact conserved pulse with growing gauge-invariant rho or orthonormal S=delta(G+Lambda g). Sequential retarded metric recovery solves all rows; the earlier critical scalar residue exception is closed for the enlarged source family. Causal and future-bounded response to all these sources is excluded at linear class scope.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "No proof source GU selects the repaired full fourth-order reduced equations, independently preparable diagnostic stresses or a physical state quotient. Curvature growth is not a quantum-energy or nonlinear result."
+    },
+    "choice_budget": {
+      "new_adopted_families": 0,
+      "new_action_variants": 0,
+      "new_source_selected_predictions": 0,
+      "historical_grouping": "10/4/net6/0 retained; not a numerical all-GU parameter count."
+    },
+    "follow_through": {
+      "covered_successors": [
+        "Homogeneous/non-L2 loophole under ordinary compact source admission",
+        "CriticalF0 as a bounded full-source coefficient escape",
+        "Changing signs of nonzero coefficients alone at the fixed ratio"
+      ],
+      "retained": "OldD-zeta critical cancellation and correlated source controls remain valid; no physical source admission supplied.",
+      "next": "Next ordinaryB source2+1: resolve the authenticated primitive current by actual provenance labels, then test two-sided current visibility of the already-owned resonant hidden image. Do not identify a normal form leg with localization, hidden resonance with imposter coupling, or primitive weights with physical charges. Data only after a forced normalized relation and regime. Retain gravity physical-source/quotient admission as input-qualified alternative; do not repeat coefficient sign scans.",
+      "retrospective": "Localized TT sources have zero mean; use the first nonzero fourth moment. Prove full metric recovery before drawing conclusions from a trace equation.",
+      "expected_vs_actual": "Closed the critical coefficient in addition to tensor localization; no source bridge strengthened by that mathematical breadth."
+    }
+  },
+  "two_plus_one_hypotheses_2026_11_28_f": {
+    "authority": "joe_direct_chat_2026_11_28_f",
+    "status": "considerations_ranked_not_results",
+    "first": "Actual provenance-resolved primitive source response and two-sided current visibility of accepted resonant hidden image.",
+    "why": "Normal form index is not spatial localization; current descent distinguishes source claim from analogy. Use existing maps before new model.",
+    "retained": [
+      "H-A native localization after source domain/normalization premise",
+      "H-B fixed parameter relation only if source forces it; Koide/U2 comparisons are not evidence",
+      "H-C hidden bridge using actual labels, not generic normal leg",
+      "H-D family interaction after physical current and normalized embedding"
+    ],
+    "data_rule": "No new data survey until required state/coupling or invariant relation and regime identified. Prior conditional HFLAV interface retained.",
+    "scope": "Next-wave preparation; no hypothesis acceptance, scientific vote or extra run credit.",
+    "evidence": [
+      "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md"
+    ]
   }
 }

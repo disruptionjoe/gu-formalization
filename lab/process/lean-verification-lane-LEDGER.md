@@ -711,3 +711,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Cosmology tensor finite certificate
 
 `Lean/GUFormalization/CosmologyTensor.lean`: LEAN-VERIFIED with eight finite polynomial/order kernels, checked using `lake env lean -j1`. Geometry, complete row admission and physical scope remain reviewed written arguments. Owner: `explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md`; lane-C research evidence, no canon theorem promotion.
+
+## 2026-11-28 — Localized gravity finite certificate
+
+`Lean/GUFormalization/LocalizedGravityResponse.lean`: LEAN-VERIFIED by `lake env lean -j1`; eight finite algebra/sign kernels. General retarded PDE recovery is reviewed written mathematics, not formalized. Owner: `explorations/conditional-build/localized-gravity-response-2026-11-28.md`.

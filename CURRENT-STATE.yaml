@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 176c546b49b00d820015b94cdfa2d7ec3d4a0f12
+revision_basis: 58b1c4a77ccb31e1f99b33ef1c6cac7a6686fc72
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,26 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+localized_gravity_response_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Every nonzero beta=5alpha/2 deSitter coefficient choice admits a compact conserved pulse
+    with growing gauge-invariant rho or orthonormal S=delta(G+Lambda g). Sequential retarded metric recovery
+    solves all rows; the earlier critical scalar residue exception is closed for the enlarged source family.
+    Causal and future-bounded response to all these sources is excluded at linear class scope.
+  source_bridge:
+    status: conditional
+    reason: No proof source GU selects the repaired full fourth-order reduced equations, independently
+      preparable diagnostic stresses or a physical state quotient. Curvature growth is not a quantum-energy
+      or nonlinear result.
+  evidence:
+  - explorations/conditional-build/localized-gravity-response-2026-11-28.md
+  - lab/process/localized-gravity-response.json
+  next: 'Next ordinaryB source2+1: resolve the authenticated primitive current by actual provenance labels,
+    then test two-sided current visibility of the already-owned resonant hidden image. Do not identify
+    a normal form leg with localization, hidden resonance with imposter coupling, or primitive weights
+    with physical charges. Data only after a forced normalized relation and regime. Retain gravity physical-source/quotient
+    admission as input-qualified alternative; do not repeat coefficient sign scans.'
+  verdict_effect: Scoped conditional class exclusion only; all pillars INCOMPLETE, ledger unchanged
 two_plus_one_current_data_2026_11_28:
   status: internal_T2_reviewed
   actual_delta: Source2+1 conditional made precise; same-derivative kinetic weights cancel from normalized

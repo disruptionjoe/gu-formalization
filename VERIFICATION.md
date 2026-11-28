@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Localized full-metric gravity response
+
+[Result](explorations/conditional-build/localized-gravity-response-2026-11-28.md) · [Evidence](lab/process/localized-gravity-response.json). Compact conserved pulses force growing gauge-invariant curvature throughout the nonzero fixed-ratio linear deSitter class, including the former critical scalar exception. Full retarded metric recovery and propagated constraints are explicit.74exactcontrols,8finiteLean kernels; physical matter/source and quotient admission remain conditional. No source or physics-ledger verdict change.
+
 ## 2026-11-28 — Source2+1 normalized current and data interface
 
 [Result](explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md) · [Evidence](lab/process/two-plus-one-current-data.json). Common-minimal kinetic weights cancel from normalized charges; a genuine2+1 singular-strength split can leave inclusive ratios universal after mixing. The conditional HFLAV interface needs the actual physical current, family basis and regime.40exact controls; no GU prediction, source/ledger verdict or new choice.

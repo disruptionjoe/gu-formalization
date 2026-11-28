@@ -1836,7 +1836,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 61,
+      "runs": 62,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2755,7 +2755,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 137,
+    "count": 138,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -3998,6 +3998,15 @@
       "counter_after": 137,
       "lane": "LB-LADDER",
       "selection": "Priority2+1 physical-response bridge; no LC debit or verdict change."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28_goal",
+      "item": "localized-gravity-response",
+      "counter_before": 137,
+      "counter_after": 138,
+      "lane": "LB-CLASS",
+      "selection": "New compact sourced all-row class delta; B rederivation, no LC debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -6946,6 +6955,14 @@
         "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
         "lab/process/two-plus-one-current-data.json"
       ]
+    },
+    "localized_gravity_response_2026_11_28": {
+      "input": "Independent physical matter/source admission and physical curvature domain",
+      "effect": "Localized full-row diagnostic obstruction now covers all nonzero fixed-ratio coefficients, including critical point. Physical transfer not supplied.",
+      "evidence": [
+        "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+        "lab/process/localized-gravity-response.json"
+      ]
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7733,5 +7750,18 @@
       "lab/process/two-plus-one-current-data.json"
     ],
     "actual_delta": "Source2+1 conditional made precise; same-derivative kinetic weights cancel from normalized charges; unequal2+1 singular strengths can leave inclusive lepton ratios universal through mixing. Physical-current/quotient/basis/scale bridge remains unselected; conditional HFLAV interval supplied without GU exclusion."
+  },
+  "localized_gravity_response_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Every nonzero beta=5alpha/2 deSitter coefficient choice admits a compact conserved pulse with growing gauge-invariant rho or orthonormal S=delta(G+Lambda g). Sequential retarded metric recovery solves all rows; the earlier critical scalar residue exception is closed for the enlarged source family. Causal and future-bounded response to all these sources is excluded at linear class scope.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "No proof source GU selects the repaired full fourth-order reduced equations, independently preparable diagnostic stresses or a physical state quotient. Curvature growth is not a quantum-energy or nonlinear result."
+    },
+    "evidence": [
+      "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+      "lab/process/localized-gravity-response.json"
+    ],
+    "status_effect": "No cell,wholeC,source orledger verdict change"
   }
 }

@@ -3813,6 +3813,67 @@
         "receipt_ref": "lab/process/two-plus-one-current-data.json#verification",
         "scope": "40exact finite controls; conditional matrix proof and source/data review, not physical amplitude verification."
       }
+    },
+    {
+      "id": "localized-gravity-response-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+      "tested_statement": "Every nonzero beta=5alpha/2 deSitter coefficient choice admits a compact conserved pulse with growing gauge-invariant rho or orthonormal S=delta(G+Lambda g). Sequential retarded metric recovery solves all rows; the earlier critical scalar residue exception is closed for the enlarged source family. Causal and future-bounded response to all these sources is excluded at linear class scope.",
+      "signature": {
+        "object": "Causal and bounded full-metric response to localized conserved sources",
+        "carrier": "Linearized4D deSitter quadratic metric equations, fullrho,S curvature data",
+        "convention": "Lorentz(-+++),alpha!=0,beta=5alpha/2; arbitrarycompact conserved diagnostic stress, ordinary retarded PDE",
+        "class": "Linearized constant real4D metric Euler equations A R+alpha Ric\u00b2+beta R\u00b2+c, alpha!=0,beta=5alpha/2,Lambda=3H\u00b2>0,A Lambda+c/2=0; ordinary smooth full fourth-order response to all compact conserved diagnostic stresses; past equality of full rho,S and future uniform bounds on rho,orthonormal S.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+          "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
+          "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/localized-gravity-response.json#status",
+      "source_bridge_ref": "lab/process/localized-gravity-response.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/localized-gravity-response-certificates.json",
+        "Lean/GUFormalization/LocalizedGravityResponse.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/localized_gravity_response_probe.py"
+      ],
+      "survivors_ref": "lab/process/localized-gravity-response.json#survivors",
+      "reopen_condition_ref": "lab/process/localized-gravity-response.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+            "sha256": "aa4331a1d7859bc346b277bd6c67c8a91cfcb8cbec2fee8b29719384e59dc9fe"
+          },
+          {
+            "path": "tests/program-focus/localized_gravity_response_probe.py",
+            "sha256": "17e00c54ae9dd99fce7a1b293091dc162b39ddabbb77470a01bfaa98a48a8246"
+          },
+          {
+            "path": "Lean/GUFormalization/LocalizedGravityResponse.lean",
+            "sha256": "1b502ebb98aa0864339816d34702cbde12a7f7c4d9ce6d4537d92fdb801f0cba"
+          },
+          {
+            "path": "lab/process/localized-gravity-response-certificates.json",
+            "sha256": "5c9b7453ec9de0a77ce294858fd16ce1f87840f15cd2ce578d3957d3bccc6bf2"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/localized_gravity_response_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/localized-gravity-response.json#verification",
+        "scope": "74exact finite controls,8Lean kernels; general geometry/PDE written reviewed. Physical source transfer conditional."
+      }
     }
   ]
 }

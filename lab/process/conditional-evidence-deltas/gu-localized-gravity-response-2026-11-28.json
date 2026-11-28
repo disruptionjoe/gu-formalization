@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-LOCALIZED-GRAVITY-RESPONSE-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1b",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+    "lab/process/localized-gravity-response.json"
+  ],
+  "source_disposition": "Conditional repaired leading metric equations and diagnostic stresses; no source physical-domain or preparation theorem.",
+  "claim_ceiling": "Localized linear class response obstruction; no sourceGU, physicalghost, nonlinearor empirical exclusion.",
+  "proposed_effect": {
+    "summary": "Attach localized all-coefficient full-source response evidence, preserving verdicts.",
+    "requested_row_changes": [
+      "Evidence only; preserve verdict,target claim,reason kind and revival triggers."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1b:repaired-equation",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

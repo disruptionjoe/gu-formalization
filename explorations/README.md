@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-21"
 ---
 
+## Localized gravity response (2026-11-28)
+
+[Class result](conditional-build/localized-gravity-response-2026-11-28.md): compact conserved pulses, full metric recovery and critical-coefficient closure; source transfer conditional.
+
 ## Effective2+1 current interface (2026-11-28)
 
 [Conditional result](conditional-build/two-plus-one-current-and-data-2026-11-28.md): normalized-current and inclusive-rate tests; physical-generation and data bridge remain explicit.

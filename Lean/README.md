@@ -369,3 +369,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Cosmology tensor finite cores
 
 `GUFormalization/CosmologyTensor.lean` checks eight finite tensor-factor, mass-relation, moment/growth and nonzero-Weyl kernels. Full metric mode admission and source/physical scope remain written and reviewed. Owner: `explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md`.
+
+## 2026-11-28 — Localized gravity response
+
+`GUFormalization/LocalizedGravityResponse.lean` checks eight finite sign, moment and constraint-cancellation kernels. Full geometry and compact-source PDE proof remain written and independently reviewed. Owner: `explorations/conditional-build/localized-gravity-response-2026-11-28.md`.

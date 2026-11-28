@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "176c546b49b00d820015b94cdfa2d7ec3d4a0f12",
+  "basis_revision": "58b1c4a77ccb31e1f99b33ef1c6cac7a6686fc72",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "6cd6a6cc481233e5324aaf4068db4abcd73e51de219b58a5baf3926b5e674375"
+      "sha256": "2d913d77c620d4f95be23ce33bef3f90860ebd219a75206eae78222705b83f9b"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -283,6 +283,10 @@
     {
       "ref": "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
       "sha256": "8eddf7ce4244ba84b9ef64d2e22eb157abe83dd23a0cdf01a3d57bd54f285ec9"
+    },
+    {
+      "ref": "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+      "sha256": "aa4331a1d7859bc346b277bd6c67c8a91cfcb8cbec2fee8b29719384e59dc9fe"
     }
   ],
   "pillars": [
@@ -304,10 +308,10 @@
         },
         "class": {
           "attributed_status": "Internal T1 source-facing candidate finding; no source-register verdict",
-          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved.",
+          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional.",
           "open": "Ownwedge native largecoupling stationary branch is established; physical finite reduction, native fullh energy/quotient, kappa1 and source-selected member remain open. Field-dependent/differential/nonlocal variants and class-C representativeness remain conditional.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Finish T1 validation; counter135 then mandatory LC. Next ordinary B discriminator requires actual source-native matter stress/current and allowed source preparation, or a declared different reference/physical-domain equation with distinct causal response.",
+          "cheapest_next": "Identify actual physical sources/quotient before transferring this localized response theorem; no repeat nonzero coefficient sign scan.",
           "evidence_refs": [
             "explorations/conditional-build/printed-shiab-endpoint-audit-2026-11-27.md",
             "explorations/conditional-build/shiab-graded-derivation-class-2026-11-27.md",
@@ -321,12 +325,14 @@
             "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
             "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
             "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
-            "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md"
+            "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+            "explorations/conditional-build/localized-gravity-response-2026-11-28.md"
           ],
           "positive_fit": "All algebraic companions are coefficient-linear wedge pairs; a real primary-minus anticommutator wedge pair gives2G14 and an LC-parallel differential identity. This survives the companion test only; prior fixed-Euler exclusion still applies. Full ambient LC source is first-normal blind for every Ricci-flat base but responds quadratically for Schwarzschild in the existing reconstructed metric; not a solution. Unrestricted printed translations match each finite residual jet at sufficiently large coupling; actual fixed-coupling curved PDE remains open. Selected printed nonnull symbol has a finite frozen descriptor inverse, not a physical evolution result. Actual analytic curved linear printed solutions exist at sufficiently large finite coupling under coherentLC/parallelPhi; the nonlinear endpoint is not solved. Ownwedge consistent firstaction and native invariantlargecoupling branch survive. Actualconnectionmetric supplies an Einstein cross-term; finitepositive references give exact momentcone, withoutselectedNewton scale.",
           "survivors": [
             "Integration datum as conditional curvature freedom, changed coefficient/domain/higher-order models and source variable-one-form mechanism; no physical selection supplied.",
-            "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical residue or changed equation/reference/physical-domain classes; no source repair selected."
+            "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical improvement-source restriction only, or changed equation/reference/physical-domain classes; no source repair selected.",
+            "The former critical improvement-source exception is now only a restricted-source cancellation, not a full-source escape; changed equation/ratio/domain and physical-source restrictions remain unexcluded."
           ]
         },
         "candidate": {
@@ -389,10 +395,10 @@
         },
         "class": {
           "attributed_status": "Scoped exclusions with local, linear finite-loss and global tame quadratic survivors",
-          "closed": "Every fixed finite Sobolev-loss graph-Duhamel estimate fails on the named interior core, including specified finite-order norm repairs retaining it. Fully boost-equivariant repeatedE fourterm symbols with firstorder endarrows admit no integer-order homogeneous exact middle in n14. Exact frozen selected printed real trace modes exclude every fixed finite-loss estimate on unrestricted states; no actual variable/nonlinear or physical-domain transfer. Frozen actual printedQ strict all-field stable-support cutoff admitting the tested pair fails second-order closure; same-leading scalarizer correction around actualsmallh branch fails at h5. Neither is source-required physicaldata. Declared regular equivariant quadratic slaving of the actual resonant printed pair is excluded; secular forced dynamics survives. A full nonlinear CW-type constraint remains a candidate test, not a selected source law. Strict all-field commonstable Fouriercutoff failsactual nonlinearpacket closure; finiteinitialslicejets remainincomplete inthislineardomain. Stated C2 translation-equivariant ordinarySobolev instantaneous elimination graphs fail on a fixed-packet threshold collar. Same-order global ordinary coefficient Hs evolution on the selected full CW compatible core is excluded at fixed time by actual stable hook packets; finite derivative loss remains. This same coefficient-norm cost persists on the observed-Lorentz core if the tested compatible hook polarizations are admitted. Global unweighted H_modal L2 x L2 to intrinsic boundary coefficient L2 mapping fails by actual full13D packets. A real Theta-fixed common-CW packet direction still excludes C2 two-sided tempered/coefficient-L2 complete histories under the stated derivative premise. Robust Lorentz-natural closed pointed cone with pure horizontal interior excluded; finite unrestricted normal-jet state tower does not close actual differential output. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved.",
+          "closed": "Every fixed finite Sobolev-loss graph-Duhamel estimate fails on the named interior core, including specified finite-order norm repairs retaining it. Fully boost-equivariant repeatedE fourterm symbols with firstorder endarrows admit no integer-order homogeneous exact middle in n14. Exact frozen selected printed real trace modes exclude every fixed finite-loss estimate on unrestricted states; no actual variable/nonlinear or physical-domain transfer. Frozen actual printedQ strict all-field stable-support cutoff admitting the tested pair fails second-order closure; same-leading scalarizer correction around actualsmallh branch fails at h5. Neither is source-required physicaldata. Declared regular equivariant quadratic slaving of the actual resonant printed pair is excluded; secular forced dynamics survives. A full nonlinear CW-type constraint remains a candidate test, not a selected source law. Strict all-field commonstable Fouriercutoff failsactual nonlinearpacket closure; finiteinitialslicejets remainincomplete inthislineardomain. Stated C2 translation-equivariant ordinarySobolev instantaneous elimination graphs fail on a fixed-packet threshold collar. Same-order global ordinary coefficient Hs evolution on the selected full CW compatible core is excluded at fixed time by actual stable hook packets; finite derivative loss remains. This same coefficient-norm cost persists on the observed-Lorentz core if the tested compatible hook polarizations are admitted. Global unweighted H_modal L2 x L2 to intrinsic boundary coefficient L2 mapping fails by actual full13D packets. A real Theta-fixed common-CW packet direction still excludes C2 two-sided tempered/coefficient-L2 complete histories under the stated derivative premise. Robust Lorentz-natural closed pointed cone with pure horizontal interior excluded; finite unrestricted normal-jet state tower does not close actual differential output. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional.",
           "open": "Source-selected physical domain, quotient/norm, interaction and observation map. Tested norm and history exclusions do not exclude all changed completions.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Finish T1 validation; counter135 then mandatory LC. Next ordinary B discriminator requires actual source-native matter stress/current and allowed source preparation, or a declared different reference/physical-domain equation with distinct causal response.",
+          "cheapest_next": "Identify actual physical sources/quotient before transferring this localized response theorem; no repeat nonzero coefficient sign scan.",
           "evidence_refs": [
             "explorations/conditional-build/source-action-finite-loss-completions-2026-11-27.md",
             "explorations/conditional-build/null-boost-symbol-trace-2026-11-27.md",
@@ -410,7 +416,8 @@
             "explorations/conditional-build/cw-global-quadratic-boundary-2026-11-28.md",
             "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
             "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
-            "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md"
+            "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+            "explorations/conditional-build/localized-gravity-response-2026-11-28.md"
           ],
           "positive_fit": "Full exterior deRham remains exact in indefinite signature; source background-owned auxiliarypositive Cartan structure is retained at its smaller symmetry. Neither is the full GU complex. TypeI covariant observer law can staytight along a balancedDapproach; no positive universalD escape bound. ExactD endpointlaw still excluded in Weyl-onlycategory. Unrestricted printed translations match each finite residual jet at sufficiently large coupling; actual fixed-coupling curved PDE remains open. Selected printed nonnull symbol has a finite frozen descriptor inverse, not a physical evolution result. Actual analytic curved linear printed solutions exist at sufficiently large finite coupling under coherentLC/parallelPhi; the nonlinear endpoint is not solved.",
           "survivors": [
@@ -422,7 +429,8 @@
             "Global compact-output modal boundary bound and all-output tame45 intrinsic boundary functional.",
             "Positive contractive decaying subsystem norms, stable-domain modal norms and changed readout/domain constructions remain distinct; no physical quotient selected.",
             "Selected normal-jet or physical output rules, extra-tensor causal/measure constructions and nonlocal state spaces; finite measures remain legitimate reduction references.",
-            "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical residue or changed equation/reference/physical-domain classes; no source repair selected."
+            "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical improvement-source restriction only, or changed equation/reference/physical-domain classes; no source repair selected.",
+            "The former critical improvement-source exception is now only a restricted-source cancellation, not a full-source escape; changed equation/ratio/domain and physical-source restrictions remain unexcluded."
           ],
           "arrow_applicability_ref": "lab/process/arrow-admissibility-observer-bit.json"
         },
@@ -660,21 +668,23 @@
         },
         "class": {
           "attributed_status": "Conditional local observation-class exclusion",
-          "closed": "Ambient weighted coclosure alone yields no new observed-only local conservation identity; zero-order conserved stress is field-independent. The full cutoff-admissible finite-order observed-only class also has zero vacuum-subtracted compact charge; nonnegative excitation density is identically zero on full jets. LC evidence only: finite normal-jet dependence cannot produce nonzero compact excitation charge from coclosure alone on the declared local cutoff-admissible class; no lane-B absorption. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved.",
+          "closed": "Ambient weighted coclosure alone yields no new observed-only local conservation identity; zero-order conserved stress is field-independent. The full cutoff-admissible finite-order observed-only class also has zero vacuum-subtracted compact charge; nonnegative excitation density is identically zero on full jets. LC evidence only: finite normal-jet dependence cannot produce nonzero compact excitation charge from coclosure alone on the declared local cutoff-admissible class; no lane-B absorption. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional.",
           "open": "Actual source stress, extra equations, physical domain, noncompact/homogeneous background contributions and normal/nonlocal readouts remain unselected; nonzero local improvement stresses survive. Additional equations/domain, nonlocal readout and homogeneous backgrounds remain outside this LC theorem.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Finish T1 validation; counter135 then mandatory LC. Next ordinary B discriminator requires actual source-native matter stress/current and allowed source preparation, or a declared different reference/physical-domain equation with distinct causal response.",
+          "cheapest_next": "Identify actual physical sources/quotient before transferring this localized response theorem; no repeat nonzero coefficient sign scan.",
           "evidence_refs": [
             "explorations/conditional-build/bet-cosmology-conservation-descent-2026-11-27.md",
             "explorations/conditional-build/compact-excitation-charge-2026-11-27.md",
             "explorations/conditional-build/bet-cosmology-normal-jets-2026-11-27.md",
             "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
-            "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md"
+            "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+            "explorations/conditional-build/localized-gravity-response-2026-11-28.md"
           ],
           "positive_fit": " LC calibration retains nonzero local improvements with zero charge and positive-charge same-oneform transport under an extra all-normal-flux-zero collar restriction.",
           "survivors": [
             "Integration datum as conditional curvature freedom, changed coefficient/domain/higher-order models and source variable-one-form mechanism; no physical selection supplied.",
-            "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical residue or changed equation/reference/physical-domain classes; no source repair selected."
+            "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical improvement-source restriction only, or changed equation/reference/physical-domain classes; no source repair selected.",
+            "The former critical improvement-source exception is now only a restricted-source cancellation, not a full-source escape; changed equation/ratio/domain and physical-source restrictions remain unexcluded."
           ]
         },
         "candidate": {
@@ -1417,7 +1427,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "B rederivation of LC fixed-ratio tensor class; retain source-current descent as input-qualified alternative",
+    "top_next": "Next ordinaryB source2+1: resolve the authenticated primitive current by actual provenance labels, then test two-sided current visibility of the already-owned resonant hidden image. Do not identify a normal form leg with localization, hidden resonance with imposter coupling, or primitive weights with physical charges. Data only after a forced normalized relation and regime. Retain gravity physical-source/quotient admission as input-qualified alternative; do not repeat coefficient sign scans.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1824,14 +1834,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "B rederivation of LC fixed-ratio tensor class; retain source-current descent as input-qualified alternative",
-      "mandatory_basis": "Counter137 ordinaryB; Joe28e boundedfirstgoal completed with exact conditional/data scope.",
-      "scope": "Re-establish joint scalar/tensor relation from declared quadratic metric class for B use; do not transfer laneC evidence automatically.",
-      "source_relevance": "Affects GU* reference-repair class, conditional on reduction and ordinary perturbation domain; source not globally falsified.",
-      "shared_prerequisite": "Actual physical mode/domain and reduced-equation ownership",
-      "remaining_cost": "One bounded class proof with known scalar/tensor inputs and independent acceptance; no new guessed action.",
-      "strongest_eligible_alternative": "Source primitive current two-sided descent and normalized V-KT once actual effective current/quotient tuple is admitted.",
-      "evidence": "lab/process/two-plus-one-current-data.json"
+      "target": "X-P2-P3: source2+1 provenance-resolved primitive response and actual dual/current descent",
+      "mandatory_basis": "Counter138 ordinaryB; Joe28e firstinterface consumed; Joe28f new hypotheses weighed.",
+      "scope": "Actual source maps and accepted hidden resonant image; no new localization/current/action guessed.",
+      "source_relevance": "Direct source qualitative2+1 high-regime difference; labels are not measured families.",
+      "shared_prerequisite": "Physical quotient/current, observed mass-family embedding and regime",
+      "outcomes": [
+        "A forced current distinction gives a normalized-invariant target; seek physical quotient and data regime.",
+        "Zero distinction retains universality at that gate, move to other source response.",
+        "Unselected physical dual/domain names the missing datum; continue separable source tests."
+      ],
+      "remaining_cost": "One bounded algebra/source-custody wave reusing actual matrices; no repeat representation census.",
+      "strongest_eligible_alternative": "Gravity actual physical-source/quotient test, currently missing admitted matter adapter.",
+      "evidence": "lab/process/localized-gravity-response.json"
     },
     "alternatives": [
       {
@@ -1939,5 +1954,23 @@
       "reason": "Source ambient sectors, q and primitive NE arrow are supplied; physical quotient, current descent/normalization, mass-basis map and required regime/deviation remain open."
     },
     "next": "Use actual source primitive vertex and two-sided observation/dual descent before testing V_a=K T_a; no new generic charge/branching census. If no new admitted current/quotient tuple is supplied, advance independent B rederivation of LC scalar-tensor result; retain zero-moment gauge carrier prerequisite."
+  },
+  "localized_gravity_response_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "evidence": [
+      "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+      "lab/process/localized-gravity-response.json"
+    ],
+    "actual_delta": "Every nonzero beta=5alpha/2 deSitter coefficient choice admits a compact conserved pulse with growing gauge-invariant rho or orthonormal S=delta(G+Lambda g). Sequential retarded metric recovery solves all rows; the earlier critical scalar residue exception is closed for the enlarged source family. Causal and future-bounded response to all these sources is excluded at linear class scope.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "No proof source GU selects the repaired full fourth-order reduced equations, independently preparable diagnostic stresses or a physical state quotient. Curvature growth is not a quantum-energy or nonlinear result."
+    },
+    "next": "Next ordinaryB source2+1: resolve the authenticated primitive current by actual provenance labels, then test two-sided current visibility of the already-owned resonant hidden image. Do not identify a normal form leg with localization, hidden resonance with imposter coupling, or primitive weights with physical charges. Data only after a forced normalized relation and regime. Retain gravity physical-source/quotient admission as input-qualified alternative; do not repeat coefficient sign scans."
+  },
+  "two_plus_one_hypotheses_2026_11_28_f": {
+    "status": "interpretations_and_test_proposals_only",
+    "priority": "Native source-current visibility before localization analogy or phenomenology",
+    "opportunity_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#two_plus_one_hypotheses_2026_11_28_f"
   }
 }

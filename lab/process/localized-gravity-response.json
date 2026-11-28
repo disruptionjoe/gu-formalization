@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "58b1c4a77ccb31e1f99b33ef1c6cac7a6686fc72",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "lane": "LB-CLASS",
+  "expected_delta": "Localized all-row conserved-source test beyond homogeneous tensor and noncritical scalar results.",
+  "actual_delta": "Every nonzero beta=5alpha/2 deSitter coefficient choice admits a compact conserved pulse with growing gauge-invariant rho or orthonormal S=delta(G+Lambda g). Sequential retarded metric recovery solves all rows; the earlier critical scalar residue exception is closed for the enlarged source family. Causal and future-bounded response to all these sources is excluded at linear class scope.",
+  "class_covered": "Linearized constant real4D metric Euler equations A R+alpha Ric\u00b2+beta R\u00b2+c, alpha!=0,beta=5alpha/2,Lambda=3H\u00b2>0,A Lambda+c/2=0; ordinary smooth full fourth-order response to all compact conserved diagnostic stresses; past equality of full rho,S and future uniform bounds on rho,orthonormal S.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "No proof source GU selects the repaired full fourth-order reduced equations, independently preparable diagnostic stresses or a physical state quotient. Curvature growth is not a quantum-energy or nonlinear result."
+  },
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical admissibility and independent preparation of the diagnostic source family plus validity of the leading full fourth-order reduced equations.",
+  "class_C_representativeness": "Whole declared coefficient/source class only; neither all sourceC nor allGU*.",
+  "three_state": {
+    "ESTABLISHED": [
+      "Full retarded metric recovery for compact conserved sources when alpha,b nonzero; trace and divergence constraints propagate.",
+      "Compact Einstein-seed lapse sources excite every negative scalar mass, including F0=0; old compact improvement cancellation remains.",
+      "Compact TT polynomial sources excite growing fourth moments when tensor mass negative.",
+      "Fixed-ratio mass dichotomy and curvature uniqueness exclude causal future-bounded assignment on all admitted sources."
+    ],
+    "RULED_OUT": [
+      "Simultaneous future-source-independent curvature response (equal past sources give equal past rho,S), future bounded rho/S and all compact diagnostic source families in the declared linear fixed-ratio class."
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Native physical source/state/quotient and all14D transfer",
+      "Nonlinear saturation, measured disruption time and quantum ghost norm",
+      "Empirical or source-GU exclusion"
+    ]
+  },
+  "survivors": [
+    "Formal Einstein alpha=beta=0 comparator",
+    "Correlated/restricted sources or future-dependent selection; physical viability not established",
+    "Changed ratio/equation, order-reduced EFT, nonlocal/changed quotient or higher-order/full14D completion; not proved viable"
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/1101.1971v3",
+      "locus": "eq6",
+      "transfer": "Constant-curvature operator only before scalar-eliminating/AdS specialization."
+    },
+    {
+      "url": "https://arxiv.org/html/0806.1036v1",
+      "locus": "Thm3.2.11,Cor3.4.3",
+      "transfer": "Normally hyperbolic smooth retarded existence/uniqueness/finite propagation on globally hyperbolic flat deSitter patch."
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+      "sha256": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+      "sha256": "292c6a9f027fd1b0c570563bd72a160d414646bfee5d1abc25a4f8235f2c21b0"
+    },
+    {
+      "ref": "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
+      "sha256": "471a58179b2f6b8551a422256789b856f689b6fe80231a827a51daabfcbd9ea6"
+    },
+    {
+      "ref": "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "sha256": "8eddf7ce4244ba84b9ef64d2e22eb157abe83dd23a0cdf01a3d57bd54f285ec9"
+    }
+  ],
+  "selection": {
+    "mandatory_basis": "Counter137 ordinaryB; no openT1; Joe28e first conditional/data task consumed.",
+    "reuse_delta": "B rederivation plus compact tensor forcing, critical scalar source and fullmetric recovery, not automaticLC absorption.",
+    "source_relevance": "Conditional GU*gravity response obligation, not a source-necessary exclusion.",
+    "shared_prerequisite": "Physical source/current admission, quotient and causal selection affect gravity/predictive dynamics/dark energy together.",
+    "remaining_cost": "One bounded classwave andT1 acceptance; no new choice.",
+    "strongest_eligible_alternative": "Source2+1 normalized current/dual bridge under Joe28e/f, promoted next with actual native primitive."
+  },
+  "choice_budget": {
+    "new_adopted_families": 0,
+    "new_action_variants": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 retained; not a numerical all-GU parameter count."
+  },
+  "verification": {
+    "probe_ref": "tests/program-focus/localized_gravity_response_probe.py",
+    "certificate_ref": "lab/process/localized-gravity-response-certificates.json",
+    "controls": {
+      "status": "PASS",
+      "count": 74,
+      "checks": {
+        "geometry:coordinate_div_box_symmetric_tensor": "PASS",
+        "geometry:coordinate_trace_box": "PASS",
+        "geometry:coordinate_dedonder_divergence": "PASS",
+        "geometry:coordinate_dedonder_trace": "PASS",
+        "geometry:direct_Einstein_linearization_gauge_formula": "PASS",
+        "geometry:direct_Einstein_linearized_Bianchi": "PASS",
+        "geometry:direct_Einstein_trace": "PASS",
+        "geometry:coordinate_improvement_conservation": "PASS",
+        "geometry:coordinate_improvement_trace": "PASS",
+        "geometry:coordinate_box_improvement": "PASS",
+        "geometry:coordinate_quadratic_trace_identity": "PASS",
+        "geometry:coordinate_quadratic_divergence_identity": "PASS",
+        "geometry:direct_lapse_seed_scalar_curvature": "PASS",
+        "geometry:direct_lapse_seed_trace_source": "PASS",
+        "geometry:direct_lapse_seed_conserved_source": "PASS",
+        "geometry:general_S_trace_constraint_polynomial": "PASS",
+        "geometry:b_definition_trace": "PASS",
+        "geometry:critical_B_and_constraint_wave": "PASS",
+        "geometry:critical_scalar_operator": "PASS",
+        "geometry:general_full_conformal_row_polynomial": "PASS",
+        "geometry:scalar_Green_jump_and_equation": "PASS",
+        "geometry:critical_lapse_growing_coefficient": "PASS",
+        "geometry:critical_lapse_decaying_coefficient_zero": "PASS",
+        "geometry:critical_improvement_cancellation": "PASS",
+        "geometry:improvement_numerator_factor": "PASS",
+        "geometry:GR_row_control": "PASS",
+        "tensor:P_transverse": "PASS",
+        "tensor:P_square_scaled": "PASS",
+        "tensor:P_trace_two_transverse_dimensions": "PASS",
+        "tensor:TT_divergence": "PASS",
+        "tensor:TT_trace": "PASS",
+        "tensor:TT_symmetry": "PASS",
+        "tensor:TT_scaled_idempotence": "PASS",
+        "tensor:TT_kills_spatial_trace": "PASS",
+        "tensor:TT_kills_symmetrized_gradients": "PASS",
+        "tensor:seed_axis_fourth_derivative": "PASS",
+        "tensor:seed_fourth_moment_coefficient": "PASS",
+        "tensor:seed_nonzero": "PASS",
+        "tensor:seed_all_lower_moments_zero": "PASS",
+        "tensor:twice_extracted_axis_eighth_derivative": "PASS",
+        "tensor:twice_extracted_eighth_moment_coefficient": "PASS",
+        "tensor:fourth_moment_laplacian_lowering": "PASS",
+        "tensor:full_TT_factor_identity": "PASS",
+        "tensor:homogeneous_tensor_factor_matches_owned": "PASS",
+        "tensor:fixed_ratio_B": "PASS",
+        "tensor:fixed_ratio_mass_relation": "PASS",
+        "tensor:critical_F0_tensor_mass": "PASS",
+        "tensor:critical_B_scalar_fallback": "PASS",
+        "tensor:TT_source_temporal_divergence": "PASS",
+        "tensor:TT_source_spatial_divergence": "PASS",
+        "tensor:retarded_Green_value_at_zero": "PASS",
+        "tensor:retarded_Green_derivative_jump": "PASS",
+        "tensor:retarded_Green_homogeneous_equation": "PASS",
+        "tensor:growing_mode_mass_relation": "PASS",
+        "tensor:Einstein_residual_is_half_tensor_X": "PASS",
+        "tensor:orthonormal_Weyl_growing_coefficient": "PASS",
+        "tensor:growing_Weyl_coefficient_nonzero": "PASS",
+        "tensor:Green_root_separation_positive": "PASS",
+        "tensor:positive_pulse_growing_moment_nonzero": "PASS",
+        "tensor:S_moment_amplitude_half_X": "PASS",
+        "tensor:cancelled_source_weighted_residue": "PASS",
+        "tensor:compact_response_source_control": "PASS",
+        "tensor:GR_order_reduction": "PASS",
+        "tensor:GR_constant_tensor_mode": "PASS",
+        "tensor:GR_decaying_tensor_mode": "PASS",
+        "tensor:healthy_tensor_mass_factor": "PASS",
+        "tensor:healthy_tensor_root_-H": "PASS",
+        "tensor:healthy_tensor_root_-2*H": "PASS",
+        "tensor:S_trace_constraint_cancellation": "PASS",
+        "tensor:S_divergence_constraint_cancellation": "PASS",
+        "tensor:deDonder_constraint_cancellation": "PASS",
+        "tensor:scalar_weighted_pulse_coefficient": "PASS",
+        "tensor:scalar_weighted_pulse_strictly_positive": "PASS",
+        "tensor:critical_scalar_weighted_pulse_nonzero": "PASS"
+      },
+      "scope": "Finite exact coordinate samples, symbolic lapse seed, TT and coefficient controls. Written/reviewed proof owns arbitrary smooth geometry, global PDE existence, support and source admission distinctions."
+    },
+    "lean_ref": "Lean/GUFormalization/LocalizedGravityResponse.lean",
+    "lean_status": "PASS",
+    "lean_command": "lake env lean -j1 Lean/GUFormalization/LocalizedGravityResponse.lean",
+    "lean_scope": "Eight finite algebra/sign kernels; general geometry, full PDE and source scope are written/reviewed, not wholly formalized.",
+    "reviews": [
+      {
+        "reviewer": "grading_review_b: independent mathematical/PDE specialist",
+        "independent": true,
+        "accepted": true,
+        "blockers": [],
+        "artifact_hashes": {
+          "explorations/conditional-build/localized-gravity-response-2026-11-28.md": "aa4331a1d7859bc346b277bd6c67c8a91cfcb8cbec2fee8b29719384e59dc9fe",
+          "tests/program-focus/localized_gravity_response_probe.py": "17e00c54ae9dd99fce7a1b293091dc162b39ddabbb77470a01bfaa98a48a8246",
+          "Lean/GUFormalization/LocalizedGravityResponse.lean": "1b502ebb98aa0864339816d34702cbde12a7f7c4d9ce6d4537d92fdb801f0cba",
+          "lab/process/localized-gravity-response-certificates.json": "5c9b7453ec9de0a77ce294858fd16ce1f87840f15cd2ce578d3957d3bccc6bf2",
+          "lab/process/localized-gravity-response.json#scientific_payload": "1e53f15e39af0a4bdf8f2c2eb462102ace06cd53ddf02ebcdca0d81f1b8af2b8"
+        },
+        "scope": "Internal T1 acceptance of the localized causal-response exclusion for fixed linearized real quadratic metric equations with alpha nonzero, beta=5alpha/2, an expanding flat de Sitter stationary background, smooth full-equation responses, all declared compact conserved diagnostic sources, past equality of full curvature pair rho,S, and future uniform bounds on rho and orthonormal S. This does not establish source-GU applicability, physical source preparation, nonlinear fate, quantum positivity or a physical state quotient.",
+        "checks": [
+          "Reviewed final report, full exact probe, eight finite Lean kernels, certificate results and canonical scientific evidence payload. All five manifest entries match independently recomputed SHA256 values.",
+          "Checked the full constant-curvature metric row against Lu-Pope equation 6 before its scalar-removing specialization. Restoring A gives the stated B and trace equation; no AdS boundary or stability conclusion transfers.",
+          "The scalar-to-S construction closes all compatibility conditions: tracing gives a homogeneous wave equation for tr(S)+rho; the constant-curvature divergence commutator gives [alpha(box+3K)+B]div(S)=0 after trace propagation. Zero past data therefore enforce both constraints.",
+          "The trace-reversed reconstruction operator has divergence (box+3K)div(bar h). Its zero-past solution is in de Donder gauge, where its minus half is the cosmological Einstein variation. Thus G_L[h]=S and delta R[h]=rho, establishing full metric recovery without a critical-mass or residue denominator.",
+          "The normally hyperbolic Cauchy theorem applies on the globally hyperbolic flat de Sitter patch. Subsequent smooth forcing can be cut off beyond each finite slab and glued by uniqueness. Supports compose inside the original causal future and remain inside the stated fixed finite comoving ball.",
+          "Independently recomputed the lapse seed variation: rho_k=3H(f_dot+4Hf)chi+a^-2 f Delta chi. The Einstein-seed source is compact and conserved; its weighted source integral has factor 3H(r+4H), which is nonzero for every positive scalar exponent. At the critical locus the growing coefficient remains nonzero while the decaying coefficient vanishes.",
+          "The old critical improvement-source cancellation remains valid. It does not cover the new Einstein-seed source family; no previously correct calculation is silently withdrawn.",
+          "The compact TT differential extractor has derivative order four. Its lower moments vanish, while the z^4 moment of F_11 is 24 integral chi. The retarded tensor equations preserve TT. Lower-moment induction removes the Laplacian term in the fourth-moment ODE, leaving the claimed nonzero growing residue.",
+          "For the TT response, orthonormal cosmological Einstein curvature equals X/2. Fixed comoving support turns its fourth-moment growth into scalar-component supremum and coordinate-L2 lower bounds. The diagnostic is gauge invariant because background cosmological Einstein curvature vanishes; it is not an energy norm.",
+          "Curvature uniqueness requires the complete past rho,S data as stated. Subtraction of two assigned responses uses linearity of the fixed equations, not linearity of the assignment rule. Separate finite bounds for zero-source and pulse responses contradict the growing retarded difference.",
+          "Pure Einstein, compact correlated-response sources, changed equations/ratios/domains and source-restricted or future-dependent prescriptions are correctly outside the exclusion or retained as scoped controls. Their physical viability is not inferred.",
+          "The requested frontmatter correction now explicitly says Linearized. Finite coordinate samples and Lean arithmetic are correctly separated from the general geometric/PDE argument and source-admission assumptions.",
+          "Final scientific payload replaces ambiguous past-independent shorthand with the exact equal-source-pasts imply equal-past-rho,S condition. Reverified all five manifest entries after this correction; acceptance retained.",
+          "Final whitespace-only cleanup resealed: staged originals match previously accepted probe/Lean hashes; trimming trailing line whitespace and final blank lines makes originals and final files identical. Python AST excluding docstrings is also identical. All five updated manifest entries verified; no mathematical or executable change and no tests rerun."
+        ],
+        "scientific_payload_canonicalization": "Exclude top-level status and verification; UTF-8 json.dumps(payload, sort_keys=True, separators=(',', ':')) with default ensure_ascii=True.",
+        "primary_references_checked": [
+          "https://arxiv.org/html/1101.1971v3 \u2014 equation 6; checked directly during this review sequence.",
+          "https://arxiv.org/html/0806.1036v1 \u2014 Theorem 3.2.11 and Corollary 3.4.3; checked directly during this review sequence."
+        ],
+        "verification_limits": "No heavy tests or proof jobs rerun. Root reports 74 exact controls and eight finite Lean kernels passing. Independent review challenges the written theorem; it is not external-expert or full proof-assistant certification."
+      },
+      {
+        "reviewer": "fermion_response_native_review \u2014 independent native geometry/source specialist",
+        "independent": true,
+        "accepted": true,
+        "blockers": [],
+        "artifact_hashes": {
+          "explorations/conditional-build/localized-gravity-response-2026-11-28.md": "aa4331a1d7859bc346b277bd6c67c8a91cfcb8cbec2fee8b29719384e59dc9fe",
+          "tests/program-focus/localized_gravity_response_probe.py": "17e00c54ae9dd99fce7a1b293091dc162b39ddabbb77470a01bfaa98a48a8246",
+          "Lean/GUFormalization/LocalizedGravityResponse.lean": "1b502ebb98aa0864339816d34702cbde12a7f7c4d9ce6d4537d92fdb801f0cba",
+          "lab/process/localized-gravity-response-certificates.json": "5c9b7453ec9de0a77ce294858fd16ce1f87840f15cd2ce578d3957d3bccc6bf2",
+          "lab/process/localized-gravity-response.json#scientific_payload": "1e53f15e39af0a4bdf8f2c2eb462102ace06cd53ddf02ebcdca0d81f1b8af2b8"
+        },
+        "checks": [
+          "Read local AGENTS, relevant program-focus/review rules, geometer-versus-physics routing, source-native comparator routing, verification posture, final report, probe, Lean file and evidence record.",
+          "Checked the full metric row against the primary Lu\u2013Pope eq6 at https://arxiv.org/html/1101.1971v3. Restoring A and using the constant-curvature identity before its later AdS/scalar-elimination specialization is valid; no AdS boundary or stability conclusion is transferred.",
+          "Independently checked scalar trace and divergence cancellations, de Donder constraint propagation and full metric reconstruction. Nonzero alpha and b make the sequential operators normally hyperbolic, without division by F0 or a tensor mass.",
+          "Checked the compact lapse-seed stress tau=G_L[k]: linearized Bianchi supplies covariant conservation, the lapse curvature formula yields the stated weighted source amplitude, and the critical F0=0 amplitude remains nonzero. The earlier D-zeta critical cancellation is retained rather than reversed.",
+          "Checked the local TT extractor, its derivative order and fourth moment. Pi(e chi) has zero lower moments and integral z^4 F11=24 integral chi. This avoids the false unweighted-average argument for compact divergence-free tensors.",
+          "Checked covariant conservation of tau_ij=a^2 f F_ij, including temporal divergence proportional to the spatial trace and the essential a^2 tensor factor. The tensor response gives orthonormal S11=X11/2.",
+          "Checked the finite propagation and fixed comoving support argument on the expanding globally hyperbolic de Sitter patch. Moment growth therefore implies unbounded curvature supremum, without claiming growth at every fixed observer.",
+          "Checked full past curvature uniqueness and the difference argument excluding a possibly nonlinear causal assignment that remains future bounded for all admitted diagnostic sources.",
+          "Verified all four file SHA256 values and the evidence scientific payload against the final manifest. The latter excludes status and verification and uses sorted compact JSON with ensure_ascii=true.",
+          "Inspected the retained 74-control PASS record and eight finite Lean kernels/PASS metadata. I did not rerun heavy verification; these checks are supporting algebra, not a formalization of the geometric or PDE theorem.",
+          "Inspected the corrected RULED_OUT phrase: future-source independence means identical past rho,S for sources identical in the past, not independence of past data. The final evidence wording now agrees with the already-reviewed theorem. Reverified the updated scientific-payload digest and unchanged four file hashes.",
+          "Final probe and Lean cleanup independently compared with their previously reviewed staged versions and exact prior hashes: only trailing line whitespace and trailing blank-line normalization changed. Latest manifest hashes all verified; no mathematical or executable change requiring new review."
+        ],
+        "scope": {
+          "accepted_claim": "The declared ordinary smooth full fourth-order fixed-ratio four-dimensional linear metric class on expanding de Sitter cannot admit both causal past-curvature response and future bounded rho/S for all the stated compact conserved diagnostic stresses.",
+          "source_bridge": "Conditional GU* reduced-equation class only. Conservation is not a proof of preparation by physical GU matter, energy conditions, a selected physical current or state quotient.",
+          "native_real_form_boundary": "Neither the native indefinite K95 fibre reduction nor K77 reality/domain data are established by the four-dimensional calculation. Changed PT domains, physical quotients, full14D corrections and nonlocal selections retain their declared open status.",
+          "nonclaims": [
+            "No source-GU or all-GU* falsification",
+            "No quantum ghost-norm, nonlinear runaway or empirical lifetime result",
+            "No claim that every admitted source or every fixed observer exhibits growth",
+            "No new world-novelty or external-expert certification"
+          ]
+        },
+        "review_limits": "Read-only independent review of this localized-gravity wave; no contribution to its mathematical construction, no owner edits and no heavy jobs. Earlier 2+1 source scouting was a separate task and is not evidence for this acceptance."
+      },
+      {
+        "reviewer": "fermion_response_hostile_review",
+        "role": "independent hostile T1 reviewer",
+        "independent": true,
+        "contributed_to_result": false,
+        "accepted": true,
+        "blockers": [],
+        "basis_revision": "58b1c4a77ccb31e1f99b33ef1c6cac7a6686fc72",
+        "scope": "Internal hostile-review acceptance of the localized conserved-source obstruction for the declared linearized real fixed-ratio quadratic metric equations on expanding flat de Sitter, including full retarded metric recovery, critical scalar coefficient and localized TT forcing. This receipt supplies one T1 role only.",
+        "artifact_hashes": {
+          "explorations/conditional-build/localized-gravity-response-2026-11-28.md": "aa4331a1d7859bc346b277bd6c67c8a91cfcb8cbec2fee8b29719384e59dc9fe",
+          "tests/program-focus/localized_gravity_response_probe.py": "17e00c54ae9dd99fce7a1b293091dc162b39ddabbb77470a01bfaa98a48a8246",
+          "Lean/GUFormalization/LocalizedGravityResponse.lean": "1b502ebb98aa0864339816d34702cbde12a7f7c4d9ce6d4537d92fdb801f0cba",
+          "lab/process/localized-gravity-response-certificates.json": "5c9b7453ec9de0a77ce294858fd16ce1f87840f15cd2ce578d3957d3bccc6bf2",
+          "lab/process/localized-gravity-response.json#scientific_payload": "1e53f15e39af0a4bdf8f2c2eb462102ace06cd53ddf02ebcdca0d81f1b8af2b8"
+        },
+        "scientific_json": {
+          "path": "lab/process/localized-gravity-response.json",
+          "reviewed_full_sha256": "b6b61b05f42b080099388767ab0e89d86664b11cf5722b0b1a51cbf442243075",
+          "scientific_payload_sha256": "1e53f15e39af0a4bdf8f2c2eb462102ace06cd53ddf02ebcdca0d81f1b8af2b8",
+          "excluded_top_level_keys": [
+            "status",
+            "verification"
+          ],
+          "canonicalization": "UTF-8 json.dumps(payload, sort_keys=True, separators=(comma,colon)), default ensure_ascii=True"
+        },
+        "checks": [
+          {
+            "challenge": "The scalar trace equation might not lift to the full metric rows or constraints, especially at F0=0.",
+            "assessment": "No blocker. The tensor wave equation propagates tr S=-rho and div S=0 using the stated constant-curvature divergence commutator. The trace-reversed normally hyperbolic metric equation then propagates de Donder gauge and recovers S=delta(G+Lambda g), rho=delta R. No F0 or B division occurs. I independently checked these coefficient cancellations and the reconstruction operator."
+          },
+          {
+            "challenge": "The critical source might suffer the same cancellation as the old D-zeta family.",
+            "assessment": "No blocker. For tau=G_L[k] with compact k00=f chi, the integrated trace forcing is proportional to f'+4Hf. Its growing residue is proportional to r+4H, so is nonzero for r>0. At r=H the decaying residue cancels instead. The old improvement-source critical cancellation is expressly retained and not regraded."
+          },
+          {
+            "challenge": "Localized divergence-free tensor sources have zero mean, so a homogeneous tensor instability need not be excitable by compact forcing.",
+            "assessment": "No blocker. The local fourth-order TT extractor preserves compact support, has zero moments below degree four, and its z^4 F11 moment is 24 integral chi. Lower-moment induction removes the spatial Laplacian in the fourth-moment equation, producing the stated nonzero retarded growing residue. The a^2 covariant source/metric factors and S_hat=X/2 are consistent."
+          },
+          {
+            "challenge": "Gauge changes or additions of other metric sectors could cancel the diagnosed curvature.",
+            "assessment": "No blocker. Both rho and S are linear gauge invariants on this background. Their sequential normally hyperbolic equations give uniqueness for the complete past curvature pair; scalar trace data alone would be insufficient and is not used. A different full metric response with the same past rho,S therefore cannot cancel the retarded curvature."
+          },
+          {
+            "challenge": "Support expansion or non-L2 homogeneous modes could defeat the norm-growth inference.",
+            "assessment": "No blocker. The explicit sources are smooth and spacetime compact. Retarded metric reconstruction has finite propagation on the expanding flat de Sitter patch. The finite future conformal travel distance gives a fixed comoving support ball. Scalar mean or tensor fourth moment then bounds component supremum and coordinate L2 norms from below. No homogeneous R3-L2 state or every-worldline growth claim is made."
+          },
+          {
+            "challenge": "A nonlinear assignment could evade a linear response argument, or causality could be confused with a selected zero initial state.",
+            "assessment": "No blocker. The assignment need not be linear. Comparing its source and zero-source outputs gives a solution of the linearized difference equation with identical past curvature. If both outputs were future uniformly bounded, their unique retarded curvature difference would be bounded, contradicting the explicit pulse. The corrected payload says future-source-independent response, matching the report's equal-past premise."
+          },
+          {
+            "challenge": "All-coefficient wording might silently include Einstein, critical, physical-quotient, source-GU or nonlinear claims.",
+            "assessment": "No blocker. alpha nonzero and beta=5alpha/2 give b nonzero and the mass dichotomy. F0=0 is covered by the new scalar family; alpha=beta=0 remains outside. The source admission, complete fourth-order dynamics and ordinary smooth domain are explicit assumptions. Restricted/correlated sources, altered causal selection, changed physical domains, different ratios and higher-order theories remain outside or undetermined."
+          },
+          {
+            "challenge": "Post-review formatting changes could invalidate the receipt.",
+            "assessment": "Compared staged prior artifacts with their previously accepted SHA256 hashes, then verified that current probe and Lean differ only by trailing whitespace/blank EOF normalization. Normalized Python ASTs agree; no scientific or executable logic changed. Report, certificate and scientific JSON payload hashes are unchanged."
+          }
+        ],
+        "corrections_integrated": [
+          "class_covered now explicitly says linearized.",
+          "Scientific JSON replaces ambiguous past-independent response with future-source-independent response and the exact equal-past-sources premise."
+        ],
+        "primary_theorem_checks": [
+          {
+            "url": "https://arxiv.org/html/1101.1971v3",
+            "locus": "eq6 before the later special ratio",
+            "use": "Reused independent primary-source check from the immediately preceding review: general constant-curvature metric operator only, no AdS boundary or stability transfer."
+          },
+          {
+            "url": "https://arxiv.org/html/0806.1036v1",
+            "locus": "Thm3.2.11 and Cor3.4.3",
+            "use": "Reused independent primary-source check from the preceding scalar-response review: normally hyperbolic smooth Cauchy/retarded existence, uniqueness and causal support. Negative lower-order mass does not invalidate the theorem; subsequent past-compact forcing is handled on finite slabs."
+          }
+        ],
+        "limits": [
+          "No heavy tests, probe replay or Lean build was run by this reviewer. The probe, reported certificate and eight finite Lean kernels were inspected; execution evidence belongs to the lead agent.",
+          "Finite coordinate samples and finite Lean algebra are controls, not formal proofs of the general geometric/PDE argument. That argument is written and independently reviewed.",
+          "The source bridge remains conditional. No physical matter preparation, energy condition, quantum norm, nonlinear singularity, measured lifetime, full14D theorem or source-GU falsification is accepted.",
+          "The proof establishes an existential bad source among the admitted families, not growth for every source or every fixed observer.",
+          "Internal review is not external expert certification, publication permission, canon acceptance or a physics-ledger verdict."
+        ]
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "artifact_hashes": {
+      "explorations/conditional-build/localized-gravity-response-2026-11-28.md": "aa4331a1d7859bc346b277bd6c67c8a91cfcb8cbec2fee8b29719384e59dc9fe",
+      "tests/program-focus/localized_gravity_response_probe.py": "17e00c54ae9dd99fce7a1b293091dc162b39ddabbb77470a01bfaa98a48a8246",
+      "Lean/GUFormalization/LocalizedGravityResponse.lean": "1b502ebb98aa0864339816d34702cbde12a7f7c4d9ce6d4537d92fdb801f0cba",
+      "lab/process/localized-gravity-response-certificates.json": "5c9b7453ec9de0a77ce294858fd16ce1f87840f15cd2ce578d3957d3bccc6bf2",
+      "lab/process/localized-gravity-response.json#scientific_payload": "1e53f15e39af0a4bdf8f2c2eb462102ace06cd53ddf02ebcdca0d81f1b8af2b8"
+    }
+  },
+  "follow_through": {
+    "covered_successors": [
+      "Homogeneous/non-L2 loophole under ordinary compact source admission",
+      "CriticalF0 as a bounded full-source coefficient escape",
+      "Changing signs of nonzero coefficients alone at the fixed ratio"
+    ],
+    "retained": "OldD-zeta critical cancellation and correlated source controls remain valid; no physical source admission supplied.",
+    "next": "Next ordinaryB source2+1: resolve the authenticated primitive current by actual provenance labels, then test two-sided current visibility of the already-owned resonant hidden image. Do not identify a normal form leg with localization, hidden resonance with imposter coupling, or primitive weights with physical charges. Data only after a forced normalized relation and regime. Retain gravity physical-source/quotient admission as input-qualified alternative; do not repeat coefficient sign scans.",
+    "retrospective": "Localized TT sources have zero mean; use the first nonzero fourth moment. Prove full metric recovery before drawing conclusions from a trace equation.",
+    "expected_vs_actual": "Closed the critical coefficient in addition to tensor localization; no source bridge strengthened by that mathematical breadth."
+  },
+  "accounting": {
+    "counter_before": 137,
+    "counter_after": 138,
+    "LB_CLASS_before": 61,
+    "LB_CLASS_after": 62,
+    "discovery_bet_debit": 0,
+    "ledger_verdict_changes": 0
+  },
+  "effect_line": "Applied localized gravity class evidence; why: test all-row compact responses and critical loophole; authority: Joe28mission and existing selection; no new governance/choice/verdict; later operational effect not yet observed."
+}
