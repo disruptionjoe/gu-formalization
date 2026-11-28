@@ -20,8 +20,8 @@ This packet is the canonical live work sequence for Joe27r. It restocks work und
 | 3 | done | X-P1-P2 / T1 reviewed | Classical comparison completed in one wave: actual decay-norm/readout incompatibility, minimal quotient defect and Theta-fixed history exclusion. Physical domain/norm remains open; step4 is next. | Maximum4 waves. Do not equate printedTheta covariance with W2 quaternionic symmetry or quantum positivity. |
 | 4 | done | X-P1-P2 / T1 reviewed | Basic compatibility complete: owned H/density reused; robust natural cone and unrestricted finite-measure state realizations excluded, physical H1 bridge open. | Maximum3 waves. A section is not a causal horizon or a finite physical measure without a bridge. |
 | 5 | done | LB-CLASS / T1 reviewed | Source bridge unbuilt; unrestricted wedge curvature fixed; tracefree variant frees a datum but retains full-row scalar growth including critical F0=0. | Basic equation/stability question complete in1/max5 waves; physical variants require changed premises. |
-| 6 | ready | LB-CLASS / T2 | Reuse comparative dossiers, verify primary papers, compare Spin10, Pati-Salam, Nesti-Percacci including the claimed2025 revision, E8 and spectralSM. Separate shared fit from source-specific falsifiable structure. | Maximum3 waves; no uniqueness from labels or an unchecked literature claim. |
-| 7 | ready | LB-CLASS / T3 | Refresh progress map, then resume the retained prior route ranked by these results. | No forgotten survivor, exclusion, idea pool or new governance rule. |
+| 6 | done | LB-CLASS / T2 | Reuse comparative dossiers, verify primary papers, compare Spin10, Pati-Salam, Nesti-Percacci including the claimed2025 revision, E8 and spectralSM. Separate shared fit from source-specific falsifiable structure. | Maximum3 waves; no uniqueness from labels or an unchecked literature claim. |
+| 7 | done | LB-CLASS / T3 | Refresh progress map, then resume the retained prior route ranked by these results. | No forgotten survivor, exclusion, idea pool or new governance rule. |
 
 ## Budget and follow-through
 
@@ -120,3 +120,9 @@ Step4 basic compatibility completed after one substantive wave. Next ordinaryB s
 [Result](../../../explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md) separates fibre seed rigidity from observed metric variation. The determinant-preserving fullrow witness closes the simple unimodular stability rescue, not all physical domains or SOURCE Lambda mechanisms. Conservation/exact-current and finite-reference burdens remain explicit.
 
 Step5 basic equation and stability test complete after one/max5 waves. Counter131 requires LC-BETS under unchanged rule2, choosing the active bet with most time left. Next ordinaryB step6: comparative kinematic uniqueness using existing source-native fit and residual evidence, computing only uncovered differences. CW2b5/5,wedge3/3,PT3 and basicH1 complete; no further wedge/W2 continuation.
+
+## Step6 and step7 — bounded comparison and map refresh complete
+
+[Comparison](../../../explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md) reuses owned charge/anomaly/HE-1 results, identifies the2025 GraviGUT as a distinct proposal, and separates numerical inputs from functional/domain choices. No unique source-selected physical observable or net parameter advantage is established by the audited evidence. The physical2+1 response remains a candidate with its exact current/scale/quotient burden. Completed1/max3 comparison waves; map refreshed without losing prior options.
+
+All steps in this packet are consumed at their recorded scopes, not all underlying research questions solved. Counter133 returns to normal selection; the bounded Joe28b/c arrow/admissibility/reversal adapter is the highest-ranked executable comparison after this sequence. It reuses the actual CW/decay objects and sibling custody; no new full nonlinear CW iteration, stationary W2 continuation or arbitrary reference scan is implied. Existing cadence, review and budget rules stand.

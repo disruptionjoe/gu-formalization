@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-KINEMATIC-COMPARISON-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "RA-A3",
+    "RA-A7",
+    "RA-B1",
+    "RA-B2",
+    "RA-B3",
+    "RA-B4",
+    "RA-B5",
+    "RA-F2",
+    "RA-E4",
+    "RA-E5",
+    "RA-G1",
+    "RA-G2",
+    "LT-SM4",
+    "LT-GR7",
+    "AC-D1",
+    "AC-D2",
+    "AC-D3",
+    "AC-D4",
+    "AC-D5"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+    "lab/process/kinematic-comparison-residual.json"
+  ],
+  "source_disposition": "Comparative evidence only: source-normal-spinor/observation fit supplied; physical current/quotient/scale and unique observable remain open. No source verdict change.",
+  "claim_ceiling": "Shared fit is not unique physical prediction; distinct construction is not parameter reduction. No new source/C exclusion, family count or numeric value.",
+  "proposed_effect": {
+    "summary": "Attach comparative context and typed residual without changing verdicts or existing row premises.",
+    "requested_row_changes": [
+      "Evidence-only pointer to the shared-versus-distinct comparison; preserve all verdicts, reason kinds, target claims and revival triggers."
+    ]
+  },
+  "conflict_keys": [
+    "RA-F2:physical-effective2plus1",
+    "RA-E4:observed-scalar-typing",
+    "RA-G1:physical-pole",
+    "LT-GR7:numerical-normalization"
+  ],
+  "integration": null
+}

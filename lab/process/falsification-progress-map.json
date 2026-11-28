@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "1d4ef34cef9e849c8af71f505bb01bfd641cbf26",
+  "basis_revision": "671716e4913a59485315b7800ac538487d6b7c36",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "e55633edbf21f40aace7a4d747f7255e40f258c9f7c36805a8052536e9cbf265"
+      "sha256": "513aabc08a276fd9e635817160be64dae7ef8725dbbf39bf026b4af215310a7e"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -263,6 +263,10 @@
     {
       "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
       "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "sha256": "a119b6f656970e96be03221ae1662e635de2904a34992f2bddc3012461736cdd"
     }
   ],
   "pillars": [
@@ -829,9 +833,10 @@
           "GU*"
         ],
         "rank": 3,
-        "status": "bridge_scoping",
-        "cheapest_test_or_revival": "Identify a source-required imposter/current/coupling consequence not shared with Spin10/PS/GraviGUT and bind its physical observable before calculation.",
-        "inference_limit": "Single16/anomaly/bulk balance are shared GUT-level fits, not a unique GU prediction."
+        "status": "bounded_comparison_complete_physical_discriminator_unbuilt",
+        "cheapest_test_or_revival": "A newly supplied physical current/observable/scale tuple, source relation or fixed comparator effective specification changes this comparison.",
+        "inference_limit": "Distinct geometry and source2+1 assertion are not yet an authenticated unique physical observable; shared fit remains positive structural evidence.",
+        "evidence_ref": "lab/process/kinematic-comparison-residual.json"
       },
       {
         "id": "n3",
@@ -1434,8 +1439,11 @@
   "quick_win_sequence_2026_11_27_r": {
     "authority": "joe_direct_chat_2026_11_27_r",
     "canonical_owner": "lab/process/work-packets/quick-win-sequence-2026-11-27.md",
-    "current_step": "2b",
-    "step1_waves_used": 3
+    "current_step": "complete_at_recorded_scopes",
+    "step1_waves_used": 3,
+    "step6_waves_used": 1,
+    "step7": "done",
+    "completion_evidence": "lab/process/kinematic-comparison-residual.json"
   },
   "shiab_flexibility_2026_11_27_s": {
     "owner_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#shiab_flexibility_2026_11_27_s",
@@ -1765,5 +1773,52 @@
     ],
     "layer": "GU* hypothesis/bridge; no cell verdict",
     "rank_effect": "Bounded source scoping alongside existing eligible queue, not an assumed identity or new governance rule."
+  },
+  "kinematic_comparison_residual_2026_11_28": {
+    "evidence": [
+      "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "lab/process/kinematic-comparison-residual.json"
+    ],
+    "actual_delta": "Shared one-family fit separated from source-distinct geometric construction and unbuilt unique physical observable; 2025 comparator identity corrected; typed residual count not comparable.",
+    "missing_input": "Physical current/quotient/scale is separate from supplied normal-spinor charge and observation algebra.",
+    "scope": "Comparative evidence only, no scientific cell verdict changed.",
+    "next": "Bounded Joe28b/c arrow adapter under normal selection: distinguish existence/orientation, finite-time reversibility and matched record/absorber accounting. No new CW closure iteration or choice adoption."
+  },
+  "selection_refresh_2026_11_28": {
+    "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
+    "ready_first": {
+      "target": "LB-CLASS arrow/admissibility adapter",
+      "evidence": "lab/process/kinematic-comparison-residual.json",
+      "mandatory_basis": "Quickwin packet consumed; no openT1, counter133 notLC.",
+      "scope": "Declared one-sided domain and actual free decays, not complete nonlinear theory.",
+      "source_relevance": "Tests whether a proposed GU* repair earns physical arrow content; source acknowledges ultrahyperbolic debt, not time direction.",
+      "shared_prerequisite": "Physical state/current/record/readout and permitted reversal/absorber operations.",
+      "outcomes": [
+        "Source-fixed asymmetry supplies a typed condition.",
+        "Boundary/state/observer restriction explains asymmetry but does not derive it.",
+        "Missing physical adapter leaves exact burden; no arrow prediction."
+      ],
+      "cost": "One bounded applicability/exact-control wave before deeper work."
+    },
+    "alternatives": [
+      {
+        "target": "Physical2+1 response",
+        "status": "needs new physical current/observable/scale tuple; repeated module separator consumed"
+      },
+      {
+        "target": "Observer measure stabilizing gravity",
+        "status": "needs specified new reference/state/covariance mechanism; natural finite measure/value-jet categories and arbitrary moment scans covered"
+      },
+      {
+        "target": "Full nonlinear CW closure",
+        "status": "bounded investigation5/5complete; requires new method or changed admitted topology, not another local threshold census"
+      },
+      {
+        "target": "Einstein/viable cosmology",
+        "status": "retain conditional Einstein term and stable/exact solutions; physical normalization, higher-order/native dynamics open"
+      }
+    ],
+    "preserved_options": 29,
+    "physical_choices_adopted": 0
   }
 }

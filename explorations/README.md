@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-21"
 ---
 
+## Comparative fit and residual (2026-11-28)
+
+[Bounded comparison](conditional-build/kinematic-comparison-and-residual-2026-11-28.md): shared kinematics, distinct constructions and physical-observable prerequisites; parameter types kept separate, no ledger verdict change.
+
 ## Normal special-unitary existence (2026-11-25)
 
 [Absolute SU(3,2) existence with fixed Spin](conditional-build/normal-special-unitary-existence-2026-11-25.md): no additional obstruction beyond U existence in the declared category; fixed data remain distinct.

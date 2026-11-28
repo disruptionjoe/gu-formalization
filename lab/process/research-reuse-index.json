@@ -3520,6 +3520,60 @@
         "receipt_ref": "lab/process/bet-2plus1-fermion-response.json#verification",
         "scope": "71 exact controls and six finite Lean cores; conditional written geometry/PDE class result accepted by two independent specialists and hostile review. Physical bridge remains open."
       }
+    },
+    {
+      "id": "kinematic-comparison-residual-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "tested_statement": "Shared one-family fit separated from source-distinct geometric construction and unbuilt unique physical observable; 2025 comparator identity corrected; typed residual count not comparable.",
+      "signature": {
+        "object": "Comparative provenance and typed residual",
+        "carrier": "Current source/observed carrier custody plus specified comparator constructions",
+        "convention": "K95/K77 and SOURCE/GU* separate",
+        "class": "Bounded named primary constructions and current ledger264 evidence",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "lab/process/conditional-physics-ledger-v0.264.json",
+          "lab/process/observation-physical-carrier-custody-2026-11-27.md",
+          "explorations/sc-gen53-prediction-seed-currency-reconciliation-2026-08-25.md",
+          "lab/active-research/joe-directed/high-energy-two-plus-one/he1-imposter-separation-invariant-2026-08-14.md",
+          "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+          "explorations/conditional-build/krein-order3-observation-label-2026-11-20.md",
+          "lab/process/wedge-shiab-dynamics.json",
+          "lab/process/wedge-shiab-einstein-reduction.json",
+          "lab/process/unimodular-lambda.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/kinematic-comparison-residual.json#status",
+      "source_bridge_ref": "lab/process/kinematic-comparison-residual.json#source_bridge",
+      "certificate_refs": [],
+      "control_refs": [
+        "tests/program-focus/kinematic_comparison_audit.py"
+      ],
+      "survivors_ref": "lab/process/kinematic-comparison-residual.json#follow_through",
+      "reopen_condition_ref": "lab/process/kinematic-comparison-residual.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+            "sha256": "a119b6f656970e96be03221ae1662e635de2904a34992f2bddc3012461736cdd"
+          },
+          {
+            "path": "tests/program-focus/kinematic_comparison_audit.py",
+            "sha256": "490b8998aa59e29e6e8633c6001291f83cb4a7de2e07cce503a76ac0ddff0c5d"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/kinematic_comparison_audit.py"
+          ]
+        },
+        "receipt_ref": "lab/process/kinematic-comparison-residual.json#verification",
+        "scope": "Provenance/reporting controls, not mathematical proof or universal absence assertion."
+      }
     }
   ]
 }

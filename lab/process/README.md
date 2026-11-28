@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-23"
 ---
 
+## Comparative fit and residual (2026-11-28)
+
+[Bounded comparison](kinematic-comparison-residual.json): shared kinematics, distinct constructions and physical-observable prerequisites; parameter types kept separate, no ledger verdict change.
+
 ## Current physics ledger — v0.264
 
 [Ledger](conditional-physics-ledger-v0.264.json) · [Reviewed scope and evidence reconciliation](../../explorations/conditional-build/conditional-physics-ledger-v0.264.md).88 active targets;33 SAME,22 DIFFERS,31 NEEDS,2 OVER_DETERMINED.50 rows reconciled; no verdict changes. Conditional representation labels do not establish observed particle predictions.

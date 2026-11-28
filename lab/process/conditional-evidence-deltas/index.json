@@ -96,6 +96,11 @@
       "delta_id": "GU-WEDGE-EINSTEIN-REDUCTION-2026-11-27",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-einstein-reduction-2026-11-27.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-KINEMATIC-COMPARISON-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-kinematic-comparison-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

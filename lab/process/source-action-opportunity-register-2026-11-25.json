@@ -3507,7 +3507,7 @@
     "authority": "joe_direct_chat_2026_11_27_r",
     "status": "active",
     "canonical_owner": "lab/process/work-packets/quick-win-sequence-2026-11-27.md",
-    "current_step": "1b",
+    "current_step": "complete_at_recorded_scopes",
     "step1_waves_used": 1,
     "step1_wave_cap": 3,
     "reason": "Packet now owns ordered ready/done steps for existingrule3a; preserve all prior options and cadence."
@@ -4300,6 +4300,16 @@
       "OwnedGU one-sided/two-sided CW and visible-decay PT reports",
       "Sibling import adjudication already consumed; compute only changed applicability"
     ],
-    "no_import_rule": "Sibling statements are evidence until independently reverified; no arrow, sign,chirality orsigma identity assumed. No new physical choice or verdict by consideration."
+    "no_import_rule": "Sibling statements are evidence until independently reverified; no arrow, sign,chirality orsigma identity assumed. No new physical choice or verdict by consideration.",
+    "selection_note": "After completed quickwin6/7, highest-ranked executable bounded adapter; source checks and physical transfer still pending, not a derived arrow or new choice."
+  },
+  "kinematic_comparison_residual_2026_11_28": {
+    "status": "bounded_comparison_complete",
+    "evidence": [
+      "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "lab/process/kinematic-comparison-residual.json"
+    ],
+    "actual_delta": "Shared one-family fit separated from source-distinct geometric construction and unbuilt unique physical observable; 2025 comparator identity corrected; typed residual count not comparable.",
+    "next": "Bounded Joe28b/c arrow adapter under normal selection: distinguish existence/orientation, finite-time reversibility and matched record/absorber accounting. No new CW closure iteration or choice adoption."
   }
 }

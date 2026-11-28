@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Comparative fit and typed residual
+
+[Comparison](explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md) · [Evidence](lab/process/kinematic-comparison-residual.json). Shared16/PS charge support is real; source-distinct geometry and effective2+1 are not yet authenticated unique physical observables. The2025 GraviGUT is a separate proposal. Numeric parameters, operator/function choices and domains cannot be subtracted into one residual count. Reporting controls and independent T2 review; no new theorem or ledger verdict.
+
 ## 2026-11-28 — Internally accepted native fermion resonance
 
 [Calculation](explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md) · [Acceptance status](lab/process/bet-2plus1-fermion-response.json).71exactchecks and6finiteLeancores authenticate a null observed mode and nonzero resonant hidden receiver. The scoped stationary-Fourier/packet consequence has internal T1 acceptance from two specialists and a hostile reviewer after one displayed sign correction; the previous service failures remain in its history. No source, scientific matrix or ledger verdict changed.
