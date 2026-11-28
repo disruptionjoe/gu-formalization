@@ -4513,6 +4513,70 @@
         "receipt_ref": "lab/process/bet-2plus1-compact-current.json#verification",
         "scope": "Exact full-current controls on actual packet; prose source/domain argument independently reviewed. LC only."
       }
+    },
+    {
+      "id": "wedge-material-matching-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "tested_statement": "Positive trace-sign bodies carry an unavoidable scalar matching charge; a precise differential source dressing cancels it",
+      "signature": {
+        "object": "Exact finitebody scalar charge and Einstein-source contact operator",
+        "carrier": "LeadingK95wedge4D dS metric and conserved source covectors",
+        "convention": "E=kappaT; regular stationary response angularaverage; no surface contacts; separate native Schur source/readout",
+        "class": "Existing leading four-dimensional K95 positive-reference wedge class on de Sitter; static spherical regular-center sources with stationary responses and no surface contacts; separately arbitrary conserved Einstein seed stresses on compatible domains",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-material-matching.json#status",
+      "source_bridge_ref": "lab/process/wedge-material-matching.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/material-matching-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/material_matching_probe.py",
+        "Lean/GUFormalization/MaterialMatching.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-material-matching.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-material-matching.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+            "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
+          },
+          {
+            "path": "tests/program-focus/material_matching_probe.py",
+            "sha256": "f426b8df8aa7ec6bfeaf974beca536369a687e05e9aa9d22661aebd4db3d537c"
+          },
+          {
+            "path": "Lean/GUFormalization/MaterialMatching.lean",
+            "sha256": "91932bef7124f96c32767b7014f06af9e9ef6d4b19437d6903bc30c276c97d45"
+          },
+          {
+            "path": "lab/process/material-matching-certificates.json",
+            "sha256": "0a863a9390b5a434f3592c9660be09cb6eda98135e364277edc61a9ae4918048"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/material_matching_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-material-matching.json#verification",
+        "scope": "39 exact controls,10Leanlemmas; radial/source proof independently reviewed prose."
+      }
     }
   ]
 }

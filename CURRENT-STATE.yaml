@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 834358df23e9a45f85ee5c20ec822a4f4d96b95e
+revision_basis: e8fb10bad8ac0b4e6506e292497fdcef16ad8595
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,24 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_material_matching_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Positive trace-sign bodies carry an unavoidable scalar matching charge; a precise differential
+    source dressing cancels it
+  source_bridge:
+    status: conditional
+    reason: The source does not select this finite-reference reduced action, ordinary metric matter coupling,
+      physical readout or short-distance validity; the native contact target is derived but not supplied
+      by a source-selected matter packet
+  evidence:
+  - explorations/conditional-build/wedge-material-matching-2026-11-28.md
+  - lab/process/wedge-material-matching.json
+  next: Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source
+    operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents
+    to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that
+    applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained
+    displacement response; no repeated minimal-source matching.
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 bet_2plus1_compact_current_2026_11_28:
   status: internal_T2_reviewed
   lane: LC-BETS

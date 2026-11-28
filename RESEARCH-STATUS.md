@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Material matching and native source contacts
+
+[Result](explorations/conditional-build/wedge-material-matching-2026-11-28.md) · [Evidence](lab/process/wedge-material-matching.json). Exact curved finite-body scalar charge excludes an Einstein exterior in the stated trace-sign/radius class. The full differential current target cancels that charge; native elimination can generate its derivative order, but coefficients and reciprocal matter/light binding remain open.39exactcontrols/replay,10finiteLeanlemmas, internalT1review. No source/ledger verdict or experimental exclusion.
+
 ## 2026-11-28 — Horizontal compact fermion current
 
 [Result](explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md) · [Evidence](lab/process/bet-2plus1-compact-current.json). The actual hidden resonance has a nonzero complete current against horizontal compact normal-spin primitive probes and an independent horizontal dual. Both oriented compact su(2) ideals detect it; simultaneous geometric form-index compensation cancels this particular detector. 381 exact controls plus reused prerequisites; internal T2 review in evidence. Lane C context only: no physical-family, source, matrix or physics-ledger verdict.

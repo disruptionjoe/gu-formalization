@@ -401,3 +401,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Static gravity finite core
 
 `GUFormalization/StaticGravity.lean` checks12finite algebra/sign statements; elliptic regularity,point-source andphysicalinference remain reviewed prose in `explorations/conditional-build/wedge-static-gravity-2026-11-28.md`.
+
+## 2026-11-28 — Material matching finite core
+
+`GUFormalization/MaterialMatching.lean` checks10finite algebra/sign lemmas. ODE positivity, Green identity and physical/native transfer remain reviewed prose in `explorations/conditional-build/wedge-material-matching-2026-11-28.md`.

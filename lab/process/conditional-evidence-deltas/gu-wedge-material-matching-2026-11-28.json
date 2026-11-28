@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-MATERIAL-MATCHING-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1b",
+    "LT-GR2e",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+    "lab/process/wedge-material-matching.json"
+  ],
+  "source_disposition": "The source does not select this finite-reference reduced action, ordinary metric matter coupling, physical readout or short-distance validity; the native contact target is derived but not supplied by a source-selected matter packet",
+  "claim_ceiling": "Exact finitebody scalar matching and whole-target current identity; no approximate force bound, native matter selection or sourceGU verdict.",
+  "proposed_effect": {
+    "summary": "Append finitebody matching charge and native contact/source-detector bridge; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1b:repaired-equation",
+    "LT-GR2e:physical-observable-dictionary",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

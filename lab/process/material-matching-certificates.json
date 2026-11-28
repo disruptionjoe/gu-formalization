@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "checks": 39,
+  "check_names": [
+    "Wronskian identity",
+    "radial scalar box",
+    "uniform radius squared",
+    "half Hubble lower weight",
+    "positive lower weight",
+    "rational positivity control 0",
+    "rational positivity control 1/16",
+    "rational positivity control 1/4",
+    "constant-density conserved pressure",
+    "homogeneous polynomial 0",
+    "dressed boundary integral 0",
+    "seed boundary value 0",
+    "seed boundary derivative 0",
+    "homogeneous polynomial 10",
+    "dressed boundary integral 10",
+    "seed boundary value 10",
+    "seed boundary derivative 10",
+    "homogeneous polynomial 28",
+    "dressed boundary integral 28",
+    "seed boundary value 28",
+    "seed boundary derivative 28",
+    "general covariant trace",
+    "wedge trace",
+    "full time contact row",
+    "full spatial contact row",
+    "flat trace contact",
+    "wedge time coefficient",
+    "wedge spatial coefficient",
+    "density-only mutation misses spatial row",
+    "transverse stress 0",
+    "transverse stress 1",
+    "transverse stress 2",
+    "transverse stress trace",
+    "GR minimal source",
+    "GR spatial source",
+    "minimal wedge source mutation fails",
+    "double-dressing exchange",
+    "full Schur exchange 2",
+    "full Schur exchange -2"
+  ],
+  "exact_constants": {
+    "mu2_over_K_max": "13068/3995",
+    "uniform_KR2_open_bound": "3995/6173",
+    "weight_lower_for_HR_le_half": "3269/3995"
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "sha256": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md",
+      "sha256": "75cdbd0ee983291dcbc0756a302d110ebe45a5f5c99c4b6603a23db28f0cc2d6"
+    }
+  ],
+  "ceiling": "Exact identities and rational controls, not formal ODE existence/positivity, native physical transfer or finite-distance force bound."
+}

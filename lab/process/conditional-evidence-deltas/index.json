@@ -156,6 +156,11 @@
       "delta_id": "GU-WEDGE-STATIC-GRAVITY-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-static-gravity-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-MATERIAL-MATCHING-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-material-matching-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

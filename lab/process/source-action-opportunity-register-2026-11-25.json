@@ -4976,5 +4976,19 @@
       "historical_grouping": "10/4/net6/0 unchanged; not parameter dimension."
     },
     "status": "internal_T2_reviewed"
+  },
+  "wedge_material_matching_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Positive trace-sign bodies carry an unavoidable scalar matching charge; a precise differential source dressing cancels it",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select this finite-reference reduced action, ordinary metric matter coupling, physical readout or short-distance validity; the native contact target is derived but not supplied by a source-selected matter packet"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "lab/process/wedge-material-matching.json"
+    ],
+    "next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

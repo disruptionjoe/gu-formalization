@@ -1,0 +1,182 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide exact finite-body Einstein matching and derive the required native-source contact tensor",
+  "actual_delta": "Positive trace-sign bodies carry an unavoidable scalar matching charge; a precise differential source dressing cancels it",
+  "class_covered": "Existing leading four-dimensional K95 positive-reference wedge class on de Sitter; static spherical regular-center sources with stationary responses and no surface contacts; separately arbitrary conserved Einstein seed stresses on compatible domains",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source does not select this finite-reference reduced action, ordinary metric matter coupling, physical readout or short-distance validity; the native contact target is derived but not supplied by a source-selected matter packet"
+  },
+  "kill_condition": "Nonzero scalar matching charge excludes an exact Einstein exterior for the stated regular finite-body source class, not approximate Newton correspondence or source GU",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "e8fb10bad8ac0b4e6506e292497fdcef16ad8595",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Same-owner native reduced source, reciprocal detectors/contact term, physical state and controlled reduction window.",
+  "class_C_representativeness": "Declared existing leading4D K95 positive-reference wedge, not all C or source-required family.",
+  "results": {
+    "finite_body": "Static spherical trace-sign source and regular stationary response without surface contacts imply nonzero scalar Wronskian charge; exact Einstein exterior impossible for KR\u00b2<3995/6173. Q is angular-averaged deltaR.",
+    "quantitative": "HR<=1/2 gives w>=3269/3995; r\u00b2f|Qprime|+mu\u00b2r\u00b3|Q|/3 bounded below by kappa*c0/(17alpha) integral s\u00b2(rho-3p). Not a force/PPN bound.",
+    "contact_target": "For a whole Einstein target S=lambdaT, tau_req=lambda{[B+alpha(box-2K)]T-(alpha+2beta)DtrT+2alphaKgtrT}. This includes interior and does not classify every source sharing just the exterior.",
+    "charge_cancellation": "Static spherical compact seed trace yields zero weighted charge after differential dressing. Nonzero dressed trace changes sign where w positive.",
+    "flat_control": "tau00=lambda(A rho-5alpha Delta rho);tauij=6alpha lambda(deltaij Delta-partialij)rho; density-only repair misses no-slip spatial row.",
+    "native_mechanism": "T0=-hJ_g+O(h\u00b2) implies j_red=j_g-h(D_gJ_g)^dagger j_T+O(h\u00b2). Curvature derivative can generate order2 contacts; exact universal coefficients and physical readout not supplied.",
+    "reciprocity": "Symmetric common Schur realization changes source, detector and contact term together. Retarded realization requires distinct left/adjoint factor."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Finite-body scalar charge and exact-Einstein matching obstruction in stated class",
+      "Full differential current target and cancellation identity",
+      "Native elimination permits required derivative order, conditional on supplied common matter packet"
+    ],
+    "RULED_OUT": [
+      "Exact Einstein exterior from positive trace-sign regular finite source in bounded-radius reduced class",
+      "Inferring no native derivative contacts merely from algebraic primitive current"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Native physical universal source and both detectors matching required operator",
+      "Approximate Newton/light response on finite annulus and experimental bound",
+      "Parent reduction high-momentum validity and nonlinear/screened source completion"
+    ]
+  },
+  "survivors": [
+    "Nonminimal derivative/current stress with actual universal native bridge",
+    "Different interior with zero scalar matching charge; tensor rows still required",
+    "Nonlinear screening, surface stresses, trace-changing matter, alternate reduction",
+    "Pure Einstein degenerate reference with retained composition cost",
+    "Physical readout not equal metric, requiring full paired exchange"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not parameter dimension."
+  },
+  "selection": {
+    "mandatory_basis": "Counter148 B; no open T1 or ready packet; LB-CLASS structural existing wedge family.",
+    "reuse_delta": "Point-source/principal finitebody owned; exact curved finitebody charge and full native contact target new.",
+    "source_relevance": "Ordinary Newton test is a conditional comparator; native contact mechanism gives a concrete bridge discriminator instead of declaring GU false.",
+    "shared_prerequisite": "Same-owner reduced physical current, common reference and matter/light readout.",
+    "strongest_alternative": "Actual geometric-current/quotient bridge; nonzero-output scalaron/tensor state graph.",
+    "cost": "One bounded wave:39 exact controls/replay,10finiteLeanlemmas,2specialist+hostile review.",
+    "outcomes": "Chargezero would preserve minimal exactEinsteinmatching; nonzero closes that class. Contact target and native order mechanism sharpen a surviving source route without adoption.",
+    "forecast_vs_actual": "Expected finitebody/matching discriminator; obtained exact radius-class obstruction plus universal tensor target, with source coupling still undetermined."
+  },
+  "follow_through": {
+    "consumed": [
+      "Repeating pointprincipal or finitebody principal convolution",
+      "Exact Einstein-exterior escape for regular positive trace-sign small bodies under minimal reduced source",
+      "Claiming algebraic primitive current excludes derivative source contacts"
+    ],
+    "next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
+    "retrospective": "Exact controls caught wrong generic B curvature coefficient (must6alpha+24beta) and Fourier spatial-trace sign before acceptance; report wedge B=66alpha was unchanged. Independent review narrowed stationary angular average, static compact seed and symmetric Schur realization. Wait for worktree creation completion before sync; abandoned unmodified failed-start trees were replaced."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "sha256": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+      "sha256": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md",
+      "sha256": "75cdbd0ee983291dcbc0756a302d110ebe45a5f5c99c4b6603a23db28f0cc2d6"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/material_matching_probe.py",
+    "certificate_ref": "lab/process/material-matching-certificates.json",
+    "checks": 39,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/MaterialMatching.lean",
+    "lean_count": 10,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-material-matching-review.md",
+    "reviews": [
+      {
+        "reviewer": "material_match_ode_review",
+        "role": "radial ODE specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-material-matching-2026-11-28.md": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a",
+          "tests/program-focus/material_matching_probe.py": "f426b8df8aa7ec6bfeaf974beca536369a687e05e9aa9d22661aebd4db3d537c",
+          "Lean/GUFormalization/MaterialMatching.lean": "91932bef7124f96c32767b7014f06af9e9ef6d4b19437d6903bc30c276c97d45",
+          "lab/process/material-matching-certificates.json": "0a863a9390b5a434f3592c9660be09cb6eda98135e364277edc61a9ae4918048",
+          "lab/process/wedge-material-matching.json#scientific_payload": "b4205c3832fd4b478f3c8c1226b2136ef25f099fdd011be74c0c4da85d79087e"
+        },
+        "scope": "Reviewed proof and exact artifacts; did not rerun heavy jobs. ODE/domain/native interpretation remains reviewed prose."
+      },
+      {
+        "reviewer": "material_match_current_review",
+        "role": "gravity/current specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-material-matching-2026-11-28.md": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a",
+          "tests/program-focus/material_matching_probe.py": "f426b8df8aa7ec6bfeaf974beca536369a687e05e9aa9d22661aebd4db3d537c",
+          "Lean/GUFormalization/MaterialMatching.lean": "91932bef7124f96c32767b7014f06af9e9ef6d4b19437d6903bc30c276c97d45",
+          "lab/process/material-matching-certificates.json": "0a863a9390b5a434f3592c9660be09cb6eda98135e364277edc61a9ae4918048",
+          "lab/process/wedge-material-matching.json#scientific_payload": "b4205c3832fd4b478f3c8c1226b2136ef25f099fdd011be74c0c4da85d79087e"
+        },
+        "scope": "Reviewed proof and exact artifacts; did not rerun heavy jobs. ODE/domain/native interpretation remains reviewed prose."
+      },
+      {
+        "reviewer": "material_match_hostile",
+        "role": "hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-material-matching-2026-11-28.md": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a",
+          "tests/program-focus/material_matching_probe.py": "f426b8df8aa7ec6bfeaf974beca536369a687e05e9aa9d22661aebd4db3d537c",
+          "Lean/GUFormalization/MaterialMatching.lean": "91932bef7124f96c32767b7014f06af9e9ef6d4b19437d6903bc30c276c97d45",
+          "lab/process/material-matching-certificates.json": "0a863a9390b5a434f3592c9660be09cb6eda98135e364277edc61a9ae4918048",
+          "lab/process/wedge-material-matching.json#scientific_payload": "b4205c3832fd4b478f3c8c1226b2136ef25f099fdd011be74c0c4da85d79087e"
+        },
+        "scope": "Reviewed proof and exact artifacts; did not rerun heavy jobs. ODE/domain/native interpretation remains reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite algebra/sign checks; ODE existence/positivity, Green identity, source custody and physical reach independently reviewed prose."
+  },
+  "effect_line": "Applied conditional material matching and native-source target under Joe28 mission; no governance,source/canon/ledger verdict,schedule or choice-family change; later automation effect not yet observed."
+}

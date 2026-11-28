@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 68,
+      "runs": 69,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 148,
+    "count": 149,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4109,6 +4109,15 @@
       "counter_after": 148,
       "lane": "LC-BETS",
       "selection": "Required cadence; tied remaining budget, source-relevant actual horizontal compact current. No B debit or scientific matrix absorption."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-material-matching",
+      "counter_before": 148,
+      "counter_after": 149,
+      "lane": "LB-CLASS",
+      "selection": "Exact curved finitebody class and native differential source target, no new action or bet debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7133,9 +7142,10 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Same-owner physical matter/clock coupling and validity of the leading reduction on the high spatial-momentum domain.",
+      "remaining": "Physical binding to the full differential source target and reciprocal detectors/contact term, plus reduction validity. Ordinary finitebody exactEinsteinmatching closed in stated radius/trace class; native order2 source contacts structurally possible.",
       "physical_choices_added": 0,
-      "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction."
+      "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
+      "material_matching_ref": "lab/process/wedge-material-matching.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8030,5 +8040,19 @@
     ],
     "next": "Counter147 discovery-bet slot per unchangedcadence. Thereafter compare an actual source/current and reduction-validity bridge, a controlled finite-radius response/interior matching, and nonzero-output coupled scalar-tensor graph; do not repeat generic static pole signs or infer a cutoff from the temporal EFT test.",
     "verdict_effect": "No source,scientificcell/intersection or ledger verdict change."
+  },
+  "wedge_material_matching_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Positive trace-sign bodies carry an unavoidable scalar matching charge; a precise differential source dressing cancels it",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select this finite-reference reduced action, ordinary metric matter coupling, physical readout or short-distance validity; the native contact target is derived but not supplied by a source-selected matter packet"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "lab/process/wedge-material-matching.json"
+    ],
+    "next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

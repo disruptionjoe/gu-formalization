@@ -5302,3 +5302,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Static gravity
 
 `explorations/conditional-build/wedge-static-gravity-2026-11-28.md` and `lab/process/wedge-static-gravity.json` test same-owner Newton/light response and local source matching; physical reduction/source validity remains conditional.
+
+## 2026-11-28 — Material matching
+
+`explorations/conditional-build/wedge-material-matching-2026-11-28.md` and `lab/process/wedge-material-matching.json`: finite-body curved scalar charge and exact native differential source target; physical coupling remains open.

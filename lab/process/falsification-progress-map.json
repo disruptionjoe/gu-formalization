@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "834358df23e9a45f85ee5c20ec822a4f4d96b95e",
+  "basis_revision": "e8fb10bad8ac0b4e6506e292497fdcef16ad8595",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "8f616a80328fce4efda614bc31b8df87ee5a075f1d852859626411a52b57204d"
+      "sha256": "338cfea82fd6851aeb674bc4d152a894368e4c8d8f23689d5db350eae5a3832f"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -327,6 +327,10 @@
     {
       "ref": "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
       "sha256": "30e5425ff06d317b9812b01d5c2b73299384be5b9f1c6850d9adc1fa38cc598b"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
     }
   ],
   "pillars": [
@@ -1481,7 +1485,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge. Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current weight sweeps. No automatic LC absorption or source-selected family prediction.",
+    "top_next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1888,19 +1892,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "B-lane: same-owner physical source/reduction validity and finite-body gravity correspondence",
-      "mandatory_basis": "Counter148 returns to B; revalidate packet status, source and current evidence.",
-      "scope": "Source binding and declared reduction; full static report already owned, no repeat genericpole census.",
-      "source_relevance": "Ordinary material Newton response is an empirical anchor; source-to-leading4D applicability remains conditional.",
-      "shared_prerequisite": "Physical matter current, observer clock and controlled reduction window.",
+      "target": "Native source/detector contact matching in existing wedge",
+      "mandatory_basis": "Counter149 B, subject to openT1/packet recheck.",
+      "scope": "Same-owner current bridge and shared-reference structural source operator; no constructed missing action.",
+      "source_relevance": "Tests whether GU matter evades the ordinary-source comparator through already-owned elimination mechanism.",
+      "shared_prerequisite": "Physical reduced stress and reciprocal matter/light observable.",
       "outcomes": [
-        "Owned source coupling/window makes the static obstruction physically consequential within scope.",
-        "Unowned or invalid reduction identifies exact parent/full-mode matching requirement.",
-        "Finite-body/interior completion establishes a controlled survivor or scoped correspondence exclusion."
+        "Operator identity supplies a typed universal source candidate with detector/domain burdens",
+        "Mismatch excludes the specified coupling family only",
+        "Missing native packet closes applicability audit and pivots"
       ],
-      "remaining_cost": "One bounded source/reduction/matching comparison before more gravity constructions; no action fitting.",
-      "strongest_eligible_alternative": "Actual geometric compensated fermion-current/quotient bridge, using the new LC detector only as context until B rederivation.",
-      "evidence": "lab/process/bet-2plus1-compact-current.json#follow_through"
+      "remaining_cost": "Bounded lowest-order source/readout coefficient test, not repeated minimal-source obstruction.",
+      "strongest_eligible_alternative": "Actual geometric-current/quotient bridge or retained displacement static response.",
+      "evidence": "lab/process/wedge-material-matching.json#follow_through"
     },
     "alternatives": [
       {
@@ -2261,5 +2265,19 @@
     },
     "matrix_or_ledger_effect": "none; candidate-context only",
     "next": "Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge. Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current weight sweeps. No automatic LC absorption or source-selected family prediction."
+  },
+  "wedge_material_matching_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Positive trace-sign bodies carry an unavoidable scalar matching charge; a precise differential source dressing cancels it",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select this finite-reference reduced action, ordinary metric matter coupling, physical readout or short-distance validity; the native contact target is derived but not supplied by a source-selected matter packet"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "lab/process/wedge-material-matching.json"
+    ],
+    "next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

@@ -743,3 +743,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Static gravity finite core
 
 `Lean/GUFormalization/StaticGravity.lean` checks12finite algebra/sign statements; elliptic regularity,point-source andphysicalinference remain reviewed prose in `explorations/conditional-build/wedge-static-gravity-2026-11-28.md`.
+
+## 2026-11-28 — Material matching finite core
+
+`Lean/GUFormalization/MaterialMatching.lean` checks10finite algebra/sign lemmas. ODE positivity, Green identity and physical/native transfer remain reviewed prose in `explorations/conditional-build/wedge-material-matching-2026-11-28.md`.
