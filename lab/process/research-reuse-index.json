@@ -4454,6 +4454,65 @@
         "receipt_ref": "lab/process/wedge-static-gravity.json#verification",
         "scope": "50finitecontrols,12Leanlemmas; localparametrix/physicalscope reviewed prose."
       }
+    },
+    {
+      "id": "bet-2plus1-compact-current-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
+      "tested_statement": "The actual observation-null fermion resonance has a nonzero complete current against horizontal compact normal-spin primitive variations and an independent horizontal dual. Both oriented compact su(2) ideals have injective fixed-packet defect maps. Simultaneous geometric form-index compensation cancels this horizontal detector; it is a different varied connection.",
+      "signature": {
+        "object": "Actual horizontal compact primitive fermion current",
+        "carrier": "K95 normal-gamma-kernel resonant packet and independent horizontal dual",
+        "convention": "Fixed spin-frame primitive versus compensated geometric form action",
+        "class": "Existing completed K95 weighted wedge/SE F=U=0,b=H reference, independent density-dual bars, actual accepted normal-gamma-kernel packet; fixed-spin-frame compact primitive horizontal connection variation compared with simultaneous geometric form action.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+          "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+          "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+          "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py",
+          "lab/process/fermion-response-certificates.json"
+        ]
+      },
+      "attributed_status": "internal_T2_reviewed",
+      "status_ref": "lab/process/bet-2plus1-compact-current.json#status",
+      "source_bridge_ref": "lab/process/bet-2plus1-compact-current.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/compact-current-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/compact_current_probe.py"
+      ],
+      "survivors_ref": "lab/process/bet-2plus1-compact-current.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-2plus1-compact-current.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
+            "sha256": "30e5425ff06d317b9812b01d5c2b73299384be5b9f1c6850d9adc1fa38cc598b"
+          },
+          {
+            "path": "tests/program-focus/compact_current_probe.py",
+            "sha256": "b101a0a307b3fdeb204be905c73fc50129eba8c4dc514693e0594b947760df5e"
+          },
+          {
+            "path": "lab/process/compact-current-certificates.json",
+            "sha256": "0560feb73d2dcec2e6c88952afb7281523d997616ae2be627ff1b0592c76dac3"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/compact_current_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-2plus1-compact-current.json#verification",
+        "scope": "Exact full-current controls on actual packet; prose source/domain argument independently reviewed. LC only."
+      }
     }
   ]
 }

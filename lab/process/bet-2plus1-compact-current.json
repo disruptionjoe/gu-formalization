@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "834358df23e9a45f85ee5c20ec822a4f4d96b95e",
+  "status": "internal_T2_reviewed",
+  "program_target": "BET-2PLUS1",
+  "tier": "T2",
+  "lane": "LC-BETS",
+  "report_ref": "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
+  "expected_delta": "Decide actual horizontal compact current and its geometric compensation, beyond central normal probes.",
+  "actual_delta": "The actual observation-null fermion resonance has a nonzero complete current against horizontal compact normal-spin primitive variations and an independent horizontal dual. Both oriented compact su(2) ideals have injective fixed-packet defect maps. Simultaneous geometric form-index compensation cancels this horizontal detector; it is a different varied connection.",
+  "class_covered": "Existing completed K95 weighted wedge/SE F=U=0,b=H reference, independent density-dual bars, actual accepted normal-gamma-kernel packet; fixed-spin-frame compact primitive horizontal connection variation compared with simultaneous geometric form action.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source authenticates fixed-field primitive variation and independent fields, not the completed reference NW/SE, retained physical dual/domain, compact gauge embedding or mass-family map."
+  },
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical admission of primal/dual packets, current/readout and compact gauge connection in this completed reference.",
+  "class_C_representativeness": "Unproved; this is existing reference evidence, not all classC or source GU.",
+  "results": {
+    "full_vertex": "q V_F=(-xi v+J_H cxi v,12cxi v,0),Gamma_H=3cxi v; v=Gamma_N(T W R).",
+    "compact_defect": "v_ab=(gamma_b R_a-gamma_a R_b)/sqrt(abs(d_a d_b)); realrank5 complexrank4 on this packet.",
+    "weak_control": "Both oriented su2 ideals have real Gram4/3I3; every nonzero real generator in either has a nonzero fixed-packet defect. Physical SU2_L identification remains open.",
+    "detector": "T03,xi=dx2,nu=0,independent horizontal dual: coefficient norm squared v4/3,vertex4,totalcurrent4. NE/SE/SW vanish in this polarization; fullNW retained.",
+    "geometric": "Covector L_a=d_aR_b/N,L_b=-d_bR_a/N cancels contraction defect; horizontal q-current detector zero. Not zero normal current or source-selected connection.",
+    "domain": "Band-limited actual primal and independent adjoint initial data give integrated nonzero current under compact external probe; not full interacting physical state."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Actual noncentral compact horizontal current detector",
+      "Both oriented su2 ideal fixed-packet maps are injective",
+      "Geometric compensated detector cancellation"
+    ],
+    "RULED_OUT": [
+      "Extrapolating central horizontal zero to all compact probes on this reference",
+      "Silently identifying a fixed-field primitive variation with correlated form-index connection variation"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Physical current/domain/quotient, measured third-family coupling or realized count",
+      "All-source compact shielding or positivity",
+      "A unique source-selected completed operator"
+    ]
+  },
+  "survivors": [
+    "Actual correlated geometric connection/current with source law",
+    "Moving Clifford/epsilon observation transport with full variation",
+    "Restricted physical primal or dual domains, modified current or quotient with explicit bridge",
+    "Different source-admissible operator completion"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_action_variants": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not parameter dimension."
+  },
+  "selection": {
+    "mandatory_basis": "Counter147 LC; all activebets8/24, tied remaining budget; source2plus1 priority by Joe28e.",
+    "reuse_delta": "GenericF/G and stationaryPSD, centralnormal detector reused. ActualR horizontalcompact current, dual and oriented idealmaps new.",
+    "source_relevance": "Constrain the actual current/quotient bridge behind2plus1 and compact shielding, without physical inference.",
+    "strongest_alternative": "Massgap retained gauge-lift bridge and cosmology/finite-body source matching; next B comparison retains both.",
+    "cost": "One bounded LC test with exact algebra, actual packet and independent specialist; no new action.",
+    "forecast_vs_actual": "The actual observation-null fermion resonance has a nonzero complete current against horizontal compact normal-spin primitive variations and an independent horizontal dual. Both oriented compact su(2) ideals have injective fixed-packet defect maps. Simultaneous geometric form-index compensation cancels this horizontal detector; it is a different varied connection."
+  },
+  "follow_through": {
+    "consumed": [
+      "Central-only or normal-probe-only limitation of the existing concrete detector",
+      "Recomputing genericF/G or neighboring weight/PSD classes"
+    ],
+    "next": "Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge. Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current weight sweeps. No automatic LC absorption or source-selected family prediction.",
+    "retrospective": "Covector coefficient action is dual to the generator action on basis vectors; exact compensation control caught the initial sign error. Generator compactness does not identify physical current or joint form action."
+  },
+  "accounting": {
+    "counter_before": 147,
+    "counter_after": 148,
+    "bet_runs_before": 8,
+    "bet_runs_after": 9,
+    "bet_remaining": 15,
+    "B_lane_debit": 0,
+    "ledger_verdict_changes": 0
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+      "sha256": "e703070c924bc75fda2b4c0af7c3d637392a453396406e9e8f5dd5320c2e4724"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+      "sha256": "5a5122d4f9d37264c0184592b9182069d4e68323254eb89e5e42944e07d4162f"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+      "sha256": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29"
+    },
+    {
+      "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+      "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/compact_current_probe.py",
+    "certificate_ref": "lab/process/compact-current-certificates.json",
+    "checks": 381,
+    "reused_checks": 110,
+    "exact_status": "PASS",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-compact-current-review.md",
+    "reviews": [
+      {
+        "reviewer": "compact_current_review \u2014 independent mathematical and source-scope specialist",
+        "independent": true,
+        "accepted": true,
+        "acceptance_scope": "Internal T2 acceptance of the frozen actual-packet compact horizontal primitive current, exact finite generator map, and written free tangential primal/dual packet extension. No new class kill, source verdict, canon promotion or physical-current certification.",
+        "blockers": [],
+        "reviewed_hashes": {
+          "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md": "30e5425ff06d317b9812b01d5c2b73299384be5b9f1c6850d9adc1fa38cc598b",
+          "tests/program-focus/compact_current_probe.py": "b101a0a307b3fdeb204be905c73fc50129eba8c4dc514693e0594b947760df5e",
+          "lab/process/compact-current-certificates.json": "0560feb73d2dcec2e6c88952afb7281523d997616ae2be627ff1b0592c76dac3",
+          "lab/process/bet-2plus1-compact-current.json#scientific_payload": "d704fdae46b7656cf33ee7e67fb5309eb1f00c699c61c6cc5c223cc5febc9d6b"
+        },
+        "dependencies_checked": [
+          {
+            "ref": "lab/sources/source-claim-register.yaml",
+            "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6",
+            "matches": true
+          },
+          {
+            "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+            "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b",
+            "matches": true
+          },
+          {
+            "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+            "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194",
+            "matches": true
+          },
+          {
+            "ref": "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+            "sha256": "e703070c924bc75fda2b4c0af7c3d637392a453396406e9e8f5dd5320c2e4724",
+            "matches": true
+          },
+          {
+            "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+            "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3",
+            "matches": true
+          },
+          {
+            "ref": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+            "sha256": "5a5122d4f9d37264c0184592b9182069d4e68323254eb89e5e42944e07d4162f",
+            "matches": true
+          },
+          {
+            "ref": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+            "sha256": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29",
+            "matches": true
+          },
+          {
+            "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+            "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f",
+            "matches": true
+          },
+          {
+            "ref": "lab/process/fermion-response-certificates.json",
+            "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+            "matches": true
+          }
+        ],
+        "certificate_review": {
+          "matches_root_execution_output": true,
+          "exact_status": "PASS",
+          "new_checks": 381,
+          "reused_checks": 110,
+          "probe_reexecuted_by_reviewer": false,
+          "scientific_payload_hash_rule": "SHA256 of JSON excluding top-level status and verification, sorted keys, compact comma/colon separators."
+        },
+        "findings": [
+          "Whole-current ordering is correct on (R,0): NW is A_w(xi) T W R; NE and SE have zero scalar input; SW contracts a horizontal covector with a normal vector-spinor and vanishes. No compensating current block was dropped.",
+          "The trace coefficients have the stated signs. For z=TWR normal, Gamma c(xi)z=-c(xi)Gamma z, Gamma(-xi v)=-c(xi)v and Gamma J=14, giving Gamma_Y V=12c(xi)v. Horizontally the first term is absent and Gamma_H J_H=4, giving Gamma_H V_H=3c(xi)v.",
+          "The commutator defect is (gamma_b R_a-gamma_a R_b)/sqrt(abs(d_a d_b)). The covector action L_a=d_aR_b/N, L_b=-d_bR_a/N contributes its negative. The simultaneous geometric action therefore preserves the normal gamma kernel and cancels the horizontal/q detector, while normal current need not vanish.",
+          "Final exact evidence agrees with the report: 21-column fixed-packet map has complex rank4, real rank5 and real kernel dimension16; T03 with transverse xi=dx2 has defect norm squared4/3, horizontal vertex norm squared4 and independent horizontal density-dual current4. Each oriented compact su2 ideal has real Gram(4/3)I3 and real rank3. These are fixed-state evaluation ranks, not a shielding Lie algebra or physical gauge selection.",
+          "The independent horizontal row ell=u_H dagger detects literal horizontal output without requiring the augmented trace receiver. Its representations through either owned tensor-Krein form are correct; using a coefficient adjoint to choose an independent initial row does not impose a physical Riesz law.",
+          "The band-limited packet extension is sound in the stated free tangential reference: invertible time coefficient yields a smooth finite-dimensional Fourier generator and its formal density dual; arbitrary smooth compact-band dual initial data extend for finite time. Parseval gives a nonzero initial spatial integral; spatial cutoff and continuity permit a compact spacetime probe. This does not solve the coupled Euler system.",
+          "The all-weight nonvanishing statement follows from even normal T commuting with W and odd Gamma intertwining W with invertible Wsharp. The single displayed numerical weight control is correctly identified as a control rather than the universal proof.",
+          "The contribution is new at the concrete-packet level: the old generic Category F/G theorem does not establish this particular resonant R lies outside both oriented compact ideal common kernels, and the earlier central detector used a different polarization and normal probe. Changed-polarization wording now makes that distinction explicit.",
+          "Source custody is appropriately conditional: fixed-varpi spin variation and independent fields are authenticated, but the chosen completed NW/SE reference, actual physical barred readout/domain, compact weak embedding and family map are unselected. Category G and moving-Clifford/epsilon constructions remain explicit survivors.",
+          "The review-requested explicit rank and witness-value assertions, transverse witness, and changed-polarization wording are present in the final frozen artifacts. All nine evidence dependencies match their retained SHA256 values."
+        ],
+        "limitations": [
+          "Read-only noncontributing review; no owner files were edited and no mathematical probe, Lean build or other local verification job was executed by this reviewer. The root executed the exact probe; this review inspected its code, certificate, retained output and hashes.",
+          "The result is a completed K95 reference current, not a uniquely printed source action or all-class-C theorem. K77, quaternionic subgroup restrictions and source-selected real physical states are not silently transferred.",
+          "No physical SU2_L choice, weak charge, third-family or imposter identification, mass/count prediction, positive quantum probability, BRST admission, normal-fibre L2 condition or global14D domain is established.",
+          "The current test is a first bilinear response to an external primitive variation on free primal/dual solutions; it is not a coupled boson-fermion solution, scattering amplitude or measured observable.",
+          "Combining this detector with the already accepted stationary-PSD theorem requires that theorem\u2019s exact packet/domain/current retention hypotheses. This review does not reaccept or enlarge a T1 quotient-class kill.",
+          "Owner-native process gates and publication/commit integration remain the root agent\u2019s responsibility; the accepted scientific payload is only the exact frozen mapping above."
+        ]
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "review_status": "internal_T2_reviewed",
+    "artifact_hashes": {
+      "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md": "30e5425ff06d317b9812b01d5c2b73299384be5b9f1c6850d9adc1fa38cc598b",
+      "tests/program-focus/compact_current_probe.py": "b101a0a307b3fdeb204be905c73fc50129eba8c4dc514693e0594b947760df5e",
+      "lab/process/compact-current-certificates.json": "0560feb73d2dcec2e6c88952afb7281523d997616ae2be627ff1b0592c76dac3",
+      "lab/process/bet-2plus1-compact-current.json#scientific_payload": "d704fdae46b7656cf33ee7e67fb5309eb1f00c699c61c6cc5c223cc5febc9d6b"
+    },
+    "independence_note": "A source/reuse scout contributed to selection; a distinct noncontributing specialist reviewed the full result and frozen hashes. Root serialized exact controls."
+  },
+  "effect_line": "Applied LC evidence for horizontal compact current; why: test a live current restriction; standing goal and existing cadence. No governance, ledger verdict, adopted physical choice or prediction change; later automated effect not yet observed."
+}

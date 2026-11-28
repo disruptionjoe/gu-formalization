@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Horizontal compact fermion current
+
+[Result](explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md) · [Evidence](lab/process/bet-2plus1-compact-current.json). The actual hidden resonance has a nonzero complete current against horizontal compact normal-spin primitive probes and an independent horizontal dual. Both oriented compact su(2) ideals detect it; simultaneous geometric form-index compensation cancels this particular detector. 381 exact controls plus reused prerequisites; internal T2 review in evidence. Lane C context only: no physical-family, source, matrix or physics-ledger verdict.
+
 ## 2026-11-28 — Static gravity correspondence
 
 [Result](explorations/conditional-build/wedge-static-gravity-2026-11-28.md) · [Evidence](lab/process/wedge-static-gravity.json). Full reduced static principal response scales as k^-4, with slip11/23. An ordinary point monopole has a bounded cusp; a punctured Einstein vacuum exterior remains a different source-completion problem.50exactcontrols/replay and12finiteLeanlemmas; local PDE and scope reviewed independently. No measuredPPN,source orledgerverdict change.

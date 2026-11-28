@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "44301c23dee1536b63d6a99cddc18a5664ae93f7",
+  "basis_revision": "834358df23e9a45f85ee5c20ec822a4f4d96b95e",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "21783a1b0f0c2e961473cee64a35131b728d4918928999def9f4fee4a1711a21"
+      "sha256": "8f616a80328fce4efda614bc31b8df87ee5a075f1d852859626411a52b57204d"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -323,6 +323,10 @@
     {
       "ref": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
       "sha256": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
+      "sha256": "30e5425ff06d317b9812b01d5c2b73299384be5b9f1c6850d9adc1fa38cc598b"
     }
   ],
   "pillars": [
@@ -1477,7 +1481,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information.",
+    "top_next": "Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge. Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current weight sweeps. No automatic LC absorption or source-selected family prediction.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1884,19 +1888,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "LB-CLASS: dark-energy observable bridge under declared reduction/matter premises",
-      "mandatory_basis": "Counter140 ordinary B; completed LC quotient test, no open T1 after acceptance; check live packets before admission.",
-      "scope": "Conditional mapping from existing expansion histories to an observational w definition; no guessed action or empirical GU verdict.",
-      "source_relevance": "Joe28g first data-facing candidate; source adjoint-one-form dark energy is not automatically the reconstructed scalar stress.",
-      "shared_prerequisite": "Matter/stress identification, physical clock and Newton normalization, reference/state and joint-mode admission.",
+      "target": "B-lane: same-owner physical source/reduction validity and finite-body gravity correspondence",
+      "mandatory_basis": "Counter148 returns to B; revalidate packet status, source and current evidence.",
+      "scope": "Source binding and declared reduction; full static report already owned, no repeat genericpole census.",
+      "source_relevance": "Ordinary material Newton response is an empirical anchor; source-to-leading4D applicability remains conditional.",
+      "shared_prerequisite": "Physical matter current, observer clock and controlled reduction window.",
       "outcomes": [
-        "A forced conditional direction supplies a comparison target under those premises.",
-        "Direction depends on unselected inputs: identify the exact dependence, not a DESI match or exclusion.",
-        "Prior results already settle the mapping: reuse and select the next source-relevant discriminator."
+        "Owned source coupling/window makes the static obstruction physically consequential within scope.",
+        "Unowned or invalid reduction identifies exact parent/full-mode matching requirement.",
+        "Finite-body/interior completion establishes a controlled survivor or scoped correspondence exclusion."
       ],
-      "remaining_cost": "One bounded applicability/algebra wave; no parameter scan or fit before a forced observable.",
-      "strongest_eligible_alternative": "Source-native neutrino mass-permission audit; physical2+1 current restriction needs an authenticated new tuple.",
-      "evidence": "lab/process/source-action-opportunity-register-2026-11-25.json#data_facing_opportunities_2026_11_28_g"
+      "remaining_cost": "One bounded source/reduction/matching comparison before more gravity constructions; no action fitting.",
+      "strongest_eligible_alternative": "Actual geometric compensated fermion-current/quotient bridge, using the new LC detector only as context until B rederivation.",
+      "evidence": "lab/process/bet-2plus1-compact-current.json#follow_through"
     },
     "alternatives": [
       {
@@ -2242,5 +2246,20 @@
     ],
     "next": "Counter147 discovery-bet slot per unchangedcadence. Thereafter compare an actual source/current and reduction-validity bridge, a controlled finite-radius response/interior matching, and nonzero-output coupled scalar-tensor graph; do not repeat generic static pole signs or infer a cutoff from the temporal EFT test.",
     "verdict_effect": "No source,scientificcell/intersection or ledger verdict change."
+  },
+  "bet_2plus1_compact_current_2026_11_28": {
+    "status": "internal_T2_reviewed",
+    "lane": "LC-BETS",
+    "evidence": [
+      "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
+      "lab/process/bet-2plus1-compact-current.json"
+    ],
+    "actual_delta": "The actual observation-null fermion resonance has a nonzero complete current against horizontal compact normal-spin primitive variations and an independent horizontal dual. Both oriented compact su(2) ideals have injective fixed-packet defect maps. Simultaneous geometric form-index compensation cancels this horizontal detector; it is a different varied connection.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source authenticates fixed-field primitive variation and independent fields, not the completed reference NW/SE, retained physical dual/domain, compact gauge embedding or mass-family map."
+    },
+    "matrix_or_ledger_effect": "none; candidate-context only",
+    "next": "Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge. Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current weight sweeps. No automatic LC absorption or source-selected family prediction."
   }
 }

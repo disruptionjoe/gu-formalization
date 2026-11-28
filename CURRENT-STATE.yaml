@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 44301c23dee1536b63d6a99cddc18a5664ae93f7
+revision_basis: 834358df23e9a45f85ee5c20ec822a4f4d96b95e
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,25 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+bet_2plus1_compact_current_2026_11_28:
+  status: internal_T2_reviewed
+  lane: LC-BETS
+  actual_delta: The actual observation-null fermion resonance has a nonzero complete current against horizontal
+    compact normal-spin primitive variations and an independent horizontal dual. Both oriented compact
+    su(2) ideals have injective fixed-packet defect maps. Simultaneous geometric form-index compensation
+    cancels this horizontal detector; it is a different varied connection.
+  source_bridge:
+    status: conditional
+    reason: The source authenticates fixed-field primitive variation and independent fields, not the completed
+      reference NW/SE, retained physical dual/domain, compact gauge embedding or mass-family map.
+  evidence:
+  - explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md
+  - lab/process/bet-2plus1-compact-current.json
+  next: Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and
+    controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge.
+    Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current
+    weight sweeps. No automatic LC absorption or source-selected family prediction.
+  verdict_effect: LC retention only; source, scientific matrix and physics ledger verdicts unchanged.
 wedge_static_gravity_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: The nondegenerate wedge class has fourth-order short-distance response with fixed principal

@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-23"
 ---
 
+## Horizontal compact current (2026-11-28)
+
+[Conditional LC result](bet-2plus1-compact-current.json): actual hidden resonance, compact horizontal current, geometric compensation and physical bridge.
+
 ## Positive quotient/current compatibility (2026-11-28)
 
 [Conditional LC result](bet-2plus1-positive-current.json): actual right-current detector constrains a positive radical quotient; physical/source bridges remain explicit.

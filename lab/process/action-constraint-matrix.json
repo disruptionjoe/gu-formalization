@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 147,
+    "count": 148,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4100,6 +4100,15 @@
       "counter_after": 147,
       "lane": "LB-CLASS",
       "selection": "Same-owner static correspondence across existing coefficient class; no new action or bet debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "bet-2plus1-compact-current",
+      "counter_before": 147,
+      "counter_after": 148,
+      "lane": "LC-BETS",
+      "selection": "Required cadence; tied remaining budget, source-relevant actual horizontal compact current. No B debit or scientific matrix absorption."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
