@@ -16,9 +16,9 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
-## 2026-11-28 — Provisional native fermion resonance
+## 2026-11-28 — Internally accepted native fermion resonance
 
-[Calculation](explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md) · [Acceptance status](lab/process/bet-2plus1-fermion-response.json).71exactchecks and6finiteLeancores authenticate a null observed mode and nonzero resonant hidden receiver. The stationary-Fourier/packet class consequence remains provisional because independent reviewers hit an account usage limit. No source, scientific matrix or ledger verdict changed.
+[Calculation](explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md) · [Acceptance status](lab/process/bet-2plus1-fermion-response.json).71exactchecks and6finiteLeancores authenticate a null observed mode and nonzero resonant hidden receiver. The scoped stationary-Fourier/packet consequence has internal T1 acceptance from two specialists and a hostile reviewer after one displayed sign correction; the previous service failures remain in its history. No source, scientific matrix or ledger verdict changed.
 
 ## 2026-11-28 — Volume-restricted metric equations
 

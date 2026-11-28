@@ -3468,7 +3468,7 @@
       "id": "bet-2plus1-fermion-response-2026-11-28",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
-      "tested_statement": "Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class, source or ledger verdict.",
+      "tested_statement": "Internally accepted native K95 null-annihilator witness and annular-packet argument exclude stationary Fourier complements admitting the displayed packet family, including finite-a.e unbounded multipliers. Hidden response grows linearly while observed evolution remains autonomous. No source, scientific matrix or ledger verdict changed.",
       "signature": {
         "object": "Stationary Fourier hidden-observed splitting",
         "carrier": "ComplexS128,observed6S,hidden9S",
@@ -3478,7 +3478,7 @@
           "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md"
         ]
       },
-      "attributed_status": "provisional_T1_pending_review",
+      "attributed_status": "accepted_internal_T1",
       "status_ref": "lab/process/bet-2plus1-fermion-response.json#status",
       "source_bridge_ref": "lab/process/bet-2plus1-fermion-response.json#source_bridge",
       "certificate_refs": [
@@ -3495,7 +3495,7 @@
         "artifacts": [
           {
             "path": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
-            "sha256": "b9bc015bcf3976a78c705b7a4a69c7a36ef84e753a3de7f83eeab605ec326a20"
+            "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
           },
           {
             "path": "tests/program-focus/fermion_response_probe.py",
@@ -3518,7 +3518,7 @@
           ]
         },
         "receipt_ref": "lab/process/bet-2plus1-fermion-response.json#verification",
-        "scope": "71exactcontrols/6finiteLeancores; analyticclass result NOT accepted, independentreviewunavailable."
+        "scope": "71 exact controls and six finite Lean cores; conditional written geometry/PDE class result accepted by two independent specialists and hostile review. Physical bridge remains open."
       }
     }
   ]

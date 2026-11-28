@@ -360,4 +360,4 @@ replacement for `lake build` or targeted standalone Lean checks.
 
 ## 2026-11-28 — Fermion response finite algebra
 
-`GUFormalization/FermionResponse.lean` checks6finite algebra/order cores, including projected Sylvester resonance. Native geometric/PDE consequences remain provisional pending independent T1 review. Result: `explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md`.
+`GUFormalization/FermionResponse.lean` checks6finite algebra/order cores, including projected Sylvester resonance. The scoped native geometric/PDE argument now has independent internal T1 acceptance; it is not fully formalized by these finite cores. Result: `explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md`.

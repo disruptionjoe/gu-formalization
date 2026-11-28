@@ -27,8 +27,8 @@
       "runs_used": 7,
       "zero_delta_streak": 0,
       "result": {
-        "status": "active_with_provisional_resonant_response",
-        "actual_delta": "Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class, source or ledger verdict.",
+        "status": "active_with_accepted_resonant_response",
+        "actual_delta": "Internally accepted native K95 null-annihilator witness and annular-packet argument exclude stationary Fourier complements admitting the displayed packet family, including finite-a.e unbounded multipliers. Hidden response grows linearly while observed evolution remains autonomous. No source, scientific matrix or ledger verdict changed.",
         "evidence": [
           "explorations/conditional-build/bet-2plus1-temporal-observation-2026-11-11.md",
           "explorations/conditional-build/bet-2plus1-polarized-observed-evolution-2026-11-11.md",
@@ -73,7 +73,7 @@
         "remaining_runs": 17,
         "physical_count": "not_supplied",
         "matrix_or_ledger_effect": "none",
-        "next_condition": "Finish the open T1 acceptance when independent review capability is available; 71exactchecks and6finiteLeancores are already complete. This limits promotion, not separable research. Joe28b/c arrow-orientation/absorber source checks are retained for bounded scoping and VOI alongside the existing ordinaryB quick-win6 comparative-fit task. No repeat local graph/weight/Schur test; no W2 or wedge continuation.",
+        "next_condition": "Open T1 review closed. Existing ordinary-B quick-win6 comparative-fit remains next by rule3a. Joe28b/c arrow-orientation and absorber source checks remain ranked considerations. BET-2PLUS1 retains physical current/quotient, restricted-state and time/history-dependent survivors; no neighboring stationary graph or weight resweep.",
         "prior_actual_delta": "BET-2PLUS1 active: actual first-time-jet reconstruction recovers the hidden normal sum at nonzero momentum with exact infrared conditioning. The held polarization has an explicit bounded literal-observation lift and positive massless evolution; its maximal original-mass survivor omits the scalar sector, has positive norm but gapless longitudinal spectrum, and fails generic spatial-mass transfer. Massless autonomous trace/scalar readouts do not equal original pure provenance sectors; mass mixes trace with its partner. No physical family count, guessed action or matrix/ledger verdict.",
         "last_run_date": "2026-11-28",
         "prior_unitary_one_way_result": {

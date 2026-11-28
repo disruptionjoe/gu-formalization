@@ -25,7 +25,7 @@ matrix_or_ledger_effect: Lane C retention only; no scientific matrix or ledger a
 
 # A regular observed mode can drive a secular hidden response
 
-**PROVISIONAL T1:** The exact native calculation is replayable. Required independent acceptance reviews could not run because their service returned an account usage limit. Analytic class consequences below are the author’s candidate proof, not an accepted class exclusion. No scientific matrix or ledger verdict changes. Research may continue on separable questions; no Joe authorization checkpoint is introduced.
+**INTERNAL T1 ACCEPTANCE:** Two independent specialists and one hostile reviewer checked the final artifacts; 71 exact controls and six finite Lean cores support the stated calculation. The earlier review-service failure is retained in the acceptance history. The written geometric/PDE argument is internally reviewed, not fully formalized or externally certified. No scientific matrix or ledger verdict changes.
 
 program_target: BET-2PLUS1
 tier: T1
@@ -34,7 +34,7 @@ actual_delta: Exact resonant forcing prevents stationary Fourier splitting; hist
 
 **ESTABLISHED (exact finite witness):** On this existing reference, native null geometry produces an observed plane-wave branch with a nonzero hidden response at the same frequency. Smooth annular packets give genuine L2 states with hidden amplitude growing linearly in time. The construction uses the actual trace-reversed normal metric, not an arbitrary block-matrix toy.
 
-**RULED OUT (provisional analytic consequence, awaiting T1 review):** A stationary spatial Fourier graph that splits the full hidden/observed evolution while admitting all the exhibited packets. Allowing an unbounded multiplier elsewhere does not solve its algebraic resonance equation. This is stronger than the previous pointwise-graph obstruction, but is not a bet-wide or source-level kill.
+**RULED OUT (internally reviewed conditional class result):** A stationary spatial Fourier graph that splits the full hidden/observed evolution while admitting all the exhibited packets. Allowing an unbounded multiplier elsewhere does not solve its algebraic resonance equation. This is stronger than the previous pointwise-graph obstruction, but is not a bet-wide or source-level kill.
 
 **NOT MODELED / UNDETERMINED:** Source-selected low-curvature scales, physical weak currents, norms and quotients, realized chirality/count, other connections and full source GU. Observed evolution already closes: the result does **not** show hidden-to-observed feedback. A physical quotient removing this hidden response is not excluded by literal observation, because that response lies in its kernel.
 
@@ -81,7 +81,7 @@ Set b=l psi, scalar companion zero, with Q_h psi=0. In the native notation of th
     G= sum_n gamma^n A_n,
     C_h=B_h-gamma_h G,  C_n=A_n-gamma_n G.
 
-Here S_n=-(1/2)g^-1 n and the scalar lower row is zero. Consequently B_h=0 and G=-sum_h gamma^h B_h=0. The entire observed lower output vanishes; the hidden output A remains. Its normal Clifford trace vanishes, so it lies in the actual hidden kernel, rather than an incorrectly projected receiver.
+Here S_n=-(1/2)g^-1 n and the scalar lower row is zero. Consequently B_h=0 and G=+sum_h gamma^h B_h=0. The entire observed lower output vanishes; the hidden output A remains. Its normal Clifford trace vanishes, so it lies in the actual hidden kernel, rather than an incorrectly projected receiver.
 
 There is also a direct nonvanishing proof. Impose c_H(l)psi=0 in addition to the four normal conditions. These five independent isotropic Clifford vectors have a common annihilator of dimension4 in S128. For such a nonzero psi,
 
@@ -143,3 +143,7 @@ Equation (5) is an explicit history-dependent lift. A split that depends on elap
 The most valuable remaining physical discriminator is the actual source current/quotient on this resonant image. Repeating local graph, constant-weight or generic Schur calculations adds nothing. The next ordinary B slot follows the already-recorded comparative kinematic-fit task. This lane-C result is not absorbed into a scientific matrix cell or physics ledger without a separate B derivation.
 
 No action, physical state rule or choice family is adopted; the historical grouping remains10/4/net6/0 source-selected predictions. No source, canon or ledger verdict changes. The [probe](../../tests/program-focus/fermion_response_probe.py) has71 exact controls; [certificate](../../lab/process/fermion-response-certificates.json), [finite Lean core](../../Lean/GUFormalization/FermionResponse.lean) and [acceptance-status evidence](../../lab/process/bet-2plus1-fermion-response.json) distinguish exact algebra, written geometric/PDE proof, internal review and physical validation.
+
+## Acceptance correction — 2026-11-28
+
+Independent review corrected the displayed identity in §2 to G=+sum_h gamma^h B_h. The probe computes G directly; B_h=0, G=0 and the resonant receiver are unchanged. The final-hash acceptance record distinguishes internal mathematical/native/hostile review from external certification; the six Lean declarations check only the stated finite algebra cores. No physical state selection, source-required exclusion, or bet-wide kill follows.

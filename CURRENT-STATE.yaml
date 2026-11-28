@@ -279,23 +279,24 @@ sibling_import_adjudication_2026_11_27:
     Step2b remains2/max5; wedge3/max3. No new sibling-research backlog or physical choice.
   verdict_effect: none; scoped applicability and algebra
 bet_2plus1_fermion_response_2026_11_28:
-  status: provisional_T1_pending_review
-  actual_delta: Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant
-    hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact
-    annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class,
-    source or ledger verdict.
-  evidence:
-  - explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md
-  - lab/process/bet-2plus1-fermion-response.json
+  status: accepted_internal_T1
+  actual_delta: Internally accepted native K95 null-annihilator witness and annular-packet argument exclude
+    stationary Fourier complements admitting the displayed packet family, including finite-a.e unbounded
+    multipliers. Hidden response grows linearly while observed evolution remains autonomous. No source,
+    scientific matrix or ledger verdict changed.
   source_bridge:
     status: conditional
     reason: Source claims effective low-curvature separation but does not select this reference connection,
       stationary splitting, physical current/quotient or counted states.
-  next: Finish the open T1 acceptance when independent review capability is available; 71exactchecks and6finiteLeancores
-    are already complete. This limits promotion, not separable research. Joe28b/c arrow-orientation/absorber
-    source checks are retained for bounded scoping and VOI alongside the existing ordinaryB quick-win6
-    comparative-fit task. No repeat local graph/weight/Schur test; no W2 or wedge continuation.
-  verdict_effect: No accepted scientific class/source/ledger change; review pending
+  evidence:
+  - explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md
+  - lab/process/bet-2plus1-fermion-response.json
+  next: Open T1 review closed. Existing ordinary-B quick-win6 comparative-fit remains next by rule3a.
+    Joe28b/c arrow-orientation and absorber source checks remain ranked considerations. BET-2PLUS1 retains
+    physical current/quotient, restricted-state and time/history-dependent survivors; no neighboring stationary
+    graph or weight resweep.
+  verdict_effect: Accepted scoped internal LC exclusion; no scientific matrix, source or ledger verdict
+    change
 unimodular_lambda_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: The source fixed-volume seed does not supply determinant-constrained metric variations.

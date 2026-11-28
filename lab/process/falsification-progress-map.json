@@ -262,7 +262,7 @@
     },
     {
       "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
-      "sha256": "b9bc015bcf3976a78c705b7a4a69c7a36ef84e753a3de7f83eeab605ec326a20"
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
     }
   ],
   "pillars": [
@@ -1750,10 +1750,10 @@
       "chirality_generations",
       "predictive_dynamics"
     ],
-    "lane_scope": "LC provisional context only; all scientific cells unchanged",
-    "actual_delta": "Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class, source or ledger verdict.",
-    "missing_input": "Required independent acceptance review; physical current/quotient and low-curvature source bridge remain unbuilt even if the proof is accepted.",
-    "next": "Finish the open T1 acceptance when independent review capability is available; 71exactchecks and6finiteLeancores are already complete. This limits promotion, not separable research. Joe28b/c arrow-orientation/absorber source checks are retained for bounded scoping and VOI alongside the existing ordinaryB quick-win6 comparative-fit task. No repeat local graph/weight/Schur test; no W2 or wedge continuation."
+    "lane_scope": "LC accepted context only; all scientific cells unchanged",
+    "actual_delta": "Internally accepted native K95 null-annihilator witness and annular-packet argument exclude stationary Fourier complements admitting the displayed packet family, including finite-a.e unbounded multipliers. Hidden response grows linearly while observed evolution remains autonomous. No source, scientific matrix or ledger verdict changed.",
+    "missing_input": "Physical current/quotient and the low-curvature source bridge remain unbuilt; the written geometry/PDE argument is internally reviewed, not completely Lean-formalized or externally certified.",
+    "next": "Open T1 review closed. Existing ordinary-B quick-win6 comparative-fit remains next by rule3a. Joe28b/c arrow-orientation and absorber source checks remain ranked considerations. BET-2PLUS1 retains physical current/quotient, restricted-state and time/history-dependent survivors; no neighboring stationary graph or weight resweep."
   },
   "arrow_of_time_considerations_2026_11_28": {
     "owner_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#arrow_of_time_considerations_2026_11_28",
