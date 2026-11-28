@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "1254dcd1f9281ded7bfc81f4eadf45fafcf2eaa5",
+  "basis_revision": "176c546b49b00d820015b94cdfa2d7ec3d4a0f12",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "b0fc92f35b5aea8b47ba71a584c7dcc0118f99b585a2416b57d91d997000abcd"
+      "sha256": "6cd6a6cc481233e5324aaf4068db4abcd73e51de219b58a5baf3926b5e674375"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -279,6 +279,10 @@
     {
       "ref": "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
       "sha256": "292c6a9f027fd1b0c570563bd72a160d414646bfee5d1abc25a4f8235f2c21b0"
+    },
+    {
+      "ref": "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "sha256": "8eddf7ce4244ba84b9ef64d2e22eb157abe83dd23a0cdf01a3d57bd54f285ec9"
     }
   ],
   "pillars": [
@@ -577,7 +581,16 @@
             "explorations/conditional-build/closed-spin-normal-reduction-2026-11-27.md",
             "explorations/conditional-build/normal-sm-characteristic-constraints-2026-11-27.md"
           ],
-          "positive_fit": "Paired real normal sectors and canonical principal observation quotients are established at their scopes. Weighted b=H one-way q closure remains an explicit survivor. Constructed fixedSpin/freeJ normalH has globalmu6quotient and associatedgeometricq descent; physicalconnection/current notselected. Absolute normal U(3,2) and free-positive-J fixed-Spin special-unitary existence now holds for every admitted spin Lorentz base, including closed ones; the retained integral square condition is automatically soluble. Geometric rank3/rank2 Chern data are now correlated with p1TX; no family index follows."
+          "positive_fit": "Paired real normal sectors and canonical principal observation quotients are established at their scopes. Weighted b=H one-way q closure remains an explicit survivor. Constructed fixedSpin/freeJ normalH has globalmu6quotient and associatedgeometricq descent; physicalconnection/current notselected. Absolute normal U(3,2) and free-positive-J fixed-Spin special-unitary existence now holds for every admitted spin Lorentz base, including closed ones; the retained integral square condition is automatically soluble. Geometric rank3/rank2 Chern data are now correlated with p1TX; no family index follows.",
+          "two_plus_one_current_data_2026_11_28": {
+            "evidence": [
+              "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+              "lab/process/two-plus-one-current-data.json"
+            ],
+            "known": "Conditional minimal-current normalization and inclusive-mixing blind direction; physical2+1 not decided.",
+            "shared_missing_ingredient": "Native physical current/quotient, mass-basis map and quantitative regime",
+            "cheapest_decisive_next_step": "Two-sided source current descent and V-KT only with a new admitted tuple; no repeated branching."
+          }
         },
         "candidate": {
           "attributed_status": "RA-B1..B5 and AC-D1..D5 retain SAME / DERIVED_CONDITIONAL",
@@ -1404,7 +1417,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Finish already-started tensorT1 and publication; counter136 ordinaryB. No new governance, bet debit, scientific source/ledger verdict or approval checkpoint. First execute source2+1 conditional/data discriminator; preserve other candidates.",
+    "top_next": "B rederivation of LC fixed-ratio tensor class; retain source-current descent as input-qualified alternative",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1811,19 +1824,14 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "X-P2-P3 / source-native2+1 conditional physical response discriminator",
-      "mandatory_basis": "Counter136 ordinaryB after acceptedT1; Joe28e ordinaryreranking within existingrules.",
-      "scope": "Next ordinaryB: precise conditional requirements ofSC-GEN50..56 and related source claims, then observational discriminants only where current/scale/physical-generation mapping is proved or explicitly conditional.",
-      "source_relevance": "DirectSC-GEN50..56 source-distinct structure; physicalthird-generationcurrent/threshold bridge remains explicit.",
-      "shared_prerequisite": "Observed physical current, generation labels, grading/domain and energy-scale dictionary.",
-      "outcomes": [
-        "Source-required measurable deviation with admitted current/scale can be bounded or contradicted by existing data.",
-        "Identical observed gauge currents with distinct ambient provenance leave universality tests compatible and shift target to the actual high-energy discriminator.",
-        "Missing scale/amplitude/readout yields a precise conditional claim and the exact extra datum needed; no generic three-copy or Higgs comparator falsification."
-      ],
-      "remaining_cost": "One bounded source/reuse audit and targeted primary-data checks; no guessed interaction or unbuilt source action.",
-      "strongest_eligible_alternative": "B rederive tensor-class result; zero-moment gauge test is lower until retained common-owner carrier exists.",
-      "evidence": "lab/process/source-action-opportunity-register-2026-11-25.json#two_plus_one_priority_2026_11_28_e"
+      "target": "B rederivation of LC fixed-ratio tensor class; retain source-current descent as input-qualified alternative",
+      "mandatory_basis": "Counter137 ordinaryB; Joe28e boundedfirstgoal completed with exact conditional/data scope.",
+      "scope": "Re-establish joint scalar/tensor relation from declared quadratic metric class for B use; do not transfer laneC evidence automatically.",
+      "source_relevance": "Affects GU* reference-repair class, conditional on reduction and ordinary perturbation domain; source not globally falsified.",
+      "shared_prerequisite": "Actual physical mode/domain and reduced-equation ownership",
+      "remaining_cost": "One bounded class proof with known scalar/tensor inputs and independent acceptance; no new guessed action.",
+      "strongest_eligible_alternative": "Source primitive current two-sided descent and normalized V-KT once actual effective current/quotient tuple is admitted.",
+      "evidence": "lab/process/two-plus-one-current-data.json"
     },
     "alternatives": [
       {
@@ -1912,6 +1920,24 @@
       "B rederivation of the LC fixed-ratio tensor/scalar result before matrix use",
       "Zero-moment gravity/gauge completion only once same action and retained physical gauge carrier are authenticated"
     ],
-    "continuation": "Finish already-started tensorT1 and publication; counter136 ordinaryB. No new governance, bet debit, scientific source/ledger verdict or approval checkpoint."
+    "continuation": "Finish already-started tensorT1 and publication; counter136 ordinaryB. No new governance, bet debit, scientific source/ledger verdict or approval checkpoint.",
+    "bounded_first_goal": "consumed: source/current/data conditional, physical prediction unselected",
+    "evidence": [
+      "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "lab/process/two-plus-one-current-data.json"
+    ]
+  },
+  "two_plus_one_current_data_2026_11_28": {
+    "status": "internal_T2_reviewed",
+    "evidence": [
+      "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "lab/process/two-plus-one-current-data.json"
+    ],
+    "actual_delta": "Source2+1 conditional made precise; same-derivative kinetic weights cancel from normalized charges; unequal2+1 singular strengths can leave inclusive lepton ratios universal through mixing. Physical-current/quotient/basis/scale bridge remains unselected; conditional HFLAV interval supplied without GU exclusion.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source ambient sectors, q and primitive NE arrow are supplied; physical quotient, current descent/normalization, mass-basis map and required regime/deviation remain open."
+    },
+    "next": "Use actual source primitive vertex and two-sided observation/dual descent before testing V_a=K T_a; no new generic charge/branching census. If no new admitted current/quotient tuple is supplied, advance independent B rederivation of LC scalar-tensor result; retain zero-moment gauge carrier prerequisite."
   }
 }

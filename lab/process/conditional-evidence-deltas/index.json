@@ -111,6 +111,11 @@
       "delta_id": "GU-WEDGE-CAUSAL-RESPONSE-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-causal-response-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-TWO-PLUS-ONE-CURRENT-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-two-plus-one-current-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

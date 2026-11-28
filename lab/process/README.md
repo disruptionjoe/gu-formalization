@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-23"
 ---
 
+## Effective2+1 current interface (2026-11-28)
+
+[Conditional result](two-plus-one-current-data.json): normalized-current and inclusive-rate tests; physical-generation and data bridge remain explicit.
+
 ## Tensor cosmology gate (2026-11-28)
 
 [LC evidence](bet-cosmology-tensor-stability.json): full tensor mode and joint fixed-ratio scalar/tensor stability; no automatic B/ledger absorption.

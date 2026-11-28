@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "176c546b49b00d820015b94cdfa2d7ec3d4a0f12",
+  "status": "internal_T2_reviewed",
+  "report_ref": "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+  "program_target": "X-P2-P3",
+  "tier": "T2",
+  "lane": "LB-LADDER",
+  "actual_delta": "Source2+1 conditional made precise; same-derivative kinetic weights cancel from normalized charges; unequal2+1 singular strengths can leave inclusive lepton ratios universal through mixing. Physical-current/quotient/basis/scale bridge remains unselected; conditional HFLAV interval supplied without GU exclusion.",
+  "class_covered": "Invertible same-derivative minimal-current category and separately a positive three-channel comparison with two equal singular strengths. Neither proved physically source-selected or representative of allC.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source ambient sectors, q and primitive NE arrow are supplied; physical quotient, current descent/normalization, mass-basis map and required regime/deviation remain open."
+  },
+  "weakest_unproved_link": "Actual physical-current/dual quotient and family identification; CategoryG geometric weak covariance is not source primitive varpi variation.",
+  "source_necessary_claim": "SC-GEN53 asserts a higher non-mass distinction; its realization as a measured channel is conditional.",
+  "source_custody": {
+    "SC-GEN50..53": "TOE02:28:46..02:32:57; second-label UNCERTAIN retained; no threshold/effect size.",
+    "SC-GEN03": "draftp62eq12.22 mixed imposter, not partner144 or RS cousin.",
+    "SC-META05": "draftp63footnote13 mass/flavor caution.",
+    "SC-GEN56/57": "UCSD00:32:46/00:36:13; effective low-energy qualifier.",
+    "current": "draft9.16/9.18 independent bars; primitive varpi NE variation source-owned; no pure bar-nu/nu current inserted."
+  },
+  "results": {
+    "observation": "Normalized trace/imposter q matrix [[2/7,1],[1,0]],det-1; literal pullback rank1. Existing provenance theorem reused, no physical count.",
+    "normalization": "Q=K^-1V; Kprime=LKR,Vprime=LVR gives Qprime=R^-1QR. Common minimal V=KT gives Q=T. Positive canonical normalization requires admitted invariant positive Gram.",
+    "inclusive": "A=Ue\u2020diag(a,a,b)Unu gives Si=|a|\u00b2+(|b|\u00b2-|a|\u00b2)wi with complete accessible neutral sum. P=ones3/3, A=I+P has singular values1,1,2 but allSi=2.",
+    "empirical": "Restricted HFLAV2023 pure-leptonic ratio1.0016\u00b10.0014 gives nominalGaussian95%[0.998856,1.004344]. Aligned case bounds|b/a|; unaligned case bounds ratio of weighted strengths only."
+  },
+  "countercontrols": [
+    "Nonminimal gauge-invariant Q_Hl3 permits flavor vertex corrections; not imported into GU.",
+    "Missing neutrino channels invalidate complete-unitary sum.",
+    "Aligned exceptional family produces unequal rates.",
+    "Indefinite invertible K is not positive physical normalization; singularK needs quotient.",
+    "Independent bars and SE-zero source current prohibit silently installing textbook minimal family dynamics."
+  ],
+  "external_sources": [
+    {
+      "url": "https://hflav-eos.web.cern.ch/hflav-eos/tau/end-2023/lepton-univ.html",
+      "locus": "eq3-8",
+      "checked": "2026-11-28",
+      "role": "Published restricted effective-current extraction; no new fit."
+    },
+    {
+      "url": "https://arxiv.org/abs/1008.4884v3",
+      "locus": "table2",
+      "role": "Conventional gauge-invariant nonminimal countercontrol."
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03783v3",
+      "locus": "eq2.2 and AppendixA",
+      "role": "Flavor vertex corrections and low-energy/contact separation."
+    }
+  ],
+  "selection": {
+    "mandatory": "Counter136 ordinaryB; Joe28e first priority; no unfinishedT1 or ready packet supersedes.",
+    "reuse": "Index weak-current-normalization no literalmatch; targeted searches found owned CategoryG,q,HE1/CB6. New interface is normalized-current and inclusive-rate inference, not new representation theory.",
+    "outcomes": [
+      "Forced physical difference then data",
+      "Universal minimal charge then seek extra source response",
+      "Unselected current/mixing/regime then named incomplete bridge and separable science"
+    ],
+    "expected_cost": "one bounded wave; judgment",
+    "strongest_alternative": "B rederivation of tensorLC result; common-m0-gauge test lacks retained common-owner carrier.",
+    "source_relevance": "Direct SC-GEN53 interface, separate from mathematical breadth.",
+    "shared_prerequisites": [
+      "physical current/dual quotient",
+      "family/mass basis",
+      "admitted scale/regime"
+    ]
+  },
+  "follow_through": {
+    "consumed": "Joe28e first conditional/data applicability goal at stated scope; physical prediction not supplied.",
+    "next": "Use actual source primitive vertex and two-sided observation/dual descent before testing V_a=K T_a; no new generic charge/branching census. If no new admitted current/quotient tuple is supplied, advance independent B rederivation of LC scalar-tensor result; retain zero-moment gauge carrier prerequisite.",
+    "survivors": [
+      "Source2+1 high-energy claim",
+      "Universal low-energy currents",
+      "Mixed or hidden higher response",
+      "Physical quotient and different admitted domains not decided"
+    ],
+    "new_choices": 0,
+    "predictions_selected": 0,
+    "retrospective": "Compare normalized complete amplitudes, not primitive matrix entries. Await live worktree creation before dependent sync; initial premature check had no writes."
+  },
+  "choice_budget": {
+    "new_families": 0,
+    "historical_grouping": "10/4/net6/0 retained; not an all-GU numerical parameter count."
+  },
+  "effect_line": "Change: source2+1 now has exact normalized-current and data interface; why: avoid false nonuniversality inference; authority: Joe28e/standinggoal; applied: evidence and followthrough only; later effect: not yet observed.",
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "lab/sources/transcripts/toe-weinstein-gu-40-years.md",
+      "sha256": "e3af5cda82d7ff397e4cf6a283d560a01a930e11de942e51426f019b5dfe47b7"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s11-s12-extraction-2026-08-03.md",
+      "sha256": "178fe9f63f1c295b4a0c0d921b626fa279b52570e808811dbf5a2fa0eed0ed2d"
+    },
+    {
+      "ref": "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+      "sha256": "e703070c924bc75fda2b4c0af7c3d637392a453396406e9e8f5dd5320c2e4724"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/source-current-grading-membership-2026-11-12.md",
+      "sha256": "2adf46bf3c12d598ab9292c2438b7c3e7b4acaba9a2463fc971bc234c7227a16"
+    },
+    {
+      "ref": "explorations/conditional-build/krein-order3-observation-label-2026-11-20.md",
+      "sha256": "86e75ac21adc10ab33049b5c206a68419d32eefb19369758d894817c537bbecd"
+    },
+    {
+      "ref": "lab/process/observation-physical-carrier-custody-2026-11-27.md",
+      "sha256": "2d25a6b1b2a169298572658360987f106ee5f22fa1e25009ae78b388aa4afdb4"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/high-energy-two-plus-one/he1-imposter-separation-invariant-2026-08-14.md",
+      "sha256": "d236fdd819df6ff4312b5f8454f40d81d03fa7d19165ba2dc044661aae898aca"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/high-energy-two-plus-one/cb6-h210-equation916-observed-composition-2026-08-16.md",
+      "sha256": "bc009f8373c4991cd3ca2590e81f7bc327e65ae4a6fd5713678be286d57fa510"
+    },
+    {
+      "ref": "explorations/sc-gen53-prediction-seed-currency-reconciliation-2026-08-25.md",
+      "sha256": "c6bdab1a63ed062fb879252c2bd09c01709ba64b8c8a06046b10473f500caad8"
+    },
+    {
+      "ref": "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "sha256": "a119b6f656970e96be03221ae1662e635de2904a34992f2bddc3012461736cdd"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/two_plus_one_current_probe.py",
+    "certificate_ref": "lab/process/two-plus-one-current-certificates.json",
+    "controls": {
+      "count": 40,
+      "checks": [
+        "trace_augmented_two_slot_injection",
+        "literal_observation_rank_one",
+        "literal_observation_kernel",
+        "trace_recovers_lost_coordinate",
+        "nu_plus_augmented_slots_rank_three",
+        "imposter_is_horizontal_trace",
+        "positive_kinetic_gram",
+        "canonical_kinetic_normalization",
+        "kinetic_commutes_with_weak_0",
+        "normalized_minimal_vertex_0",
+        "kinetic_relative_charge_0",
+        "independent_dual_transport_0",
+        "kinetic_commutes_with_weak_1",
+        "normalized_minimal_vertex_1",
+        "kinetic_relative_charge_1",
+        "independent_dual_transport_1",
+        "kinetic_commutes_with_weak_2",
+        "normalized_minimal_vertex_2",
+        "kinetic_relative_charge_2",
+        "independent_dual_transport_2",
+        "democratic_projector",
+        "democratic_rank_one",
+        "genuine_two_plus_one_singular_values",
+        "inclusive_strengths_equal",
+        "off_diagonal_information_retained",
+        "inclusive_ratios_all_one",
+        "neutrino_unitary_control",
+        "inclusive_neutrino_basis_cancels",
+        "missing_neutrino_channel_control",
+        "aligned_exceptional_strength_detectable",
+        "independent_vertex_not_removed",
+        "indefinite_algebra_not_positive",
+        "degenerate_kinetic_inverse_unavailable",
+        "published_ratio_interval",
+        "universality_inside_interval",
+        "epsilon_interval",
+        "positive_ratio_square_monotone",
+        "mixing_weight_blind_direction",
+        "equal_singular_strength_blind_direction",
+        "aligned_weight_formula"
+      ],
+      "status": "PASS",
+      "scope": "Finite exact controls only; source and physical-current transfer require the written conditional proof and independent review.",
+      "nominal_95_ratio_interval": [
+        "124857/125000",
+        "125543/125000"
+      ],
+      "nominal_95_epsilon_interval": [
+        "-143/125000",
+        "543/125000"
+      ]
+    },
+    "lean": "No new Lean required for T2; no kill/decidedcell/count claim.",
+    "reviews": [
+      {
+        "reviewer": "source_geometry_prescription",
+        "role": "Independent noncontributing T2 source, geometry and conditional-current reviewer",
+        "independent": true,
+        "independence_statement": "No contribution to this wave. Read the frozen report, probe, certificate, scientific evidence payload and applicable source-native prerequisites. No owner edits or probe execution performed.",
+        "date": "2026-11-28",
+        "basis_revision": "176c546b49b00d820015b94cdfa2d7ec3d4a0f12",
+        "accepted": true,
+        "blockers": [],
+        "scope": "Accept as a conditional current-normalization, mixing and measurement-applicability bridge. This is not a new representation/family-count theorem, a physical positive-quotient construction, a source-selected current/prediction, or a T1 exclusion. The final typed metadata uses ambient+observed+toy and intertwiner while the prose retains conditionality.",
+        "findings": [
+          {
+            "topic": "Source custody",
+            "assessment": "PASS",
+            "detail": "SC-GEN01..06/50..57 and the direct TOE02:28:46..02:32:57 exchange support the qualitative two-true-plus-effective-imposter statement, tentative labels and unspecified high-energy distinction. SC-META05 preserves the mass/flavor caveat. No measured tau assignment, onset scale or nonzero finite-energy effect bound is inferred."
+          },
+          {
+            "topic": "Correct imposter object",
+            "assessment": "PASS",
+            "detail": "The mixed S(TX) tensor S(N) summand is kept distinct from the entire ambient gamma kernel, horizontal spin3/2 cousin, and partner144. The nonchiral total and effective observed chirality premises are retained rather than replaced by three conventional chiral copies."
+          },
+          {
+            "topic": "Observation and weak action",
+            "assessment": "PASS",
+            "detail": "The normalized injection gives beta=(2/7)psi+eta and tau=psi, determinant\u22121. Appending nu supplies three algebraic spinor coordinates only in q_aug. Literal one-form pullback loses one combination. CategoryG covariance is correctly reused as simultaneous form-plus-spin covariance and is not identified with the independent primitive varpi current."
+          },
+          {
+            "topic": "Minimal normalization",
+            "assessment": "PASS",
+            "detail": "For invertible K and independent row/primal maps, (LKR)^\u22121(LVR)=R^\u22121(K^\u22121V)R. V=KT then removes kinetic weights from the same derivative current. A positive multiplicity Gram commuting with the common weak action yields the canonical congruence statement. Indefinite/singular cases, variable normalization connections and physical pole normalization are separately qualified."
+          },
+          {
+            "topic": "Gauge-invariance limit",
+            "assessment": "PASS",
+            "detail": "The report does not infer universal physical vertices from gauge invariance. The conventional Q_Hl^(3) flavor-dependent vertex control is valid and explicitly not inserted into GU. No charged minimal SE term or pure bar-nu/nu current is silently added to the printed zero-SE candidate."
+          },
+          {
+            "topic": "Inclusive mixing formula",
+            "assessment": "PASS",
+            "detail": "A A\u2020=U_e\u2020diag(|a|\u00b2,|a|\u00b2,|b|\u00b2)U_e when U_nu is unitary and the neutral sum is complete. Its diagonal is s+(t\u2212s)|U_e(3i)|\u00b2. P=ones/3 is rank-one orthogonal, so A=I+P has strengths1,1,2 and AA\u2020=I+3P with equal diagonal2. This proves a blind direction for inclusive ratios, not experimental invisibility of the full current."
+          },
+          {
+            "topic": "Accessible-state and interaction assumptions",
+            "assessment": "PASS",
+            "detail": "Missing or differently phase-space-weighted neutral channels prevent the unitary cancellation. Extra contact/Lorentz structures and low-energy radiative matching alter the HFLAV mapping. Alignment with tau is explicitly needed to turn the ratio into |b/a|, and unaligned data constrain weighted strengths rather than b\u2212a."
+          },
+          {
+            "topic": "HFLAV source and arithmetic",
+            "assessment": "PASS",
+            "detail": "Checked the primary HFLAV2023 lepton-universality page eq3\u20138: pure-leptonic g_tau/g_mu=1.0016\u00b10.0014. The nominal one-dimensional Gaussian1.96-sigma interval is[0.998856,1.004344], contains unity and is correctly described as author arithmetic, not a new collaboration fit or limit. Correlations, corrected decay assumptions and the distinction from W-pole residues remain explicit. The report labels the dated extraction rather than claiming it is the latest global result."
+          },
+          {
+            "topic": "Physical boundary",
+            "assessment": "PASS",
+            "detail": "Neither the positive three-channel amplitude example nor the q_aug injection establishes source physical families, positivity, a weak V\u2212A current or a measurable source-required relation. Higher-energy qualitative inequivalence alone does not supply an experimental lower bound. Future two-sided current descent is an interface requirement, not proof that the missing physical quotient exists."
+          },
+          {
+            "topic": "Verification and final bytes",
+            "assessment": "PASS",
+            "detail": "Read the40 exact finite controls and certificate without rerunning them. General algebra is proved in the report; finite tests are not used as physical applicability evidence. All three full-file hashes and the scientific payload hash match the refreshed manifest. The payload hash is SHA256 of sorted compact JSON after excluding status and verification. All12 recorded dependency hashes also match inspected files."
+          }
+        ],
+        "primary_sources_checked": [
+          {
+            "url": "https://hflav-eos.web.cern.ch/hflav-eos/tau/end-2023/lepton-univ.html",
+            "locus": "equations3\u20138 and correlation table",
+            "role": "Restricted effective-current measurement and its assumptions"
+          },
+          {
+            "url": "https://arxiv.org/html/1008.4884v3",
+            "locus": "table2 Q_phi_l^(3)",
+            "role": "Gauge-invariant nonminimal countercontrol"
+          },
+          {
+            "url": "https://arxiv.org/html/1706.03783v3",
+            "locus": "equation2.2 and AppendixA",
+            "role": "Flavor vertex corrections and four-fermion matching distinction"
+          }
+        ],
+        "nonblocking_notes": [
+          "The scope remains T2: no new kill, decided matrix cell, family count or source prediction follows.",
+          "Future summaries must retain q_aug versus literal observation, common-minimal-current versus full gauge invariance, and accessible-inclusive versus full-amplitude distinctions."
+        ],
+        "artifact_hashes": {
+          "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md": "8eddf7ce4244ba84b9ef64d2e22eb157abe83dd23a0cdf01a3d57bd54f285ec9",
+          "tests/program-focus/two_plus_one_current_probe.py": "775b303d1faaed86fd99688b08cf0e16ff19c59f2a40fd379c54ff6f60fa4e7d",
+          "lab/process/two-plus-one-current-certificates.json": "20bc3a0397aaae41016ff7af4647f69824ceadcb9c25dcec52a8ed0ded28bc6a",
+          "lab/process/two-plus-one-current-data.json#scientific_payload": "228320284fe04ae6b03e7ded576ae54956e199c22731000f4a6ac2d45283b05b"
+        }
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "artifact_hashes": {
+      "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md": "8eddf7ce4244ba84b9ef64d2e22eb157abe83dd23a0cdf01a3d57bd54f285ec9",
+      "tests/program-focus/two_plus_one_current_probe.py": "775b303d1faaed86fd99688b08cf0e16ff19c59f2a40fd379c54ff6f60fa4e7d",
+      "lab/process/two-plus-one-current-certificates.json": "20bc3a0397aaae41016ff7af4647f69824ceadcb9c25dcec52a8ed0ded28bc6a",
+      "lab/process/two-plus-one-current-data.json#scientific_payload": "228320284fe04ae6b03e7ded576ae54956e199c22731000f4a6ac2d45283b05b"
+    }
+  }
+}

@@ -3751,6 +3751,68 @@
         "receipt_ref": "lab/process/bet-cosmology-tensor-stability.json#verification",
         "scope": "41exactcontrols,8finiteLeankernels, fullrowgeometrywritten/reviewed. LCcontext; B rederivation required for matrix/ledger."
       }
+    },
+    {
+      "id": "two-plus-one-current-data-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "tested_statement": "Source2+1 conditional made precise; same-derivative kinetic weights cancel from normalized charges; unequal2+1 singular strengths can leave inclusive lepton ratios universal through mixing. Physical-current/quotient/basis/scale bridge remains unselected; conditional HFLAV interval supplied without GU exclusion.",
+      "signature": {
+        "object": "Source2+1 normalized-current and inclusive-rate applicability",
+        "carrier": "Trace-augmented source q; separately conditional positive three-channel current",
+        "convention": "Independent primal/dual changes; CategoryG not primitivevarpi; full neutrino sum only conditionally",
+        "class": "Invertible same-derivative minimal-current category and separately a positive three-channel comparison with two equal singular strengths. Neither proved physically source-selected or representative of allC.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "lab/sources/transcripts/toe-weinstein-gu-40-years.md",
+          "lab/sources/gu-2021-draft-s11-s12-extraction-2026-08-03.md",
+          "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/source-current-grading-membership-2026-11-12.md",
+          "explorations/conditional-build/krein-order3-observation-label-2026-11-20.md",
+          "lab/process/observation-physical-carrier-custody-2026-11-27.md",
+          "lab/active-research/joe-directed/high-energy-two-plus-one/he1-imposter-separation-invariant-2026-08-14.md",
+          "lab/active-research/joe-directed/high-energy-two-plus-one/cb6-h210-equation916-observed-composition-2026-08-16.md",
+          "explorations/sc-gen53-prediction-seed-currency-reconciliation-2026-08-25.md",
+          "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T2_reviewed",
+      "status_ref": "lab/process/two-plus-one-current-data.json#status",
+      "source_bridge_ref": "lab/process/two-plus-one-current-data.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/two-plus-one-current-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/two_plus_one_current_probe.py"
+      ],
+      "survivors_ref": "lab/process/two-plus-one-current-data.json#follow_through",
+      "reopen_condition_ref": "lab/process/two-plus-one-current-data.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+            "sha256": "8eddf7ce4244ba84b9ef64d2e22eb157abe83dd23a0cdf01a3d57bd54f285ec9"
+          },
+          {
+            "path": "tests/program-focus/two_plus_one_current_probe.py",
+            "sha256": "775b303d1faaed86fd99688b08cf0e16ff19c59f2a40fd379c54ff6f60fa4e7d"
+          },
+          {
+            "path": "lab/process/two-plus-one-current-certificates.json",
+            "sha256": "20bc3a0397aaae41016ff7af4647f69824ceadcb9c25dcec52a8ed0ded28bc6a"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/two_plus_one_current_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/two-plus-one-current-data.json#verification",
+        "scope": "40exact finite controls; conditional matrix proof and source/data review, not physical amplitude verification."
+      }
     }
   ]
 }

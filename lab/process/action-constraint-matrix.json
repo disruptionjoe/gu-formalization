@@ -1371,7 +1371,10 @@
         "explorations/conditional-build/source-symmetry-matching-scope-2026-11-24.md",
         "lab/process/source-class-wave.json",
         "lab/process/hostile-reviews/2026-11-24-source-class-wave-review.md",
-        "Lean/GUFormalization/SourceClassCore.lean"
+        "Lean/GUFormalization/SourceClassCore.lean",
+        "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+        "lab/process/two-plus-one-current-data.json",
+        "tests/program-focus/two_plus_one_current_probe.py"
       ],
       "known": "Exact exterior/coherent difference: Phi[zeta(T_B)] and g zeta(w_B), with formaladjoint/density and normaljets explicit. Fixedvolume coherent fullsplit repair cannot also realize exteriorclosure even with arbitrary metric normalextension; NW/SW tradeoff. Determinant density f=-1/2log|det(g^-1y)| has grad_Gf=t/2 globally and f(section)=0. ActualweightedSW or explicitgradient lowerterm restores sameLCnormaljet minimalclosure; density-only rescaling does not. Fixeddensity current unchanged; rho-weighted current scaledambient butsameonsection. No source-selected adjoint, globaldomain or effective2+1 result.",
       "requirement": "Keep whole-operator phase, closed Fredholm domain and parameter bundle fixed. Pointwise index equality is insufficient for a global family class; control mixed fibre/base twisting and continuous Fredholm-family transport. Boundary-bundle variation alone can carry a nontrivial family class even with fixed differential expression and every numerical index zero. A fixed local symbol does not fix global symmetry-compatible spectral domains. The exact Fourier-family obstruction is representation-valued; repair must preserve the demanded grading and Green data. Fixed-domain multiplier stabilizers and extendible bulk gauge transformations must be checked separately: all offset Fourier cuts have D_k U(r) D_k^-1 stabilizer, while the actual auxiliary metric-fibre end has a mixed odd-K obstruction to stable bulk extension invisible to determinant. In the untwisted product-spin category, mixed integer detection has minimum coefficient rank5; below that, the explicit rank3 characteristic map has zero stable class yet no bulk extension. A commuting same-base real/quaternionic coefficient structure forces b=0; nontrivial bundles and base-covering coflips require separate transfer. Local symbol phase and closed boundary polarization do not establish Fredholmness: the actual B5 massless quotient by the closed full gauge range retains a separated compact-core singular sequence.",
@@ -1432,6 +1435,15 @@
         "grade": "internal scoped T1 symbol-category exclusion; T2 gauge/reality constraints",
         "source_bridge": "conditional",
         "status_effect": "unchanged"
+      },
+      "two_plus_one_current_data_2026_11_28": {
+        "actual_delta": "Source2+1 conditional made precise; same-derivative kinetic weights cancel from normalized charges; unequal2+1 singular strengths can leave inclusive lepton ratios universal through mixing. Physical-current/quotient/basis/scale bridge remains unselected; conditional HFLAV interval supplied without GU exclusion.",
+        "status_effect": "constrained retained; no decidedC, index, source or physical-family verdict",
+        "evidence": [
+          "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+          "lab/process/two-plus-one-current-data.json"
+        ],
+        "next": "Use actual source primitive vertex and two-sided observation/dual descent before testing V_a=K T_a; no new generic charge/branching census. If no new admitted current/quotient tuple is supplied, advance independent B rederivation of LC scalar-tensor result; retain zero-moment gauge carrier prerequisite."
       }
     },
     {
@@ -1829,7 +1841,7 @@
     },
     "LB-LADDER": {
       "zero_delta_streak": 0,
-      "runs": 34,
+      "runs": 35,
       "status": "open"
     }
   },
@@ -2743,7 +2755,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 136,
+    "count": 137,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -3977,6 +3989,15 @@
       "counter_after": 136,
       "lane": "LC-BETS",
       "selection": "Mandatory discovery slot; allbets17runs left; existing full tensor channel highest gating value. COSMOLOGY7to8; no B scientific absorption."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28_e",
+      "item": "two-plus-one-current-data",
+      "counter_before": 136,
+      "counter_after": 137,
+      "lane": "LB-LADDER",
+      "selection": "Priority2+1 physical-response bridge; no LC debit or verdict change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -6916,6 +6937,15 @@
       "owner_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#shiab_flexibility_2026_11_27_s",
       "status": "three proposed alternatives explicitly costed; none instantiated or adopted",
       "baseline": "Existing W2 candidate_choice_budget retained; no transfer of its total to a successor."
+    },
+    "two_plus_one_current_data_2026_11_28": {
+      "source_fixed": "Qualitative higher-regime two-versus-one assertion and primitive varpi arrow",
+      "conditional": "Physical family admission, normalized operative current and mass/flavor alignment",
+      "not_implied": "Nonzero present-day tau universality violation, physicalspin3/2thirdfamily, positive quotient or a minimum magnitude.",
+      "evidence": [
+        "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+        "lab/process/two-plus-one-current-data.json"
+      ]
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7694,5 +7724,14 @@
       "lab/process/wedge-causal-source-response.json"
     ],
     "status_effect": "Conditional benchmark-class exclusion, not a matrix cell/whole-C/source verdict."
+  },
+  "two_plus_one_current_data_2026_11_28": {
+    "target": "X-P2-P3",
+    "tier": "T2",
+    "evidence": [
+      "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "lab/process/two-plus-one-current-data.json"
+    ],
+    "actual_delta": "Source2+1 conditional made precise; same-derivative kinetic weights cancel from normalized charges; unequal2+1 singular strengths can leave inclusive lepton ratios universal through mixing. Physical-current/quotient/basis/scale bridge remains unselected; conditional HFLAV interval supplied without GU exclusion."
   }
 }

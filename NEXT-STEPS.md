@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Source2+1 normalized current and data interface
+
+[Result](explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md) · [Evidence](lab/process/two-plus-one-current-data.json). Common-minimal kinetic weights cancel from normalized charges; a genuine2+1 singular-strength split can leave inclusive ratios universal after mixing. The conditional HFLAV interface needs the actual physical current, family basis and regime.40exact controls; no GU prediction, source/ledger verdict or new choice.
+
 ## 2026-11-28 — Independent tensor cosmology channel
 
 [LC result](explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md) · [Evidence](lab/process/bet-cosmology-tensor-stability.json). The fixed nonzero quadratic ratio cannot stabilize both local scalar and tensor deSitter modes. Positive moments force tensor growth above2H; signed scalar health does not supply tensor health. Pure Einstein and changed physical-domain/ratio routes remain.41exactcontrols,8finiteLeancores; no scientific matrix or physics-ledger absorption.
