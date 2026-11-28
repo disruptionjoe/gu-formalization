@@ -121,6 +121,11 @@
       "delta_id": "GU-LOCALIZED-GRAVITY-RESPONSE-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-localized-gravity-response-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-RESONANT-CURRENT-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-resonant-current-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

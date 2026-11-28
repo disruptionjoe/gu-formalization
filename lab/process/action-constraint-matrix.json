@@ -1374,7 +1374,10 @@
         "Lean/GUFormalization/SourceClassCore.lean",
         "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
         "lab/process/two-plus-one-current-data.json",
-        "tests/program-focus/two_plus_one_current_probe.py"
+        "tests/program-focus/two_plus_one_current_probe.py",
+        "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+        "lab/process/two-plus-one-resonant-current.json",
+        "tests/program-focus/two_plus_one_resonant_current_probe.py"
       ],
       "known": "Exact exterior/coherent difference: Phi[zeta(T_B)] and g zeta(w_B), with formaladjoint/density and normaljets explicit. Fixedvolume coherent fullsplit repair cannot also realize exteriorclosure even with arbitrary metric normalextension; NW/SW tradeoff. Determinant density f=-1/2log|det(g^-1y)| has grad_Gf=t/2 globally and f(section)=0. ActualweightedSW or explicitgradient lowerterm restores sameLCnormaljet minimalclosure; density-only rescaling does not. Fixeddensity current unchanged; rho-weighted current scaledambient butsameonsection. No source-selected adjoint, globaldomain or effective2+1 result.",
       "requirement": "Keep whole-operator phase, closed Fredholm domain and parameter bundle fixed. Pointwise index equality is insufficient for a global family class; control mixed fibre/base twisting and continuous Fredholm-family transport. Boundary-bundle variation alone can carry a nontrivial family class even with fixed differential expression and every numerical index zero. A fixed local symbol does not fix global symmetry-compatible spectral domains. The exact Fourier-family obstruction is representation-valued; repair must preserve the demanded grading and Green data. Fixed-domain multiplier stabilizers and extendible bulk gauge transformations must be checked separately: all offset Fourier cuts have D_k U(r) D_k^-1 stabilizer, while the actual auxiliary metric-fibre end has a mixed odd-K obstruction to stable bulk extension invisible to determinant. In the untwisted product-spin category, mixed integer detection has minimum coefficient rank5; below that, the explicit rank3 characteristic map has zero stable class yet no bulk extension. A commuting same-base real/quaternionic coefficient structure forces b=0; nontrivial bundles and base-covering coflips require separate transfer. Local symbol phase and closed boundary polarization do not establish Fredholmness: the actual B5 massless quotient by the closed full gauge range retains a separated compact-core singular sequence.",
@@ -1444,6 +1447,15 @@
           "lab/process/two-plus-one-current-data.json"
         ],
         "next": "Use actual source primitive vertex and two-sided observation/dual descent before testing V_a=K T_a; no new generic charge/branching census. If no new admitted current/quotient tuple is supplied, advance independent B rederivation of LC scalar-tensor result; retain zero-moment gauge carrier prerequisite."
+      },
+      "two_plus_one_resonant_current_2026_11_28": {
+        "actual_delta": "Actual resonant hidden image has zero imposter amplitude and is self-null in both compatible K95 forms. A matched scalar-containing reference probe has nonzero complete normal current: NW=-16i/15, NE=4i/3, total 4i/15; horizontal total 0. Free paired band-limited initial data supply a reference solution test, not a source-selected physical current or third-family prediction.",
+        "status_effect": "Constrained status retained; no decided-C, index, family or source verdict.",
+        "evidence": [
+          "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+          "lab/process/two-plus-one-resonant-current.json"
+        ],
+        "next": "Counter 139 mandates LC. BET-2PLUS1 and BET-MASS-GAP tie at 17 runs remaining; COSMOLOGY has 16. Prefer BET-2PLUS1: test whether a stationary conserved positive quotient on the actual fermion Jordan packets can preserve the complete primitive current. Reuse the PSD-Jordan lemma, then test both current annihilator sides, including SW/SE and actual free duals; the present left detector does not prove a right detector or identify a physical Riesz map. A compatible quotient is a scoped survivor; incompatible current descent excludes only the declared reference quotient class; an unselected dual/domain remains a named bridge, not a GU verdict. One bounded LC wave, subject to its normal admission/review. Consumed raw-span, constant-weight and stationary-graph tests stay closed."
       }
     },
     {
@@ -1841,7 +1853,7 @@
     },
     "LB-LADDER": {
       "zero_delta_streak": 0,
-      "runs": 35,
+      "runs": 36,
       "status": "open"
     }
   },
@@ -2755,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 138,
+    "count": 139,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4007,6 +4019,15 @@
       "counter_after": 138,
       "lane": "LB-CLASS",
       "selection": "New compact sourced all-row class delta; B rederivation, no LC debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28_f",
+      "item": "two-plus-one-resonant-current",
+      "counter_before": 138,
+      "counter_after": 139,
+      "lane": "LB-LADDER",
+      "selection": "Actual source current/provenance and matched reference probe; no LC absorption or verdict change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -6963,6 +6984,15 @@
         "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
         "lab/process/localized-gravity-response.json"
       ]
+    },
+    "two_plus_one_resonant_current_2026_11_28": {
+      "source_fixed": "Full-parent primitive varpi, independent fields and NE arrow.",
+      "reconstruction": "Matched weighted wedge/SE, K95 tensor pairing and constant-coefficient tangential domain.",
+      "physical_open": "Barred readout/current projection, normal-probe admission, mass-family map and regime.",
+      "evidence": [
+        "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+        "lab/process/two-plus-one-resonant-current.json"
+      ]
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7763,5 +7793,15 @@
       "lab/process/localized-gravity-response.json"
     ],
     "status_effect": "No cell,wholeC,source orledger verdict change"
+  },
+  "two_plus_one_resonant_current_2026_11_28": {
+    "status": "internal_T2_reviewed",
+    "target": "X-P2-P3",
+    "tier": "T2",
+    "evidence": [
+      "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+      "lab/process/two-plus-one-resonant-current.json"
+    ],
+    "actual_delta": "Actual resonant hidden image has zero imposter amplitude and is self-null in both compatible K95 forms. A matched scalar-containing reference probe has nonzero complete normal current: NW=-16i/15, NE=4i/3, total 4i/15; horizontal total 0. Free paired band-limited initial data supply a reference solution test, not a source-selected physical current or third-family prediction."
   }
 }

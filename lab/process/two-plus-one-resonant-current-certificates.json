@@ -1,0 +1,311 @@
+{
+  "status": "PASS",
+  "count": 110,
+  "checks": {
+    "accepted dependency tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": true,
+    "accepted dependency tests/program-focus/evolution_complement_probe.py": true,
+    "accepted dependency explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md": true,
+    "accepted dependency explorations/conditional-build/source-weak-action-transport-2026-11-13.md": true,
+    "native K95 normal Gram": true,
+    "cached accepted spinor nonzero": true,
+    "accepted raw forcing normal gamma trace": true,
+    "alpha coefficient Hermitian": true,
+    "alpha involution": true,
+    "accepted exact resonant receiver": true,
+    "accepted nine-copy norm": true,
+    "reconstructed hidden trace zero": true,
+    "accepted R3 nonzero": true,
+    "covariant resonant characteristic 0": true,
+    "covariant resonant characteristic 1": true,
+    "covariant resonant characteristic 2": true,
+    "covariant resonant characteristic 3": true,
+    "covariant resonant characteristic 4": true,
+    "covariant resonant characteristic 5": true,
+    "covariant resonant characteristic 6": true,
+    "covariant resonant characteristic 7": true,
+    "covariant resonant characteristic 8": true,
+    "covariant resonant characteristic 9": true,
+    "S4 imposter amplitude 2": true,
+    "S1 horizontal RS kernel 2": true,
+    "S1 normal RS kernel 2": true,
+    "S1 horizontal reconstruction 2": true,
+    "S1 normal reconstruction 2": true,
+    "S4 imposter amplitude 7": true,
+    "S1 horizontal RS kernel 7": true,
+    "S1 normal RS kernel 7": true,
+    "S1 horizontal reconstruction 7": true,
+    "S1 normal reconstruction 7": true,
+    "actual imposter extractor vanishes on R": true,
+    "imposter normal trace minus input": true,
+    "imposter ambient trace zero": true,
+    "primary_minus Hermitian": true,
+    "primary_minus involution": true,
+    "primary_minus vector adjoint 0": true,
+    "primary_minus vector adjoint 1": true,
+    "primary_minus vector adjoint 2": true,
+    "primary_minus vector adjoint 3": true,
+    "primary_minus vector adjoint 4": true,
+    "primary_minus vector adjoint 5": true,
+    "primary_minus vector adjoint 6": true,
+    "primary_minus vector adjoint 7": true,
+    "primary_minus vector adjoint 8": true,
+    "primary_minus vector adjoint 9": true,
+    "primary_minus vector adjoint 10": true,
+    "primary_minus vector adjoint 11": true,
+    "primary_minus vector adjoint 12": true,
+    "primary_minus vector adjoint 13": true,
+    "primary_minus alpha is Krein-skew": true,
+    "primary_minus central iI allowed": true,
+    "primary_minus resonant selfpair zero": true,
+    "primary_minus nu opposite characteristic": true,
+    "primary_minus same characteristic central NE zero": true,
+    "primary_minus opposite central NE exact norm identity": true,
+    "primary_minus opposite central NE nonzero": true,
+    "primary_minus phase rotation follows complex linearity": true,
+    "primary_minus phase rotated NE real": true,
+    "primary_minus phase rotated NE real-part nonzero": true,
+    "primary_minus free observed opposite mode": true,
+    "primary_minus actual scalar coordinate": true,
+    "primary_minus free branch has nonzero normal trace": true,
+    "primary_minus free branch full ambient trace": true,
+    "primary_minus full normal vertex exactly one fifth NE": true,
+    "primary_minus normal NW cancels four fifths NE": true,
+    "primary_minus full normal current nonzero": true,
+    "primary_minus full normal wedge current factor two": true,
+    "primary_minus phase rotated full current real": true,
+    "primary_minus phase rotated full current real-part nonzero": true,
+    "primary_minus full horizontal current zero": true,
+    "comparator_plus Hermitian": true,
+    "comparator_plus involution": true,
+    "comparator_plus vector adjoint 0": true,
+    "comparator_plus vector adjoint 1": true,
+    "comparator_plus vector adjoint 2": true,
+    "comparator_plus vector adjoint 3": true,
+    "comparator_plus vector adjoint 4": true,
+    "comparator_plus vector adjoint 5": true,
+    "comparator_plus vector adjoint 6": true,
+    "comparator_plus vector adjoint 7": true,
+    "comparator_plus vector adjoint 8": true,
+    "comparator_plus vector adjoint 9": true,
+    "comparator_plus vector adjoint 10": true,
+    "comparator_plus vector adjoint 11": true,
+    "comparator_plus vector adjoint 12": true,
+    "comparator_plus vector adjoint 13": true,
+    "comparator_plus alpha is Krein-skew": true,
+    "comparator_plus central iI allowed": true,
+    "comparator_plus resonant selfpair zero": true,
+    "comparator_plus nu opposite characteristic": true,
+    "comparator_plus same characteristic central NE zero": true,
+    "comparator_plus opposite central NE exact norm identity": true,
+    "comparator_plus opposite central NE nonzero": true,
+    "comparator_plus phase rotation follows complex linearity": true,
+    "comparator_plus phase rotated NE real": true,
+    "comparator_plus phase rotated NE real-part nonzero": true,
+    "comparator_plus free observed opposite mode": true,
+    "comparator_plus actual scalar coordinate": true,
+    "comparator_plus free branch has nonzero normal trace": true,
+    "comparator_plus free branch full ambient trace": true,
+    "comparator_plus full normal vertex exactly one fifth NE": true,
+    "comparator_plus normal NW cancels four fifths NE": true,
+    "comparator_plus full normal current nonzero": true,
+    "comparator_plus full normal wedge current factor two": true,
+    "comparator_plus phase rotated full current real": true,
+    "comparator_plus phase rotated full current real-part nonzero": true,
+    "comparator_plus full horizontal current zero": true
+  },
+  "detectors": {
+    "primary_minus": {
+      "normal_index": 3,
+      "normal_Gram": "2",
+      "R_component_norm_squared": "8/3",
+      "NE_opposite_character_coefficient": "4*I/3",
+      "NE_same_character_coefficient": "0",
+      "phase_i_NE_coefficient": "-4/3",
+      "phase_i_full_normal_coefficient": "-4/15",
+      "primitive_covector": "adapted normal coframe component n=3 / ambient a=7; c(xi)=gamma_7/2",
+      "R_selfpair": "0",
+      "full_unit_wedge_vertex": {
+        "7": {
+          "NW": "-16*I/15",
+          "NE": "4*I/3",
+          "total": "4*I/15"
+        },
+        "1": {
+          "NW": "0",
+          "NE": "0",
+          "total": "0"
+        }
+      },
+      "nu_support": [
+        [
+          64,
+          "-1/2"
+        ],
+        [
+          67,
+          "1/2"
+        ],
+        [
+          69,
+          "-sqrt(6)/6 + sqrt(3)*I/6"
+        ],
+        [
+          70,
+          "sqrt(6)/6 - sqrt(3)*I/6"
+        ],
+        [
+          73,
+          "-1/6 - sqrt(2)*I/6"
+        ],
+        [
+          74,
+          "1/6 + sqrt(2)*I/6"
+        ],
+        [
+          76,
+          "-sqrt(3)*I/6"
+        ],
+        [
+          79,
+          "sqrt(3)*I/6"
+        ],
+        [
+          81,
+          "1/2"
+        ],
+        [
+          82,
+          "1/2"
+        ],
+        [
+          84,
+          "-sqrt(6)/6 + sqrt(3)*I/6"
+        ],
+        [
+          87,
+          "-sqrt(6)/6 + sqrt(3)*I/6"
+        ],
+        [
+          88,
+          "-1/6 - sqrt(2)*I/6"
+        ],
+        [
+          91,
+          "-1/6 - sqrt(2)*I/6"
+        ],
+        [
+          93,
+          "sqrt(3)*I/6"
+        ],
+        [
+          94,
+          "sqrt(3)*I/6"
+        ]
+      ]
+    },
+    "comparator_plus": {
+      "normal_index": 3,
+      "normal_Gram": "2",
+      "R_component_norm_squared": "8/3",
+      "NE_opposite_character_coefficient": "4*I/3",
+      "NE_same_character_coefficient": "0",
+      "phase_i_NE_coefficient": "-4/3",
+      "phase_i_full_normal_coefficient": "-4/15",
+      "primitive_covector": "adapted normal coframe component n=3 / ambient a=7; c(xi)=gamma_7/2",
+      "R_selfpair": "0",
+      "full_unit_wedge_vertex": {
+        "7": {
+          "NW": "-16*I/15",
+          "NE": "4*I/3",
+          "total": "4*I/15"
+        },
+        "1": {
+          "NW": "0",
+          "NE": "0",
+          "total": "0"
+        }
+      },
+      "nu_support": [
+        [
+          64,
+          "-I/2"
+        ],
+        [
+          67,
+          "I/2"
+        ],
+        [
+          69,
+          "I*(-sqrt(6) + sqrt(3)*I)/6"
+        ],
+        [
+          70,
+          "sqrt(3)/6 + sqrt(6)*I/6"
+        ],
+        [
+          73,
+          "sqrt(2)/6 - I/6"
+        ],
+        [
+          74,
+          "-sqrt(2)/6 + I/6"
+        ],
+        [
+          76,
+          "sqrt(3)/6"
+        ],
+        [
+          79,
+          "-sqrt(3)/6"
+        ],
+        [
+          81,
+          "I/2"
+        ],
+        [
+          82,
+          "I/2"
+        ],
+        [
+          84,
+          "I*(-sqrt(6) + sqrt(3)*I)/6"
+        ],
+        [
+          87,
+          "I*(-sqrt(6) + sqrt(3)*I)/6"
+        ],
+        [
+          88,
+          "sqrt(2)/6 - I/6"
+        ],
+        [
+          91,
+          "sqrt(2)/6 - I/6"
+        ],
+        [
+          93,
+          "-sqrt(3)/6"
+        ],
+        [
+          94,
+          "-sqrt(3)/6"
+        ]
+      ]
+    }
+  },
+  "scope": "Actual accepted K95 resonant hidden image, full-parent primitive central NE bilinear, fixed nondegenerate pointwise tensor forms. Independent barred assignment; unforced opposite observed scalar-containing branch at unit weights.",
+  "limits": [
+    "Raw full-parent spanning result was already implied by Nov13; this is a new witness/pairing binding, not a new class kill.",
+    "Resonant packet alone has nu=0; NE detector requires an independently supplied scalar input.",
+    "Full NW+NE current is calculated only for the declared unit-wedge completed reference; its particular NW member is not source-selected.",
+    "A paired barred assignment is not a proved complete on-shell adjoint trajectory or physical state.",
+    "An explicit real-part phase control does not identify the source complex Euler covector with a measured real charge.",
+    "No weak-only, physical current, family, positivity or hidden-to-observed feedback claim."
+  ],
+  "input_sha256": {
+    "lab/process/fermion-response-certificates.json": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+    "tests/program-focus/fermion_response_probe.py": "c1f6613baf13ae229d500a7e936bd270646d299aaf1386703aeda6de79a2dfb5",
+    "tests/program-focus/source_adjoint_spinless_probe.py": "6f1ea621320ee89089b5c3802d8e010f600481c68c7f2001c7c27f06b50c3cfa",
+    "explorations/conditional-build/source-prescription-current-2026-11-13.md": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+  }
+}

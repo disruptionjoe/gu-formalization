@@ -3874,6 +3874,67 @@
         "receipt_ref": "lab/process/localized-gravity-response.json#verification",
         "scope": "74exact finite controls,8Lean kernels; general geometry/PDE written reviewed. Physical source transfer conditional."
       }
+    },
+    {
+      "id": "two-plus-one-resonant-current-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+      "tested_statement": "Actual resonant hidden image has zero imposter amplitude and is self-null in both compatible K95 forms. A matched scalar-containing reference probe has nonzero complete normal current: NW=-16i/15, NE=4i/3, total 4i/15; horizontal total 0. Free paired band-limited initial data supply a reference solution test, not a source-selected physical current or third-family prediction.",
+      "signature": {
+        "object": "Matched full reference current on the accepted resonant normal gamma kernel.",
+        "carrier": "Full Dirac K95 normal one-form + scalar; independent bars.",
+        "convention": "Kminus primary/Kplus comparator, normal versus H central varpi, full NW+NE on the common free branch.",
+        "class": "Existing completed K95 flat-section F=U=0,b=H weighted wedge/reciprocal SE reference; nonzero constant chiral weights, full complex Dirac carrier and independent bars; declared nondegenerate tensor K\u00b1 forms; source full-parent central primitive varpi. Free constant-coefficient band-limited column/dual solutions, with an external primitive probe at first bilinear order.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "lab/sources/gu-2021-draft-s11-s12-extraction-2026-08-03.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+          "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
+          "explorations/conditional-build/bet-2plus1-unitary-dual-closure-2026-11-27.md",
+          "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+          "lab/process/fermion-response-certificates.json",
+          "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+          "tests/program-focus/source_adjoint_spinless_probe.py"
+        ]
+      },
+      "attributed_status": "internal_T2_reviewed",
+      "status_ref": "lab/process/two-plus-one-resonant-current.json#status",
+      "source_bridge_ref": "lab/process/two-plus-one-resonant-current.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/two-plus-one-resonant-current-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/two_plus_one_resonant_current_probe.py"
+      ],
+      "survivors_ref": "lab/process/two-plus-one-resonant-current.json#survivors",
+      "reopen_condition_ref": "lab/process/two-plus-one-resonant-current.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+            "sha256": "5a5122d4f9d37264c0184592b9182069d4e68323254eb89e5e42944e07d4162f"
+          },
+          {
+            "path": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+            "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+          },
+          {
+            "path": "lab/process/two-plus-one-resonant-current-certificates.json",
+            "sha256": "1c1511ef354c9892a6e1ab1365c2054eaffcc62c0d07641bf047cb3972b45aba"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/two_plus_one_resonant_current_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/two-plus-one-resonant-current.json#verification",
+        "scope": "110 exact controls; written weighted and band-limited paired-solution argument; physical admission not proved."
+      }
     }
   ]
 }

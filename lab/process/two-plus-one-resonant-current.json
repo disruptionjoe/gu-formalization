@@ -1,0 +1,543 @@
+{
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "590213497b5d6ab64ea5095e27d87c67d58ef9af",
+  "status": "internal_T2_reviewed",
+  "report_ref": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+  "program_target": "X-P2-P3",
+  "tier": "T2",
+  "lane": "LB-LADDER",
+  "expected_delta": "Bind actual provenance, paired null resonance and complete current; retain current-detection cancellation controls and source-physical limits.",
+  "actual_delta": "Actual resonant hidden image has zero imposter amplitude and is self-null in both compatible K95 forms. A matched scalar-containing reference probe has nonzero complete normal current: NW=-16i/15, NE=4i/3, total 4i/15; horizontal total 0. Free paired band-limited initial data supply a reference solution test, not a source-selected physical current or third-family prediction.",
+  "class_covered": "Existing completed K95 flat-section F=U=0,b=H weighted wedge/reciprocal SE reference; nonzero constant chiral weights, full complex Dirac carrier and independent bars; declared nondegenerate tensor K\u00b1 forms; source full-parent central primitive varpi. Free constant-coefficient band-limited column/dual solutions, with an external primitive probe at first bilinear order.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source fixes full-parent primitive varpi and NE arrow; specific NW/SE reference, density/dual/current readout, physical domain, allowed normal probes and family/regime map are not source-selected."
+  },
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical current/readout, independent barred domain and allowed normal connection probes plus mass-family/regime identification.",
+  "class_C_representativeness": "A declared weighted reference family and its local current; not all C or source-selected physical 2+1.",
+  "results": {
+    "provenance": "zeta=jYtau+Ihateta+rH+kN; eta=beta-2tau/7. Accepted resonance is pure kN with beta=tau=eta=0. Ihateta has normal trace -eta and nonzero horizontal observation.",
+    "primitive": "Source NE output xi tensor rho(T)nu gives etaNE=(5/7)cHxiH u-(2/7)cNxiN u; these fixed linear labels are not physical couplings.",
+    "pairing": "alpha\u2020K=-Kalpha in both forms; the resonant plus character is self-null, not a radical. Opposite-character nu=KR3 detects it; the same character gives zero.",
+    "fullcurrent": "On the common branch zeta=JNv,nu=10Wsharpv, the total normal vertex is 2iB1(R,xiWsharpv); horizontal 0. NW -8 and NE +10 give partial cancellation, not full cancellation.",
+    "exact": "At unit weights, n3,d3=2,||R3||\u00b2=8/3: NE 4i/3, NW -16i/15, total 4i/15. Probe phase i yields real -4/15. Values are basis-normalized diagnostics, not coupling predictions.",
+    "domain": "The translation-constant, time-invertible reference and its formal dual admit arbitrary smooth compact Fourier initial data. Barred R need not remain hidden; current at a Cauchy time and a compact external variation suffice. This is not a fully coupled boson-fermion on-shell test."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Exact label separation and native paired-character detector",
+      "Complete-current partial cancellation and horizontal-zero control",
+      "Matched free-reference initial data/adjoint and packet argument under the declared constant-coefficient domain"
+    ],
+    "RULED_OUT": [
+      "Inference from this resonance to the label-attached imposter",
+      "Inference from self-nullness to full-current invisibility",
+      "Omitting NW while treating the actual scalar-containing branch as the total current"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Physical hidden quotient/current and weak-only response",
+      "Localization profile, mass/mixing sum rule, third-family interaction or energy threshold",
+      "Positive physical norm, source-GU falsification and hidden-to-observed feedback"
+    ]
+  },
+  "hypotheses_28f": {
+    "H-A": "A normal index does not fix spatial support; actual native observation/domain must require the profile before localization applies.",
+    "H-B": "No mass relation follows from the linear label decomposition; Koide/U2 targets are neither derived nor excluded.",
+    "H-C": "Hidden resonance is current-visible in the reference but is not the imposter. Physical readout and normal-probe admission remain next.",
+    "H-D": "Primitive provenance-resolved response is not a normalized family vertex; existing mixing/current controls are retained."
+  },
+  "survivors": [
+    "Physical readout restricting or transforming barred states, normal variation or current projection",
+    "Different NW/SE, density, real form or physical domain",
+    "Effective 2+1 high-regime claim and universal current at low energy",
+    "Original observed autonomy on the reference; current detection is not a feedback proof"
+  ],
+  "choice_budget": {
+    "new_adopted_families": 0,
+    "new_action_variants": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not a count of all GU parameters."
+  },
+  "selection": {
+    "mandatory_basis": "Counter 138 ordinary B, Joe28e/f and the current map; no open T1 or ready packet.",
+    "reuse": "Full-parent raw span/current rank was already implied by Nov13; no new credit. The new matched current includes native R, K\u00b1, the actual free column and NW cancellation.",
+    "source_relevance": "A sharper actual 2+1 current/physical-quotient bridge without guessing a new interaction.",
+    "shared_prerequisites": [
+      "Barred physical readout",
+      "Normal primitive-variation admission",
+      "Normalized family current and regime"
+    ],
+    "strongest_alternative": "Gravity physical-source adapter is currently unselected; next LC cadence is unchanged.",
+    "expected_vs_actual": "The full-current test found partial rather than total cancellation; interpretation must separate hidden resonance and imposter.",
+    "cost": "One bounded T2 wave, 110 exact controls/replay, independent review and 9 gates; no new Lean or kill."
+  },
+  "follow_through": {
+    "consumed": [
+      "Raw full-parent visibility reproof",
+      "Constant-weight resweep",
+      "Normal-leg to resonant-imposter identification",
+      "NE-only total-current test on the common branch"
+    ],
+    "next": "Counter 139 mandates LC. BET-2PLUS1 and BET-MASS-GAP tie at 17 runs remaining; COSMOLOGY has 16. Prefer BET-2PLUS1: test whether a stationary conserved positive quotient on the actual fermion Jordan packets can preserve the complete primitive current. Reuse the PSD-Jordan lemma, then test both current annihilator sides, including SW/SE and actual free duals; the present left detector does not prove a right detector or identify a physical Riesz map. A compatible quotient is a scoped survivor; incompatible current descent excludes only the declared reference quotient class; an unselected dual/domain remains a named bridge, not a GU verdict. One bounded LC wave, subject to its normal admission/review. Consumed raw-span, constant-weight and stationary-graph tests stay closed.",
+    "retrospective": "Resolve actual provenance and the complete current before assigning a family effect; self-nullness is not a radical. Free adjoint initial data do not mean pure hidden bars for all time."
+  },
+  "accounting": {
+    "counter_before": 138,
+    "counter_after": 139,
+    "LB_LADDER_before": 35,
+    "LB_LADDER_after": 36,
+    "discovery_bet_debit": 0,
+    "ledger_verdict_changes": 0
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s11-s12-extraction-2026-08-03.md",
+      "sha256": "178fe9f63f1c295b4a0c0d921b626fa279b52570e808811dbf5a2fa0eed0ed2d"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
+      "sha256": "e703070c924bc75fda2b4c0af7c3d637392a453396406e9e8f5dd5320c2e4724"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
+      "sha256": "4ea2f23e14c81947286904cf9baf0a483e050b17b04a675fa998360ce7231df0"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-unitary-dual-closure-2026-11-27.md",
+      "sha256": "49dd8fd7622cf65e6216da42d27ee71d7bf4a423c432454534591bdba59e6771"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    },
+    {
+      "ref": "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
+      "sha256": "8eddf7ce4244ba84b9ef64d2e22eb157abe83dd23a0cdf01a3d57bd54f285ec9"
+    },
+    {
+      "ref": "tests/program-focus/source_adjoint_spinless_probe.py",
+      "sha256": "6f1ea621320ee89089b5c3802d8e010f600481c68c7f2001c7c27f06b50c3cfa"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+    "certificate_ref": "lab/process/two-plus-one-resonant-current-certificates.json",
+    "controls": {
+      "status": "PASS",
+      "count": 110,
+      "checks": {
+        "accepted dependency tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": true,
+        "accepted dependency tests/program-focus/evolution_complement_probe.py": true,
+        "accepted dependency explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md": true,
+        "accepted dependency explorations/conditional-build/source-weak-action-transport-2026-11-13.md": true,
+        "native K95 normal Gram": true,
+        "cached accepted spinor nonzero": true,
+        "accepted raw forcing normal gamma trace": true,
+        "alpha coefficient Hermitian": true,
+        "alpha involution": true,
+        "accepted exact resonant receiver": true,
+        "accepted nine-copy norm": true,
+        "reconstructed hidden trace zero": true,
+        "accepted R3 nonzero": true,
+        "covariant resonant characteristic 0": true,
+        "covariant resonant characteristic 1": true,
+        "covariant resonant characteristic 2": true,
+        "covariant resonant characteristic 3": true,
+        "covariant resonant characteristic 4": true,
+        "covariant resonant characteristic 5": true,
+        "covariant resonant characteristic 6": true,
+        "covariant resonant characteristic 7": true,
+        "covariant resonant characteristic 8": true,
+        "covariant resonant characteristic 9": true,
+        "S4 imposter amplitude 2": true,
+        "S1 horizontal RS kernel 2": true,
+        "S1 normal RS kernel 2": true,
+        "S1 horizontal reconstruction 2": true,
+        "S1 normal reconstruction 2": true,
+        "S4 imposter amplitude 7": true,
+        "S1 horizontal RS kernel 7": true,
+        "S1 normal RS kernel 7": true,
+        "S1 horizontal reconstruction 7": true,
+        "S1 normal reconstruction 7": true,
+        "actual imposter extractor vanishes on R": true,
+        "imposter normal trace minus input": true,
+        "imposter ambient trace zero": true,
+        "primary_minus Hermitian": true,
+        "primary_minus involution": true,
+        "primary_minus vector adjoint 0": true,
+        "primary_minus vector adjoint 1": true,
+        "primary_minus vector adjoint 2": true,
+        "primary_minus vector adjoint 3": true,
+        "primary_minus vector adjoint 4": true,
+        "primary_minus vector adjoint 5": true,
+        "primary_minus vector adjoint 6": true,
+        "primary_minus vector adjoint 7": true,
+        "primary_minus vector adjoint 8": true,
+        "primary_minus vector adjoint 9": true,
+        "primary_minus vector adjoint 10": true,
+        "primary_minus vector adjoint 11": true,
+        "primary_minus vector adjoint 12": true,
+        "primary_minus vector adjoint 13": true,
+        "primary_minus alpha is Krein-skew": true,
+        "primary_minus central iI allowed": true,
+        "primary_minus resonant selfpair zero": true,
+        "primary_minus nu opposite characteristic": true,
+        "primary_minus same characteristic central NE zero": true,
+        "primary_minus opposite central NE exact norm identity": true,
+        "primary_minus opposite central NE nonzero": true,
+        "primary_minus phase rotation follows complex linearity": true,
+        "primary_minus phase rotated NE real": true,
+        "primary_minus phase rotated NE real-part nonzero": true,
+        "primary_minus free observed opposite mode": true,
+        "primary_minus actual scalar coordinate": true,
+        "primary_minus free branch has nonzero normal trace": true,
+        "primary_minus free branch full ambient trace": true,
+        "primary_minus full normal vertex exactly one fifth NE": true,
+        "primary_minus normal NW cancels four fifths NE": true,
+        "primary_minus full normal current nonzero": true,
+        "primary_minus full normal wedge current factor two": true,
+        "primary_minus phase rotated full current real": true,
+        "primary_minus phase rotated full current real-part nonzero": true,
+        "primary_minus full horizontal current zero": true,
+        "comparator_plus Hermitian": true,
+        "comparator_plus involution": true,
+        "comparator_plus vector adjoint 0": true,
+        "comparator_plus vector adjoint 1": true,
+        "comparator_plus vector adjoint 2": true,
+        "comparator_plus vector adjoint 3": true,
+        "comparator_plus vector adjoint 4": true,
+        "comparator_plus vector adjoint 5": true,
+        "comparator_plus vector adjoint 6": true,
+        "comparator_plus vector adjoint 7": true,
+        "comparator_plus vector adjoint 8": true,
+        "comparator_plus vector adjoint 9": true,
+        "comparator_plus vector adjoint 10": true,
+        "comparator_plus vector adjoint 11": true,
+        "comparator_plus vector adjoint 12": true,
+        "comparator_plus vector adjoint 13": true,
+        "comparator_plus alpha is Krein-skew": true,
+        "comparator_plus central iI allowed": true,
+        "comparator_plus resonant selfpair zero": true,
+        "comparator_plus nu opposite characteristic": true,
+        "comparator_plus same characteristic central NE zero": true,
+        "comparator_plus opposite central NE exact norm identity": true,
+        "comparator_plus opposite central NE nonzero": true,
+        "comparator_plus phase rotation follows complex linearity": true,
+        "comparator_plus phase rotated NE real": true,
+        "comparator_plus phase rotated NE real-part nonzero": true,
+        "comparator_plus free observed opposite mode": true,
+        "comparator_plus actual scalar coordinate": true,
+        "comparator_plus free branch has nonzero normal trace": true,
+        "comparator_plus free branch full ambient trace": true,
+        "comparator_plus full normal vertex exactly one fifth NE": true,
+        "comparator_plus normal NW cancels four fifths NE": true,
+        "comparator_plus full normal current nonzero": true,
+        "comparator_plus full normal wedge current factor two": true,
+        "comparator_plus phase rotated full current real": true,
+        "comparator_plus phase rotated full current real-part nonzero": true,
+        "comparator_plus full horizontal current zero": true
+      },
+      "detectors": {
+        "primary_minus": {
+          "normal_index": 3,
+          "normal_Gram": "2",
+          "R_component_norm_squared": "8/3",
+          "NE_opposite_character_coefficient": "4*I/3",
+          "NE_same_character_coefficient": "0",
+          "phase_i_NE_coefficient": "-4/3",
+          "phase_i_full_normal_coefficient": "-4/15",
+          "primitive_covector": "adapted normal coframe component n=3 / ambient a=7; c(xi)=gamma_7/2",
+          "R_selfpair": "0",
+          "full_unit_wedge_vertex": {
+            "7": {
+              "NW": "-16*I/15",
+              "NE": "4*I/3",
+              "total": "4*I/15"
+            },
+            "1": {
+              "NW": "0",
+              "NE": "0",
+              "total": "0"
+            }
+          },
+          "nu_support": [
+            [
+              64,
+              "-1/2"
+            ],
+            [
+              67,
+              "1/2"
+            ],
+            [
+              69,
+              "-sqrt(6)/6 + sqrt(3)*I/6"
+            ],
+            [
+              70,
+              "sqrt(6)/6 - sqrt(3)*I/6"
+            ],
+            [
+              73,
+              "-1/6 - sqrt(2)*I/6"
+            ],
+            [
+              74,
+              "1/6 + sqrt(2)*I/6"
+            ],
+            [
+              76,
+              "-sqrt(3)*I/6"
+            ],
+            [
+              79,
+              "sqrt(3)*I/6"
+            ],
+            [
+              81,
+              "1/2"
+            ],
+            [
+              82,
+              "1/2"
+            ],
+            [
+              84,
+              "-sqrt(6)/6 + sqrt(3)*I/6"
+            ],
+            [
+              87,
+              "-sqrt(6)/6 + sqrt(3)*I/6"
+            ],
+            [
+              88,
+              "-1/6 - sqrt(2)*I/6"
+            ],
+            [
+              91,
+              "-1/6 - sqrt(2)*I/6"
+            ],
+            [
+              93,
+              "sqrt(3)*I/6"
+            ],
+            [
+              94,
+              "sqrt(3)*I/6"
+            ]
+          ]
+        },
+        "comparator_plus": {
+          "normal_index": 3,
+          "normal_Gram": "2",
+          "R_component_norm_squared": "8/3",
+          "NE_opposite_character_coefficient": "4*I/3",
+          "NE_same_character_coefficient": "0",
+          "phase_i_NE_coefficient": "-4/3",
+          "phase_i_full_normal_coefficient": "-4/15",
+          "primitive_covector": "adapted normal coframe component n=3 / ambient a=7; c(xi)=gamma_7/2",
+          "R_selfpair": "0",
+          "full_unit_wedge_vertex": {
+            "7": {
+              "NW": "-16*I/15",
+              "NE": "4*I/3",
+              "total": "4*I/15"
+            },
+            "1": {
+              "NW": "0",
+              "NE": "0",
+              "total": "0"
+            }
+          },
+          "nu_support": [
+            [
+              64,
+              "-I/2"
+            ],
+            [
+              67,
+              "I/2"
+            ],
+            [
+              69,
+              "I*(-sqrt(6) + sqrt(3)*I)/6"
+            ],
+            [
+              70,
+              "sqrt(3)/6 + sqrt(6)*I/6"
+            ],
+            [
+              73,
+              "sqrt(2)/6 - I/6"
+            ],
+            [
+              74,
+              "-sqrt(2)/6 + I/6"
+            ],
+            [
+              76,
+              "sqrt(3)/6"
+            ],
+            [
+              79,
+              "-sqrt(3)/6"
+            ],
+            [
+              81,
+              "I/2"
+            ],
+            [
+              82,
+              "I/2"
+            ],
+            [
+              84,
+              "I*(-sqrt(6) + sqrt(3)*I)/6"
+            ],
+            [
+              87,
+              "I*(-sqrt(6) + sqrt(3)*I)/6"
+            ],
+            [
+              88,
+              "sqrt(2)/6 - I/6"
+            ],
+            [
+              91,
+              "sqrt(2)/6 - I/6"
+            ],
+            [
+              93,
+              "-sqrt(3)/6"
+            ],
+            [
+              94,
+              "-sqrt(3)/6"
+            ]
+          ]
+        }
+      },
+      "scope": "Actual accepted K95 resonant hidden image, full-parent primitive central NE bilinear, fixed nondegenerate pointwise tensor forms. Independent barred assignment; unforced opposite observed scalar-containing branch at unit weights.",
+      "limits": [
+        "Raw full-parent spanning result was already implied by Nov13; this is a new witness/pairing binding, not a new class kill.",
+        "Resonant packet alone has nu=0; NE detector requires an independently supplied scalar input.",
+        "Full NW+NE current is calculated only for the declared unit-wedge completed reference; its particular NW member is not source-selected.",
+        "A paired barred assignment is not a proved complete on-shell adjoint trajectory or physical state.",
+        "An explicit real-part phase control does not identify the source complex Euler covector with a measured real charge.",
+        "No weak-only, physical current, family, positivity or hidden-to-observed feedback claim."
+      ],
+      "input_sha256": {
+        "lab/process/fermion-response-certificates.json": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+        "tests/program-focus/fermion_response_probe.py": "c1f6613baf13ae229d500a7e936bd270646d299aaf1386703aeda6de79a2dfb5",
+        "tests/program-focus/source_adjoint_spinless_probe.py": "6f1ea621320ee89089b5c3802d8e010f600481c68c7f2001c7c27f06b50c3cfa",
+        "explorations/conditional-build/source-prescription-current-2026-11-13.md": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+      }
+    },
+    "lean": "No newLean required forT2; existing acceptedClifford/reference cores reused; no newkill ordecidedcell.",
+    "reviews": [
+      {
+        "reviewer": "grading_review_b: independent mathematical, representation and formal-dual specialist",
+        "independent": true,
+        "accepted": true,
+        "blockers": [],
+        "artifact_hashes": {
+          "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md": "5a5122d4f9d37264c0184592b9182069d4e68323254eb89e5e42944e07d4162f",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f",
+          "lab/process/two-plus-one-resonant-current-certificates.json": "1c1511ef354c9892a6e1ab1365c2054eaffcc62c0d07641bf047cb3972b45aba",
+          "lab/process/two-plus-one-resonant-current.json#scientific_payload": "cd71d06428adf2df15b548d73e06c0193f061c4d4dd8d54fa7d9311e422895db"
+        },
+        "scope": "T2 internal acceptance of the provenance-resolved left full-current detector in the existing completed K95 flat-section weighted-wedge/reciprocal-SE reference, with F=U=0, density normal jet b=H, nonzero constant chiral weights, full complex Dirac fields, independent density-dual barred fields and full-parent central primitive connection variations. Covers exact pairing/current algebra and the written free-reference compact-Fourier-data solution argument. Does not establish the right current detector, a physical Riesz map, full coupled on-shell dynamics, source-selected current/domain, observed families or a GU falsification.",
+        "checks": [
+          "Read final report, exact probe and scientific payload against GU governance, geometer/physics routing, source-native 2+1 precautions, source four-independent-field extraction, source primitive-current audit and inherited resonance/time-normalization results.",
+          "Verified all four final manifest entries, all eleven declared evidence dependencies and certificate input hashes. The canonical scientific payload excludes only status and verification and uses sorted compact JSON serialization. Certificate contains 110 passing controls; no heavy tests were rerun.",
+          "The decomposition zeta=jY tau+Ihat eta+rH+kN with eta=beta-2tau/7 is exact. The accepted resonance has beta=tau=eta=0, whereas the source-labeled imposter has normal trace -eta and visible horizontal component. A normal leg alone does not identify this resonance with the imposter or a localization profile.",
+          "For both Kminus and Kplus, alpha is coefficient-Hermitian and K-skew. Equal alpha-character spaces are totally isotropic but not radicals. Since insertion is adjoint to contraction up to the uniform Clifford sign and Gamma_N J_N=10I, the normal gamma-kernel restriction is nondegenerate. Opposite-character K R3 supplies the stated nonzero pairing.",
+          "Reconstructed the complete reference zeta-row current on zeta=J_N v, nu=10 Wsharp v. Pairing with R kills full J insertions; c_N(xi)J_N=-J_N c_N(xi)+2xi gives NW=-8i B1 and NE=+10i B1. Their sum is 2i B1, and the horizontal control vanishes. Barred scalar zero at the test time removes SW/SE contributions there without omitting them from later evolution.",
+          "The exact unit-weight values NE=4i/3, NW=-16i/15 and total=4i/15 agree with ||R3||^2=8/3 and d3=2. An independent complex phase makes the total real and nonzero. These are basis-normalized reference Euler coefficients, not normalized physical charges or measured couplings.",
+          "Inherited complete time normalization cancels allowed constant nonzero chiral weights. Choosing v=(Wsharp)^-1 K R3/10 preserves the detector and the actual scalar-containing free branch; it does not choose a new action or prove source selection of the NW/SE completion.",
+          "For the translation-constant tangential reference, invertible A0 gives a smooth finite Fourier generator on a compact band. The actual formal dual with opposite Fourier phase satisfies p_dot=-pM for p=bar-row A0. Thus arbitrary independent barred initial values extend to free dual solutions; no positive-energy theorem or permanently hidden barred evolution is assumed.",
+          "A smooth local angular transport and compact Fourier cutoff preserve nonzero R3 near the axis. Parseval gives the signed initial integrated vertex; a sufficiently large spatial cutoff retains nonvanishing, and continuity permits a compact temporal variation. This establishes a free-fermion/adjoint first-bilinear response test, not a solution of the coupled bosonic field equations.",
+          "Source custody correction is resolved: SC-GEN-03 owns pp62-63 eq12.22, SC-GEN-06 owns p53 Table3, and the p63 footnote13 mass/flavour caveat is separately identified. SC-GEN-52 uncertainty and the distinct physical-family bridge remain explicit.",
+          "The future two-sided quotient/annihilator test remains proposed work. This accepted left detector does not establish a right detector or identify independent barred data with a physical positive-state Riesz dual. No additional claim is imported from that continuation.",
+          "Final metadata-only bridge declaration verified: deleting the sole BRIDGE=actual-q-and-complete-reference-current addition recovers the previously reviewed report hash. All other manifest entries are unchanged and all final hashes match; acceptance retained without rerunning tests."
+        ],
+        "verification_limits": "Independent read-only written review; root reports the 110-control exact replay. Finite tests certify their stated algebra only; free-band evolution and source scope are separately reviewed written arguments. No new Lean theorem is required or claimed for this T2 constraint.",
+        "scientific_payload_canonicalization": "Exclude top-level status and verification; UTF-8 json.dumps(payload, sort_keys=True, separators=(',', ':')), default ensure_ascii=True."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": {
+        "exit_code": 0,
+        "stdout": "[PASS] program_focus steering, matrix, bets and front doors agree\n",
+        "stderr": ""
+      },
+      "typed_carrier_declaration_audit": {
+        "exit_code": 0,
+        "stdout": "typed_carrier_declaration_audit: 0 red (baseline 0); 1809 files in dated scope >= 2026-08-17; 1314 triggered; 1678 blocks; 9 exemptions\ntyped_carrier_declaration_audit[exemption]: explorations/k77-historical-certificate-restoration-wave-2026-08-28.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-11-25-source-action-offsection-review.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-11-25-source-action-physical-review.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-11-25-source-action-slice-completion-review.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-08-27-repository-surface-currency-hardening-wave-review.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-11-25-source-action-predictive-realization-review.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-08-27-status-contract-currency-wave-review.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-08-27-correction-custody-wave-review.md\ntyped_carrier_declaration_audit[exemption]: lab/process/hostile-reviews/2026-08-27-reality-link-surplus-wave-review.md\ntyped_carrier_declaration_audit[untyped]: 220 declared-ambiguous slots across 1678 blocks; ALL-UNTYPED blocks: none\ntyped_carrier_declaration_audit[trigger-ceiling]: the trigger reads declared metadata and certificate shapes only; a result stated in prose with none of the four signals is invisible. A green scan bounds only the SIGNALLED class.\ntyped_carrier_declaration_audit[codomain]: LAYER/MAP-TYPE token sets vs lab/methods/gu-base-categories.md: match\n",
+        "stderr": ""
+      },
+      "kill_target_claim_audit": {
+        "exit_code": 0,
+        "stdout": "kill_target_claim_audit: 0 red (scope baseline 0), escape-hatch uses this scan: 19, internal-target kills: 14\nkill_target_claim_audit[coverage]: 11 disavowed-by-source rows in register; 5899 markdown files in derived scope. A green scan bounds only the REGISTERED class.\nkill_target_claim_audit[affinity]: 17 typed links across 12 registered claims; 0 warn-only defects. claims=SC-ACT-01,SC-ACT-02,SC-ACT-03,SC-ACT-04,SC-ACT-05,SC-ACT-06,SC-CHI-01,SC-CHI-04,SC-GEN-03,SC-GEN-50,SC-OP-04,SC-OP-05\nok  kill_target_claim_audit[ledger]: 0 untyped kill-bearing rows (baseline 0) in conditional-physics-ledger-v0.264.json\n",
+        "stderr": ""
+      },
+      "frontmatter_status_schema_audit": {
+        "exit_code": 0,
+        "stdout": "frontmatter_status_schema_audit: 0 failures\n",
+        "stderr": ""
+      },
+      "source_native_comparator_routing_audit": {
+        "exit_code": 0,
+        "stdout": "\nsource_native_comparator_routing_audit[coverage]: 158 in derived scope, 153 registered, 5 UNCLASSIFIED (baseline 5).\n  UNCLASSIFIED  lab/active-research/joe-directed/coset-versus-gauge/cg1-p-is-a-declared-coset-not-a-gauge-sector-2026-08-14.md\n  UNCLASSIFIED  lab/active-research/joe-directed/cosmological-constant-sign/cc1-killing-signature-cannot-sign-lambda-2026-08-14.md\n  UNCLASSIFIED  lab/active-research/joe-directed/four-d-mode-decomposition/md1-form-leg-survives-ad-leg-is-untyped-2026-08-14.md\n  UNCLASSIFIED  lab/active-research/joe-directed/metric-cone-boundedness/mc1-the-cone-does-not-bound-and-the-negative-direction-is-the-cone-itself-2026-08-14.md\n  UNCLASSIFIED  lab/active-research/joe-directed/phi-reduction/phi2-spin-extended-target-has-rank-five-and-phi1s-containment-survives-2026-08-15.md\n",
+        "stderr": "test_classifications_are_typed (__main__.SourceNativeComparatorRoutingAudit.test_classifications_are_typed) ... ok\ntest_every_registered_artifact_repeats_the_routing_notice (__main__.SourceNativeComparatorRoutingAudit.test_every_registered_artifact_repeats_the_routing_notice) ... ok\ntest_registry_covers_live_comparator_surfaces (__main__.SourceNativeComparatorRoutingAudit.test_registry_covers_live_comparator_surfaces) ... ok\ntest_repository_instructions_make_routing_mandatory (__main__.SourceNativeComparatorRoutingAudit.test_repository_instructions_make_routing_mandatory) ... ok\ntest_scope_exemptions_are_exact_and_fail_closed (__main__.SourceNativeComparatorRoutingAudit.test_scope_exemptions_are_exact_and_fail_closed) ... ok\ntest_source_native_entrypoints_resolve (__main__.SourceNativeComparatorRoutingAudit.test_source_native_entrypoints_resolve) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.015s\n\nOK\n"
+      },
+      "lean_certificate_surface_audit": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_declared_lean_files_exist (__main__.LeanCertificateSurfaceAudit.test_declared_lean_files_exist) ... ok\ntest_default_target_inventory_is_mapped_by_owner_surfaces (__main__.LeanCertificateSurfaceAudit.test_default_target_inventory_is_mapped_by_owner_surfaces) ... ok\ntest_github_workflow_exists (__main__.LeanCertificateSurfaceAudit.test_github_workflow_exists) ... ok\ntest_lake_scaffold_exists (__main__.LeanCertificateSurfaceAudit.test_lake_scaffold_exists) ... ok\ntest_library_inventory_is_derived_from_default_entrypoint (__main__.LeanCertificateSurfaceAudit.test_library_inventory_is_derived_from_default_entrypoint) ... ok\ntest_local_check_script_exists (__main__.LeanCertificateSurfaceAudit.test_local_check_script_exists) ... ok\ntest_no_lean_source_carries_proof_placeholders (__main__.LeanCertificateSurfaceAudit.test_no_lean_source_carries_proof_placeholders)\nUse the same lexical check for every library and standalone source. ... ok\ntest_owner_surfaces_reference_certificates (__main__.LeanCertificateSurfaceAudit.test_owner_surfaces_reference_certificates) ... ok\ntest_placeholder_scanner_controls (__main__.LeanCertificateSurfaceAudit.test_placeholder_scanner_controls) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.076s\n\nOK\n"
+      },
+      "current_state_absolute_currency_audit": {
+        "exit_code": 0,
+        "stdout": "current_state_absolute_currency: basis 59021349 is 0 commits and 0.0d behind HEAD 59021349 (tolerance 50 commits / 7d).\nok  current_state_absolute_currency\n",
+        "stderr": ""
+      },
+      "conditional_evidence_delta_gate": {
+        "exit_code": 0,
+        "stdout": "PASS|conditional_evidence_delta|files=25\n",
+        "stderr": ""
+      },
+      "research_context_reader_audit": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "....................\n----------------------------------------------------------------------\nRan 20 tests in 1.378s\n\nOK\n"
+      }
+    },
+    "artifact_hashes": {
+      "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md": "5a5122d4f9d37264c0184592b9182069d4e68323254eb89e5e42944e07d4162f",
+      "tests/program-focus/two_plus_one_resonant_current_probe.py": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f",
+      "lab/process/two-plus-one-resonant-current-certificates.json": "1c1511ef354c9892a6e1ab1365c2054eaffcc62c0d07641bf047cb3972b45aba",
+      "lab/process/two-plus-one-resonant-current.json#scientific_payload": "cd71d06428adf2df15b548d73e06c0193f061c4d4dd8d54fa7d9311e422895db"
+    },
+    "exact_replay": "PASS: deterministic JSON equal to accepted110-control certificate; executable unchanged.",
+    "metadata_correction": "Added actual-q-and-complete-reference-current BRIDGE token after typed-carrier audit; independently resealed, all nine gates passed."
+  },
+  "effect_line": "Applied source 2+1 resonant-current evidence to test the full current and avoid family misidentification; authority: Joe28e/f and the standing goal. No choice, policy or verdict change; later operational effect not yet observed."
+}

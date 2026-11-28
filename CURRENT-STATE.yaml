@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 58b1c4a77ccb31e1f99b33ef1c6cac7a6686fc72
+revision_basis: 590213497b5d6ab64ea5095e27d87c67d58ef9af
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,28 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+two_plus_one_resonant_current_2026_11_28:
+  status: internal_T2_reviewed
+  actual_delta: 'Actual resonant hidden image has zero imposter amplitude and is self-null in both compatible
+    K95 forms. A matched scalar-containing reference probe has nonzero complete normal current: NW=-16i/15,
+    NE=4i/3, total 4i/15; horizontal total 0. Free paired band-limited initial data supply a reference
+    solution test, not a source-selected physical current or third-family prediction.'
+  source_bridge:
+    status: conditional
+    reason: Source fixes full-parent primitive varpi and NE arrow; specific NW/SE reference, density/dual/current
+      readout, physical domain, allowed normal probes and family/regime map are not source-selected.
+  evidence:
+  - explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md
+  - lab/process/two-plus-one-resonant-current.json
+  next: 'Counter 139 mandates LC. BET-2PLUS1 and BET-MASS-GAP tie at 17 runs remaining; COSMOLOGY has
+    16. Prefer BET-2PLUS1: test whether a stationary conserved positive quotient on the actual fermion
+    Jordan packets can preserve the complete primitive current. Reuse the PSD-Jordan lemma, then test
+    both current annihilator sides, including SW/SE and actual free duals; the present left detector does
+    not prove a right detector or identify a physical Riesz map. A compatible quotient is a scoped survivor;
+    incompatible current descent excludes only the declared reference quotient class; an unselected dual/domain
+    remains a named bridge, not a GU verdict. One bounded LC wave, subject to its normal admission/review.
+    Consumed raw-span, constant-weight and stationary-graph tests stay closed.'
+  verdict_effect: None; new conditional reference-current constraint only.
 localized_gravity_response_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Every nonzero beta=5alpha/2 deSitter coefficient choice admits a compact conserved pulse

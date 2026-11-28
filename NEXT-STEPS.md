@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Native resonant current and provenance
+
+[Result](explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md) · [Evidence](lab/process/two-plus-one-resonant-current.json). The accepted hidden resonance is not the imposter. It is self-null but has a nonzero complete normal current in the existing paired reference: NW cancels four fifths of NE; horizontal control vanishes. 110 exact controls; physical current/readout, normal-probe and family/regime admission remain open. No source/ledger verdict or choice change.
+
 ## 2026-11-28 — Localized full-metric gravity response
 
 [Result](explorations/conditional-build/localized-gravity-response-2026-11-28.md) · [Evidence](lab/process/localized-gravity-response.json). Compact conserved pulses force growing gauge-invariant curvature throughout the nonzero fixed-ratio linear deSitter class, including the former critical scalar exception. Full retarded metric recovery and propagated constraints are explicit.74exactcontrols,8finiteLean kernels; physical matter/source and quotient admission remain conditional. No source or physics-ledger verdict change.

@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-23"
 ---
 
+## Native resonant current (2026-11-28)
+
+[Conditional result](two-plus-one-resonant-current.json): Actual provenance, self-nullness and a complete-current detector, with the physical bridge explicit.
+
 ## Localized gravity response (2026-11-28)
 
 [Class result](localized-gravity-response.json): compact conserved pulses, full metric recovery and critical-coefficient closure; source transfer conditional.
