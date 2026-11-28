@@ -4201,6 +4201,65 @@
         "receipt_ref": "lab/process/fermion-phase-and-majorana.json#verification",
         "scope": "38 exact controls,64 support strata,8 finite Lean; no physical neutrino or quantum charge theorem."
       }
+    },
+    {
+      "id": "bet-mass-gap-observed-threshold-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+      "tested_statement": "Actual mixed A1 light modes have nonzero compact normal readout and linear curl; smooth packets retain arbitrarily low invariant-mass support, and the full row is detected by independent primitive fermion data",
+      "signature": {
+        "object": "Actual light mixedA1 branch section readout and primitive fermion detector",
+        "carrier": "Frozen K95 T*Y tensor End_C(S128)",
+        "convention": "Primary-minus real quadratures; zero-first-jet section; normal compactgamma45",
+        "class": "Selected frozen K95 low-Phi printed endpoint with positive kappa, common CW core, zero-first-jet section and primary-minus real quadratures; independent off-shell full-parent fermion bars for the conditional current detector",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "explorations/conditional-build/cw-all-threshold-boundary-estimate-2026-11-28.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+          "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T2_reviewed",
+      "status_ref": "lab/process/bet-mass-gap-observed-threshold.json#status",
+      "source_bridge_ref": "lab/process/bet-mass-gap-observed-threshold.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/observed-threshold-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/observed_threshold_probe.py"
+      ],
+      "survivors_ref": "lab/process/bet-mass-gap-observed-threshold.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-mass-gap-observed-threshold.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+            "sha256": "5726617c0c1f0b3a4c316f5644aa64408213d6aebdea1251ef3f8040dcfa836e"
+          },
+          {
+            "path": "tests/program-focus/observed_threshold_probe.py",
+            "sha256": "3b51f3c24aa78e4f15c13ec2210e6f12fda189f2507df0bfdd2e3d420c203a01"
+          },
+          {
+            "path": "lab/process/observed-threshold-certificates.json",
+            "sha256": "0a4373248115d6ebb3c80a8eb890b85bca85f2f00f74ab468d1aecf60e2b4ac1"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/observed_threshold_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-mass-gap-observed-threshold.json#verification",
+        "scope": "35 exact controls; packet and source/current proof separate; no physical or quantum gap theorem."
+      }
     }
   ]
 }

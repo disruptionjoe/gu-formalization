@@ -146,17 +146,16 @@
       "external_context": "2026-11-25 evidence refresh: the Nov10 committee assessment and public Lean checks meet the tracking trigger for pure compact-simple four-dimensional Yang\u2013Mills existence. No mass gap or unique infinite-volume limit is established; quark-coupled QCD is outside this assessment. No native GU or Sp(32,32) transfer. SC-META-53 compact shielding still needs a source-compatible positive physical reduction and identification with the Wilson-limit theory. Existing bet result and accounting unchanged.",
       "kill_criterion": "Within the time box, the reduced quadratic operator has massless gauge modes for every guessed action tried, with the reduction typed (contraction, not projection).",
       "status": "active",
-      "runs_used": 7,
+      "runs_used": 8,
       "zero_delta_streak": 0,
       "result": {
-        "status": "active_with_conditional_CW_domain_result",
-        "actual_delta": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa\u00b2/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
+        "status": "active_with_observed_threshold_result",
+        "actual_delta": "Actual mixed A1 light modes have nonzero compact normal readout and linear curl; smooth packets retain arbitrarily low invariant-mass support, and the full row is detected by independent primitive fermion data",
         "evidence": [
-          "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
-          "lab/process/bet-mass-gap-cw-symmetry-domain.json",
-          "tests/program-focus/cw_symmetry_domain_probe.py",
-          "lab/process/cw-symmetry-domain-certificates.json",
-          "lab/process/hostile-reviews/2026-11-27-cw-symmetry-domain-review.md"
+          "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+          "lab/process/bet-mass-gap-observed-threshold.json",
+          "tests/program-focus/observed_threshold_probe.py",
+          "lab/process/observed-threshold-certificates.json"
         ],
         "prior_evidence": [
           "explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md",
@@ -164,7 +163,12 @@
           "tests/program-focus/local_current_probe.py",
           "lab/process/local-current-certificates.json",
           "Lean/GUFormalization/LocalCurrent.lean",
-          "lab/process/hostile-reviews/2026-11-27-local-current-review.md"
+          "lab/process/hostile-reviews/2026-11-27-local-current-review.md",
+          "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+          "lab/process/bet-mass-gap-cw-symmetry-domain.json",
+          "tests/program-focus/cw_symmetry_domain_probe.py",
+          "lab/process/cw-symmetry-domain-certificates.json",
+          "lab/process/hostile-reviews/2026-11-27-cw-symmetry-domain-review.md"
         ],
         "prior_local_current_result": {
           "status": "active_with_conditional_local_current_result",
@@ -297,8 +301,25 @@
           "status": "conditional",
           "reason": "SC-ACT-02 supplies an endpoint template, SC-META-52/53 name ultrahyperbolic/shielding debt; none selects this physical norm, state domain, Theta invariance or all input packets."
         },
-        "next_condition": "No repeated positive local/parallel norm searches under covered premises. The tested two-sided history and strict-core families are excluded. A physical shielding/gap test needs a supplied state/current/quotient and actual gauge reduction; future-only nonlinear closure remains open. Ordinary B next: evaluate the actual (-1,+1) trace-channel vertex into a_out=-2 at kappa12, K\u00b218, k=5K/2, l=-3K/2 and opposite frequencies squared153/2. A zero projection retains a null escape; only a nonzero projection earns the full transverse degenerate estimate. Keep the future-only state law separate from two-sided history, and the source physical domain/current separate from auxiliary norms. Wedge3/3 and CWstep2b2/5 unchanged.",
-        "last_run_date": "2026-11-28"
+        "next_condition": "Counter144 ordinaryB: compare actual retained gauge/current lift, native physical neutral incidence and remaining source-qualified gravity/selection discriminators. Reuse this light branch when a physical quotient or shielding map is supplied; do not repeat shell or compact readout arithmetic.",
+        "last_run_date": "2026-11-28",
+        "prior_cw_domain_summary": {
+          "status": "active_with_conditional_CW_domain_result",
+          "actual_delta": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa\u00b2/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
+          "evidence": [
+            "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+            "lab/process/bet-mass-gap-cw-symmetry-domain.json",
+            "tests/program-focus/cw_symmetry_domain_probe.py",
+            "lab/process/cw-symmetry-domain-certificates.json",
+            "lab/process/hostile-reviews/2026-11-27-cw-symmetry-domain-review.md"
+          ]
+        },
+        "observed_threshold_2026_11_28": {
+          "status": "internal_T2_reviewed",
+          "physical_gap": "UNDETERMINED",
+          "new_action_variants": 0,
+          "scope": "Frozen printed component readout only; no physical quantum gap verdict."
+        }
       },
       "external_evidence_2026_11_25": {
         "assessment": "lab/process/external-results-evidence-2026-11-25.json",

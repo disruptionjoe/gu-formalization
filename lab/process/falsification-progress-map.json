@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "875fffaf3cdd1c1e7be99e9d8e67112b55196f2f",
+  "basis_revision": "76ccfa8ec749a0e1407491c6b1d87be4d201a1d8",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "fffadf9b64374455bc76f54df588a06b1e05f49d0d0163d2183613aff50b7a8e"
+      "sha256": "722a54c0acbaf78666c26e0a03b078d2a26136ebf2b2849cffe66d5eac5d454c"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -307,6 +307,10 @@
     {
       "ref": "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
       "sha256": "a1d43c79a4242371f6ae94a6eb54bef9b68be7cc04153a046d7f3450ca1ef941"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+      "sha256": "5726617c0c1f0b3a4c316f5644aa64408213d6aebdea1251ef3f8040dcfa836e"
     }
   ],
   "pillars": [
@@ -1730,7 +1734,7 @@
     "scope": "LC discovery context only; no B absorption or pillar verdict change",
     "actual_delta": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa\u00b2/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
     "missing_input": "Source-selected physical state/quotient/current and norm. Nonlinear C2 complete-history regularity and admission of the exhibited packets are tested premises, not derived source facts.",
-    "next": "Ordinary B next: evaluate the actual vertex between full-symbol input channels a=-1 and a=+1 into a_out=-2 at kappa12, K\u00b218, k=5K/2, l=-3K/2 and opposite frequencies squared153/2. A zero projection retains a null escape; only a nonzero projection earns the full transverse degenerate estimate. Keep the future-only state law separate from two-sided history, and the source physical domain/current separate from auxiliary norms. Wedge3/3 and CWstep2b2/5 unchanged."
+    "next": "Historical next step consumed by cw-all-threshold-boundary and later one-sided estimates; current mass-gap follow-through: lab/process/bet-mass-gap-observed-threshold.json#follow_through"
   },
   "cw_all_threshold_boundary_2026_11_28": {
     "evidence": [
@@ -2128,5 +2132,60 @@
     ],
     "next": "Counter143 mandatory LC: select the active bet with most time remaining. Afterward compare a concrete physical neutrino/current incidence, actual retained gauge lift and source-required alternatives; no repeat phase or generic Majorana census.",
     "verdict_effect": "No source, scientific matrix-cell or physics-ledger verdict change."
+  },
+  "bet_mass_gap_observed_threshold_2026_11_28": {
+    "status": "internal_T2_reviewed",
+    "actual_delta": "Actual mixed A1 light modes have nonzero compact normal readout and linear curl; smooth packets retain arbitrarily low invariant-mass support, and the full row is detected by independent primitive fermion data",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The printed template and primitive vertex motivate this test, but the selected low-Phi K95 realization, physical state/quotient, shielding map and particle/current interpretation are not source-selected"
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+      "lab/process/bet-mass-gap-observed-threshold.json"
+    ],
+    "next": "Counter144 ordinaryB: compare actual retained gauge/current lift, native physical neutral incidence and remaining source-qualified gravity/selection discriminators. Reuse this light branch when a physical quotient or shielding map is supplied; do not repeat shell or compact readout arithmetic.",
+    "scientific_matrix_or_ledger_effect": "none; lane-C evidence requires B rederivation before absorption",
+    "lane": "LC-BETS",
+    "pillars": [
+      "gauge_mass_gap",
+      "positive_energy"
+    ],
+    "scope": "Nonabsorbed discovery context only; no pillar cell or verdict change",
+    "missing_input": "Physical admission/quotient and same-owner current/background/domain, not the explicit compact coefficient."
+  },
+  "observer_slice_rule_consideration_2026_11_28": {
+    "status": "consideration_assessed_not_new_scientific_result",
+    "authority": "Joe direct chat2026-11-28, context not directive",
+    "disposition": "Adopt the slice/rule/structural distinction as a typed assessment; attach overlap test to concrete current/reduction work, not a standalone abstract wave or governance change.",
+    "three_state": {
+      "ESTABLISHED": "Prior reports distinguish admissible state data from chosen domain/reference/reality constructions; a common constant can remain free while shared by every observer.",
+      "RULED_OUT": "No new observer hypothesis ruled out by this assessment. Existing finite-jet and presence-bit exclusions keep their prior scope.",
+      "NOT_MODELED_UNDETERMINED": "A source-selected shared rule forced by observer overlap that links two gaps and supplies a falsifiable consequence."
+    },
+    "gap_typing": {
+      "dark_energy_F_v": "Slice/history data within a fixed coefficient/reference/matter dictionary.",
+      "CW_one_sided_completion": "Shared admissibility rule; retained amplitudes are state data. Its physical direction is not derived.",
+      "signed_reference": "Shared reduction prescription if common to observers; its section dependence needs a specified assignment. Not automatically ordinary initial data.",
+      "fermion_incidence": "Physical field-to-particle/quotient/reality structure; a symmetry-breaking background may be state data only after its mechanism is fixed.",
+      "Shiab_and_action": "Structural theory choices, not relabeled observer initial conditions."
+    },
+    "counting": "10/4/net6/0 is a bookkeeping count of choice families and obligations, not a proved dimension or independence theorem. Bundling choices into one tuple reduces no freedom. No count change.",
+    "existing_link": "One declared reference affects gravity moments and a hypothetical gauge-profile Gram; actual physical gauge lift is still required before cross-pillar credit.",
+    "overlap_test": "For authenticated transitions and reductions check R2 U12=U12_obs R1 and equality of the transported actual current using the same reference. Distinct physical sections are not automatically coordinate changes.",
+    "outcomes": {
+      "defect": "Reject that joint reduction/current rule under its stated scope.",
+      "pass": "Record compatibility; free common constants need not be selected.",
+      "missing_tuple": "Keep criterion attached to concrete bridge work and continue other executable tests; no waiting checkpoint."
+    },
+    "ranking": "Concrete retained gauge/current lift first among these overlap opportunities; actual neutral physical incidence second. A generic overlap or observer-bit census is lower value because prior results already cover it. Compare eligible science gates under unchanged run_selection.",
+    "evidence": [
+      "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
+      "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+      "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+      "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+      "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md"
+    ],
+    "effect": "Preserved and ranked context only; no datum adopted, no DESI fit, no prediction, policy or verdict change."
   }
 }

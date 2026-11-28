@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: b29e4abb260bcd57d049b8988999f7a7f62e0b14
+revision_basis: e9a24229b29a1c81185fef643b542ca149d25a6b
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,23 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+bet_mass_gap_observed_threshold_2026_11_28:
+  status: internal_T2_reviewed
+  actual_delta: Actual mixed A1 light modes have nonzero compact normal readout and linear curl; smooth
+    packets retain arbitrarily low invariant-mass support, and the full row is detected by independent
+    primitive fermion data
+  source_bridge:
+    status: conditional
+    reason: The printed template and primitive vertex motivate this test, but the selected low-Phi K95
+      realization, physical state/quotient, shielding map and particle/current interpretation are not
+      source-selected
+  evidence:
+  - explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md
+  - lab/process/bet-mass-gap-observed-threshold.json
+  next: 'Counter144 ordinaryB: compare actual retained gauge/current lift, native physical neutral incidence
+    and remaining source-qualified gravity/selection discriminators. Reuse this light branch when a physical
+    quotient or shielding map is supplied; do not repeat shell or compact readout arithmetic.'
+  scientific_matrix_or_ledger_effect: none; lane-C evidence requires B rederivation before absorption
 fermion_phase_and_majorana_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Derivative support has two slot phases; any nonzero joining cell leaves one common phase;

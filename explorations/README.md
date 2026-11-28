@@ -5282,3 +5282,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Fermion phase bridge
 
 `explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md` and `lab/process/fermion-phase-and-majorana.json` classify source phase support and conditional reality/current/elimination. No neutrino mass prediction.
+
+## 2026-11-28 — Compact observed threshold
+
+`explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md` and `lab/process/bet-mass-gap-observed-threshold.json` bind actual low-mass packets to section/compact readout and an offshell primitive detector. LaneC, no quantum gap verdict.
