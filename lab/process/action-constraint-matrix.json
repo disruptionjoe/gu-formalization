@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 70,
+      "runs": 71,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 150,
+    "count": 151,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4127,6 +4127,15 @@
       "counter_after": 150,
       "lane": "LB-CLASS",
       "selection": "Ambient current coefficient criterion and paired exchange; no new action or bet debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "native-onshell-current",
+      "counter_before": 150,
+      "counter_after": 151,
+      "lane": "LB-CLASS",
+      "selection": "Local source-current class and separate retained-response control; no new action, bet debit or retrospective science credit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7151,11 +7160,13 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Actual physical current and complete j_g must meet the normal-trace/common-reference criterion and universal paired exchange. Ambient receiver image contains the ratio; NE span does not select it. Domains, Schur contact and reduction validity remain open.",
+      "remaining": "Local independent fermion equations do not select a proper raw-current lift. Physical/coupled/global admission, complete j_g and reference/detectors remain; integrated matching is not excluded. Separate retained flat-ambient modes stay current-visible unless state/readout changes.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
       "material_matching_ref": "lab/process/wedge-material-matching.json",
-      "native_contact_ref": "lab/process/wedge-native-contact.json"
+      "native_contact_ref": "lab/process/wedge-native-contact.json",
+      "onshell_current_ref": "lab/process/native-onshell-current.json",
+      "shared_object_links_ref": "lab/process/native-onshell-current.json#shared_object_links"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8077,6 +8088,20 @@
       "lab/process/wedge-native-contact.json"
     ],
     "next": "Check whether actual same-wedge source equations/physical quotient impose the normal-trace identity and universal paired current, including j_g. If the required completed matter/reference/detector tuple is unavailable, close the applicability audit and pivot to retained-displacement response; do not select a receiver or repeat neighboring algebraic maps.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "native_onshell_current_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Local analytic equations preserve primitive current values and exclude a universal temporal derivative selector; retained connection poles require a separate physical current or domain restriction",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source authenticates candidate arrows and independent fields; the completed physical operator, admissible global state or quotient and same-wedge universal matter and detector map remain unselected"
+    },
+    "evidence": [
+      "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+      "lab/process/native-onshell-current.json"
+    ],
+    "next": "Counter151 requires LC-BETS first. Afterwards pivot from receiver coefficient variants to actual physical current/state admission or native retained-connection response; local equations alone and unchanged-current quotients no longer supply the missing selector. Carry source/detector, frequency-support and coupled-bosonic burdens explicitly.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

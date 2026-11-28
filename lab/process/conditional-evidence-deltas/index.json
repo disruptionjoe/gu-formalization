@@ -166,6 +166,11 @@
       "delta_id": "GU-WEDGE-NATIVE-CONTACT-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-native-contact-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-NATIVE-ONSHELL-CURRENT-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-native-onshell-current-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

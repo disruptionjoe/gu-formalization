@@ -5310,3 +5310,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Native contact criterion
 
 `explorations/conditional-build/wedge-native-contact-2026-11-28.md` and `lab/process/wedge-native-contact.json`: ambient trace map and conditional reciprocal Einstein exchange; universal physical coupling remains open.
+
+## 2026-11-28 — Local current selection
+
+`explorations/conditional-build/native-onshell-current-2026-11-28.md` and `lab/process/native-onshell-current.json`: local on-shell current freedom, quotient preservation and retained connection visibility, with physical transfer open.

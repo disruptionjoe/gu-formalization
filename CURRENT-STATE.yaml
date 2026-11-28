@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315
+revision_basis: b1f674339489472ffed5a67e51fd30f4e1c00a07
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+native_onshell_current_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Local analytic equations preserve primitive current values and exclude a universal temporal
+    derivative selector; retained connection poles require a separate physical current or domain restriction
+  source_bridge:
+    status: conditional
+    reason: Source authenticates candidate arrows and independent fields; the completed physical operator,
+      admissible global state or quotient and same-wedge universal matter and detector map remain unselected
+  evidence:
+  - explorations/conditional-build/native-onshell-current-2026-11-28.md
+  - lab/process/native-onshell-current.json
+  next: Counter151 requires LC-BETS first. Afterwards pivot from receiver coefficient variants to actual
+    physical current/state admission or native retained-connection response; local equations alone and
+    unchanged-current quotients no longer supply the missing selector. Carry source/detector, frequency-support
+    and coupled-bosonic burdens explicitly.
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 wedge_native_contact_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: The ambient Einstein contraction reproduces the required trace ratio; a normal-trace identity

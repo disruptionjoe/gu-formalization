@@ -751,3 +751,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Native contact finite core
 
 `Lean/GUFormalization/NativeContact.lean` checks12 finite coefficient identities. Covariant operators, span and physical transfer remain reviewed prose in `explorations/conditional-build/wedge-native-contact-2026-11-28.md`.
+
+## 2026-11-28 — Native on-shell finite core
+
+`Lean/GUFormalization/NativeOnshell.lean` checks14 finite evaluation, descent and algebraic lemmas. CK and physical/source transfer remain reviewed prose in `explorations/conditional-build/native-onshell-current-2026-11-28.md`.

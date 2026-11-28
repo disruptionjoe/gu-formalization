@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "checks": 50,
+  "check_names": [
+    "noncharacteristic small block determinant",
+    "simple F",
+    "triple F",
+    "semisimple F",
+    "full spin control invertible 1",
+    "time dual invertible 1",
+    "full spin control invertible -1",
+    "time dual invertible -1",
+    "F0 singular control",
+    "F0 mutation has kernel",
+    "column affine solution",
+    "independent dual affine solution",
+    "arbitrary column initial value",
+    "arbitrary row initial value",
+    "all point currents vanish",
+    "temporal selector fails on exact solution",
+    "column jet coefficient",
+    "row jet coefficient",
+    "row derivative coefficient visible",
+    "singular transport survivor left",
+    "singular transport survivor right",
+    "singular survivor nonzero",
+    "ODE survivor",
+    "quotient deletes mode",
+    "deleted mode current visible",
+    "two mode matrix span",
+    "Pauli square",
+    "projector plus",
+    "projector minus",
+    "projector orthogonality",
+    "projector sum",
+    "projector ranks",
+    "spectral inverse",
+    "negative frequency residue",
+    "positive frequency residue",
+    "ordinary source exchange",
+    "differential source image",
+    "paired differential contact",
+    "dressed field differs from ordinary",
+    "constant-map residues sum",
+    "constant nonzero map cannot hide poles",
+    "pole-filtered source vanishes at both poles",
+    "other pole filtered",
+    "full shifted curvature target",
+    "square alone misses direct source",
+    "wrong shifted LT target mutation",
+    "automatic displacement square 0",
+    "automatic displacement square 1",
+    "future stable scalar root",
+    "future convergence is not zero mode"
+  ],
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/source-symbol-quotient-membership-2026-11-12.md",
+      "sha256": "a5cc4279b83beb730bd7848eaa1998c4a8da9c6bcbc89e5d0ff34a09353bd582"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    }
+  ],
+  "ceiling": "Finite exact controls and mutation tests. CK/local-germ theorem, source applicability and physical spectral admission remain reviewed prose; no native-background ghost inference."
+}

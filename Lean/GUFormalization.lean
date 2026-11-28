@@ -195,3 +195,5 @@ import GUFormalization.StaticGravity
 import GUFormalization.MaterialMatching
 
 import GUFormalization.NativeContact
+
+import GUFormalization.NativeOnshell

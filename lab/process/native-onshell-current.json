@@ -1,0 +1,254 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide whether local fermion equations enforce native contact selection and what unchanged-current quotients or retained connection modes permit",
+  "actual_delta": "Local analytic equations preserve primitive current values and exclude a universal temporal derivative selector; retained connection poles require a separate physical current or domain restriction",
+  "class_covered": "Analytic noncharacteristic source-shaped full-Dirac first-order operators on fixed analytic bosonic backgrounds with independent density-dual rows and algebraic primitive vertices; separately the owned flat-ambient wedge grade3/4 sector",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source authenticates candidate arrows and independent fields; the completed physical operator, admissible global state or quotient and same-wedge universal matter and detector map remain unselected"
+  },
+  "kill_condition": "Exclude only universal algebraic or stated temporal-derivative selection by these local fermion equations and unchanged-current quotients; no source-GU or native-background ghost verdict",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "b1f674339489472ffed5a67e51fd30f4e1c00a07",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical/global state admission, complete same-wedge source and detector tuple and native-background response; local independent germs are not coupled bosonic solutions.",
+  "class_C_representativeness": "Quantified noncharacteristic source-shaped analytic fermion class, plus separate flat-ambient connection comparator; not all C or source-selected physical states.",
+  "results": {
+    "local_values": "Independent analytic row/column solution evaluations are jointly surjective; algebraic primitive current value sets equal off-shell sets. Fermion equations alone do not force all raw currents into the fixed proper target lift.",
+    "symbol": "B-lane proof: split zeta=xi u+Jv+r; nonnull symbol invertible for a e g(a+13c0)!=0, independently of southeast scalar and lower-order terms.",
+    "quotient": "A quotient preserving every separating current is injective on the tested connection space. Physical BRST/state changes remain separate.",
+    "derivative_selector": "Universal jV+c partial_t jU=0 for algebraic currents and independent local solutions forces Ej KU=KU Ej=0. One invertible spatial Ej implies KU=0. Does not exclude a relation only at selected transfer frequencies or restricted states.",
+    "retained_response": "Owned flat-ambient grade3/4 block has rank-one residues at omega=+-kappa/6. Nonzero frequency-independent real reciprocal current maps cannot hide both. Derivative-correlated map gives contact exchange as a control, not adopted coupling.",
+    "scope": "Pointwise current span is not spectral controllability; no native-background ghost, physical excitation, global domain or integrated V=-3U exclusion.",
+    "completed_square": "Quadratic displacement elimination automatically squares J+j_T; this does not select a stress map. The metric target also needs the direct -lambda B<p,T> term. S-lambda LT is the wrong zero condition for S=lambda T.",
+    "future_selection": "Owned future-convergence retains a nonzero stable scalar; it does not select the exact Einstein branch. A conformal-gravity Neumann prescription has a different operator/domain."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "On-shell local current value freedom in the stated analytic category",
+      "Current-preserving quotient injectivity and universal temporal-current identity obstruction",
+      "Retained flat-ambient connection residue visibility under declared source/readout assumptions",
+      "Automatic quadratic square/contact structure and the complete shifted metric target"
+    ],
+    "RULED_OUT": [
+      "Local fermion equations alone selecting the fixed proper raw-current lift",
+      "Deleting separated directions while retaining every raw current",
+      "Universal nontrivial local derivative correlation in the invertible-spatial algebraic-current class",
+      "Inferring exact Einstein branch selection from the already-tested future-convergence condition alone"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Physical state or spectral restriction and coupled bosonic admission",
+      "Complete integrated native source/detector matching including j_g and reference",
+      "Native-background retained response and physical mode classification"
+    ]
+  },
+  "survivors": [
+    "Coupled bosonic constraints selecting currents",
+    "Restricted global/nonlocal or correlated physical states and adjoints",
+    "Derivative-valued currents or changed principal category",
+    "Pole-surface-only frequency relation",
+    "Native connection background with a completed physical source/detector tuple"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not parameter dimension."
+  },
+  "selection": {
+    "mandatory_basis": "Counter150 ordinary B; no unfinished T1 or ready packet; LB-CLASS structural current selection.",
+    "reuse_delta": "CK/evaluation, raw span and retained block already owned. New universal current-selection consequence, derivative-jet obstruction and full paired residue criterion.",
+    "source_relevance": "Tests a precise possible source of the missing matter-to-gravity selection without inventing its completion.",
+    "shared_prerequisite": "Physical state/current/quotient admission affects gravity, positive energy and distinctive fermion predictions.",
+    "strongest_alternative": "Full native retained-connection response; stationary background and physical tuple remain unprovided for a direct physical answer.",
+    "cost": "One wave:50 exact controls/replay,14 finite Lean cores,2 independent specialists plus hostile review.",
+    "outcomes": "Equation-selected relation would close a bridge; unrestricted local values place that burden on physical/coupled admission. Residue controls separate metric exchange from parent visibility.",
+    "forecast_vs_actual": "Bounded source audit yielded an analytic class theorem and derivative-current discriminator rather than another indefinite missing-action deferral."
+  },
+  "follow_through": {
+    "consumed": [
+      "Local fermion equations automatically enforcing the proper raw-current lift in this class",
+      "Universal local derivative correlation without a state/current change",
+      "Assuming metric exchange cancellation makes all retained connection modes invisible"
+    ],
+    "next": "Counter151 requires LC-BETS first. Afterwards pivot from receiver coefficient variants to actual physical current/state admission or native retained-connection response; local equations alone and unchanged-current quotients no longer supply the missing selector. Carry source/detector, frequency-support and coupled-bosonic burdens explicitly.",
+    "retrospective": "The recent sequence narrowed ordinary-source obstruction to actual physical source selection. Do not spend further waves selecting algebraic receiver variants; preserve the local/spectral and fixed-background/coupled-system distinction."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/source-symbol-quotient-membership-2026-11-12.md",
+      "sha256": "a5cc4279b83beb730bd7848eaa1998c4a8da9c6bcbc89e5d0ff34a09353bd582"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/source-action-variable-completion-2026-11-25.md",
+      "sha256": "4b0428c12d4815dc91e99a5c24c6fc48c02d28e71ddebd9014e46ac5fa2902b1"
+    },
+    {
+      "ref": "explorations/conditional-build/source-falsification-council-2026-11-26.md",
+      "sha256": "b04f190757a4c7e8ee1da630f8e00b566525e50af3f6b586df8faac6a6164f03"
+    },
+    {
+      "ref": "explorations/conditional-build/source-action-controls-sensitivity-2026-11-27.md",
+      "sha256": "f60c82fc1233e30bc84b9b54f74ea087c7d6043aed5ac0841b070e2c8f8c002e"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+      "sha256": "dd866973e7f1097544552848d15a7c4cfcb46b2cc0851e37e27a786cc2851fd6"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md",
+      "sha256": "75cdbd0ee983291dcbc0756a302d110ebe45a5f5c99c4b6603a23db28f0cc2d6"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://www.math.mcgill.ca/gantumur/math580f11/downloads/notes2.pdf",
+      "author": "Tsogtgerel Gantumur",
+      "date": "2011-10-03",
+      "location": "Theorem18 and Corollary20, pp9-11",
+      "use": "Standard analytic first-order Cauchy existence; not smooth well-posedness or source physical admission.",
+      "checked": "2026-11-28"
+    },
+    {
+      "url": "https://arxiv.org/abs/1105.5632",
+      "author": "Juan Maldacena",
+      "title": "Einstein Gravity from Conformal Gravity",
+      "use": "Four-dimensional conformal gravity, Neumann boundary condition and tree-level computation; no automatic wedge/CW transfer.",
+      "checked": "2026-11-28"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/native_onshell_probe.py",
+    "certificate_ref": "lab/process/native-onshell-certificates.json",
+    "checks": 50,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/NativeOnshell.lean",
+    "lean_count": 14,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-native-onshell-review.md",
+    "reviews": [
+      {
+        "reviewer": "onshell_pde_review",
+        "role": "analytic PDE and source-symbol specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a",
+          "tests/program-focus/native_onshell_probe.py": "7b5105fb84a2b8bb0e004893c130ce0a08c2aa2854d7e76548c89594860784d9",
+          "Lean/GUFormalization/NativeOnshell.lean": "bbcf57098851352251b2e5ecd35bdaccd30b4378d25232e8c41815f9e89b8282",
+          "lab/process/native-onshell-certificates.json": "bc47c18e24ce029dab91b033c181f8b093b3b7ce6e95351f148f4b6c0b28d088",
+          "lab/process/native-onshell-current.json#scientific_payload": "bc5e19f1f7ae84ee59b9eceb3d8f66a5d1240ebf040c2531bce441696bc4a36e"
+        },
+        "scope": "Inspected proof, exact artifacts and all 13 dependencies; no independent heavy rerun. Analytic PDE and physical/source transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "onshell_response_review",
+        "role": "retained response and completed-square specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a",
+          "tests/program-focus/native_onshell_probe.py": "7b5105fb84a2b8bb0e004893c130ce0a08c2aa2854d7e76548c89594860784d9",
+          "Lean/GUFormalization/NativeOnshell.lean": "bbcf57098851352251b2e5ecd35bdaccd30b4378d25232e8c41815f9e89b8282",
+          "lab/process/native-onshell-certificates.json": "bc47c18e24ce029dab91b033c181f8b093b3b7ce6e95351f148f4b6c0b28d088",
+          "lab/process/native-onshell-current.json#scientific_payload": "bc5e19f1f7ae84ee59b9eceb3d8f66a5d1240ebf040c2531bce441696bc4a36e"
+        },
+        "scope": "Inspected proof, exact artifacts and all 13 dependencies; no independent heavy rerun. Analytic PDE and physical/source transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "onshell_hostile_review",
+        "role": "hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a",
+          "tests/program-focus/native_onshell_probe.py": "7b5105fb84a2b8bb0e004893c130ce0a08c2aa2854d7e76548c89594860784d9",
+          "Lean/GUFormalization/NativeOnshell.lean": "bbcf57098851352251b2e5ecd35bdaccd30b4378d25232e8c41815f9e89b8282",
+          "lab/process/native-onshell-certificates.json": "bc47c18e24ce029dab91b033c181f8b093b3b7ce6e95351f148f4b6c0b28d088",
+          "lab/process/native-onshell-current.json#scientific_payload": "bc5e19f1f7ae84ee59b9eceb3d8f66a5d1240ebf040c2531bce441696bc4a36e"
+        },
+        "scope": "Inspected proof, exact artifacts and all 13 dependencies; no independent heavy rerun. Analytic PDE and physical/source transfer remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite algebra/evaluation/descent cores; analytic PDE and source/physical application remain reviewed prose."
+  },
+  "effect_line": "Applied current-selection and retained-response evidence under Joe28 mission; no governance, source/canon/ledger verdict, schedule or physical choice change. Existing retrospective refreshed; later automation effect not yet observed.",
+  "shared_object_links": [
+    {
+      "objects": "Wedge displacement, K95 geometry, common reference",
+      "items": [
+        "Gravity cross term",
+        "Induced current-current contact"
+      ],
+      "status": "ESTABLISHED algebra; physical universal stress and normalization UNDETERMINED"
+    },
+    {
+      "objects": "Matter currents and physical quotient",
+      "items": [
+        "Gravity universality",
+        "Light response",
+        "2+1 observable"
+      ],
+      "status": "UNDETERMINED common physical map; no derived equivalence principle"
+    },
+    {
+      "objects": "Reference moments",
+      "items": [
+        "Gravity coefficients",
+        "Retained gauge kinetic pairing"
+      ],
+      "status": "Existing composition burden; no zero-quadratic choice adopted"
+    },
+    {
+      "objects": "Gravity-side future condition",
+      "items": [
+        "Cosmological state",
+        "Einstein branch"
+      ],
+      "status": "Stable scalar ESTABLISHED; exact Einstein selection by convergence alone RULED OUT; CW transfer UNDETERMINED"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-NATIVE-ONSHELL-CURRENT-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1b",
+    "LT-GR2e",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+    "lab/process/native-onshell-current.json"
+  ],
+  "source_disposition": "Source authenticates candidate arrows and independent fields; the completed physical operator, admissible global state or quotient and same-wedge universal matter and detector map remain unselected",
+  "claim_ceiling": "Local analytic current-selection exclusions and separate flat-ambient residue control; no integrated native source matching, physical state or native ghost verdict.",
+  "proposed_effect": {
+    "summary": "Append local current selection and retained-response scope; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1b:repaired-equation",
+    "LT-GR2e:physical-observable-dictionary",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

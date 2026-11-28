@@ -4642,6 +4642,71 @@
         "receipt_ref": "lab/process/wedge-native-contact.json#verification",
         "scope": "54 exact controls,12 finite Lean lemmas; differential geometry/domain/source proof reviewed prose."
       }
+    },
+    {
+      "id": "native-onshell-current-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+      "tested_statement": "Local analytic equations preserve primitive current values and exclude a universal temporal derivative selector; retained connection poles require a separate physical current or domain restriction",
+      "signature": {
+        "object": "Local on-shell primitive current selection and retained connection residues",
+        "carrier": "Analytic full-Dirac row/column germs; separate flat-ambient grade3/4 two-mode block",
+        "convention": "Independent density dual; primary-minus full-U; local values not physical spectral support",
+        "class": "Analytic noncharacteristic source-shaped full-Dirac first-order operators on fixed analytic bosonic backgrounds with independent density-dual rows and algebraic primitive vertices; separately the owned flat-ambient wedge grade3/4 sector",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/source-symbol-quotient-membership-2026-11-12.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/source-action-variable-completion-2026-11-25.md",
+          "explorations/conditional-build/source-falsification-council-2026-11-26.md",
+          "explorations/conditional-build/source-action-controls-sensitivity-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/native-onshell-current.json#status",
+      "source_bridge_ref": "lab/process/native-onshell-current.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/native-onshell-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_onshell_probe.py",
+        "Lean/GUFormalization/NativeOnshell.lean"
+      ],
+      "survivors_ref": "lab/process/native-onshell-current.json#survivors",
+      "reopen_condition_ref": "lab/process/native-onshell-current.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+            "sha256": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a"
+          },
+          {
+            "path": "tests/program-focus/native_onshell_probe.py",
+            "sha256": "7b5105fb84a2b8bb0e004893c130ce0a08c2aa2854d7e76548c89594860784d9"
+          },
+          {
+            "path": "Lean/GUFormalization/NativeOnshell.lean",
+            "sha256": "bbcf57098851352251b2e5ecd35bdaccd30b4378d25232e8c41815f9e89b8282"
+          },
+          {
+            "path": "lab/process/native-onshell-certificates.json",
+            "sha256": "bc47c18e24ce029dab91b033c181f8b093b3b7ce6e95351f148f4b6c0b28d088"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/native_onshell_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/native-onshell-current.json#verification",
+        "scope": "50 exact controls,14 finite Lean cores; analytic/current/source reasoning reviewed prose."
+      }
     }
   ]
 }
