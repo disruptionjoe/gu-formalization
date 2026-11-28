@@ -5314,3 +5314,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Local current selection
 
 `explorations/conditional-build/native-onshell-current-2026-11-28.md` and `lab/process/native-onshell-current.json`: local on-shell current freedom, quotient preservation and retained connection visibility, with physical transfer open.
+
+## 2026-11-28 — Matter-era duration
+
+`explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md` and `lab/process/bet-cosmology-matter-era.json`: exact duration/reference bounds and lower-H countercontrol; nonabsorbed discovery evidence.

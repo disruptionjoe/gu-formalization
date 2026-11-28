@@ -413,3 +413,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Native on-shell finite core
 
 `GUFormalization/NativeOnshell.lean` checks14 finite evaluation, descent and algebraic lemmas. CK and physical/source transfer remain reviewed prose in `explorations/conditional-build/native-onshell-current-2026-11-28.md`.
+
+## 2026-11-28 — Matter-era finite core
+
+`GUFormalization/MatterEra.lean` checks11 finite flow, interval and reference inequalities. Integration, ODE existence and source/clock transfer remain reviewed prose in `explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md`.

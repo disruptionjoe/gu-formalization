@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Matter-era duration in the reduced wedge
+
+[Result](explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md) · [Evidence](lab/process/bet-cosmology-matter-era.json). The declared high-H matter-like band lasts at most log(12/7)/3 e-fold; positive F extends this to a quantified reference subfamily. Exact lower-H countercontrol, GR and radiation controls retained.76 exact checks/replay,11 finite Lean cores and internal T1 review. Nonabsorbed Lane-C evidence; no source, scientific matrix or ledger verdict change.
+
 ## 2026-11-28 — Local current selection and retained connection response
 
 [Result](explorations/conditional-build/native-onshell-current-2026-11-28.md) · [Evidence](lab/process/native-onshell-current.json). Local analytic fermion equations do not select the proper raw-current lift or universal derivative selector. A current-preserving quotient cannot discard separated directions; the retained flat-ambient block has separately visible poles. Physical/global admission and native response remain open.50 exact controls/replay,14 finite Lean cores and internal T1 review; no source or ledger verdict.

@@ -1,0 +1,437 @@
+{
+  "status": "PASS",
+  "all_passed": true,
+  "checks": 76,
+  "check_results": [
+    {
+      "name": "full constraint propagation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "full spatial metric row equals constraint over three",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "acceleration row equals four thirds constraint",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "dust conservation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "radiation conservation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "equilibrium constraint",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "equilibrium row 0",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "equilibrium row 1",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "equilibrium row 2",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "equilibrium row 3",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "equilibrium row 4",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "F derivative in e-fold coordinates",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "curvature dictionary",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "full epsilon constraint identity",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "epsilon rule through state Lie derivative",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "log odds derivative exact remainder",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "log odds primitive derivative",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "high H remainder nonnegative under declared hypotheses",
+      "passed": true,
+      "exact_value": "(3*a*high_H_gap + k*total_density)/(18*b*epsilon_positive*two_minus_epsilon_positive*(high_H_gap + c/(6*a))**2)"
+    },
+    {
+      "name": "dust band exact odds ratio",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "dust band lies inside zero two",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "dust band positive log width",
+      "passed": true,
+      "exact_value": "12/7"
+    },
+    {
+      "name": "duration coefficient from integrated log slope",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "positive F chart ratio",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "positive F chart independent parameterization",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "whole dust band threshold",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "owned coefficient chi",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "dispersion threshold dual",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "threshold signed difference identity",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "lower H decay law",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "lower H countercontrol full constraint",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "lower H countercontrol full spatial row",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "lower H countercontrol dust epsilon",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "lower H countercontrol exact epsilon slope",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "lower H countercontrol positive chart",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "lower H countercontrol claimed H side",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "lower H countercontrol slope sign",
+      "passed": true,
+      "exact_value": "1367/1800"
+    },
+    {
+      "name": "higher H transient full constraint",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "higher H transient full spatial row",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "higher H transient dust epsilon",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "higher H transient exact epsilon slope",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "higher H transient positive chart",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "higher H transient claimed H side",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "higher H transient slope sign",
+      "passed": true,
+      "exact_value": "-65501/57600"
+    },
+    {
+      "name": "fixture coefficient a",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "fixture coefficient b",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "fixture coefficient c",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "fixture positive moment inequality",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "fixture positive two atom realization",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "fixture first moment",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "fixture second moment",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS H and F dictionary",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS F derivative",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS dust conservation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS radiation conservation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS full constraint residual",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS independent-power polynomial",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS nonzero curvature-square coefficient",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "EdS no interval identity for positive b",
+      "passed": true,
+      "exact_value": "-8*b"
+    },
+    {
+      "name": "EdS trace equation residual",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "GR positive Einstein full constraint propagation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "GR positive Einstein acceleration equation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "GR exact EdS constraint control",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "GR exact EdS acceleration control",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "division by b is not an Einstein limit",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "wedge radiation full constraint",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "wedge radiation scalar equation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "wedge radiation H equation",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "wedge radiation family tangency",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "radiation exact epsilon flow",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "radiation log odds slope",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "mutant wrong velocity sign is detected",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "mutant wrong dust trace sign defect",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "mutant dust sign defect nonzero polynomial",
+      "passed": true,
+      "exact_value": "True"
+    },
+    {
+      "name": "mutant radiation dilution for dust defect",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "mutant wrong cosmological sign defect",
+      "passed": true,
+      "exact_value": "0"
+    },
+    {
+      "name": "mutant dropping high H premise detected",
+      "passed": true,
+      "exact_value": "True"
+    }
+  ],
+  "exact_results": {
+    "epsilon_N": "-3 epsilon(2-epsilon)/2-[3 a(H^2-H0^2)+kappa(d+r)]/(36 b H^4)",
+    "dust_band": [
+      "7/5",
+      "8/5"
+    ],
+    "duration_bound_exact": "log(12/7)/3",
+    "duration_bound_approximation": "0.179665500244229001708118912132",
+    "scale_factor_bound_exact": "(12/7)^(1/3)",
+    "positive_F_band_threshold": "chi >= 6/5",
+    "positive_reference_dispersion_threshold": "m0*m2/m1^2 <= 2178/799",
+    "fixtures": {
+      "lower H countercontrol": {
+        "a": "1",
+        "b": "1",
+        "c": "10",
+        "k": "1",
+        "H": "1/2",
+        "F": "1/2",
+        "d": "1/100",
+        "r": "0",
+        "v": "-4067/1200",
+        "epsilon_N": "1367/1800"
+      },
+      "higher H transient": {
+        "a": "1",
+        "b": "1",
+        "c": "10",
+        "k": "1",
+        "H": "2",
+        "F": "23",
+        "d": "1/100",
+        "r": "0",
+        "v": "-20899/600",
+        "epsilon_N": "-65501/57600"
+      }
+    }
+  },
+  "dependencies": {
+    "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97",
+    "explorations/conditional-build/wedge-future-branch-2026-11-28.md": "dd866973e7f1097544552848d15a7c4cfcb46b2cc0851e37e27a786cc2851fd6",
+    "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+  },
+  "probe_sha256": "e365e89e24d69b6e32f768702c28d8be33fcf071d87431670b199974ca59efc3",
+  "limits": [
+    "Finite exact identities and mutation controls; integrated duration theorem and local existence are reviewed prose.",
+    "Declared leading K95 positive-reference metric reduction and minimal conserved fluid/clock dictionary only.",
+    "No native matter coupling, physical quotient, parent reduction validity, global cosmological admission, or source-GU verdict.",
+    "Lower-H, signed-reference and changed-source/connection constructions retain their named burdens."
+  ]
+}

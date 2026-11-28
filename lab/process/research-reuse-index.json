@@ -4707,6 +4707,69 @@
         "receipt_ref": "lab/process/native-onshell-current.json#verification",
         "scope": "50 exact controls,14 finite Lean cores; analytic/current/source reasoning reviewed prose."
       }
+    },
+    {
+      "id": "bet-cosmology-matter-era-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md",
+      "tested_statement": "Above the de Sitter Hubble scale, a matter-like expansion band lasts less than 0.18 e-fold; positive F extends this bound to all H for a quantified reference subfamily, while a lower-H counterexample preserves the broad-reference escape",
+      "signature": {
+        "object": "Matter-like expansion duration",
+        "carrier": "Full reduced flat-FLRW metric and nonnegative minimal conserved fluids",
+        "convention": "K95 positive reference; fixed Jordan clock; highH or quantified positiveF reference chart",
+        "class": "Existing positive-reference leading K95 wedge, full flat-FLRW metric equations with conserved nonnegative minimally coupled dust and radiation, expanding Jordan metric clock; high-H theorem does not require positive F, extension does",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+          "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/bet-cosmology-matter-era.json#status",
+      "source_bridge_ref": "lab/process/bet-cosmology-matter-era.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/matter-era-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/matter_era_probe.py",
+        "Lean/GUFormalization/MatterEra.lean"
+      ],
+      "survivors_ref": "lab/process/bet-cosmology-matter-era.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-cosmology-matter-era.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md",
+            "sha256": "063e60d8d2ac1cd26dc98d613cef62c3029f8460adfbae9f4acceb1bac94630c"
+          },
+          {
+            "path": "tests/program-focus/matter_era_probe.py",
+            "sha256": "e365e89e24d69b6e32f768702c28d8be33fcf071d87431670b199974ca59efc3"
+          },
+          {
+            "path": "Lean/GUFormalization/MatterEra.lean",
+            "sha256": "f51bc1986a3a8402a8f90d98415de97fed5e7589ad2ab135d22729a6d16ef059"
+          },
+          {
+            "path": "lab/process/matter-era-certificates.json",
+            "sha256": "11451503f99301bc53fb63a01cc7a18284a81ef7c831ca2d1e9fa1fc319ede95"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/matter_era_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-cosmology-matter-era.json#verification",
+        "scope": "76 exact controls,11 finite Lean cores; analytic/source reasoning reviewed prose. Lane C only."
+      }
     }
   ]
 }
