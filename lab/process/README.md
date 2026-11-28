@@ -3640,3 +3640,7 @@ consistency workflow.
 ## 2026-11-28 — Wedge future branch
 
 `explorations/conditional-build/wedge-future-branch-2026-11-28.md` and `lab/process/wedge-future-branch.json` classify future-local metric-fluid states, the late dark-energy relation and crossings. No physical selector or data fit is established.
+
+## 2026-11-28 — Scalaron–tensor coupling
+
+`explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md` and `lab/process/wedge-scalaron-tensor-coupling.json` derive the same-action source and its quadratic future-bounded tensor relation. Physical admission and all-orders closure remain open.

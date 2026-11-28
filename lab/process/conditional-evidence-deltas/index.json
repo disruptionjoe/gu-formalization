@@ -146,6 +146,11 @@
       "delta_id": "GU-WEDGE-FUTURE-BRANCH-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-future-branch-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-SCALARON-TENSOR-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-scalaron-tensor-coupling-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

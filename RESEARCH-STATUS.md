@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Scalaron–tensor interaction
+
+[Result](explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md) · [Evidence](lab/process/wedge-scalaron-tensor-coupling.json). The retained scalaron forces mean tensor curvature at quadratic order. Zero mean cosmological-Einstein-curvature data produce a growing response; a determined quadratic initial-data relation cancels it in this channel. Validation: 45 exact controls and replay, 11 finite Lean lemmas and independent T1 review. Full nonlinear closure, physical admission and source interpretation remain open; verdicts unchanged.
+
 ## 2026-11-28 — Future-stable wedge observable relation
 
 [Result](explorations/conditional-build/wedge-future-branch-2026-11-28.md) · [Evidence](lab/process/wedge-future-branch.json). Future-local admissibility removes one growing state datum. Positive conserved dust forces a late approach to w_DE=-1 from below, with a conditional density relation; near-de-Sitter crossing options depend on P*kappa/F*. Both vacuum sides survive. Validation: 47 exact controls and replay, 10 finite Lean lemmas, independent T1 review. The physical state/current domain and printed-CW transfer remain open; verdicts unchanged.

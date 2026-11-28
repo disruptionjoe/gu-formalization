@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 8f14f8c1dc4ab9905646abf6d0685318190907b2
+revision_basis: 9a38c18d0d04190b1249a815acf8e4afbfd0b8c7
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,23 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_scalaron_tensor_coupling_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: A future-decaying scalar wave forces growing tensor curvature from zero mean cosmological-Einstein-curvature
+    data; a unique quadratic growing-amplitude relation cancels this response while leaving decaying tensor
+    freedom
+  source_bridge:
+    status: conditional
+    reason: The source does not select the finite-reference wedge action or this periodic scalaron/metric
+      physical state space; the same-action interaction is derived within that repaired class, not imported
+      as a source-GU equation
+  evidence:
+  - explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md
+  - lab/process/wedge-scalaron-tensor-coupling.json
+  next: Rank extension to nonzero output tensor modes and interaction-compatible physical domains against
+    actual gauge/current or neutral-incidence bridges. Reuse this vertex and existing arbitrary-source
+    causal obstruction; do not claim a future integral alone proves acausality.
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 wedge_future_branch_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Future convergence removes one growing state datum; vacuum retains both signs of 1+w_DE, positive

@@ -4326,6 +4326,70 @@
         "receipt_ref": "lab/process/wedge-future-branch.json#verification",
         "scope": "47exactcontrols,10finiteLean; nonlinear/source proof separatelyreviewed; no physicalselector."
       }
+    },
+    {
+      "id": "wedge-scalaron-tensor-coupling-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+      "tested_statement": "A future-decaying scalar wave forces growing tensor curvature from zero mean cosmological-Einstein-curvature data; a unique quadratic growing-amplitude relation cancels this response while leaving decaying tensor freedom",
+      "signature": {
+        "object": "Same-action scalaron stress and homogeneous tensor response",
+        "carrier": "Leading K95 wedge4D metric, real periodic perturbations",
+        "convention": "Fstar>0 Einstein-frame field redefinition; no physical clock transfer; formal order2",
+        "class": "Existing leading positive-reference K95 wedge metric coefficient family on expanding de Sitter, Fstar positive, ordinary smooth real periodic scalaron perturbations, full equations through second perturbative order, and the spatially homogeneous traceless tensor response",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+          "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+          "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-scalaron-tensor-coupling.json#status",
+      "source_bridge_ref": "lab/process/wedge-scalaron-tensor-coupling.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/scalaron-tensor-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/scalaron_tensor_probe.py",
+        "Lean/GUFormalization/ScalaronTensor.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-scalaron-tensor-coupling.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-scalaron-tensor-coupling.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+            "sha256": "08226201d0e2be5f23d4bd94ee3c2506814ae4ec7927e3e83151c690d74e9d1d"
+          },
+          {
+            "path": "tests/program-focus/scalaron_tensor_probe.py",
+            "sha256": "edfe99dfac801d9d307ebdf4d423e3c8dbf5b8f9db9f9091eeb0ce2288e5a3fe"
+          },
+          {
+            "path": "Lean/GUFormalization/ScalaronTensor.lean",
+            "sha256": "3439dd58a23340c7ba52ae66caec9cbbb69edbfbe3b1316f17755c7fa36ace6d"
+          },
+          {
+            "path": "lab/process/scalaron-tensor-certificates.json",
+            "sha256": "5fcb60ee1add6506fa1f367e13ff054e6c349fd77d50fb6b1c4ff20acb867527"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/scalaron_tensor_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-scalaron-tensor-coupling.json#verification",
+        "scope": "45 finite controls,11 Lean cores; continuum recovery/integrals reviewed in prose, not a physical prescription."
+      }
     }
   ]
 }

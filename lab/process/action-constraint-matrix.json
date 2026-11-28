@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 66,
+      "runs": 67,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 145,
+    "count": 146,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4082,6 +4082,15 @@
       "counter_after": 145,
       "lane": "LB-CLASS",
       "selection": "Future-localclass onexistingwedge coefficient family; no newaction/betdebit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-scalaron-tensor-coupling",
+      "counter_before": 145,
+      "counter_after": 146,
+      "lane": "LB-CLASS",
+      "selection": "Same-action interaction across existing coefficient family; no new action or bet debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7091,6 +7100,15 @@
         "OPEN_STRUCTURE": "Source-to-reduced physical action/current/state/particle maps, reference prescription and general stability.",
         "three_state": "No observer/server layer declared absent; no independent-datum count for all GU proved."
       }
+    },
+    "wedge_scalaron_tensor_coupling_2026_11_28": {
+      "ref": "lab/process/wedge-scalaron-tensor-coupling.json",
+      "source_fixed": "Printed action grammar only",
+      "source_constrained": "Physical state/quotient and ultrahyperbolic debts",
+      "repo_chosen": "Existing positive finite-reference leading wedge metric class; admitted periodic scalar modes and future-bounded quadratic response tested conditionally.",
+      "remaining": "Source-selected physical admission of the reduced action and interacting scalar/tensor state domain; no full nonlinear closure.",
+      "physical_choices_added": 0,
+      "not_a_new_free_choice": "Quadratic tensor correction is determined by admitted scalar data; no physical domain adopted."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7957,5 +7975,19 @@
     ],
     "next": "Test actualsame-owner physicalsource/current admission and response on the futurelocalclass, reusing the causalindependentpulse obstruction. A printedCW-to-wedge bridge is absent, not ruledout. Compare retainedgauge/currentlift; no DESIfit or repeatedvacuum/sign/arithmetic census.",
     "verdict_effect": "No source,scientificmatrixcell orphysicsledgerverdictchange."
+  },
+  "wedge_scalaron_tensor_coupling_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A future-decaying scalar wave forces growing tensor curvature from zero mean cosmological-Einstein-curvature data; a unique quadratic growing-amplitude relation cancels this response while leaving decaying tensor freedom",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select the finite-reference wedge action or this periodic scalaron/metric physical state space; the same-action interaction is derived within that repaired class, not imported as a source-GU equation"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+      "lab/process/wedge-scalaron-tensor-coupling.json"
+    ],
+    "next": "Rank extension to nonzero output tensor modes and interaction-compatible physical domains against actual gauge/current or neutral-incidence bridges. Reuse this vertex and existing arbitrary-source causal obstruction; do not claim a future integral alone proves acausality.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

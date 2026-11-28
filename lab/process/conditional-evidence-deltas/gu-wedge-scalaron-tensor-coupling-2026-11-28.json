@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-SCALARON-TENSOR-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1b",
+    "LT-GR2e",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+    "lab/process/wedge-scalaron-tensor-coupling.json"
+  ],
+  "source_disposition": "The source does not select the finite-reference wedge action or this periodic scalaron/metric physical state space; the same-action interaction is derived within that repaired class, not imported as a source-GU equation",
+  "claim_ceiling": "Formal second-order same-action periodic scalar-to-mean-tensor relation; no nonlinear global, physical-domain or source-GU verdict.",
+  "proposed_effect": {
+    "summary": "Attach actual scalaron source, zero-data growing response and quadratic coupled-state survivor; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1b:repaired-equation",
+    "LT-GR2e:physical-observable-dictionary",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

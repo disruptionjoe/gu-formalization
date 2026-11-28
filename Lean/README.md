@@ -393,3 +393,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Future branch finite core
 
 `GUFormalization/WedgeFuture.lean` checks 10 finite algebra and sign statements. Targeted single-thread verification; the nonlinear manifold, asymptotic and source arguments in `explorations/conditional-build/wedge-future-branch-2026-11-28.md` are reviewed written mathematics.
+
+## 2026-11-28 — Scalaron–tensor finite core
+
+`GUFormalization/ScalaronTensor.lean` checks 11 algebra and sign statements. PDE recovery, integrals and physical interpretation remain reviewed prose in `explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md`.

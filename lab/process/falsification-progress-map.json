@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "8f14f8c1dc4ab9905646abf6d0685318190907b2",
+  "basis_revision": "9a38c18d0d04190b1249a815acf8e4afbfd0b8c7",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "9e887f15e95ec1700e816361835f14000de238577e4b4f96618102ff65bb72ef"
+      "sha256": "73d0b4396f41d8fd92ea731019c006d4ddef97c041d8aa45b6ee7cd29194f31f"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -315,6 +315,10 @@
     {
       "ref": "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
       "sha256": "dd866973e7f1097544552848d15a7c4cfcb46b2cc0851e37e27a786cc2851fd6"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+      "sha256": "08226201d0e2be5f23d4bd94ee3c2506814ae4ec7927e3e83151c690d74e9d1d"
     }
   ],
   "pillars": [
@@ -2206,5 +2210,19 @@
     ],
     "next": "Test actualsame-owner physicalsource/current admission and response on the futurelocalclass, reusing the causalindependentpulse obstruction. A printedCW-to-wedge bridge is absent, not ruledout. Compare retainedgauge/currentlift; no DESIfit or repeatedvacuum/sign/arithmetic census.",
     "verdict_effect": "No source,scientificmatrixcell orphysicsledgerverdictchange."
+  },
+  "wedge_scalaron_tensor_coupling_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A future-decaying scalar wave forces growing tensor curvature from zero mean cosmological-Einstein-curvature data; a unique quadratic growing-amplitude relation cancels this response while leaving decaying tensor freedom",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select the finite-reference wedge action or this periodic scalaron/metric physical state space; the same-action interaction is derived within that repaired class, not imported as a source-GU equation"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+      "lab/process/wedge-scalaron-tensor-coupling.json"
+    ],
+    "next": "Rank extension to nonzero output tensor modes and interaction-compatible physical domains against actual gauge/current or neutral-incidence bridges. Reuse this vertex and existing arbitrary-source causal obstruction; do not claim a future integral alone proves acausality.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }
