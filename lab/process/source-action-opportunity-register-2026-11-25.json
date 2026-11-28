@@ -4757,8 +4757,8 @@
       },
       {
         "item": 4,
-        "disposition": "Highest-value next bounded applicability gate",
-        "next": "Check whether the existing linked-reference wedge branch admits a controlled low-curvature/low-frequency expansion relative to its quadratic scale. Compare separately an independently selected volume-constraint Lambda. State which growing roots are outside the retained EFT and check constraints/conservation. No imported hierarchy, automatic physical mode deletion or new choice adoption."
+        "disposition": "Completed bounded applicability gate; evidence lab/process/wedge-eft-control.json",
+        "next": "Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable consequence. Do not repeat the linked-reference scale test."
       },
       {
         "item": 5,
@@ -4776,7 +4776,7 @@
       }
     ],
     "ranking": [
-      "One bounded EFT scale-separation/order-reduction applicability check before a cosmological data fit; reuse known theorem and run only the actual coefficient remainder.",
+      "Completed: bounded EFT scale/response applicability. Do not repeat its linked-reference hierarchy or retarded comparison; follow the retained survivor/observable gates.",
       "Same-wedge matter/clock/Newton observable bridge remains the next data-facing candidate, not a vacuum w_kin fit.",
       "Changed Shiab family/reduction structures only with an actual structural owner; full finite-kappa torsion spectrum later unless fresh evidence lowers its cost."
     ],
@@ -4797,6 +4797,25 @@
         "scope": "Perturbative order reduction of quantum-corrected Einstein equations; applicability to this leading wedge reduction must be established."
       }
     ],
-    "effect": "Ordinary next-test refinement only; no governance, source/canon/ledger verdict, physical choice or prediction added."
+    "effect": "Ordinary next-test refinement only; no governance, source/canon/ledger verdict, physical choice or prediction added.",
+    "EFT_gate": {
+      "status": "internal_T1_reviewed",
+      "evidence_ref": "lab/process/wedge-eft-control.json",
+      "disposition": "Bounded applicability completed; retain slow and independent-Lambda response controls without adopting a repair."
+    }
+  },
+  "wedge_eft_control_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Linked positive moments cannot tune the Hubble scale arbitrarily far below the scalar pole; full-row response has an exact frequency-dependent expansion error, with a slow-source survivor and no uniform future retarded equivalence",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source action grammar does not select the repaired wedge equation, finite reference, observed physical source and norm, or an EFT cutoff and perturbative state prescription"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+      "lab/process/wedge-eft-control.json"
+    ],
+    "next": "Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable consequence. Do not repeat the linked-reference scale test.",
+    "verdict_effect": "No source, matrix-cell or physics-ledger verdict change."
   }
 }

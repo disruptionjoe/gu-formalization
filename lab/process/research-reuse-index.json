@@ -3981,7 +3981,7 @@
           },
           {
             "path": "tests/program-focus/positive_current_probe.py",
-            "sha256": "da55a6e9b10ce00bcebacfd6186b51154763d8a77f8b31d41de6fef710ed7451"
+            "sha256": "361a95cf4ed75abbc6f60c0b281e27dee63b1278a4c59e6af6d3818f40f45f5b"
           },
           {
             "path": "Lean/GUFormalization/FermionPositiveCurrent.lean",
@@ -4000,6 +4000,71 @@
         },
         "receipt_ref": "lab/process/bet-2plus1-positive-current.json#verification",
         "scope": "87 exact controls;7 finite Lean cores; native packet/domain proof separately reviewed. LC only."
+      }
+    },
+    {
+      "id": "wedge-eft-control-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+      "tested_statement": "Linked positive moments cannot tune the Hubble scale arbitrarily far below the scalar pole; full-row response has an exact frequency-dependent expansion error, with a slow-source survivor and no uniform future retarded equivalence",
+      "signature": {
+        "object": "Einstein-led derivative expansion versus particular and retarded metric response",
+        "carrier": "Actual reduced real de Sitter metric and conserved conformal sources",
+        "convention": "K95 coefficients; moving positive moments; temporal Fourier versus compact switched domains",
+        "class": "Leading constant-coefficient four-dimensional wedge metric equations, beta=5alpha/2, positive conformal moments with their linked expanding de Sitter background; linearized Einstein-led local derivative response on conserved conformal diagnostic sources",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
+          "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+          "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+          "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-eft-control.json#status",
+      "source_bridge_ref": "lab/process/wedge-eft-control.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-eft-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_eft_probe.py",
+        "Lean/GUFormalization/WedgeEFT.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-eft-control.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-eft-control.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+            "sha256": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c"
+          },
+          {
+            "path": "tests/program-focus/wedge_eft_probe.py",
+            "sha256": "6e7243b9ce27a6d44e05f9912a9eb6e681d88f6a7f605fbf83cf8e5641527910"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeEFT.lean",
+            "sha256": "0473f5de30f0a4559f4c0a61496d42f4467528c6d439ff70b9d8f636311cf43e"
+          },
+          {
+            "path": "lab/process/wedge-eft-certificates.json",
+            "sha256": "0cfaddef0bf5b1c2a9b87e30fb075cd71759d30c458093a27460adc54803c622"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_eft_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-eft-control.json#verification",
+        "scope": "58 exact controls,9 finite Lean cores; analytic/source reasoning separately reviewed."
       }
     }
   ]

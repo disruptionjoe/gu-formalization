@@ -5270,3 +5270,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 - [Determinant repair variation](conditional-build/determinant-repair-variation-2026-11-24.md): moving-section jets, independent-bar descent and global weight controls.
 
 - [Mass-gap stability and topology](conditional-build/bet-mass-gap-stability-topology-2026-11-24.md): stationary constant connections, physical saddle controls and flat-torus gap classification.
+
+## 2026-11-28 — Wedge EFT control
+
+`explorations/conditional-build/wedge-eft-control-2026-11-28.md` and `lab/process/wedge-eft-control.json` bind coefficient hierarchy and exact response error to the existing wedge class; preserve slow particular/independent-Lambda survivors. No source or ledger verdict change.

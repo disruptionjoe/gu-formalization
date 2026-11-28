@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 62,
+      "runs": 63,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 140,
+    "count": 141,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4037,6 +4037,15 @@
       "counter_after": 140,
       "lane": "LC-BETS",
       "selection": "Mandatory cadence, tied remaining budget; actual right current/positive quotient discriminator. No B debit or scientific matrix absorption."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-eft-control",
+      "counter_before": 140,
+      "counter_after": 141,
+      "lane": "LB-CLASS",
+      "selection": "Structural coefficient and response approximation class; no new action, bet debit or scientific cell verdict."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7002,6 +7011,19 @@
         "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
         "lab/process/two-plus-one-resonant-current.json"
       ]
+    },
+    "wedge_eft_control_2026_11_28": {
+      "ref": "lab/process/wedge-eft-control.json",
+      "source_fixed": "Metric bundle and printed action grammar, not this reduced equation.",
+      "repo_chosen": "Finite positive moving reference, wedge correction, linked coefficient relation and diagnostic perturbative response.",
+      "conditional_survivors": [
+        "Arbitrarily slow restricted temporal source bands",
+        "Resummed B/F0 descriptions with their own response control",
+        "Independent low-curvature Lambda and explicit EFT state/UV prescription",
+        "Signed zero-quadratic reference subject to gauge/matter survival",
+        "Changed ratio, native reduction, full-kappa or higher-order dynamics"
+      ],
+      "physical_choices_added": 0
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7812,5 +7834,19 @@
       "lab/process/two-plus-one-resonant-current.json"
     ],
     "actual_delta": "Actual resonant hidden image has zero imposter amplitude and is self-null in both compatible K95 forms. A matched scalar-containing reference probe has nonzero complete normal current: NW=-16i/15, NE=4i/3, total 4i/15; horizontal total 0. Free paired band-limited initial data supply a reference solution test, not a source-selected physical current or third-family prediction."
+  },
+  "wedge_eft_control_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Linked positive moments cannot tune the Hubble scale arbitrarily far below the scalar pole; full-row response has an exact frequency-dependent expansion error, with a slow-source survivor and no uniform future retarded equivalence",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source action grammar does not select the repaired wedge equation, finite reference, observed physical source and norm, or an EFT cutoff and perturbative state prescription"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+      "lab/process/wedge-eft-control.json"
+    ],
+    "next": "Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable consequence. Do not repeat the linked-reference scale test.",
+    "verdict_effect": "No source, matrix-cell or physics-ledger verdict change."
   }
 }

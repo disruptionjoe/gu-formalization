@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Wedge EFT control and state distinction
+
+[Result](explorations/conditional-build/wedge-eft-control-2026-11-28.md) · [Evidence](lab/process/wedge-eft-control.json). Linked positive moments cannot tune a Hubble-to-scalar hierarchy. Exact full-row scalar response has a controlled slow-frequency expansion, while a finite local inverse cannot reproduce the full retarded future. Independent Lambda remains a separately costed conditional route.58 exact controls and9 finite Lean cores; independent T1 review is recorded in the evidence. No source/ledger verdict or physical choice change.
+
 ## 2026-11-28 — Positive quotient and the complete fermion current
 
 [Result](explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md) · [Evidence](lab/process/bet-2plus1-positive-current.json). The native resonant packet is null in any admitted stationary conserved PSD multiplier form, but an independent scalar barred probe detects its unchanged normal primitive current. Literal observation can descend while the current does not. Lane C only; no source, matrix or ledger verdict.87 exact controls and seven finite Lean cores; independent T1 review recorded in the evidence. Joe28g data-facing ideas are retained in the opportunity register with their missing observable bridges.

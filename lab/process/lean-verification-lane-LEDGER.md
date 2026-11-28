@@ -719,3 +719,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Positive fermion current finite certificate
 
 `Lean/GUFormalization/FermionPositiveCurrent.lean` checks seven finite cores: two-positive-time quadratic conservation, PSD radical consequence, quotient-functional obstruction, the nonzero4/3 detector arithmetic, receiver coefficient2−14 and corrected companion cancellation. Targeted single-thread Lean verification passed without proof placeholders; the actual K95 packet binding, multiplier domain and independent barred-current computation are separately reviewed evidence. Internal T1 acceptance excludes only the declared current-faithful quotient class; no source or physical-family verdict. Result: `explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md`.
+
+## 2026-11-28 — Wedge EFT finite algebra
+
+`Lean/GUFormalization/WedgeEFT.lean` checks9 finite lemmas: scale/correction bounds, critical-residue and frequency controls, general finite inverse identity and relative error, and zero-after-pulse comparison. Targeted single-thread Lean check passed; full metric, Fourier/domain and source arguments are separately reviewed. Result: `explorations/conditional-build/wedge-eft-control-2026-11-28.md`.

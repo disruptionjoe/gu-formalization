@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 74f09100e3861121cbcfda47b0dbed1cfa9e42d9
+revision_basis: 21ff28a8d8c46a04f411eac2959c428af4ee3630
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,12 +237,28 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_eft_control_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Linked positive moments cannot tune the Hubble scale arbitrarily far below the scalar pole; full-row response
+    has an exact frequency-dependent expansion error, with a slow-source survivor and no uniform future
+    retarded equivalence
+  source_bridge:
+    status: conditional
+    reason: Source action grammar does not select the repaired wedge equation, finite reference, observed
+      physical source and norm, or an EFT cutoff and perturbative state prescription
+  evidence:
+  - explorations/conditional-build/wedge-eft-control-2026-11-28.md
+  - lab/process/wedge-eft-control.json
+  next: Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the
+    zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda
+    EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable
+    consequence. Do not repeat the linked-reference scale test.
+  verdict_effect: No source, matrix-cell or physics-ledger verdict change.
 wedge_instability_options_2026_11_28_h:
   status: scoped_reuse_and_selection
   evidence_ref: lab/process/source-action-opportunity-register-2026-11-25.json#wedge_instability_options_2026_11_28_h
-  latest_next_selection: 'Counter140 ordinary B: bounded EFT scale-separation/order-reduction applicability
-    gate before cosmological data fitting; the same-wedge matter/clock/Newton observable bridge remains
-    next. Existing source-relevance and packet rules govern admission.'
+  latest_next_selection: EFT applicability gate consumed by wedge_eft_control_2026_11_28; next compare
+    the same-owner observable bridge with actual reference/state alternatives under fresh selection.
   effect: No governance or scientific verdict change; all Joe28g and28h options retained, no repair adopted.
 fermion_positive_current_2026_11_28:
   status: internal_T1_reviewed

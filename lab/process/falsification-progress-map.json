@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "74f09100e3861121cbcfda47b0dbed1cfa9e42d9",
+  "basis_revision": "21ff28a8d8c46a04f411eac2959c428af4ee3630",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "640d26b57d15e2c408d2172baa13ca85d924a1a8fb14792426c5bcb71ac7af78"
+      "sha256": "69785a04a348333913991fd1566d2993522a8a0f3a23ffd1fba836cf2712ef2d"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -295,6 +295,10 @@
     {
       "ref": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
       "sha256": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+      "sha256": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c"
     }
   ],
   "pillars": [
@@ -316,10 +320,10 @@
         },
         "class": {
           "attributed_status": "Internal T1 source-facing candidate finding; no source-register verdict",
-          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional.",
-          "open": "Ownwedge native largecoupling stationary branch is established; physical finite reduction, native fullh energy/quotient, kappa1 and source-selected member remain open. Field-dependent/differential/nonlocal variants and class-C representativeness remain conditional.",
+          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. The linked positive-moment wedge class has no tunable Einstein-A Hubble-scale derivative limit; a finite local inverse does not uniformly approximate its exact retarded compact-pulse response.",
+          "open": "Ownwedge native largecoupling stationary branch is established; physical finite reduction, native fullh energy/quotient, kappa1 and source-selected member remain open. Field-dependent/differential/nonlocal variants and class-C representativeness remain conditional. Slow particular responses and independent-Lambda EFT are conditional survivors; source physical domain and parent/UV justification remain open.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Identify actual physical sources/quotient before transferring this localized response theorem; no repeat nonzero coefficient sign scan.",
+          "cheapest_next": "Compare the actual matter/clock/Newton observable bridge with a source-grounded reference/state restriction; do not repeat fixed-ratio sign or positive-moment scans.",
           "evidence_refs": [
             "explorations/conditional-build/printed-shiab-endpoint-audit-2026-11-27.md",
             "explorations/conditional-build/shiab-graded-derivation-class-2026-11-27.md",
@@ -334,7 +338,8 @@
             "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
             "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
             "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
-            "explorations/conditional-build/localized-gravity-response-2026-11-28.md"
+            "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+            "explorations/conditional-build/wedge-eft-control-2026-11-28.md"
           ],
           "positive_fit": "All algebraic companions are coefficient-linear wedge pairs; a real primary-minus anticommutator wedge pair gives2G14 and an LC-parallel differential identity. This survives the companion test only; prior fixed-Euler exclusion still applies. Full ambient LC source is first-normal blind for every Ricci-flat base but responds quadratically for Schwarzschild in the existing reconstructed metric; not a solution. Unrestricted printed translations match each finite residual jet at sufficiently large coupling; actual fixed-coupling curved PDE remains open. Selected printed nonnull symbol has a finite frozen descriptor inverse, not a physical evolution result. Actual analytic curved linear printed solutions exist at sufficiently large finite coupling under coherentLC/parallelPhi; the nonlinear endpoint is not solved. Ownwedge consistent firstaction and native invariantlargecoupling branch survive. Actualconnectionmetric supplies an Einstein cross-term; finitepositive references give exact momentcone, withoutselectedNewton scale.",
           "survivors": [
@@ -383,7 +388,7 @@
           "lab/sources/source-claim-register.yaml#SC-ACT-02",
           "explorations/conditional-build/printed-shiab-endpoint-audit-2026-11-27.md"
         ],
-        "specific_survivors": "Retain the existing positive fits and scoped survivors in the linked layer cells; no broad viability inference."
+        "specific_survivors": "Retain the existing positive fits and scoped survivors in the linked layer cells; no broad viability inference. A slow particular-response expansion and independently selected low-curvature Lambda admit mathematical approximation controls, with physical state/source/UV burdens."
       }
     },
     {
@@ -2060,10 +2065,29 @@
     "opportunity_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#wedge_instability_options_2026_11_28_h",
     "scientific_cell_change": false,
     "next_selection_refinement": [
-      "One bounded EFT scale-separation/order-reduction applicability check before a cosmological data fit; reuse known theorem and run only the actual coefficient remainder.",
+      "EFT scale/response gate completed; Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable consequence. Do not repeat the linked-reference scale test.",
       "Same-wedge matter/clock/Newton observable bridge remains the next data-facing candidate, not a vacuum w_kin fit.",
       "Changed Shiab family/reduction structures only with an actual structural owner; full finite-kappa torsion spectrum later unless fresh evidence lowers its cost."
     ],
-    "scope": "Reuse and selection only; existing fixed-ratio theorem and localized response exclusion retained. Six new considerations are a ranked option pool, not six mandatory waves."
+    "scope": "Reuse and selection only; existing fixed-ratio theorem and localized response exclusion retained. Six new considerations are a ranked option pool, not six mandatory waves.",
+    "EFT_gate": {
+      "status": "internal_T1_reviewed",
+      "evidence_ref": "lab/process/wedge-eft-control.json",
+      "next": "Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable consequence. Do not repeat the linked-reference scale test."
+    }
+  },
+  "wedge_eft_control_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Linked positive moments cannot tune the Hubble scale arbitrarily far below the scalar pole; full-row response has an exact frequency-dependent expansion error, with a slow-source survivor and no uniform future retarded equivalence",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source action grammar does not select the repaired wedge equation, finite reference, observed physical source and norm, or an EFT cutoff and perturbative state prescription"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+      "lab/process/wedge-eft-control.json"
+    ],
+    "next": "Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable consequence. Do not repeat the linked-reference scale test.",
+    "verdict_effect": "No source, matrix-cell or physics-ledger verdict change."
   }
 }

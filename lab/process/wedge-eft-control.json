@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "21ff28a8d8c46a04f411eac2959c428af4ee3630",
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "report_ref": "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+  "expected_delta": "Decide the Einstein-led perturbative limit and actual scalar response error in the owned positive-moment coefficient class, with independent-Lambda and retarded controls",
+  "actual_delta": "Linked positive moments cannot tune the Hubble scale arbitrarily far below the scalar pole; full-row response has an exact frequency-dependent expansion error, with a slow-source survivor and no uniform future retarded equivalence",
+  "class_covered": "Leading constant-coefficient four-dimensional wedge metric equations, beta=5alpha/2, positive conformal moments with their linked expanding de Sitter background; linearized Einstein-led local derivative response on conserved conformal diagnostic sources",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source action grammar does not select the repaired wedge equation, finite reference, observed physical source and norm, or an EFT cutoff and perturbative state prescription"
+  },
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source-selected finite reduction, physical sources/observables and a perturbative state or UV completion.",
+  "class_C_representativeness": "Quantified existing repaired coefficient relation, not all class C or SOURCE GU.",
+  "results": {
+    "scale": "delta=H\u00b2/mu\u00b2=3995/(13068u),0<u<=1; h cancels. No tunable Hubble-to-scalar hierarchy.",
+    "response_coefficients": "(B-A)/A=-2585/(2178u), (F0-A)/A=-3995/(3267u). Density magnitude alone is not an Euler-error theorem.",
+    "full_row": "E[phi g]=D[(A-6b box)phi], tau=D zeta conserved; scalar curvature is -(3box+4Lambda)phi. Actual FLRW temporal/spatial rows checked independently.",
+    "exact_error": "For z=(\u2212omega\u00b2+3iH omega)/mu\u00b2, rho_N-rho_part=\u2212z^(N+1)rho_part. Temporal band bound q=(Omega/mu\u00b2)sqrt(Omega\u00b2+9H\u00b2). q<1 gives convergence;2H..3H band has error multiplier>1 throughout linked positive moments.",
+    "retarded": "Finite local inverse vanishes after a compact pulse, but exact zero-past curvature moment grows with explicit lower bound. No uniform future equivalence; not a ban on a different perturbative/UV law.",
+    "independent_lambda": "Already-described volume-restricted sector makes H/mu arbitrarily small at fixed derivative coefficients; full truncation tachyon persists. No new sector adopted."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Coefficient and full-row response bounds with explicit domains",
+      "Slow particular-branch convergence and independent-Lambda hierarchy control"
+    ],
+    "RULED_OUT": [
+      "Tunable Einstein-A derivative-expansion limit at fixed nonzero omega/H through h or linked positive moments only",
+      "Uniform future fidelity of the stated finite local inverse to the exact retarded pulse response"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Physical source/state/UV interpretation, measured clocks/Newton coupling",
+      "Resummed or different-coefficient EFT, full14D/higher-order corrections and empirical cosmology"
+    ]
+  },
+  "survivors": [
+    "Arbitrarily slow restricted temporal source bands",
+    "Resummed B/F0 descriptions with their own response control",
+    "Independent low-curvature Lambda and explicit EFT state/UV prescription",
+    "Signed zero-quadratic reference subject to gauge/matter survival",
+    "Changed ratio, native reduction, full-kappa or higher-order dynamics"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_action_variants": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not a parameter count for all GU"
+  },
+  "selection": {
+    "mandatory_basis": "Counter140 ordinary B; all ready packet steps consumed; no open T1 acceptance left from previous wave.",
+    "reuse_delta": "Owned mass and response formulas reused. New decision is exact Einstein-led derivative-expansion control on the actual coefficient family; no sign-scan recredit.",
+    "source_relevance": "GU* gravity repair applicability; SOURCE bridge conditional.",
+    "shared_prerequisite": "A controlled gravity/state/reference regime precedes cosmology and GW interpretation.",
+    "strongest_alternative": "Same-wedge matter/clock/Newton w_DE dictionary; source-native neutrino permission audit and physical2+1 current restriction remain.",
+    "cost": "One bounded class wave with58 exact controls,9 finite Lean lemmas and independent T1 review.",
+    "outcomes": "A hierarchy permits a specified perturbative response; no hierarchy closes only that tunable limit; exact-retarded mismatch requires a different state/source/UV specification."
+  },
+  "follow_through": {
+    "consumed": [
+      "Positive-reference h/moment tuning as an Einstein-led Hubble decoupling parameter",
+      "Density magnitude as proof of Euler-error size",
+      "Repeating full fourth-order tachyon or compact-source result as new EFT evidence"
+    ],
+    "next": "Counter141 ordinary B. Compare same-owner matter/clock/Newton observable reconstruction with the zero-quadratic reference gauge/matter test and source-native neutrino/current bridges. Independent-Lambda EFT remains conditional; do not adopt a new datum/state law without source constraint or a falsifiable consequence. Do not repeat the linked-reference scale test.",
+    "retrospective": "Action density is not an Euler estimate on Einstein backgrounds. Ordinary EFT branch selection is not exact retarded fidelity. Low-frequency restricted controls prevent an all-EFT overclaim."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+      "sha256": "3b5f7dae39ec20dc78d457148a63bf23e5290ce9604cae2db52a3832d13f1d91"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
+      "sha256": "8e008c19655afb8b43267bcf214d628efd20c0430ff0b3787e5c8e89fda516f6"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+      "sha256": "292c6a9f027fd1b0c570563bd72a160d414646bfee5d1abc25a4f8235f2c21b0"
+    },
+    {
+      "ref": "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+      "sha256": "aa4331a1d7859bc346b277bd6c67c8a91cfcb8cbec2fee8b29719384e59dc9fe"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+      "sha256": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688"
+    },
+    {
+      "ref": "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
+      "sha256": "471a58179b2f6b8551a422256789b856f689b6fe80231a827a51daabfcbd9ea6"
+    }
+  ],
+  "verification": {
+    "controls": {
+      "schema_version": "1.0",
+      "checks": 58,
+      "passed": [
+        "scalar coefficient b",
+        "linked Einstein background",
+        "scalar pole magnitude",
+        "delta moment formula",
+        "Einstein curvature hierarchy",
+        "tensor correction",
+        "conformal correction",
+        "density ratio magnitude",
+        "delta independent of nonzero h",
+        "delta invariant overall reversal",
+        "tensor correction independent of nonzero h",
+        "tensor correction invariant overall reversal",
+        "conformal correction independent of nonzero h",
+        "conformal correction invariant overall reversal",
+        "delta sharp residual",
+        "tensor bound residual",
+        "F0 bound residual",
+        "critical scalar residue absent",
+        "two H error exceeds one",
+        "one H may converge",
+        "one tenth H slow survivor",
+        "4D Euler coefficient",
+        "actual full temporal conformal row",
+        "actual full spatial conformal row",
+        "conformal curvature row",
+        "full diagnostic source conserved",
+        "source trace",
+        "Ricci-square Einstein Euler row",
+        "R-square Einstein Euler row",
+        "particular inverse denominator modulus",
+        "error multiplier modulus",
+        "full-row residual order 0",
+        "relative response error order 0",
+        "full-row residual order 1",
+        "relative response error order 1",
+        "full-row residual order 2",
+        "relative response error order 2",
+        "full-row residual order 3",
+        "relative response error order 3",
+        "full-row residual order 4",
+        "relative response error order 4",
+        "full-row residual order 5",
+        "relative response error order 5",
+        "curvature multiplier no real zero",
+        "local operator residual order 0",
+        "local operator residual order 1",
+        "local operator residual order 2",
+        "retarded kernel homogeneous",
+        "retarded kernel continuity",
+        "retarded jump correct for 1-eps L",
+        "retarded curvature tail sign",
+        "curvature residue delta normalization",
+        "independent Lambda goes to low curvature",
+        "independent Lambda tensor correction",
+        "independent Lambda conformal correction",
+        "Einstein b-zero exact inverse",
+        "GR conformal rows",
+        "healthy sign comparator opposite"
+      ],
+      "constants": {
+        "delta_floor": "3995/13068",
+        "density_floor": "2585/4356",
+        "tensor_correction_floor": "2585/2178",
+        "conformal_correction_floor": "3995/3267",
+        "twoH_squared_error_floor": "207480325/42693156",
+        "tenthH_squared_error": "575199301/68309049600"
+      },
+      "scope": "Finite exact controls; general bounds, domain, source transfer and physical interpretation require the report and independent review."
+    },
+    "certificate_ref": "lab/process/wedge-eft-certificates.json",
+    "probe_ref": "tests/program-focus/wedge_eft_probe.py",
+    "lean_ref": "Lean/GUFormalization/WedgeEFT.lean",
+    "lean_count": 9,
+    "lean_status": "targeted single-thread check passed; no full library-build claim",
+    "review_status": "internal_T1_reviewed",
+    "reviews": [
+      {
+        "reviewer": "grading_review_b \u2014 independent mathematical specialist",
+        "independent": true,
+        "accepted": true,
+        "blockers": [],
+        "basis_revision": "21ff28a8d8c46a04f411eac2959c428af4ee3630",
+        "scope": "Internal T1 mathematical acceptance of the named Einstein-A local derivative expansion for the leading constant-coefficient wedge metric class, its conserved conformal linearized response, linked positive-moment bounds, and separately typed independent-Lambda control. No source-GU falsification, all-EFT exclusion, physical source/norm identification, nonlinear stability, or source-necessary claim is accepted.",
+        "checks": [
+          "Read current AGENTS, program_focus, geometer-versus-physics and source-native routing; checked source-claim custody for action grammar, metric bundle and distinct one-form/VEV cosmology claims.",
+          "Independently checked the coefficient ratios, sharp u<=1 bounds, sign reversals, h cancellation, and Einstein-background vanishing of the quadratic Euler tensors. An action-density ratio alone is not promoted to an Euler error.",
+          "Reviewed the full temporal and spatial conformal Euler rows and conserved D zeta source, rather than relying only on the traced equation. Source admission remains diagnostic and conditional.",
+          "Checked z=epsilon(-omega^2+3iH omega), |1-z|>=1, exact geometric-series residual and relative curvature error. The curvature multiplier has no real-frequency zero. Plancherel bounds use whole-line temporal L2 amplitudes; homogeneous spatial states are per-volume/local germs, not spatially square-integrable states.",
+          "Checked the 2H-to-3H divergence bound, fixed nonzero omega/H floor, slow-band survivor, lack of a uniform positive bandwidth as u approaches zero, and the explicitly retained possibility of convergence near omega=H.",
+          "Checked the retarded Green-kernel jump and sign, positive compact-pulse tail lower bound, post-pulse vanishing of every finite local inverse, spatial integration under the owned compact-support construction, and nonzero curvature tail C=3(4delta-1)/epsilon. This excludes uniform future equivalence only in the stated pulse class.",
+          "Checked independent Lambda tending to zero at fixed A,alpha,b: coefficient corrections and H-scaled expansion parameter tend to zero while the full scalar instability remains. Volume restriction alone is not a cure of that instability.",
+          "Read nine finite Lean cores and the exact-probe implementation. The finite kernels do not formalize the full PDE, Plancherel or physical bridge. No local heavy checks were run by this reviewer; root reports 58 exact controls plus deterministic replay and nine Lean declarations passing.",
+          "Read Parker\u2013Simon primary sections 1\u20132 for the distinction between asymptotic perturbative state selection and unrestricted higher-order solutions; the report does not attribute convergence as a general requirement of that method.",
+          "Verified all five frozen artifact hashes independently, all ten declared dependency hashes, and equality of the 58-control certificate with the scientific JSON verification controls.",
+          "Verified requested corrections: no arbitrarily large Hubble-to-scalar separation rather than no H below mu; response scope explicitly linearized; corrected factor 3 in the curvature residue; F0 described as a background coefficient rather than a conformal kinetic coefficient."
+        ],
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-eft-control-2026-11-28.md": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c",
+          "tests/program-focus/wedge_eft_probe.py": "6e7243b9ce27a6d44e05f9912a9eb6e681d88f6a7f605fbf83cf8e5641527910",
+          "Lean/GUFormalization/WedgeEFT.lean": "0473f5de30f0a4559f4c0a61496d42f4467528c6d439ff70b9d8f636311cf43e",
+          "lab/process/wedge-eft-certificates.json": "0cfaddef0bf5b1c2a9b87e30fb075cd71759d30c458093a27460adc54803c622",
+          "lab/process/wedge-eft-control.json#scientific_payload": "8c7ca0232736b44ac89e2e2ed6f6db95f5337edce5ddc93b43889ac11dd63b1a"
+        },
+        "limitations": [
+          "The scientific payload hash omits status and verification by the specified canonical JSON recipe; those mutable integration fields are not part of this acceptance seal.",
+          "The temporal source-row norm is understood as a positive componentwise norm of orthonormal amplitudes, not a Lorentzian tensor contraction or a physical Hilbert norm.",
+          "Hash-current dependencies establish identity with inspected/owned evidence, not a fresh execution of their proofs."
+        ]
+      },
+      {
+        "schema_version": "1.0",
+        "created": "2026-11-28",
+        "reviewer": "/root/source_falsifier_review",
+        "role": "independent_native_source_specialist",
+        "independent": true,
+        "independence_statement": "No authorship, proof-outline contribution, calculation contribution, or owner edits in this wedge-EFT wave. Read-only acceptance review and scratch review artifact only.",
+        "verdict": "accepted",
+        "accepted": true,
+        "scope": "T1 internal acceptance of the declared leading constant-coefficient 4D linearized wedge metric response, linked finite positive covariantly moving conformal reference moments, Einstein-A-led derivative inverse, and explicitly separate independent-Lambda countercontrol. Acceptance does not transfer to SOURCE GU, all class C, unregulated 14D dynamics, empirical predictions, or all effective-field-theory prescriptions.",
+        "basis_revision": "21ff28a8d8c46a04f411eac2959c428af4ee3630",
+        "blockers": [],
+        "checks": [
+          {
+            "name": "Source versus repaired owner",
+            "result": "pass",
+            "detail": "Read source-native routing, geometer cautions, program focus and SC-GEO-03, SC-ACT-01/02, SC-COS-01/50/51/52 and SC-MAS-03. Their metric-section, action grammar and one-form/VEV assertions do not select this reduced metric equation, finite reference, matter stress, observed norm, clock, cutoff or perturbative state. The report keeps source_bridge conditional and source-wide exclusion absent."
+          },
+          {
+            "name": "K95 and reference custody",
+            "result": "pass",
+            "detail": "The owned coefficients retain the K95-derived contraction and beta/alpha=5/2 from ambient dimension 14. Finite positive conformal moments are a separately declared covariantly moving reference; they are not the divergent unregulated indefinite K95 integral, a fixed external regulator, a positive physical state norm, or K77."
+          },
+          {
+            "name": "Scale and variation class",
+            "result": "pass",
+            "detail": "Independently checked delta=3995/(13068u), 0<u<=1, and the B/A and F0/A coefficient bounds. Nonzero h cancels and h=0 removes the leading Einstein term. This forbids an arbitrarily large hierarchy by h/positive-moment tuning; it does not say H is never smaller than mu, that mu is a healthy particle mass, or that these coefficients are measured Newton couplings. Constant Euler terms and compact interior variations are correctly distinguished from density comparisons."
+          },
+          {
+            "name": "Actual full-row and source identity",
+            "result": "pass",
+            "detail": "Checked the conformal full metric identity E[phi g]=D[(A-6b box)phi], conserved tau=D zeta and curvature rho=-(3 box+4Lambda)phi against the owned reduction and source-response dependencies. Homogeneous orthonormal temporal/spatial rows have constant-coefficient scalar operators. The error multiplier therefore controls all these rows, not just a trace guess; admitted stresses remain diagnostic, without matter preparation or energy-condition credit."
+          },
+          {
+            "name": "Frequency domain and survivor",
+            "result": "pass",
+            "detail": "For the declared whole-time-line homogeneous temporal L2 Fourier domain, Re z<=0 makes the particular inverse bounded. The geometric-series error is exact, the curvature multiplier has no real-frequency zero, and the q bound follows by Plancherel. The 2H-to-3H divergence is a branch-specific comparison. Sufficiently slow bands survive; some bands near H can converge. This is not a spatial full-PDE, nonlinear or physical-norm estimate."
+          },
+          {
+            "name": "Retarded comparison and corrected residue",
+            "result": "pass",
+            "detail": "Retarded kernel normalization, sign and positive-pulse lower bound agree with (1-epsilon L)y=f and the owned compact-source finite-propagation argument. The final residue is C=3(4delta-1)/epsilon, so the linked moment floor keeps it nonzero. Finite local derivatives vanish after a compact pulse while the exact retarded curvature moment grows. This excludes uniform future fidelity for that inverse and pulse class, not order reduction generally, controlled finite intervals, correlated sources, UV completion or nonlinear saturation."
+          },
+          {
+            "name": "Independent Lambda countercontrol",
+            "result": "pass",
+            "detail": "The owned volume-restricted E=ell g sector gives c_eff=c+2ell, independently moving Lambda while A, alpha and mu stay fixed. Its Lambda-to-zero limit genuinely removes this linked hierarchy obstruction at fixed frequency/H. It retains the full-truncation tachyon and requires a state/UV prescription to exclude it from EFT; it is neither adopted nor asserted source-required."
+          },
+          {
+            "name": "Evidence and formalization ceiling",
+            "result": "pass",
+            "detail": "Inspected the exact probe, certificate and nine Lean statements. The certificate records 58 exact controls, including the corrected residue normalization; parent reports replay and nine targeted Lean checks passed. Lean certifies finite algebra/sign/geometric-series cores only. Fourier, PDE/domain and source-selection arguments remain written and reviewed. No tests or builds were rerun by this reviewer."
+          },
+          {
+            "name": "Frozen provenance",
+            "result": "pass",
+            "detail": "Independently recomputed all five frozen artifact SHA256 values and all ten dependency SHA256 values; every value matches. Certificate content exactly equals the evidence verification.controls object."
+          }
+        ],
+        "resolved_issues": [
+          "Final report and new exact control retain the factor 3 in C=3(4delta-1)/epsilon.",
+          "Final summary states no arbitrarily large separation, rather than claiming H cannot be below mu.",
+          "The admitted class explicitly states linearized response; coefficient shifts are not mislabeled as physical kinetic signs."
+        ],
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-eft-control-2026-11-28.md": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c",
+          "tests/program-focus/wedge_eft_probe.py": "6e7243b9ce27a6d44e05f9912a9eb6e681d88f6a7f605fbf83cf8e5641527910",
+          "Lean/GUFormalization/WedgeEFT.lean": "0473f5de30f0a4559f4c0a61496d42f4467528c6d439ff70b9d8f636311cf43e",
+          "lab/process/wedge-eft-certificates.json": "0cfaddef0bf5b1c2a9b87e30fb075cd71759d30c458093a27460adc54803c622",
+          "lab/process/wedge-eft-control.json#scientific_payload": "8c7ca0232736b44ac89e2e2ed6f6db95f5337edce5ddc93b43889ac11dd63b1a"
+        },
+        "scientific_payload_hash_rule": "SHA256 of UTF-8 json.dumps of the evidence object with top-level status and verification omitted, sort_keys=True, separators=(comma, colon), default ensure_ascii=True.",
+        "verification_read": {
+          "exact_controls": 58,
+          "exact_replay": "parent reported PASS; no independent execution",
+          "lean_statements": 9,
+          "lean": "targeted parent-run receipt only, no full library or full PDE formalization claim",
+          "dependency_hashes_verified": 10
+        },
+        "limitations": [
+          "Internal simulated specialist acceptance is not external expert peer review.",
+          "No source-native physical stress/state/readout bridge, observed scale dictionary, empirical exclusion or GU-wide falsification is established.",
+          "The result does not exclude resummation using B/F0, independent Lambda, alpha=0, changed references or curvature ratios, higher-order 14D effects, or a separately justified low-energy prescription."
+        ],
+        "external_method_check": {
+          "source": "https://arxiv.org/abs/gr-qc/9211002",
+          "scope": "Primary abstract confirms the perturbative lower-order solution prescription; no semiclassical-to-GU inference is accepted."
+        }
+      },
+      {
+        "reviewer": "fermion_response_hostile_review",
+        "role": "independent hostile T1 reviewer",
+        "independent": true,
+        "contributed_to_result": false,
+        "accepted": true,
+        "blockers": [],
+        "basis_revision": "21ff28a8d8c46a04f411eac2959c428af4ee3630",
+        "scope": "Acceptance of the linked positive-moment coefficient hierarchy and the declared linearized full-row scalar-response comparison, including temporal band-limited particular solutions and the distinct compact-pulse retarded comparison. Not a universal EFT exclusion, source-GU result or physical norm theorem.",
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-eft-control-2026-11-28.md": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c",
+          "tests/program-focus/wedge_eft_probe.py": "6e7243b9ce27a6d44e05f9912a9eb6e681d88f6a7f605fbf83cf8e5641527910",
+          "Lean/GUFormalization/WedgeEFT.lean": "0473f5de30f0a4559f4c0a61496d42f4467528c6d439ff70b9d8f636311cf43e",
+          "lab/process/wedge-eft-certificates.json": "0cfaddef0bf5b1c2a9b87e30fb075cd71759d30c458093a27460adc54803c622",
+          "lab/process/wedge-eft-control.json#scientific_payload": "8c7ca0232736b44ac89e2e2ed6f6db95f5337edce5ddc93b43889ac11dd63b1a"
+        },
+        "scientific_json": {
+          "path": "lab/process/wedge-eft-control.json",
+          "reviewed_full_sha256": "32d09b4a0d841a2bee0bd8bbffe4e6b87e7d4b87f88fca7887bd9d7acc204302",
+          "scientific_payload_sha256": "8c7ca0232736b44ac89e2e2ed6f6db95f5337edce5ddc93b43889ac11dd63b1a",
+          "excluded_top_level_keys": [
+            "status",
+            "verification"
+          ],
+          "canonicalization": "UTF-8 json.dumps(payload, sort_keys=True, separators=(comma,colon)), default ensure_ascii=True"
+        },
+        "checks": [
+          "Coefficient ownership: independently recomputed H\u00b2/M\u00b2=235/(13068u), delta=3995/(13068u), the B/A and F0/A bounds, and density ratio. h cancels only for nonzero h; h=0 and alpha=0 are excluded endpoints. The theorem denies arbitrary hierarchy, not H<mu at all.",
+          "Density-versus-equations challenge: both constant-coefficient quadratic Euler tensors vanish on an Einstein background even when their density is substantial. The report does not use density size as an equation-error bound; the response row and explicit normalized coefficient shifts carry the inference. F0 is labeled a scalar-tensor background coefficient, not by itself the conformal kinetic coefficient or measured Newton coupling.",
+          "Full-row and gauge challenge: the conformal identity E[phi g]=D[(A-6b box)phi] supplies all rows and div D zeta=0. Scalar curvature has a nonzero multiplier on every real temporal frequency, so the exact error is in gauge-invariant curvature, not merely a metric coordinate amplitude.",
+          "Particular-response control: Re(z)<=0 gives a bounded real-frequency inverse. The finite geometric-sum identity yields error -z^(N+1) times the particular response. On the declared homogeneous per-unit-volume temporal L2 domain, Plancherel gives the stated upper bound and the lower bound for support in the 2H to 3H bands.",
+          "Fixed-N and slow-band challenge: a positive error floor at fixed nonzero omega/H and fixed N does not exclude convergence as N increases in a q<1 band. The report preserves arbitrarily slow bands for fixed moments, explicitly notes possible convergence near omega=H, and excludes only the specified high-band expansion and moment-only fixed-order limit. There is no uniform slow band as u tends to zero.",
+          "Retarded comparison: a nonzero band-limited particular source is distinct from a switched compact pulse. For nonnegative compact f, the retarded kernel has a definite sign and the subinterval estimate gives the stated exponential lower bound. Every finite local differential inverse vanishes after the pulse. With the corrected C=3(4delta-1)/epsilon and delta>1/4, the curvature-moment tail is nonzero. This compares response prescriptions and does not re-prove the earlier instability as new scientific content.",
+          "Independent-Lambda and resummation challenge: the owned volume-restricted sector changes c_eff and permits H/mu to tend to zero at fixed derivative coefficients. Its full unreduced scalar instability remains. Resummed B/F0 descriptions, alpha0, changed coefficients, finite time windows, different source/state/UV prescriptions and higher-order dynamics remain explicit alternatives rather than being ruled out.",
+          "Physical-scope challenge: temporal L2 component norms are declared mathematical response norms, not a physical Hilbert norm or observed lifetime. Sources need not satisfy matter energy conditions, and the finite reference/reduction, clock, Newton normalization, cutoff and UV/state law remain unselected. Native K95, K77 and regulated-reference variational ownership are kept distinct."
+        ],
+        "corrections_resolved": [
+          "Corrected the displayed curvature residue from (4delta-1)/epsilon to 3(4delta-1)/epsilon; the nonzero-tail conclusion is unchanged. A dedicated exact normalization control was added.",
+          "Clarified that linked moments cannot tune H arbitrarily far below the scalar pole; H<mu itself is possible.",
+          "Clarified the headline as tensor and scalar-tensor background coefficient shifts and made linearized response scope explicit."
+        ],
+        "primary_method_check": {
+          "url": "https://arxiv.org/html/gr-qc/9211002v1",
+          "locus": "Parker-Simon sections 1 and 2, especially the perturbative-branch discussion and nonlinear caveat",
+          "assessment": "Independently checked. The paper restricts perturbatively derived higher-derivative equations to the corresponding asymptotic solution branch and lower-order data count. Its nonlinear example needs an additional branch choice. It does not demand reproducing every retarded solution of the unreduced truncation; the report preserves that distinction."
+        },
+        "limits": [
+          "No heavy job, exact-probe replay or Lean build was run by this reviewer. The final 58-control probe/certificate and nine finite Lean declarations were inspected; execution evidence belongs to the lead.",
+          "General domain, Plancherel and source arguments are written/reviewed, not fully Lean-formalized. Homogeneous temporal estimates are not full spatial-PDE or nonlinear error estimates.",
+          "No universal EFT kill, physical ghost diagnosis, source-GU falsification, empirical cosmology bound, measured coupling or nonlinear longevity conclusion is accepted.",
+          "Internal agent review is not external expert certification, publication authority, canon promotion or a physics-ledger verdict."
+        ]
+      }
+    ],
+    "general_proof_scope": "Coefficient algebra, full-row identity and exact error controls; Fourier/domain and source-selection arguments separately written/reviewed.",
+    "review_corrections": [
+      "Corrected displayed curvature residue to C=3(4delta-1)/epsilon; added exact normalization control.",
+      "Summary now says no arbitrarily large Hubble-to-scalar separation; H can already be smaller than mu.",
+      "Class explicitly states linearized response."
+    ],
+    "artifact_hashes": {
+      "explorations/conditional-build/wedge-eft-control-2026-11-28.md": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c",
+      "tests/program-focus/wedge_eft_probe.py": "6e7243b9ce27a6d44e05f9912a9eb6e681d88f6a7f605fbf83cf8e5641527910",
+      "Lean/GUFormalization/WedgeEFT.lean": "0473f5de30f0a4559f4c0a61496d42f4467528c6d439ff70b9d8f636311cf43e",
+      "lab/process/wedge-eft-certificates.json": "0cfaddef0bf5b1c2a9b87e30fb075cd71759d30c458093a27460adc54803c622",
+      "lab/process/wedge-eft-control.json#scientific_payload": "8c7ca0232736b44ac89e2e2ed6f6db95f5337edce5ddc93b43889ac11dd63b1a"
+    },
+    "independence_note": "Three source/math/method contributors did not serve as acceptance reviewers. Root serialized controls and Lean."
+  },
+  "external_method": {
+    "url": "https://arxiv.org/abs/gr-qc/9211002",
+    "locus": "Parker-Simon sections1-2, printed pp2-10",
+    "scope": "Perturbative derivative reduction with asymptotic-branch/data restriction; no automatic GU or exact-retarded equivalence."
+  },
+  "effect_line": "Scoped class/response evidence applied under Joe28 standing mission and considerationh; no governance or source/ledger verdict change. Later research effect not yet observed."
+}

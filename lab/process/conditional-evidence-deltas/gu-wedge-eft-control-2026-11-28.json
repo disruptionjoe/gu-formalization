@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-EFT-CONTROL-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1b",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+    "lab/process/wedge-eft-control.json"
+  ],
+  "source_disposition": "Source action grammar does not select the repaired wedge equation, finite reference, observed physical source and norm, or an EFT cutoff and perturbative state prescription",
+  "claim_ceiling": "Conditional coefficient/response approximation class. No all-EFT, source, quantum-norm or empirical verdict.",
+  "proposed_effect": {
+    "summary": "Attach actual EFT applicability bounds and retained slow/independent-Lambda controls; preserve verdicts.",
+    "requested_row_changes": [
+      "Evidence only; preserve verdict, target claim, reason kind and revival triggers."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1b:repaired-equation",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

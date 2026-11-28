@@ -3620,3 +3620,7 @@ consistency workflow.
 - [Determinant repair evidence](determinant-repair-variation.json) and [review](hostile-reviews/2026-11-24-determinant-repair-variation-review.md): exact48 controls and scoped T2 compatibility.
 
 - [Mass-gap stability/topology evidence](bet-mass-gap-stability-topology.json) and [review](hostile-reviews/2026-11-24-mass-gap-stability-topology-review.md): scoped T2 discovery result,77 exact controls.
+
+## 2026-11-28 — Wedge EFT control
+
+`explorations/conditional-build/wedge-eft-control-2026-11-28.md` and `lab/process/wedge-eft-control.json` bind coefficient hierarchy and exact response error to the existing wedge class; preserve slow particular/independent-Lambda survivors. No source or ledger verdict change.
