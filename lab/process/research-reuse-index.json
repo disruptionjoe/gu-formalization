@@ -4260,6 +4260,72 @@
         "receipt_ref": "lab/process/bet-mass-gap-observed-threshold.json#verification",
         "scope": "35 exact controls; packet and source/current proof separate; no physical or quantum gap theorem."
       }
+    },
+    {
+      "id": "wedge-future-branch-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+      "tested_statement": "Future convergence removes one growing state datum; vacuum retains both signs of 1+w_DE, positive dust forces a late approach from below, and local crossing directions are classified by P kappa versus F_star",
+      "signature": {
+        "object": "Futurelocal constrainedmetricfluid dynamics andDEobservable",
+        "carrier": "LeadingK95 wedge4DflatFLRW",
+        "convention": "FixedpositiveP,kappa; positivea,b,c,D; futurelocaldS",
+        "class": "Existing positive-moment leading K95 own-wedge coefficient family, flat FLRW full metric rows with conserved nonnegative dust/radiation, fixed positive reference P and source coupling kappa, and histories staying near the expanding positive-F de Sitter equilibrium for all future time",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+          "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+          "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+          "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-future-branch.json#status",
+      "source_bridge_ref": "lab/process/wedge-future-branch.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-future-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_future_probe.py",
+        "Lean/GUFormalization/WedgeFuture.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-future-branch.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-future-branch.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+            "sha256": "dd866973e7f1097544552848d15a7c4cfcb46b2cc0851e37e27a786cc2851fd6"
+          },
+          {
+            "path": "tests/program-focus/wedge_future_probe.py",
+            "sha256": "6d2fbe39781867a0d4c9c849699f8283b26c611a8a7b250e68dfb4060d593795"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeFuture.lean",
+            "sha256": "38ee0936464eee0435b50b8bc7b76468d60b8c37e85af143855d0756c17aa243"
+          },
+          {
+            "path": "lab/process/wedge-future-certificates.json",
+            "sha256": "60a337373689b64d62fd66f279eb52d56d25a0f000fc1101a14c29a3eb5a7522"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_future_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-future-branch.json#verification",
+        "scope": "47exactcontrols,10finiteLean; nonlinear/source proof separatelyreviewed; no physicalselector."
+      }
     }
   ]
 }

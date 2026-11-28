@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "76ccfa8ec749a0e1407491c6b1d87be4d201a1d8",
+  "basis_revision": "8f14f8c1dc4ab9905646abf6d0685318190907b2",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "722a54c0acbaf78666c26e0a03b078d2a26136ebf2b2849cffe66d5eac5d454c"
+      "sha256": "9e887f15e95ec1700e816361835f14000de238577e4b4f96618102ff65bb72ef"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -311,6 +311,10 @@
     {
       "ref": "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
       "sha256": "5726617c0c1f0b3a4c316f5644aa64408213d6aebdea1251ef3f8040dcfa836e"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+      "sha256": "dd866973e7f1097544552848d15a7c4cfcb46b2cc0851e37e27a786cc2851fd6"
     }
   ],
   "pillars": [
@@ -704,10 +708,10 @@
         },
         "class": {
           "attributed_status": "Conditional local observation-class exclusion",
-          "closed": "Ambient weighted coclosure alone yields no new observed-only local conservation identity; zero-order conserved stress is field-independent. The full cutoff-admissible finite-order observed-only class also has zero vacuum-subtracted compact charge; nonnegative excitation density is identically zero on full jets. LC evidence only: finite normal-jet dependence cannot produce nonzero compact excitation charge from coclosure alone on the declared local cutoff-admissible class; no lane-B absorption. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. The same positive-moment wedge with fixed conditional fluids/clock/reference admits both signs of 1+w_DE and transverse crossing orientations; no coefficient-only direction follows.",
-          "open": "Actual source stress, extra equations, physical domain, noncompact/homogeneous background contributions and normal/nonlocal readouts remain unselected; nonzero local improvement stresses survive. Additional equations/domain, nonlocal readout and homogeneous backgrounds remain outside this LC theorem. Physical state selection and same-owner matter/clock/current calibration remain.",
+          "closed": "Ambient weighted coclosure alone yields no new observed-only local conservation identity; zero-order conserved stress is field-independent. The full cutoff-admissible finite-order observed-only class also has zero vacuum-subtracted compact charge; nonnegative excitation density is identically zero on full jets. LC evidence only: finite normal-jet dependence cannot produce nonzero compact excitation charge from coclosure alone on the declared local cutoff-admissible class; no lane-B absorption. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. The same positive-moment wedge with fixed conditional fluids/clock/reference admits both signs of 1+w_DE and transverse crossing orientations; no coefficient-only direction follows. In the declared future-local wedge FLRW class, positive dust excludes eventualabove-minus-one approach, andP*kappa>=Fstar excludesupwardnear-dS transversecrossings.",
+          "open": "Actual source stress, extra equations, physical domain, noncompact/homogeneous background contributions and normal/nonlocal readouts remain unselected; nonzero local improvement stresses survive. Additional equations/domain, nonlocal readout and homogeneous backgrounds remain outside this LC theorem. Physical state selection and same-owner matter/clock/current calibration remain. Bothvacuumfuturestable signs andsubcriticalreference crossingdirections survive. Physicalsource/current/state andclock dictionary remainunselected.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Require a source-selected physical state or same-owner stress/clock map before data fitting; do not repeat vacuum drift.",
+          "cheapest_next": "Authenticate same-owner physicalsource/current admission forfuturelocalclass; reuse causalindependentpulse obstruction. No inferredprintedCW transfer.",
           "evidence_refs": [
             "explorations/conditional-build/bet-cosmology-conservation-descent-2026-11-27.md",
             "explorations/conditional-build/compact-excitation-charge-2026-11-27.md",
@@ -715,7 +719,8 @@
             "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
             "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
             "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
-            "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md"
+            "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+            "explorations/conditional-build/wedge-future-branch-2026-11-28.md"
           ],
           "positive_fit": " LC calibration retains nonzero local improvements with zero charge and positive-charge same-oneform transport under an extra all-normal-flux-zero collar restriction.",
           "survivors": [
@@ -2187,5 +2192,19 @@
       "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md"
     ],
     "effect": "Preserved and ranked context only; no datum adopted, no DESI fit, no prediction, policy or verdict change."
+  },
+  "wedge_future_branch_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Future convergence removes one growing state datum; vacuum retains both signs of 1+w_DE, positive dust forces a late approach from below, and local crossing directions are classified by P kappa versus F_star",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select the finite-reference wedge reduction, fluid and clock dictionary, or future-local de Sitter admissibility; printed-system CW results have a different operator owner"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+      "lab/process/wedge-future-branch.json"
+    ],
+    "next": "Test actualsame-owner physicalsource/current admission and response on the futurelocalclass, reusing the causalindependentpulse obstruction. A printedCW-to-wedge bridge is absent, not ruledout. Compare retainedgauge/currentlift; no DESIfit or repeatedvacuum/sign/arithmetic census.",
+    "verdict_effect": "No source,scientificmatrixcell orphysicsledgerverdictchange."
   }
 }

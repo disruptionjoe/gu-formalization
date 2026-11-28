@@ -5286,3 +5286,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Compact observed threshold
 
 `explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md` and `lab/process/bet-mass-gap-observed-threshold.json` bind actual low-mass packets to section/compact readout and an offshell primitive detector. LaneC, no quantum gap verdict.
+
+## 2026-11-28 — Wedge future branch
+
+`explorations/conditional-build/wedge-future-branch-2026-11-28.md` and `lab/process/wedge-future-branch.json` classify future-local metric-fluid states, the late dark-energy relation and crossings. No physical selector or data fit is established.

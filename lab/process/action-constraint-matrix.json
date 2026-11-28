@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 65,
+      "runs": 66,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 144,
+    "count": 145,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4073,6 +4073,15 @@
       "counter_after": 144,
       "lane": "LC-BETS",
       "selection": "BET-MASS-GAP7to8; no B-lane accounting or scientific matrix absorption."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-future-branch",
+      "counter_before": 144,
+      "counter_after": 145,
+      "lane": "LB-CLASS",
+      "selection": "Future-localclass onexistingwedge coefficient family; no newaction/betdebit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7067,6 +7076,21 @@
       "repo_chosen": "Local density/adjoint and optional K77 graphs held only as declared conditional classes.",
       "remaining": "Observed neutrino particle/conjugate incidence and physical phase/current/state map; common fermion phase is not established as lepton number.",
       "physical_choices_added": 0
+    },
+    "wedge_future_branch_2026_11_28": {
+      "ref": "lab/process/wedge-future-branch.json",
+      "source_fixed": "Observation/coupledgrammar andoneformDEclaims only",
+      "source_constrained": "Physicaladmissibility/current debt",
+      "repo_chosen": "Existing leadingwedge reference/fluidclock dictionary; futurelocalclass tested conditionally, notadoptedphysically.",
+      "remaining": "Source-selected same-owner physical state/current/clock dictionary; no printedCW-to-wedge bridge.",
+      "physical_choices_added": 0,
+      "law_state_view": {
+        "LAW": "Full metric constraints and fluid conservation for this action class; the asymptotic relation additionally requires the future criterion. These are not unique GU laws.",
+        "STATE": "Stable scalar amplitude, initial dust/radiation densities and time origin.",
+        "RULE": "Future-local admissibility if adopted; the shared clock and source-normalization dictionary.",
+        "OPEN_STRUCTURE": "Source-to-reduced physical action/current/state/particle maps, reference prescription and general stability.",
+        "three_state": "No observer/server layer declared absent; no independent-datum count for all GU proved."
+      }
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7919,5 +7943,19 @@
     ],
     "next": "Counter143 mandatory LC: select the active bet with most time remaining. Afterward compare a concrete physical neutrino/current incidence, actual retained gauge lift and source-required alternatives; no repeat phase or generic Majorana census.",
     "verdict_effect": "No source, scientific matrix-cell or physics-ledger verdict change."
+  },
+  "wedge_future_branch_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Future convergence removes one growing state datum; vacuum retains both signs of 1+w_DE, positive dust forces a late approach from below, and local crossing directions are classified by P kappa versus F_star",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select the finite-reference wedge reduction, fluid and clock dictionary, or future-local de Sitter admissibility; printed-system CW results have a different operator owner"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+      "lab/process/wedge-future-branch.json"
+    ],
+    "next": "Test actualsame-owner physicalsource/current admission and response on the futurelocalclass, reusing the causalindependentpulse obstruction. A printedCW-to-wedge bridge is absent, not ruledout. Compare retainedgauge/currentlift; no DESIfit or repeatedvacuum/sign/arithmetic census.",
+    "verdict_effect": "No source,scientificmatrixcell orphysicsledgerverdictchange."
   }
 }

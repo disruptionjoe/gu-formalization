@@ -389,3 +389,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Fermion phase finite core
 
 `GUFormalization/FermionPhase.lean` checks8 finite charge, phase and scalar Schur lemmas. Targeted single-thread check; written operator/source/domain scope in `explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md`.
+
+## 2026-11-28 — Future branch finite core
+
+`GUFormalization/WedgeFuture.lean` checks 10 finite algebra and sign statements. Targeted single-thread verification; the nonlinear manifold, asymptotic and source arguments in `explorations/conditional-build/wedge-future-branch-2026-11-28.md` are reviewed written mathematics.

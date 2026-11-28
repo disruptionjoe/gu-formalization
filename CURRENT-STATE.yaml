@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: e9a24229b29a1c81185fef643b542ca149d25a6b
+revision_basis: 8f14f8c1dc4ab9905646abf6d0685318190907b2
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_future_branch_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Future convergence removes one growing state datum; vacuum retains both signs of 1+w_DE, positive
+    dust forces a late approach from below, and local crossing directions are classified by P kappa versus
+    F_star
+  source_bridge:
+    status: conditional
+    reason: The source does not select the finite-reference wedge reduction, fluid and clock dictionary,
+      or future-local de Sitter admissibility; printed-system CW results have a different operator owner
+  evidence:
+  - explorations/conditional-build/wedge-future-branch-2026-11-28.md
+  - lab/process/wedge-future-branch.json
+  next: Test actualsame-owner physicalsource/current admission and response on the futurelocalclass, reusing
+    the causalindependentpulse obstruction. A printedCW-to-wedge bridge is absent, not ruledout. Compare
+    retainedgauge/currentlift; no DESIfit or repeatedvacuum/sign/arithmetic census.
+  verdict_effect: No source,scientificmatrixcell orphysicsledgerverdictchange.
 bet_mass_gap_observed_threshold_2026_11_28:
   status: internal_T2_reviewed
   actual_delta: Actual mixed A1 light modes have nonzero compact normal readout and linear curl; smooth
