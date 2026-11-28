@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "checks": {
+    "native K95 normal Gram": true,
+    "Clifford square 0": true,
+    "Clifford square 1": true,
+    "Clifford square 2": true,
+    "Clifford square 3": true,
+    "Clifford square 4": true,
+    "Clifford square 5": true,
+    "Clifford square 6": true,
+    "Clifford square 7": true,
+    "Clifford square 8": true,
+    "Clifford square 9": true,
+    "Clifford square 10": true,
+    "Clifford square 11": true,
+    "Clifford square 12": true,
+    "Clifford square 13": true,
+    "dual Gram (0, 0)": true,
+    "dual Gram (0, 1)": true,
+    "dual Gram (0, 2)": true,
+    "dual Gram (0, 3)": true,
+    "dual Gram (1, 1)": true,
+    "dual Gram (1, 2)": true,
+    "dual Gram (1, 3)": true,
+    "dual Gram (2, 2)": true,
+    "dual Gram (2, 3)": true,
+    "dual Gram (3, 3)": true,
+    "null Clifford product nonzero": true,
+    "common null annihilator 0": true,
+    "common null annihilator 1": true,
+    "common null annihilator 2": true,
+    "common null annihilator 3": true,
+    "actual horizontal lower zero 0": true,
+    "actual horizontal lower zero 1": true,
+    "actual horizontal lower zero 2": true,
+    "actual horizontal lower zero 3": true,
+    "actual normal gamma trace zero": true,
+    "observed complete lower output zero": true,
+    "hidden forcing nonzero": true,
+    "hidden alpha Hermitian involution": true,
+    "observed principal eigenvector 0": true,
+    "observed principal eigenvector 1": true,
+    "observed principal eigenvector 2": true,
+    "observed principal eigenvector 3": true,
+    "observed principal eigenvector 4": true,
+    "observed principal eigenvector 5": true,
+    "resonant hidden projection nonzero": true,
+    "nonresonant part retained": true,
+    "resonant eigenchannel 0": true,
+    "opposite eigenchannel 0": true,
+    "resonant eigenchannel 1": true,
+    "opposite eigenchannel 1": true,
+    "resonant eigenchannel 2": true,
+    "opposite eigenchannel 2": true,
+    "resonant eigenchannel 3": true,
+    "opposite eigenchannel 3": true,
+    "resonant eigenchannel 4": true,
+    "opposite eigenchannel 4": true,
+    "resonant eigenchannel 5": true,
+    "opposite eigenchannel 5": true,
+    "resonant eigenchannel 6": true,
+    "opposite eigenchannel 6": true,
+    "resonant eigenchannel 7": true,
+    "opposite eigenchannel 7": true,
+    "resonant eigenchannel 8": true,
+    "opposite eigenchannel 8": true,
+    "specific resonant receiver": true,
+    "resonant Duhamel formula": true,
+    "opposite Duhamel formula": true,
+    "separated scalar Sylvester survivor": true,
+    "zero-forcing resonant survivor": true,
+    "unforced principal overlap control": true,
+    "isotropic plane dimension four": true
+  },
+  "checks_passed": 71,
+  "spinor_support": [
+    [
+      0,
+      "1"
+    ],
+    [
+      3,
+      "-1"
+    ],
+    [
+      5,
+      "-sqrt(6)/3 + sqrt(3)*I/3"
+    ],
+    [
+      6,
+      "sqrt(6)/3 - sqrt(3)*I/3"
+    ],
+    [
+      9,
+      "-1/3 - sqrt(2)*I/3"
+    ],
+    [
+      10,
+      "1/3 + sqrt(2)*I/3"
+    ],
+    [
+      12,
+      "sqrt(3)*I/3"
+    ],
+    [
+      15,
+      "-sqrt(3)*I/3"
+    ],
+    [
+      17,
+      "1"
+    ],
+    [
+      18,
+      "1"
+    ],
+    [
+      20,
+      "sqrt(6)/3 - sqrt(3)*I/3"
+    ],
+    [
+      23,
+      "sqrt(6)/3 - sqrt(3)*I/3"
+    ],
+    [
+      24,
+      "1/3 + sqrt(2)*I/3"
+    ],
+    [
+      27,
+      "1/3 + sqrt(2)*I/3"
+    ],
+    [
+      29,
+      "sqrt(3)*I/3"
+    ],
+    [
+      30,
+      "sqrt(3)*I/3"
+    ]
+  ],
+  "resonant_receiver": "1/6 - sqrt(2)*I/12",
+  "observed_norm_squared": "64/3",
+  "resonant_norm_squared": "32/3",
+  "source_scope": "complex K95 flat-section completed weighted reference, no physical state/count assertion",
+  "dependencies": {
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "tests/program-focus/evolution_complement_probe.py": "d8b02c122d946013da7d36435425d771e51289805dcba69d526f07fd64f5be49",
+    "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md": "4ea2f23e14c81947286904cf9baf0a483e050b17b04a675fa998360ce7231df0",
+    "explorations/conditional-build/source-weak-action-transport-2026-11-13.md": "e703070c924bc75fda2b4c0af7c3d637392a453396406e9e8f5dd5320c2e4724"
+  }
+}

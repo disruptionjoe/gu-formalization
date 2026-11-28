@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Provisional native fermion resonance
+
+[Calculation](explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md) · [Acceptance status](lab/process/bet-2plus1-fermion-response.json).71exactchecks and6finiteLeancores authenticate a null observed mode and nonzero resonant hidden receiver. The stationary-Fourier/packet class consequence remains provisional because independent reviewers hit an account usage limit. No source, scientific matrix or ledger verdict changed.
+
 ## 2026-11-28 — Volume-restricted metric equations
 
 [Result](explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md) · [Evidence](lab/process/unimodular-lambda.json). Source volume rigidity does not derive unimodular dynamics. In the declared quadratic4D class, integration freedom retains growing determinant-tangent fullrow scalar modes at every deSitter sector, includingF0=0.43exactcontrols and7finiteLeancores; no physical choice or source/ledger verdict change.

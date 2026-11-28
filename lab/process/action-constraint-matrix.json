@@ -2743,7 +2743,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 131,
+    "count": 132,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -3932,6 +3932,15 @@
       "counter_after": 131,
       "lane": "LB-CLASS",
       "selection": "Quick-win5 source variation and fullrow determinant-constrained scalar stability; step5 complete, LC thenstep6."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_27_q",
+      "item": "bet-2plus1-fermion-response",
+      "counter_before": 131,
+      "counter_after": 132,
+      "lane": "LC-BETS",
+      "selection": "Mandatory largest remaining bet; native exact witness retained provisional pending required review. No scientific matrix absorption."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

@@ -24,11 +24,11 @@
       "routing_note": "Ordinary index and net-chirality calculations are controls only for this mechanism (GEOMETER-VS-PHYSICS-OBJECTS.md, generation/chirality row).",
       "kill_criterion": "Within the time box, no invariant separates the imposter sector from the true families, or the observation/quotient map from sectors to a realized count cannot be typed for any guessed action tried.",
       "status": "active",
-      "runs_used": 6,
+      "runs_used": 7,
       "zero_delta_streak": 0,
       "result": {
-        "status": "active_with_conditional_evolution_complement_exclusion",
-        "actual_delta": "Time normalization gives six observed principal Clifford channels equivalent to the hidden channel and a complete110592-complex-dimensional principal graph family for every nonzero constant chiral weight pair. On the native K95 flat-section F=U=0,b=H reference, the actual lower equations and their first time prolongation have nonzero193-minors modulo97 (87,37), excluding arbitrary C1 local evolution complements across all those weights.",
+        "status": "active_with_provisional_resonant_response",
+        "actual_delta": "Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class, source or ledger verdict.",
         "evidence": [
           "explorations/conditional-build/bet-2plus1-temporal-observation-2026-11-11.md",
           "explorations/conditional-build/bet-2plus1-polarized-observed-evolution-2026-11-11.md",
@@ -55,7 +55,13 @@
           "lab/process/evolution-complement-certificates.json",
           "Lean/GUFormalization/EvolutionComplement.lean",
           "lab/process/bet-2plus1-evolution-complement.json",
-          "lab/process/hostile-reviews/2026-11-27-evolution-complement-review.md"
+          "lab/process/hostile-reviews/2026-11-27-evolution-complement-review.md",
+          "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+          "tests/program-focus/fermion_response_probe.py",
+          "lab/process/fermion-response-certificates.json",
+          "lab/process/bet-2plus1-fermion-response.json",
+          "lab/process/hostile-reviews/2026-11-28-fermion-response-review.md",
+          "Lean/GUFormalization/FermionResponse.lean"
         ],
         "prior_evidence": [
           "explorations/conditional-build/bet-2plus1-provenance-observation-2026-11-11.md",
@@ -64,12 +70,12 @@
           "Lean/GUFormalization/ProvenanceMixing.lean"
         ],
         "guessed_action_variants": 0,
-        "remaining_runs": 18,
+        "remaining_runs": 17,
         "physical_count": "not_supplied",
         "matrix_or_ledger_effect": "none",
-        "next_condition": "Normalized principal classification and flat-reference C1 graph prolongation are covered. A new local discriminator needs a changed source-admissible F/U connection or curved coefficient/domain premise, not another weight/constant-graph sweep. Nonlocal/effective reduction and actual physical current/count bridge remain open. The required discovery-bet slot is complete; counter112 returns to ordinary B. Joe27p: test a full-channel CW-type constrained bulk evolution, including growing modes and nonlinear closure, separately from codimension10 slice determination. State outcomes before testing. Reuse full printed symbol/scalarizer and actualQ; the prior trace pair is not automatically admitted by an all-channel stable domain. Characterize the actual polynomial-time response degree and rates and compare its resonant sector with equal-frequency Pais-Uhlenbeck/PT, without a physical-lifetime estimate until clock, amplitudes and coupling normalization are supplied.",
+        "next_condition": "Finish the open T1 acceptance when independent review capability is available; 71exactchecks and6finiteLeancores are already complete. This limits promotion, not separable research. Joe28b/c arrow-orientation/absorber source checks are retained for bounded scoping and VOI alongside the existing ordinaryB quick-win6 comparative-fit task. No repeat local graph/weight/Schur test; no W2 or wedge continuation.",
         "prior_actual_delta": "BET-2PLUS1 active: actual first-time-jet reconstruction recovers the hidden normal sum at nonzero momentum with exact infrared conditioning. The held polarization has an explicit bounded literal-observation lift and positive massless evolution; its maximal original-mass survivor omits the scalar sector, has positive norm but gapless longitudinal spectrum, and fails generic spatial-mass transfer. Massless autonomous trace/scalar readouts do not equal original pure provenance sectors; mass mixes trace with its partner. No physical family count, guessed action or matrix/ledger verdict.",
-        "last_run_date": "2026-11-27",
+        "last_run_date": "2026-11-28",
         "prior_unitary_one_way_result": {
           "status": "active_with_conditional_structural_result",
           "actual_delta": "Across the entire owned independent-chiral wedge/southeast family and every compatible unitary spin connection, fixed-adjoint local observation transport requires H=0. The existing weighted-integration-density rival works exactly when its normal log-density gradient b=H; all normal and tangent compatible connections are classified. Actual principal q/time descent and ordered chirality-mixing equations are proved. This is a scoped realization exclusion and typed survivor, not a GU/source/classC/physical-family verdict.",
@@ -87,6 +93,12 @@
           "status": "active_with_conditional_structural_result",
           "actual_delta": "For the completed wedge/SE weighted b=H unitary native reconstruction, every smooth pointwise same-q invariant complement fails, including nonorthogonal and underlying real-linear maps. Principal Hom vanishes except at p=-23/12 in K77 or +23/12 in actual K95. At those loci every graph has one spinor receiver, so its full moving lower equation forces rankB<=256, contradicting native512. Complex metric-flip rank transfer is explicit.",
           "next_condition": "Counter104 returns to ordinary B selection: use the current source-facing shared-prerequisite map and VOI comparison. No repeat of same-q smooth local shears in this weighted completed family. Effective nonlocal elimination, independent input/output maps, normalized-time graphs and physical state/domain selection have different premises; no GU/count inference or lane-B absorption from this lane-C result.",
+          "last_run_date": "2026-11-27"
+        },
+        "prior_evolution_complement_result": {
+          "status": "active_with_conditional_evolution_complement_exclusion",
+          "actual_delta": "Time normalization gives six observed principal Clifford channels equivalent to the hidden channel and a complete110592-complex-dimensional principal graph family for every nonzero constant chiral weight pair. On the native K95 flat-section F=U=0,b=H reference, the actual lower equations and their first time prolongation have nonzero193-minors modulo97 (87,37), excluding arbitrary C1 local evolution complements across all those weights.",
+          "next_condition": "Normalized principal classification and flat-reference C1 graph prolongation are covered. A new local discriminator needs a changed source-admissible F/U connection or curved coefficient/domain premise, not another weight/constant-graph sweep. Nonlocal/effective reduction and actual physical current/count bridge remain open. The required discovery-bet slot is complete; counter112 returns to ordinary B. Joe27p: test a full-channel CW-type constrained bulk evolution, including growing modes and nonlinear closure, separately from codimension10 slice determination. State outcomes before testing. Reuse full printed symbol/scalarizer and actualQ; the prior trace pair is not automatically admitted by an all-channel stable domain. Characterize the actual polynomial-time response degree and rates and compare its resonant sector with equal-frequency Pais-Uhlenbeck/PT, without a physical-lifetime estimate until clock, amplitudes and coupling normalization are supplied.",
           "last_run_date": "2026-11-27"
         }
       },

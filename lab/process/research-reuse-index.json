@@ -3463,6 +3463,63 @@
         "receipt_ref": "lab/process/unimodular-lambda.json#verification",
         "scope": "43exactcontrols,7finiteLeancores; geometric/analytic statements reviewed, not fully formalized."
       }
+    },
+    {
+      "id": "bet-2plus1-fermion-response-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "tested_statement": "Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class, source or ledger verdict.",
+      "signature": {
+        "object": "Stationary Fourier hidden-observed splitting",
+        "carrier": "ComplexS128,observed6S,hidden9S",
+        "convention": "NativeK95 flatsection,F=U0,b=H,actualtime normalization",
+        "class": "Allnonzero constant chiralweights; full displayed annularpacket family",
+        "premises": [
+          "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "provisional_T1_pending_review",
+      "status_ref": "lab/process/bet-2plus1-fermion-response.json#status",
+      "source_bridge_ref": "lab/process/bet-2plus1-fermion-response.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/fermion-response-certificates.json",
+        "Lean/GUFormalization/FermionResponse.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/fermion_response_probe.py"
+      ],
+      "survivors_ref": "lab/process/bet-2plus1-fermion-response.json#follow_through",
+      "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+            "sha256": "b9bc015bcf3976a78c705b7a4a69c7a36ef84e753a3de7f83eeab605ec326a20"
+          },
+          {
+            "path": "tests/program-focus/fermion_response_probe.py",
+            "sha256": "c1f6613baf13ae229d500a7e936bd270646d299aaf1386703aeda6de79a2dfb5"
+          },
+          {
+            "path": "lab/process/fermion-response-certificates.json",
+            "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+          },
+          {
+            "path": "Lean/GUFormalization/FermionResponse.lean",
+            "sha256": "8ab2b874ecf426c9ecab7792369db90da2b00b25c085df46b1c4c3e3c91aa9f3"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/fermion_response_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-2plus1-fermion-response.json#verification",
+        "scope": "71exactcontrols/6finiteLeancores; analyticclass result NOT accepted, independentreviewunavailable."
+      }
     }
   ]
 }

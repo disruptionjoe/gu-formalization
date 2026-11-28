@@ -1,0 +1,140 @@
+{
+  "artifact": "BET_2PLUS1_FERMION_RESPONSE",
+  "date": "2026-11-28",
+  "basis_revision": "1d4ef34cef9e849c8af71f505bb01bfd641cbf26",
+  "status": "provisional_T1_pending_review",
+  "target": "BET-2PLUS1",
+  "tier": "T1",
+  "lane": "LC-BETS",
+  "actual_delta": "Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class, source or ledger verdict.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source claims effective low-curvature separation but does not select this reference connection, stationary splitting, physical current/quotient or counted states."
+  },
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Required independent acceptance review; physical current/quotient and low-curvature source bridge remain unbuilt even if the proof is accepted.",
+  "class_C_representativeness": "Completed weighted K95 flat-section reference only, all nonzero constant chiral weights; not every C action or source physical state.",
+  "track": [
+    "GU* existing reference diagnostic",
+    "SOURCE effective claim retained"
+  ],
+  "choice_budget": {
+    "families": 10,
+    "obligations": 4,
+    "net": 6,
+    "source_selected_predictions": 0,
+    "new_adopted_choices": 0,
+    "new_action_variants": 0,
+    "scope": "Historical grouping, not all-GU parameter count."
+  },
+  "three_state": {
+    "ESTABLISHED": "71exact controls authenticate the native witness and nonzero receiver;6 finite Lean algebra cores passed.",
+    "RULED_OUT": "No new accepted exclusion: stationary Fourier splitting is the provisional analytic consequence pending T1 review.",
+    "NOT_MODELED_UNDETERMINED": "Source physical quotient/current, family count, low-curvature normalization, K77 transfer, nonlinear effect and viability."
+  },
+  "selection": {
+    "mandatory_basis": "Counter131%4=3, activeBET2PLUS1 has18remaining versus17others.",
+    "reuse_delta": "Owned local and normalized graph exclusions plus generic Schur/Duhamel estimates reused; compute actual native null spectral response.",
+    "class_scope": "Complex6S/9S constant-coefficient reference; stationary spatial Fourier lift admitting displayed smooth annular packets.",
+    "source_relevance": "Effective source2+1 is not exact local or stationary separation. Flatbase not zeroambientcurvature.",
+    "shared_prerequisite": "Physical current/state/quotient determines whether hidden resonant amplitude matters.",
+    "strongest_eligible_alternative": "Full sourceEuler-current audit has no new primary material; ordinaryB comparative-fit follows cadence.",
+    "outcome_logic": [
+      "Bounded lift would open effective nonlocal separation.",
+      "Nonzero resonant receiver supplies a class obstruction subject to review.",
+      "Isolatedk0 or modularrank would require a stronger witness before L2 inference."
+    ],
+    "remaining_cost": "Required independent acceptance remains; derivative/category test completed in one wave.",
+    "expected_vs_actual": "Exact null Clifford construction upgraded a modular-kernel hint to actual open-cone resonance and packet formulas.",
+    "cost": "71 exactcontrols/replay,6finiteLeancores;3 review attempts returned account usage limit before work.",
+    "inline_lenses": "20 inline lenses including category extension versus split and number-theory field verification;2 material scouts, not20personaagents."
+  },
+  "verification": {
+    "artifact_hashes": {
+      "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md": "b9bc015bcf3976a78c705b7a4a69c7a36ef84e753a3de7f83eeab605ec326a20",
+      "tests/program-focus/fermion_response_probe.py": "c1f6613baf13ae229d500a7e936bd270646d299aaf1386703aeda6de79a2dfb5",
+      "lab/process/fermion-response-certificates.json": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+      "Lean/GUFormalization/FermionResponse.lean": "8ab2b874ecf426c9ecab7792369db90da2b00b25c085df46b1c4c3e3c91aa9f3"
+    },
+    "exact_controls": 71,
+    "command": "uv run --offline --cache-dir /private/tmp/uv-cache-gu-science --with jsonschema --with pyyaml --with numpy --with sympy python tests/program-focus/fermion_response_probe.py --verify",
+    "lean": {
+      "ref": "Lean/GUFormalization/FermionResponse.lean",
+      "command": "lake env lean -j1 Lean/GUFormalization/FermionResponse.lean",
+      "status": "PASS",
+      "theorems": 6,
+      "scope": "Projected Sylvester identity, scalar controls, square-zero image, norm ratio and order; not complete geometry/PDE proof."
+    },
+    "reviews": [],
+    "review_status": "unavailable_account_usage_limit",
+    "review_attempts": [
+      {
+        "role": "math",
+        "status": "failed_before_review",
+        "reason": "Account usage limit returned by independent agent service"
+      },
+      {
+        "role": "native",
+        "status": "failed_before_review",
+        "reason": "Account usage limit returned by independent agent service"
+      },
+      {
+        "role": "hostile",
+        "status": "failed_before_review",
+        "reason": "Account usage limit returned by independent agent service"
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    }
+  },
+  "calibrated_diagnostic": {
+    "controls": [
+      "Shifted scalar stationary lift",
+      "Unforced coincident-spectrum lift",
+      "Native unforced massless common channel",
+      "Exact characteristic and Clifford identities",
+      "Both resonant and opposite Duhamel formulas"
+    ],
+    "claim_limit": "No physical energy or count inferred from coefficient norm."
+  },
+  "follow_through": {
+    "consumed_calculation": [
+      "Actual null lower witness and its receiver",
+      "No additional stationary Fourier inverse calculation needed if analytic proof accepted"
+    ],
+    "provisional_exclusion": "Stationary Fourier complement admitting full exhibited packet family.",
+    "accepted_exclusions_added": [],
+    "survivors": [
+      "Observed evolution already autonomous; no hidden feedback inferred.",
+      "Time/history-dependent lifts and finite-time effective separation.",
+      "Physical quotient killing the observation-null resonant image, if invariant and source-compatible.",
+      "Restricted packet domains, other F/U/curved coefficients, source-selected current and native real/physical grading."
+    ],
+    "next": "Finish the open T1 acceptance when independent review capability is available; 71exactchecks and6finiteLeancores are already complete. This limits promotion, not separable research. Joe28b/c arrow-orientation/absorber source checks are retained for bounded scoping and VOI alongside the existing ordinaryB quick-win6 comparative-fit task. No repeat local graph/weight/Schur test; no W2 or wedge continuation.",
+    "retrospective": [
+      "Modularrank alone could not prove the nativekernel; an explicit null Clifford product gave a small exact witness.",
+      "Spectral overlap alone is not enough; native unforced branch retained as a countercontrol.",
+      "Independent reviews unavailable, so retain provisional status and do not promote despite green finite checks."
+    ]
+  },
+  "accounting": {
+    "counter_before": 131,
+    "counter_after": 132,
+    "bet_runs_before": 6,
+    "bet_runs_after": 7,
+    "remaining_runs": 17,
+    "scientific_matrix_changes": 0,
+    "ledger_verdict_changes": 0,
+    "accepted_T1_results": 0
+  },
+  "effect_line": "Retained provisional LC native resonance evidence under Joe27q; review capability limits acceptance only. Joe28b/c considerations linked for source checking; no policy, schedule, source or ledger verdict change."
+}

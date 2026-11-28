@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "fe43936285c50706eaeb54f942ba439dbde07bda",
+  "basis_revision": "1d4ef34cef9e849c8af71f505bb01bfd641cbf26",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "0e740f6af4c62610635984693f50280fb84cd97138bc9a227596d383fcdde19a"
+      "sha256": "e55633edbf21f40aace7a4d747f7255e40f258c9f7c36805a8052536e9cbf265"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -259,6 +259,10 @@
     {
       "ref": "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
       "sha256": "471a58179b2f6b8551a422256789b856f689b6fe80231a827a51daabfcbd9ea6"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "b9bc015bcf3976a78c705b7a4a69c7a36ef84e753a3de7f83eeab605ec326a20"
     }
   ],
   "pillars": [
@@ -1372,7 +1376,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Step5 basic equation and stability test complete after one/max5 waves. Counter131 requires LC-BETS under unchanged rule2, choosing the active bet with most time left. Next ordinaryB step6: comparative kinematic uniqueness using existing source-native fit and residual evidence, computing only uncovered differences. CW2b5/5,wedge3/3,PT3 and basicH1 complete; no further wedge/W2 continuation.",
+    "top_next": "Finish the open T1 acceptance when independent review capability is available; 71exactchecks and6finiteLeancores are already complete. This limits promotion, not separable research. Joe28b/c arrow-orientation/absorber source checks are retained for bounded scoping and VOI alongside the existing ordinaryB quick-win6 comparative-fit task. No repeat local graph/weight/Schur test; no W2 or wedge continuation.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1736,5 +1740,30 @@
       "reason": "Source geometry/action grammar and variable adjoint-one-form claim are distinct from the unselected finite reduction, determinant variation and physical state admission tested here."
     },
     "next": "Step5 basic equation and stability test complete after one/max5 waves. Counter131 requires LC-BETS under unchanged rule2, choosing the active bet with most time left. Next ordinaryB step6: comparative kinematic uniqueness using existing source-native fit and residual evidence, computing only uncovered differences. CW2b5/5,wedge3/3,PT3 and basicH1 complete; no further wedge/W2 continuation."
+  },
+  "bet_2plus1_fermion_response_2026_11_28": {
+    "evidence": [
+      "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "lab/process/bet-2plus1-fermion-response.json"
+    ],
+    "pillars": [
+      "chirality_generations",
+      "predictive_dynamics"
+    ],
+    "lane_scope": "LC provisional context only; all scientific cells unchanged",
+    "actual_delta": "Exact native K95 null-annihilator witness has zero observed lower term but nonzero resonant hidden forcing (1/6-i sqrt2/12); candidate proof gives no stationary Fourier complement and exact annular-packet secular response. Required independent T1 acceptance unavailable; no accepted class, source or ledger verdict.",
+    "missing_input": "Required independent acceptance review; physical current/quotient and low-curvature source bridge remain unbuilt even if the proof is accepted.",
+    "next": "Finish the open T1 acceptance when independent review capability is available; 71exactchecks and6finiteLeancores are already complete. This limits promotion, not separable research. Joe28b/c arrow-orientation/absorber source checks are retained for bounded scoping and VOI alongside the existing ordinaryB quick-win6 comparative-fit task. No repeat local graph/weight/Schur test; no W2 or wedge continuation."
+  },
+  "arrow_of_time_considerations_2026_11_28": {
+    "owner_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#arrow_of_time_considerations_2026_11_28",
+    "status": "source_checks_pending",
+    "pillars": [
+      "predictive_dynamics",
+      "positive_energy",
+      "chirality_generations"
+    ],
+    "layer": "GU* hypothesis/bridge; no cell verdict",
+    "rank_effect": "Bounded source scoping alongside existing eligible queue, not an assumed identity or new governance rule."
   }
 }

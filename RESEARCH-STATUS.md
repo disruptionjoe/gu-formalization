@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Provisional native fermion resonance
+
+[Calculation](explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md) · [Acceptance status](lab/process/bet-2plus1-fermion-response.json).71exactchecks and6finiteLeancores authenticate a null observed mode and nonzero resonant hidden receiver. The stationary-Fourier/packet class consequence remains provisional because independent reviewers hit an account usage limit. No source, scientific matrix or ledger verdict changed.
+
 ## 2026-11-28 — Volume-restricted metric equations
 
 [Result](explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md) · [Evidence](lab/process/unimodular-lambda.json). Source volume rigidity does not derive unimodular dynamics. In the declared quadratic4D class, integration freedom retains growing determinant-tangent fullrow scalar modes at every deSitter sector, includingF0=0.43exactcontrols and7finiteLeancores; no physical choice or source/ledger verdict change.
