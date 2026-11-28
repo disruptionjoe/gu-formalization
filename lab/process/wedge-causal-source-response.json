@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0",
+  "status": "internal_T1_reviewed",
+  "basis_revision": "69fa3f3cba8369d79c54286aa9f617c83619981f",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "report_ref": "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+  "expected_delta": "Decide causal stability under independently varied conserved compact source pulses on the owned quadratic reduction.",
+  "actual_delta": "The declared linearized quadratic class cannot simultaneously admit every compact conserved improvement source, preserve causal curvature response and keep future scalar curvature bounded. Compact cancelling sources survive; physical matter admission and source-GU transfer remain undetermined.",
+  "class_covered": "Linearized constant-coefficient 4D quadratic real metric equations on expanding flat de Sitter; b!=0, A/(6b)<0, C=4Lambda+A/(2b)!=0; ordinary smooth full-row responses and independently varied tau=D zeta for all compact smooth zeta. Leading positive finite covariantly moving reference wedge subclass.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Repaired local reduction, physical stress/current coupling, allowed interventions and quotient are not source-selected. Diagnostic conservation is not a physical matter realization."
+  },
+  "source_necessary": "Not established for the full source family or reduced equation; no source-level negative claim.",
+  "weakest_unproved_link": "Independently admitted physical matter stresses and their observation/current coupling.",
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
+      "sha256": "471a58179b2f6b8551a422256789b856f689b6fe80231a827a51daabfcbd9ea6"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+      "sha256": "220b44e29aa64ba32906141215dc17c77d3d08005117bc90ac6566dd5d3cdc05"
+    },
+    {
+      "ref": "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+      "sha256": "b7a848947b6a96ecaecbc5c6fe158d1161da27fc5ebc55c0128d908898f48c68"
+    },
+    {
+      "ref": "lab/process/observation-physical-carrier-custody-2026-11-27.md",
+      "sha256": "2d25a6b1b2a169298572658360987f106ee5f22fa1e25009ae78b388aa4afdb4"
+    }
+  ],
+  "primary_theorem": {
+    "ref": "https://arxiv.org/html/0806.1036v1",
+    "locations": [
+      "Theorem3.2.11",
+      "Corollary3.4.3"
+    ],
+    "application": "Normally hyperbolic scalar Cauchy/retarded uniqueness and finite propagation on globally hyperbolic flat de Sitter patch; negative mass does not change principal type."
+  },
+  "established": [
+    "tau=D zeta conserved with full conformal metric witness",
+    "compact positive scalar pulse excites a growing spatial average",
+    "finite propagation bounds future comoving support and converts the integral into scalar-sup and coordinate-L2 growth",
+    "full trace uniqueness removes nonconformal cancellation loophole for zero-past curvature",
+    "positive wedge moment cone has nonzero curvature residue"
+  ],
+  "ruled_out": [
+    "Causal uniformly future-scalar-bounded response on the entire independently varied diagnostic source family in the specified class."
+  ],
+  "survivors": [
+    "zeta=L psi for compact psi: exact compact response, no postpulse tail",
+    "future-tuned or source-state correlated boundary rules, at the loss of independent causal input",
+    "critical C=0: this source discriminator does not apply",
+    "changed coefficients/reference/physical quotient, higher-order or full14D reduction; no automatic repair credit"
+  ],
+  "undetermined": [
+    "Source-selected physical matter realization and independently allowed controls",
+    "full nonlinear stability or physical ghost norm",
+    "source-selected scalar growth timescale or empirical consequence"
+  ],
+  "choice_budget": {
+    "baseline": "10 families /4 obligations /net6 /0 source-selected predictions",
+    "new_adopted_choices": 0,
+    "new_source_selected_predictions": 0,
+    "limit": "Historical grouping, not total independent parameter count."
+  },
+  "verification": {
+    "probe_ref": "tests/program-focus/wedge_causal_source_response_probe.py",
+    "certificate_ref": "lab/process/wedge-causal-source-response-certificates.json",
+    "controls": {
+      "status": "PASS",
+      "count": 29,
+      "checks": {
+        "actual_dS_box": "PASS",
+        "conserved_tensor_row_0": "PASS",
+        "conserved_tensor_row_1": "PASS",
+        "conserved_tensor_row_2": "PASS",
+        "conserved_tensor_row_3": "PASS",
+        "actual_tensor_trace": "PASS",
+        "owned_full_row_factor": "PASS",
+        "trace_full_row_compatibility": "PASS",
+        "curvature_source_identity": "PASS",
+        "root_plus": "PASS",
+        "root_minus": "PASS",
+        "retarded_kernel_equation": "PASS",
+        "retarded_kernel_value": "PASS",
+        "retarded_kernel_derivative_jump": "PASS",
+        "retarded_root_positive_and_other_negative": "PASS",
+        "finite_future_comoving_radius": "PASS",
+        "compact_range_weighted_cancellation": "PASS",
+        "critical_curvature_is_local": "PASS",
+        "GR_trace_is_algebraic": "PASS",
+        "healthy_root_sum_negative": "PASS",
+        "healthy_root_product_positive": "PASS",
+        "healthy_exact_roots_example": "PASS",
+        "future_tuning_cancels_growing_coefficient": "PASS",
+        "future_tuning_has_nonzero_past": "PASS",
+        "wedge_scalar_mass": "PASS",
+        "wedge_residue": "PASS",
+        "moment_positive_numerator": "PASS",
+        "moment_lower_bound": "PASS",
+        "overall_sign_does_not_change_mass": "PASS"
+      },
+      "scope": "Exact finite algebra and actual dS tensor conservation; not a formal PDE, physical matter or global source-GU proof."
+    },
+    "lean_ref": "Lean/GUFormalization/WedgeCausalResponse.lean",
+    "lean_status": "PASS",
+    "lean_scope": "Eight finite polynomial, root-sign and amplitude-nonzero kernels; no formalized PDE or physical transfer.",
+    "reviews": [
+      {
+        "reviewer": "grading_review_b: independent mathematical/PDE specialist",
+        "independent": true,
+        "accepted": true,
+        "blockers": [],
+        "scope": "Internal T1 scoped exclusion for smooth solutions of fixed linearized four-dimensional constant-coefficient quadratic metric Euler equations on the expanding flat de Sitter patch, with b nonzero, negative scalar mass, nonzero curvature residue, all independently admitted compact conserved improvement sources, causal equality of past curvature, and future scalar-supremum boundedness for each source. Includes the declared leading positive finite-reference wedge coefficient subclass; does not falsify source GU, establish physical source admission, prove nonlinear instability, or transfer to an unregulated native reduction.",
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688",
+          "tests/program-focus/wedge_causal_source_response_probe.py": "58ae136e2b1960ca318f50a6538a251fe6dbebe8f06a251ce0b34590cff47de4",
+          "Lean/GUFormalization/WedgeCausalResponse.lean": "852d30f9fcddd054a1d74df6194d820e1a2331df074cec2644db79c8c0c035b5",
+          "lab/process/wedge-causal-source-response-certificates.json": "57569abeb8ef82a20a6000f3414b709dbed2df7546a10b7c00a0a524a5bd8c13"
+        },
+        "findings": [
+          "Full conformal tensor row agrees with upstream equations 11-14; generic-response trace equation follows at the stationary constant-curvature background.",
+          "Compact improvement source is conserved and nonzero. Retarded scalar existence and uniqueness use applicable normally hyperbolic results on a globally hyperbolic patch.",
+          "The finite future conformal-time radius supplies one fixed finite comoving support ball. Spatial integration and vanishing integrated Laplacian are justified; the positive weighted pulse coefficient forces averaged growth and hence scalar supremum and coordinate-L2 growth.",
+          "The response assignment need not be linear. Subtracting two assigned solutions uses linearity of the fixed linearized equations and equal past curvature; zero-past trace uniqueness gives the retarded difference. Separate finite bounds for zero and pulse suffice for contradiction.",
+          "Critical residue zero, b=0 GR, healthy averaged roots, and correlated compact-range sources are properly scoped controls. Weighted-average cancellation is correctly necessary rather than sufficient for complete mode stability.",
+          "Lean checks only eight finite algebra/sign kernels and the symbolic certificate only 29 declared controls; neither is represented as a formal PDE proof.",
+          "Final wording explicitly distinguishes nonlinear choice of response from linearized field equations; no remaining required correction."
+        ],
+        "primary_reference_checked": "https://arxiv.org/html/0806.1036v1 \u2014 Theorem 3.2.11 and Corollary 3.4.3",
+        "verification": "Read-only review and SHA256 verification. No local heavy tests rerun; parent reports Lean and exact-control passes."
+      },
+      {
+        "reviewer": "source_geometry_prescription",
+        "role": "independent T1 source and geometry acceptance reviewer",
+        "independent": true,
+        "independence_statement": "No contribution to this November 28 wave; read-only review of the frozen candidate and owned dependencies. No owner edits or probe/Lean execution performed.",
+        "date": "2026-11-28",
+        "basis_revision": "69fa3f3cba8369d79c54286aa9f617c83619981f",
+        "accepted": true,
+        "blockers": [],
+        "scope": {
+          "accepted": "Conditional class incompatibility for the linearized constant-coefficient real four-dimensional metric Euler equations, expanding de Sitter patch, nonzero b, negative scalar mass, nonzero curvature residue, and independently admitted diagnostic improvement sources. A potentially nonlinear assignment rule still selects solutions of these fixed linearized equations. This is one specialist acceptance component, not certification that every T1 requirement is complete.",
+          "source_bridge": "Conditional and not physically established. Conservation of tau=D zeta is not proof of a matter realization, energy condition, independent experimental preparation, or source-required admitted source family.",
+          "excluded_inferences": [
+            "No source-GU or whole-class-C falsification",
+            "No physical matter or stress/current adapter",
+            "No source selection of a positive finite moving reference measure or reduced action",
+            "No K95-to-K77 or quantum/PT-domain transfer",
+            "No nonlinear singularity, physical energy/ghost norm, observed growth rate, or instability at every observer worldline",
+            "No full14D reduction or selected physical quotient"
+          ]
+        },
+        "checks": [
+          "Full-row forcing matches owned wedge reduction eq13: delta E=D[(A-6b box)phi]. Solving Lphi=zeta gives every tensor row, not merely a trace ansatz. Conservation follows the Einstein-background Hessian divergence identity.",
+          "The stationary trace eq11 yields (6b box-A)rho=(3box+4Lambda)zeta for general metric responses. Constant background scalar curvature makes rho gauge invariant. This removes cancellation by different tensor sectors with the same past curvature.",
+          "The exact identity rho=zeta/(2b)-Cphi has C=4Lambda+A/(2b). Critical C=0 is excluded by hypothesis and retained as a contrary example; GR b=0 is treated without division by b.",
+          "The positive finite-reference wedge substitution gives mu^2=99m1/(34m0) and C=(3995m0m2-3267m1^2)/(374m0m1). The moment cone gives C >= (364/187)m1/m0 > 0. The overall action sign does not alter this mass ratio.",
+          "Finite propagation on the expanding globally hyperbolic flat patch bounds all future comoving support by R+exp(-Ht0)/H. The spatial-integral ODE, nonzero growing amplitude, and sup/L2 lower bounds apply to smooth compact pulses without a plane-wave normalizability assumption.",
+          "The two-response contradiction only needs linear field equations and causal equality of past curvature; the response rule itself need not be linear. Both zero-source and pulse outputs cannot be uniformly future bounded because their uniquely determined difference grows.",
+          "Compact zeta=Lpsi sources are a correct surviving family. The weighted average cancellation is only necessary, not asserted sufficient for all spatial modes.",
+          "SC-ACT-01/02 authenticate the primitive action/variation grammar, not the reduced metric matter coupling. SC-META-52 records ultrahyperbolic/boundary uncertainty and does not select the retarded response rule. The report and evidence explicitly preserve these distinctions.",
+          "The native K95 contractions and additional positive finite-reference measure premise remain distinct. The report does not replace the native indefinite metric or unregulated fibre integral by a positive Riemannian one.",
+          "Read the probe, all29 certificate entries, and eight Lean declarations. Their finite algebraic scope is correctly separated from the reviewed PDE/compact-support reasoning; I did not rerun them.",
+          "All four artifact SHA256 values match the frozen set. All six dependency hashes recorded in the evidence JSON also match the inspected files.",
+          "Final wording correction independently inspected: quantified report frontmatter and evidence class are explicitly linearized; section4 distinguishes a potentially nonlinear assignment rule from the fixed linearized equations; section6 calls the conclusion a linearized theorem. Accepted corrected frozen report372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688; the other three frozen artifacts are unchanged."
+        ],
+        "primary_reference_check": {
+          "url": "https://arxiv.org/html/0806.1036v1",
+          "locations": [
+            "Theorem3.2.11",
+            "Corollary3.4.3"
+          ],
+          "result": "Checked the primary statements: normally hyperbolic operators on globally hyperbolic manifolds have the required smooth compact-data Cauchy solutions, support control and unique advanced/retarded Green operators. A negative mass changes the lower term, not these hypotheses."
+        },
+        "nonblocking_notes": [
+          "The evidence status and Lean status are still provisional/pending in the reviewed JSON; root must record its actual acceptance/check receipts during integration. This review does not itself attest execution.",
+          "The missing physical-source bridge is load-bearing. Future summaries must continue to say independently admitted diagnostic conserved sources, not independently preparable physical matter, unless an additional source/current/intervention construction is supplied."
+        ],
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688",
+          "tests/program-focus/wedge_causal_source_response_probe.py": "58ae136e2b1960ca318f50a6538a251fe6dbebe8f06a251ce0b34590cff47de4",
+          "Lean/GUFormalization/WedgeCausalResponse.lean": "852d30f9fcddd054a1d74df6194d820e1a2331df074cec2644db79c8c0c035b5",
+          "lab/process/wedge-causal-source-response-certificates.json": "57569abeb8ef82a20a6000f3414b709dbed2df7546a10b7c00a0a524a5bd8c13"
+        }
+      },
+      {
+        "reviewer": "/root/fermion_response_hostile_review",
+        "independent": true,
+        "review_type": "independent noncontributing hostile T1 review",
+        "accepted": true,
+        "blockers": [],
+        "scope": "Linearized real constant-coefficient four-dimensional quadratic metric Euler equations on the globally hyperbolic expanding flat de Sitter patch, with b nonzero, negative scalar mass and nonzero curvature residue; all smooth compact improvement sources D zeta independently admitted; no nonlinear, physical-matter or SOURCE-GU exclusion.",
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688",
+          "tests/program-focus/wedge_causal_source_response_probe.py": "58ae136e2b1960ca318f50a6538a251fe6dbebe8f06a251ce0b34590cff47de4",
+          "Lean/GUFormalization/WedgeCausalResponse.lean": "852d30f9fcddd054a1d74df6194d820e1a2331df074cec2644db79c8c0c035b5",
+          "lab/process/wedge-causal-source-response-certificates.json": "57569abeb8ef82a20a6000f3414b709dbed2df7546a10b7c00a0a524a5bd8c13"
+        },
+        "data_binding": {
+          "path": "lab/process/wedge-causal-source-response.json",
+          "reviewed_file_sha256": "d5ca39db6132453635dcae3fa9245b5c35df6cb1587d5afae6a389b0ba6a7f4b",
+          "scientific_payload_sha256": "02f705d1bfd48e95a650a4f4866687f209000a6328b908a9d43425f53f7f7cc2",
+          "canonicalization": "UTF-8 json.dumps of top-level object excluding only status and verification; sort_keys=True, separators=(comma,colon), ensure_ascii default True",
+          "permitted_metadata_changes": [
+            "status",
+            "verification"
+          ],
+          "condition": "Acceptance does not extend to changes of scientific payload, frozen artifacts, source admission, response criterion or equation class."
+        },
+        "resolved_blockers": [
+          {
+            "issue": "The first quantified class and response-rule sentence could be read as full nonlinear metric equations.",
+            "resolution": "Final frontmatter, JSON class, response-assignment paragraph and specialization explicitly say linearized equations. A nonlinear assignment rule may solve those fixed linearized equations; nonlinear saturation and full metric response remain open."
+          }
+        ],
+        "reasoning": [
+          "Full-row check: writing the action as f(R)+alpha Weyl^2/2 modulo the qualified Euler term, a conformal perturbation on conformally flat de Sitter kills the Bach variation. Independently collecting the f(R) terms gives delta E = D[(A+8bLambda)phi+2b rho] = D[(A-6b box)phi]. Thus the supplied conformal response solves every linearized tensor row, not merely its trace.",
+          "Conserved-source check: div Hess(zeta)=d box(zeta)+Lambda d(zeta) cancels the divergence of D zeta. Its trace is (3 box+4Lambda)zeta. A nonzero compact zeta cannot have D zeta=0, since the resulting scalar normally hyperbolic trace equation with zero past data has only the zero solution.",
+          "Primary PDE applicability: normalized L is normally hyperbolic; its negative mass is lower-order. The expanding flat de Sitter patch is globally hyperbolic, as seen from its conformal Minkowski half-space coordinates. The cited Cauchy and retarded Green theorems provide the smooth zero-past solution, uniqueness and finite propagation without positive-energy assumptions.",
+          "Zero-momentum loophole closed: the proof integrates an actual spatially compact smooth response, rather than declaring a Fourier delta or plane wave admissible. Future light cones from the compact pulse stay in a fixed finite comoving ball because the future conformal-time integral is finite. The nonzero spatial mean therefore forces both global scalar supremum and coordinate-L2 growth by elementary integral bounds.",
+          "Amplitude check: after the pulse Q has growing coefficient (6b(r-s))^-1 times the positive weighted integral of f(t) times integral chi. It is nonzero for either sign of b. C nonzero transfers that tail to the gauge-invariant curvature. The argument does not require pointwise positivity of the scalar Green function.",
+          "Full-metric cancellation attack fails within the declared class: every response obeys the same trace equation. Equal past curvature gives zero Cauchy data for the difference, so normally hyperbolic uniqueness prevents another tensor sector, diffeomorphism or homogeneous addition from cancelling the curvature tail while preserving its past.",
+          "Response-rule check: compare a pulse response with the rule zero-source response. Even a nonlinear assignment rule has a difference solving the fixed linearized trace equation. If both curvatures were uniformly bounded in future global supremum, their difference would be bounded, contradicting the explicit tail. A common nonzero past state does not evade this argument.",
+          "Critical control is genuine: C=0 makes rho=zeta/(2b) in this family, so no post-pulse curvature tail follows even if phi grows. The report excludes this case and does not call it stable in all sectors. GR b=0 is separately algebraic; no division-by-b inference is applied to GR.",
+          "Compact cancellation is genuine: zeta=L psi for compact smooth nonzero psi gives the retarded response phi=psi and compact curvature. The weighted growing coefficient vanishes by the adjoint root identity. The theorem concerns failure of the response specification on every source, not growth for every source, and does not misstate the mean cancellation as a complete spatial classification.",
+          "Positive-moment specialization checked independently: C=[3995m0m2-3267m1^2]/(374m0m1), and m0m2>=m1^2 with m0,m1>0 gives C>=364m1/(187m0)>0. Thus the critical exception cannot occur in that declared leading positive-reference class. The native indefinite integral, signed references, changed variations and higher-order terms are not covered.",
+          "Physical admission is the principal remaining bridge: conserved improvement tensors need not be independently preparable positive-energy matter or source-selected stresses. The report explicitly treats them as diagnostic inputs and leaves physical state, current, quotient and observation coupling open. This conditional class exclusion does not falsify source GU or every GU* member.",
+          "The 29-control probe and eight Lean kernels were inspected as finite identity/sign checks. Their stated limits correctly exclude formalization of the PDE existence theorem, source preparation and compact-support norm-growth proof. Six dependency digests match; source-native prerequisites are unchanged from the previously loaded revision."
+        ],
+        "primary_source_check": {
+          "url": "https://arxiv.org/html/0806.1036v1",
+          "locations": [
+            "Theorem 3.2.11",
+            "Corollary 3.4.3"
+          ],
+          "verified_application": "Smooth Cauchy existence/uniqueness and support control, and unique advanced/retarded Green operators, for a normally hyperbolic scalar operator on a globally hyperbolic Lorentzian manifold."
+        },
+        "limits": [
+          "Internal independent agent review, not external expert certification.",
+          "Reviewer contributed no owner artifact, source construction, probe or Lean implementation; only communicated the scope clarification.",
+          "No heavy tests, probe reruns or Lean builds were performed by this reviewer. Execution validation and completion of the other T1 review roles are the lead responsibility.",
+          "Global spatial supremum and coordinate-L2 growth are proved, not growth on every fixed observer worldline or a physical energy/quantum norm statement.",
+          "Linear growth eventually exceeds the perturbative regime. No nonlinear blow-up, unsaturability or no-go for bounded nonlinear responses is proved.",
+          "Source-state correlations, future-tuned boundary rules, restricted source families, critical or changed coefficient classes and different physical readouts/domains remain outside the excluded conjunction.",
+          "No source-selected empirical prediction, ghost diagnosis, novel-to-world claim, all-class-C result or global GU verdict."
+        ]
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "lean_command": "lake env lean -j1 Lean/GUFormalization/WedgeCausalResponse.lean",
+    "artifact_hashes": {
+      "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688",
+      "tests/program-focus/wedge_causal_source_response_probe.py": "58ae136e2b1960ca318f50a6538a251fe6dbebe8f06a251ce0b34590cff47de4",
+      "Lean/GUFormalization/WedgeCausalResponse.lean": "852d30f9fcddd054a1d74df6194d820e1a2331df074cec2644db79c8c0c035b5",
+      "lab/process/wedge-causal-source-response-certificates.json": "57569abeb8ef82a20a6000f3414b709dbed2df7546a10b7c00a0a524a5bd8c13"
+    }
+  },
+  "follow_through": {
+    "covered_successors": [
+      "Repeating homogeneous scalar growth or positive-moment sign scans",
+      "Claiming a homogeneous-data restriction alone establishes sourced causal stability",
+      "Claiming every compact conserved source grows"
+    ],
+    "next": "Finish T1 validation; counter135 then mandatory LC. Next ordinary B discriminator requires actual source-native matter stress/current and allowed source preparation, or a declared different reference/physical-domain equation with distinct causal response.",
+    "revival": "New physical source/readout adapter, changed trace equation/residue, or a specific source/state restriction with independent falsifiable consequences.",
+    "retrospective": "Use conserved full-row sources and finite propagation plus spatial integration before a Fourier/Bessel computation. State cancellation examples and distinguish diagnostic controllability from actual matter."
+  },
+  "effect_line": "Added a joint source-response class constraint because stability must survive independently varied inputs; authority Joe28 goal/current selection; evidence applied, no governance or ledger-verdict change; later effect not yet observed."
+}

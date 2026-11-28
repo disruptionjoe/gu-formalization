@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-23"
 ---
 
+## Conserved causal response (2026-11-28)
+
+[Class result](wedge-causal-source-response.json): compact conserved pulses test the joint causal/stability requirement, with explicit cancellation survivors and physical-source limits.
+
 ## Arrow and observer applicability (2026-11-28)
 
 [Scoped assessment](arrow-admissibility-observer-bit.json): actual boundary/decay, sign relations and physical observer-transfer limits.

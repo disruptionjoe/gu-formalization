@@ -1824,7 +1824,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 60,
+      "runs": 61,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2743,7 +2743,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 134,
+    "count": 135,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -3959,6 +3959,15 @@
       "counter_after": 134,
       "lane": "LB-CLASS",
       "selection": "Completed quick-win packet; current source/physical arrow bridge audit, no scientific cell decision or physical choice."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28_goal",
+      "item": "wedge-causal-source-response",
+      "counter_before": 134,
+      "counter_after": 135,
+      "lane": "LB-CLASS",
+      "selection": "Joint state/gravity response class discriminator under current selection refresh; next LC after T1 acceptance."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -5982,6 +5991,19 @@
           "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
           "lab/process/arrow-admissibility-observer-bit.json"
         ]
+      },
+      {
+        "input": "Physical stress/current and independently admissible source controls for the repaired gravity equation",
+        "waiters": [
+          "Causal scalar-stability repair",
+          "Matter-coupled GR recovery",
+          "Observed response under a state selection law"
+        ],
+        "scope": "Conserved tau=D zeta is a full-row diagnostic source family, not a proved physical matter/control family. Restricted zeta=L psi survives. No new source coupling adopted.",
+        "evidence": [
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+          "lab/process/wedge-causal-source-response.json"
+        ]
       }
     ],
     "candidate_choice_budget": {
@@ -7650,5 +7672,18 @@
       "reason": "Source geometry/action grammar and variable adjoint-one-form claim are distinct from the unselected finite reduction, determinant variation and physical state admission tested here."
     },
     "status_effect": "Scoped conditional class exclusion; no scientific cell/wholeC or ledger verdict."
+  },
+  "wedge_causal_source_response_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The declared linearized quadratic class cannot simultaneously admit every compact conserved improvement source, preserve causal curvature response and keep future scalar curvature bounded. Compact cancelling sources survive; physical matter admission and source-GU transfer remain undetermined.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Repaired local reduction, physical stress/current coupling, allowed interventions and quotient are not source-selected. Diagnostic conservation is not a physical matter realization."
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+      "lab/process/wedge-causal-source-response.json"
+    ],
+    "status_effect": "Conditional benchmark-class exclusion, not a matrix cell/whole-C/source verdict."
   }
 }

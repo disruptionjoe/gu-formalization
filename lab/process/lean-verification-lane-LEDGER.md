@@ -703,3 +703,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Fermion response finite algebra
 
 `Lean/GUFormalization/FermionResponse.lean` checks6finite algebra/order cores, including projected Sylvester resonance. The scoped native geometric/PDE argument now has independent internal T1 acceptance; it is not fully formalized by these finite cores. Result: `explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md`.
+
+## 2026-11-28 — Conserved causal-response finite certificate
+
+`Lean/GUFormalization/WedgeCausalResponse.lean`: LEAN-VERIFIED, eight finite full-row/trace, root-sign, moment-residue and nonzero-amplitude kernels. Checked with `lake env lean -j1`; no placeholder. The compact-source PDE theorem and physical-source admission remain written/reviewed arguments. Owner: `explorations/conditional-build/wedge-causal-source-response-2026-11-28.md`. This inventory entry does not promote the result to scientific canon.

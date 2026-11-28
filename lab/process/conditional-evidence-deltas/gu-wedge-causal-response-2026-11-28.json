@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-CAUSAL-RESPONSE-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1b",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+    "lab/process/wedge-causal-source-response.json"
+  ],
+  "source_disposition": "Owned repaired leading quadratic equation; no source-native physical stress, selected finite reference or state/quotient bridge supplied.",
+  "claim_ceiling": "Scoped linearized sourced causal-stability incompatibility, no source GU falsification, nonlinear/quantum ghost claim or measured rate. Compact cancellation sources survive.",
+  "proposed_effect": {
+    "summary": "Attach joint source-response requirement to existing gravity evidence; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; no verdict, target claim, reason-kind or revival-trigger mutation."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1b:repaired-equation",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

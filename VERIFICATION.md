@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Conserved causal gravity response
+
+[Result](explorations/conditional-build/wedge-causal-source-response-2026-11-28.md) · [Evidence](lab/process/wedge-causal-source-response.json). The declared negative-mass quadratic class cannot be causal and future-scalar-bounded for all independent compact conserved improvement sources. Full-row trace uniqueness and finite propagation close the plane-wave loophole; cancelling source families survive.29 exact controls and8 finite Lean cores; physical matter admission and source-GU verdict remain open.
+
 ## 2026-11-28 — Arrow admissibility and observer presence
 
 [Audit](explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md) · [Evidence](lab/process/arrow-admissibility-observer-bit.json). Actual compact-patch decay is injective at finite time; the same flat section admits reflected boundary orientations. Overall reference sign does not select relative stability. Physical H7/TI transfer and a common observer bit remain undetermined. Exact controls and independent T2 review; no new source or ledger verdict.

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 1d4ef34cef9e849c8af71f505bb01bfd641cbf26
+revision_basis: 69fa3f3cba8369d79c54286aa9f617c83619981f
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_causal_source_response_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: The declared linearized quadratic class cannot simultaneously admit every compact conserved improvement
+    source, preserve causal curvature response and keep future scalar curvature bounded. Compact cancelling
+    sources survive; physical matter admission and source-GU transfer remain undetermined.
+  source_bridge:
+    status: conditional
+    reason: Repaired local reduction, physical stress/current coupling, allowed interventions and quotient
+      are not source-selected. Diagnostic conservation is not a physical matter realization.
+  evidence:
+  - explorations/conditional-build/wedge-causal-source-response-2026-11-28.md
+  - lab/process/wedge-causal-source-response.json
+  next: Finish T1 validation; counter135 then mandatory LC. Next ordinary B discriminator requires actual
+    source-native matter stress/current and allowed source preparation, or a declared different reference/physical-domain
+    equation with distinct causal response.
+  verdict_effect: Scoped quadratic-response class exclusion; no source, whole-C or ledger verdict.
 arrow_admissibility_observer_bit_2026_11_28:
   status: accepted_internal_T2
   actual_delta: Actual finite-time decays are injective; the same section admits reflected temporal prescriptions;

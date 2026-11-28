@@ -3629,6 +3629,67 @@
         "receipt_ref": "lab/process/arrow-admissibility-observer-bit.json#verification",
         "scope": "Exact finite controls and reviewed transfer audit; not a physical-arrow or nonlinear theorem."
       }
+    },
+    {
+      "id": "wedge-causal-source-response-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+      "tested_statement": "The declared linearized quadratic class cannot simultaneously admit every compact conserved improvement source, preserve causal curvature response and keep future scalar curvature bounded. Compact cancelling sources survive; physical matter admission and source-GU transfer remain undetermined.",
+      "signature": {
+        "object": "Causal bounded curvature response to independent compact conserved sources",
+        "carrier": "Linearized real 4D quadratic metric equations on expanding flat de Sitter",
+        "convention": "Lorentz(-+++), b!=0, m_s\u00b2<0, C!=0; source tau=D zeta; zero-past differences",
+        "class": "Linearized constant-coefficient 4D quadratic real metric equations on expanding flat de Sitter; b!=0, A/(6b)<0, C=4Lambda+A/(2b)!=0; ordinary smooth full-row responses and independently varied tau=D zeta for all compact smooth zeta. Leading positive finite covariantly moving reference wedge subclass.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
+          "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+          "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+          "lab/process/observation-physical-carrier-custody-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-causal-source-response.json#status",
+      "source_bridge_ref": "lab/process/wedge-causal-source-response.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-causal-source-response-certificates.json",
+        "Lean/GUFormalization/WedgeCausalResponse.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_causal_source_response_probe.py"
+      ],
+      "survivors_ref": "lab/process/wedge-causal-source-response.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-causal-source-response.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+            "sha256": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688"
+          },
+          {
+            "path": "tests/program-focus/wedge_causal_source_response_probe.py",
+            "sha256": "58ae136e2b1960ca318f50a6538a251fe6dbebe8f06a251ce0b34590cff47de4"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeCausalResponse.lean",
+            "sha256": "852d30f9fcddd054a1d74df6194d820e1a2331df074cec2644db79c8c0c035b5"
+          },
+          {
+            "path": "lab/process/wedge-causal-source-response-certificates.json",
+            "sha256": "57569abeb8ef82a20a6000f3414b709dbed2df7546a10b7c00a0a524a5bd8c13"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_causal_source_response_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-causal-source-response.json#verification",
+        "scope": "29 exact controls,8 finite Lean kernels; compact-source PDE theorem written/reviewed, physical admission undetermined."
+      }
     }
   ]
 }
