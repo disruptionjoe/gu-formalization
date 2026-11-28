@@ -4066,6 +4066,75 @@
         "receipt_ref": "lab/process/wedge-eft-control.json#verification",
         "scope": "58 exact controls,9 finite Lean cores; analytic/source reasoning separately reviewed."
       }
+    },
+    {
+      "id": "wedge-observable-bridge-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+      "tested_statement": "Every positive-moment wedge admits both signs of 1+w_DE and both transverse crossing directions under one fixed conditional matter dictionary; zero common reference moment cancels a specified horizontal kinetic sector and makes the two-profile Gram indefinite on a non-null polarization",
+      "signature": {
+        "object": "Conditional observed DE sign/crossing and common-reference kinetic form",
+        "carrier": "Flat FLRW full metric/fluids and separately declared horizontal curvature profiles",
+        "convention": "K95 wedge coefficients, fixed Jordan dictionary/P, same signed conformal reference",
+        "class": "Existing leading K95 wedge coefficients with positive conformal reference, local flat FLRW metric histories and separately supplied conserved fluids; independently, a same-reference horizontal two-form kinetic class with fixed conformal pairing, with non-null polarization required for the indefinite-profile claim",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+          "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+          "explorations/conditional-build/k2292-conserved-matter-cosmology-2026-10-30.md",
+          "explorations/conditional-build/k2364-sourced-shared-history-2026-10-31.md",
+          "explorations/conditional-build/k2367-sourced-fit-dust-transfer-2026-10-31.md",
+          "explorations/conditional-build/selected-k77-ltgr8-observed-stress-composition-typing-2026-08-23.md",
+          "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-observable-bridge.json#status",
+      "source_bridge_ref": "lab/process/wedge-observable-bridge.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-observable-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_observable_probe.py",
+        "Lean/GUFormalization/WedgeObservable.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-observable-bridge.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-observable-bridge.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+            "sha256": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97"
+          },
+          {
+            "path": "tests/program-focus/wedge_observable_probe.py",
+            "sha256": "938bf65bc9a6e74d9b94a2152137c37c792ba02d6ff6c116da70c332ebc6f29b"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeObservable.lean",
+            "sha256": "80057c9ae2dc10d3a18dcd8c0c561f127ab120e334c3ee70a7b7ad649054ed45"
+          },
+          {
+            "path": "lab/process/wedge-observable-certificates.json",
+            "sha256": "7605395090ce006e66a812827dbe38f52588ed24af5257e1c6be32fc0e3dccb4"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_observable_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-observable-bridge.json#verification",
+        "scope": "56 exact controls,9 finite Lean; no global cosmology or physical gauge transfer."
+      }
     }
   ]
 }

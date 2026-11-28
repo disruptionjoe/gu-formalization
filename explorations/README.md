@@ -5274,3 +5274,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Wedge EFT control
 
 `explorations/conditional-build/wedge-eft-control-2026-11-28.md` and `lab/process/wedge-eft-control.json` bind coefficient hierarchy and exact response error to the existing wedge class; preserve slow particular/independent-Lambda survivors. No source or ledger verdict change.
+
+## 2026-11-28 — Wedge observable bridge
+
+`explorations/conditional-build/wedge-observable-bridge-2026-11-28.md` and `lab/process/wedge-observable-bridge.json` classify conditional matter histories and shared-reference kinetic costs. No data fit, native gauge kill or verdict change.

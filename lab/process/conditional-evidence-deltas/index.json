@@ -131,6 +131,11 @@
       "delta_id": "GU-WEDGE-EFT-CONTROL-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-eft-control-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-OBSERVABLE-BRIDGE-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-observable-bridge-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

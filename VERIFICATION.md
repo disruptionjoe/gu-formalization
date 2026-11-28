@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Wedge observable and reference bridge
+
+[Result](explorations/conditional-build/wedge-observable-bridge-2026-11-28.md) · [Evidence](lab/process/wedge-observable-bridge.json). Full constrained fluid histories in the existing wedge class admit both signs of 1+w_DE and both crossing directions under one fixed conditional clock/reference. A shared-profile kinetic term vanishes at zero reference mass; the two-profile form is indefinite on a non-null polarization, without an actual GU gauge-carrier identification. 56 exact controls and9 finite Lean cores; independent T1 review recorded in evidence. No source/ledger verdict or physical choice change.
+
 ## 2026-11-28 — Wedge EFT control and state distinction
 
 [Result](explorations/conditional-build/wedge-eft-control-2026-11-28.md) · [Evidence](lab/process/wedge-eft-control.json). Linked positive moments cannot tune a Hubble-to-scalar hierarchy. Exact full-row scalar response has a controlled slow-frequency expansion, while a finite local inverse cannot reproduce the full retarded future. Independent Lambda remains a separately costed conditional route.58 exact controls and9 finite Lean cores; independent T1 review is recorded in the evidence. No source/ledger verdict or physical choice change.

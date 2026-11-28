@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "0bac757a5da054b2ae9a6150893146053451dfee",
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "report_ref": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+  "expected_delta": "Decide whether the owned wedge coefficient class selects an observable dark-energy direction and type the kinetic cost of zero quadratic moments",
+  "actual_delta": "Every positive-moment wedge admits both signs of 1+w_DE and both transverse crossing directions under one fixed conditional matter dictionary; zero common reference moment cancels a specified horizontal kinetic sector and makes the two-profile Gram indefinite on a non-null polarization",
+  "class_covered": "Existing leading K95 wedge coefficients with positive conformal reference, local flat FLRW metric histories and separately supplied conserved fluids; independently, a same-reference horizontal two-form kinetic class with fixed conformal pairing, with non-null polarization required for the indefinite-profile claim",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source supplies observation and action/current grammar but does not select the stated fluid, clock, finite-reference or retained gauge-carrier identification"
+  },
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical same-owner matter/current, clock and state identification; retained gauge lift and partial-elimination operator.",
+  "class_C_representativeness": "An existing structural GU* coefficient subfamily and a separately quantified kinetic homogeneity class, not all C.",
+  "results": {
+    "full_metric": "Fdot=v; vdot=a(F-D/a)/(6b)-3Hv+kappa rho_m/3; C=3FH\u00b2-U/2+3Hv-kappa(rho_m+rho_r); Cdot=-4HC. Full spatial row C/3 after trace.",
+    "dictionary": "Constant P>0, declared physical Jordan metric/clock, conserved fluids. rhoDE=3PH\u00b2-rho_m-rho_r; N=-2PHdot-rho_m-4rho_r/3. Physical dictionary remains conditional.",
+    "both_signs": "For every a,b,c>0,D>0,kappa,P>0, H\u00b2=a/(3b),rho_m=PH\u00b2, F=4a or6a and constraint-fixed v give wDE=-3/4 or-5/4. Same coefficients, H,matter and calibration.",
+    "crossings": "Both transverse directions occur arbitrarily near the vacuum de Sitter state with positive dust and positive F/residual density; epsilon parametrizes only initial data. Local, not global viable histories.",
+    "kinetic": "Same signed reference and identified s-independent horizontal two-form/pairing gives m0 Z0; m0=0 cancels that term. For profiles1,s on a polarization with Z0=B(v,v)!=0, detGram=-Z0\u00b2m1\u00b2<0. Nonzero null polarization gives a zero form, not indefiniteness.",
+    "gauge_ceiling": "No physical retained gauge carrier was derived by metric-only T elimination. Nonconstant connection rescaling fails the common inhomogeneous transformation and nonabelian bracket tests absent a further typed construction."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Full constrained conditional fluid histories permit both signs of 1+w_DE and crossing orientations",
+      "Conditional same-reference kinetic cancellation and two-profile indefiniteness"
+    ],
+    "RULED_OUT": [
+      "Universal crossing direction from this positive-reference coefficient class alone",
+      "Nondegeneracy of the Z1 term and PSD of the Z2 admitted profile form under their exact premises"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Physical source/clock/Newton/state, global acceptable cosmology and data likelihood",
+      "Actual GU retained gauge lift, partial elimination and physical kinetic quotient"
+    ]
+  },
+  "survivors": [
+    "A source-selected physical state/branch could select a directional observable",
+    "Different physical matter/readout requires an explicit map, not a coordinate relabel",
+    "Restricted covariant profiles, different conformal weights or action layers can evade Z1/Z2",
+    "Higher-order retained kinetic terms need their own coefficient and hierarchy"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_action_variants": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not a count of all GU parameters"
+  },
+  "selection": {
+    "mandatory_basis": "Counter141 ordinary B; all ready packets consumed, no prior T1 left pending.",
+    "reuse_delta": "Standard f(R) and residual identities reused; exact full-constraint crossing classification bound to the existing negative-linear wedge. Generic homogeneity is credited only as conditional bridge, not native gauge physics.",
+    "source_relevance": "Tests whether GU* gravity supports a unique direction and whether a proposed measure repair can retain a shared sector. Source physical bridge remains conditional.",
+    "shared_prerequisite": "Same-owner matter/current/clock and retained gauge/reference identification.",
+    "strongest_alternative": "Bounded source-native neutrino mass-permission/current audit, followed by actual retained gauge lift if supplied.",
+    "cost": "One class/interface wave,56 exact controls and9 finite Lean lemmas with independent T1 review.",
+    "outcomes": "Both signs close a coefficient-only direction claim; selected restricted branch could enable data test; conditional gauge loss requires actual carrier typing before physical exclusion."
+  },
+  "follow_through": {
+    "consumed": [
+      "Vacuum w_kin as sufficient for an inferred DE direction",
+      "Same-wedge dust/radiation constraint and both local crossing orientations",
+      "Generic shared-reference m0 kinetic scaling and two-profile Gram argument"
+    ],
+    "next": "Counter142 ordinary B: prioritize a bounded source-native neutrino bilinear-permission/current audit against an actual retained gauge-lift bridge. Do not fit the vacuum w_kin history or repeat generic signed-moment arguments. A gravity prediction requires a source-selected physical state and same-owner matter/clock/current map; keep all existing obstruction tests attached.",
+    "retrospective": "Preserve already-built observed stress. Different reduced action owners cannot exchange matter fits. A profile of a curvature fluctuation is not automatically a rescaled gauge connection."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+      "sha256": "3b5f7dae39ec20dc78d457148a63bf23e5290ce9604cae2db52a3832d13f1d91"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+      "sha256": "56a78a3b1b4b6717306f0841ca91f6ae8e01ae179601bd452341ca8b395c3b57"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+      "sha256": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+      "sha256": "292c6a9f027fd1b0c570563bd72a160d414646bfee5d1abc25a4f8235f2c21b0"
+    },
+    {
+      "ref": "explorations/conditional-build/k2292-conserved-matter-cosmology-2026-10-30.md",
+      "sha256": "5865f83a96f74493fa2e92e26311285057c6c15a3ab2f9de861d20cf5c210e2a"
+    },
+    {
+      "ref": "explorations/conditional-build/k2364-sourced-shared-history-2026-10-31.md",
+      "sha256": "b01ec4d79b5eeb35408c607ffa92d3f5ee355f09383a19cc77d29e01685c656c"
+    },
+    {
+      "ref": "explorations/conditional-build/k2367-sourced-fit-dust-transfer-2026-10-31.md",
+      "sha256": "382ebe9859737216d6e1558bc7ffb1bd59f5c02f3b3275a3b8a140dbc064eabd"
+    },
+    {
+      "ref": "explorations/conditional-build/selected-k77-ltgr8-observed-stress-composition-typing-2026-08-23.md",
+      "sha256": "991cea5cad018088d99c58f3865a7de7c8c14a78141396087487527689d20a76"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md",
+      "sha256": "75cdbd0ee983291dcbc0756a302d110ebe45a5f5c99c4b6603a23db28f0cc2d6"
+    }
+  ],
+  "verification": {
+    "controls": {
+      "all_passed": true,
+      "checks": 56,
+      "controls": {
+        "GR_density": true,
+        "GR_no_phantom": true,
+        "N_delta_dust": true,
+        "acceleration_4": true,
+        "acceleration_6": true,
+        "boundary_negative_limit": true,
+        "bracket_scaling_defect": true,
+        "conformal_clock_scale": true,
+        "constant_not_radical_pair": true,
+        "constant_null": true,
+        "constraint_propagates": true,
+        "cross_F_1": true,
+        "cross_F_9/10": true,
+        "cross_density_1": true,
+        "cross_density_9/10": true,
+        "cross_full_C_1": true,
+        "cross_full_C_9/10": true,
+        "cross_full_spatial_1": true,
+        "cross_full_spatial_9/10": true,
+        "cross_slope_1": true,
+        "cross_slope_9/10": true,
+        "crossing_N": true,
+        "crossing_acceleration": true,
+        "crossing_density": true,
+        "crossing_derivative": true,
+        "curvature_definition": true,
+        "horizontal_weight": true,
+        "independent_00": true,
+        "independent_spatial": true,
+        "metric_trace": true,
+        "near_dS_Q": true,
+        "negative_overall_retains_indefinite": true,
+        "negative_profile": true,
+        "nonabelian_scaling_entry": true,
+        "nonconstant_weight_survives": true,
+        "null_polarization_control": true,
+        "polarized_gram_determinant": true,
+        "positive_profile": true,
+        "profile_determinant": true,
+        "radiation_constraint": true,
+        "radiation_trace": true,
+        "residual_conservation": true,
+        "residual_sum": true,
+        "scaled_connection_derivative_control": true,
+        "sign_full_C_4": true,
+        "sign_full_C_6": true,
+        "sign_w_4": true,
+        "sign_w_6": true,
+        "signed_m0": true,
+        "signed_m1": true,
+        "signed_m2": true,
+        "solve_constraint": true,
+        "variable_reference_residual": true,
+        "w_dictionary": true,
+        "wrong_trace_source_detected": true,
+        "zero_form_redefinition": true
+      },
+      "crossing_witnesses": [
+        {
+          "Delta_dot": "-5216821/1200000",
+          "F": "4203/1000",
+          "H": "9/10",
+          "rho_DE": "2349/1000",
+          "rho_m": "81/1000",
+          "v": "-6703981/1200000",
+          "w_dot": "5216821/47919600"
+        },
+        {
+          "Delta_dot": "827/150",
+          "F": "84/5",
+          "H": "1",
+          "rho_DE": "29/10",
+          "rho_m": "1/10",
+          "v": "286/75",
+          "w_dot": "-827/7395"
+        }
+      ],
+      "schema_version": "1.0"
+    },
+    "certificate_ref": "lab/process/wedge-observable-certificates.json",
+    "probe_ref": "tests/program-focus/wedge_observable_probe.py",
+    "lean_ref": "Lean/GUFormalization/WedgeObservable.lean",
+    "lean_count": 9,
+    "lean_status": "targeted single-thread check passed without warnings; no full library build",
+    "review_status": "internal_T1_reviewed",
+    "reviews": [
+      {
+        "reviewer": "grading_review_b \u2014 independent mathematical specialist",
+        "independent": true,
+        "accepted": true,
+        "blockers": [],
+        "basis_revision": "0bac757a5da054b2ae9a6150893146053451dfee",
+        "scope": "Internal T1 acceptance of local, full-constraint FLRW nonselection of the sign of 1+w_DE and of transverse crossing orientation in the stated h>0 positive-moment wedge class with fixed conditional fluid/clock dictionary. Separately, the explicitly conditional common-reference horizontal kinetic cancellation and two-profile Gram indefiniteness. No source-GU falsification, physical ghost conclusion, cosmological viability, data match, or unique observable prediction. The Z2 indefiniteness and non-radical quotient conclusions require a non-null polarization Z0=B(v,v)!=0 and m1!=0; a merely nonzero polarization does not suffice.",
+        "findings": [
+          "Verified D>0 from the owned positive-moment coefficients. The f(R) rows are full metric rows in flat FLRW because Weyl and its Bach variation vanish there and the constant Euler term has no compact-variation bulk row. This does not extend to arbitrary perturbations.",
+          "Independently checked the sign of the dust source in the trace equation, the Friedmann constraint, and Cdot=-4HC. The spatial residual is C/3 under the trace evolution. Solving for v at H>0 produces constraint-admitted initial data; polynomial ODE existence supplies a smooth local history and strict inequalities persist locally.",
+          "The fixed P residual-fluid dictionary obeys its stated continuity identity. P, kappa and F remain distinct. The variable-P defect and GR calibration are correct; physical matter/light identification remains an explicit assumption.",
+          "For every fixed a,b,c>0 with D>0 and every fixed kappa,P>0, F=4a and 6a at H^2=a/(3b), rho_m=P H^2 give w_DE=-3/4 and -5/4, positive rho_DE and accelerating histories after solving the constraint. These are opposite signs of 1+w_DE, not opposite signs of energy density or w itself.",
+          "Checked the crossing Delta derivative with dust evolved independently; epsilon is an initial-data parameter only. The large-H positive derivative and the negative boundary limit -D/(8b) prove both orientations for each coefficient choice. Positivity and transversality yield genuine local crossings, not a rho_DE singularity.",
+          "Checked the stronger near-de-Sitter claim: at epsilon=0 the numerator is 3a(H^2-H_*^2), while F_* = D/a >0. Taking H on either side and then positive epsilon sufficiently small makes both initial states, including their constraint-fixed v, arbitrarily close to the same vacuum fixed point.",
+          "Checked the native exact example and reported rational slopes against the general formulas. Small positive radiation preserves strict sign witnesses; at crossings its change can be absorbed by shifting initial F by -8b rho_r/P and resolving v, after which transversality persists by continuity.",
+          "For the declared four-dimensional horizontal two-form with fixed transport and pairing, volume s^2 cancels two inverse metrics s^-2. The coefficient is m0. This is not an assertion about all ambient measure weights or all retained GU gauge sectors.",
+          "On a non-null polarization Z0=B(v,v)!=0, the real two-profile Gram is Z0 times the moment matrix and has determinant -Z0^2 m1^2, hence one positive and one negative eigenvalue. The constant profile is null but not radical, so quotienting it cannot preserve the unchanged form. Both profiles must actually be admitted; the report does not derive that admission from a rescaled gauge connection.",
+          "The inhomogeneous connection transformation and nonabelian bracket rescaling controls correctly block an unqualified profile-as-connection identification. Physical propagation, gauge reduction and other action layers remain unresolved.",
+          "Read applicable governance, geometer/source-native boundaries and relevant source claims. SC-GEO-07 and SC-ACT-05 supply no automatic fluid/clock binding. Read De Felice\u2013Tsujikawa section 2.1 and checked equations 2.4, 2.7, 2.15\u20132.17 directly; the standard metric equations are reused at the declared reduced owner.",
+          "Read the probe and nine finite Lean statements. They support finite algebra and witness signs; local ODE existence, near-fixed-point continuity and physical/source scope remain written mathematics. No heavy local jobs were executed by this reviewer.",
+          "Verified all five frozen artifact hashes, fourteen dependency hashes, and exact certificate/verification consistency for 56 controls. Root reports the exact probe, deterministic replay and nine Lean declarations passed.",
+          "Inspected the final Z0 correction, both added exact controls and generalized Lean determinant identity. The null-polarization case gives the zero profile form, and the report now explicitly restricts the non-removable constant-profile conclusion to Z0!=0 and m1!=0. Root reports the revised 56-control probe/replay and nine Lean declarations passed; this reviewer did not rerun heavy jobs."
+        ],
+        "resolved_corrections": [
+          "Replaced ambiguous both effective-dark-energy signs / both w signs with both signs of 1+w_DE in report and scientific summaries.",
+          "Hostile review identified that a nonzero vector may be null. My initial acceptance missed this distinction. The final acceptance requires nonzero quadratic coefficient Z0 and seals the generalized Gram identity and null countercontrol. The follow-on pronoun ambiguity was corrected to explicitly scope the quotient conclusion to Z0!=0 and m1!=0."
+        ],
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97",
+          "tests/program-focus/wedge_observable_probe.py": "938bf65bc9a6e74d9b94a2152137c37c792ba02d6ff6c116da70c332ebc6f29b",
+          "Lean/GUFormalization/WedgeObservable.lean": "80057c9ae2dc10d3a18dcd8c0c561f127ab120e334c3ee70a7b7ad649054ed45",
+          "lab/process/wedge-observable-certificates.json": "7605395090ce006e66a812827dbe38f52588ed24af5257e1c6be32fc0e3dccb4",
+          "lab/process/wedge-observable-bridge.json#scientific_payload": "f0e8fe717a6921726910446982183f1218d7a4d076acf74572ea24c6a996967d"
+        },
+        "limitations": [
+          "The acceptance hash covers scientific payload with status and verification excluded by the specified canonical sorted compact JSON recipe.",
+          "These local solutions do not establish acceptable early-universe histories, stability of the tensor sector, physical source selection, or a measured dark-energy prediction.",
+          "Signed-measure statements presume the stated moments exist finitely and the profile pairing is the specified unchanged real symmetric form.",
+          "Dependency hash verification is identity verification, not fresh execution of all upstream proofs."
+        ],
+        "external_primary_reference": "https://arxiv.org/html/1002.4928v2",
+        "reseal_note": "Supersedes the earlier 54-control hash seal after the non-null-polarization correction; FLRW mathematics is unchanged."
+      },
+      {
+        "schema_version": "1.0",
+        "created": "2026-11-28",
+        "reviewer": "/root/source_falsifier_review",
+        "role": "independent native/source T1 specialist",
+        "independent": true,
+        "contributed_to_result": false,
+        "independence_statement": "No authorship or proof/calculation contribution in this observable-bridge wave. Read-only acceptance review; no owner edits, test execution or heavy jobs.",
+        "accepted": true,
+        "verdict": "accepted",
+        "blockers": [],
+        "basis_revision": "0bac757a5da054b2ae9a6150893146053451dfee",
+        "scope": "Internal T1 acceptance of local full-constraint FLRW nonselection of the sign of 1+w_DE and transverse crossing direction for the existing positive-moment K95 wedge class under its supplied conserved-fluid, clock and constant-reference dictionary. Separately accepts Z1/Z2 only for their specified same-reference two-form/profile class and the non-null Z0 premise. No source-selected prediction, actual retained GU gauge dynamics, physical ghost, global viable cosmology, data fit or universal GU exclusion is accepted.",
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97",
+          "tests/program-focus/wedge_observable_probe.py": "938bf65bc9a6e74d9b94a2152137c37c792ba02d6ff6c116da70c332ebc6f29b",
+          "Lean/GUFormalization/WedgeObservable.lean": "80057c9ae2dc10d3a18dcd8c0c561f127ab120e334c3ee70a7b7ad649054ed45",
+          "lab/process/wedge-observable-certificates.json": "7605395090ce006e66a812827dbe38f52588ed24af5257e1c6be32fc0e3dccb4",
+          "lab/process/wedge-observable-bridge.json#scientific_payload": "f0e8fe717a6921726910446982183f1218d7a4d076acf74572ea24c6a996967d"
+        },
+        "scientific_payload_hash_rule": "SHA256 of UTF-8 json.dumps excluding top-level status and verification, sort_keys=True, separators=(comma,colon), default ensure_ascii=True.",
+        "findings": [
+          {
+            "name": "Source and ledger custody",
+            "result": "pass",
+            "detail": "Read AGENTS/program_focus, geometer and routing prerequisites; checked SC-GEO-07, SC-ACT-05 and SC-COS-50/51/52 with their ASSERTS polarity and correct interview/seminar loci. They supply geometry, total Euler grammar and one-form dark energy, not these fluids, scalar, physical clock, reference P or measured Newton coupling. LT-GR7 retains its scale input; LT-GR8 retains its physical realization burden. No verdict moves."
+          },
+          {
+            "name": "Already-observed stress preserved",
+            "result": "pass",
+            "detail": "The owned stress-composition and matter/light response dependencies establish T_H in the observed density-dual metric space at reconstruction grade, with its recorded Ward identity and source/detector/contact terms. The report preserves T_H and does not pull it back again. Binding it to this particular K95 reduction and physical fluid remains conditional; the earlier K77 construction is not silently transferred."
+          },
+          {
+            "name": "Owner and full constrained equations",
+            "result": "pass",
+            "detail": "The a,b,c,D relations match the held finite positive-reference K95 wedge reduction. Weyl/Bach and constant Euler terms vanish in the stated FLRW bulk variation, giving full metric rows in that symmetry class. Independently checked the positive dust trace term, radiation trace/constraint distinction, Friedmann constraint, algebraic v selection and spatial-row recovery. Cdot=-4HC and polynomial local ODE existence support local histories, not global viability or general perturbative stability."
+          },
+          {
+            "name": "Observable dictionary and clock",
+            "result": "pass",
+            "detail": "P is constant and positive, separately supplied from F, kappa and measured Newton normalization. The residual-fluid continuity and 1+w_DE formula follow with this fixed dictionary. Changing a matter metric requires transforming both time and scale factor; P(t) adds the displayed continuity residual. No source-native clock calibration, empirical likelihood or vacuum-w_kin identification is inferred."
+          },
+          {
+            "name": "Both signs and crossing directions",
+            "result": "pass",
+            "detail": "At fixed coefficients, H, dust, kappa and P, F=4a or6a with constraint-fixed v gives w_DE=-3/4 or-5/4 and positive rho_DE: opposite signs of 1+w_DE, not of w_DE or rho_DE. The crossing derivative differentiates actual dust evolution, with epsilon only an initial-data parameter. D>0 supplies both signs of Delta-dot near H_star while H,F,rho_DE stay positive; continuity admits small radiation. These are genuine local transverse crossings, not a selected DESI direction or stable cosmology."
+          },
+          {
+            "name": "Z1 conditional cancellation",
+            "result": "pass",
+            "detail": "The s^2 volume weight cancels two horizontal inverse-metric weights only under the same-reference, identified s-independent curvature and fixed-pairing premises. The coefficient m0 then vanishes. This is loss of the stated leading term, not every gauge or matter mode. Different conformal weights, pairings, action layers, normal/mixed components and higher-order retained terms remain outside."
+          },
+          {
+            "name": "Z2 non-null polarization and quotient",
+            "result": "pass",
+            "detail": "For admitted curvature-fluctuation profiles 1,s and Z0=B(v,v) nonzero, G=Z0[[0,m1],[m1,m2]] has determinant -Z0^2*m1^2<0. The constant profile is null but nonradical since its cross pairing is Z0*m1. The no-unchanged-PSD-quotient conclusion is accepted only under this nonzero-Z0 premise. A nonzero null polarization Z0=0 yields the zero form and is explicitly retained as a countercontrol. Finite indefiniteness is not a physical ghost theorem."
+          },
+          {
+            "name": "Gauge covariance and retained-carrier ceiling",
+            "result": "pass",
+            "detail": "A rescaled connection has the wrong common inhomogeneous transformation term; rho^2=rho separately checks nonabelian bracket preservation. Neither proves actual profile admission. Metric-only elimination substitutes the full displacement T and leaves dependent B=A0[g]^epsilon; no independently retained physical gauge lift or its partial-elimination kinetic operator has been derived. Z1/Z2 are conditional discriminators, not a Yang-Mills or source-GU kill. Observation remains contraction, not KK scalar projection."
+          },
+          {
+            "name": "Reproducibility and finite proof scope",
+            "result": "pass",
+            "detail": "Inspected the final probe, 56-control certificate and nine Lean statements, including the Z0-weighted Gram determinant. Certificate exactly matches evidence verification.controls. Parent reports exact replay and targeted Lean success; this reviewer ran no tests. General ODE existence, continuity, profile-domain and source arguments remain written/reviewed. All five final artifact hashes and fourteen dependency hashes independently match."
+          }
+        ],
+        "corrections_resolved": [
+          "Summary, kill condition and Decision now name signs of 1+w_DE; sampled w values are both negative and rho_DE remains positive.",
+          "Z2 now requires non-null quadratic polarization Z0 rather than merely a nonzero vector, carries Z0 in the Gram matrix, and retains the null-polarization zero-form control."
+        ],
+        "verification_read": {
+          "exact_controls": 56,
+          "exact_replay": "parent-reported PASS; not independently executed",
+          "finite_lean_lemmas": 9,
+          "artifact_hashes_verified": 5,
+          "dependency_hashes_verified": 14,
+          "certificate_matches_evidence": true
+        },
+        "external_primary_method": {
+          "url": "https://arxiv.org/html/1002.4928v2",
+          "locus": "Section 2.1, equations 2.4-2.17",
+          "assessment": "Checked standard metric Euler, trace, conservation and flat-FLRW equations. These supply mathematical machinery, not a GU source bridge or data conclusion."
+        },
+        "limitations": [
+          "Internal agent acceptance is not external peer review or publication authority.",
+          "Physical state selection, matter/current/clock binding, absolute normalization and stable admitted spectrum remain open.",
+          "The finite kinetic-form results do not establish a physical gauge-mode loss, propagating ghost, positive-probability obstruction or GU falsification."
+        ],
+        "reseal_note": "Verified the only report change replaces the ambiguous pronoun after the null-polarization countercontrol with the explicit Z0!=0 and m1!=0 condition for the constant-profile quotient conclusion. Reversing precisely that sentence reproduces the prior accepted report hash. All four other frozen hashes are unchanged and all five final hashes independently match. No computation or scientific conclusion changed."
+      },
+      {
+        "reviewer": "fermion_response_hostile_review",
+        "role": "independent hostile T1 reviewer",
+        "independent": true,
+        "contributed_to_result": false,
+        "accepted": true,
+        "blockers": [],
+        "basis_revision": "0bac757a5da054b2ae9a6150893146053451dfee",
+        "scope": "Internal acceptance of the conditional local FLRW sign/crossing nonselection theorem for the existing positive-moment K95 wedge coefficient class, and the separately declared common-reference horizontal kinetic/profile-form statements. No source-level GU, physical-gauge, stable-cosmology or observational verdict.",
+        "artifact_hashes": {
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97",
+          "tests/program-focus/wedge_observable_probe.py": "938bf65bc9a6e74d9b94a2152137c37c792ba02d6ff6c116da70c332ebc6f29b",
+          "Lean/GUFormalization/WedgeObservable.lean": "80057c9ae2dc10d3a18dcd8c0c561f127ab120e334c3ee70a7b7ad649054ed45",
+          "lab/process/wedge-observable-certificates.json": "7605395090ce006e66a812827dbe38f52588ed24af5257e1c6be32fc0e3dccb4",
+          "lab/process/wedge-observable-bridge.json#scientific_payload": "f0e8fe717a6921726910446982183f1218d7a4d076acf74572ea24c6a996967d"
+        },
+        "scientific_json": {
+          "path": "lab/process/wedge-observable-bridge.json",
+          "full_reviewed_sha256": "a0188f65aa41358f072429ce97c632713b3659879d94ee81029182f9160bc444",
+          "scientific_payload_sha256": "f0e8fe717a6921726910446982183f1218d7a4d076acf74572ea24c6a996967d",
+          "excluded_top_level_keys": [
+            "status",
+            "verification"
+          ],
+          "canonicalization": "Python json.dumps(payload, sort_keys=True, separators=(comma, colon)); default ensure_ascii=True; UTF-8",
+          "dependency_pins_verified": true
+        },
+        "substantive_findings": [
+          "Independently checked the metric f(R) trace and full 00/spatial FLRW equations, including the matter sign, Cdot=-4HC, and the role of radiation in C rather than the trace. Local polynomial ODE existence supplies local full-row solutions; this does not rely solely on a restricted action.",
+          "For every a,b,c>0 with 4bc-a^2>0 and fixed positive source/reference parameters, the F=4a and F=6a witnesses give positive residual density and w_DE=-3/4 and -5/4. They establish opposite signs of 1+w_DE, not opposite signs of rho_DE.",
+          "Checked the crossing derivative, both sign regimes and the de Sitter limit. F tends to F*, v tends to zero and positive dust can tend to zero as H approaches H* from either side. Small radiation permits a nearby transverse crossing after adjusting initial F and resolving C. These are separate local histories, not a global double-crossing cosmology.",
+          "The observable dictionary is explicitly conditional and frozen: constant P, declared Jordan matter/light clock and separately supplied conserved fluids. A time crossing is not silently a redshift slope; P is not identified with F, inverse source coupling or a measured Newton constant.",
+          "The Z1 scaling result is conditional on the same signed measure, transported s-independent horizontal curvature/pairing and exactly two horizontal inverse metrics. It does not apply automatically to a retained physical GU carrier or to other action layers, conformal weights or derivative terms.",
+          "After correction, Z2 assumes Z0=B(v,v) is nonzero. Its determinant is -Z0^2*m1^2, hence the real symmetric two-profile form is indefinite. The constant profile is null but not radical. A nonzero null polarization produces a zero form and is explicitly a countercontrol.",
+          "The connection-profile warning correctly distinguishes scalar curvature profiles from gauge connections: the common inhomogeneous gauge term and nonabelian bracket obstruct naive rescaling. Covariant differences or other actual gauge constructions remain outside this control.",
+          "The actual retained physical gauge lift and partial-elimination kinetic operator remain unidentified. The report does not convert the conditional Gram statement into a GU gauge kill or physical ghost claim."
+        ],
+        "corrections_resolved": [
+          "Required a non-null polarization, rather than merely a nonzero vector, for Z2; restored the Z0 factor throughout Gram, determinant and cross pairing and added the null-polarization countercontrol.",
+          "Final quotient sentence explicitly retains Z0!=0 and m1!=0 after the null countercontrol.",
+          "Summary wording now consistently refers to both signs of 1+w_DE with positive rho_DE."
+        ],
+        "primary_method_check": {
+          "url": "https://arxiv.org/html/1002.4928v2",
+          "source": "De Felice and Tsujikawa, f(R) Theories, section 2.1",
+          "locus": "Equations 2.4, 2.7 and 2.15-2.17",
+          "finding": "Primary metric, trace, FLRW and conserved-fluid equations agree with the declared -+++ conventions and source normalization. No observational or source-GU inference is imported."
+        },
+        "checks": {
+          "review_method": "Read-only mathematical and applicability review, independent counterexample search, exact frozen-file and dependency hash verification.",
+          "root_reported_validation": "56 exact controls plus replay; 9 finite Lean lemmas passed.",
+          "reviewer_reran_heavy_tests": false,
+          "reviewer_edited_owner_files": false,
+          "all_frozen_hashes_verified": true
+        },
+        "limits": [
+          "Finite symbolic controls and Lean lemmas certify their stated algebra, not the full PDE, cosmological history, source custody or physical-domain bridge.",
+          "Local FLRW histories do not establish global acceptable cosmology, stable tensor/scalar perturbations, physical state admission, calibrated observed couplings or a DESI likelihood.",
+          "No transfer from K95 to K77, from this GU* coefficient subfamily to all class C, or from a conditional comparison fluid to source-selected matter.",
+          "Signed-reference profile algebra does not decide the physical quotient, propagation or complete matter/gauge kinetic action.",
+          "Internal independent review only; no external certification, canon/ledger verdict change or publication approval."
+        ]
+      }
+    ],
+    "general_proof_scope": "Finite exact equations and witnesses; ODE existence, source custody and functional/profile admission are written reviewed arguments.",
+    "artifact_hashes": {
+      "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97",
+      "tests/program-focus/wedge_observable_probe.py": "938bf65bc9a6e74d9b94a2152137c37c792ba02d6ff6c116da70c332ebc6f29b",
+      "Lean/GUFormalization/WedgeObservable.lean": "80057c9ae2dc10d3a18dcd8c0c561f127ab120e334c3ee70a7b7ad649054ed45",
+      "lab/process/wedge-observable-certificates.json": "7605395090ce006e66a812827dbe38f52588ed24af5257e1c6be32fc0e3dccb4",
+      "lab/process/wedge-observable-bridge.json#scientific_payload": "f0e8fe717a6921726910446982183f1218d7a4d076acf74572ea24c6a996967d"
+    },
+    "independence_note": "Three mathematical/source/reference contributors did not accept their work; two independent specialists and hostile reviewer checked final hashes. Root serialized controls/Lean."
+  },
+  "external_method": {
+    "url": "https://arxiv.org/html/1002.4928v2",
+    "locus": "DeFelice-Tsujikawa section2.1, equations2.4-2.13",
+    "scope": "Standard metric f(R) equations and conserved effective stress; no GU or empirical transfer."
+  },
+  "effect_line": "Applied source-qualified observable and shared-reference evidence under Joe28 mission; no policy, source or ledger verdict change. State selection replaces coefficient-only DE direction as the unresolved input."
+}

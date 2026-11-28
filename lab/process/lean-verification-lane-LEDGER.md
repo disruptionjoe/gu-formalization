@@ -723,3 +723,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Wedge EFT finite algebra
 
 `Lean/GUFormalization/WedgeEFT.lean` checks9 finite lemmas: scale/correction bounds, critical-residue and frequency controls, general finite inverse identity and relative error, and zero-after-pulse comparison. Targeted single-thread Lean check passed; full metric, Fourier/domain and source arguments are separately reviewed. Result: `explorations/conditional-build/wedge-eft-control-2026-11-28.md`.
+
+## 2026-11-28 — Wedge observable finite algebra
+
+`Lean/GUFormalization/WedgeObservable.lean` checks9 finite sign, crossing-density, moment and Gram lemmas. Targeted single-thread check passed; local existence, full metric/source typing and physical admission are separately reviewed in `explorations/conditional-build/wedge-observable-bridge-2026-11-28.md`.

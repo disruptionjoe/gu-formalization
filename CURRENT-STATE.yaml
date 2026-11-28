@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 21ff28a8d8c46a04f411eac2959c428af4ee3630
+revision_basis: 0bac757a5da054b2ae9a6150893146053451dfee
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,23 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_observable_bridge_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Every positive-moment wedge admits both signs of 1+w_DE and both transverse crossing directions
+    under one fixed conditional matter dictionary; zero common reference moment cancels a specified horizontal
+    kinetic sector and makes the two-profile Gram indefinite on a non-null polarization
+  source_bridge:
+    status: conditional
+    reason: Source supplies observation and action/current grammar but does not select the stated fluid,
+      clock, finite-reference or retained gauge-carrier identification
+  evidence:
+  - explorations/conditional-build/wedge-observable-bridge-2026-11-28.md
+  - lab/process/wedge-observable-bridge.json
+  next: 'Counter142 ordinary B: prioritize a bounded source-native neutrino bilinear-permission/current
+    audit against an actual retained gauge-lift bridge. Do not fit the vacuum w_kin history or repeat
+    generic signed-moment arguments. A gravity prediction requires a source-selected physical state and
+    same-owner matter/clock/current map; keep all existing obstruction tests attached.'
+  verdict_effect: No source, scientific matrix-cell or physics-ledger verdict change.
 wedge_eft_control_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Linked positive moments cannot tune the Hubble scale arbitrarily far below the scalar pole; full-row response
