@@ -1,0 +1,190 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Resolve a necessary differential-order condition for native matter to supply the Einstein dressing without selecting a coupling",
+  "actual_delta": "A complete forcing of bilinear weight at most two cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer; native membership remains conditional and off-conformal geometry supplies a real order-three escape",
+  "class_covered": "Existing leading K95 wedge with nonzero quadratic coefficient; complete local bilinear matter forcing of total derivative weight at most two; conserved symmetric first-order stress with a realizable on-shell polarized symbol at nonnull transfer",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source authenticates primitive connection arrows but does not identify the same-wedge physical stress, complete metric row, reference variations, physical state graph or detector needed to place native matter in this class"
+  },
+  "kill_condition": "Nonzero admitted cubic stress symbol excludes universal exact Einstein-metric matching by the complete weight-at-most-two source class only; it does not exclude another readout, the retained parent or source GU",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "1784967a45502187c6f26286ebffeae786a0ba26",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/native-matter-order-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Complete same-wedge physical stress/source symbol and admitted polarized solution-jet graph; the Dirac comparator is not that native object.",
+  "class_C_representativeness": "Conditional low-jet source class; off-conformal native mixed curvature lies outside; not a representative width witness or source-selected physical state class.",
+  "results": {
+    "symbol": "For conserved symmetric t, L2(q)t=-alpha q\u00b2 t+6alpha(q\u00b2g-qq)tr(t); trace17alpha q\u00b2 tr(t), hence injective when alpha q\u00b2 nonzero.",
+    "order": "A complete bilinear source of total derivative weight<=2 cannot universally equal lambda L T if an admitted first-order conserved stress has nonzero on-shell symbol at nonnull transfer. Exact identity only, not approximate/empirical failure.",
+    "calibration": "Two ordinary massless Dirac waves with physical adjoint produce nonzero traceless conserved stress at q\u00b2=2; cubic target survives. Collinear null-transfer control is silent. No native Dirac identification.",
+    "native_fork": "Mixed ambient curvature has third base derivatives off conformal support. On moving y=a g it vanishes identically, including composite variation. Fixed-support variation differs. Full-parent use must recompute gravity/source together.",
+    "direct_row": "First-order fermion equations alone do not bound metric variation. A(j1g)partial+B(j2g) suffices for weight<=2 if all observation/reference effects obey it; curvature-dependent kinetic coefficients may evade.",
+    "reciprocity": "Cannot alter forcing for the specified Einstein metric; different readouts and retained Schur contacts remain open."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Conserved tensor principal-symbol injectivity",
+      "Conditional bilinear-order obstruction and nonvacuous on-shell Dirac control",
+      "Explicit off-conformal native order-three channel and moving-support distinction"
+    ],
+    "RULED_OUT": [
+      "Universal exact Einstein-metric dressing by the complete weight<=2 source class when a nonzero first-order nonnull-transfer stress witness is admitted"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Native physical stress and admitted mode pair in this same wedge",
+      "Universal Newton/light correspondence and sign fingerprint",
+      "Off-conformal same-owner source/gravity matching and stability"
+    ]
+  },
+  "survivors": [
+    "Full native mixed-curvature response with changed gravitational operator",
+    "Derivative currents or higher-metric-jet kinetic coefficients",
+    "Restricted physical states/adjoints or nonlocal domains",
+    "Different physical readout with retained source/detector contacts",
+    "Approximate correspondence, higher inverse-kappa terms and zero-quadratic classes"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not parameter dimension."
+  },
+  "selection": {
+    "mandatory_basis": "Counter152 ordinary B; no open T1 or ready packet; LB-CLASS structure test.",
+    "reuse_delta": "Owned square, L factor, current freedom and geometric derivative orders; new composition into a polarized stress-symbol necessary criterion.",
+    "source_relevance": "Tests whether the proposed native completed-square rescue can supply physical kinetic stress, while preserving unproved transfer.",
+    "shared_prerequisite": "Physical source/stress/detector and reference affects gravity, universality/light and fermion predictions.",
+    "strongest_alternative": "Native retained static response; requires matched background/source/metric operator.",
+    "cost": "One bounded wave;47 exact controls/replay,12 finite Lean cores,2 independent specialists plus hostile.",
+    "outcomes": "Nonzero cubic symbol excludes low-order identity; a vanishing symbol retains it; missing native symbol names exact required datum rather than adopting ordinary Dirac.",
+    "forecast_vs_actual": "Order probe yielded a scoped theorem and, importantly, identified actual native mixed base-order3 geometry outside the proposed bound."
+  },
+  "follow_through": {
+    "consumed": [
+      "Assuming algebraic square completion automatically dresses kinetic stress",
+      "Single null-wave order check as a decisive universal probe",
+      "Using ambient differential order as base-metric differential order"
+    ],
+    "next": "Counter153 ordinary B: test an actual owned same-owner physical stress/source symbol or the retained mixed-curvature response, with its gravity operator varied consistently. Do not repeat square completion, raw-current span or algebraic receiver scans. If the physical tuple is unowned, pivot to another executable matrix bridge; retain broad-reference low-H cosmology and analytic A1 mass-gap readout for their proper lanes.",
+    "shared_objects_ref": "explorations/conditional-build/native-matter-order-2026-11-28.md#6-what-reciprocity-light-and-a-future-rule-can-do",
+    "no_loop": "This is the third native-matter bridge wave. Do not extend through invented neighboring receivers; next work must change the actual operator/state bridge or pivot."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
+    },
+    {
+      "ref": "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+      "sha256": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+      "sha256": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://link.aps.org/accepted/10.1103/PhysRevD.85.044052",
+      "authors": "Armendariz-Picon and Penco",
+      "location": "SecIV.B eq99",
+      "use": "Standard Dirac/vierbein matter calibration; no native transfer or novelty claim.",
+      "checked": "2026-11-28"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/native_matter_order_probe.py",
+    "certificate_ref": "lab/process/native-matter-order-certificates.json",
+    "checks": 47,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/NativeMatterOrder.lean",
+    "lean_count": 12,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-native-matter-order-review.md",
+    "reviews": [
+      {
+        "reviewer": "matter_order_pde_review",
+        "role": "PDE and bilinear-order specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/native-matter-order-2026-11-28.md": "e57d85a4fbf8b4102a1d0071cfc7319fe1a8f86bbed19ca2e8b07c1aafcd2917",
+          "tests/program-focus/native_matter_order_probe.py": "abd9a8e70624e9b6e0613176a68f9632cea8175471718a1f638b84b8ea7b9e42",
+          "Lean/GUFormalization/NativeMatterOrder.lean": "20b4ba646357b63f91785d2072c53830956e958d7a03bb880237560d9837c38d",
+          "lab/process/native-matter-order-certificates.json": "10faa917f04347ca8849f153a0c91c2e136d18c2c8e34fd34ddc31221f421da3",
+          "lab/process/native-matter-order.json#scientific_payload": "154c48ec3bab5e0585c44b90dd382ebe4643d811f70f468674d799e673221cc0"
+        },
+        "scope": "Reviewed all9 dependencies, differential proof and finite artifacts; no heavy rerun. Native physical applicability remains unproved."
+      },
+      {
+        "reviewer": "matter_order_gr_review",
+        "role": "gravity and variational specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/native-matter-order-2026-11-28.md": "e57d85a4fbf8b4102a1d0071cfc7319fe1a8f86bbed19ca2e8b07c1aafcd2917",
+          "tests/program-focus/native_matter_order_probe.py": "abd9a8e70624e9b6e0613176a68f9632cea8175471718a1f638b84b8ea7b9e42",
+          "Lean/GUFormalization/NativeMatterOrder.lean": "20b4ba646357b63f91785d2072c53830956e958d7a03bb880237560d9837c38d",
+          "lab/process/native-matter-order-certificates.json": "10faa917f04347ca8849f153a0c91c2e136d18c2c8e34fd34ddc31221f421da3",
+          "lab/process/native-matter-order.json#scientific_payload": "154c48ec3bab5e0585c44b90dd382ebe4643d811f70f468674d799e673221cc0"
+        },
+        "scope": "Reviewed all9 dependencies, differential proof and finite artifacts; no heavy rerun. Native physical applicability remains unproved."
+      },
+      {
+        "reviewer": "matter_order_hostile",
+        "role": "hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/native-matter-order-2026-11-28.md": "e57d85a4fbf8b4102a1d0071cfc7319fe1a8f86bbed19ca2e8b07c1aafcd2917",
+          "tests/program-focus/native_matter_order_probe.py": "abd9a8e70624e9b6e0613176a68f9632cea8175471718a1f638b84b8ea7b9e42",
+          "Lean/GUFormalization/NativeMatterOrder.lean": "20b4ba646357b63f91785d2072c53830956e958d7a03bb880237560d9837c38d",
+          "lab/process/native-matter-order-certificates.json": "10faa917f04347ca8849f153a0c91c2e136d18c2c8e34fd34ddc31221f421da3",
+          "lab/process/native-matter-order.json#scientific_payload": "154c48ec3bab5e0585c44b90dd382ebe4643d811f70f468674d799e673221cc0"
+        },
+        "scope": "Reviewed all9 dependencies, differential proof and finite artifacts; no heavy rerun. Native physical applicability remains unproved."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite algebra/Clifford/weight controls. Differential proof, native metric-jet and physical applicability remain reviewed prose."
+  },
+  "effect_line": "Applied conditional source-order evidence under Joe28 mission; no governance, source/canon/ledger verdict, schedule or physical choice change. Later automation effect not yet observed."
+}

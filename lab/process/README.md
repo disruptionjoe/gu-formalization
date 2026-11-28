@@ -3668,3 +3668,7 @@ consistency workflow.
 ## 2026-11-28 — Matter-era duration
 
 `explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md` and `lab/process/bet-cosmology-matter-era.json`: exact duration/reference bounds and lower-H countercontrol; nonabsorbed discovery evidence.
+
+## 2026-11-28 — Matter derivative order
+
+`explorations/conditional-build/native-matter-order-2026-11-28.md` and `lab/process/native-matter-order.json`: conditional completed-square stress criterion; native mixed-curvature escape retained.

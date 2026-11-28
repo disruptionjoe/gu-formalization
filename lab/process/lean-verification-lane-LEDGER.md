@@ -759,3 +759,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Matter-era finite core
 
 `Lean/GUFormalization/MatterEra.lean` checks11 finite flow, interval and reference inequalities. Integration, ODE existence and source/clock transfer remain reviewed prose in `explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md`.
+
+## 2026-11-28 — Matter-order finite core
+
+`Lean/GUFormalization/NativeMatterOrder.lean` checks12 finite coefficient and filtered-weight lemmas. Differential theorem and native physical applicability remain reviewed prose in `explorations/conditional-build/native-matter-order-2026-11-28.md`.

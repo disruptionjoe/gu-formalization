@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "checks": 47,
+  "passed": [
+    "Clifford_0_0",
+    "Clifford_0_1",
+    "Clifford_0_2",
+    "Clifford_0_3",
+    "Clifford_1_0",
+    "Clifford_1_1",
+    "Clifford_1_2",
+    "Clifford_1_3",
+    "Clifford_2_0",
+    "Clifford_2_1",
+    "Clifford_2_2",
+    "Clifford_2_3",
+    "Clifford_3_0",
+    "Clifford_3_1",
+    "Clifford_3_2",
+    "Clifford_3_3",
+    "column_on_shell",
+    "physical_dual_on_shell",
+    "both_null",
+    "symmetric_stress",
+    "conserved_stress",
+    "traceless_stress",
+    "nonzero_stress",
+    "nonnull_transfer",
+    "nonzero_cubic_target",
+    "TT_target",
+    "cubic_weight",
+    "real_cross_bilinear_nonzero",
+    "generic_conservation",
+    "trace_multiplier17",
+    "conserved_symbol_det",
+    "trace_formula",
+    "scalar_eigenvalue",
+    "tracefree_eigenvalue",
+    "third_derivative_obstruction",
+    "third_difference_obstruction",
+    "quadratic_source_third_difference",
+    "null_transfer_nonzero_stress",
+    "null_transfer_target_zero",
+    "zero_quadratic_escape",
+    "derivative_current_escape_degree",
+    "quartic_contact_not_bilinear",
+    "moving_support_identity",
+    "moving_support_derivative",
+    "fixed_fibre_derivative_differs",
+    "mixed_parent_order_escape",
+    "missing_direct_row_mutation_detected"
+  ],
+  "dirac_control": {
+    "signature": "-+++; gamma=i standard gamma",
+    "p": [
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    "k": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "q_squared": "2",
+    "u": [
+      "1",
+      "0",
+      "1",
+      "0"
+    ],
+    "v": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "stress": [
+      [
+        "1",
+        "3/4",
+        "I/2",
+        "3/4"
+      ],
+      [
+        "3/4",
+        "1/2",
+        "I/4",
+        "1/2"
+      ],
+      [
+        "I/2",
+        "I/4",
+        "0",
+        "I/4"
+      ],
+      [
+        "3/4",
+        "1/2",
+        "I/4",
+        "1/2"
+      ]
+    ],
+    "L2_stress": [
+      [
+        "-2",
+        "-3/2",
+        "-I",
+        "-3/2"
+      ],
+      [
+        "-3/2",
+        "-1",
+        "-I/2",
+        "-1"
+      ],
+      [
+        "-I",
+        "-I/2",
+        "0",
+        "-I/2"
+      ],
+      [
+        "-3/2",
+        "-1",
+        "-I/2",
+        "-1"
+      ]
+    ]
+  },
+  "conserved_symbol_det": "-17",
+  "ceiling": "Finite exact algebra and conventional Dirac calibration only; no native stress/physical domain, full PDE or source GU verdict."
+}

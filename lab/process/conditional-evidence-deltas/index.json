@@ -171,6 +171,11 @@
       "delta_id": "GU-NATIVE-ONSHELL-CURRENT-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-native-onshell-current-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-NATIVE-MATTER-ORDER-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-native-matter-order-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

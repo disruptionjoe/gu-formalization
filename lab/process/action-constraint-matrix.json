@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 71,
+      "runs": 72,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 152,
+    "count": 153,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4145,6 +4145,15 @@
       "counter_after": 152,
       "lane": "LC-BETS",
       "selection": "COSMOLOGY tied most remaining16; full-row matter-era duration outranks local A1 shielding this slot. No B-lane or scientific cell/ledger absorption."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "native-matter-order",
+      "counter_before": 152,
+      "counter_after": 153,
+      "lane": "LB-CLASS",
+      "selection": "Conditional low-jet source class and actual native mixed-order escape; no new action or bet debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7169,13 +7178,14 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Local independent fermion equations do not select a proper raw-current lift. Physical/coupled/global admission, complete j_g and reference/detectors remain; integrated matching is not excluded. Separate retained flat-ambient modes stay current-visible unless state/readout changes.",
+      "remaining": "Exact matching needs the complete physical stress/source and admitted on-shell symbol. Low-weight source cannot dress a nonzero kinetic stress at nonnull transfer. Native mixed curvature may have order3; use its same-owner gravity operator. Physical membership remains unproved.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
       "material_matching_ref": "lab/process/wedge-material-matching.json",
       "native_contact_ref": "lab/process/wedge-native-contact.json",
       "onshell_current_ref": "lab/process/native-onshell-current.json",
-      "shared_object_links_ref": "lab/process/native-onshell-current.json#shared_object_links"
+      "shared_object_links_ref": "lab/process/native-onshell-current.json#shared_object_links",
+      "matter_order_ref": "lab/process/native-matter-order.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8111,6 +8121,20 @@
       "lab/process/native-onshell-current.json"
     ],
     "next": "Counter151 requires LC-BETS first. Afterwards pivot from receiver coefficient variants to actual physical current/state admission or native retained-connection response; local equations alone and unchanged-current quotients no longer supply the missing selector. Carry source/detector, frequency-support and coupled-bosonic burdens explicitly.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "native_matter_order_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A complete forcing of bilinear weight at most two cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer; native membership remains conditional and off-conformal geometry supplies a real order-three escape",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source authenticates primitive connection arrows but does not identify the same-wedge physical stress, complete metric row, reference variations, physical state graph or detector needed to place native matter in this class"
+    },
+    "evidence": [
+      "explorations/conditional-build/native-matter-order-2026-11-28.md",
+      "lab/process/native-matter-order.json"
+    ],
+    "next": "Counter153 ordinary B: test an actual owned same-owner physical stress/source symbol or the retained mixed-curvature response, with its gravity operator varied consistently. Do not repeat square completion, raw-current span or algebraic receiver scans. If the physical tuple is unowned, pivot to another executable matrix bridge; retain broad-reference low-H cosmology and analytic A1 mass-gap readout for their proper lanes.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

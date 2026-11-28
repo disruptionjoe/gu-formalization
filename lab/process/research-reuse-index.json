@@ -4770,6 +4770,70 @@
         "receipt_ref": "lab/process/bet-cosmology-matter-era.json#verification",
         "scope": "76 exact controls,11 finite Lean cores; analytic/source reasoning reviewed prose. Lane C only."
       }
+    },
+    {
+      "id": "native-matter-order-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/native-matter-order-2026-11-28.md",
+      "tested_statement": "A complete forcing of bilinear weight at most two cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer; native membership remains conditional and off-conformal geometry supplies a real order-three escape",
+      "signature": {
+        "object": "Completed-square physical stress derivative weight",
+        "carrier": "Conserved symmetric four-tensors and on-shell polarized matter jets",
+        "convention": "Total bilinear weight, moving conformal support, full direct metric row; Dirac separately calibrated",
+        "class": "Existing leading K95 wedge with nonzero quadratic coefficient; complete local bilinear matter forcing of total derivative weight at most two; conserved symmetric first-order stress with a realizable on-shell polarized symbol at nonnull transfer",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+          "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/native-matter-order.json#status",
+      "source_bridge_ref": "lab/process/native-matter-order.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/native-matter-order-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_matter_order_probe.py",
+        "Lean/GUFormalization/NativeMatterOrder.lean"
+      ],
+      "survivors_ref": "lab/process/native-matter-order.json#survivors",
+      "reopen_condition_ref": "lab/process/native-matter-order.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/native-matter-order-2026-11-28.md",
+            "sha256": "e57d85a4fbf8b4102a1d0071cfc7319fe1a8f86bbed19ca2e8b07c1aafcd2917"
+          },
+          {
+            "path": "tests/program-focus/native_matter_order_probe.py",
+            "sha256": "abd9a8e70624e9b6e0613176a68f9632cea8175471718a1f638b84b8ea7b9e42"
+          },
+          {
+            "path": "Lean/GUFormalization/NativeMatterOrder.lean",
+            "sha256": "20b4ba646357b63f91785d2072c53830956e958d7a03bb880237560d9837c38d"
+          },
+          {
+            "path": "lab/process/native-matter-order-certificates.json",
+            "sha256": "10faa917f04347ca8849f153a0c91c2e136d18c2c8e34fd34ddc31221f421da3"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/native_matter_order_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/native-matter-order.json#verification",
+        "scope": "47 exact controls,12 finite Lean cores; differential/native application reviewed prose."
+      }
     }
   ]
 }

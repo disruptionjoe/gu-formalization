@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "8605e36a4f56acc2b4a8d721ce4cbb4aeceda237",
+  "basis_revision": "1784967a45502187c6f26286ebffeae786a0ba26",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "9c25efabba83e2b7b806417efa012aa342b597dbda1c079853f288d83f84c68d"
+      "sha256": "2c96b4cf279d0f941013cd4c87981be6566105362cbe0df3c451100049eeca1f"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -343,6 +343,10 @@
     {
       "ref": "explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md",
       "sha256": "063e60d8d2ac1cd26dc98d613cef62c3029f8460adfbae9f4acceb1bac94630c"
+    },
+    {
+      "ref": "explorations/conditional-build/native-matter-order-2026-11-28.md",
+      "sha256": "e57d85a4fbf8b4102a1d0071cfc7319fe1a8f86bbed19ca2e8b07c1aafcd2917"
     }
   ],
   "pillars": [
@@ -1497,7 +1501,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter152 returns to ordinary B. Rank actual same-owner native matter/current/state admission and retained-parent response against a distinct broad-reference lowH discriminator. Do not fit reference moments or repeat sign scans; this LC duration bound needs independent B rederivation before scientific matrix/ledger use. Retain analytic constraint/readout mass-gap test for its eligible slot.",
+    "top_next": "Counter153 ordinary B: test an actual owned same-owner physical stress/source symbol or the retained mixed-curvature response, with its gravity operator varied consistently. Do not repeat square completion, raw-current span or algebraic receiver scans. If the physical tuple is unowned, pivot to another executable matrix bridge; retain broad-reference low-H cosmology and analytic A1 mass-gap readout for their proper lanes.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1904,19 +1908,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Ordinary B physical/native matter admission or retained-parent response",
-      "mandatory_basis": "Counter152 ordinary B; no unfinished T1 after review; existing packet/ranking rules unchanged.",
-      "scope": "Same-owner current, reference, detector and physical-state bridge; LC duration is context only.",
-      "source_relevance": "Tests a required correspondence epoch conditionally on the already-declared matter/clock reduction.",
-      "shared_prerequisite": "Physical stress/current/reference/clock binding controls gravity correspondence and DE reconstruction.",
+      "target": "Native physical stress/source symbol or consistent retained mixed-curvature response",
+      "mandatory_basis": "Counter153 ordinary B; no new policy or packet.",
+      "scope": "Declared operator and admissible source/observable, no invented receiver.",
+      "source_relevance": "Shared native matter/gravity bridge, separately from generic mathematical breadth.",
+      "shared_prerequisite": "Physical stress/source/state graph and same reference/metric variation.",
       "outcomes": [
-        "Derived native stress changes or preserves correspondence constraints",
-        "Parent response decides whether elimination scope caused failure",
-        "Long lowerH history outside the covered class preserves a distinct possibility"
+        "Source meets nonzero-symbol assumptions and low-jet identity is excluded",
+        "Actual higher-order or restricted-state mechanism survives with its own tests",
+        "Missing tuple yields pivot to another executable bridge"
       ],
-      "remaining_cost": "Bounded bridge discriminator before chosen reference or receiver variants.",
-      "strongest_eligible_alternative": "Broad-reference lowH history; analytic A1 shielding retained for LC.",
-      "evidence": "lab/process/bet-cosmology-matter-era.json#follow_through"
+      "remaining_cost": "Only actual operator/state delta; receiver sequence budget consumed.",
+      "strongest_eligible_alternative": "Distinct matrix bridge; low-H cosmology and analytic threshold are retained in their eligible lanes.",
+      "evidence": "lab/process/native-matter-order.json#follow_through"
     },
     "alternatives": [
       {
@@ -2341,5 +2345,19 @@
     ],
     "scope": "Nonabsorbed LC context only; all pillar cells and verdicts unchanged",
     "missing_input": "Source-native matter/stress/clock identification and validity of this leading reduction through an early matter epoch."
+  },
+  "native_matter_order_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A complete forcing of bilinear weight at most two cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer; native membership remains conditional and off-conformal geometry supplies a real order-three escape",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source authenticates primitive connection arrows but does not identify the same-wedge physical stress, complete metric row, reference variations, physical state graph or detector needed to place native matter in this class"
+    },
+    "evidence": [
+      "explorations/conditional-build/native-matter-order-2026-11-28.md",
+      "lab/process/native-matter-order.json"
+    ],
+    "next": "Counter153 ordinary B: test an actual owned same-owner physical stress/source symbol or the retained mixed-curvature response, with its gravity operator varied consistently. Do not repeat square completion, raw-current span or algebraic receiver scans. If the physical tuple is unowned, pivot to another executable matrix bridge; retain broad-reference low-H cosmology and analytic A1 mass-gap readout for their proper lanes.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

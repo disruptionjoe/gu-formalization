@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Completed-square matter-order criterion
+
+[Result](explorations/conditional-build/native-matter-order-2026-11-28.md) · [Evidence](lab/process/native-matter-order.json). Conditional exact matching needs a cubic stress symbol absent from complete weight-at-most-two forcing. Two-wave Dirac control passes; actual native stress remains unowned and off-conformal mixed curvature supplies a genuine higher-order escape.47 exact checks/replay,12 finite Lean cores and internal T1 review. No source or ledger verdict change.
+
 ## 2026-11-28 — Matter-era duration in the reduced wedge
 
 [Result](explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md) · [Evidence](lab/process/bet-cosmology-matter-era.json). The declared high-H matter-like band lasts at most log(12/7)/3 e-fold; positive F extends this to a quantified reference subfamily. Exact lower-H countercontrol, GR and radiation controls retained.76 exact checks/replay,11 finite Lean cores and internal T1 review. Nonabsorbed Lane-C evidence; no source, scientific matrix or ledger verdict change.
