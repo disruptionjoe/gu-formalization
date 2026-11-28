@@ -365,3 +365,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Conserved causal-response finite cores
 
 `GUFormalization/WedgeCausalResponse.lean` checks eight finite full-row/trace, root-sign, moment-residue and amplitude cores. The compact-source PDE and physical source-admission boundary remain written and independently reviewed. Owner: `explorations/conditional-build/wedge-causal-source-response-2026-11-28.md`.
+
+## 2026-11-28 — Cosmology tensor finite cores
+
+`GUFormalization/CosmologyTensor.lean` checks eight finite tensor-factor, mass-relation, moment/growth and nonzero-Weyl kernels. Full metric mode admission and source/physical scope remain written and reviewed. Owner: `explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md`.

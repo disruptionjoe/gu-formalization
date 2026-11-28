@@ -707,3 +707,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Conserved causal-response finite certificate
 
 `Lean/GUFormalization/WedgeCausalResponse.lean`: LEAN-VERIFIED, eight finite full-row/trace, root-sign, moment-residue and nonzero-amplitude kernels. Checked with `lake env lean -j1`; no placeholder. The compact-source PDE theorem and physical-source admission remain written/reviewed arguments. Owner: `explorations/conditional-build/wedge-causal-source-response-2026-11-28.md`. This inventory entry does not promote the result to scientific canon.
+
+## 2026-11-28 — Cosmology tensor finite certificate
+
+`Lean/GUFormalization/CosmologyTensor.lean`: LEAN-VERIFIED with eight finite polynomial/order kernels, checked using `lake env lean -j1`. Geometry, complete row admission and physical scope remain reviewed written arguments. Owner: `explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md`; lane-C research evidence, no canon theorem promotion.

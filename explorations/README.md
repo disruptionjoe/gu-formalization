@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-21"
 ---
 
+## Tensor cosmology gate (2026-11-28)
+
+[LC evidence](conditional-build/bet-cosmology-tensor-stability-2026-11-28.md): full tensor mode and joint fixed-ratio scalar/tensor stability; no automatic B/ledger absorption.
+
 ## Conserved causal response (2026-11-28)
 
 [Class result](conditional-build/wedge-causal-source-response-2026-11-28.md): compact conserved pulses test the joint causal/stability requirement, with explicit cancellation survivors and physical-source limits.

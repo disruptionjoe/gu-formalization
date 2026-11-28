@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 69fa3f3cba8369d79c54286aa9f617c83619981f
+revision_basis: 1254dcd1f9281ded7bfc81f4eadf45fafcf2eaa5
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,56 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+two_plus_one_priority_2026_11_28_e:
+  authority: joe_direct_chat_2026_11_28_e
+  disposition: adopted_as_ordinary_reranking
+  reason: Source-specific2+1 statement offers a distinctive prediction bridge; existing scalar/tensor
+    class work is now bounded and the zero-moment gauge test lacks a retained common-owner gauge carrier.
+    No principle or cadence change.
+  scope: 'Next ordinaryB: precise conditional requirements ofSC-GEN50..56 and related source claims, then
+    observational discriminants only where current/scale/physical-generation mapping is proved or explicitly
+    conditional.'
+  source_correction: The comparison found a distinctive source claim, not an already selected unique physical
+    observable. SC-GEN53 supplies no observable, threshold or effect size; SC-GEN52 keeps label ambiguity.
+  reuse:
+  - explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md
+  - explorations/sc-gen53-prediction-seed-currency-reconciliation-2026-08-25.md
+  - explorations/conditional-build/krein-order3-observation-label-2026-11-20.md
+  - lab/process/observation-physical-carrier-custody-2026-11-27.md
+  - explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md
+  outcomes:
+  - Source-required measurable deviation with admitted current/scale can be bounded or contradicted by
+    existing data.
+  - Identical observed gauge currents with distinct ambient provenance leave universality tests compatible
+    and shift target to the actual high-energy discriminator.
+  - Missing scale/amplitude/readout yields a precise conditional claim and the exact extra datum needed;
+    no generic three-copy or Higgs comparator falsification.
+  ranked_order:
+  - Source-native2+1 conditional third-generation requirement and data bridge
+  - B rederivation of the LC fixed-ratio tensor/scalar result before matrix use
+  - Zero-moment gravity/gauge completion only once same action and retained physical gauge carrier are
+    authenticated
+  continuation: Finish already-started tensorT1 and publication; counter136 ordinaryB. No new governance,
+    bet debit, scientific source/ledger verdict or approval checkpoint.
+bet_cosmology_tensor_stability_2026_11_28:
+  status: internal_T1_reviewed
+  lane: LC-BETS
+  actual_delta: Every expanding de Sitter background of the nonzero fixed-ratio quadratic class has an
+    ordinary local gauge-invariant growing scalar or tensor mode. Some growth exponent is at least0.9324H;
+    positive moments force tensor growth at least2.0554H. Signed scalar stability alone does not stabilize
+    both sectors.
+  source_bridge:
+    status: conditional
+    reason: Source does not select this repaired reduction/reference, full extra-mode state admission
+      or physical quotient; source one-form cosmology is not this metric scalar by identification.
+  evidence:
+  - explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md
+  - lab/process/bet-cosmology-tensor-stability.json
+  next: 'Counter136 ordinaryB: rederive this joint fixed-ratio statement under B scope before matrix/ledger
+    use, and test whether the surviving zero-quadratic-moment reference also erases an actually required
+    gauge kinetic term; authenticate its action/carrier first. Do not assume common coefficient from analogy.
+    Compare physical-domain alternatives under same fidelity/causal tests.'
+  verdict_effect: Lane-C evidence only; no source, matrix or physics-ledger absorption.
 wedge_causal_source_response_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: The declared linearized quadratic class cannot simultaneously admit every compact conserved improvement

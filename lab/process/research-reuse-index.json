@@ -3690,6 +3690,67 @@
         "receipt_ref": "lab/process/wedge-causal-source-response.json#verification",
         "scope": "29 exact controls,8 finite Lean kernels; compact-source PDE theorem written/reviewed, physical admission undetermined."
       }
+    },
+    {
+      "id": "cosmology-tensor-stability-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+      "tested_statement": "Every expanding de Sitter background of the nonzero fixed-ratio quadratic class has an ordinary local gauge-invariant growing scalar or tensor mode. Some growth exponent is at least0.9324H; positive moments force tensor growth at least2.0554H. Signed scalar stability alone does not stabilize both sectors.",
+      "signature": {
+        "object": "Joint deSitter scalar/tensor linear stability at fixed curvature ratio",
+        "carrier": "Real local4D metric Euler equations, ordinary anisotropic and scalar modes",
+        "convention": "Lorentz(-+++),alpha!=0,beta=5alpha/2,Lambda>0; local not R3L2",
+        "class": "Linearized unrestricted real local4D metric Euler equations with constant alpha!=0,beta=5alpha/2,A,c and Lambda=3H\u00b2>0 solving A Lambda+c/2=0; full fourth-order ordinary smooth local modes admitted.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
+          "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+          "explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md",
+          "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/bet-cosmology-tensor-stability.json#status",
+      "source_bridge_ref": "lab/process/bet-cosmology-tensor-stability.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/cosmology-tensor-certificates.json",
+        "Lean/GUFormalization/CosmologyTensor.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_tensor_probe.py"
+      ],
+      "survivors_ref": "lab/process/bet-cosmology-tensor-stability.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-cosmology-tensor-stability.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+            "sha256": "292c6a9f027fd1b0c570563bd72a160d414646bfee5d1abc25a4f8235f2c21b0"
+          },
+          {
+            "path": "tests/program-focus/cosmology_tensor_probe.py",
+            "sha256": "de313edac7910d4a95c64bd48cdce54a7f86c5b4647f795db4b384c9ffde5b93"
+          },
+          {
+            "path": "Lean/GUFormalization/CosmologyTensor.lean",
+            "sha256": "bbca4b4757de41696f09000643e7d078c73d645207d4f7ee05a1454b73380c6f"
+          },
+          {
+            "path": "lab/process/cosmology-tensor-certificates.json",
+            "sha256": "db94c1e26a005edd48f1b0c38e5bc81136df0bdc48fbe6e4e84964eef769f85d"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/cosmology_tensor_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-cosmology-tensor-stability.json#verification",
+        "scope": "41exactcontrols,8finiteLeankernels, fullrowgeometrywritten/reviewed. LCcontext; B rederivation required for matrix/ledger."
+      }
     }
   ]
 }

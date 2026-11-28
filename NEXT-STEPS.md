@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Independent tensor cosmology channel
+
+[LC result](explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md) · [Evidence](lab/process/bet-cosmology-tensor-stability.json). The fixed nonzero quadratic ratio cannot stabilize both local scalar and tensor deSitter modes. Positive moments force tensor growth above2H; signed scalar health does not supply tensor health. Pure Einstein and changed physical-domain/ratio routes remain.41exactcontrols,8finiteLeancores; no scientific matrix or physics-ledger absorption.
+
 ## 2026-11-28 — Conserved causal gravity response
 
 [Result](explorations/conditional-build/wedge-causal-source-response-2026-11-28.md) · [Evidence](lab/process/wedge-causal-source-response.json). The declared negative-mass quadratic class cannot be causal and future-scalar-bounded for all independent compact conserved improvement sources. Full-row trace uniqueness and finite propagation close the plane-wave loophole; cancelling source families survive.29 exact controls and8 finite Lean cores; physical matter admission and source-GU verdict remain open.

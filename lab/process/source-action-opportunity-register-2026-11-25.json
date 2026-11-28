@@ -4349,5 +4349,69 @@
       "revival": "New physical source/readout adapter, changed trace equation/residue, or a specific source/state restriction with independent falsifiable consequences.",
       "retrospective": "Use conserved full-row sources and finite propagation plus spatial integration before a Fourier/Bessel computation. State cancellation examples and distinguish diagnostic controllability from actual matter."
     }
+  },
+  "bet_cosmology_tensor_stability_2026_11_28": {
+    "lane": "LC-BETS",
+    "evidence": [
+      "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+      "lab/process/bet-cosmology-tensor-stability.json"
+    ],
+    "actual_delta": "Every expanding de Sitter background of the nonzero fixed-ratio quadratic class has an ordinary local gauge-invariant growing scalar or tensor mode. Some growth exponent is at least0.9324H; positive moments force tensor growth at least2.0554H. Signed scalar stability alone does not stabilize both sectors.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source does not select this repaired reduction/reference, full extra-mode state admission or physical quotient; source one-form cosmology is not this metric scalar by identification."
+    },
+    "choice_budget": {
+      "baseline": "Historical10families/4obligations/net6/0source-selected predictions, not an all-GU parameter count",
+      "new_adopted_choices": 0,
+      "new_guessed_action_variants": 0,
+      "source_selected_predictions": 0
+    },
+    "follow_through": {
+      "covered_successors": [
+        "Positive moment spread as a way to slow every metric instability",
+        "Nonzero signed reference coefficient changes alone as joint scalar/tensor stabilization",
+        "Exact FLRW scalar stability asserted as full metric stability"
+      ],
+      "next": "Counter136 ordinaryB: rederive this joint fixed-ratio statement under B scope before matrix/ledger use, and test whether the surviving zero-quadratic-moment reference also erases an actually required gauge kinetic term; authenticate its action/carrier first. Do not assume common coefficient from analogy. Compare physical-domain alternatives under same fidelity/causal tests.",
+      "revival": "Different ratio/equation, alpha0 with retained required sectors, or an actual physical domain/quotient and response law excluding unstable modes.",
+      "retrospective": "Checking the sector projected out by an ansatz can be more decisive than refining its surviving scalar history. Exact full-row and gauge tests prevent a mass-label-only exclusion. Initial amplitude prevents a universal disruption deadline."
+    },
+    "matrix_effect": "none; no automatic B absorption"
+  },
+  "two_plus_one_priority_2026_11_28_e": {
+    "authority": "joe_direct_chat_2026_11_28_e",
+    "disposition": "adopted_as_ordinary_reranking",
+    "reason": "Source-specific2+1 statement offers a distinctive prediction bridge; existing scalar/tensor class work is now bounded and the zero-moment gauge test lacks a retained common-owner gauge carrier. No principle or cadence change.",
+    "scope": "Next ordinaryB: precise conditional requirements ofSC-GEN50..56 and related source claims, then observational discriminants only where current/scale/physical-generation mapping is proved or explicitly conditional.",
+    "source_correction": "The comparison found a distinctive source claim, not an already selected unique physical observable. SC-GEN53 supplies no observable, threshold or effect size; SC-GEN52 keeps label ambiguity.",
+    "reuse": [
+      "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "explorations/sc-gen53-prediction-seed-currency-reconciliation-2026-08-25.md",
+      "explorations/conditional-build/krein-order3-observation-label-2026-11-20.md",
+      "lab/process/observation-physical-carrier-custody-2026-11-27.md",
+      "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md"
+    ],
+    "outcomes": [
+      "Source-required measurable deviation with admitted current/scale can be bounded or contradicted by existing data.",
+      "Identical observed gauge currents with distinct ambient provenance leave universality tests compatible and shift target to the actual high-energy discriminator.",
+      "Missing scale/amplitude/readout yields a precise conditional claim and the exact extra datum needed; no generic three-copy or Higgs comparator falsification."
+    ],
+    "ranked_order": [
+      "Source-native2+1 conditional third-generation requirement and data bridge",
+      "B rederivation of the LC fixed-ratio tensor/scalar result before matrix use",
+      "Zero-moment gravity/gauge completion only once same action and retained physical gauge carrier are authenticated"
+    ],
+    "continuation": "Finish already-started tensorT1 and publication; counter136 ordinaryB. No new governance, bet debit, scientific source/ledger verdict or approval checkpoint."
+  },
+  "zero_moment_gauge_preparation_2026_11_28": {
+    "status": "preparatory_custody_audit_not_a_result_or_new_counter",
+    "finding": "Owned metric reduction eliminates the full primitive displacement; an independent gauge kinetic coefficient was not retained. Source SC-ACT04 I2B is a separate residual-square action owner. A common m0 coefficient is not yet proved.",
+    "required_input": "Actual retained observed gauge lift and the mixed partial-elimination Hessian in the same owner, or an explicitly different source action; no independent deltaB inserted into metric-dependent B by assumption.",
+    "evidence": [
+      "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "lab/sources/source-claim-register.yaml"
+    ],
+    "rank_effect": "Below source-specific2+1 discriminator; pureEinstein reference remains unexcluded."
   }
 }

@@ -281,18 +281,18 @@
       "start_pointer": "CANON.md, theta-field-flrw-dark-energy-eos.md row (corrections DARK-ENERGY-02 to -06)",
       "kill_criterion": "Within the time box, every variant tried is either excluded at theta-star calibration (delta chi^2 >= +10 against DESI DR2 BAO) or has |w0 + 1| < 0.1 everywhere it is allowed.",
       "status": "active",
-      "runs_used": 7,
+      "runs_used": 8,
       "zero_delta_streak": 0,
       "result": {
-        "status": "active_with_conditional_nonlinear_roll_result",
-        "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t\u2192a/(36b), RJ/t\u00b2\u2192a\u00b2/(108b\u00b2), and w_kin\u2192\u22121 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
+        "status": "active_with_accepted_tensor_stability_result",
+        "actual_delta": "Every expanding de Sitter background of the nonzero fixed-ratio quadratic class has an ordinary local gauge-invariant growing scalar or tensor mode. Some growth exponent is at least0.9324H; positive moments force tensor growth at least2.0554H. Signed scalar stability alone does not stabilize both sectors.",
         "evidence": [
-          "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
-          "lab/process/bet-cosmology-nonlinear-roll.json",
-          "tests/program-focus/bet_cosmology_nonlinear_roll_probe.py",
-          "lab/process/bet-cosmology-nonlinear-roll-certificates.json",
-          "Lean/GUFormalization/CosmologyRoll.lean",
-          "lab/process/hostile-reviews/2026-11-28-cosmology-nonlinear-roll-review.md"
+          "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+          "lab/process/bet-cosmology-tensor-stability.json",
+          "tests/program-focus/cosmology_tensor_probe.py",
+          "lab/process/cosmology-tensor-certificates.json",
+          "Lean/GUFormalization/CosmologyTensor.lean",
+          "lab/process/hostile-reviews/2026-11-28-cosmology-tensor-review.md"
         ],
         "prior_wedge_growth_result": {
           "status": "active_with_conditional_wedge_growth_result",
@@ -470,16 +470,30 @@
         },
         "guessed_action_variants": 2,
         "new_action_variants_this_run": 0,
-        "remaining_runs": 17,
+        "remaining_runs": 16,
         "matrix_or_ledger_effect": "none; LC context only",
         "full_cmb_consistency": "not_supplied",
         "source_bridge": {
           "status": "conditional",
           "reason": "SC-COS-50/51/52 assert a source adjoint-one-form dark-energy mechanism; none selects this reduced action, reference/state, physical stress or matter/ruler bridge."
         },
-        "next_condition": "Counter128 returns to ordinary B: queued quick-win step3, a concrete additional antilinear/PT realization test on the actual declared sector. CW2b5/5 and wedge3/3 remain complete. Reuse Theta/time-direction, Jordan2 and norm costs. The next cosmology comparison needs a selected physical matter/stress/reference/state bridge or higher-order control, not another sign/growth or arbitrary-weight scan.",
+        "next_condition": "Counter136 ordinaryB: rederive this joint fixed-ratio statement under B scope before matrix/ledger use, and test whether the surviving zero-quadratic-moment reference also erases an actually required gauge kinetic term; authenticate its action/carrier first. Do not assume common coefficient from analogy. Compare physical-domain alternatives under same fidelity/causal tests.",
         "last_run_date": "2026-11-28",
-        "bet_wide_verdict": "none; empirical success/kill criteria not met"
+        "bet_wide_verdict": "none; empirical CMB-calibrated success/kill criteria not met",
+        "prior_nonlinear_roll_result": {
+          "status": "active_with_conditional_nonlinear_roll_result",
+          "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t\u2192a/(36b), RJ/t\u00b2\u2192a\u00b2/(108b\u00b2), and w_kin\u2192\u22121 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
+          "evidence": [
+            "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+            "lab/process/bet-cosmology-nonlinear-roll.json",
+            "tests/program-focus/bet_cosmology_nonlinear_roll_probe.py",
+            "lab/process/bet-cosmology-nonlinear-roll-certificates.json",
+            "Lean/GUFormalization/CosmologyRoll.lean",
+            "lab/process/hostile-reviews/2026-11-28-cosmology-nonlinear-roll-review.md"
+          ],
+          "next_condition": "Counter128 returns to ordinary B: queued quick-win step3, a concrete additional antilinear/PT realization test on the actual declared sector. CW2b5/5 and wedge3/3 remain complete. Reuse Theta/time-direction, Jordan2 and norm costs. The next cosmology comparison needs a selected physical matter/stress/reference/state bridge or higher-order control, not another sign/growth or arbitrary-weight scan.",
+          "last_run_date": "2026-11-28"
+        }
       }
     }
   ],
