@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "e8fb10bad8ac0b4e6506e292497fdcef16ad8595",
+  "basis_revision": "d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "338cfea82fd6851aeb674bc4d152a894368e4c8d8f23689d5db350eae5a3832f"
+      "sha256": "e1b21324cf76fc4b8373f17f7f97482197116ce2ca7975c89bd8f8b60bf3f751"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -331,6 +331,10 @@
     {
       "ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
       "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
     }
   ],
   "pillars": [
@@ -1485,7 +1489,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
+    "top_next": "Check whether actual same-wedge source equations/physical quotient impose the normal-trace identity and universal paired current, including j_g. If the required completed matter/reference/detector tuple is unavailable, close the applicability audit and pivot to retained-displacement response; do not select a receiver or repeat neighboring algebraic maps.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1892,19 +1896,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Native source/detector contact matching in existing wedge",
-      "mandatory_basis": "Counter149 B, subject to openT1/packet recheck.",
-      "scope": "Same-owner current bridge and shared-reference structural source operator; no constructed missing action.",
-      "source_relevance": "Tests whether GU matter evades the ordinary-source comparator through already-owned elimination mechanism.",
-      "shared_prerequisite": "Physical reduced stress and reciprocal matter/light observable.",
+      "target": "Physical normal-trace identity or retained displacement response",
+      "mandatory_basis": "Counter150 B, subject to open T1/packet recheck.",
+      "scope": "Existing wedge actual current and quotient; no invented receiver family.",
+      "source_relevance": "Can decide whether ambient geometry becomes universal physical matter/light coupling.",
+      "shared_prerequisite": "Same completed matter functional, reference variation, stress and detectors.",
       "outcomes": [
-        "Operator identity supplies a typed universal source candidate with detector/domain burdens",
-        "Mismatch excludes the specified coupling family only",
-        "Missing native packet closes applicability audit and pivots"
+        "Source-required physical identity supplies a typed correspondence candidate",
+        "Mismatch excludes only the specified coupling family",
+        "Unavailable tuple closes applicability audit and pivots to retained response"
       ],
-      "remaining_cost": "Bounded lowest-order source/readout coefficient test, not repeated minimal-source obstruction.",
-      "strongest_eligible_alternative": "Actual geometric-current/quotient bridge or retained displacement static response.",
-      "evidence": "lab/process/wedge-material-matching.json#follow_through"
+      "remaining_cost": "Bounded native tuple and on-shell/quotient check.",
+      "strongest_eligible_alternative": "Retained displacement/connection static response.",
+      "evidence": "lab/process/wedge-native-contact.json#follow_through"
     },
     "alternatives": [
       {
@@ -2278,6 +2282,20 @@
       "lab/process/wedge-material-matching.json"
     ],
     "next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_native_contact_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The ambient Einstein contraction reproduces the required trace ratio; a normal-trace identity and reciprocal exchange criterion remain to be supplied by physical matter",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source 9.16 authenticates an unprojected vertex, not a universal physical stress, same-wedge matter completion, detector map, quotient or finite reference"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "lab/process/wedge-native-contact.json"
+    ],
+    "next": "Check whether actual same-wedge source equations/physical quotient impose the normal-trace identity and universal paired current, including j_g. If the required completed matter/reference/detector tuple is unavailable, close the applicability audit and pivot to retained-displacement response; do not select a receiver or repeat neighboring algebraic maps.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

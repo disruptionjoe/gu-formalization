@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Native contact criterion
+
+[Result](explorations/conditional-build/wedge-native-contact-2026-11-28.md) · [Evidence](lab/process/wedge-native-contact.json). The ambient Einstein contraction supplies the required trace ratio algebraically. Physical current selection remains open; paired tensor exchange is Einstein plus a local contact only under explicit symmetric inverse premises.54 exact controls/replay,12 finite Lean lemmas, internal T1 review. No source/ledger verdict or physical ghost removal.
+
 ## 2026-11-28 — Material matching and native source contacts
 
 [Result](explorations/conditional-build/wedge-material-matching-2026-11-28.md) · [Evidence](lab/process/wedge-material-matching.json). Exact curved finite-body scalar charge excludes an Einstein exterior in the stated trace-sign/radius class. The full differential current target cancels that charge; native elimination can generate its derivative order, but coefficients and reciprocal matter/light binding remain open.39exactcontrols/replay,10finiteLeanlemmas, internalT1review. No source/ledger verdict or experimental exclusion.

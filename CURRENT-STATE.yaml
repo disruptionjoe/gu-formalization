@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: e8fb10bad8ac0b4e6506e292497fdcef16ad8595
+revision_basis: d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_native_contact_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: The ambient Einstein contraction reproduces the required trace ratio; a normal-trace identity
+    and reciprocal exchange criterion remain to be supplied by physical matter
+  source_bridge:
+    status: conditional
+    reason: Source 9.16 authenticates an unprojected vertex, not a universal physical stress, same-wedge
+      matter completion, detector map, quotient or finite reference
+  evidence:
+  - explorations/conditional-build/wedge-native-contact-2026-11-28.md
+  - lab/process/wedge-native-contact.json
+  next: Check whether actual same-wedge source equations/physical quotient impose the normal-trace identity
+    and universal paired current, including j_g. If the required completed matter/reference/detector tuple
+    is unavailable, close the applicability audit and pivot to retained-displacement response; do not
+    select a receiver or repeat neighboring algebraic maps.
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 wedge_material_matching_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Positive trace-sign bodies carry an unavoidable scalar matching charge; a precise differential

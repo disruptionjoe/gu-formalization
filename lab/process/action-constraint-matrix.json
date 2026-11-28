@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 69,
+      "runs": 70,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 149,
+    "count": 150,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4118,6 +4118,15 @@
       "counter_after": 149,
       "lane": "LB-CLASS",
       "selection": "Exact curved finitebody class and native differential source target, no new action or bet debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-native-contact",
+      "counter_before": 149,
+      "counter_after": 150,
+      "lane": "LB-CLASS",
+      "selection": "Ambient current coefficient criterion and paired exchange; no new action or bet debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7142,10 +7151,11 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Physical binding to the full differential source target and reciprocal detectors/contact term, plus reduction validity. Ordinary finitebody exactEinsteinmatching closed in stated radius/trace class; native order2 source contacts structurally possible.",
+      "remaining": "Actual physical current and complete j_g must meet the normal-trace/common-reference criterion and universal paired exchange. Ambient receiver image contains the ratio; NE span does not select it. Domains, Schur contact and reduction validity remain open.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
-      "material_matching_ref": "lab/process/wedge-material-matching.json"
+      "material_matching_ref": "lab/process/wedge-material-matching.json",
+      "native_contact_ref": "lab/process/wedge-native-contact.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8053,6 +8063,20 @@
       "lab/process/wedge-material-matching.json"
     ],
     "next": "Next compare same-owner native Schur source AND detector/contact blocks with the derived Einstein-source operator, beginning with a curvature-coupled fermion channel and common reference. Do not select currents to fit it or import LC completed vertices silently. If the native tuple is unavailable, close that applicability audit with exact missing inputs and pivot to geometric-current/quotient or retained displacement response; no repeated minimal-source matching.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_native_contact_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The ambient Einstein contraction reproduces the required trace ratio; a normal-trace identity and reciprocal exchange criterion remain to be supplied by physical matter",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source 9.16 authenticates an unprojected vertex, not a universal physical stress, same-wedge matter completion, detector map, quotient or finite reference"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "lab/process/wedge-native-contact.json"
+    ],
+    "next": "Check whether actual same-wedge source equations/physical quotient impose the normal-trace identity and universal paired current, including j_g. If the required completed matter/reference/detector tuple is unavailable, close the applicability audit and pivot to retained-displacement response; do not select a receiver or repeat neighboring algebraic maps.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

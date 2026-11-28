@@ -4577,6 +4577,71 @@
         "receipt_ref": "lab/process/wedge-material-matching.json#verification",
         "scope": "39 exact controls,10Leanlemmas; radial/source proof independently reviewed prose."
       }
+    },
+    {
+      "id": "wedge-native-contact-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "tested_statement": "The ambient Einstein contraction reproduces the required trace ratio; a normal-trace identity and reciprocal exchange criterion remain to be supplied by physical matter",
+      "signature": {
+        "object": "Native curvature-current coefficient image and tensor paired exchange",
+        "carrier": "K95 conformal fibre grade-one receivers; observed conserved symmetric seeds",
+        "convention": "Common symmetric realization; complete j_g separate from induced channel; ambient versus observed explicit",
+        "class": "Existing leading K95 wedge on four-dimensional de Sitter; algebraic Lorentz-natural symmetric receiver maps on conformal fibre support; unprojected polarized source NE currents; separately compatible symmetric source-detector realizations",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md",
+          "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-native-contact.json#status",
+      "source_bridge_ref": "lab/process/wedge-native-contact.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/native-contact-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_contact_probe.py",
+        "Lean/GUFormalization/NativeContact.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-native-contact.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-native-contact.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+            "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
+          },
+          {
+            "path": "tests/program-focus/native_contact_probe.py",
+            "sha256": "ce73ddccb8fd84fa8789e3ce7efbd57e11dfc63546458b98cd8468db39f6302f"
+          },
+          {
+            "path": "Lean/GUFormalization/NativeContact.lean",
+            "sha256": "5dfc0c83a5575a3853de96d6a709b5e393fb5cf4bc091c6d28c293161c148c6d"
+          },
+          {
+            "path": "lab/process/native-contact-certificates.json",
+            "sha256": "1e922af120b3a92b7d666650723bb9eacc1183d4a76e5bd319d0f2c1aa061d33"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/native_contact_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-native-contact.json#verification",
+        "scope": "54 exact controls,12 finite Lean lemmas; differential geometry/domain/source proof reviewed prose."
+      }
     }
   ]
 }

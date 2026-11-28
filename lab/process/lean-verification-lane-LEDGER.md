@@ -747,3 +747,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Material matching finite core
 
 `Lean/GUFormalization/MaterialMatching.lean` checks10finite algebra/sign lemmas. ODE positivity, Green identity and physical/native transfer remain reviewed prose in `explorations/conditional-build/wedge-material-matching-2026-11-28.md`.
+
+## 2026-11-28 — Native contact finite core
+
+`Lean/GUFormalization/NativeContact.lean` checks12 finite coefficient identities. Covariant operators, span and physical transfer remain reviewed prose in `explorations/conditional-build/wedge-native-contact-2026-11-28.md`.

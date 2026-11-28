@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "checks": 54,
+  "check_names": [
+    "trace map composition",
+    "trace inverse",
+    "trace reversal involution",
+    "target lift coefficient",
+    "pure trace eigenvalue",
+    "ambient Gram [1, 1, 1, 1, 1, 1, -1, -1, -1, -1]",
+    "trace reversed horizontal lift [1, 1, 1, 1, 1, 1, -1, -1, -1, -1]",
+    "trace reversed vertical lift [1, 1, 1, 1, 1, 1, -1, -1, -1, -1]",
+    "lifted curvature pairing [1, 1, 1, 1, 1, 1, -1, -1, -1, -1]",
+    "ambient Gram [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]",
+    "trace reversed horizontal lift [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]",
+    "trace reversed vertical lift [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]",
+    "lifted curvature pairing [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]",
+    "seed conservation 0",
+    "Einstein conserved symbol 0",
+    "conformal symbol 0",
+    "gauge symbol 0",
+    "target full symbol 0",
+    "horizontal-only mutation 0",
+    "seed conservation 1",
+    "Einstein conserved symbol 1",
+    "conformal symbol 1",
+    "gauge symbol 1",
+    "target full symbol 1",
+    "horizontal-only mutation 1",
+    "seed conservation 2",
+    "Einstein conserved symbol 2",
+    "conformal symbol 2",
+    "gauge symbol 2",
+    "target full symbol 2",
+    "horizontal-only mutation 2",
+    "general scalar channel",
+    "wedge scalar channel",
+    "native contact balance",
+    "isotropic normal target",
+    "horizontal only wrong ratio",
+    "shared weighted balance",
+    "weighted atom normalization",
+    "ratio alone not amplitude",
+    "noncommutation control 0",
+    "symmetric full operator 0",
+    "right inverse compatibility 0",
+    "paired exchange 0",
+    "wrong detector mutation 0",
+    "wrong commuting mutation 0",
+    "noncommutation control 1",
+    "symmetric full operator 1",
+    "right inverse compatibility 1",
+    "paired exchange 1",
+    "wrong detector mutation 1",
+    "wrong commuting mutation 1",
+    "faithful Clifford Gram control",
+    "Clifford span rank",
+    "projected span mutation"
+  ],
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md",
+      "sha256": "75cdbd0ee983291dcbc0756a302d110ebe45a5f5c99c4b6603a23db28f0cc2d6"
+    }
+  ],
+  "ceiling": "Finite exact controls. Covariant identities, faithful full-Dirac span proof, domains and physical source/detector transfer are reviewed prose; no numerical controls promoted to full-class proof."
+}

@@ -3656,3 +3656,7 @@ consistency workflow.
 ## 2026-11-28 — Material matching
 
 `explorations/conditional-build/wedge-material-matching-2026-11-28.md` and `lab/process/wedge-material-matching.json`: finite-body curved scalar charge and exact native differential source target; physical coupling remains open.
+
+## 2026-11-28 — Native contact criterion
+
+`explorations/conditional-build/wedge-native-contact-2026-11-28.md` and `lab/process/wedge-native-contact.json`: ambient trace map and conditional reciprocal Einstein exchange; universal physical coupling remains open.

@@ -405,3 +405,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Material matching finite core
 
 `GUFormalization/MaterialMatching.lean` checks10finite algebra/sign lemmas. ODE positivity, Green identity and physical/native transfer remain reviewed prose in `explorations/conditional-build/wedge-material-matching-2026-11-28.md`.
+
+## 2026-11-28 — Native contact finite core
+
+`GUFormalization/NativeContact.lean` checks12 finite coefficient identities. Covariant operators, span and physical transfer remain reviewed prose in `explorations/conditional-build/wedge-native-contact-2026-11-28.md`.

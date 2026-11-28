@@ -1,0 +1,183 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide the native grade-one curvature-current image and the full tensor source-detector matching criterion",
+  "actual_delta": "The ambient Einstein contraction reproduces the required trace ratio; a normal-trace identity and reciprocal exchange criterion remain to be supplied by physical matter",
+  "class_covered": "Existing leading K95 wedge on four-dimensional de Sitter; algebraic Lorentz-natural symmetric receiver maps on conformal fibre support; unprojected polarized source NE currents; separately compatible symmetric source-detector realizations",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source 9.16 authenticates an unprojected vertex, not a universal physical stress, same-wedge matter completion, detector map, quotient or finite reference"
+  },
+  "kill_condition": "Wrong coefficients exclude only the isolated curvature-current receiver class when other same-order contributions are absent or accounted for; no source-GU exclusion follows",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Actual same-wedge matter functional, complete direct metric current, universal physical stress/detectors, reference variation and compatible quotient/domain.",
+  "class_C_representativeness": "Existing leading K95 wedge and declared algebraic receiver class; not all C, source-required physical states or actions.",
+  "results": {
+    "factorization": "L=B I-2alpha S R_(5/2); E=LS. Exact on dS with conserved seed; R has trace eigenvalue11.",
+    "ambient_geometry": "Conformal-fibre Einstein curvature map C has CdaggerC=R_(5/2); C(R_(-1/2)T)=(T,+K_y trT/2). Indefinite contraction, not a positive norm or finite natural integral.",
+    "native_channel": "U=int a u dlambda; V=-int a(u/2+v+w/2)dlambda. Matching isolated contact requires V=-3U and hU/2=lambda alpha. Other direct metric derivative terms must be included before full matching.",
+    "span": "Authenticated independent NE bilinears span the admitted unprojected grade-one dual. Not individual-current or on-shell/physical surjectivity; span admits matching and nonmatching trace patterns.",
+    "reciprocity": "On common symmetric domains with E^-1 LT=S^-1 T, paired exchange is B<U,S^-1T>-2alpha<U,R T>. Extra poles cancel in this sourced exchange, not in the full mode space. Separate native Schur contact retained; retarded left factor not supplied."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Full tensor factorization and conditional reciprocal Einstein exchange",
+      "Ambient Gram identity and common-reference normal-trace coefficient criterion",
+      "Unprojected NE grade-one current span with stated nondegenerate independent-field premises"
+    ],
+    "RULED_OUT": [
+      "Trace-blind horizontal-only receiver supplying the whole nonzero contact channel",
+      "Inferring physical pole removal or source-selected coupling from formal factorization"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Universal on-shell physical current/detector realization of matching identity",
+      "Complete direct metric source, moving reference and algebraic curvature terms",
+      "Common physical quotient, causal inverse, Schur contact and controlled reduction window"
+    ]
+  },
+  "survivors": [
+    "Source-required on-shell or quotient relation enforcing the trace criterion",
+    "Direct metric current supplying the missing derivative coefficients",
+    "Paired native source/detector construction with all contact terms",
+    "Retained displacement/connection response without uncontrolled elimination"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not parameter dimension."
+  },
+  "selection": {
+    "mandatory_basis": "Counter149 ordinary B; no open T1 or ready packet; LB-CLASS on existing wedge.",
+    "reuse_delta": "Prior material matching supplied L and generic Schur identity. New ambient Gram/trace criterion, NE span and noncommuting full tensor exchange.",
+    "source_relevance": "Tests a specific native escape from the ordinary-source comparator, without identifying source operator with physical stress.",
+    "shared_prerequisite": "Same-wedge current, reference variation and universal matter/light readout.",
+    "strongest_alternative": "Retained displacement static response or actual physical-current/quotient applicability audit.",
+    "cost": "One bounded wave:54 exact controls and replay,12 finite Lean lemmas,2 specialists plus hostile review.",
+    "outcomes": "Impossible channel would exclude that mechanism; reachable but unselected ratio names the exact physical identity. Paired exchange determines conditional separated response, not free spectrum.",
+    "forecast_vs_actual": "Found the required ratio already in ambient Einstein contraction and an exact reciprocal exchange identity; physical selection remains open."
+  },
+  "follow_through": {
+    "consumed": [
+      "Derivative-order-only source contact question",
+      "Full tensor reciprocal dressing algebra under symmetric inverse premises",
+      "Unprojected grade-one linear-span obstruction"
+    ],
+    "next": "Check whether actual same-wedge source equations/physical quotient impose the normal-trace identity and universal paired current, including j_g. If the required completed matter/reference/detector tuple is unavailable, close the applicability audit and pivot to retained-displacement response; do not select a receiver or repeat neighboring algebraic maps.",
+    "retrospective": "Keep full direct metric covector separate from induced displacement channel; exact 4D identity separate from ambient principal test. A matching geometric receiver is a target, not permission to adopt a matter law."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+      "sha256": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/prediction-kickoff/matter-light-reciprocity-2026-10-27.md",
+      "sha256": "75cdbd0ee983291dcbc0756a302d110ebe45a5f5c99c4b6603a23db28f0cc2d6"
+    },
+    {
+      "ref": "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md",
+      "sha256": "7037bb9d31e05d9966ec05e9d4ca124d0772e5dd3a51295c2904a956b75478bc"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/native_contact_probe.py",
+    "certificate_ref": "lab/process/native-contact-certificates.json",
+    "checks": 54,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/NativeContact.lean",
+    "lean_count": 12,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-native-contact-review.md",
+    "reviews": [
+      {
+        "reviewer": "native_contact_operator_review",
+        "role": "dS operator and reciprocal exchange specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab",
+          "tests/program-focus/native_contact_probe.py": "ce73ddccb8fd84fa8789e3ce7efbd57e11dfc63546458b98cd8468db39f6302f",
+          "Lean/GUFormalization/NativeContact.lean": "5dfc0c83a5575a3853de96d6a709b5e393fb5cf4bc091c6d28c293161c148c6d",
+          "lab/process/native-contact-certificates.json": "1e922af120b3a92b7d666650723bb9eacc1183d4a76e5bd319d0f2c1aa061d33",
+          "lab/process/wedge-native-contact.json#scientific_payload": "daacb1889b8fb4f7d175d1d8c60ef5d91ffee5849cb320056ab35adb708d5bd6"
+        },
+        "scope": "Inspected proof and exact artifacts; no independent heavy rerun. Covariant/domain/source arguments remain reviewed prose."
+      },
+      {
+        "reviewer": "native_contact_geometry_review",
+        "role": "ambient geometry and source-current specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab",
+          "tests/program-focus/native_contact_probe.py": "ce73ddccb8fd84fa8789e3ce7efbd57e11dfc63546458b98cd8468db39f6302f",
+          "Lean/GUFormalization/NativeContact.lean": "5dfc0c83a5575a3853de96d6a709b5e393fb5cf4bc091c6d28c293161c148c6d",
+          "lab/process/native-contact-certificates.json": "1e922af120b3a92b7d666650723bb9eacc1183d4a76e5bd319d0f2c1aa061d33",
+          "lab/process/wedge-native-contact.json#scientific_payload": "daacb1889b8fb4f7d175d1d8c60ef5d91ffee5849cb320056ab35adb708d5bd6"
+        },
+        "scope": "Inspected proof and exact artifacts; no independent heavy rerun. Covariant/domain/source arguments remain reviewed prose."
+      },
+      {
+        "reviewer": "native_contact_hostile",
+        "role": "hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab",
+          "tests/program-focus/native_contact_probe.py": "ce73ddccb8fd84fa8789e3ce7efbd57e11dfc63546458b98cd8468db39f6302f",
+          "Lean/GUFormalization/NativeContact.lean": "5dfc0c83a5575a3853de96d6a709b5e393fb5cf4bc091c6d28c293161c148c6d",
+          "lab/process/native-contact-certificates.json": "1e922af120b3a92b7d666650723bb9eacc1183d4a76e5bd319d0f2c1aa061d33",
+          "lab/process/wedge-native-contact.json#scientific_payload": "daacb1889b8fb4f7d175d1d8c60ef5d91ffee5849cb320056ab35adb708d5bd6"
+        },
+        "scope": "Inspected proof and exact artifacts; no independent heavy rerun. Covariant/domain/source arguments remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite exact algebra only; covariant identities, span proof, domain assumptions and physical interpretation independently reviewed prose."
+  },
+  "effect_line": "Applied native contact criterion and conditional paired exchange under Joe28 mission; no governance, source/canon/ledger verdict, schedule or choice-family change; later automation effect not yet observed."
+}

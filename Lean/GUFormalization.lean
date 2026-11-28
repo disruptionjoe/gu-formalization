@@ -193,3 +193,5 @@ import GUFormalization.ScalaronTensor
 import GUFormalization.StaticGravity
 
 import GUFormalization.MaterialMatching
+
+import GUFormalization.NativeContact
