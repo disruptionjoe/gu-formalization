@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-23"
 ---
 
+## Positive quotient/current compatibility (2026-11-28)
+
+[Conditional LC result](bet-2plus1-positive-current.json): actual right-current detector constrains a positive radical quotient; physical/source bridges remain explicit.
+
 ## Native resonant current (2026-11-28)
 
 [Conditional result](two-plus-one-resonant-current.json): Actual provenance, self-nullness and a complete-current detector, with the physical bridge explicit.

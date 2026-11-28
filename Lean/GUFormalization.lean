@@ -177,3 +177,5 @@ import GUFormalization.WedgeCausalResponse
 import GUFormalization.CosmologyTensor
 
 import GUFormalization.LocalizedGravityResponse
+
+import GUFormalization.FermionPositiveCurrent

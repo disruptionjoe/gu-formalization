@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 590213497b5d6ab64ea5095e27d87c67d58ef9af
+revision_basis: 74f09100e3861121cbcfda47b0dbed1cfa9e42d9
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,37 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_instability_options_2026_11_28_h:
+  status: scoped_reuse_and_selection
+  evidence_ref: lab/process/source-action-opportunity-register-2026-11-25.json#wedge_instability_options_2026_11_28_h
+  latest_next_selection: 'Counter140 ordinary B: bounded EFT scale-separation/order-reduction applicability
+    gate before cosmological data fitting; the same-wedge matter/clock/Newton observable bridge remains
+    next. Existing source-relevance and packet rules govern admission.'
+  effect: No governance or scientific verdict change; all Joe28g and28h options retained, no repair adopted.
+fermion_positive_current_2026_11_28:
+  status: internal_T1_reviewed
+  lane: LC-BETS
+  actual_delta: The admitted actual fermion Jordan eigenpacket is radical for every finite stationary
+    conserved PSD multiplier form in the declared class. Its unchanged right primitive current against
+    retained independent scalar bars and normal central variations is nonzero (+4i/3 in native K95). Thus
+    the current does not descend, although literal observation does. This is a reference quotient-class
+    exclusion, not a source or physical-family verdict.
+  source_bridge:
+    status: conditional
+    reason: The source supplies independent fields and full-parent primitive variations but not this completed
+      K95 reference, stationary PSD norm, physical domain, retained current/probes or family map.
+  evidence:
+  - explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md
+  - lab/process/bet-2plus1-positive-current.json
+  next: 'Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another
+    positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy
+    w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference
+    moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor
+    stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino
+    mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current.
+    Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required
+    unless selected by value of information.'
+  verdict_effect: LC retention only; source, matrix and ledger verdicts unchanged.
 two_plus_one_resonant_current_2026_11_28:
   status: internal_T2_reviewed
   actual_delta: 'Actual resonant hidden image has zero imposter amplitude and is self-null in both compatible

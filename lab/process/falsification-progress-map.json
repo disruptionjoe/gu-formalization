@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "590213497b5d6ab64ea5095e27d87c67d58ef9af",
+  "basis_revision": "74f09100e3861121cbcfda47b0dbed1cfa9e42d9",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "270342747344f2807f334aa82f1a2af9a73c899908bfebd67aae6269fbdebbe7"
+      "sha256": "640d26b57d15e2c408d2172baa13ca85d924a1a8fb14792426c5bcb71ac7af78"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -291,6 +291,10 @@
     {
       "ref": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
       "sha256": "5a5122d4f9d37264c0184592b9182069d4e68323254eb89e5e42944e07d4162f"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+      "sha256": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29"
     }
   ],
   "pillars": [
@@ -1440,7 +1444,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter 139 mandates LC. BET-2PLUS1 and BET-MASS-GAP tie at 17 runs remaining; COSMOLOGY has 16. Prefer BET-2PLUS1: test whether a stationary conserved positive quotient on the actual fermion Jordan packets can preserve the complete primitive current. Reuse the PSD-Jordan lemma, then test both current annihilator sides, including SW/SE and actual free duals; the present left detector does not prove a right detector or identify a physical Riesz map. A compatible quotient is a scoped survivor; incompatible current descent excludes only the declared reference quotient class; an unselected dual/domain remains a named bridge, not a GU verdict. One bounded LC wave, subject to its normal admission/review. Consumed raw-span, constant-weight and stationary-graph tests stay closed.",
+    "top_next": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1847,19 +1851,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "BET-2PLUS1: current-faithful positive quotient on actual fermion Jordan packets; mandatory LC at 139",
-      "mandatory_basis": "Existing run_selection rule 2 after completed T2; no bet debit from this wave.",
-      "scope": "Reuse the PSD-Jordan lemma; test both annihilator sides of the complete native reference current, including SW/SE and independent barred dynamics.",
-      "source_relevance": "Tests a physical-quotient prerequisite of the source 2+1 claim; no family observable or source norm is silently selected.",
-      "shared_prerequisite": "Physical quotient and dual/current compatibility; this wave supplies a left detector but not a right detector or Riesz identification.",
-      "remaining_cost": "One bounded LC wave with exact current blocks and packet argument; review tier follows the resulting scope.",
-      "strongest_eligible_alternative": "BET-MASS-GAP has the same remaining budget; require an unconsumed source-relevant discriminator before selecting it.",
-      "evidence": "lab/process/two-plus-one-resonant-current.json",
+      "target": "LB-CLASS: dark-energy observable bridge under declared reduction/matter premises",
+      "mandatory_basis": "Counter140 ordinary B; completed LC quotient test, no open T1 after acceptance; check live packets before admission.",
+      "scope": "Conditional mapping from existing expansion histories to an observational w definition; no guessed action or empirical GU verdict.",
+      "source_relevance": "Joe28g first data-facing candidate; source adjoint-one-form dark energy is not automatically the reconstructed scalar stress.",
+      "shared_prerequisite": "Matter/stress identification, physical clock and Newton normalization, reference/state and joint-mode admission.",
       "outcomes": [
-        "Current descends: retain a named quotient survivor and test physical admission.",
-        "Current does not descend: exclude only the declared positive/current-faithful reference quotient class.",
-        "A needed dual/domain is unselected: record the exact bridge and pivot without a source verdict."
-      ]
+        "A forced conditional direction supplies a comparison target under those premises.",
+        "Direction depends on unselected inputs: identify the exact dependence, not a DESI match or exclusion.",
+        "Prior results already settle the mapping: reuse and select the next source-relevant discriminator."
+      ],
+      "remaining_cost": "One bounded applicability/algebra wave; no parameter scan or fit before a forced observable.",
+      "strongest_eligible_alternative": "Source-native neutrino mass-permission audit; physical2+1 current restriction needs an authenticated new tuple.",
+      "evidence": "lab/process/source-action-opportunity-register-2026-11-25.json#data_facing_opportunities_2026_11_28_g"
     },
     "alternatives": [
       {
@@ -2003,5 +2007,63 @@
       "reason": "Source fixes full-parent primitive varpi and NE arrow; specific NW/SE reference, density/dual/current readout, physical domain, allowed normal probes and family/regime map are not source-selected."
     },
     "next": "Counter 139 mandates LC. BET-2PLUS1 and BET-MASS-GAP tie at 17 runs remaining; COSMOLOGY has 16. Prefer BET-2PLUS1: test whether a stationary conserved positive quotient on the actual fermion Jordan packets can preserve the complete primitive current. Reuse the PSD-Jordan lemma, then test both current annihilator sides, including SW/SE and actual free duals; the present left detector does not prove a right detector or identify a physical Riesz map. A compatible quotient is a scoped survivor; incompatible current descent excludes only the declared reference quotient class; an unselected dual/domain remains a named bridge, not a GU verdict. One bounded LC wave, subject to its normal admission/review. Consumed raw-span, constant-weight and stationary-graph tests stay closed."
+  },
+  "fermion_positive_current_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "lane": "LC-BETS",
+    "evidence": [
+      "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+      "lab/process/bet-2plus1-positive-current.json"
+    ],
+    "actual_delta": "The admitted actual fermion Jordan eigenpacket is radical for every finite stationary conserved PSD multiplier form in the declared class. Its unchanged right primitive current against retained independent scalar bars and normal central variations is nonzero (+4i/3 in native K95). Thus the current does not descend, although literal observation does. This is a reference quotient-class exclusion, not a source or physical-family verdict.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source supplies independent fields and full-parent primitive variations but not this completed K95 reference, stationary PSD norm, physical domain, retained current/probes or family map."
+    },
+    "matrix_or_ledger_effect": "none; retained candidate context only",
+    "next": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information."
+  },
+  "data_facing_opportunities_2026_11_28_g": {
+    "opportunity_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#data_facing_opportunities_2026_11_28_g",
+    "status": "consideration ranking only; no prediction/verdict",
+    "shared_prerequisites": {
+      "physical_state_quotient_current": [
+        "2",
+        "3",
+        "4",
+        "7",
+        "8"
+      ],
+      "measure_scale_clock_matter": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "7",
+        "8",
+        "9"
+      ],
+      "source_mass_family_symmetry_map": [
+        "5",
+        "6",
+        "10"
+      ]
+    },
+    "ranking": [
+      "First: conditional dark-energy observable bridge, jointly respecting scalar/tensor health.",
+      "Second: source-native neutrino mass-permission audit, after prior-result lookup; no automatic Majorana prediction.",
+      "Third: actual physical current/state restriction for2+1 and leak; no further auxiliary positive-norm scans.",
+      "Mirror and spin3/2 require spectra/thermal inputs; ringdown requires solutions and metric response; Koide/CP/topological analogies remain lower until a relation is derived."
+    ]
+  },
+  "wedge_instability_options_2026_11_28_h": {
+    "opportunity_ref": "lab/process/source-action-opportunity-register-2026-11-25.json#wedge_instability_options_2026_11_28_h",
+    "scientific_cell_change": false,
+    "next_selection_refinement": [
+      "One bounded EFT scale-separation/order-reduction applicability check before a cosmological data fit; reuse known theorem and run only the actual coefficient remainder.",
+      "Same-wedge matter/clock/Newton observable bridge remains the next data-facing candidate, not a vacuum w_kin fit.",
+      "Changed Shiab family/reduction structures only with an actual structural owner; full finite-kappa torsion spectrum later unless fresh evidence lowers its cost."
+    ],
+    "scope": "Reuse and selection only; existing fixed-ratio theorem and localized response exclusion retained. Six new considerations are a ranked option pool, not six mandatory waves."
   }
 }

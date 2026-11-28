@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Positive quotient and the complete fermion current
+
+[Result](explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md) · [Evidence](lab/process/bet-2plus1-positive-current.json). The native resonant packet is null in any admitted stationary conserved PSD multiplier form, but an independent scalar barred probe detects its unchanged normal primitive current. Literal observation can descend while the current does not. Lane C only; no source, matrix or ledger verdict.87 exact controls and seven finite Lean cores; independent T1 review recorded in the evidence. Joe28g data-facing ideas are retained in the opportunity register with their missing observable bridges.
+
 ## 2026-11-28 — Native resonant current and provenance
 
 [Result](explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md) · [Evidence](lab/process/two-plus-one-resonant-current.json). The accepted hidden resonance is not the imposter. It is self-null but has a nonzero complete normal current in the existing paired reference: NW cancels four fifths of NE; horizontal control vanishes. 110 exact controls; physical current/readout, normal-probe and family/regime admission remain open. No source/ledger verdict or choice change.

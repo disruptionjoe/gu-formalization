@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "74f09100e3861121cbcfda47b0dbed1cfa9e42d9",
+  "status": "internal_T1_reviewed",
+  "program_target": "BET-2PLUS1",
+  "tier": "T1",
+  "lane": "LC-BETS",
+  "report_ref": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+  "expected_delta": "Decide the actual positive quotient/current escape beyond the earlier left detector.",
+  "actual_delta": "The admitted actual fermion Jordan eigenpacket is radical for every finite stationary conserved PSD multiplier form in the declared class. Its unchanged right primitive current against retained independent scalar bars and normal central variations is nonzero (+4i/3 in native K95). Thus the current does not descend, although literal observation does. This is a reference quotient-class exclusion, not a source or physical-family verdict.",
+  "class_covered": "Completed K95 F=U=0,b=H weighted wedge/reciprocal-SE reference; nonzero constant real chiral weights. Stationary measurable PSD Fourier multiplier form finite on an admitted compact-annular Jordan module and conserved at two forward times; primal radical quotient, unchanged current and independent scalar barred probes/normal full-parent central variations retained.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source supplies independent fields and full-parent primitive variations but not this completed K95 reference, stationary PSD norm, physical domain, retained current/probes or family map."
+  },
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical admission of the reference packets, norm, barred probes and current/normal-variation readout.",
+  "class_C_representativeness": "A declared existing reconstruction and quotient class; not every source-compatible action or all GU*.",
+  "results": {
+    "jordan": "e=(R,0),g=(L/(2i omega),o); (M-i omega)e=0 and (M-i omega)g=e. Actual accepted packet, not spectral overlap alone.",
+    "positivity": "E(t)=a+2tb+t\u00b2c. Conservation at1 and2 yields c=b=0; PSD and explicit packet admission make e radical, including unbounded measurable multipliers finite on these packets.",
+    "observation": "qR=0; a nontrivial positive quotient can retain literal observation. This differs from the earlier bosonic visible-radical theorem.",
+    "right_current": "V_xi(R,0)=i(c(xi)WR-JW i_xi R,sigma i_xi R). Native sigma=+1. Scalar row R3\u2020 gives4i/3 on normalxi; horizontal control0. No Riesz identification, NW paired with zero, NE/SE zero input.",
+    "domain": "Real compact annular cutoff and arbitrary independent scalar-bar initial row extend via actual free adjoint ODE. Parseval plus compact test cutoffs gives integrated nonzero current. Not fully coupled14D on-shell or a physical scattering observable."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Actual native right current and source-port distinction",
+      "Forced primal radical for the declared conserved PSD multiplier class",
+      "Current representative dependence despite literal-observation compatibility"
+    ],
+    "RULED_OUT": [
+      "The declared stationary conserved positive radical quotient retaining the specified packets, full reference current, scalar barred probes and normal central variations"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected physical state/norm/quotient or BRST complex",
+      "Physical third-family coupling, decoherence/heating rate or probability",
+      "Arbitrary frequency-mixing/time-dependent forms, changed currents and full nonlinear state selection"
+    ]
+  },
+  "survivors": [
+    "Restricted primal or barred domains, explicitly supplied",
+    "Changed/projected current or restricted normal variations, with actual source bridge",
+    "Time-dependent form or non-multiplier topology",
+    "Indefinite conserved forms or nonconserved open-system norms",
+    "Different completed operator or nonlinear physical constraints"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_action_variants": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not a parameter count for all GU."
+  },
+  "selection": {
+    "mandatory_basis": "Counter139 LC; BET-2PLUS1 and MASS-GAP tie at17 remaining.",
+    "source_relevance": "Positive physical-current compatibility is a prerequisite to interpreting source2+1; current claim remains conditional.",
+    "reuse_delta": "Generic PSD-Jordan lemma and left detector reused; new right SW detector closes the independent-bar seam on actual packets.",
+    "shared_prerequisite": "Physical quotient and current admission also affect leak/heating interpretations.",
+    "strongest_alternative": "Mass-gap physical reduction still lacks a new admitted carrier/current; cosmetics or completed CW successors add no delta.",
+    "expected_vs_actual": "A nontrivial positive quotient survives observation but fails the unchanged complete current.",
+    "cost": "One bounded LC wave;87 exact controls,7 finite Lean cores and3 independent T1 reviews; no guessed action."
+  },
+  "follow_through": {
+    "consumed": [
+      "Current-faithful stationary PSD multiplier radical quotient with retained packet/probe premises",
+      "Repeating the generic Jordan lemma or previous left detector as a new result",
+      "Copying K77 southwest minus sign into the native K95 port"
+    ],
+    "next": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information.",
+    "retrospective": "Independent-bar descent must be tested on the right radical. A prior selection contributor recused from acceptance and a fresh source reviewer replaced that slot. A real cutoff fixes the conjugation in the packet pairing."
+  },
+  "accounting": {
+    "counter_before": 139,
+    "counter_after": 140,
+    "bet_runs_before": 7,
+    "bet_runs_after": 8,
+    "bet_remaining": 16,
+    "B_lane_debit": 0,
+    "ledger_verdict_changes": 0
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-local-complement-2026-11-27.md",
+      "sha256": "31f952231f46e67629eb9b507c59e3cc5172e24497c99d82541623bb417c52fd"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
+      "sha256": "4ea2f23e14c81947286904cf9baf0a483e050b17b04a675fa998360ce7231df0"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+      "sha256": "5a5122d4f9d37264c0184592b9182069d4e68323254eb89e5e42944e07d4162f"
+    },
+    {
+      "ref": "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
+      "sha256": "71f4455a774c2aff75e4c5117b6d6ee3c267eea19719208dd62cd5d7bb6c0d23"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md",
+      "sha256": "5de2cf2c42e25e78e8df6bce54b7a6615deacf6731b236a3e39cfe03fa6efae8"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    },
+    {
+      "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+      "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/positive_current_probe.py",
+    "certificate_ref": "lab/process/positive-current-certificates.json",
+    "controls": {
+      "status": "PASS",
+      "new_checks": 64,
+      "count": 87,
+      "checks": {
+        "accepted R3 norm": true,
+        "actual input q hidden": true,
+        "ambient chiral involution": true,
+        "ambient chirality anticommutes 0": true,
+        "ambient chirality anticommutes 1": true,
+        "ambient chirality anticommutes 2": true,
+        "ambient chirality anticommutes 3": true,
+        "ambient chirality anticommutes 4": true,
+        "ambient chirality anticommutes 5": true,
+        "ambient chirality anticommutes 6": true,
+        "ambient chirality anticommutes 7": true,
+        "ambient chirality anticommutes 8": true,
+        "ambient chirality anticommutes 9": true,
+        "ambient chirality anticommutes 10": true,
+        "ambient chirality anticommutes 11": true,
+        "ambient chirality anticommutes 12": true,
+        "ambient chirality anticommutes 13": true,
+        "weights reciprocal product": true,
+        "weighted hidden gamma trace zero": true,
+        "full NW simplified 7": true,
+        "right horizontal receiver 7": true,
+        "right ambient trace receiver 7": true,
+        "right beta receiver 7": true,
+        "right imposter amplitude 7": true,
+        "right complete detector (7, 1)": true,
+        "right independent of weights (7, 1)": true,
+        "right phase gives real coefficient (7, 1)": true,
+        "right normal detector nonzero 1": true,
+        "right complete detector (7, -1)": true,
+        "right independent of weights (7, -1)": true,
+        "right phase gives real coefficient (7, -1)": true,
+        "right normal detector nonzero -1": true,
+        "full NW simplified 1": true,
+        "right horizontal receiver 1": true,
+        "right ambient trace receiver 1": true,
+        "right beta receiver 1": true,
+        "right imposter amplitude 1": true,
+        "right complete detector (1, 1)": true,
+        "right independent of weights (1, 1)": true,
+        "right phase gives real coefficient (1, 1)": true,
+        "right horizontal variation entirely hidden 1": true,
+        "right complete detector (1, -1)": true,
+        "right independent of weights (1, -1)": true,
+        "right phase gives real coefficient (1, -1)": true,
+        "right horizontal variation entirely hidden -1": true,
+        "comparator_plus Hermitian involution": true,
+        "comparator_plus independent scalar density row": true,
+        "comparator_plus rephased independent density row": true,
+        "primary_minus Hermitian involution": true,
+        "primary_minus independent scalar density row": true,
+        "primary_minus rephased independent density row": true,
+        "Jordan Lyapunov coefficients": true,
+        "remaining Jordan PSD determinant": true,
+        "nontrivial PSD quotient conserves": true,
+        "quotient retains observed coordinate": true,
+        "unchanged current not quotient faithful": true,
+        "changed current control descends": true,
+        "positive nonJordan control conserves": true,
+        "time dependent positive control conserves": true,
+        "time dependent control determinant": true,
+        "one sided times kill quadratic coefficient": true,
+        "corrected actual Jordan pattern eigenvector": true,
+        "corrected actual Jordan pattern companion": true,
+        "exact Jordan trajectory solves full block pattern": true
+      },
+      "inherited_checks": {
+        "accepted dependency tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": true,
+        "accepted dependency tests/program-focus/evolution_complement_probe.py": true,
+        "accepted dependency explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md": true,
+        "accepted dependency explorations/conditional-build/source-weak-action-transport-2026-11-13.md": true,
+        "native K95 normal Gram": true,
+        "cached accepted spinor nonzero": true,
+        "accepted raw forcing normal gamma trace": true,
+        "alpha coefficient Hermitian": true,
+        "alpha involution": true,
+        "accepted exact resonant receiver": true,
+        "accepted nine-copy norm": true,
+        "reconstructed hidden trace zero": true,
+        "accepted R3 nonzero": true,
+        "covariant resonant characteristic 0": true,
+        "covariant resonant characteristic 1": true,
+        "covariant resonant characteristic 2": true,
+        "covariant resonant characteristic 3": true,
+        "covariant resonant characteristic 4": true,
+        "covariant resonant characteristic 5": true,
+        "covariant resonant characteristic 6": true,
+        "covariant resonant characteristic 7": true,
+        "covariant resonant characteristic 8": true,
+        "covariant resonant characteristic 9": true
+      },
+      "inherited_witness_checks": 23,
+      "normal_covector": "n=3, ambient a=7, d3=2, cxi=gamma7/2, ixiR=R3/2",
+      "actual_native_port": {
+        "sigma": 1,
+        "c": "-11/12"
+      },
+      "other_sigma_scope": "sign control only; not a transfer of native K95 geometry to K77",
+      "detectors": {
+        "(7, 1)": {
+          "SW_current": "4*I/3",
+          "NW_current": "0 (barred one-form row is zero)",
+          "total": "4*I/3",
+          "phase_minus_i_total": "4/3"
+        },
+        "(7, -1)": {
+          "SW_current": "-4*I/3",
+          "NW_current": "0 (barred one-form row is zero)",
+          "total": "-4*I/3",
+          "phase_minus_i_total": "-4/3"
+        },
+        "(1, 1)": {
+          "SW_current": "0",
+          "NW_current": "0 (barred one-form row is zero)",
+          "total": "0",
+          "phase_minus_i_total": "0"
+        },
+        "(1, -1)": {
+          "SW_current": "0",
+          "NW_current": "0 (barred one-form row is zero)",
+          "total": "0",
+          "phase_minus_i_total": "0"
+        }
+      },
+      "controls": "Actual native right detector plus finite PSD-Jordan, quotient, changed-current, ordinary oscillation and time-dependent-metric controls. The latter are declared comparators, not native completions.",
+      "symbolic_weights": "all nonzero constant real w_plus,w_minus, existing ordered grammar",
+      "scope": "Full reference right primitive vertex (NW,SW) on hidden resonant input, tested by retained independent scalar density-dual initial datum. No Riesz/dynamical conjugacy law.",
+      "limits": [
+        "not a selected source action/norm/physical quotient",
+        "no claim that the barred scalar remains isolated under dual evolution",
+        "normal primitive probe may leave the background one-way connection family",
+        "no baseline hidden-to-observed feedback or physical family inference"
+      ],
+      "inputs_sha256": {
+        "tests/program-focus/two_plus_one_resonant_current_probe.py": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f",
+        "lab/process/fermion-response-certificates.json": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+        "explorations/conditional-build/bet-2plus1-local-complement-2026-11-27.md": "31f952231f46e67629eb9b507c59e3cc5172e24497c99d82541623bb417c52fd"
+      }
+    },
+    "lean_ref": "Lean/GUFormalization/FermionPositiveCurrent.lean",
+    "lean": {
+      "status": "PASS",
+      "declarations": 7,
+      "command": "lake env lean -j1 Lean/GUFormalization/FermionPositiveCurrent.lean",
+      "scope": "Finite polynomial conservation, zero-PSD cross coefficient, quotient current factorization, exact receiver and corrected companion algebra; native geometry/domain/PDE not wholly formalized.",
+      "warning": "One unnecessarySeqFocus style warning; no sorry or failed proof."
+    },
+    "reviews": [
+      {
+        "reviewer": "grading_review_b: independent mathematical, form-domain and current-descent specialist",
+        "independent": true,
+        "accepted": true,
+        "blockers": [],
+        "artifact_hashes": {
+          "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29",
+          "tests/program-focus/positive_current_probe.py": "361a95cf4ed75abbc6f60c0b281e27dee63b1278a4c59e6af6d3818f40f45f5b",
+          "Lean/GUFormalization/FermionPositiveCurrent.lean": "1ac543020abe8510a492f830aac96dfd414c7bc5ff96f14eafe9b880db84dde6",
+          "lab/process/positive-current-certificates.json": "ec3978656783896e7882108d29b4783110b4b8cae86ef7bb3f40463d89066ae3",
+          "lab/process/bet-2plus1-positive-current.json#scientific_payload": "9e8d053539e73d3a9e556d5df721a896e7f618867a017bb8d028f291365193df"
+        },
+        "scope": "T1 internal acceptance of the current-descent obstruction for the existing completed K95 F=U=0,b=H weighted wedge/reciprocal-SE fermion reference, with the stated actual Jordan packets, finite stationary measurable PSD Fourier multiplier form, two-forward-time conservation, primal radical quotient, unchanged current and retained independent scalar barred probes plus normal central primitive variations. No source-GU, all-class-C, physical family, probability or fully coupled dynamics verdict is accepted.",
+        "checks": [
+          "Verified all five frozen manifest entries, all eleven declared dependency hashes and certificate input hashes. Read final scientific payload with status/verification excluded from its canonical hash. Certificate records 64 new and 23 inherited controls, total 87; no heavy tests were rerun.",
+          "The actual corrected Jordan companion g=(L/(2i omega),o) has the correct sign: its opposite-frequency contribution cancels L, leaving (M-i omega)g=e. The nonzero-frequency compact annular support removes the denominator singularity. Restoring covariant normal coordinates preserves the inherited eigenspaces and current input.",
+          "For a stationary multiplier G, the scalar Fourier phase cancels pointwise even when matrix entries are unbounded in frequency. Explicit admission and finite form values of chi e, chi g and evolved data justify the mixed integral by PSD Cauchy-Schwarz. Conservation at two distinct positive times forces Q(chi e)=0; PSD then makes it radical. No negative-time history, norm equivalence or unstated maximal-domain assumption is needed.",
+          "The alternative Fatou argument genuinely requires the separately stated arbitrary-forward-time admission and conservation. It is not used to strengthen the finite-time theorem. The nontrivial diag(0,1) Jordan quotient control correctly shows that observation compatibility alone survives.",
+          "The owned native-port table authenticates K95 sigma=+1 and E Wsharp=-11/12. The negative sigma check is correctly only a sign comparator. On hidden input (R,0), NW and SW are retained while NE/SE have zero input; Gamma(W R)=0 gives qV=i(-J_H W u,-12W u,sigma u) and imposter-coordinate response -4iWu/7.",
+          "The independent scalar density row R3-dagger yields the full right current i sigma ||R3||^2/d3=4i/3. NW pairs with zero because the barred one-form row is zero at the tested time. Either compatible K form represents this same independent row; neither supplies a physical Riesz or dynamical conjugacy identification. Rephasing the independent row gives a nonzero real-part control.",
+          "The time-normalized constant-coefficient operator and actual formal dual admit the smooth compact-Fourier initial data. Real-valued cutoff chi resolves conjugation in Parseval. A small angular patch retains nonzero R3; spatial and temporal compact cutoffs preserve nonzero integrated current. The barred scalar need not remain isolated under subsequent free dual evolution.",
+          "For each fixed admitted barred solution and primitive test, the polarized current is a linear functional of the primal initial data. A quotient-descending current must annihilate every primal radical state. The same eigenpacket is radical but has nonzero current, yielding the claimed contradiction without any barred-radical premise. Restricting those barred probes, changing current or changing normal-variation admission are correctly outside this simultaneous-requirements theorem.",
+          "Source four-independent-field grammar, unselected SE completion, source-parent versus quaternionic restriction, K95 versus K77, characteristic versus physical chirality, and hidden resonance versus source-labeled imposter remain distinct. No empirical coupling or family assertion follows.",
+          "Reviewed seven finite Lean declarations: they encode the stated conservation, descent and arithmetic kernels only. The actual packet, native geometry, general form domain and source scope are supplied by the written proof and inherited pinned results. Root reports all seven declarations passed; this review does not claim full formalization.",
+          "The proposed later observable-bridge ranking is separate from the accepted mathematical result and does not promote this lane-C result to a scientific matrix or physics-ledger verdict.",
+          "Final probe cleanup independently verified against the staged source whose hash matched the accepted version: the sole difference is one removed final newline/blank line. All other manifest entries are unchanged and all final hashes match. Acceptance retained; no tests rerun."
+        ],
+        "scientific_payload_canonicalization": "Exclude top-level status and verification; UTF-8 json.dumps(payload, sort_keys=True, separators=(',', ':')), default ensure_ascii=True.",
+        "verification_limits": "Read-only independent review and light file-hash checks. Root reports 87 exact controls and seven Lean declarations passing. No owner edits, heavy local runs or physical-state certification performed."
+      },
+      {
+        "schema_version": "1.0",
+        "created": "2026-11-28",
+        "reviewer": "/root/source_falsifier_review",
+        "role": "native_source_specialist",
+        "independent": true,
+        "independence_statement": "I did not author the current report, probe, Lean declarations or the SW/Jordan positive-current proof outline. Prior related source/custody and generic-current work was reused as existing evidence; the present right-detector construction was independently inspected after preparation. The only contribution during review was a cutoff-conjugation clarification, now resolved by choosing a real cutoff.",
+        "verdict": "accepted",
+        "accepted": true,
+        "acceptance_scope": "INTERNAL T1 exclusion of the explicitly declared completed K95 stationary conserved PSD multiplier radical-quotient class retaining the stated packets, independent scalar barred probes, unchanged reference current and normal central primitive variations. No source-required exclusion or physical family verdict.",
+        "blockers": [],
+        "artifact_hashes": {
+          "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29",
+          "tests/program-focus/positive_current_probe.py": "361a95cf4ed75abbc6f60c0b281e27dee63b1278a4c59e6af6d3818f40f45f5b",
+          "Lean/GUFormalization/FermionPositiveCurrent.lean": "1ac543020abe8510a492f830aac96dfd414c7bc5ff96f14eafe9b880db84dde6",
+          "lab/process/positive-current-certificates.json": "ec3978656783896e7882108d29b4783110b4b8cae86ef7bb3f40463d89066ae3",
+          "lab/process/bet-2plus1-positive-current.json#scientific_payload": "9e8d053539e73d3a9e556d5df721a896e7f618867a017bb8d028f291365193df"
+        },
+        "scientific_payload_hash_rule": "SHA256 of UTF-8 json.dumps(payload without top-level status and verification, sort_keys=True, separators=(comma,colon)); default ensure_ascii=True.",
+        "checks": [
+          "Source p46 eq9.16 declares independent barred/unbarred fields and candidate operator grammar. The source extraction preserves the formal-star ambiguity and nonzero-SE rival; neither uniquely selects this completed K95 reference.",
+          "Source sections5/6/9 and the owned primitive-current audit admit full U(64,64) normal central iI varpi variations at fixed metric, epsilon and density. An additional quaternionic/Sp restriction is not silently imposed.",
+          "Native K95 southwest sigma=+1 and reciprocal c=-11/12 are authenticated separately from K77 sigma=-1. Changing sigma is retained as a sign control, not a transfer of K77 reality or geometry.",
+          "For scalar-zero hidden R, the complete right vertex has NW and SW terms; NE and SE have zero input. The independent barred one-form row is zero, so all NW terms pair to zero. The actual scalar SW receiver gives i*(8/3)/2=4i/3. The prior left-detector NW/NE cancellation does not apply.",
+          "All-weight scope is consistent with the owned normalized-time cancellation: raw z_a=gamma_a u_a has no scalar Wsharp factor on the eigenvector R. The surviving SW detector contains no chiral weight.",
+          "The independent row R3-dagger can be represented using either compatible Hermitian involution K without identifying a dynamical barred field with a physical Riesz dual. Rephasing is an admissible independent-field control only, not a physical probability rule.",
+          "The Jordan companion sign L/(2i omega) is correct. Conservation at two distinct positive times forces the quadratic norm coefficient zero; PSD then forces the admitted eigenpacket into the primal radical. Literal qR=0 is maintained.",
+          "The tangential constant-coefficient dual ODE with invertible A0 admits the scalar-only initial row, which need not remain scalar-only. The real compact annular cutoff gives the claimed Parseval integral. Compact spatial/time cutoffs preserve a nonzero response.",
+          "Normal primitive variation may leave the background one-way-closure family. The result is a free-reference polarized current, not baseline feedback, a full coupled 14D solution, fibre-integrated physical current, or empirical coupling.",
+          "A retained linear current must annihilate the primal quotient kernel. The actual nonzero right receiver therefore gives the stated conditional representative-dependence obstruction. Restricted bars/states, changed currents, time-dependent/non-multiplier norms and different owners remain explicit exits."
+        ],
+        "resolved_issues": [
+          {
+            "issue": "Opposite-Fourier-phase barred cutoff needed conjugation to justify absolute-square Parseval integrand.",
+            "resolution": "Final report sections2 and5 explicitly choose real-valued smooth cutoff chi.",
+            "status": "resolved"
+          }
+        ],
+        "verification_read": {
+          "exact_probe": "Inspected completed PASS evidence:64 new checks plus23 inherited witness checks=87. No probe rerun by reviewer.",
+          "lean": "Inspected seven finite declarations and parent PASS record. These prove finite algebra only, not the complete native geometry/PDE/domain argument. No Lean job run by reviewer.",
+          "hashes": "Independently recomputed all five final manifest hashes; all match."
+        },
+        "limitations": [
+          "Internal specialist review, not external certification or complete formal proof.",
+          "Source selects neither the tested stationary PSD form/domain nor retention of these physical probes/current.",
+          "No physics-ledger or source verdict promotion is licensed by this review."
+        ],
+        "integration_whitespace_note": {
+          "old_probe_sha256": "da55a6e9b10ce00bcebacfd6186b51154763d8a77f8b31d41de6fef710ed7451",
+          "new_probe_sha256": "361a95cf4ed75abbc6f60c0b281e27dee63b1278a4c59e6af6d3818f40f45f5b",
+          "verification": "Independently compared staged old probe with final worktree bytes: old equals new plus exactly one LF byte. New source retains its final newline. Only the extra trailing blank line was removed; all other manifest hashes remain unchanged. No mathematical re-derivation or rerun required."
+        }
+      },
+      {
+        "reviewer": "fermion_response_hostile_review",
+        "role": "independent hostile T1 reviewer",
+        "independent": true,
+        "contributed_to_result": false,
+        "accepted": true,
+        "blockers": [],
+        "basis_revision": "74f09100e3861121cbcfda47b0dbed1cfa9e42d9",
+        "artifact_hashes": {
+          "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29",
+          "tests/program-focus/positive_current_probe.py": "361a95cf4ed75abbc6f60c0b281e27dee63b1278a4c59e6af6d3818f40f45f5b",
+          "Lean/GUFormalization/FermionPositiveCurrent.lean": "1ac543020abe8510a492f830aac96dfd414c7bc5ff96f14eafe9b880db84dde6",
+          "lab/process/positive-current-certificates.json": "ec3978656783896e7882108d29b4783110b4b8cae86ef7bb3f40463d89066ae3",
+          "lab/process/bet-2plus1-positive-current.json#scientific_payload": "9e8d053539e73d3a9e556d5df721a896e7f618867a017bb8d028f291365193df"
+        },
+        "scope": "The declared existing K95-reference current-faithful stationary PSD multiplier quotient exclusion on admitted actual Jordan packets, retained independent scalar barred probes and normal primitive variations. Supplies the hostile T1 role only; not a source-level verdict.",
+        "scientific_json": {
+          "path": "lab/process/bet-2plus1-positive-current.json",
+          "reviewed_full_sha256": "d9933a82809490a4b60b7152fb434d0e695698dfef6e8faaa91b16e20c181ae2",
+          "scientific_payload_sha256": "9e8d053539e73d3a9e556d5df721a896e7f618867a017bb8d028f291365193df",
+          "excluded_top_level_keys": [
+            "status",
+            "verification"
+          ],
+          "canonicalization": "UTF-8 json.dumps(payload, sort_keys=True, separators=(comma,colon)), default ensure_ascii=True"
+        },
+        "checks": [
+          "Actual packet binding: the accepted native receiver has an open smooth angular patch and compact annular cutoffs. L/(2i omega) corrects the nonresonant term so (M-i omega)g=e exactly. Admission of e,g and their tested forward evolutions is explicit; finiteness alone is not used to assume a maximal form domain.",
+          "Unbounded-form challenge: stationary measurable PSD multipliers cancel the scalar frequency phase pointwise. Finite norms and PSD Cauchy-Schwarz control the mixed integral. Conservation at two positive times forces Q(e)=0 and then the entire primal radical condition. No bounded-equivalent norm, negative time or physical Hamiltonian premise is smuggled in. The alternate Fatou argument states its stronger all-forward-time domain assumption.",
+          "Right-versus-left challenge: this is V(R,0), not the previous barR V o detector. The independent scalar density row gives i sigma norm(R3)^2/d3=4i/3 for native sigma=+1,d3=2,norm(R3)^2=8/3. No barred Riesz law is assumed.",
+          "Complete-current and sign challenge: NW is included but paired with zero barred one-form row; NE and SE have zero primal input. The K95 southwest plus and reciprocal SE minus11/12 port is separated from K77. The SW detector has no chiral weights; prior normalized transport leaves hidden covariant R unchanged and transports the scalar coordinate invertibly. The K-form controls realize the same independent row, not a dynamical conjugacy constraint.",
+          "Integrated detection: with opposite Fourier phase and p=bar-row A0, formal duality gives p_dot=-pM. Compact-Fourier scalar initial rows therefore extend as free dual solutions. Real chi gives the fixed-sign Parseval integral, spatial cutoffs preserve nonzero pairing, and continuity permits a compact forward-time test. The barred row need not remain scalar-only.",
+          "Counterexamples retained: qR=0, so a nontrivial PSD Jordan quotient can preserve literal observation. A changed current can descend. Restricted bars, omitted normal variations, smaller primal domain, time-dependent forms, frequency-mixing topology, indefinite forms or changed completed operators each leave the declared exclusion class.",
+          "Current/source boundary: normal central primitive variations are allowed in the held full-parent grammar, but can leave the background one-way family. The result is a tangential-reference polarized response density, not an ambient finite-fibre action integral, gauge-invariant physical scattering amplitude, fully coupled solution, or imposter-family conversion. Unperturbed observed evolution remains autonomous.",
+          "Final formatting-only reseal: the staged prior probe matches its previously accepted SHA256. Current bytes are exactly that file minus one final blank newline, and Python ASTs are identical. Report, Lean, certificate and scientific payload hashes remain unchanged. No re-derivation or test rerun was needed."
+        ],
+        "controls_inspected": [
+          "Native receiver/normal Gram, both SW signs, horizontal zero, full q response and phase-rotated real coefficient.",
+          "Nontrivial PSD quotient preserving observation; changed current descending; ordinary oscillatory positive evolution; time-dependent transported positive form.",
+          "Seven finite Lean kernels cover conservation, current factorization and receiver arithmetic only."
+        ],
+        "limits": [
+          "No probe replay, heavy computation or Lean build was run by this reviewer. The 87 exact checks and seven Lean checks are lead execution evidence; code and scope were inspected.",
+          "Native packet geometry, multiplier domain and integrated-current arguments are written and reviewed, not fully formalized in Lean.",
+          "No source-selected physical Riesz law, Hilbert norm, BRST quotient, positive energy, normal-L2 profile, finite ambient integral, physical charge or third-family coupling is established.",
+          "This is not an all-quantization or GU no-go. The physical source/domain/current bridge remains conditional; the named alternative premises remain open.",
+          "Lane-C retention is preserved. No automatic matrix/ledger absorption, external-data conclusion, publication permission or external expert certification follows.",
+          "Follow-through rankings and Joe28g opportunity notes are operational context, not new mathematical or empirical claims certified by this review."
+        ]
+      }
+    ],
+    "gates": {},
+    "artifact_hashes": {
+      "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29",
+      "tests/program-focus/positive_current_probe.py": "361a95cf4ed75abbc6f60c0b281e27dee63b1278a4c59e6af6d3818f40f45f5b",
+      "Lean/GUFormalization/FermionPositiveCurrent.lean": "1ac543020abe8510a492f830aac96dfd414c7bc5ff96f14eafe9b880db84dde6",
+      "lab/process/positive-current-certificates.json": "ec3978656783896e7882108d29b4783110b4b8cae86ef7bb3f40463d89066ae3",
+      "lab/process/bet-2plus1-positive-current.json#scientific_payload": "9e8d053539e73d3a9e556d5df721a896e7f618867a017bb8d028f291365193df"
+    },
+    "independence_note": "Prior selection scout fermion_response_native_review recused for contributing the proof architecture; fresh source_falsifier_review filled native acceptance. Three wave contributors did not accept their own work."
+  },
+  "effect_line": "Applied conditional LC quotient/current evidence; why: test a live escape with independent bars; authority standing goal and Joe28e/f; no policy, ledger verdict, physical choice or prediction change. Later automated effect not yet observed."
+}

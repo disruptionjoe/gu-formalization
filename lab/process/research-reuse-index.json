@@ -3935,6 +3935,72 @@
         "receipt_ref": "lab/process/two-plus-one-resonant-current.json#verification",
         "scope": "110 exact controls; written weighted and band-limited paired-solution argument; physical admission not proved."
       }
+    },
+    {
+      "id": "bet-2plus1-positive-current-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+      "tested_statement": "The admitted actual fermion Jordan eigenpacket is radical for every finite stationary conserved PSD multiplier form in the declared class. Its unchanged right primitive current against retained independent scalar bars and normal central variations is nonzero (+4i/3 in native K95). Thus the current does not descend, although literal observation does. This is a reference quotient-class exclusion, not a source or physical-family verdict.",
+      "signature": {
+        "object": "Positive radical quotient and full primitive fermion current",
+        "carrier": "Actual K95 weighted-reference Jordan packets and independent scalar density duals",
+        "convention": "SW sigma+1; stationary PSD multipliers, real annular cutoffs, normal central probes",
+        "class": "Completed K95 F=U=0,b=H weighted wedge/reciprocal-SE reference; nonzero constant real chiral weights. Stationary measurable PSD Fourier multiplier form finite on an admitted compact-annular Jordan module and conserved at two forward times; primal radical quotient, unchanged current and independent scalar barred probes/normal full-parent central variations retained.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/bet-2plus1-local-complement-2026-11-27.md",
+          "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
+          "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+          "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+          "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
+          "explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md",
+          "lab/process/fermion-response-certificates.json",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/bet-2plus1-positive-current.json#status",
+      "source_bridge_ref": "lab/process/bet-2plus1-positive-current.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/positive-current-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/positive_current_probe.py",
+        "Lean/GUFormalization/FermionPositiveCurrent.lean"
+      ],
+      "survivors_ref": "lab/process/bet-2plus1-positive-current.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-2plus1-positive-current.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+            "sha256": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29"
+          },
+          {
+            "path": "tests/program-focus/positive_current_probe.py",
+            "sha256": "da55a6e9b10ce00bcebacfd6186b51154763d8a77f8b31d41de6fef710ed7451"
+          },
+          {
+            "path": "Lean/GUFormalization/FermionPositiveCurrent.lean",
+            "sha256": "1ac543020abe8510a492f830aac96dfd414c7bc5ff96f14eafe9b880db84dde6"
+          },
+          {
+            "path": "lab/process/positive-current-certificates.json",
+            "sha256": "ec3978656783896e7882108d29b4783110b4b8cae86ef7bb3f40463d89066ae3"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/positive_current_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-2plus1-positive-current.json#verification",
+        "scope": "87 exact controls;7 finite Lean cores; native packet/domain proof separately reviewed. LC only."
+      }
     }
   ]
 }
