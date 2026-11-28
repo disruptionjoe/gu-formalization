@@ -739,3 +739,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Scalaron–tensor finite core
 
 `Lean/GUFormalization/ScalaronTensor.lean` checks 11 algebra and sign statements. PDE recovery, integrals and physical interpretation remain reviewed prose in `explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md`.
+
+## 2026-11-28 — Static gravity finite core
+
+`Lean/GUFormalization/StaticGravity.lean` checks12finite algebra/sign statements; elliptic regularity,point-source andphysicalinference remain reviewed prose in `explorations/conditional-build/wedge-static-gravity-2026-11-28.md`.

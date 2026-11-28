@@ -3644,3 +3644,7 @@ consistency workflow.
 ## 2026-11-28 — Scalaron–tensor coupling
 
 `explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md` and `lab/process/wedge-scalaron-tensor-coupling.json` derive the same-action source and its quadratic future-bounded tensor relation. Physical admission and all-orders closure remain open.
+
+## 2026-11-28 — Static gravity
+
+`explorations/conditional-build/wedge-static-gravity-2026-11-28.md` and `lab/process/wedge-static-gravity.json` test same-owner Newton/light response and local source matching; physical reduction/source validity remains conditional.

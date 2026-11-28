@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 67,
+      "runs": 68,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 146,
+    "count": 147,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4091,6 +4091,15 @@
       "counter_after": 146,
       "lane": "LB-CLASS",
       "selection": "Same-action interaction across existing coefficient family; no new action or bet debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-static-gravity",
+      "counter_before": 146,
+      "counter_after": 147,
+      "lane": "LB-CLASS",
+      "selection": "Same-owner static correspondence across existing coefficient class; no new action or bet debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7109,6 +7118,15 @@
       "remaining": "Source-selected physical admission of the reduced action and interacting scalar/tensor state domain; no full nonlinear closure.",
       "physical_choices_added": 0,
       "not_a_new_free_choice": "Quadratic tensor correction is determined by admitted scalar data; no physical domain adopted."
+    },
+    "wedge_static_gravity_2026_11_28": {
+      "ref": "lab/process/wedge-static-gravity.json",
+      "source_fixed": "Printed action/observation grammar",
+      "source_constrained": "Physical current/state and induced metric interpretation",
+      "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
+      "remaining": "Same-owner physical matter/clock coupling and validity of the leading reduction on the high spatial-momentum domain.",
+      "physical_choices_added": 0,
+      "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7989,5 +8007,19 @@
     ],
     "next": "Rank extension to nonzero output tensor modes and interaction-compatible physical domains against actual gauge/current or neutral-incidence bridges. Reuse this vertex and existing arbitrary-source causal obstruction; do not claim a future integral alone proves acausality.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_static_gravity_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The nondegenerate wedge class has fourth-order short-distance response with fixed principal slip 11/23; an ordinary point monopole has a bounded repulsive cusp for positive alpha and kappa, not a Newton 1/r field",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select this finite-reference leading metric action, its minimal physical matter coupling or its validity at arbitrarily short distances. The result tests the existing repaired reduction under those explicit premises."
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "lab/process/wedge-static-gravity.json"
+    ],
+    "next": "Counter147 discovery-bet slot per unchangedcadence. Thereafter compare an actual source/current and reduction-validity bridge, a controlled finite-radius response/interior matching, and nonzero-output coupled scalar-tensor graph; do not repeat generic static pole signs or infer a cutoff from the temporal EFT test.",
+    "verdict_effect": "No source,scientificcell/intersection or ledger verdict change."
   }
 }

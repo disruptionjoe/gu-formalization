@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "9a38c18d0d04190b1249a815acf8e4afbfd0b8c7",
+  "basis_revision": "44301c23dee1536b63d6a99cddc18a5664ae93f7",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "73d0b4396f41d8fd92ea731019c006d4ddef97c041d8aa45b6ee7cd29194f31f"
+      "sha256": "21783a1b0f0c2e961473cee64a35131b728d4918928999def9f4fee4a1711a21"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -319,6 +319,10 @@
     {
       "ref": "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
       "sha256": "08226201d0e2be5f23d4bd94ee3c2506814ae4ec7927e3e83151c690d74e9d1d"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "sha256": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276"
     }
   ],
   "pillars": [
@@ -2224,5 +2228,19 @@
     ],
     "next": "Rank extension to nonzero output tensor modes and interaction-compatible physical domains against actual gauge/current or neutral-incidence bridges. Reuse this vertex and existing arbitrary-source causal obstruction; do not claim a future integral alone proves acausality.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_static_gravity_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The nondegenerate wedge class has fourth-order short-distance response with fixed principal slip 11/23; an ordinary point monopole has a bounded repulsive cusp for positive alpha and kappa, not a Newton 1/r field",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select this finite-reference leading metric action, its minimal physical matter coupling or its validity at arbitrarily short distances. The result tests the existing repaired reduction under those explicit premises."
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "lab/process/wedge-static-gravity.json"
+    ],
+    "next": "Counter147 discovery-bet slot per unchangedcadence. Thereafter compare an actual source/current and reduction-validity bridge, a controlled finite-radius response/interior matching, and nonzero-output coupled scalar-tensor graph; do not repeat generic static pole signs or infer a cutoff from the temporal EFT test.",
+    "verdict_effect": "No source,scientificcell/intersection or ledger verdict change."
   }
 }

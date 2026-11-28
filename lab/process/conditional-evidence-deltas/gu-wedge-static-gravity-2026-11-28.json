@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-STATIC-GRAVITY-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1b",
+    "LT-GR2e",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+    "lab/process/wedge-static-gravity.json"
+  ],
+  "source_disposition": "The source does not select this finite-reference leading metric action, its minimal physical matter coupling or its validity at arbitrarily short distances. The result tests the existing repaired reduction under those explicit premises.",
+  "claim_ceiling": "Local linear full4D static source response; no physical reduction validity,global inverse,measuredPPN or sourceGUverdict.",
+  "proposed_effect": {
+    "summary": "Attach static source susceptibility,contact obstruction andfinite-source/Einstein-exterior survivors;verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only;retain verdict,target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1b:repaired-equation",
+    "LT-GR2e:physical-observable-dictionary",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

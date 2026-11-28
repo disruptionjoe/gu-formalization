@@ -397,3 +397,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Scalaron–tensor finite core
 
 `GUFormalization/ScalaronTensor.lean` checks 11 algebra and sign statements. PDE recovery, integrals and physical interpretation remain reviewed prose in `explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md`.
+
+## 2026-11-28 — Static gravity finite core
+
+`GUFormalization/StaticGravity.lean` checks12finite algebra/sign statements; elliptic regularity,point-source andphysicalinference remain reviewed prose in `explorations/conditional-build/wedge-static-gravity-2026-11-28.md`.

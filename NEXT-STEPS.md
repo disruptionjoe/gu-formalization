@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Static gravity correspondence
+
+[Result](explorations/conditional-build/wedge-static-gravity-2026-11-28.md) · [Evidence](lab/process/wedge-static-gravity.json). Full reduced static principal response scales as k^-4, with slip11/23. An ordinary point monopole has a bounded cusp; a punctured Einstein vacuum exterior remains a different source-completion problem.50exactcontrols/replay and12finiteLeanlemmas; local PDE and scope reviewed independently. No measuredPPN,source orledgerverdict change.
+
 ## 2026-11-28 — Scalaron–tensor interaction
 
 [Result](explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md) · [Evidence](lab/process/wedge-scalaron-tensor-coupling.json). The retained scalaron forces mean tensor curvature at quadratic order. Zero mean cosmological-Einstein-curvature data produce a growing response; a determined quadratic initial-data relation cancels it in this channel. Validation: 45 exact controls and replay, 11 finite Lean lemmas and independent T1 review. Full nonlinear closure, physical admission and source interpretation remain open; verdicts unchanged.

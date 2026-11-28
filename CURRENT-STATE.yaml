@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 9a38c18d0d04190b1249a815acf8e4afbfd0b8c7
+revision_basis: 44301c23dee1536b63d6a99cddc18a5664ae93f7
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,24 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_static_gravity_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: The nondegenerate wedge class has fourth-order short-distance response with fixed principal
+    slip 11/23; an ordinary point monopole has a bounded repulsive cusp for positive alpha and kappa,
+    not a Newton 1/r field
+  source_bridge:
+    status: conditional
+    reason: The source does not select this finite-reference leading metric action, its minimal physical
+      matter coupling or its validity at arbitrarily short distances. The result tests the existing repaired
+      reduction under those explicit premises.
+  evidence:
+  - explorations/conditional-build/wedge-static-gravity-2026-11-28.md
+  - lab/process/wedge-static-gravity.json
+  next: Counter147 discovery-bet slot per unchangedcadence. Thereafter compare an actual source/current
+    and reduction-validity bridge, a controlled finite-radius response/interior matching, and nonzero-output
+    coupled scalar-tensor graph; do not repeat generic static pole signs or infer a cutoff from the temporal
+    EFT test.
+  verdict_effect: No source,scientificcell/intersection or ledger verdict change.
 wedge_scalaron_tensor_coupling_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: A future-decaying scalar wave forces growing tensor curvature from zero mean cosmological-Einstein-curvature

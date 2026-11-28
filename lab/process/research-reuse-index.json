@@ -4390,6 +4390,70 @@
         "receipt_ref": "lab/process/wedge-scalaron-tensor-coupling.json#verification",
         "scope": "45 finite controls,11 Lean cores; continuum recovery/integrals reviewed in prose, not a physical prescription."
       }
+    },
+    {
+      "id": "wedge-static-gravity-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "tested_statement": "The nondegenerate wedge class has fourth-order short-distance response with fixed principal slip 11/23; an ordinary point monopole has a bounded repulsive cusp for positive alpha and kappa, not a Newton 1/r field",
+      "signature": {
+        "object": "Static Newton/light susceptibility and local source matching",
+        "carrier": "LeadingK95wedge4D metric with conserved static source",
+        "convention": "E=kappaT;actualdSrows;regular stationarygauge;no derivative-delta contacts",
+        "class": "Existing leading positive-reference K95 four-dimensional wedge coefficient family, de Sitter background, linear static conserved ordinary source, declared minimal matter metric and local distributional source completion",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+          "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+          "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-static-gravity.json#status",
+      "source_bridge_ref": "lab/process/wedge-static-gravity.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/static-gravity-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/static_gravity_probe.py",
+        "Lean/GUFormalization/StaticGravity.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-static-gravity.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-static-gravity.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+            "sha256": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276"
+          },
+          {
+            "path": "tests/program-focus/static_gravity_probe.py",
+            "sha256": "f07be202f12c56c9fb75aa808fdf01ce4cc34ff83fbd15ca94792e97e2f67f4c"
+          },
+          {
+            "path": "Lean/GUFormalization/StaticGravity.lean",
+            "sha256": "ff7249718f625c7da6c343c3de1cf1828a8829f8677b6d4b3399562efa44fc6f"
+          },
+          {
+            "path": "lab/process/static-gravity-certificates.json",
+            "sha256": "24bd93f5f4e30d8dc90a487d3f65e57c242933563ddca84c47462e4394bf9b01"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/static_gravity_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-static-gravity.json#verification",
+        "scope": "50finitecontrols,12Leanlemmas; localparametrix/physicalscope reviewed prose."
+      }
     }
   ]
 }
