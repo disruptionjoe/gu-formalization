@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "0bac757a5da054b2ae9a6150893146053451dfee",
+  "basis_revision": "875fffaf3cdd1c1e7be99e9d8e67112b55196f2f",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "c5331254f2f6ac8b13dbd8322cf2d1c0df6827693eb87b056c31e82bda51fe59"
+      "sha256": "fffadf9b64374455bc76f54df588a06b1e05f49d0d0163d2183613aff50b7a8e"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -303,6 +303,10 @@
     {
       "ref": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
       "sha256": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97"
+    },
+    {
+      "ref": "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
+      "sha256": "a1d43c79a4242371f6ae94a6eb54bef9b68be7cc04153a046d7f3450ca1ef941"
     }
   ],
   "pillars": [
@@ -592,10 +596,10 @@
         },
         "class": {
           "attributed_status": "Scoped observation/grading classes with explicit survivors",
-          "closed": "Literal gamma-kernel transport and frozen spin-only descent fail; simultaneous geometric form-plus-spin q covariance succeeds. Separately, LC internal evidence excludes exact orthogonal two-sided closure at nonzero II throughout the complete weighted unitary/chiral realization; it does not require source effective chirality to be exact autonomy.",
-          "open": "Actual weak/current projector, compatible physical carrier and operator/domain; integer counts additionally need a graded Fredholm realization. Closed-base absolute topology is discharged; fixed-J, prescribed connection/end data and physical selection remain.",
+          "closed": "Literal gamma-kernel transport and frozen spin-only descent fail; simultaneous geometric form-plus-spin q covariance succeeds. Separately, LC internal evidence excludes exact orthogonal two-sided closure at nonzero II throughout the complete weighted unitary/chiral realization; it does not require source effective chirality to be exact autonomy. Balanced same-phase elimination cannot create a fixed charge-two term; owned doubled K77 reality graphs preserve phase and do not supply a physical Majorana condition.",
+          "open": "Actual weak/current projector, compatible physical carrier and operator/domain; integer counts additionally need a graded Fredholm realization. Closed-base absolute topology is discharged; fixed-J, prescribed connection/end data and physical selection remain. Native neutral parent permission survives; observed particle/conjugate and physical-current/state bridge remains.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Use the supplied geometric q and preserved one-way survivor; no F/U or chiral-weight census. A physical inference needs the actual barred/current/domain bridge, not assumed exact autonomy.",
+          "cheapest_next": "Test a supplied actual observed neutral incidence and physical-current restriction; do not repeat generic Majorana permissions or phase algebra.",
           "evidence_refs": [
             "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
             "explorations/conditional-build/native-descending-grading-classification-2026-11-21.md",
@@ -605,7 +609,8 @@
             "lab/process/bet-2plus1-unitary-dual-closure.json",
             "explorations/conditional-build/normal-sm-global-quotient-2026-11-27.md",
             "explorations/conditional-build/closed-spin-normal-reduction-2026-11-27.md",
-            "explorations/conditional-build/normal-sm-characteristic-constraints-2026-11-27.md"
+            "explorations/conditional-build/normal-sm-characteristic-constraints-2026-11-27.md",
+            "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md"
           ],
           "positive_fit": "Paired real normal sectors and canonical principal observation quotients are established at their scopes. Weighted b=H one-way q closure remains an explicit survivor. Constructed fixedSpin/freeJ normalH has globalmu6quotient and associatedgeometricq descent; physicalconnection/current notselected. Absolute normal U(3,2) and free-positive-J fixed-Spin special-unitary existence now holds for every admitted spin Lorentz base, including closed ones; the retained integral square condition is automatically soluble. Geometric rank3/rank2 Chern data are now correlated with p1TX; no family index follows.",
           "two_plus_one_current_data_2026_11_28": {
@@ -2108,6 +2113,20 @@
       "lab/process/wedge-observable-bridge.json"
     ],
     "next": "Counter142 ordinary B: prioritize a bounded source-native neutrino bilinear-permission/current audit against an actual retained gauge-lift bridge. Do not fit the vacuum w_kin history or repeat generic signed-moment arguments. A gravity prediction requires a source-selected physical state and same-owner matter/clock/current map; keep all existing obstruction tests attached.",
+    "verdict_effect": "No source, scientific matrix-cell or physics-ledger verdict change."
+  },
+  "fermion_phase_and_majorana_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Derivative support has two slot phases; any nonzero joining cell leaves one common phase; doubled reality graphs and compatible Schur elimination preserve it, so neither provides physical Majorana selection",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Released operator support is authenticated, but its physical neutrino, charge and reality/domain interpretation is not selected by the source"
+    },
+    "evidence": [
+      "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
+      "lab/process/fermion-phase-and-majorana.json"
+    ],
+    "next": "Counter143 mandatory LC: select the active bet with most time remaining. Afterward compare a concrete physical neutrino/current incidence, actual retained gauge lift and source-required alternatives; no repeat phase or generic Majorana census.",
     "verdict_effect": "No source, scientific matrix-cell or physics-ledger verdict change."
   }
 }

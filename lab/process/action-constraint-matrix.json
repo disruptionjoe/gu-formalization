@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 64,
+      "runs": 65,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 142,
+    "count": 143,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4055,6 +4055,15 @@
       "counter_after": 142,
       "lane": "LB-CLASS",
       "selection": "Existing coefficient class and typed conditional reference bridge, no new action or bet debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "fermion-phase-and-majorana",
+      "counter_before": 142,
+      "counter_after": 143,
+      "lane": "LB-CLASS",
+      "selection": "Source grammar and conditional physical bridge, no new action or bet debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7041,6 +7050,14 @@
       "already_owned": "Observed Hilbert stress and matter-shell Ward construction, still at its own reconstruction owner.",
       "remaining": "Physical same-owner matter/current, clock and state identification; retained gauge lift and partial-elimination operator.",
       "physical_choices_added": 0
+    },
+    "fermion_phase_and_majorana_2026_11_28": {
+      "ref": "lab/process/fermion-phase-and-majorana.json",
+      "source_fixed": "Independent fields and candidate row/column support p46eq9.16-20.",
+      "source_constrained": "Connection-curvature and prospective seesaw roles, not a selected neutrino realization.",
+      "repo_chosen": "Local density/adjoint and optional K77 graphs held only as declared conditional classes.",
+      "remaining": "Observed neutrino particle/conjugate incidence and physical phase/current/state map; common fermion phase is not established as lepton number.",
+      "physical_choices_added": 0
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -7878,6 +7895,20 @@
       "lab/process/wedge-observable-bridge.json"
     ],
     "next": "Counter142 ordinary B: prioritize a bounded source-native neutrino bilinear-permission/current audit against an actual retained gauge-lift bridge. Do not fit the vacuum w_kin history or repeat generic signed-moment arguments. A gravity prediction requires a source-selected physical state and same-owner matter/clock/current map; keep all existing obstruction tests attached.",
+    "verdict_effect": "No source, scientific matrix-cell or physics-ledger verdict change."
+  },
+  "fermion_phase_and_majorana_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Derivative support has two slot phases; any nonzero joining cell leaves one common phase; doubled reality graphs and compatible Schur elimination preserve it, so neither provides physical Majorana selection",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Released operator support is authenticated, but its physical neutrino, charge and reality/domain interpretation is not selected by the source"
+    },
+    "evidence": [
+      "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
+      "lab/process/fermion-phase-and-majorana.json"
+    ],
+    "next": "Counter143 mandatory LC: select the active bet with most time remaining. Afterward compare a concrete physical neutrino/current incidence, actual retained gauge lift and source-required alternatives; no repeat phase or generic Majorana census.",
     "verdict_effect": "No source, scientific matrix-cell or physics-ledger verdict change."
   }
 }

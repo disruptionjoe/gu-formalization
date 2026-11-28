@@ -727,3 +727,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Wedge observable finite algebra
 
 `Lean/GUFormalization/WedgeObservable.lean` checks9 finite sign, crossing-density, moment and Gram lemmas. Targeted single-thread check passed; local existence, full metric/source typing and physical admission are separately reviewed in `explorations/conditional-build/wedge-observable-bridge-2026-11-28.md`.
+
+## 2026-11-28 — Fermion phase finite core
+
+`Lean/GUFormalization/FermionPhase.lean` checks8 finite charge, phase and scalar Schur lemmas. Targeted single-thread check; written operator/source/domain scope in `explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md`.

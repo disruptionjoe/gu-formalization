@@ -4135,6 +4135,72 @@
         "receipt_ref": "lab/process/wedge-observable-bridge.json#verification",
         "scope": "56 exact controls,9 finite Lean; no global cosmology or physical gauge transfer."
       }
+    },
+    {
+      "id": "fermion-phase-and-majorana-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
+      "tested_statement": "Derivative support has two slot phases; any nonzero joining cell leaves one common phase; doubled reality graphs and compatible Schur elimination preserve it, so neither provides physical Majorana selection",
+      "signature": {
+        "object": "Printed phase graph and reality/current/reduction compatibility",
+        "carrier": "Independent form/scalar Dirac spinors and bars",
+        "convention": "Source row reversal, fixed neutral bosons; K77 graphs distinct from K95",
+        "class": "Complex-linear first-order realizations of the released four-field grammar with fixed bosons and nonzero declared arrows; common-phase-compatible density, local K77 doubled graphs, and complex-linear invariant-domain reductions where explicitly assumed",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "lab/active-research/joe-directed/majorana-126-neutrino/sn1-observed-neutrino-mass-pencil-2026-08-16.md",
+          "lab/active-research/joe-directed/majorana-126-neutrino/sn2-neutral-reality-charge-admissibility-2026-08-16.md",
+          "lab/active-research/joe-directed/majorana-126-neutrino/sn3-source-slot-neutral-line-incidence-classifier-2026-08-16.md",
+          "lab/active-research/joe-directed/majorana-126-neutrino/sn4-descent-receipt-archaeology-2026-08-17.md",
+          "explorations/conditional-build/source-adjoint-spinless-placement-2026-11-26.md",
+          "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/fermion-phase-and-majorana.json#status",
+      "source_bridge_ref": "lab/process/fermion-phase-and-majorana.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/fermion-phase-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/fermion_phase_probe.py",
+        "Lean/GUFormalization/FermionPhase.lean"
+      ],
+      "survivors_ref": "lab/process/fermion-phase-and-majorana.json#survivors",
+      "reopen_condition_ref": "lab/process/fermion-phase-and-majorana.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
+            "sha256": "a1d43c79a4242371f6ae94a6eb54bef9b68be7cc04153a046d7f3450ca1ef941"
+          },
+          {
+            "path": "tests/program-focus/fermion_phase_probe.py",
+            "sha256": "439c662c8bfcf366c103c04c21a43ca0d81be85dc5d1b41809feba4aa08dcb1d"
+          },
+          {
+            "path": "Lean/GUFormalization/FermionPhase.lean",
+            "sha256": "8fffe85fe222b4f55eca288cbb29c1b1a16580aa675f75e0941b26beb325486b"
+          },
+          {
+            "path": "lab/process/fermion-phase-certificates.json",
+            "sha256": "c5327ff622f03d73c1047b9876f747b6eff2e5a9eb9dd10d6c2f28a737af4cf2"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/fermion_phase_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/fermion-phase-and-majorana.json#verification",
+        "scope": "38 exact controls,64 support strata,8 finite Lean; no physical neutrino or quantum charge theorem."
+      }
     }
   ]
 }

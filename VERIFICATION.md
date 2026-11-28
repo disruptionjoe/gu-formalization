@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Fermion phase and physical Majorana bridge
+
+[Result](explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md) · [Evidence](lab/process/fermion-phase-and-majorana.json). Exact source support retains a common phase; both owned doubled reality graphs and compatible elimination preserve it. The physical neutrino/current incidence remains unselected.38 exact controls including64 support strata and8 finite Lean cores; independent review in evidence. No source/ledger verdict or physical choice change.
+
 ## 2026-11-28 — Wedge observable and reference bridge
 
 [Result](explorations/conditional-build/wedge-observable-bridge-2026-11-28.md) · [Evidence](lab/process/wedge-observable-bridge.json). Full constrained fluid histories in the existing wedge class admit both signs of 1+w_DE and both crossing directions under one fixed conditional clock/reference. A shared-profile kinetic term vanishes at zero reference mass; the two-profile form is indefinite on a non-null polarization, without an actual GU gauge-carrier identification. 56 exact controls and9 finite Lean cores; independent T1 review recorded in evidence. No source/ledger verdict or physical choice change.

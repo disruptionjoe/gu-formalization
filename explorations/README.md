@@ -5278,3 +5278,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Wedge observable bridge
 
 `explorations/conditional-build/wedge-observable-bridge-2026-11-28.md` and `lab/process/wedge-observable-bridge.json` classify conditional matter histories and shared-reference kinetic costs. No data fit, native gauge kill or verdict change.
+
+## 2026-11-28 — Fermion phase bridge
+
+`explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md` and `lab/process/fermion-phase-and-majorana.json` classify source phase support and conditional reality/current/elimination. No neutrino mass prediction.

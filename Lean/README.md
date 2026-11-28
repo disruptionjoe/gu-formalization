@@ -385,3 +385,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Wedge observable finite algebra
 
 `GUFormalization/WedgeObservable.lean` checks9 finite sign, crossing-density, moment and Gram lemmas. Targeted single-thread check passed; local existence, full metric/source typing and physical admission are separately reviewed in `explorations/conditional-build/wedge-observable-bridge-2026-11-28.md`.
+
+## 2026-11-28 — Fermion phase finite core
+
+`GUFormalization/FermionPhase.lean` checks8 finite charge, phase and scalar Schur lemmas. Targeted single-thread check; written operator/source/domain scope in `explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md`.

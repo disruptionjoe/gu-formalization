@@ -136,6 +136,11 @@
       "delta_id": "GU-WEDGE-OBSERVABLE-BRIDGE-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-observable-bridge-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-FERMION-PHASE-MAJORANA-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-fermion-phase-and-majorana-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

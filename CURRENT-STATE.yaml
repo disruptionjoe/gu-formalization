@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 0bac757a5da054b2ae9a6150893146053451dfee
+revision_basis: b29e4abb260bcd57d049b8988999f7a7f62e0b14
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+fermion_phase_and_majorana_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Derivative support has two slot phases; any nonzero joining cell leaves one common phase;
+    doubled reality graphs and compatible Schur elimination preserve it, so neither provides physical
+    Majorana selection
+  source_bridge:
+    status: conditional
+    reason: Released operator support is authenticated, but its physical neutrino, charge and reality/domain
+      interpretation is not selected by the source
+  evidence:
+  - explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md
+  - lab/process/fermion-phase-and-majorana.json
+  next: 'Counter143 mandatory LC: select the active bet with most time remaining. Afterward compare a
+    concrete physical neutrino/current incidence, actual retained gauge lift and source-required alternatives;
+    no repeat phase or generic Majorana census.'
+  verdict_effect: No source, scientific matrix-cell or physics-ledger verdict change.
 wedge_observable_bridge_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Every positive-moment wedge admits both signs of 1+w_DE and both transverse crossing directions

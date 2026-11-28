@@ -1,0 +1,71 @@
+{
+  "checks": 38,
+  "all_pass": true,
+  "controls": {
+    "source row order custody": true,
+    "source column order custody": true,
+    "source derivative locations custody": true,
+    "derivative rank two": true,
+    "plus component charge": true,
+    "minus component charge": true,
+    "wrong unreversed rows detected": true,
+    "all sixty four cross support strata": true,
+    "common charge survives all source cells": true,
+    "balanced southeast never removes common phase": true,
+    "eight independent field phases derivative rank six": true,
+    "eight independent field phases generic rank seven": true,
+    "southeast diagonal positions connect opposite names": true,
+    "southeast off diagonal positions preserve components": true,
+    "full central vertex including SW": true,
+    "coefficient adjoint mutant fails full vertex": true,
+    "local phase variation full operator": true,
+    "density Ward product identity": true,
+    "omitting NW changes current": true,
+    "Schur both sides ordered": true,
+    "matrix order mutant detected": true,
+    "effective bilinear phase preserved": true,
+    "nonzero southeast same phase": true,
+    "singular heavy block detected": true,
+    "full reduced vertex differentiates inverse": true,
+    "omitted inverse derivative detected": true,
+    "symmetric graph phase covariance": true,
+    "symmetric doubled exchange squares one": true,
+    "skew horn line graph phase covariance": true,
+    "skew horn line doubled exchange squares one": true,
+    "single real locus not phase invariant": true,
+    "quaternionic single fixed vector obstruction core": true,
+    "same charge pair coefficient changes": true,
+    "charge minus two compensator restores coefficient": true,
+    "opposite charge Grassmann pair survives": true,
+    "central adjoint coefficient neutral": true,
+    "conjugating observation fails same-charge intertwining": true,
+    "real part observation fails complex linearity": true
+  },
+  "support_strata": 64,
+  "derivative_null_basis": [
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "generic_null_basis": [
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "dependencies": {
+    "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b",
+    "lab/active-research/joe-directed/majorana-126-neutrino/sn2-neutral-reality-charge-admissibility-2026-08-16.md": "36a989bb66effe3b70f88ab1b15f83991d18ad1317df78d6b355795a90ee1de3"
+  }
+}
