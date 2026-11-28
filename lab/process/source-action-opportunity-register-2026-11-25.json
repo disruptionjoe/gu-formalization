@@ -4265,7 +4265,7 @@
       "joe_direct_chat_2026_11_28_b",
       "joe_direct_chat_2026_11_28_c"
     ],
-    "status": "considerations_retained_source_checks_pending",
+    "status": "bounded_assessment_complete_physical_adapter_open",
     "evidence_status": "User-supplied hypotheses and sibling pointers, not independently verified transfers",
     "items": [
       {
@@ -4301,7 +4301,8 @@
       "Sibling import adjudication already consumed; compute only changed applicability"
     ],
     "no_import_rule": "Sibling statements are evidence until independently reverified; no arrow, sign,chirality orsigma identity assumed. No new physical choice or verdict by consideration.",
-    "selection_note": "After completed quickwin6/7, highest-ranked executable bounded adapter; source checks and physical transfer still pending, not a derived arrow or new choice."
+    "selection_note": "After completed quickwin6/7, highest-ranked executable bounded adapter; source checks and physical transfer still pending, not a derived arrow or new choice.",
+    "assessment_ref": "lab/process/arrow-admissibility-observer-bit.json"
   },
   "kinematic_comparison_residual_2026_11_28": {
     "status": "bounded_comparison_complete",
@@ -4311,5 +4312,15 @@
     ],
     "actual_delta": "Shared one-family fit separated from source-distinct geometric construction and unbuilt unique physical observable; 2025 comparator identity corrected; typed residual count not comparable.",
     "next": "Bounded Joe28b/c arrow adapter under normal selection: distinguish existence/orientation, finite-time reversibility and matched record/absorber accounting. No new CW closure iteration or choice adoption."
+  },
+  "observer_single_bit_2026_11_28_d": {
+    "authority": "joe_direct_chat_2026_11_28_d",
+    "status": "bounded_assessment_complete_interpretation_retained",
+    "evidence": [
+      "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+      "lab/process/arrow-admissibility-observer-bit.json"
+    ],
+    "result": "Mere section presence does not force temporal prescription in the audited benchmark; reference freedom is richer than sign; full physical symmetry and common selector unbuilt.",
+    "revival": "A specified physical observer/state/reference mechanism, source citation or explicit observable/control bridge; richer than a renamed presence flag."
   }
 }

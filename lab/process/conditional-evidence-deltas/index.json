@@ -101,6 +101,11 @@
       "delta_id": "GU-KINEMATIC-COMPARISON-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-kinematic-comparison-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-ARROW-ADMISSIBILITY-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-arrow-admissibility-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

@@ -3574,6 +3574,61 @@
         "receipt_ref": "lab/process/kinematic-comparison-residual.json#verification",
         "scope": "Provenance/reporting controls, not mathematical proof or universal absence assertion."
       }
+    },
+    {
+      "id": "arrow-admissibility-observer-bit-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+      "tested_statement": "Actual finite-time decays are injective; the same section admits reflected temporal prescriptions; a global reference sign does not change relative scalar stability. H7 physical grounding and a one-bit observer selector remain undetermined; mathematical boundary/initial completion is explicit.",
+      "signature": {
+        "object": "Formal admissibility versus physical arrow and observer presence",
+        "carrier": "Actual retained frozen printed K95 decays, declared reference and sign objects",
+        "convention": "Theta distinct from spinor J; contraction, quotient and physical record distinct",
+        "class": "Owned selected frozen printed K95 descriptor, retained compact-patch packet spaces and declared reference variations; no all-C or full nonlinear transfer.",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+          "explorations/conditional-build/cw-edge-decay-and-global-norm-2026-11-28.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
+          "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
+          "explorations/conditional-build/ambient-correlated-grading-control-2026-11-24.md",
+          "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
+          "lab/process/observation-physical-carrier-custody-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/arrow-admissibility-observer-bit.json#status",
+      "source_bridge_ref": "lab/process/arrow-admissibility-observer-bit.json#source_bridge",
+      "certificate_refs": [],
+      "control_refs": [
+        "tests/program-focus/arrow_admissibility_probe.py"
+      ],
+      "survivors_ref": "lab/process/arrow-admissibility-observer-bit.json#follow_through",
+      "reopen_condition_ref": "lab/process/arrow-admissibility-observer-bit.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+            "sha256": "b7a848947b6a96ecaecbc5c6fe158d1161da27fc5ebc55c0128d908898f48c68"
+          },
+          {
+            "path": "tests/program-focus/arrow_admissibility_probe.py",
+            "sha256": "c4199b76a106c3bca50095b015f984dbdbde04be18a1e3cc1265be1f8961c62c"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/arrow_admissibility_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/arrow-admissibility-observer-bit.json#verification",
+        "scope": "Exact finite controls and reviewed transfer audit; not a physical-arrow or nonlinear theorem."
+      }
     }
   ]
 }

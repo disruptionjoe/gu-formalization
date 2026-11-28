@@ -1824,7 +1824,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 59,
+      "runs": 60,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2743,7 +2743,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 133,
+    "count": 134,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -3950,6 +3950,15 @@
       "counter_after": 133,
       "lane": "LB-CLASS",
       "selection": "Rule3a quickwin6 comparative audit and step7maprefresh; no scientific cell/ledger verdict changes."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28_goal",
+      "item": "arrow-admissibility-observer-bit",
+      "counter_before": 133,
+      "counter_after": 134,
+      "lane": "LB-CLASS",
+      "selection": "Completed quick-win packet; current source/physical arrow bridge audit, no scientific cell decision or physical choice."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -5959,6 +5968,19 @@
         "evidence": [
           "explorations/conditional-build/null-boost-symbol-trace-2026-11-27.md",
           "lab/process/k1129-k887-k940-consumer-survival-audit.json"
+        ]
+      },
+      {
+        "input": "Physical observer/record/control adapter for arrow or common-sign claims",
+        "waiters": [
+          "H2 finality interpretation",
+          "one-sided completion as physical causal law",
+          "observer-single-bit hypothesis"
+        ],
+        "scope": "Need state/quotient, record readout, allowed reversal and matched resources; an injective decaying packet or geometric section does not supply these. This is not a blocker for independent PDE/state research.",
+        "evidence": [
+          "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+          "lab/process/arrow-admissibility-observer-bit.json"
         ]
       }
     ],

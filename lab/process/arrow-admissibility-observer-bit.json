@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "status": "accepted_internal_T2",
+  "basis_revision": "33bf0e4504794df6c48ad2d9b539489aec53b0e6",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "report_ref": "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+  "expected_delta": "Adjudicate formal versus physical arrow and observer-single-bit claims using existing objects.",
+  "actual_delta": "Actual finite-time decays are injective; the same section admits reflected temporal prescriptions; a global reference sign does not change relative scalar stability. H7 physical grounding and a one-bit observer selector remain undetermined; mathematical boundary/initial completion is explicit.",
+  "class_covered": "Owned selected frozen printed K95 descriptor, retained compact-patch packet spaces and declared reference variations; no all-C or full nonlinear transfer.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "SC-META-52 acknowledges boundary debt; physical state/record/control and common-sign linkage are not supplied. Section geometry is richer than a presence flag and is not a quantum observer by identification."
+  },
+  "source_necessary": "absent for proposed physical-arrow inference; underlying source boundary debt is explicit",
+  "weakest_unproved_link": "Physical state/record/readout and admissible reverse operations with matched resources.",
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+      "sha256": "220b44e29aa64ba32906141215dc17c77d3d08005117bc90ac6566dd5d3cdc05"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-edge-decay-and-global-norm-2026-11-28.md",
+      "sha256": "2bce6a254034846b6ef9117d31a3cd8a2082db2e833180da095af2f2ba397777"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+      "sha256": "d8f19854135ed4100e91bc4e07d2cba245a6509c1dc38febff432a8ca7e9d683"
+    },
+    {
+      "ref": "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
+      "sha256": "71f4455a774c2aff75e4c5117b6d6ee3c267eea19719208dd62cd5d7bb6c0d23"
+    },
+    {
+      "ref": "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+      "sha256": "fdbed367c43712738284f64d5e61f60c44c4bf565e11fd8c3fe912f009d9fd57"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
+      "sha256": "8e008c19655afb8b43267bcf214d628efd20c0430ff0b3787e5c8e89fda516f6"
+    },
+    {
+      "ref": "explorations/conditional-build/ambient-correlated-grading-control-2026-11-24.md",
+      "sha256": "c1077dec7a769505d0381215d2aa578bacfffc05edd601275455f1b9407d1f67"
+    },
+    {
+      "ref": "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
+      "sha256": "673bb7f43786e9065017b4325d25997389b16c6d0423de0512625c37da9cbbc7"
+    },
+    {
+      "ref": "lab/process/observation-physical-carrier-custody-2026-11-27.md",
+      "sha256": "2d25a6b1b2a169298572658360987f106ee5f22fa1e25009ae78b388aa4afdb4"
+    }
+  ],
+  "sibling_evidence": [
+    {
+      "repo": "time-as-finality",
+      "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+      "path": "claims/H7-finality-induced-direction.md",
+      "sha256": "d79e7b55921fd39e64e1a5d8da2a60b9b3760fb8f4edb7d6d3ea01d2990f2cf9"
+    },
+    {
+      "repo": "time-as-finality",
+      "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+      "path": "tests/T110-finite-permutation-monotone-obstruction.md",
+      "sha256": "232712bf571aae0e0c389d4ed0334680ace77a5da695bec78f48302c22b9f970"
+    },
+    {
+      "repo": "time-as-finality",
+      "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+      "path": "tests/T124-constructor-admissibility-grounding-audit.md",
+      "sha256": "11bc9e626d7f21d87bb1f8f868c0cbbb3f68c999679e960c1212a4e3790cada6"
+    },
+    {
+      "repo": "time-as-finality",
+      "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+      "path": "tests/T144-definalization-reverse-edge-taxonomy.md",
+      "sha256": "53a42755bac9da16f2ffc4288a886734d57421375e3b7b77a6841383a6254a86"
+    },
+    {
+      "repo": "time-as-finality",
+      "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+      "path": "tests/T152-metastable-record-deletion-screen.md",
+      "sha256": "384fa07d1ee0ee34d23ea15b2ea666884135eacf8e3af7631498744f66ee87bc"
+    },
+    {
+      "repo": "time-as-finality",
+      "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+      "path": "tests/T160-h7-substrate-family-screen.md",
+      "sha256": "998212e173bfea65d04f82966bdcd3f8efa384c33b5b9e5662ead9840e1a509c"
+    },
+    {
+      "repo": "temporal-issuance",
+      "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+      "path": "COMPLETION-CLASS.md",
+      "sha256": "a013adca423e1df53f323949e3e46d582d7538fbc9704b9bfd1dfa7f5c43c0e5"
+    },
+    {
+      "repo": "temporal-issuance",
+      "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+      "path": "FORMAL-OBJECT.md",
+      "sha256": "cee37f4164567e7e7434d58183400d349a3707f8ab4e8d07f38b43fc19eb7bfa"
+    },
+    {
+      "repo": "dynamic-unity",
+      "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+      "path": "explorations/record-immutability-forces-external-involution-2026-07-21.md",
+      "sha256": "0d700c2720c073780412b9ffc48a54db98e340b65d2117ec9f71f71ef36bcd93"
+    }
+  ],
+  "primary_literature": [
+    {
+      "url": "https://arxiv.org/html/2206.10780v5#S2.SS4",
+      "scope": "CLPW weak-gravity static-patch quantum clock, H+q constraint and q>=0 finite corner; not a GU reference-volume result."
+    }
+  ],
+  "outcomes": {
+    "mathematical_boundary": "ESTABLISHED at inherited quadratic/frozen scope; q0 remains free; future integral alone is not a causal online law.",
+    "finite_time_decay": "ESTABLISHED injective with bounded inverse on each fixed compact rate band; no physical-control claim.",
+    "physical_H7": "UNDETERMINED: asymmetric history restriction does not supply the D1-monotone record/constructor premise, formally or physically.",
+    "TI_mathematical": "Boundary+initial+fixed-law representation witness at declared scope.",
+    "TI_physical": "INCOMPLETE_NULL_CLASS",
+    "observer_single_bit": "UNDETERMINED physically; section-presence-only orientation inference fails the existing flat benchmark countercontrol.",
+    "full_theory_orientation_convention": "UNDETERMINED: equation covariance does not certify domain/norm/current equivalence.",
+    "reference_sign": "Global sign preserves mass ratio; relative moments are multivariable.",
+    "physical_chirality_sigma_relation": "UNDETERMINED; no count of independent physical bits."
+  },
+  "physical_adapter_required": [
+    "Physical state and quotient",
+    "Actual evolution and end conditions",
+    "Current/instrument and finite record support",
+    "Allowed forward/reverse controls",
+    "Environment, sinks and copies",
+    "Finite work/resource/precision accounting",
+    "Task, error tolerance, frozen interventions and holdouts",
+    "Selector carrier and action on the complete tuple"
+  ],
+  "choice_budget": {
+    "added_choices": 0,
+    "adopted_repair": null,
+    "historical_grouped_baseline": "10 families /4 obligations /net6 /0 source-selected predictions; not an independent-parameter count"
+  },
+  "follow_through": {
+    "consumed": [
+      "Joe28b/c/d bounded arrow/sign/observer applicability checks",
+      "Generic decay-implies-deletion and overall-sign stabilization shortcuts",
+      "Automatic section-to-quantum-observer or J-to-issuance transfer"
+    ],
+    "survivors": [
+      "Future boundary as a mathematical GU* candidate",
+      "Changed physical domain, current, quotient or observer dynamics",
+      "Finite reference from additional explicitly supplied observer structure",
+      "Nonlocal/history selection with a genuine causal input map"
+    ],
+    "revival": "A specified physical observer/state/reference mechanism, source citation or explicit observable/control bridge; richer than a renamed presence flag.",
+    "next": "Compare the next executable source/physical gate against a concrete minimal GU* repair. Prioritize the joint question whether a state prescription can remove the wedge scalar growth while retaining the Einstein response and nonlinear closure; first reuse existing scalar and CW results and test the actual repaired equation owner, not the printed descriptor by analogy. Observer-measure mechanisms must specify a new physical functional; repeated positive-moment scans are consumed.",
+    "retrospective": "Do not count orientation symbols as physical bits; quotient a full tuple before calling a sign conventional. Finite-time injectivity, stable inversion and physical reversibility are different claims. Independent review caught the difference between a history restriction and H7 D1-monotone admissible record transformations; corrected before acceptance."
+  },
+  "effect_line": "Scoped arrow/observer bridge clarified under Joe28 goal and b/c/d considerations; applied evidence only, physical effect not established; no governance change.",
+  "verification": {
+    "probe_ref": "tests/program-focus/arrow_admissibility_probe.py",
+    "controls": {
+      "checks": {
+        "pair_square": true,
+        "finite_time_inverse": true,
+        "pair_determinant": true,
+        "stable_multiplier": true,
+        "actual_hook_halving": true,
+        "actual_hook_recovery": true,
+        "time_reflection": true,
+        "boundary_exchange": true,
+        "jordan_inverse": true,
+        "jordan_injective": true,
+        "contraction_injective": true,
+        "reset_detected": true,
+        "projection_detected": true,
+        "quantizer_collision": true,
+        "invariant_flag_no_equivariant_selector": true,
+        "simultaneous_flip_four_orbits": true,
+        "relative_sign_invariants": true,
+        "moment_vandermonde": true,
+        "opposite_relative_moments_realizable": true,
+        "global_weight_sign_preserves_ratio": true,
+        "relative_weight_changes_ratio": true,
+        "finite_cycle_no_strict_monotone": true
+      },
+      "count": 22,
+      "scope": "Exact finite calibration and consequence checks; packet/PDE/domain and physical transfer are reviewed in the report. No physical deletion or full-theory symmetry certification."
+    },
+    "review": {
+      "accepted": true,
+      "ref": "lab/process/hostile-reviews/2026-11-28-arrow-admissibility-review.md",
+      "review_sha256": "b25f9799cb66627018116b8510046d515338099b92a15ecfd070fac4d9def1e7",
+      "scientific_payload_sha256": "375f222b69bdb8423341eb7d5d64b14adba7a775c6aeb4e65138dbac292269df",
+      "artifact_hashes": {
+        "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md": "b7a848947b6a96ecaecbc5c6fe158d1161da27fc5ebc55c0128d908898f48c68",
+        "tests/program-focus/arrow_admissibility_probe.py": "c4199b76a106c3bca50095b015f984dbdbde04be18a1e3cc1265be1f8961c62c"
+      }
+    },
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "claim_ceiling": "Finite exact controls plus reviewed reuse/transfer audit; no new whole-C or source kill, quantum arrow or full nonlinear theorem."
+  }
+}

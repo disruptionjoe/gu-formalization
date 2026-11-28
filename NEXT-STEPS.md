@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Arrow admissibility and observer presence
+
+[Audit](explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md) · [Evidence](lab/process/arrow-admissibility-observer-bit.json). Actual compact-patch decay is injective at finite time; the same flat section admits reflected boundary orientations. Overall reference sign does not select relative stability. Physical H7/TI transfer and a common observer bit remain undetermined. Exact controls and independent T2 review; no new source or ledger verdict.
+
 ## 2026-11-28 — Comparative fit and typed residual
 
 [Comparison](explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md) · [Evidence](lab/process/kinematic-comparison-residual.json). Shared16/PS charge support is real; source-distinct geometry and effective2+1 are not yet authenticated unique physical observables. The2025 GraviGUT is a separate proposal. Numeric parameters, operator/function choices and domains cannot be subtracted into one residual count. Reporting controls and independent T2 review; no new theorem or ledger verdict.

@@ -5,6 +5,10 @@ doc_type: overview
 updated_at: "2026-08-23"
 ---
 
+## Arrow and observer applicability (2026-11-28)
+
+[Scoped assessment](arrow-admissibility-observer-bit.json): actual boundary/decay, sign relations and physical observer-transfer limits.
+
 ## Comparative fit and residual (2026-11-28)
 
 [Bounded comparison](kinematic-comparison-residual.json): shared kinematics, distinct constructions and physical-observable prerequisites; parameter types kept separate, no ledger verdict change.
