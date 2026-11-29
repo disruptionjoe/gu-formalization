@@ -211,6 +211,11 @@
       "delta_id": "GU-WEDGE-STATE-QUOTIENT-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-state-quotient-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-REFERENCE-SCALING-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-reference-scaling-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

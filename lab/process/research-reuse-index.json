@@ -5418,6 +5418,69 @@
         "receipt_ref": "lab/process/wedge-state-quotient.json#verification",
         "scope": "37exact/replay;11finiteLean; same-owner differential, Riesz continuity and multiplier packet proof reviewed prose."
       }
+    },
+    {
+      "id": "wedge-reference-scaling-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md",
+      "tested_statement": "Every finite linear dilation-invariant functional kills the leading Einstein and sixth-order weights. A minimal invariant extension exists with a free weight-zero value, but no positive finite extension exists; admitting a one-end cutoff forces a logarithmic dilation defect. Observer-dependent references and anomalous schemes remain open.",
+      "signature": {
+        "object": "Native trace finite regularization of leading wedge coefficients",
+        "carrier": "Compact tests plus homogeneous scale/shape coefficient domains",
+        "convention": "K95; fixed active trace dilation distinguished from coordinate covariance",
+        "class": "Finite-valued linear extensions of native trace Haar integration on explicitly declared function domains, invariant under fixed active scale dilation; existing leading own-wedge K95 homogeneous coefficient functions. No measure, continuity, Fubini or full theory symmetry is inferred.",
+        "premises": [
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-reference-scaling.json#status",
+      "source_bridge_ref": "lab/process/wedge-reference-scaling.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-reference-scaling-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_reference_scaling_probe.py",
+        "Lean/GUFormalization/WedgeReferenceScaling.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-reference-scaling.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-reference-scaling.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md",
+            "sha256": "5509270f8b1c37fc43e76a28c6c78ba9a4a075132073265f4e06ccf47e256f64"
+          },
+          {
+            "path": "tests/program-focus/wedge_reference_scaling_probe.py",
+            "sha256": "d706f6c51c8a8585cffaea207739b55523c57bf7975ea4f4d5c708ab6ba1cd73"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeReferenceScaling.lean",
+            "sha256": "88768d3db7ad2680b4d6772229e60e0b0d32d8d39f61f4ca947c3bef39c8d83a"
+          },
+          {
+            "path": "lab/process/wedge-reference-scaling-certificates.json",
+            "sha256": "fc523cc8673d867834d79c33405fc1dcfc1b75b91d195e215d0dc7c11fd84e29"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_reference_scaling_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-reference-scaling.json#verification",
+        "scope": "33 exact controls/replay,11 finite Lean; functional-domain proof and native transfer reviewed prose."
+      }
     }
   ]
 }

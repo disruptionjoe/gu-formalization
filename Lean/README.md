@@ -457,3 +457,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — State-quotient finite core
 
 `GUFormalization/WedgeStateQuotient.lean` checks11 finite dressing, visibility, positive-radical and scaling lemmas. Native differential transfer, Riesz continuity and multiplier packet proof remain reviewed prose in `explorations/conditional-build/wedge-state-quotient-2026-11-28.md`.
+
+## 2026-11-28 — Reference scaling finite core
+
+`GUFormalization/WedgeReferenceScaling.lean` checks11 finite homogeneous-functional, cutoff-defect, observer and positivity-bound statements. Integral domains and native reduction are reviewed prose in `explorations/conditional-build/wedge-reference-scaling-2026-11-28.md`.

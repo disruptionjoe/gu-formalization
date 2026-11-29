@@ -1,0 +1,205 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide whether a finite dilation-invariant regularization of native trace integration can supply a nonzero leading Einstein coefficient.",
+  "actual_delta": "Every finite linear dilation-invariant functional kills the leading Einstein and sixth-order weights. A minimal invariant extension exists with a free weight-zero value, but no positive finite extension exists; admitting a one-end cutoff forces a logarithmic dilation defect. Observer-dependent references and anomalous schemes remain open.",
+  "class_covered": "Finite-valued linear extensions of native trace Haar integration on explicitly declared function domains, invariant under fixed active scale dilation; existing leading own-wedge K95 homogeneous coefficient functions. No measure, continuity, Fubini or full theory symmetry is inferred.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Native K95 coefficient weights belong to the existing leading GUstar reduction. Fixed active dilation invariance of a finite regularization is a tested repair property, not a source-required law, canonicity theorem or spacetime covariance requirement."
+  },
+  "kill_condition": "Exclude a nonzero leading Einstein coefficient from this finite linear fixed-dilation-invariant regularization class. Do not exclude observer-dependent references, scale anomalies, quantum induction, nonleading resummation or other source constructions.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "2b828f49bd1dae5823ef62f2418564883c9ccbf7",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Fixed active dilation invariance is not source-selected and not equivalent to coordinate covariance; physical reference and reduction remain unowned.",
+  "class_C_representativeness": "Existing leading own-wedge K95 coefficient class only; not all C or source GU.",
+  "results": {
+    "weights": "Density-weighted E,Q4,Q6 have scale degrees+1,0,-1. Reuse native shape-factorization, including full tensor forms.",
+    "invariant_extension": "Any finite-valued linear fixed-dilation-invariant global functional kills nonzero weights without product/Fubini assumptions. Minimal Haar extension on compact tests plus s,1,s^-1 exists with arbitrary constant normalization.",
+    "positive_extension": "No positive finite Haar extension on compact tests plus1, even without dilation invariance.",
+    "cutoff_domain": "Admitting a smooth one-end cutoff forces R(D_c H)-R(H)=log c; no invariant extension on that enlarged domain. Adding log s forces R(1)=0 if invariance retained.",
+    "Mellin": "Whole native Mellin integral has no convergence strip. Separate endpoint continuation sums to0; no Einstein coefficient; finite counterterms need declared rule.",
+    "spectral_transfer": "Plancherel does not assign finite moments to1,e^t,e^-t; domain and regularized evaluation required.",
+    "countercontrol": "Observer evaluation at s=1 is positive with nonzero moments, but is neither Haar extension nor fixed-dilation invariant. Coordinate covariance can survive with transformed reference."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Homogeneous weight theorem and minimal-domain extension classification",
+      "Positive extension obstruction and compulsory end-cutoff logarithmic defect",
+      "Explicit observer/cutoff countercontrols"
+    ],
+    "RULED_OUT": [
+      "Nonzero leading Einstein coefficient in the declared finite linear fixed-dilation-invariant regularization class"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected reference or anomaly",
+      "Full finite-kappa or quantum reduction",
+      "Observed Newton scale, physical spectrum and common gravity/gauge/fermion reference"
+    ]
+  },
+  "survivors": [
+    "Observer-dependent or covariantly transformed reference; no proof it is source-selected",
+    "Dilation-anomalous finite parts/counterterms with explicit transformation and composition tests",
+    "Nonleading resummation or native quantum induction with actual owner/domain",
+    "Changed linearity/domain/coefficient assignment; must restate physical bridge"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; tested regularizations and countercontrols not installed."
+  },
+  "selection": {
+    "mandatory_basis": "Counter162 ordinary B; previous T1 complete and packets done/blocked.",
+    "reuse_delta": "Native volume divergence and weights already owned. New exact extension/domain classification decides finite signed invariant repair rather than repeating divergence. General scaling mathematics is prior art.",
+    "source_relevance": "Conditional leading GUstar reference class; no source-required active dilation premise.",
+    "shared_prerequisite": "One reference affects Newton scale, gravity signs and cross-sector composition.",
+    "strongest_alternative": "Same-wedge state/matter closure lacks completed matter dual/readout; unrestricted current corollary already owned. Actual nonlinear odd feedback needs receiver bridge.",
+    "outcomes": "Nonzero invariant Einstein value would preserve proposed repair; forced zero names required departure; observer countercontrol prevents universal no-reference claim.",
+    "cost": "One bounded wave;33 exact controls/replay,11 finite Lean statements and T1 review planned.",
+    "forecast_vs_actual": "Pivoted from repeated retained-parent diagnostics; added end-cutoff anomaly and explicit small-domain extension to prevent overly broad exclusion."
+  },
+  "recon_disposition": {
+    "all_real": "Actual wedge conjugation parity preserves all-real vacuum nonlinearly. Nonzero matter physical owner remains missing; independent bars would yield only a reused conditional current corollary.",
+    "odd_backreaction": "Actual-N mass-limit witness nonzero; not accepted as native nonlinear quotient result without full constraint receiver. No scientific credit here.",
+    "user_lenses": {
+      "DAE": "Owned exact K/range reduction; index label not new delta.",
+      "Plancherel_Mellin": "Tested scoped trace extension and applicability; no selected finite measure.",
+      "Arthur_arithmetic_theta": "No native quotient/truncation/lattice map; retained speculation.",
+      "temperedness_passivity": "Spatial Schwartz growth already defeats spatial temperedness; stationary multiplier passivity already tested. New domain/termination requires actual owner.",
+      "dS_representations_energy_Casimir": "Comparator/physical-norm transfer required; lower current leverage than declared reference class."
+    }
+  },
+  "follow_through": {
+    "consumed": [
+      "Native infinite-volume reproving",
+      "Fixed-dilation-invariant nonzero Einstein moment search on unchanged leading weights",
+      "Treating Plancherel spectral measure as finite fibre normalization"
+    ],
+    "next": "Counter163 mandatory LC by existing cadence: choose active bet with greatest remaining box (2PLUS1/COSMOLOGY tie, MASSGAP less); source2plus1 physical current descent is an executable tie candidate. Subsequent B compares an actual observer-dependent common-reference composition with another source bridge. Do not repeat invariant-moment arithmetic or choose finite parts to recover gravity.",
+    "revival": "Actual source/observer-backed reference transformation, anomaly/counterterm prescription, changed coefficient/domain or nonleading/quantum owner."
+  },
+  "dependencies": [
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+      "sha256": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+      "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
+    },
+    {
+      "ref": "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+      "sha256": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://arxiv.org/abs/2203.13014",
+      "status": "verified primary source; applicability limited in report"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0107063",
+      "status": "verified primary source; applicability limited in report"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0111304",
+      "status": "verified primary source; applicability limited in report"
+    },
+    {
+      "url": "https://dlmf.nist.gov/2.5",
+      "status": "verified primary source; applicability limited in report"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/wedge_reference_scaling_probe.py",
+    "certificate_ref": "lab/process/wedge-reference-scaling-certificates.json",
+    "checks": 33,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/WedgeReferenceScaling.lean",
+    "lean_count": 11,
+    "lean_status": "PASS targeted lake env lean -j1; 11 finite statements, no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-wedge-reference-scaling-review.md",
+    "reviews": [
+      {
+        "reviewer": "reference_analysis_review",
+        "role": "Functional analysis, extension domains and Mellin specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md": "5509270f8b1c37fc43e76a28c6c78ba9a4a075132073265f4e06ccf47e256f64",
+          "tests/program-focus/wedge_reference_scaling_probe.py": "d706f6c51c8a8585cffaea207739b55523c57bf7975ea4f4d5c708ab6ba1cd73",
+          "Lean/GUFormalization/WedgeReferenceScaling.lean": "88768d3db7ad2680b4d6772229e60e0b0d32d8d39f61f4ca947c3bef39c8d83a",
+          "lab/process/wedge-reference-scaling-certificates.json": "fc523cc8673d867834d79c33405fc1dcfc1b75b91d195e215d0dc7c11fd84e29",
+          "lab/process/wedge-reference-scaling.json#scientific_payload": "ea1985cb2cbf4a2f00991d259fe3e25872c1e7c1bcdb214438dae4d75bc45578"
+        },
+        "scope": "Four artifacts/scientific payload and8dependencies checked. Exact/replay and finiteLean executed by root; integration/domains/native transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "reference_geometry_review",
+        "role": "Native geometry, coefficient transfer and source scope specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md": "5509270f8b1c37fc43e76a28c6c78ba9a4a075132073265f4e06ccf47e256f64",
+          "tests/program-focus/wedge_reference_scaling_probe.py": "d706f6c51c8a8585cffaea207739b55523c57bf7975ea4f4d5c708ab6ba1cd73",
+          "Lean/GUFormalization/WedgeReferenceScaling.lean": "88768d3db7ad2680b4d6772229e60e0b0d32d8d39f61f4ca947c3bef39c8d83a",
+          "lab/process/wedge-reference-scaling-certificates.json": "fc523cc8673d867834d79c33405fc1dcfc1b75b91d195e215d0dc7c11fd84e29",
+          "lab/process/wedge-reference-scaling.json#scientific_payload": "ea1985cb2cbf4a2f00991d259fe3e25872c1e7c1bcdb214438dae4d75bc45578"
+        },
+        "scope": "Four artifacts/scientific payload and8dependencies checked. Exact/replay and finiteLean executed by root; integration/domains/native transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "reference_hostile_review",
+        "role": "Hostile regularization and counterconstruction review",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md": "5509270f8b1c37fc43e76a28c6c78ba9a4a075132073265f4e06ccf47e256f64",
+          "tests/program-focus/wedge_reference_scaling_probe.py": "d706f6c51c8a8585cffaea207739b55523c57bf7975ea4f4d5c708ab6ba1cd73",
+          "Lean/GUFormalization/WedgeReferenceScaling.lean": "88768d3db7ad2680b4d6772229e60e0b0d32d8d39f61f4ca947c3bef39c8d83a",
+          "lab/process/wedge-reference-scaling-certificates.json": "fc523cc8673d867834d79c33405fc1dcfc1b75b91d195e215d0dc7c11fd84e29",
+          "lab/process/wedge-reference-scaling.json#scientific_payload": "ea1985cb2cbf4a2f00991d259fe3e25872c1e7c1bcdb214438dae4d75bc45578"
+        },
+        "scope": "Four artifacts/scientific payload and8dependencies checked. Exact/replay and finiteLean executed by root; integration/domains/native transfer remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite algebra/cutoff/Mellin checks; native transfer, extension domains and analytic positivity proof reviewed prose."
+  },
+  "effect_line": "Applied scoped reference evidence under Joe28 mission; no source/ledger/pillar verdict, policy, schedule or physical choice. Later automation effect not yet observed."
+}

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 79,
+      "runs": 80,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 162,
+    "count": 163,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4235,6 +4235,15 @@
       "counter_after": 162,
       "lane": "LB-CLASS",
       "selection": "Actual literal observed unstable native cluster and stationary positive/passive quotient; same-owner local gauge transfer reused."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-reference-scaling",
+      "counter_before": 162,
+      "counter_after": 163,
+      "lane": "LB-CLASS",
+      "selection": "Pivot to actual native leading reference regularization and domain theorem; no action or reference chosen."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7275,6 +7284,11 @@
       "kernel_constraint_ref": "lab/process/wedge-kernel-constraint.json",
       "coupled_sector_ref": "lab/process/wedge-coupled-sector.json",
       "state_quotient_ref": "lab/process/wedge-state-quotient.json"
+    },
+    "wedge_reference_scaling_2026_11_28": {
+      "reference_ref": "lab/process/wedge-reference-scaling.json",
+      "status": "conditional regularization-class result",
+      "remaining": "A nonzero leading Einstein coefficient requires leaving fixed active dilation invariance or another declared premise. Observer-dependent references can be covariant and remain live; native physical composition not proved."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8323,5 +8337,19 @@
     ],
     "next": "Counter162 ordinary B: rank an actual source-compatible state/current/readout closure test against a different eligible pillar. Native local gauge and stationary positive/passive quotient re-audits are consumed. All-real vacuum restriction needs its own matter/dual/current compatibility; one-sided/nonlocal restriction needs actual interactions. Do not import W2 matter or printed CW closure. LC163 follows existing cadence.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_reference_scaling_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Every finite linear dilation-invariant functional kills the leading Einstein and sixth-order weights. A minimal invariant extension exists with a free weight-zero value, but no positive finite extension exists; admitting a one-end cutoff forces a logarithmic dilation defect. Observer-dependent references and anomalous schemes remain open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Native K95 coefficient weights belong to the existing leading GUstar reduction. Fixed active dilation invariance of a finite regularization is a tested repair property, not a source-required law, canonicity theorem or spacetime covariance requirement."
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md",
+      "lab/process/wedge-reference-scaling.json"
+    ],
+    "next": "Counter163 mandatory LC by existing cadence: choose active bet with greatest remaining box (2PLUS1/COSMOLOGY tie, MASSGAP less); source2plus1 physical current descent is an executable tie candidate. Subsequent B compares an actual observer-dependent common-reference composition with another source bridge. Do not repeat invariant-moment arithmetic or choose finite parts to recover gravity.",
+    "verdict_effect": "No source, scientific matrix or ledger verdict change."
   }
 }

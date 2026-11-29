@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Native trace regularization and Einstein coefficient
+
+[Result](explorations/conditional-build/wedge-reference-scaling-2026-11-28.md) · [Evidence](lab/process/wedge-reference-scaling.json). Finite linear fixed-dilation-invariant regularization kills the leading Einstein and sixth-order weights; end cutoffs force a logarithmic defect. Observer-dependent references remain open.33 exact/replay and finite Lean core; independent T1 acceptance recorded in evidence. Source and ledger verdicts unchanged.
+
 ## 2026-11-28 — Wedge observed state and positive quotient
 
 [Result](explorations/conditional-build/wedge-state-quotient-2026-11-28.md) · [Evidence](lab/process/wedge-state-quotient.json). A native unstable frozen cluster has nonzero literal section readout. Stationary positive conserved/passive multiplier quotients must change admission or readout; ordinary local gauge removal is separately excluded on the actual local equations.37exact/replay,11finiteLean and T1review; physical/source verdicts unchanged.

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 7eb04a557c6653c50e8579d13105b761fa5fb172
+revision_basis: 2b828f49bd1dae5823ef62f2418564883c9ccbf7
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,25 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_reference_scaling_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Every finite linear dilation-invariant functional kills the leading Einstein and sixth-order
+    weights. A minimal invariant extension exists with a free weight-zero value, but no positive finite
+    extension exists; admitting a one-end cutoff forces a logarithmic dilation defect. Observer-dependent
+    references and anomalous schemes remain open.
+  source_bridge:
+    status: conditional
+    reason: Native K95 coefficient weights belong to the existing leading GUstar reduction. Fixed active
+      dilation invariance of a finite regularization is a tested repair property, not a source-required
+      law, canonicity theorem or spacetime covariance requirement.
+  evidence:
+  - explorations/conditional-build/wedge-reference-scaling-2026-11-28.md
+  - lab/process/wedge-reference-scaling.json
+  next: 'Counter163 mandatory LC by existing cadence: choose active bet with greatest remaining box (2PLUS1/COSMOLOGY
+    tie, MASSGAP less); source2plus1 physical current descent is an executable tie candidate. Subsequent
+    B compares an actual observer-dependent common-reference composition with another source bridge. Do
+    not repeat invariant-moment arithmetic or choose finite parts to recover gravity.'
+  verdict_effect: No source, scientific matrix or ledger verdict change.
 wedge_state_quotient_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: The actual native large-positive-kappa unstable frozen cluster has nonzero literal section

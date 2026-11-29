@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-REFERENCE-SCALING-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md",
+    "lab/process/wedge-reference-scaling.json"
+  ],
+  "source_disposition": "Native K95 coefficient weights belong to the existing leading GUstar reduction. Fixed active dilation invariance of a finite regularization is a tested repair property, not a source-required law, canonicity theorem or spacetime covariance requirement.",
+  "claim_ceiling": "Declared fixed active dilation-invariant finite linear regularization and leading K95 wedge coefficients; not all canonical references, source GU or physical Newton constant.",
+  "proposed_effect": {
+    "summary": "Append scoped native-reference evidence; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:leading-wedge-reference",
+    "LT-GR7:reference-scale"
+  ],
+  "integration": null
+}

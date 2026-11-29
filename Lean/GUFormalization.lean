@@ -219,3 +219,5 @@ import GUFormalization.MassgapResonantReturn
 import GUFormalization.WedgeCoupledSector
 
 import GUFormalization.WedgeStateQuotient
+
+import GUFormalization.WedgeReferenceScaling
