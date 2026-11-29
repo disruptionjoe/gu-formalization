@@ -233,3 +233,5 @@ import GUFormalization.CubicGlobalCheck
 import GUFormalization.CosmoCanonicalRule
 
 import GUFormalization.SourceLayerStateClosure
+
+import GUFormalization.CompactInvariantState

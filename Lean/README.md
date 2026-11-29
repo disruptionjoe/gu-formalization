@@ -485,3 +485,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — State-closure finite cores
 
 `GUFormalization/SourceLayerStateClosure.lean`:12 finite algebraic cores. Common domains, native Green-current restriction and physical source bridges remain reviewed prose in `explorations/conditional-build/source-layer-state-closure-2026-11-28.md`.
+
+## 2026-11-29 — Compact-state finite cores
+
+`GUFormalization/CompactInvariantState.lean`:16 finite algebraic cores. Native module lift, closed forms and physical source bridges remain reviewed prose in `explorations/conditional-build/compact-invariant-state-2026-11-29.md`.

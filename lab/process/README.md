@@ -3736,3 +3736,7 @@ consistency workflow.
 ## 2026-11-28 — Source layer and state closure
 
 `explorations/conditional-build/source-layer-state-closure-2026-11-28.md` and `lab/process/source-layer-state-closure.json`: actual lift/compact closure, moving-positive survivor and source residual-square canonical restriction.
+
+## 2026-11-29 — Compact-invariant states
+
+`explorations/conditional-build/compact-invariant-state-2026-11-29.md` and `lab/process/compact-invariant-state.json`: native quotient, exact normal-current obstruction, homogeneous closed forms and frequency-mixing free survivor.

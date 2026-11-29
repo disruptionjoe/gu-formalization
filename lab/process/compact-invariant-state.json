@@ -1,0 +1,210 @@
+{
+  "program_target": "LB-CLASS compact-invariant-state; secondary X-P1-P2",
+  "tier": "T1",
+  "expected_delta": "Classify actual compact-interaction invariant states; derive the homogeneous closed-form boundary and test a native stationary positive survivor.",
+  "actual_delta": "The actual horizontal compact module has a1792-dimensional invariant kernel (irreducible within each896-dimensional auxiliary operator grade) and a128-dimensional Dirac quotient. Positive stationary full-carrier forms factor through that quotient on the tested resonant fibres; one native normal compact vertex forces the form to zero. Homogeneous closed forms are multipliers; a native nonhomogeneous positive free form survives with explicit costs.",
+  "class_covered": "Completed frozen K95 full-Dirac operator, nonzero constant chiral weights, held split/density/observation, actual four horizontal compact vertices; separate one normal-vertex admission. Stationary finite-fibre or homogeneous closed PSD forms with stated evolution/current domains. Native radial-derivative form is a separate nonhomogeneous free class.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source primitive compact interactions are available off shell, but the completed operator, invariant physical state domain, closed homogeneous positive form and same-pairing current are not source-selected. Covariance is not fixed-rule translation invariance."
+  },
+  "kill_condition": "On the tested nonzero resonant fibres (and transported patch under stated common-domain hypotheses): nonzero invariant finite fibres cannot carry stationary positive-definite conservation; full-carrier stationary PSD forms factor through F and become zero when the displayed normal vertex preserves their radical. No source-required domain is inferred.",
+  "schema_version": "1.0",
+  "created": "2026-11-29",
+  "basis_revision": "211ee1129db1f3dcc8d0201e0de32020bb467a79",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source-selected state/domain, physical interaction admission, readout and independent-bar realization; no common wedge/fermion/CW owner.",
+  "class_C_representativeness": "Declared frozen completed K95 module and closed-form classes; not an exhaustive or source-required class C.",
+  "results": {
+    "module": "F=3 Gamma_H zeta_H-5 nu gives a 128-dimensional horizontal Dirac quotient; ker F has dimension1792. Exact native compact module certificates and Jordan pairs bound positive forms; the final report states their precise hypothesis set.",
+    "normal": "One native normal compact vertex sends ker F onto the full quotient: F C4(T45) z5=3 gamma0 v/4. This obstructs extending the horizontal positive quotient under that admitted interaction.",
+    "homogeneous": "Every closed translation-invariant nonnegative form on a coefficient-L2 admitted range is a measurable Fourier-multiplier form, including unbounded metrics.",
+    "mixing": "The actual native smooth Jordan chain admits a closed stationary positive radial-derivative form. It retains literal readout, changes under fixed-origin translations and fails compact-current domain closure."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Explicit horizontal Dirac quotient and compact current compatibility",
+      "Exact normal-vertex obstruction to that positive quotient",
+      "Homogeneous closed-form multiplier theorem",
+      "Native stationary positive frequency-mixing free survivor with domain and symmetry costs"
+    ],
+    "RULED_OUT": [
+      "Nonzero stationary positive invariant finite fibres under the declared complete horizontal compact module on the tested nonzero resonant fibres (and transported patch under stated common-domain hypotheses)",
+      "Nonzero full-carrier stationary PSD quotient with all tested horizontal and the specified normal compact vertex admitted on the tested nonzero resonant fibres (and transported patch under stated common-domain hypotheses)",
+      "Homogeneous closed stationary positive same-current literal-readout rule retaining the owned resonance"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected physical state/current/bar graph",
+      "Full variable-geometry and nonlinear admissibility",
+      "Joint wedge/fermion/CW rule satisfying R1-R8",
+      "How an observer activates or selects a rule"
+    ]
+  },
+  "survivors": [
+    "Horizontal modified-readout Dirac quotient with positive compact-compatible norm",
+    "Restricted compact interaction families and changed physical admission",
+    "Nonhomogeneous frequency-mixing closed positive free form on native chain, with current-domain cost",
+    "Changed readout, current, pairing, geometry or nonlocal physical domain with separately tested bridges"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged at its original candidate scope; quotient and derivative forms are tested witnesses, not adopted laws."
+  },
+  "selection": {
+    "mandatory_basis": "Counter169 ordinary B; previous T1 accepted, packets done or explicitly blocked. LB-CLASS compact-invariant-state, secondary X-P1-P2.",
+    "reuse_delta": "Classify actual compact modules rather than repeat Jordan witness; derive multiplier form from exact homogeneity; transfer derivative toy to actual native packets.",
+    "source_relevance": "Native primitive grammar supplied, completed frozen operator and physical interaction/domain/readout/bar realization conditional.",
+    "shared_prerequisite": "State rule compatible with propagation, compact currents and readout; gravity and fermion owners remain separate.",
+    "outcomes": "Invariant quotient survivor, exact breaking normal interaction, and analytic symmetry/domain boundary.",
+    "strongest_alternative": "Uncovered nonlinear printed full-system CW generated-frequency/descriptor edge.",
+    "remaining_cost": "One bounded exact structural wave plus independent T1 reviews; no dense1920 inverse or new source action.",
+    "forecast_vs_actual": "A repeated844-dimensional corner, rather than full900 algebra, revealed an invariant1792-dimensional kernel and a128-dimensional Dirac quotient. The normal-vertex test then gave a sharper scoped obstruction. Safe modular rank plus exact invariant upper bound replaced brute-force closure."
+  },
+  "council_disposition": {
+    "anomaly": "Ordinary local/RS and ordinary-spin extending determinant classes already owned; native physical tuple missing. No repeat census.",
+    "benchmarks": "Central/subgroup survivors, exact Jordan controls, triangular cyclic/scalar-commutant countercontrols, positive derivative form and normal-leg failure.",
+    "internal_adversary": "Fresh noncontributing internal specialists and source-first hostile review, no outside-review waiting dependency.",
+    "bold_conjecture": "Explicit positive quotient and derivative-form rules tested and broken at named interaction/symmetry boundaries; no mandatory new-law policy.",
+    "full_operator": "Native sparse Clifford and multiplicity30 algebra retain actual lower terms; no arbitrary finite-box spectrum.",
+    "process": "Existing budgets, assumption view, progress map and reuse index; no governance or scheduling changes."
+  },
+  "follow_through": {
+    "consumed": [
+      "Assuming the entire horizontal compact module is irreducible",
+      "Treating known free branch cyclicity as proof of full irreducibility",
+      "Restricting stationary-positive alternatives to bounded multiplier metrics without homogeneity",
+      "Promoting a horizontal quotient to all ambient interactions"
+    ],
+    "next": "Counter170 ordinary B. Compare an actual nonlocal/domain rule that survives the identified normal-vertex/current obstruction with the uncovered printed full-system CW generated-frequency/nonlinear descriptor-history edge. Reuse the exact horizontal quotient and module classification; do not repeat compact algebra, anomaly multiplicities or the canceled quadratic/cubic pole. A wedge/fermion/CW combination requires an owned intertwiner. Counter171 retains normal LC cadence.",
+    "revival": "A source-grounded or independently predictive physical admission/readout/current rule that changes the exact failed premise; verify normal interactions and shared reference before cross-sector credit."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+      "sha256": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "sha256": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "tests/program-focus/local_dual_closure_second_fundamental_form_probe.py",
+      "sha256": "404806cd00ea6bc79f20254722d891130241bcad57c429df67af8179b926efb1"
+    },
+    {
+      "ref": "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+      "sha256": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+    },
+    {
+      "ref": "tests/program-focus/evolution_complement_probe.py",
+      "sha256": "d8b02c122d946013da7d36435425d771e51289805dcba69d526f07fd64f5be49"
+    },
+    {
+      "ref": "tests/program-focus/paired_current_probe.py",
+      "sha256": "b01d5c7e16e3ad1620674d25ae06c67d72cfabfc32bf8443a35a413947d1f96a"
+    },
+    {
+      "ref": "tests/program-focus/fermion_response_probe.py",
+      "sha256": "c1f6613baf13ae229d500a7e936bd270646d299aaf1386703aeda6de79a2dfb5"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    },
+    {
+      "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+      "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+    },
+    {
+      "ref": "tests/program-focus/compact_current_probe.py",
+      "sha256": "b101a0a307b3fdeb204be905c73fc50129eba8c4dc514693e0594b947760df5e"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/compact_invariant_state_probe.py",
+    "certificate_ref": "lab/process/compact-invariant-state-certificates.json",
+    "checks": 3897,
+    "replay": "PASS deterministic certificate",
+    "lean_ref": "Lean/GUFormalization/CompactInvariantState.lean",
+    "lean_count": 16,
+    "lean_status": "PASS no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-29-compact-invariant-state-review.md",
+    "reviews": [
+      {
+        "reviewer": "ci_module_review",
+        "role": "Independent Clifford/representation and quotient specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966",
+          "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+          "lab/process/compact-invariant-state-certificates.json": "881c289a744484fd7b27a023232d1f5ee75c1fc11d3bf6b4228338af60039c9e",
+          "Lean/GUFormalization/CompactInvariantState.lean": "d6283e047f1415e334c1d4615efa84a77e17eaa0f83caf0e106a6baa2ded3905",
+          "lab/process/compact-invariant-state.json#scientific_payload": "6c11cb477ba5dba206d56226e675d216af1901b42e8de8de2e906112ee262df1"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five final hashes including scientific payload. Root serialized exact/replay, Lean and gates."
+      },
+      {
+        "reviewer": "ci_form_review",
+        "role": "Independent closed-form/domain and current specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966",
+          "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+          "lab/process/compact-invariant-state-certificates.json": "881c289a744484fd7b27a023232d1f5ee75c1fc11d3bf6b4228338af60039c9e",
+          "Lean/GUFormalization/CompactInvariantState.lean": "d6283e047f1415e334c1d4615efa84a77e17eaa0f83caf0e106a6baa2ded3905",
+          "lab/process/compact-invariant-state.json#scientific_payload": "6c11cb477ba5dba206d56226e675d216af1901b42e8de8de2e906112ee262df1"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five final hashes including scientific payload. Root serialized exact/replay, Lean and gates."
+      },
+      {
+        "reviewer": "ci_source_hostile",
+        "role": "Source-first hostile reviewer without consideration notes",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966",
+          "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+          "lab/process/compact-invariant-state-certificates.json": "881c289a744484fd7b27a023232d1f5ee75c1fc11d3bf6b4228338af60039c9e",
+          "Lean/GUFormalization/CompactInvariantState.lean": "d6283e047f1415e334c1d4615efa84a77e17eaa0f83caf0e106a6baa2ded3905",
+          "lab/process/compact-invariant-state.json#scientific_payload": "6c11cb477ba5dba206d56226e675d216af1901b42e8de8de2e906112ee262df1"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five final hashes including scientific payload. Root serialized exact/replay, Lean and gates."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Exact rational Clifford identities, modular nonzero-minor certificates and native exact replay;16 finite Lean cores. General module proof, closed-form domains and source transfer reviewed prose."
+  },
+  "effect_line": "Applied scoped B positive-rule classification and survivors under Joe28 mission. No source/canon/ledger/pillar verdict, physical choice, governance or schedule change; later automation effect not yet observed."
+}

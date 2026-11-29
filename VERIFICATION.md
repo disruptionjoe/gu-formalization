@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Compact-invariant states and positive-rule boundaries
+
+[Result](explorations/conditional-build/compact-invariant-state-2026-11-29.md) · [Evidence](lab/process/compact-invariant-state.json). An exact horizontal Dirac quotient survives positive compact bookkeeping with changed readout; a native normal compact vertex breaks its extension. Closed homogeneous forms are multipliers, while an actual nonhomogeneous positive free form has current-domain and origin costs. Exact certificates and16 finite Lean cores; acceptance details in evidence. No source or ledger verdict change.
+
 ## 2026-11-28 — Observed admission and source first-shell canonical structure
 
 [Result](explorations/conditional-build/source-layer-state-closure-2026-11-28.md) · [Evidence](lab/process/source-layer-state-closure.json). Actual observed resonance forces a hidden Jordan pair under evolution, and the full compact interaction family detects every hidden vector. Moving positive free forms survive with unbounded conditioning. The source bosonic residual square has zero symplectic restriction on first-layer tangents; full second-layer generalized modes remain live.99 exact checks plus native replay and12 finite Lean cores; acceptance details in evidence. No source or ledger verdict change.

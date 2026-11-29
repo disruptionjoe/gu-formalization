@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-COMPACT-INVARIANT-STATE-20261129",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+    "lab/process/compact-invariant-state.json"
+  ],
+  "source_disposition": "Source primitive compact interactions are available off shell, but the completed operator, invariant physical state domain, closed homogeneous positive form and same-pairing current are not source-selected. Covariance is not fixed-rule translation invariance.",
+  "claim_ceiling": "Declared completed-carrier compact state/positive quotient class and homogeneous closed-form boundary; source physical state/readout/current remain unselected.",
+  "proposed_effect": {
+    "summary": "Append scoped positive-rule constraints and survivors; verdict unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout"
+  ],
+  "integration": null
+}

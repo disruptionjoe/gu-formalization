@@ -5866,6 +5866,75 @@
         "receipt_ref": "lab/process/source-layer-state-closure.json#verification",
         "scope": "99 exact checks plus native prefix;12 finite Lean cores; analytic/source transfer reviewed prose."
       }
+    },
+    {
+      "id": "compact-invariant-state-2026-11-29",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+      "tested_statement": "The actual horizontal compact module has a1792-dimensional invariant kernel (irreducible within each896-dimensional auxiliary operator grade) and a128-dimensional Dirac quotient. Positive stationary full-carrier forms factor through that quotient on the tested resonant fibres; one native normal compact vertex forces the form to zero. Homogeneous closed forms are multipliers; a native nonhomogeneous positive free form survives with explicit costs.",
+      "signature": {
+        "object": "Compact-invariant module and positive quotient; homogeneous closed forms; native derivative survivor",
+        "carrier": "Completed K95 oneform-spinor/scalar fullDirac carrier; finite-multiplicity coefficientL2",
+        "convention": "Nonzero constant weights; actual held horizontal lower and normalized primitive vertices; separate normal-vertex control; fixed-rule all-translation invariance",
+        "class": "Completed frozen K95 full-Dirac operator, nonzero constant chiral weights, held split/density/observation, actual four horizontal compact vertices; separate one normal-vertex admission. Stationary finite-fibre or homogeneous closed PSD forms with stated evolution/current domains. Native radial-derivative form is a separate nonhomogeneous free class.",
+        "premises": [
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+          "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+          "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "tests/program-focus/local_dual_closure_second_fundamental_form_probe.py",
+          "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+          "tests/program-focus/evolution_complement_probe.py",
+          "tests/program-focus/paired_current_probe.py",
+          "tests/program-focus/fermion_response_probe.py",
+          "lab/process/fermion-response-certificates.json",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py",
+          "tests/program-focus/compact_current_probe.py",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/compact-invariant-state.json#status",
+      "source_bridge_ref": "lab/process/compact-invariant-state.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/compact-invariant-state-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/compact_invariant_state_probe.py",
+        "Lean/GUFormalization/CompactInvariantState.lean"
+      ],
+      "survivors_ref": "lab/process/compact-invariant-state.json#survivors",
+      "reopen_condition_ref": "lab/process/compact-invariant-state.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+            "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966"
+          },
+          {
+            "path": "tests/program-focus/compact_invariant_state_probe.py",
+            "sha256": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+          },
+          {
+            "path": "Lean/GUFormalization/CompactInvariantState.lean",
+            "sha256": "d6283e047f1415e334c1d4615efa84a77e17eaa0f83caf0e106a6baa2ded3905"
+          },
+          {
+            "path": "lab/process/compact-invariant-state-certificates.json",
+            "sha256": "881c289a744484fd7b27a023232d1f5ee75c1fc11d3bf6b4228338af60039c9e"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/compact_invariant_state_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/compact-invariant-state.json#verification",
+        "scope": "Exact rational Clifford identities, modular nonzero-minor certificates and native exact replay;16 finite Lean cores. General module proof, closed-form domains and source transfer reviewed prose."
+      }
     }
   ]
 }

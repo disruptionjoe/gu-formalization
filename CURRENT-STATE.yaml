@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: f2e255721ae6a0b821085993694d262ae9d2f3a8
+revision_basis: 211ee1129db1f3dcc8d0201e0de32020bb467a79
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,27 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+compact_invariant_state_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: The actual horizontal compact module has a1792-dimensional invariant kernel (irreducible
+    within each896-dimensional auxiliary operator grade) and a128-dimensional Dirac quotient. Positive
+    stationary full-carrier forms factor through that quotient on the tested resonant fibres; one native
+    normal compact vertex forces the form to zero. Homogeneous closed forms are multipliers; a native
+    nonhomogeneous positive free form survives with explicit costs.
+  source_bridge:
+    status: conditional
+    reason: Source primitive compact interactions are available off shell, but the completed operator,
+      invariant physical state domain, closed homogeneous positive form and same-pairing current are not
+      source-selected. Covariance is not fixed-rule translation invariance.
+  evidence:
+  - explorations/conditional-build/compact-invariant-state-2026-11-29.md
+  - lab/process/compact-invariant-state.json
+  next: Counter170 ordinary B. Compare an actual nonlocal/domain rule that survives the identified normal-vertex/current
+    obstruction with the uncovered printed full-system CW generated-frequency/nonlinear descriptor-history
+    edge. Reuse the exact horizontal quotient and module classification; do not repeat compact algebra,
+    anomaly multiplicities or the canceled quadratic/cubic pole. A wedge/fermion/CW combination requires
+    an owned intertwiner. Counter171 retains normal LC cadence.
+  verdict_effect: No source, scientific matrix cell, canon, ledger or pillar verdict change.
 source_layer_state_closure_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Observed resonance forces a hidden Jordan pair for every lift; the full compact vertex
