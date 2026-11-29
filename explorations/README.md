@@ -5322,3 +5322,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Matter derivative order
 
 `explorations/conditional-build/native-matter-order-2026-11-28.md` and `lab/process/native-matter-order.json`: conditional completed-square stress criterion; native mixed-curvature escape retained.
+
+## 2026-11-28 — Matter-like duration
+
+`explorations/conditional-build/wedge-matter-duration-2026-11-28.md` and `lab/process/wedge-matter-duration.json`: all-H bound for the conserved-NEC leading reduction; native stress/clock and retained-parent scope explicit.

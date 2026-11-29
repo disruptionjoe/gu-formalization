@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 72,
+      "runs": 73,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 153,
+    "count": 154,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4154,6 +4154,15 @@
       "counter_after": 153,
       "lane": "LB-CLASS",
       "selection": "Conditional low-jet source class and actual native mixed-order escape; no new action or bet debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-matter-duration",
+      "counter_before": 153,
+      "counter_after": 154,
+      "lane": "LB-CLASS",
+      "selection": "Independent full-equation all-H NEC duration theorem; no automatic LC absorption, new action or bet debit."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7185,7 +7194,9 @@
       "native_contact_ref": "lab/process/wedge-native-contact.json",
       "onshell_current_ref": "lab/process/native-onshell-current.json",
       "shared_object_links_ref": "lab/process/native-onshell-current.json#shared_object_links",
-      "matter_order_ref": "lab/process/native-matter-order.json"
+      "matter_order_ref": "lab/process/native-matter-order.json",
+      "matter_duration_ref": "lab/process/wedge-matter-duration.json",
+      "cosmology_remaining": "Leading positive-reference conserved-NEC fluid cannot sustain contiguous epsilon[1.4,1.6] beyond0.827 e-fold at any H. Native stress/clock/NEC and parent reduction remain conditional; state-only selection cannot rescue unchanged class."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8135,6 +8146,20 @@
       "lab/process/native-matter-order.json"
     ],
     "next": "Counter153 ordinary B: test an actual owned same-owner physical stress/source symbol or the retained mixed-curvature response, with its gravity operator varied consistently. Do not repeat square completion, raw-current span or algebraic receiver scans. If the physical tuple is unowned, pivot to another executable matrix bridge; retain broad-reference low-H cosmology and analytic A1 mass-gap readout for their proper lanes.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_matter_duration_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Every contiguous interval with epsilon between 7/5 and 8/5 lasts less than 0.827 e-fold for any conserved total NEC perfect fluid, at every Hubble scale",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The same-wedge native stress and clock, total NEC and validity of the leading reduction through a physical matter epoch are not supplied by the source or proved here"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+      "lab/process/wedge-matter-duration.json"
+    ],
+    "next": "Counter154 ordinary B: prefer a supplied-input matrix discriminator. Native gravity continuation must compare the retained mixed-curvature gravitational symbol and same-owner source together, or supply the existing physical stress/state/detector tuple; do not repeat square, receiver, finite-reference support or lower-H duration scans. Missing native inputs cause an autonomous pivot, not a stop. Preserve LC cadence at counter155.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

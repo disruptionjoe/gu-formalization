@@ -201,3 +201,5 @@ import GUFormalization.NativeOnshell
 import GUFormalization.MatterEra
 
 import GUFormalization.NativeMatterOrder
+
+import GUFormalization.WedgeMatterDuration

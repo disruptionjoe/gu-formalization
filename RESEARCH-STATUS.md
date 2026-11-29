@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — All-H matter-like duration bound
+
+[Result](explorations/conditional-build/wedge-matter-duration-2026-11-28.md) · [Evidence](lab/process/wedge-matter-duration.json). In the fixed-clock positive-reference leading reduction, any conserved NEC perfect fluid spends less than0.827 e-fold in each contiguous epsilon[1.4,1.6] interval. Lower-H and broad-reference states do not evade it. Native stress/clock and parent validity remain conditional.49 exact checks/replay,13 finite Lean cores and internal T1 review; no source or ledger verdict change.
+
 ## 2026-11-28 — Completed-square matter-order criterion
 
 [Result](explorations/conditional-build/native-matter-order-2026-11-28.md) · [Evidence](lab/process/native-matter-order.json). Conditional exact matching needs a cubic stress symbol absent from complete weight-at-most-two forcing. Two-wave Dirac control passes; actual native stress remains unowned and off-conformal mixed curvature supplies a genuine higher-order escape.47 exact checks/replay,12 finite Lean cores and internal T1 review. No source or ledger verdict change.

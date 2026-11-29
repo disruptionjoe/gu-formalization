@@ -197,6 +197,19 @@
         "lab/process/observation-physical-carrier-custody-2026-11-27.md",
         "lab/process/standing-goal-update-2026-11-27.json"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "basis_revision": "96785b5dbdbf077fd6f25502824435202a981e9c",
+      "trigger": "Accepted recent B gravity evidence absent from actual gravity_shiab cell despite root-level entries.",
+      "failure_mode": "Integration loop used nonexistent pillar id gravity and silently matched zero cells.",
+      "repair": "Attach five scoped B results including new duration result to gravity_shiab; exact-one match assertion in integration. No source/pillar/ledger verdict changed.",
+      "effect": "Selection input now includes prior material/contact/current/order evidence. No measured speedup or extra scientific credit.",
+      "evidence": [
+        "lab/process/wedge-matter-duration.json",
+        "lab/process/falsification-progress-map.json#pillars"
+      ],
+      "process_credit": 0
     }
   ]
 }

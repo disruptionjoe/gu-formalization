@@ -176,6 +176,11 @@
       "delta_id": "GU-NATIVE-MATTER-ORDER-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-native-matter-order-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-MATTER-DURATION-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-matter-duration-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

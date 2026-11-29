@@ -421,3 +421,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Matter-order finite core
 
 `GUFormalization/NativeMatterOrder.lean` checks12 finite coefficient and filtered-weight lemmas. Differential theorem and native physical applicability remain reviewed prose in `explorations/conditional-build/native-matter-order-2026-11-28.md`.
+
+## 2026-11-28 — Duration finite core
+
+`GUFormalization/WedgeMatterDuration.lean` checks13 finite algebra and threshold inequalities. ODE integration and native physical applicability remain reviewed prose in `explorations/conditional-build/wedge-matter-duration-2026-11-28.md`.

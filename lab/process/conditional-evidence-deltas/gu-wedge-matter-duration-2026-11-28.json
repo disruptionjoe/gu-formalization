@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-MATTER-DURATION-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR2e"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+    "lab/process/wedge-matter-duration.json"
+  ],
+  "source_disposition": "The same-wedge native stress and clock, total NEC and validity of the leading reduction through a physical matter epoch are not supplied by the source or proved here",
+  "claim_ceiling": "Full-row duration bound only for declared leading reduction and conserved-NEC physical dictionary; no source or empirical cosmology verdict.",
+  "proposed_effect": {
+    "summary": "Append independently B-derived all-H matter-like duration criterion; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:reduced-cosmological-correspondence",
+    "LT-GR2e:physical-observable-dictionary"
+  ],
+  "integration": null
+}

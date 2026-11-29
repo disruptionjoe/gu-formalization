@@ -4769,7 +4769,9 @@
         },
         "receipt_ref": "lab/process/bet-cosmology-matter-era.json#verification",
         "scope": "76 exact controls,11 finite Lean cores; analytic/source reasoning reviewed prose. Lane C only."
-      }
+      },
+      "coverage_extension_ref": "lab/process/wedge-matter-duration.json",
+      "coverage_extension_note": "Independent B derivation bounds the lower-H transient duration; original exploratory report/grade and bet verdict unchanged."
     },
     {
       "id": "native-matter-order-2026-11-28",
@@ -4833,6 +4835,68 @@
         },
         "receipt_ref": "lab/process/native-matter-order.json#verification",
         "scope": "47 exact controls,12 finite Lean cores; differential/native application reviewed prose."
+      }
+    },
+    {
+      "id": "wedge-matter-duration-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+      "tested_statement": "Every contiguous interval with epsilon between 7/5 and 8/5 lasts less than 0.827 e-fold for any conserved total NEC perfect fluid, at every Hubble scale",
+      "signature": {
+        "object": "All-H matter-like expansion duration",
+        "carrier": "FlatFLRW and conserved total NEC perfect fluid",
+        "convention": "Fixed Jordan clock, fR=bR\u00b2-aR+c, a,b,c,kappa>0; no F-sign restriction",
+        "class": "Spatially flat expanding classical FLRW solutions of the fixed-clock leading reduction f(R)=bR\u00b2-aR+c with a,b,c,kappa positive, conserved perfect-fluid stress and rho+p nonnegative",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md",
+          "explorations/conditional-build/native-matter-order-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-matter-duration.json#status",
+      "source_bridge_ref": "lab/process/wedge-matter-duration.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-matter-duration-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_matter_duration_probe.py",
+        "Lean/GUFormalization/WedgeMatterDuration.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-matter-duration.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-matter-duration.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+            "sha256": "04ed3c67b2c2c3c542d359b3f5d27d13a12cf67468448844585a2a0136ba92d0"
+          },
+          {
+            "path": "tests/program-focus/wedge_matter_duration_probe.py",
+            "sha256": "bdc5c2328dfb577da069e130693dd170fb238f17798ac531ecbc78d21b03b4c5"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeMatterDuration.lean",
+            "sha256": "481d9d1fd26ca42da81f1e02bb0763b8a338c68e6e0349443c716c5a6523cabc"
+          },
+          {
+            "path": "lab/process/wedge-matter-duration-certificates.json",
+            "sha256": "463e120a7d0d17d8003f00fbf2c0fe9f28fc5042247c59144f1d7768ff5ae3b2"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_matter_duration_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-matter-duration.json#verification",
+        "scope": "49 exact controls,13 finiteLean cores; integration and applicability reviewed prose."
       }
     }
   ]

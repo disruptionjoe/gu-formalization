@@ -1,0 +1,182 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide whether lower-H or broad-reference states permit a prolonged matter-like epoch in the declared leading reduction",
+  "actual_delta": "Every contiguous interval with epsilon between 7/5 and 8/5 lasts less than 0.827 e-fold for any conserved total NEC perfect fluid, at every Hubble scale",
+  "class_covered": "Spatially flat expanding classical FLRW solutions of the fixed-clock leading reduction f(R)=bR\u00b2-aR+c with a,b,c,kappa positive, conserved perfect-fluid stress and rho+p nonnegative",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The same-wedge native stress and clock, total NEC and validity of the leading reduction through a physical matter epoch are not supplied by the source or proved here"
+  },
+  "kill_condition": "Exclude a prolonged contiguous stated kinematic band only in the declared reduction and dictionary; no source-GU, retained-parent or empirical cosmology verdict",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "96785b5dbdbf077fd6f25502824435202a981e9c",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Same-wedge native stress/clock and total NEC, plus validity of the leading reduction throughout the putative physical epoch.",
+  "class_C_representativeness": "All positive coefficients in a fixed leading metric reduction; conditional subfamily, not a width witness for all class C.",
+  "results": {
+    "full_rows": "Cdot=-4HC and spatial residual=C/3 for general conserved total perfect fluid; no F division.",
+    "identity": "epsilon_N=W-3epsilon(2-epsilon)/2; W_N=4epsilon W+2epsilon X+kappa(rho+p)/(12bH^4).",
+    "duration": "Every contiguous epsilon interval [7/5,8/5] has DeltaN<=15/47+5log9/28+10/87<0.827. All a,b,c,kappa>0, H>0, total NEC; no F sign, H scale or moment-spread restriction.",
+    "controls": "Prior lower-H upward-epsilon state retained; full NEC-violating epsilon=3/2 solution; GR arbitrary dust duration and exact wedge radiation.",
+    "scope": "Kinematic band only, not empirical matter-domination verdict. No sum over disconnected visits. Native nonminimal stress/clock and retained parent remain open."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "All-H finite-duration class bound from full rows",
+      "Exact NEC-dropping counterexample, GR and radiation calibrations"
+    ],
+    "RULED_OUT": [
+      "Longer contiguous stated band in declared conserved-NEC positive-reference class",
+      "State or future-boundary selection alone as a rescue within unchanged class"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Native physical stress, clock and total NEC in same K95 wedge",
+      "Epoch-wide validity of leading reduction",
+      "Signed reference, retained parent, nonminimal source or changed clock/curvature alternatives"
+    ]
+  },
+  "survivors": [
+    "Native nonminimal derivative matter and its complete physical stress",
+    "NEC-violating stress (exact comparator only, not adopted matter)",
+    "Signed/zero-quadratic coefficients with retained gauge composition costs",
+    "Retained displacement/connection, higher corrections, spatial curvature or changed physical clock",
+    "Disjoint short visits outside a continuous matter-like era"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; not a parameter dimension."
+  },
+  "selection": {
+    "mandatory_basis": "Counter153 ordinary B; LB-CLASS after native receiver sequence consumed its three-wave budget.",
+    "reuse_delta": "Reuses leading equations and prior high-H result; independently B-proves all-H bound for general conserved total NEC fluid.",
+    "source_relevance": "Tests a necessary cosmological correspondence condition of the declared reduction; source-native membership remains conditional.",
+    "shared_prerequisite": "Same stress/clock/reference affects gravity, light/universality and cosmology.",
+    "strongest_alternative": "Native retained mixed-curvature response; physical tuple unowned and gravity operator must change consistently.",
+    "cost": "One bounded wave;49 exact checks/replay,13 finite Lean cores,2 noncontributing specialists and hostile.",
+    "outcomes": "Uniform duration bound closes state/moment lower-H escape; exact long NEC history would retain it. NEC-dropping witness verifies boundary.",
+    "forecast_vs_actual": "Expected settle lower-H duration; obtained stronger all-H/all-positive-coefficient bound with total NEC only."
+  },
+  "follow_through": {
+    "consumed": [
+      "Broad-reference lower-H matter-duration escape in this declared class",
+      "Another local square completion or algebraic receiver census",
+      "Claim that finite invariant positive or signed-TV reference support is a new question"
+    ],
+    "next": "Counter154 ordinary B: prefer a supplied-input matrix discriminator. Native gravity continuation must compare the retained mixed-curvature gravitational symbol and same-owner source together, or supply the existing physical stress/state/detector tuple; do not repeat square, receiver, finite-reference support or lower-H duration scans. Missing native inputs cause an autonomous pivot, not a stop. Preserve LC cadence at counter155.",
+    "shared_objects_ref": "explorations/conditional-build/wedge-matter-duration-2026-11-28.md#5-what-this-changes-what-remains-open",
+    "projection_repair": "Existing B evidence was omitted from gravity_shiab by wrong id gravity; attach it now, assert exactly one match, no verdict change or extra research credit."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-observable-bridge-2026-11-28.md",
+      "sha256": "23526fafeec50c4652d6c189797ba2364173ef1e4949770d734688d0d0b2ad97"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md",
+      "sha256": "063e60d8d2ac1cd26dc98d613cef62c3029f8460adfbae9f4acceb1bac94630c"
+    },
+    {
+      "ref": "explorations/conditional-build/native-matter-order-2026-11-28.md",
+      "sha256": "e57d85a4fbf8b4102a1d0071cfc7319fe1a8f86bbed19ca2e8b07c1aafcd2917"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://arxiv.org/html/1002.4928v2",
+      "use": "Standard full metric-fR FLRW equations, section2.1; no native transfer."
+    },
+    {
+      "url": "https://arxiv.org/abs/gr-qc/0612180",
+      "use": "Prior matter-era criterion literature; no novelty claim or substituted proof."
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/wedge_matter_duration_probe.py",
+    "certificate_ref": "lab/process/wedge-matter-duration-certificates.json",
+    "checks": 49,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/WedgeMatterDuration.lean",
+    "lean_count": 13,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-wedge-matter-duration-review.md",
+    "reviews": [
+      {
+        "reviewer": "duration_ode_review",
+        "role": "ODE and barrier-integration specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-matter-duration-2026-11-28.md": "04ed3c67b2c2c3c542d359b3f5d27d13a12cf67468448844585a2a0136ba92d0",
+          "tests/program-focus/wedge_matter_duration_probe.py": "bdc5c2328dfb577da069e130693dd170fb238f17798ac531ecbc78d21b03b4c5",
+          "Lean/GUFormalization/WedgeMatterDuration.lean": "481d9d1fd26ca42da81f1e02bb0763b8a338c68e6e0349443c716c5a6523cabc",
+          "lab/process/wedge-matter-duration-certificates.json": "463e120a7d0d17d8003f00fbf2c0fe9f28fc5042247c59144f1d7768ff5ae3b2",
+          "lab/process/wedge-matter-duration.json#scientific_payload": "97856837a86c891263ea9a03facfafd71a70cbd0e55072bd512f801400d0721e"
+        },
+        "scope": "All4 artifacts, scientific payload and7 dependencies checked read-only. No heavy rerun. Full integration/source applicability reviewed prose."
+      },
+      {
+        "reviewer": "duration_gr_review",
+        "role": "gravity and full-variation specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-matter-duration-2026-11-28.md": "04ed3c67b2c2c3c542d359b3f5d27d13a12cf67468448844585a2a0136ba92d0",
+          "tests/program-focus/wedge_matter_duration_probe.py": "bdc5c2328dfb577da069e130693dd170fb238f17798ac531ecbc78d21b03b4c5",
+          "Lean/GUFormalization/WedgeMatterDuration.lean": "481d9d1fd26ca42da81f1e02bb0763b8a338c68e6e0349443c716c5a6523cabc",
+          "lab/process/wedge-matter-duration-certificates.json": "463e120a7d0d17d8003f00fbf2c0fe9f28fc5042247c59144f1d7768ff5ae3b2",
+          "lab/process/wedge-matter-duration.json#scientific_payload": "97856837a86c891263ea9a03facfafd71a70cbd0e55072bd512f801400d0721e"
+        },
+        "scope": "All4 artifacts, scientific payload and7 dependencies checked read-only. No heavy rerun. Full integration/source applicability reviewed prose."
+      },
+      {
+        "reviewer": "duration_hostile_review",
+        "role": "hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-matter-duration-2026-11-28.md": "04ed3c67b2c2c3c542d359b3f5d27d13a12cf67468448844585a2a0136ba92d0",
+          "tests/program-focus/wedge_matter_duration_probe.py": "bdc5c2328dfb577da069e130693dd170fb238f17798ac531ecbc78d21b03b4c5",
+          "Lean/GUFormalization/WedgeMatterDuration.lean": "481d9d1fd26ca42da81f1e02bb0763b8a338c68e6e0349443c716c5a6523cabc",
+          "lab/process/wedge-matter-duration-certificates.json": "463e120a7d0d17d8003f00fbf2c0fe9f28fc5042247c59144f1d7768ff5ae3b2",
+          "lab/process/wedge-matter-duration.json#scientific_payload": "97856837a86c891263ea9a03facfafd71a70cbd0e55072bd512f801400d0721e"
+        },
+        "scope": "All4 artifacts, scientific payload and7 dependencies checked read-only. No heavy rerun. Full integration/source applicability reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite algebra and threshold inequalities. ODE barrier ordering/integration and native applicability remain reviewed prose."
+  },
+  "effect_line": "Applied all-H conditional class evidence and repaired gravity evidence projection under Joe28 mission; no governance or scientific verdict change. Later automation effect not yet observed."
+}
