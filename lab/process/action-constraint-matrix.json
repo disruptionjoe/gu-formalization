@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 82,
+      "runs": 83,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 166,
+    "count": 167,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4271,6 +4271,15 @@
       "counter_after": 166,
       "lane": "LB-CLASS",
       "selection": "Global compatible state lift and complete forced descriptor at selected frozen printed owner; finite-loss survivor."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "cubic-global-check",
+      "counter_before": 166,
+      "counter_after": 167,
+      "lane": "LB-CLASS",
+      "selection": "Actual cubic packet compatibility plus corrected ordinary-spin global determinant class."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7326,6 +7335,11 @@
       "reference_ref": "lab/process/cw-state-lifting.json",
       "status": "conditional structural survivor",
       "remaining": "Full nonlinear forced-history/iteration estimate and source selection; no intertwiner to the retained own-wedge or completed fermion owner."
+    },
+    "cubic_global_check_2026_11_28": {
+      "reference_ref": "lab/process/cubic-global-check.json",
+      "status": "conditional structural survivors; corrected premise",
+      "remaining": "Global nonlinear history inverse and descriptor-constraint persistence; independently, source full-U/physical-quotient/Pfaffian anomaly identification."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8415,6 +8429,20 @@
       "lab/process/cw-state-lifting.json"
     ],
     "next": "Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.",
+    "verdict_effect": "No source, scientific matrix or ledger verdict change."
+  },
+  "cubic_global_check_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "An isolated actual three-packet cross-output has a local L2 cubic boundary bound with all retained pair-state freedoms. The apparent squared pole cancels. Separately, compact extension proves the ordinary-spin complex determinant anomaly trivial for the declared Spin(6,4) representation and stable tangent-twist class; the old pi4 rationale is corrected.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Printed SC-ACT-02 p45 eq9.8 does not select this low-Phi future-domain completion. The standard four-dimensional Spin determinant complex is not the full U(64,64), native quotient, Pfaffian or fourteen-dimensional source anomaly theory."
+    },
+    "evidence": [
+      "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+      "lab/process/cubic-global-check.json"
+    ],
+    "next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
     "verdict_effect": "No source, scientific matrix or ledger verdict change."
   }
 }

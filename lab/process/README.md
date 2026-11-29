@@ -3724,3 +3724,7 @@ consistency workflow.
 ## 2026-11-28 — Global CW state lifting
 
 `explorations/conditional-build/cw-state-lifting-2026-11-28.md` and `lab/process/cw-state-lifting.json`: finite-loss compatible lift and full prescribed-forcing reconstruction, with source/owner limits.
+
+## 2026-11-28 — Cubic and global anomaly check
+
+`explorations/conditional-build/cubic-global-check-2026-11-28.md` and `lab/process/cubic-global-check.json`: scoped compact cubic survivor and corrected ordinary-spin determinant class; no physical source verdict.

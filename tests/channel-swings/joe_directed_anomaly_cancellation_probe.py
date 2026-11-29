@@ -799,10 +799,11 @@ check("C",
       "mod-2 verdict (q=-1 -> 3 odd, q=0 -> 4 even) -- the mod-2 channel is not blind by "
       "construction; it is blind because 4 is even",
       ((4 - 1) * 1) % 2 == 1 and ((4 + 0) * 1) % 2 == 0)
-check("T",
-      "TABLE INPUT: pi_4(Spin(n)) = 0 for n >= 7, so Spin(6,4) itself carries no Witten anomaly; "
-      "only the SU(2)_L subgroup can. Not re-derived here.",
-      True)
+# Correction2026-11-28: compact Spin(n) pi4 cannot be imported to Spin(6,4).
+# Topology is an imported theorem, not an asserted-True numerical check.
+print("  LITERATURE: Spin0(6,4) retracts to (Spin6 x Spin4)/diag Z2; pi4=Z2 x Z2.")
+print("  Both SU2 ordinary parities and the ordinary-spin determinant scope are checked in")
+print("  tests/program-focus/cubic_global_check_probe.py and its reviewed result.")
 
 
 # --------------------------------------------------------------------------- #

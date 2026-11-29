@@ -226,6 +226,11 @@
       "delta_id": "GU-CW-STATE-LIFTING-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-cw-state-lifting-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-CUBIC-GLOBAL-CHECK-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-cubic-global-check-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

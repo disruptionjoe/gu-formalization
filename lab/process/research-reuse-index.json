@@ -5673,6 +5673,71 @@
         "receipt_ref": "lab/process/cw-state-lifting.json#verification",
         "scope": "47 exact/replay and9 finite Lean; all-threshold native and semialgebraic completion reviewed prose."
       }
+    },
+    {
+      "id": "cubic-global-check-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+      "tested_statement": "An isolated actual three-packet cross-output has a local L2 cubic boundary bound with all retained pair-state freedoms. The apparent squared pole cancels. Separately, compact extension proves the ordinary-spin complex determinant anomaly trivial for the declared Spin(6,4) representation and stable tangent-twist class; the old pi4 rationale is corrected.",
+      "signature": {
+        "object": "Actual cubic CW boundary; separately Spin ordinary-spin complex determinant anomaly",
+        "carrier": "Full frozen bosonic oneforms; separately extending compact reps and stable tangent symbols",
+        "convention": "Selected printed low-Phi K95 kappa12; separately oriented ordinary-spin4 complex determinants",
+        "class": "Two distinct classes: frozen selected printed low-Phi K95 with compact compatible three-packet data and retained pair states; ordinary-spin standard complex Dirac or stable tangent-twisted determinants with Spin(6,4) bundles whose compact representations extend to Spin(10).",
+        "premises": [
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+          "explorations/conditional-build/cw-bilinear-boundary-estimate-2026-11-27.md",
+          "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+          "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+          "tests/channel-swings/joe_directed_anomaly_cancellation_probe.py"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/cubic-global-check.json#status",
+      "source_bridge_ref": "lab/process/cubic-global-check.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/cubic-global-check-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cubic_global_check_probe.py",
+        "Lean/GUFormalization/CubicGlobalCheck.lean"
+      ],
+      "survivors_ref": "lab/process/cubic-global-check.json#survivors",
+      "reopen_condition_ref": "lab/process/cubic-global-check.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+            "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52"
+          },
+          {
+            "path": "tests/program-focus/cubic_global_check_probe.py",
+            "sha256": "e2fe861ba869edcdc8cf286b8a15af8865129cc521161000c35bcd0fa794f9ab"
+          },
+          {
+            "path": "Lean/GUFormalization/CubicGlobalCheck.lean",
+            "sha256": "ac630e6ba751a3e19988e5b3695d34bea814a868e7642c48e30fba25524332a3"
+          },
+          {
+            "path": "lab/process/cubic-global-check-certificates.json",
+            "sha256": "26cd6b3932c842093d3fc5929aaac4d7ff892cec883b42c084c7953af99f0d29"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/cubic_global_check_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/cubic-global-check.json#verification",
+        "scope": "62 exact controls/replay;10finiteLean; analytic/global topology inputs reviewed prose."
+      }
     }
   ]
 }

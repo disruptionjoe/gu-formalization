@@ -1,0 +1,142 @@
+{
+  "schema": "gu-cubic-global-check-v1",
+  "status": "PASS",
+  "probe_sha256": "e2fe861ba869edcdc8cf286b8a15af8865129cc521161000c35bcd0fa794f9ab",
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/cw-fullsystem-domain-certificates.json": "8ede03f10d6bd28570a3028eb5c320d297de67a827d8b51c545ee5da76314be5",
+    "lab/process/cw-state-lifting-certificates.json": "441b42b718c2cf8faa2ed7dfa22b4f202a3d611f4e154c58179a13a3c101a8c3",
+    "lab/process/cw-bilinear-boundary-certificates.json": "7117b31256935c37cbb552ca064f989403e3f85df02d4eb6db3aa38079c4dc65"
+  },
+  "check_count": 62,
+  "check_names": [
+    "reuse tests/program-focus/printed_equation_jets_symbol_probe.py",
+    "reuse tests/program-focus/source_action_deep_algebra.py",
+    "reuse tests/program-focus/cw_fullsystem_domain_probe.py",
+    "reuse lab/process/cw-fullsystem-domain-certificates.json",
+    "reuse lab/process/cw-state-lifting-certificates.json",
+    "reuse lab/process/cw-bilinear-boundary-certificates.json",
+    "native nonzero cubic constituent",
+    "native retained residue and vertex sizes",
+    "stable native trace packet 1",
+    "stable native trace packet 2",
+    "stable native trace packet 3",
+    "independent spatial centers",
+    "pair12 double threshold",
+    "pair13 geometry",
+    "pair23 geometry",
+    "pair13 and23 forcing gaps",
+    "pair13 all center lower gap",
+    "pair23 unique center",
+    "pair12 other decay bound",
+    "pair23 other decay bound",
+    "pair13 free frequency separation",
+    "pair23 free frequency separation",
+    "full companion forcing q row",
+    "full companion forcing p row",
+    "retained independent initial datum",
+    "exact retained-decay pole cancellation",
+    "momentum Laplace with retained datum",
+    "discarded-decay countercontrol",
+    "regular center factorization",
+    "third gap controls both Laplace factors",
+    "outer coarea minor",
+    "both SU2 factors from D5 weights",
+    "halfspin and vector branching derived",
+    "representation dimension 16",
+    "ordinary Witten parity 16",
+    "RS rank parity 16/3",
+    "RS rank parity 16/4",
+    "RS rank parity 16/5",
+    "representation dimension 10",
+    "ordinary Witten parity 10",
+    "RS rank parity 10/3",
+    "RS rank parity 10/4",
+    "RS rank parity 10/5",
+    "representation dimension 160",
+    "ordinary Witten parity 160",
+    "RS rank parity 160/3",
+    "RS rank parity 160/4",
+    "RS rank parity 160/5",
+    "representation dimension 144",
+    "ordinary Witten parity 144",
+    "RS rank parity 144/3",
+    "RS rank parity 144/4",
+    "RS rank parity 144/5",
+    "144 exact decomposition",
+    "D5 no invariant Cartan monomial degree 1",
+    "D5 no invariant Cartan monomial degree 3",
+    "stable RS density coefficient",
+    "stable filling and mapping torus ranks",
+    "RS density vanishes on extending reps",
+    "D3 cubic invariant positive control",
+    "odd doublet positive anomaly control",
+    "full U chiral control nonzero"
+  ],
+  "native": {
+    "receiver": "1275621090701312/1306071",
+    "UF_terms": 30,
+    "vertex_terms": 85,
+    "pairs": {
+      "12": {
+        "Q": "-36",
+        "nu": "0",
+        "forced_q": "36"
+      },
+      "13": {
+        "Q": "4109/18",
+        "nu": "44/3",
+        "forced_q": "-79/6"
+      },
+      "23": {
+        "Q": "-595/18",
+        "nu": "-8/3",
+        "forced_q": "241/6"
+      }
+    }
+  },
+  "SU2": {
+    "16": {
+      "multiplicities": {
+        "0": 8,
+        "1": 4
+      },
+      "2T": 4
+    },
+    "10": {
+      "multiplicities": {
+        "0": 6,
+        "1": 2
+      },
+      "2T": 2
+    },
+    "160": {
+      "multiplicities": {
+        "0": 56,
+        "1": 40,
+        "2": 8
+      },
+      "2T": 72
+    },
+    "144": {
+      "multiplicities": {
+        "0": 48,
+        "1": 36,
+        "2": 8
+      },
+      "2T": 68
+    }
+  },
+  "results": {
+    "cubic": "Local compact ordinary-L2 survivor, all pair states plus algebraic offsets; reviewed prose estimate.",
+    "global_anomaly": "Ordinary-spin complex determinant for Spin10-extending compact representations and stable tangent twists; literature-backed proof."
+  },
+  "limits": [
+    "Native constituent nonzero does not establish nonzero full cubic sum.",
+    "No global nonlinear completion, source state selection, wedge/fermion transfer.",
+    "Topology, bordism and APS are imported mathematical theorems, not hard-coded True checks.",
+    "No full-U,14D,native-Pfaffian or physical-quotient anomaly verdict."
+  ]
+}

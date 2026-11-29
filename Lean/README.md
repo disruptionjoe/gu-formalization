@@ -473,3 +473,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — CW lifting finite algebra
 
 `GUFormalization/CWStateLifting.lean` checks9 finite lift, descriptor, threshold and dimension lemmas. Native rank, semialgebraic growth and function-space estimates remain reviewed prose in `explorations/conditional-build/cw-state-lifting-2026-11-28.md`.
+
+## 2026-11-28 — Cubic/anomaly finite cores
+
+`GUFormalization/CubicGlobalCheck.lean`:10 finite cancellation, stable-twist and arithmetic lemmas. Native PDE applicability, topology, bordism and APS are reviewed prose/literature in `explorations/conditional-build/cubic-global-check-2026-11-28.md`.

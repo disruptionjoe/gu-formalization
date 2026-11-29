@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "4519b82dfc01ac32b0ee16944beeea4d6bb26e0a",
+  "basis_revision": "5ffd7528dba5e35763424db425f32cebb11fa4e2",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "b96c3a7159ee020e73c27f85d6df993b6385826e9fb431306c0121ac23922212"
+      "sha256": "7232394d70eeeeffb9e20137403e36d9077b9f88af698f67cf9858012a2d7f1e"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -399,6 +399,10 @@
     {
       "ref": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
       "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
+    },
+    {
+      "ref": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+      "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52"
     }
   ],
   "pillars": [
@@ -529,9 +533,9 @@
         "class": {
           "attributed_status": "Scoped exclusions with local, linear finite-loss and global tame quadratic survivors",
           "closed": "Every fixed finite Sobolev-loss graph-Duhamel estimate fails on the named interior core, including specified finite-order norm repairs retaining it. Fully boost-equivariant repeatedE fourterm symbols with firstorder endarrows admit no integer-order homogeneous exact middle in n14. Exact frozen selected printed real trace modes exclude every fixed finite-loss estimate on unrestricted states; no actual variable/nonlinear or physical-domain transfer. Frozen actual printedQ strict all-field stable-support cutoff admitting the tested pair fails second-order closure; same-leading scalarizer correction around actualsmallh branch fails at h5. Neither is source-required physicaldata. Declared regular equivariant quadratic slaving of the actual resonant printed pair is excluded; secular forced dynamics survives. A full nonlinear CW-type constraint remains a candidate test, not a selected source law. Strict all-field commonstable Fouriercutoff failsactual nonlinearpacket closure; finiteinitialslicejets remainincomplete inthislineardomain. Stated C2 translation-equivariant ordinarySobolev instantaneous elimination graphs fail on a fixed-packet threshold collar. Same-order global ordinary coefficient Hs evolution on the selected full CW compatible core is excluded at fixed time by actual stable hook packets; finite derivative loss remains. This same coefficient-norm cost persists on the observed-Lorentz core if the tested compatible hook polarizations are admitted. Global unweighted H_modal L2 x L2 to intrinsic boundary coefficient L2 mapping fails by actual full13D packets. A real Theta-fixed common-CW packet direction still excludes C2 two-sided tempered/coefficient-L2 complete histories under the stated derivative premise. Robust Lorentz-natural closed pointed cone with pure horizontal interior excluded; finite unrestricted normal-jet state tower does not close actual differential output. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. Fixed translation-invariant closed L2 spinor ranges admitting every local temporal central interaction in the matched-coefficient covariant class are constant internal; literal eq9.16 membership unproved. Actual retained-wedge conormal receiver obstructs unrestricted finite-reference value and finite-jet state descent.",
-          "open": "Source-selected physical domain, quotient/norm, interaction and observation map. Tested norm and history exclusions do not exclude all changed completions. Adaptive/history-dependent domains, restricted primitive admission, changed readout and references used only for actions survive; no joint physical tuple. The selected printed CW owner now has global finite-loss compatible-state lifting and complete prescribed-forcing reconstruction; full nonlinear history/iteration remains unproved.",
+          "open": "Source-selected physical domain, quotient/norm, interaction and observation map. Tested norm and history exclusions do not exclude all changed completions. Adaptive/history-dependent domains, restricted primitive admission, changed readout and references used only for actions survive; no joint physical tuple. The selected printed CW owner now has global finite-loss compatible-state lifting and complete prescribed-forcing reconstruction; full nonlinear history/iteration remains unproved. Actual isolated triple-packet cubic boundary survives locally in ordinary L2 when retained decay and full algebraic terms are included. All-frequency nonlinear closure remains unproved.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.",
+          "cheapest_next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
           "evidence_refs": [
             "explorations/conditional-build/source-action-finite-loss-completions-2026-11-27.md",
             "explorations/conditional-build/null-boost-symbol-trace-2026-11-27.md",
@@ -552,7 +556,8 @@
             "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
             "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
             "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
-            "explorations/conditional-build/cw-state-lifting-2026-11-28.md"
+            "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+            "explorations/conditional-build/cubic-global-check-2026-11-28.md"
           ],
           "positive_fit": "Full exterior deRham remains exact in indefinite signature; source background-owned auxiliarypositive Cartan structure is retained at its smaller symmetry. Neither is the full GU complex. TypeI covariant observer law can staytight along a balancedDapproach; no positive universalD escape bound. ExactD endpointlaw still excluded in Weyl-onlycategory. Unrestricted printed translations match each finite residual jet at sufficiently large coupling; actual fixed-coupling curved PDE remains open. Selected printed nonnull symbol has a finite frozen descriptor inverse, not a physical evolution result. Actual analytic curved linear printed solutions exist at sufficiently large finite coupling under coherentLC/parallelPhi; the nonlinear endpoint is not solved.",
           "survivors": [
@@ -567,7 +572,8 @@
             "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical improvement-source restriction only, or changed equation/reference/physical-domain classes; no source repair selected.",
             "The former critical improvement-source exception is now only a restricted-source cancellation, not a full-source escape; changed equation/ratio/domain and physical-source restrictions remain unexcluded.",
             "Adaptive state/readout compatible with actual interactions; finite reference as action-only functional.",
-            "Selected printed low-Phi K95: globally controlled finite-loss CW lift and independent contractive decay, with full forced descriptor offset."
+            "Selected printed low-Phi K95: globally controlled finite-loss CW lift and independent contractive decay, with full forced descriptor offset.",
+            "Compact cubic cross-output with all pair-state freedoms at selected frozen printed low-Phi K95."
           ],
           "arrow_applicability_ref": "lab/process/arrow-admissibility-observer-bit.json"
         },
@@ -716,7 +722,7 @@
           "closed": "Literal gamma-kernel transport and frozen spin-only descent fail; simultaneous geometric form-plus-spin q covariance succeeds. Separately, LC internal evidence excludes exact orthogonal two-sided closure at nonzero II throughout the complete weighted unitary/chiral realization; it does not require source effective chirality to be exact autonomy. Balanced same-phase elimination cannot create a fixed charge-two term; owned doubled K77 reality graphs preserve phase and do not supply a physical Majorana condition.",
           "open": "Actual weak/current projector, compatible physical carrier and operator/domain; integer counts additionally need a graded Fredholm realization. Closed-base absolute topology is discharged; fixed-J, prescribed connection/end data and physical selection remain. Native neutral parent permission survives; observed particle/conjugate and physical-current/state bridge remains.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Test a supplied actual observed neutral incidence and physical-current restriction; do not repeat generic Majorana permissions or phase algebra.",
+          "cheapest_next": "Require the actual native group/global form, tangential structure and physical real/ghost symbol before claiming a fresh anomaly target; ordinary-spin extending-representation multiplicities are covered.",
           "evidence_refs": [
             "explorations/conditional-build/source-weak-action-transport-2026-11-13.md",
             "explorations/conditional-build/native-descending-grading-classification-2026-11-21.md",
@@ -727,9 +733,10 @@
             "explorations/conditional-build/normal-sm-global-quotient-2026-11-27.md",
             "explorations/conditional-build/closed-spin-normal-reduction-2026-11-27.md",
             "explorations/conditional-build/normal-sm-characteristic-constraints-2026-11-27.md",
-            "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md"
+            "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
+            "explorations/conditional-build/cubic-global-check-2026-11-28.md"
           ],
-          "positive_fit": "Paired real normal sectors and canonical principal observation quotients are established at their scopes. Weighted b=H one-way q closure remains an explicit survivor. Constructed fixedSpin/freeJ normalH has globalmu6quotient and associatedgeometricq descent; physicalconnection/current notselected. Absolute normal U(3,2) and free-positive-J fixed-Spin special-unitary existence now holds for every admitted spin Lorentz base, including closed ones; the retained integral square condition is automatically soluble. Geometric rank3/rank2 Chern data are now correlated with p1TX; no family index follows.",
+          "positive_fit": "Paired real normal sectors and canonical principal observation quotients are established at their scopes. Weighted b=H one-way q closure remains an explicit survivor. Constructed fixedSpin/freeJ normalH has globalmu6quotient and associatedgeometricq descent; physicalconnection/current notselected. Absolute normal U(3,2) and free-positive-J fixed-Spin special-unitary existence now holds for every admitted spin Lorentz base, including closed ones; the retained integral square condition is automatically soluble. Geometric rank3/rank2 Chern data are now correlated with p1TX; no family index follows. Ordinary-spin complex determinants for Spin10-extending Spin0(6,4) representations and stable RS twists have trivial global anomaly; full native group/quotient is outside scope.",
           "two_plus_one_current_data_2026_11_28": {
             "evidence": [
               "explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md",
@@ -1578,7 +1585,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.",
+    "top_next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1985,19 +1992,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Nonlinear printed-history closure versus source-current bridge and retained gauge composition",
-      "mandatory_basis": "Counter166 ordinaryB; normal cadence unchanged.",
-      "scope": "One named operator, forcing and physical-domain tuple",
-      "source_relevance": "Printed frozen state-lift theorem does not select physical source completion.",
-      "shared_prerequisite": "Nonlinear interaction-compatible state and cross-sector readout",
+      "target": "Mandatory LC-BETS then uncovered nonlinear or physical-readout discriminator",
+      "mandatory_basis": "Counter167 LC cadence; nextB ranked by new delta.",
+      "scope": "Existing bet owner or one explicit source/native operator-domain tuple",
+      "source_relevance": "No physical rule selected by cubic or anomaly survivor.",
+      "shared_prerequisite": "Physical admissibility/readout and interaction closure",
       "outcomes": [
-        "Tame history/iteration control survives",
-        "A forcing or domain obstruction closes the declared completion class",
-        "A source-required primitive resolves the physical bridge"
+        "Existing bet discriminator resolves",
+        "New nonlinear edge or inverse failure excludes a completion class",
+        "Source-native quotient/current bridge constrains observable content"
       ],
-      "remaining_cost": "One reuse-first bounded wave; compare before extending again.",
-      "strongest_eligible_alternative": "Corrected noncompact global-anomaly typing; local checks already consumed.",
-      "evidence": "lab/process/cw-state-lifting.json#follow_through"
+      "remaining_cost": "Reuse first; one bounded wave per named discriminator.",
+      "strongest_eligible_alternative": "Retained gravity/gauge composition with a shared reference.",
+      "evidence": "lab/process/cubic-global-check.json#follow_through"
     },
     "alternatives": [
       {
@@ -2657,6 +2664,20 @@
       "lab/process/cw-state-lifting.json"
     ],
     "next": "Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.",
+    "verdict_effect": "No source, scientific matrix or ledger verdict change."
+  },
+  "cubic_global_check_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "An isolated actual three-packet cross-output has a local L2 cubic boundary bound with all retained pair-state freedoms. The apparent squared pole cancels. Separately, compact extension proves the ordinary-spin complex determinant anomaly trivial for the declared Spin(6,4) representation and stable tangent-twist class; the old pi4 rationale is corrected.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Printed SC-ACT-02 p45 eq9.8 does not select this low-Phi future-domain completion. The standard four-dimensional Spin determinant complex is not the full U(64,64), native quotient, Pfaffian or fourteen-dimensional source anomaly theory."
+    },
+    "evidence": [
+      "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+      "lab/process/cubic-global-check.json"
+    ],
+    "next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
     "verdict_effect": "No source, scientific matrix or ledger verdict change."
   }
 }

@@ -6,7 +6,7 @@ created: 2026-08-14
 work_item: AC-1
 channel: anomaly_cancellation_actual_fermion_content
 title: "AC-1: GU's actual spinorial content (Dirac nu + Rarita-Schwinger zeta) is perturbatively anomaly-free in 4d for EVERY horn of every open fork, and the reason is a FACTORISATION: the degree-6 anomaly polynomial of any field splits channel-by-channel into (spin/twist coefficient) x (group-theoretic invariant), and both group invariants vanish identically on a complete 16 of so(6,4). Computed exactly: d^abc = 0 on all 16215 unordered triples for the 16 of so(10), the 16 of so(6,4), the vector 10, and 10 (x) 16 = 144 (+) 16; controls (su(3) fund, so(6) spinor 4) fire NONZERO on the same machinery. The RS spin factors are DERIVED, not asserted: pure-gauge rescaling (3, 4, 5) and mixed gauge-gravitational rescaling (-21, -20, -19) for carriers A / bare / B -- reproducing the AGW/PTZ column the carrier-bit canon holds at literature-fetched grade. CONSEQUENCE, and the real deliverable: 4d anomaly cancellation has EXACTLY ZERO discriminating power over the carrier bit, the SIGNATURE-AMBIENT fork, the chirality assignment, or the multiplicities -- the map (fork horn) -> (anomaly vector) is constant on GU's content and is provably non-constant on a control. ROUTE KILLED, not candidate killed."
-grade: "EXACT integer / Gaussian-integer matrix arithmetic (numpy int64, magnitudes bounded far below overflow) plus sympy Rational symbolic algebra; no floating point is load-bearing anywhere. 89/89 checks (73 [E] exact results, 13 [C] controls that must have power, 3 [T] declared table inputs), exit 0. Non-vacuity established two ways: live controls that MUST return nonzero (su(3) fundamental d^abc, so(6) spinor 4 d^abc, su(3) 3(x)3 tensor additivity, dropped charged-lepton singlet, quark doublets alone, single colour triplet Tr C8^3, rank-24 twist killing the mixed channel, odd-doublet content flipping the mod-2 verdict, 13 distinct anomaly values on the control fork sweep); and two mutation tests (drop one weight from the 16 -> 15 failures, exit 1; perturb the AGW/PTZ mixed column by one unit -> 1 failure, exit 1). Every downstream group factor is the MEASURED value from the upstream computation, never a hardcoded zero. NOT: a 14d statement, a claim about the unbuilt reduction, a generation count, a chirality-production claim, or any claim-status movement."
+grade: "EXACT integer / Gaussian-integer matrix arithmetic (numpy int64, magnitudes bounded far below overflow) plus sympy Rational symbolic algebra; no floating point is load-bearing anywhere. Historical 2026-08-14 run: 89/89 checks (73 [E], 13 [C], 3 [T]), exit 0. Corrected 2026-11-28 rerun: 88/88 (73 [E], 13 [C], 2 [T]), exit 0; one invalid compact-to-noncompact table input withdrawn, not regraded as a computed result. Non-vacuity established two ways: live controls that MUST return nonzero (su(3) fundamental d^abc, so(6) spinor 4 d^abc, su(3) 3(x)3 tensor additivity, dropped charged-lepton singlet, quark doublets alone, single colour triplet Tr C8^3, rank-24 twist killing the mixed channel, odd-doublet content flipping the mod-2 verdict, 13 distinct anomaly values on the control fork sweep); and two mutation tests (drop one weight from the 16 -> 15 failures, exit 1; perturb the AGW/PTZ mixed column by one unit -> 1 failure, exit 1). Every downstream group factor is the MEASURED value from the upstream computation, never a hardcoded zero. NOT: a 14d statement, a claim about the unbuilt reduction, a generation count, a chirality-production claim, or any claim-status movement."
 disposition: GU_RS_CONTENT_PERTURBATIVELY_ANOMALY_FREE_IN_4D_FOR_EVERY_CARRIER_AND_MULTIPLICITY__BY_FACTORISATION_THROUGH_VANISHING_GROUP_INVARIANTS__ANOMALY_CANCELLATION_HAS_ZERO_SELECTOR_POWER_OVER_THE_CARRIER_BIT_SIGNATURE_FORK_AND_CHIRALITY_ASSIGNMENT__ROUTE_KILLED_NOT_CANDIDATE_KILLED
 target_claim: NONE-NOT-A-KILL
 canon_verdict_change: none
@@ -192,8 +192,9 @@ Part 1b below, not by appeal to the classification theorem.
 ## 2. The swing — what was computed, exactly
 
 Probe: `tests/channel-swings/joe_directed_anomaly_cancellation_probe.py`,
-**89/89 checks, exit 0** (73 `[E]` exact results, 13 `[C]` controls that must
-have power, 3 `[T]` declared table inputs).
+**Historical 2026-08-14: 89/89 checks, exit 0** (73 `[E]`, 13 `[C]`, 3 `[T]`).
+**Corrected 2026-11-28 rerun: 88/88, exit 0** (73 `[E]`, 13 `[C]`, 2 `[T]`);
+one invalid compact-to-noncompact table input was removed. No numerical result changed.
 
 ### 2.1 The group factors vanish — computed, not cited
 
@@ -304,9 +305,17 @@ The 16 contains exactly 4 `SU(2)_L` doublets (counted from the derived weights).
 even, so no Witten anomaly for any carrier. **Control with real teeth:** on an
 odd-doublet content the carrier bit *does* flip the mod-2 verdict
 (`q = -1 -> 3` odd, `q = 0 -> 4` even). So the mod-2 channel is not blind by
-construction; it is blind here **because 4 is even**. Declared table input:
-`pi_4(Spin(n)) = 0` for `n >= 7`, so `Spin(6,4)` itself carries no Witten
-anomaly and only the `SU(2)_L` subgroup can.
+construction; it is blind here **because 4 is even**.
+
+**Correction2026-11-28:** the original paragraph incorrectly transferred
+`pi_4(Spin(n))=0` for compact n>=7 to noncompact Spin(6,4). Its maximal compact
+subgroup is `(Spin6 x Spin4)/diag Z2`, so pi4 is `Z2 x Z2`. The complete16
+contains four doublets under each SU2 factor; both ordinary Witten signs remain
+trivial after the stated RS multipliers. This parity check is not a complete
+global-source anomaly verdict. The stronger ordinary-spin complex-determinant
+class, its stable twists and all transfer limits are derived in
+[the correction and class theorem](../../../../explorations/conditional-build/cubic-global-check-2026-11-28.md#5-correcting-the-noncompact-anomaly-rationale).
+The perturbative result and original control arithmetic are unchanged.
 
 ### 2.6 The selector certificate — the actual deliverable
 
@@ -390,11 +399,13 @@ with the number is:
 > it holds for every horn of every open fork; and *because* it holds for every
 > horn, it decides nothing.
 
-A second, narrower seam: the `[T]` inputs are three and are named
-(`pi_4(Spin(n)) = 0` for `n >= 7`; the Okubo/Georgi-Glashow classification; the
-literature provenance of the `-21/-20/-19` column). None of them is load-bearing
-for the headline — the headline rides the 16215-triple computation — but each is
-load-bearing for the *generality* of the surrounding prose.
+A second, narrower seam is the literature input: the Okubo/Georgi-Glashow
+classification and provenance of the -21/-20/-19 column remain imported facts.
+The original third input, the compact pi4 assertion applied to a real form, was
+invalid and is withdrawn by the2026-11-28 correction above. Its replacement is
+an explicitly sourced maximal-compact calculation, not a hard-coded True check.
+None changes the16215-triple perturbative headline. Generality of surrounding
+prose must follow the correct real group, symbol and anomaly theory.
 
 ### 3.4 One thing the hostile pass found and the swing kept
 
@@ -461,7 +472,8 @@ from the 16) now produces 15 failures and exit 1.
 / Alvarez-Gaume-Witten anomaly-density formalism; `Ahat`; the Chern character;
 the RS twist `ch(T_C) + q` and its ghost subtraction; the classification of
 simple Lie algebras with a third-order symmetric invariant; `pi_4(Spin(n)) = 0`
-for `n >= 7`; Witten's mod-2 multiplicity rule. **None of this is a GU result.**
+for compact `n >= 7` only (its original real-form application is withdrawn
+above); Witten's mod-2 multiplicity rule. **None of this is a GU result.**
 `SO(10)` grand unification's anomaly-freedom is textbook, and the fact that a
 complete 16 is safe is not a discovery about GU.
 

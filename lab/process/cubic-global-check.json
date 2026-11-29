@@ -1,0 +1,212 @@
+{
+  "program_target": "X-P1-P2",
+  "tier": "T1",
+  "expected_delta": "Test actual cubic future-boundary interactions with full constraint response; correct the noncompact anomaly rationale and decide the ordinary-spin determinant class.",
+  "actual_delta": "An isolated actual three-packet cross-output has a local L2 cubic boundary bound with all retained pair-state freedoms. The apparent squared pole cancels. Separately, compact extension proves the ordinary-spin complex determinant anomaly trivial for the declared Spin(6,4) representation and stable tangent-twist class; the old pi4 rationale is corrected.",
+  "class_covered": "Two distinct classes: frozen selected printed low-Phi K95 with compact compatible three-packet data and retained pair states; ordinary-spin standard complex Dirac or stable tangent-twisted determinants with Spin(6,4) bundles whose compact representations extend to Spin(10).",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Printed SC-ACT-02 p45 eq9.8 does not select this low-Phi future-domain completion. The standard four-dimensional Spin determinant complex is not the full U(64,64), native quotient, Pfaffian or fourteen-dimensional source anomaly theory."
+  },
+  "kill_condition": "A full reconstructed cubic receiver outside the admitted local L2 class would exclude that completion; a nontrivial ordinary-spin determinant anomaly would refute the declared global comparator theorem. Neither becomes a source-GU verdict without its bridge.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "5ffd7528dba5e35763424db425f32cebb11fa4e2",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Global nonlinear history inverse and descriptor-constraint persistence; independently, source full-U/physical-quotient/Pfaffian anomaly identification.",
+  "class_C_representativeness": "Two separate proper classes: selected frozen printed low-Phi K95 compact triple packets; ordinary-spin complex determinant symbols with compact representations extending to Spin10. Neither exhausts C or SOURCE.",
+  "results": {
+    "cubic": "Actual rational double-threshold three-packet cross-output has ordinary local L2 future-boundary bound, including all pairings, full algebraic offsets and independent compatible pair center/decay states.",
+    "cancellation": "Retained e^-lambda t term cancels lambda+i nu, leaving the owned bilinear Cauchy kernel under two outer frequency gaps. Dropping retained decay produces a false stronger pole.",
+    "native_constituent": "Exact nonzero receiver1275621090701312/1306071; noncancellation of total cubic sum not asserted.",
+    "anomaly_correction": "Spin0(6,4) maximal compact is (Spin6 x Spin4)/diagZ2, pi4=Z2\u00b2. Compact stable pi4 inference withdrawn; old local and even-parity result retained.",
+    "anomaly_class": "Complex determinant anomaly trivial on ordinary spin backgrounds for all Spin10-extending compact representations and stable tangent twists; BG~BK->BSpin10, ch1/ch3=0 and published Omega5Spin(BSpin10)=0.",
+    "scope_controls": "FullU chiral defining control has nonzero central traces; ordinary nonspin16 separately known clear. No fullU,14D, native Pfaffian/quotient or nonlinear-CW global verdict."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Actual compact cubic boundary survivor with retained state freedom",
+      "Ordinary-spin standard complex determinant anomaly cancellation for extending representations and stable twists",
+      "Corrected noncompact pi4 rationale and unchanged ordinary parity"
+    ],
+    "RULED_OUT": [
+      "Squared-pole cubic obstruction created by dropping the owned decay response",
+      "Compact Spin pi4 rationale applied to the noncompact real group"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Third-input zero-frequency edge and all-frequency nonlinear invariant domain",
+      "Source-selected state/current/quotient rule and cross-owner bridge",
+      "Full source U(64,64), physical ghosts/reality and native anomaly theory"
+    ]
+  },
+  "survivors": [
+    "Compact ordinary-L2 cubic boundary compatibility on the declared actual triple-packet class",
+    "Ordinary-spin Spin10-extending standard complex determinants, including16/10/144 and stable RS virtual twists",
+    "Nonlocal adaptive/history domains pending genuine nonlinear closure"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; proof tools, test data and determinant comparators are not adopted laws."
+  },
+  "selection": {
+    "mandatory_basis": "Counter166 ordinary B; prior T1 complete, priority packets consumed or blocked. Next167 LC-BETS unchanged.",
+    "reuse_delta": "Full state lift opened actual cubic forcing; corrected AC1 topology needs a real-group argument, not repeated local anomaly sums.",
+    "source_relevance": "Conditional selected printed SC-ACT02p45eq9.8; full source U64,64 differs from ordinary Spin comparator.",
+    "shared_prerequisite": "Interaction-compatible physical state/readout remains common debt, but printed/wedge/fermion owners are not one coupled system.",
+    "strongest_alternative": "Actual source-native physical current/readout bridge and retained gauge composition; count/current objects remain unresolved.",
+    "outcomes": "Surviving non-L2 cubic receiver would close the declared completion; cancellation clears this support/order only. Nontrivial determinant phase would refute the declared comparator class; cancellation excludes it as a cheap anomaly killer.",
+    "cost": "One bounded wave;62 exact controls/replay,88 old anomaly checks rerun,10 finite Lean cores, two specialists and hostile. Sparse full-native arithmetic avoids dense229376-square numerics.",
+    "forecast_vs_actual": "Cubic cancellation and stronger ordinary-spin anomaly class survivor; no source falsification, physical selection or prediction."
+  },
+  "council_disposition": {
+    "anomalies": "Acted on concrete global real-form gap. Existing local/RS checks reused; now standard ordinary-spin extending class covered. Source physical anomaly tuple remains missing.",
+    "benchmarks": "Known forcing cancellation, deliberately dropped-decay countercontrol, derived D5 weights for bothSU2, odd-doublet and D3 cubic invariant positive controls. Existing GR/Stelle/Higuchi controls remain available; not rerun for unrelated algebra.",
+    "bold_conjecture": "Explicitly attacked local cubic compatibility of owned one-sided completion; no compulsory new law per cycle.",
+    "full_operator": "Native sparse cubic constituent and full descriptor reconstruction, not small-block spectrum extrapolation or unqualified dense discretization.",
+    "blind_adversary": "Prior source/ledger-only audit exposed real-form error. This result has separate noncontributing mathematical reviewers. No outside-review dependency.",
+    "rule_search": "Finite solver requires a jointly owned operator/domain/readout tuple; R1-R8 remain owner-separated. Nonlocal rules are not exhausted by finite jets.",
+    "budget_dashboard_auxiliaries": "Existing budgets, progress map, assumption view and choice ledger reused; no new dashboard/governance.",
+    "steering": "Joe internal-council and joint-rule notes; cubic cancellation arose from actual native replay. No fabricated hit-rate or independent-persona vote.",
+    "acceleration": "Hubble-scale coefficients alone do not imply acceleration-dependent force; no MOND inference.",
+    "harvest": "Exact hypotheses recorded; standard bordism/APS and cancellation tools, no world-novelty or publication claim."
+  },
+  "follow_through": {
+    "consumed": [
+      "Apparent squared inner cubic pole at declared actual triple patches",
+      "AC1 incorrect compact-to-noncompact topology rationale",
+      "Ordinary-spin complex determinant anomalies as an untested obstruction for extending representations"
+    ],
+    "next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
+    "revival": "Changed group/global form, tangential structure, real symbol/Pfaffian or source quotient; uncovered cubic edge/nonlinear descriptor failure; no unchanged-premise rerun."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+      "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-bilinear-boundary-estimate-2026-11-27.md",
+      "sha256": "a54e76bea6a75eb26a8114499e3660d9a4bd5e2b22b1e15ffcfb8d6af274d8b3"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+      "sha256": "220b44e29aa64ba32906141215dc17c77d3d08005117bc90ac6566dd5d3cdc05"
+    },
+    {
+      "ref": "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+      "sha256": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md",
+      "sha256": "52f096f03eb25bd0e777bd68e268872011fe1d793534874ec57b130f4a6dabc1"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "sha256": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988"
+    },
+    {
+      "ref": "tests/channel-swings/joe_directed_anomaly_cancellation_probe.py",
+      "sha256": "ea89170225b49d232333c53f3b5d809b5f930d7d4a295e30cd4ea15cee6cc00b"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://arxiv.org/html/1504.02088#S3.SS3",
+      "status": "Sati-Shim real Spin global form/maximal compact, verified primary"
+    },
+    {
+      "url": "https://arxiv.org/html/1808.00009#S3.SS6.SSS3",
+      "status": "GarciaEtxebarria-Montero ordinary spin bordism, verified primary"
+    },
+    {
+      "url": "https://arxiv.org/html/1810.00844#S5.SS1.SSS3",
+      "status": "Wang-Wen-Witten nonspin16 countercontrol, verified primary"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/cubic_global_check_probe.py",
+    "certificate_ref": "lab/process/cubic-global-check-certificates.json",
+    "checks": 62,
+    "replay": "identical PASS",
+    "legacy_anomaly_rerun": "88/88 PASS (73exact,13control,2literature inputs); former89 historical, withdrawn invalid table input",
+    "lean_ref": "Lean/GUFormalization/CubicGlobalCheck.lean",
+    "lean_count": 10,
+    "lean_status": "PASS lake env lean -j1;10 finite lemmas, no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-cubic-global-check-review.md",
+    "reviews": [
+      {
+        "reviewer": "cubic_bound_review",
+        "role": "Independent PDE/native implementation specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/cubic-global-check-2026-11-28.md": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52",
+          "tests/program-focus/cubic_global_check_probe.py": "e2fe861ba869edcdc8cf286b8a15af8865129cc521161000c35bcd0fa794f9ab",
+          "lab/process/cubic-global-check-certificates.json": "26cd6b3932c842093d3fc5929aaac4d7ff892cec883b42c084c7953af99f0d29",
+          "Lean/GUFormalization/CubicGlobalCheck.lean": "ac630e6ba751a3e19988e5b3695d34bea814a868e7642c48e30fba25524332a3",
+          "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md": "52f096f03eb25bd0e777bd68e268872011fe1d793534874ec57b130f4a6dabc1",
+          "tests/channel-swings/joe_directed_anomaly_cancellation_probe.py": "ea89170225b49d232333c53f3b5d809b5f930d7d4a295e30cd4ea15cee6cc00b",
+          "lab/process/cubic-global-check.json#scientific_payload": "a9a358ebf61b412ab2523d7c3904e9a3eae384b0c54bfeca4e327812ba5bc73d"
+        },
+        "scope": "Written theorem and artifact/code inspection; root executed exact probes, Lean and gates. Native PDE and topology proof remain reviewed prose."
+      },
+      {
+        "reviewer": "cubic_global_topology_review",
+        "role": "Independent topology/anomaly specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/cubic-global-check-2026-11-28.md": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52",
+          "tests/program-focus/cubic_global_check_probe.py": "e2fe861ba869edcdc8cf286b8a15af8865129cc521161000c35bcd0fa794f9ab",
+          "lab/process/cubic-global-check-certificates.json": "26cd6b3932c842093d3fc5929aaac4d7ff892cec883b42c084c7953af99f0d29",
+          "Lean/GUFormalization/CubicGlobalCheck.lean": "ac630e6ba751a3e19988e5b3695d34bea814a868e7642c48e30fba25524332a3",
+          "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md": "52f096f03eb25bd0e777bd68e268872011fe1d793534874ec57b130f4a6dabc1",
+          "tests/channel-swings/joe_directed_anomaly_cancellation_probe.py": "ea89170225b49d232333c53f3b5d809b5f930d7d4a295e30cd4ea15cee6cc00b",
+          "lab/process/cubic-global-check.json#scientific_payload": "a9a358ebf61b412ab2523d7c3904e9a3eae384b0c54bfeca4e327812ba5bc73d"
+        },
+        "scope": "Written theorem and artifact/code inspection; root executed exact probes, Lean and gates. Native PDE and topology proof remain reviewed prose."
+      },
+      {
+        "reviewer": "cubic_global_hostile_review",
+        "role": "Independent hostile mathematical and source-transfer reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/cubic-global-check-2026-11-28.md": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52",
+          "tests/program-focus/cubic_global_check_probe.py": "e2fe861ba869edcdc8cf286b8a15af8865129cc521161000c35bcd0fa794f9ab",
+          "lab/process/cubic-global-check-certificates.json": "26cd6b3932c842093d3fc5929aaac4d7ff892cec883b42c084c7953af99f0d29",
+          "Lean/GUFormalization/CubicGlobalCheck.lean": "ac630e6ba751a3e19988e5b3695d34bea814a868e7642c48e30fba25524332a3",
+          "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md": "52f096f03eb25bd0e777bd68e268872011fe1d793534874ec57b130f4a6dabc1",
+          "tests/channel-swings/joe_directed_anomaly_cancellation_probe.py": "ea89170225b49d232333c53f3b5d809b5f930d7d4a295e30cd4ea15cee6cc00b",
+          "lab/process/cubic-global-check.json#scientific_payload": "a9a358ebf61b412ab2523d7c3904e9a3eae384b0c54bfeca4e327812ba5bc73d"
+        },
+        "scope": "Written theorem and artifact/code inspection; root executed exact probes, Lean and gates. Native PDE and topology proof remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite algebra/arithmetic only. Native analytic estimate, compact-group topology, bordism and APS remain reviewed prose/literature."
+  },
+  "effect_line": "Applied cubic survivor evidence and corrected anomaly rationale under Joe28 mission; no source/ledger/pillar verdict, governance, schedule or physical-choice change. Later automation effect not yet observed."
+}

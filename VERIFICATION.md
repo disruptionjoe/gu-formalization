@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Cubic compatibility and corrected global anomaly class
+
+[Result](explorations/conditional-build/cubic-global-check-2026-11-28.md) · [Evidence](lab/process/cubic-global-check.json). The actual isolated cubic cross-output is locally L2-bounded with retained decay, all pair states and algebraic offsets. Separately, corrected real-group topology and compact extension establish anomaly cancellation for ordinary-spin complex determinants in the declared extending class. Full nonlinear and native physical-source bridges remain open.62 exact controls,88 legacy anomaly checks and10 finite Lean cores; T1 review in evidence. No source or ledger verdict change.
+
 ## 2026-11-28 — Global CW compatible-state lift
 
 [Result](explorations/conditional-build/cw-state-lifting-2026-11-28.md) · [Evidence](lab/process/cw-state-lifting.json). All nineteen closed off-band clusters have constant half-rank. Standard semialgebraic inversion supplies a global finite-Sobolev-loss lift of the owned boundary field. Independent decays contract; a degree-one polynomial resolvent remainder restores all forced descriptor rows. Selected frozen printed low-Phi K95 only; nonlinear history and physical source selection remain open.47 exact/replay and9 finite Lean cores; T1 review recorded in evidence. No source or ledger verdict change.

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 4519b82dfc01ac32b0ee16944beeea4d6bb26e0a
+revision_basis: 5ffd7528dba5e35763424db425f32cebb11fa4e2
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -259,6 +259,25 @@ bet_2plus1_paired_current_2026_11_28:
     bridge remains open.
   lane: LC-BETS
   scientific_matrix_or_ledger_effect: none; nonabsorbed discovery context only
+cubic_global_check_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: An isolated actual three-packet cross-output has a local L2 cubic boundary bound with
+    all retained pair-state freedoms. The apparent squared pole cancels. Separately, compact extension
+    proves the ordinary-spin complex determinant anomaly trivial for the declared Spin(6,4) representation
+    and stable tangent-twist class; the old pi4 rationale is corrected.
+  source_bridge:
+    status: conditional
+    reason: Printed SC-ACT-02 p45 eq9.8 does not select this low-Phi future-domain completion. The standard
+      four-dimensional Spin determinant complex is not the full U(64,64), native quotient, Pfaffian or
+      fourteen-dimensional source anomaly theory.
+  evidence:
+  - explorations/conditional-build/cubic-global-check-2026-11-28.md
+  - lab/process/cubic-global-check.json
+  next: 'Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current
+    evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse
+    test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles,
+    quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.'
+  verdict_effect: No source, scientific matrix or ledger verdict change.
 cw_state_lifting_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Every closed off-band cluster has constant half-rank and a globally polynomially bounded

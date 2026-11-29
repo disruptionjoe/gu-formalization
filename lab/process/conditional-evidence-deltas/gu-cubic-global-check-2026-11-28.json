@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-CUBIC-GLOBAL-CHECK-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8",
+    "AC-A1",
+    "AC-A2",
+    "AC-A3",
+    "AC-F2"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+    "lab/process/cubic-global-check.json"
+  ],
+  "source_disposition": "Printed SC-ACT-02 p45 eq9.8 does not select this low-Phi future-domain completion. The standard four-dimensional Spin determinant complex is not the full U(64,64), native quotient, Pfaffian or fourteen-dimensional source anomaly theory.",
+  "claim_ceiling": "Compact cubic boundary and ordinary-spin extending determinant class only; no full-source anomaly or physical state-rule verdict.",
+  "proposed_effect": {
+    "summary": "Append survivor evidence and correct compact/noncompact rationale; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout",
+    "AC-F2:anomaly-scope"
+  ],
+  "integration": null
+}
