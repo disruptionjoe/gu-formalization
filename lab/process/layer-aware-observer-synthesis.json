@@ -1,0 +1,245 @@
+{
+  "status": "synthesis_proposal",
+  "program_target": "LB-CLASS",
+  "tier": "T3",
+  "basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+  "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+  "actual_delta": "The missing object is an interaction-compatible physical observable/state reduction, not simply another positive norm or a shared-layer label. A first-order deformation of the owned Dirac quotient is the proposed next discriminator; standing-process additions remain proposals.",
+  "scientific_credit": 0,
+  "new_physical_choices": 0,
+  "verdict_changes": [],
+  "standing_rule_changes": [],
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+  },
+  "inspected_owners": [
+    {
+      "path": "explorations/conditional-build/source-action-current-receiver-2026-11-26.md",
+      "sha256": "a5fccb04d5a9b37c82ece7c714a79352f8583bec69f247ea31aa72afe7e7b3ae",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/source-action-normal-normal-consistency-2026-11-26.md",
+      "sha256": "175af7fcf47481d97c4339e53335a621eea1851360cad38bbeeded7779c40957",
+      "original_tier": "T2"
+    },
+    {
+      "path": "explorations/conditional-build/printed-state-completion-2026-11-27.md",
+      "sha256": "fdd40f8a5faed93eb55346784968078d4a1956bff283f3f28991b79e62209e81",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
+      "sha256": "71f4455a774c2aff75e4c5117b6d6ee3c267eea19719208dd62cd5d7bb6c0d23",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+      "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+      "sha256": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+      "sha256": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+      "sha256": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+      "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "sha256": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+      "sha256": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+      "sha256": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+      "sha256": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/observer-polarization-2026-11-29.md",
+      "sha256": "a483f851d62f6bbc914febccdf3e2552f34a6896d5847e7c65fcd53c3aeb157e",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+      "sha256": "ac1d3d43c5de3e430f483e2db86349c1252be744b297a873aca337f1cc0ac6d4",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/moving-view-current-2026-11-29.md",
+      "sha256": "d1f24bad638b5183b0108a9ec5bb7cde278bbcb3491ea8763b2ffe094d41ab55",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/k2-john-range-2026-11-29.md",
+      "sha256": "0402bf74b5ca8a38d82c4160f06b052453bd9ee45a0226463be559f5fd002df6",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+      "sha256": "d8f19854135ed4100e91bc4e07d2cba245a6509c1dc38febff432a8ca7e9d683",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+      "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+      "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+      "sha256": "b7a848947b6a96ecaecbc5c6fe158d1161da27fc5ebc55c0128d908898f48c68",
+      "original_tier": "T2"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-future-branch-2026-11-28.md",
+      "sha256": "dd866973e7f1097544552848d15a7c4cfcb46b2cc0851e37e27a786cc2851fd6",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+      "sha256": "40f3b6b6d4d65d0deaf500f79e988199cb9349ddadf7e95c5f20bb1922f9ec78",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+      "sha256": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+      "sha256": "f46bde12a76875b78afcb99e830ed97185c93f0c48bc7dceb789607edf097fe9",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "sha256": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+      "sha256": "b975c7d8a7d09df08140619b92ebf41e713fb71018c96460f0da4cc864c0735c",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+      "sha256": "04ed3c67b2c2c3c542d359b3f5d27d13a12cf67468448844585a2a0136ba92d0",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
+      "sha256": "372b7f97034fe15be016368815fb49e6e54f3de7a74d2829d2613dc9b35a2688",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md",
+      "sha256": "5509270f8b1c37fc43e76a28c6c78ba9a4a075132073265f4e06ccf47e256f64",
+      "original_tier": "T1"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+      "sha256": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7",
+      "original_tier": "T1"
+    }
+  ],
+  "property_layer": "Separate representation locality (ambient/view/shared/asymptotic) from physical status (auxiliary/constrained/quotient); no universal positive-current demand.",
+  "close_match": {
+    "comparator": "D\u00fctsch\u2013Fredenhagen interacting observable/physical-state deformation",
+    "relation": "UNTESTED for GU",
+    "primary_source": "https://arxiv.org/html/hep-th/9807078v2",
+    "required_bridge": "Action-derived constraint, physical domain, deformed observable/current and compatible reality; no neutral-inertia identification."
+  },
+  "proposed_candidate": {
+    "status": "NOT MODELED / UNDETERMINED",
+    "name": "interaction-dependent physical observable reduction",
+    "first_test": "At fixed held momentum, C1 onto deformation F_epsilon of the Dirac quotient with V=-C4(T45): F1 M0+F V-D0 F1-D1 F=0, equivalently a Sylvester equation on ker F. Single constant-control total-generator screen, not simultaneous unchanged-vertex current admission.",
+    "kill": "Exact inconsistency excludes C1 deformation of this seed and interaction class; surviving linear solutions need source variational current, physical reality and another interaction test.",
+    "reuse_boundary": "Do not retain all old O with common-phase positive local currents; latest moving-cover exclusion already applies. No all-control finite-jet claim. Reinstating unchanged simultaneous horizontal/normal same-pairing currents invokes compact-state exclusion. A survivor needs an action-derived deformed observable algebra."
+  },
+  "process_proposal": {
+    "property_layer": "Add both locality and physical status plus actual tuple to existing preflight.",
+    "close_match": "One verified comparator and exact bridge in existing postflight.",
+    "periodic": "Integrate short synthesis with existing zero-delta reroute or approximately ten-scientific-run retrospective; precedence unchanged.",
+    "repeated_premise": "Compare replacement-class test against another component calculation after three repeated premises; no automatic pivot or new tracker.",
+    "disposition": "Proposed only; program_focus and governance text unchanged."
+  },
+  "next_condition": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+  "validation": {
+    "owner_link_count": 33,
+    "status": "accepted_synthesis",
+    "review": {
+      "reviewer": "layer_synthesis_review",
+      "disposition": "ACCEPT",
+      "report_sha256": "00c37f16dfe8a7b9313a6de3a07a3047ebcb70900a60ba47e93e0212f8b8f9d0",
+      "ceiling": "Internal read-only specialist review; proposed deformation not computed.",
+      "corrections": [
+        "Null subspace replaced by radical of semidefinite restriction.",
+        "QED comparator limited to formal perturbative construction.",
+        "Single total-generator test distinguished from simultaneously admitted unchanged currents; exact V/sign and C1 onto maps specified."
+      ]
+    },
+    "claim_ceiling": "Synthesis and test proposal only; no new numeric/theorem/physical result.",
+    "report_sha256": "00c37f16dfe8a7b9313a6de3a07a3047ebcb70900a60ba47e93e0212f8b8f9d0",
+    "control_invariance": "program_focus identical to upstream; scientific counter181, choice budget and matrix unchanged.",
+    "owner_hashes": "33 referenced owners hash-current; no numerical certificate rerun claimed.",
+    "process_gates": {
+      "passed": [
+        "program_focus",
+        "kill_target_claim",
+        "source_native_comparator_routing",
+        "frontmatter_status_schema",
+        "lean_certificate_surface",
+        "current_state_absolute_currency",
+        "conditional_evidence_delta",
+        "research_context_reader"
+      ],
+      "baseline_failures": [
+        "typed_carrier: three unchanged prior defects",
+        "reverse_scaffold: missing pre-existing literal sentence"
+      ],
+      "new_failures": []
+    },
+    "tooling_corrections": [
+      "Reuse kind uses existing result enum with synthesis_proposal status, not a new enum.",
+      "Added body preflight labels expected by legacy gate parser; YAML metadata already present."
+    ]
+  }
+}
