@@ -5342,3 +5342,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Retained wedge symbol
 
 `explorations/conditional-build/wedge-retained-symbol-2026-11-28.md` and `lab/process/wedge-retained-symbol.json`: native frozen order and exact source closure; full domain stays open.
+
+## 2026-11-28 — Wedge kernel constraint
+
+`explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md` and `lab/process/wedge-kernel-constraint.json`: exact local constraint and frozen native normal growth; physical/coupled scope open.

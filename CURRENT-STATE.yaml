@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: fee69383380588b03ba97a35a21d07f7e6df694f
+revision_basis: 0ede7ccc372357cf33dccc3d3505c0a9f7548ddb
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_kernel_constraint_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Closed-time theorem transfers exactly; compact-patch algebraic reconstruction; native
+    lower terms preserve arbitrarily fast frozen normal growth
+  source_bridge:
+    status: conditional
+    reason: This wedge realization, physical state space and quotient are not source-selected; frozen
+      connection packets are not yet full coupled or observed states
+  evidence:
+  - explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md
+  - lab/process/wedge-kernel-constraint.json
+  next: 'Counter159 is mandatory LC-BETS; all three active bets have15 runs remaining, select the strongest
+    eligible actual bridge at the tie. Retain for the next B slot: does the actual primitive metric row
+    or a declared same-owner state rule exclude the reconstructed negative-normal packets? No repeated
+    K inverse or full frozen spectrum census.'
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 wedge_retained_symbol_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Exact curvature-source blocks; native large-kappa nonnull frozen Schur order four with

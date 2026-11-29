@@ -211,3 +211,5 @@ import GUFormalization.AnalyticShielding
 import GUFormalization.WedgeShapeFactorization
 
 import GUFormalization.WedgeRetainedSymbol
+
+import GUFormalization.WedgeKernelConstraint

@@ -1,0 +1,189 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Resolve the actual normal kernel constraint and test whether it supplies stable native connection evolution",
+  "actual_delta": "Closed-time theorem transfers exactly; compact-patch algebraic reconstruction; native lower terms preserve arbitrarily fast frozen normal growth",
+  "class_covered": "Existing own-wedge K95 first action on its native analytic large-absolute-kappa branch; exact local connection constraints and separately the full frozen connection subsystem with metric held",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "This wedge realization, physical state space and quotient are not source-selected; frozen connection packets are not yet full coupled or observed states"
+  },
+  "kill_condition": "Remove the normal-differential kernel inversion burden locally; exclude unrestricted finite-loss frozen connection evolution and the claim that algebraic constraints alone implement a CW state restriction",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "0ede7ccc372357cf33dccc3d3505c0a9f7548ddb",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Whether reconstructed frozen connection packets survive the actual coupled primitive metric row and a source-compatible physical state/quotient; variable-coefficient propagation remains separate.",
+  "class_C_representativeness": "Existing own-wedge large-kappa family only; exact local constraints plus frozen held-metric connection evolution, not all C or source GU.",
+  "results": {
+    "constraint": "Owned parallel closed-time theorem transfers: Pi mathcalP Pi=0 including moving projector and full LC terms. M=kappaI+PiN_TwPi is multiplication.",
+    "compact_patch": "Uniform inverse bound 1/(abs(kappa)-C/abs(kappa)) on compact nonnull patches; exact connection lift n=M^-1(jK-Dv).",
+    "range": "Range equation first-time/at-most-second-transverse; no further connection constraint chain in invertible-M patch, but physical/metric equations are additional.",
+    "growth": "Full complexified nonnull rank r even/nonzero; top determinant coefficient c(1-s\u00b2)^(r/2). Actual C0/kappa tends I. Two Rouche limits give native frozen full-connection roots Re(s)>3/4 at arbitrarily large negative-normal frequency. No invariant lower block assumed.",
+    "packets": "Unrestricted frozen R13 Schwartz packets satisfy all connection constraints yet violate every fixed finite-loss Sobolev estimate; real quadratures retained.",
+    "global": "Any fixed pulled-back base clock is null at some Lorentzian fibre metrics, so compact-cone estimate is not a whole-fibre inverse."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Exact same-owner local algebraic kernel constraint",
+      "Compact nonnull large-kappa inverse and full connection reconstruction",
+      "Actual lower-matrix robust frozen growing packets and finite-loss exclusion"
+    ],
+    "RULED_OUT": [
+      "Need for a separate normal differential inverse of this local closed-time K block",
+      "Algebraic connection constraints alone select a stable CW domain in the unrestricted frozen category"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Full coupled primitive metric admission",
+      "Variable-coefficient native propagated packets",
+      "Physical quotient/norm, source state law, kappa1 or observed instability"
+    ]
+  },
+  "survivors": [
+    "Actual coupled metric row may restrict these packets; no full-system inference",
+    "Source-compatible nonlocal/state or physical quotient can change admission, with actual same-owner closure needed",
+    "Native variable-coefficient and global fibre domain need independent analysis"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; auxiliary norms and frozen comparators are not adopted physical data."
+  },
+  "selection": {
+    "mandatory_basis": "Counter158 ordinaryB; prior T1 accepted and priority packets consumed/blocked; existing own-wedge LB-CLASS family.",
+    "reuse_delta": "Old W2-lineage parallel closed-time theorem and printed mass-pencil growth reused. New same-wedge hypothesis transfer plus native lower-matrix robustness.",
+    "source_relevance": "Tests whether retained parent constraints supply the missing state law; wedge/source and frozen/physical bridges conditional.",
+    "shared_prerequisite": "State admission affects gravity correspondence, stability and current/readout simultaneously.",
+    "strongest_alternative": "Actual matter-to-stress binding lacks physical tuple; this constraint/normal-frequency discriminator is executable without choices.",
+    "cost": "One wave;43 exact controls/replay,11 finiteLean; two specialists and hostile. No measured total timing fabricated.",
+    "outcomes": "Exact local cancellation removes false normal-K burden; robust growth retains a real state-admission question instead of declaring stable evolution.",
+    "forecast_vs_actual": "Stronger than order0: full geometric compression exactly zero. Lower terms cannot remove frozen high-frequency growth; coupled metric and physical tests remain open."
+  },
+  "retrospective": {
+    "trigger": "Scope refinement after prior normal-K handoff",
+    "miss": "Prior retained-symbol handoff did not reuse the older closed-time parallel-symbol theorem before naming the normal K-domain burden.",
+    "repair": "Bind both W2 theorem owners in this reuse entry, verify wedge hypotheses, and replace the next test with actual range/coupled-state admission. No governance change or abstract novelty credit."
+  },
+  "follow_through": {
+    "consumed": [
+      "Recomputing abstract Pi P_eta Pi or W2 constraint census",
+      "Local normal differential K-inverse search under closed-time compatible parallel premises",
+      "Treating K algebraic solvability as well-posedness",
+      "Repeated printed mass-plus-principal growth as new evidence"
+    ],
+    "next": "Counter159 is mandatory LC-BETS; all three active bets have15 runs remaining, select the strongest eligible actual bridge at the tie. Retain for the next B slot: does the actual primitive metric row or a declared same-owner state rule exclude the reconstructed negative-normal packets? No repeated K inverse or full frozen spectrum census.",
+    "no_loop": "Next B result must test actual coupled metric or same-owner state admission, or pivot to another source bridge; frozen held-metric growth does not become a source kill."
+  },
+  "dependencies": [
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+      "sha256": "f008c333d23b3b76ac646144d8afff720c1917bc1e63020e13f80f521f8ea790"
+    },
+    {
+      "ref": "explorations/conditional-build/source-action-kappa1-constraints-2026-11-25.md",
+      "sha256": "9099e1f6c0e4790dd82429e381a674db77044c2e62d17bd4999b232fc4f4ce1c"
+    },
+    {
+      "ref": "explorations/conditional-build/source-action-constraint-consistency-2026-11-26.md",
+      "sha256": "c1d3f7ae4ee81d890ffbae4bdd1bcd4ea2622530f787511b8fd16dc95429c79d"
+    },
+    {
+      "ref": "explorations/conditional-build/printed-differential-solvability-2026-11-27.md",
+      "sha256": "5190082b42b37cd970a8d2a5d820a02c7980d7cc16c446b414b1ca8fc7f5fdbb"
+    },
+    {
+      "ref": "tests/program-focus/shiab_graded_derivation_probe.py",
+      "sha256": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0"
+    },
+    {
+      "ref": "tests/program-focus/shiab_bianchi_companion_probe.py",
+      "sha256": "ec24e1a970c99b3c9665495e9cadce996563a4a2d3e1b25621bfdc31ac2f9933"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/wedge_kernel_constraint_probe.py",
+    "certificate_ref": "lab/process/wedge-kernel-constraint-certificates.json",
+    "checks": 43,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/WedgeKernelConstraint.lean",
+    "lean_count": 11,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-wedge-kernel-constraint-review.md",
+    "reviews": [
+      {
+        "reviewer": "kernel_algebra_review",
+        "role": "Rank/covariance and determinant robustness specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+          "tests/program-focus/wedge_kernel_constraint_probe.py": "c71b197f03e7ea1c8df9febeafb25a9849490cef404045f651088600c76b3c4c",
+          "Lean/GUFormalization/WedgeKernelConstraint.lean": "13c6eef44d3974a46ba1e21039c79a55cb3ab424e495c1c89c7dc5dcd26a0e99",
+          "lab/process/wedge-kernel-constraint-certificates.json": "31fdfc90f5e9d086e954e382f825b84f472ec9119eda117843d1b4484246b9f7",
+          "lab/process/wedge-kernel-constraint.json#scientific_payload": "151b885805f85b797613a5fdcf2c3e493469a4afcf939a53487627867f063b4d"
+        },
+        "scope": "Four artifacts/scientific payload and10dependencies checked; exact/replay and Lean root-run. Differential transfer, determinant/Rouche and packet proof reviewed prose."
+      },
+      {
+        "reviewer": "kernel_pde_review",
+        "role": "Native differential constraints and packet estimates specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+          "tests/program-focus/wedge_kernel_constraint_probe.py": "c71b197f03e7ea1c8df9febeafb25a9849490cef404045f651088600c76b3c4c",
+          "Lean/GUFormalization/WedgeKernelConstraint.lean": "13c6eef44d3974a46ba1e21039c79a55cb3ab424e495c1c89c7dc5dcd26a0e99",
+          "lab/process/wedge-kernel-constraint-certificates.json": "31fdfc90f5e9d086e954e382f825b84f472ec9119eda117843d1b4484246b9f7",
+          "lab/process/wedge-kernel-constraint.json#scientific_payload": "151b885805f85b797613a5fdcf2c3e493469a4afcf939a53487627867f063b4d"
+        },
+        "scope": "Four artifacts/scientific payload and10dependencies checked; exact/replay and Lean root-run. Differential transfer, determinant/Rouche and packet proof reviewed prose."
+      },
+      {
+        "reviewer": "kernel_hostile_review",
+        "role": "Hostile scope and counterexample reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+          "tests/program-focus/wedge_kernel_constraint_probe.py": "c71b197f03e7ea1c8df9febeafb25a9849490cef404045f651088600c76b3c4c",
+          "Lean/GUFormalization/WedgeKernelConstraint.lean": "13c6eef44d3974a46ba1e21039c79a55cb3ab424e495c1c89c7dc5dcd26a0e99",
+          "lab/process/wedge-kernel-constraint-certificates.json": "31fdfc90f5e9d086e954e382f825b84f472ec9119eda117843d1b4484246b9f7",
+          "lab/process/wedge-kernel-constraint.json#scientific_payload": "151b885805f85b797613a5fdcf2c3e493469a4afcf939a53487627867f063b4d"
+        },
+        "scope": "Four artifacts/scientific payload and10dependencies checked; exact/replay and Lean root-run. Differential transfer, determinant/Rouche and packet proof reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite algebra/cancellation/growing and oscillatory controls only. Native differential transfer, determinant/Rouche and packet proof are reviewed prose."
+  },
+  "effect_line": "Applied native kernel/state evidence under Joe28 mission; no source/ledger/pillar verdict, policy, schedule or physical choice. Later automation effect not yet observed."
+}

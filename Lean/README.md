@@ -441,3 +441,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Retained-symbol finite core
 
 `GUFormalization/WedgeRetainedSymbol.lean` checks16 finite coefficient, inverse and formal-series arithmetic lemmas. Semisimplicity, native asymptotics, Noether/domain scope remain reviewed prose in `explorations/conditional-build/wedge-retained-symbol-2026-11-28.md`.
+
+## 2026-11-28 — Kernel-constraint finite core
+
+`GUFormalization/WedgeKernelConstraint.lean` checks11 finite algebraic derivative-compression, Schur reconstruction and sign/bound lemmas. Differential transfer, determinant/Rouche and packet arguments remain reviewed prose in `explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md`.

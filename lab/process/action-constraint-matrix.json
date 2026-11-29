@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 76,
+      "runs": 77,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 158,
+    "count": 159,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4199,6 +4199,15 @@
       "counter_after": 158,
       "lane": "LB-CLASS",
       "selection": "Actual retained own-wedge frozen source/kernel/metric structural test; no new action or reference."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-kernel-constraint",
+      "counter_before": 158,
+      "counter_after": 159,
+      "lane": "LB-CLASS",
+      "selection": "Actual native closed-time constraint and robust normal-frequency state discriminator; no new action/reference."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7223,7 +7232,7 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Leading-h degree6 is not retained nonnull frozen high-frequency order: actual large-kappa native Schur is4. Physical normal differential inverse, uniform reference, constraints/current/readout remain unowned. Formal Weyl exclusion needs same-parent gauge-compatible reference.",
+      "remaining": "Local closed-time K constraint is algebraic and invertible on large-kappa compact nonnull patches. Actual frozen connection packets still grow arbitrarily fast; their full coupled primitive metric/physical state admission and variable-coefficient propagation remain unowned. Not a full GU* or source failure.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
       "material_matching_ref": "lab/process/wedge-material-matching.json",
@@ -7235,7 +7244,8 @@
       "cosmology_remaining": "Leading positive-reference conserved-NEC fluid cannot sustain contiguous epsilon[1.4,1.6] beyond0.827 e-fold at any H. Native stress/clock/NEC and parent reduction remain conditional; state-only selection cannot rescue unchanged class.",
       "mixed_symbol_ref": "lab/process/wedge-mixed-symbol.json",
       "shape_factorization_ref": "lab/process/wedge-shape-factorization.json",
-      "retained_symbol_ref": "lab/process/wedge-retained-symbol.json"
+      "retained_symbol_ref": "lab/process/wedge-retained-symbol.json",
+      "kernel_constraint_ref": "lab/process/wedge-kernel-constraint.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8241,6 +8251,20 @@
       "lab/process/wedge-retained-symbol.json"
     ],
     "next": "Counter158 ordinary B: rank the actual normal kernel-compressed operator/domain (or source-supplied admissibility that determines it) against another source-relevant bridge. No repeat frozen source block, generic W2 parity, arbitrary moments or parked H57. LC159 unchanged.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_kernel_constraint_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Closed-time theorem transfers exactly; compact-patch algebraic reconstruction; native lower terms preserve arbitrarily fast frozen normal growth",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "This wedge realization, physical state space and quotient are not source-selected; frozen connection packets are not yet full coupled or observed states"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+      "lab/process/wedge-kernel-constraint.json"
+    ],
+    "next": "Counter159 is mandatory LC-BETS; all three active bets have15 runs remaining, select the strongest eligible actual bridge at the tie. Retain for the next B slot: does the actual primitive metric row or a declared same-owner state rule exclude the reconstructed negative-normal packets? No repeated K inverse or full frozen spectrum census.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

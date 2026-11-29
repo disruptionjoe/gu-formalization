@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Wedge kernel constraint and normal packets
+
+[Result](explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md) · [Evidence](lab/process/wedge-kernel-constraint.json). Reused closed-time theorem transfers to the native wedge: local kernel constraint is algebraic. Actual lower terms retain arbitrarily fast frozen connection growth and finite-loss failure; coupled metric, variable coefficients and physical admission remain open.43exact/replay,11finiteLean and T1review; no verdict change.
+
 ## 2026-11-28 — Retained wedge source and metric symbol
 
 [Result](explorations/conditional-build/wedge-retained-symbol-2026-11-28.md) · [Evidence](lab/process/wedge-retained-symbol.json). Own-wedge curvature sources close in factor4/576 blocks; actual native large-kappa finite frozen compression retains the kernel and gives order4, not inherited leading-h order6. Normal differential domain and physical response remain open. Formal mixed-Weyl descent requires the same gauge-compatible reference.158exact/replay,16finiteLean,T1review; no verdict change.

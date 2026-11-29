@@ -783,3 +783,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Retained-symbol finite core
 
 `Lean/GUFormalization/WedgeRetainedSymbol.lean` checks16 finite coefficient, inverse and formal-series arithmetic lemmas. Semisimplicity, native asymptotics, Noether/domain scope remain reviewed prose in `explorations/conditional-build/wedge-retained-symbol-2026-11-28.md`.
+
+## 2026-11-28 — Kernel-constraint finite core
+
+`Lean/GUFormalization/WedgeKernelConstraint.lean` checks11 finite algebraic derivative-compression, Schur reconstruction and sign/bound lemmas. Differential transfer, determinant/Rouche and packet arguments remain reviewed prose in `explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md`.

@@ -5155,6 +5155,71 @@
         "receipt_ref": "lab/process/wedge-retained-symbol.json#verification",
         "scope": "158exact/replay;16finiteLean; general algebra/native asymptotics/formal Noether/domain bridge reviewed prose."
       }
+    },
+    {
+      "id": "wedge-kernel-constraint-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+      "tested_statement": "Closed-time theorem transfers exactly; compact-patch algebraic reconstruction; native lower terms preserve arbitrarily fast frozen normal growth",
+      "signature": {
+        "object": "Retained own-wedge closed-time kernel and normal-frequency growth",
+        "carrier": "Full u(H) connection, metric held for frozen evolution",
+        "convention": "K95 parallel first-order symbol, native lower terms; frozen/variable/physical distinguished",
+        "class": "Existing own-wedge K95 first action on its native analytic large-absolute-kappa branch; exact local connection constraints and separately the full frozen connection subsystem with metric held",
+        "premises": [
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/sources/source-claim-register.yaml",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+          "explorations/conditional-build/source-action-kappa1-constraints-2026-11-25.md",
+          "explorations/conditional-build/source-action-constraint-consistency-2026-11-26.md",
+          "explorations/conditional-build/printed-differential-solvability-2026-11-27.md",
+          "tests/program-focus/shiab_graded_derivation_probe.py",
+          "tests/program-focus/shiab_bianchi_companion_probe.py"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-kernel-constraint.json#status",
+      "source_bridge_ref": "lab/process/wedge-kernel-constraint.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-kernel-constraint-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_kernel_constraint_probe.py",
+        "Lean/GUFormalization/WedgeKernelConstraint.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-kernel-constraint.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-kernel-constraint.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+            "sha256": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4"
+          },
+          {
+            "path": "tests/program-focus/wedge_kernel_constraint_probe.py",
+            "sha256": "c71b197f03e7ea1c8df9febeafb25a9849490cef404045f651088600c76b3c4c"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeKernelConstraint.lean",
+            "sha256": "13c6eef44d3974a46ba1e21039c79a55cb3ab424e495c1c89c7dc5dcd26a0e99"
+          },
+          {
+            "path": "lab/process/wedge-kernel-constraint-certificates.json",
+            "sha256": "31fdfc90f5e9d086e954e382f825b84f472ec9119eda117843d1b4484246b9f7"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_kernel_constraint_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-kernel-constraint.json#verification",
+        "scope": "43exact/replay;11finiteLean; differential/native and determinant/Rouche/packet proofs reviewed prose."
+      }
     }
   ]
 }

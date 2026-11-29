@@ -196,6 +196,11 @@
       "delta_id": "GU-WEDGE-RETAINED-SYMBOL-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-retained-symbol-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-KERNEL-CONSTRAINT-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-kernel-constraint-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }
