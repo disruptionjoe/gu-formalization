@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 0ede7ccc372357cf33dccc3d3505c0a9f7548ddb
+revision_basis: 24d1b75fc6a131d182fd463bb0b4d4a8ae6f96a5
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,25 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+bet_mass_gap_resonant_return_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Two retained H1 modes have a nonzero full A1 left-null forcing; a regular stationary nonlinear
+    graph deleting A1 cannot admit this pair, even with nonlinear reduced dynamics
+  source_bridge:
+    status: conditional
+    reason: The source does not select this low-Phi K95 realization, whole-branch deletion, character
+      admission or a physical positive quotient; modal gap is not the quantum gap
+  evidence:
+  - explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md
+  - lab/process/bet-mass-gap-resonant-return.json
+  next: 'Counter160 ordinary B: test actual coupled primitive metric/state admissibility of retained-wedge
+    negative-normal packets before any physical growth inference; compare source-native current/stress
+    bridge. Next MASS-GAP requires a source-constrained physical state/quotient, different admission or
+    explicitly nonregular/history-dependent rule, not another smooth whole-A1 deletion. Next BET-2PLUS1
+    can use the exact temporal-row shortcut to test same-pairing current descent; do not repeat compact
+    census.'
+  lane: LC-BETS
+  scientific_matrix_or_ledger_effect: none; nonabsorbed discovery context only
 wedge_kernel_constraint_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Closed-time theorem transfers exactly; compact-patch algebraic reconstruction; native

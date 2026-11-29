@@ -445,3 +445,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Kernel-constraint finite core
 
 `GUFormalization/WedgeKernelConstraint.lean` checks11 finite algebraic derivative-compression, Schur reconstruction and sign/bound lemmas. Differential transfer, determinant/Rouche and packet arguments remain reviewed prose in `explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md`.
+
+## 2026-11-28 — Resonant return finite algebra
+
+`GUFormalization/MassgapResonantReturn.lean`:13 homological, receiver and fixture lemmas. Native Phi, full Clifford completeness and graph-domain analysis remain reviewed prose in `explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md`.

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "0ede7ccc372357cf33dccc3d3505c0a9f7548ddb",
+  "basis_revision": "24d1b75fc6a131d182fd463bb0b4d4a8ae6f96a5",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "257447832b7ee3a980007eb77a6966d6d9ffd42a11d2ed49105563bd9027fd89"
+      "sha256": "953da2a00a37dd3ce5da38bf7fd71ee312ad30d90f37e2ea92fe7ab7299f9c74"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -371,6 +371,10 @@
     {
       "ref": "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
       "sha256": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md",
+      "sha256": "5963f7d09f004a103627a08061e00d26be9f3dcca54e3e3b2363e2968f06fda2"
     }
   ],
   "pillars": [
@@ -1539,7 +1543,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter159 is mandatory LC-BETS; all three active bets have15 runs remaining, select the strongest eligible actual bridge at the tie. Retain for the next B slot: does the actual primitive metric row or a declared same-owner state rule exclude the reconstructed negative-normal packets? No repeated K inverse or full frozen spectrum census.",
+    "top_next": "Counter160 ordinary B: test actual coupled primitive metric/state admissibility of retained-wedge negative-normal packets before any physical growth inference; compare source-native current/stress bridge. Next MASS-GAP requires a source-constrained physical state/quotient, different admission or explicitly nonregular/history-dependent rule, not another smooth whole-A1 deletion. Next BET-2PLUS1 can use the exact temporal-row shortcut to test same-pairing current descent; do not repeat compact census.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1946,19 +1950,22 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Mandatory LC159, then coupled primitive metric or state-admission test",
-      "mandatory_basis": "Counter159 LC; all active bets9used/15remaining, tie by strongest eligible bridge.",
-      "scope": "LC stays separate; B continuation is actual reconstructed negative-normal packets, beyond held-metric frozen equations.",
-      "source_relevance": "Physical/source state admission still conditional; no generic theorem or mass-pencil replay.",
-      "shared_prerequisite": "One admitted state/current bridge affects gravity and observable response.",
+      "target": "Ordinary B retained-wedge coupled state admissibility",
+      "mandatory_basis": "Counter160 ordinary B; openT1/ready packet precedence unchanged.",
+      "scope": "Actual coupled metric/current rows on owned negative-normal connection packets; physical state and domain named.",
+      "source_relevance": "Tests a live GU* carrier; full source bridge and physical quotient remain conditional.",
+      "shared_prerequisite": "Physical admissibility shared by growth, positivity and prediction.",
       "outcomes": [
-        "Coupled metric excludes the displayed class",
-        "A coupled survivor sharpens the state-rule burden",
-        "A same-owner state rule removes growth with explicit cost and closure"
+        "Coupled rows exclude owned packets",
+        "Packets survive same-owner coupled test",
+        "Missing physical quotient named without source extrapolation"
       ],
-      "remaining_cost": "Bounded same-owner coupling discriminator; no kernel census.",
-      "strongest_eligible_alternative": "Source-native current/physical quotient on LC2plus1; no new action or source re-audit.",
-      "evidence": "lab/process/wedge-kernel-constraint.json#follow_through"
+      "remaining_cost": "One bounded structural discriminator using owned constraints and mixed symbol.",
+      "strongest_eligible_alternative": "Actual source-native current/stress binding when a concrete tuple is supplied.",
+      "evidence": [
+        "lab/process/wedge-kernel-constraint.json",
+        "lab/process/bet-mass-gap-resonant-return.json#follow_through"
+      ]
     },
     "alternatives": [
       {
@@ -2519,5 +2526,20 @@
     ],
     "next": "Counter159 is mandatory LC-BETS; all three active bets have15 runs remaining, select the strongest eligible actual bridge at the tie. Retain for the next B slot: does the actual primitive metric row or a declared same-owner state rule exclude the reconstructed negative-normal packets? No repeated K inverse or full frozen spectrum census.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "bet_mass_gap_resonant_return_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Two retained H1 modes have a nonzero full A1 left-null forcing; a regular stationary nonlinear graph deleting A1 cannot admit this pair, even with nonlinear reduced dynamics",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source does not select this low-Phi K95 realization, whole-branch deletion, character admission or a physical positive quotient; modal gap is not the quantum gap"
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md",
+      "lab/process/bet-mass-gap-resonant-return.json"
+    ],
+    "next": "Counter160 ordinary B: test actual coupled primitive metric/state admissibility of retained-wedge negative-normal packets before any physical growth inference; compare source-native current/stress bridge. Next MASS-GAP requires a source-constrained physical state/quotient, different admission or explicitly nonregular/history-dependent rule, not another smooth whole-A1 deletion. Next BET-2PLUS1 can use the exact temporal-row shortcut to test same-pairing current descent; do not repeat compact census.",
+    "lane": "LC-BETS",
+    "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
   }
 }

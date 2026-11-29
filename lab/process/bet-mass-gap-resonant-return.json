@@ -1,0 +1,181 @@
+{
+  "program_target": "BET-MASS-GAP",
+  "tier": "T1",
+  "expected_delta": "Test nonlinear bending of the whole-A1-deletion selector using an actual on-shell interaction",
+  "actual_delta": "Two retained H1 modes have a nonzero full A1 left-null forcing; a regular stationary nonlinear graph deleting A1 cannot admit this pair, even with nonlinear reduced dynamics",
+  "class_covered": "Selected frozen low-Phi K95 printed equation; branch-saturated eighteen-branch linear base on the strict common-CW core; instantaneous space-translation-equivariant C2 graphs admitting the displayed characters, or smooth bilinear Fourier graph kernels at their triad",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source does not select this low-Phi K95 realization, whole-branch deletion, character admission or a physical positive quotient; modal gap is not the quantum gap"
+  },
+  "kill_condition": "A regular equivariant graph retaining the exhibited inputs and deleting both A1 temporal modes contradicts the nonzero resonant receiver; failure of the complete receiver or exact vertex binding invalidates this exclusion",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "24d1b75fc6a131d182fd463bb0b4d4a8ae6f96a5",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md",
+  "lane": "LC-BETS",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source physical state/quotient and low-Phi realization; regular classical modal selector is not quantum spectral-gap observable.",
+  "class_C_representativeness": "Selected frozen K95 printed member and quantified graph class, no width claim.",
+  "results": {
+    "actual_vertex": "Retained H1/H1 modes, both physical square -36, sum to deleted A1 physical square36 at nonzero omega9/2; all normal squares>36. Actual full Phi force26terms.",
+    "complete_receiver": "R=F beta-(kappa/2)F beta_prime; full owned block decomposition gives R L=0 at qdiff=-kappa\u00b2/4.",
+    "nonzero": "R Q=-1080 e0^e2-648 e2^e4-576 e2^e5 at kappa12; scales lambda\u00b2.",
+    "nonlinear_base": "All retained frequencies at output spatial momentum differ from A1; R P(tau) J=0, so nonlinear base correction cannot cancel forcing.",
+    "domain_ceiling": "Character-admitting C2 instantaneous translation-equivariant graphs or smooth bilinear multiplier at triad. No general Sobolev-only graph exclusion.",
+    "null_control": "Common-transverse repeated H1 polarization gives nonzero force but zero A1 receiver. No inference from shell arithmetic alone."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Actual retained-to-deleted resonant coupling",
+      "Complete full-carrier left-null obstruction, allowing nonlinear base dynamics",
+      "Linear whole-branch modal gap remains a valid control"
+    ],
+    "RULED_OUT": [
+      "Regular stationary A1-deleting graph retaining the specified H1 inputs, under declared domain and low-Phi premises"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "History-dependent or nonstationary completion",
+      "Singular frequency kernels and general Sobolev graphs",
+      "Further polarization restrictions, physical quotient and quantum mass gap",
+      "Only-a-minus12 curved nonlinear selector"
+    ]
+  },
+  "survivors": [
+    "History/time-dependent rules",
+    "Singular/nonregular Fourier kernels",
+    "Restriction of the interacting H1 inputs",
+    "Different physical quotient/readout or operator",
+    "a=-12-only curved nonlinear completion not tested by this pair"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 retained in its original scope; no modal selector adopted."
+  },
+  "selection": {
+    "mandatory_basis": "Counter159 mod4=3; all active bets9/24 used at opening.",
+    "reuse_delta": "Linear selector and unchanged full-field filter failure reused; actual on-shell deleted-channel numerator and regular nonlinear graph are new.",
+    "source_relevance": "Conditional printed realization; physical domain and current unselected. Opposite-frequency classical mixing is not positive-energy particle production.",
+    "shared_prerequisite": "Nonlinear state selection shared with predictability and mass-gap interpretations.",
+    "outcomes": "Nonzero projection obstructs regular branch-deleting graph; zero forces actual polarization or representation check.",
+    "strongest_alternative": "2plus1 same-pairing PSD quotient: actual A0 temporal row equals nu; normalized compact vertex scalar is gamma0 c_j v_T !=0. Strong conditional follow-up, no computation or credit here.",
+    "cost": "One bounded wave;44 exact controls/replay,13 finite Lean cores,2 specialists+hostile.",
+    "forecast_vs_actual": "First common-transverse H1 pair gave zero A1 projection; second input-directed polarization gave nonzero full receiver. Sparse control prevented a false resonance inference."
+  },
+  "follow_through": {
+    "consumed": [
+      "Smooth stationary nonlinear bending over all eighteen retained branches under the tested admission",
+      "Repeat scalar full-field filters or shell-only resonance claims"
+    ],
+    "next": "Counter160 ordinary B: test actual coupled primitive metric/state admissibility of retained-wedge negative-normal packets before any physical growth inference; compare source-native current/stress bridge. Next MASS-GAP requires a source-constrained physical state/quotient, different admission or explicitly nonregular/history-dependent rule, not another smooth whole-A1 deletion. Next BET-2PLUS1 can use the exact temporal-row shortcut to test same-pairing current descent; do not repeat compact census.",
+    "no_loop": "Do not scan neighbouring polarizations after a decisive counterexample; other state classes remain precisely scoped."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+      "sha256": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+      "sha256": "c3ad68f2fc3ac434a2d62391b0e4a6a42f5988a882b4f57ec1ae4927dd4ac75a"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+      "sha256": "da8614ff1e1ffa223fc35f1b89af687d8c0675f1aad964a96905b17fc3b9025a"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-nonlinear-completion-2026-11-27.md",
+      "sha256": "8b9687b096b3c41b46c536fd2c2b5acfcccbc2da3b49ded2bd60878b1f0b26cf"
+    },
+    {
+      "ref": "tests/program-focus/cw_all_threshold_boundary_probe.py",
+      "sha256": "11fc0bc82ba05c4d078228241d5cc386933c87c1ecf2eb4ffe6b7487e525ac6a"
+    },
+    {
+      "ref": "lab/process/cw-fullsystem-domain-certificates.json",
+      "sha256": "8ede03f10d6bd28570a3028eb5c320d297de67a827d8b51c545ee5da76314be5"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/massgap_resonant_return_probe.py",
+    "certificate_ref": "lab/process/massgap-resonant-return-certificates.json",
+    "checks": 44,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/MassgapResonantReturn.lean",
+    "lean_count": 13,
+    "lean_status": "PASS targeted lake env lean -j1; exit0; no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-massgap-resonant-return-review.md",
+    "reviews": [
+      {
+        "reviewer": "mrr_symbol_review",
+        "role": "Clifford/native symbol specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md": "5963f7d09f004a103627a08061e00d26be9f3dcca54e3e3b2363e2968f06fda2",
+          "tests/program-focus/massgap_resonant_return_probe.py": "147f4564f49a3892142b5cc9b224b29e767d373b335c577dcf11574b0f60e2d1",
+          "Lean/GUFormalization/MassgapResonantReturn.lean": "449ffb99a514af7bb1fd95ed71d132f1d64fb7af643f52fd20cc1cb12f92ce8f",
+          "lab/process/massgap-resonant-return-certificates.json": "1ebfec18138e9857cc4d7604359a1ffdd6e50bf71fb6f1ec80316d8d183f92ae",
+          "lab/process/bet-mass-gap-resonant-return.json#scientific_payload": "9ec7385075d2098942a94496d01adc2d216e21e5a839a5bb1d19a803986ad3bd"
+        },
+        "scope": "Four artifacts, scientific payload,9 evidence and5 certificate dependencies checked; native receiver and graph proof independently reviewed. No heavy rerun."
+      },
+      {
+        "reviewer": "mrr_graph_review",
+        "role": "PDE and nonlinear graph specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md": "5963f7d09f004a103627a08061e00d26be9f3dcca54e3e3b2363e2968f06fda2",
+          "tests/program-focus/massgap_resonant_return_probe.py": "147f4564f49a3892142b5cc9b224b29e767d373b335c577dcf11574b0f60e2d1",
+          "Lean/GUFormalization/MassgapResonantReturn.lean": "449ffb99a514af7bb1fd95ed71d132f1d64fb7af643f52fd20cc1cb12f92ce8f",
+          "lab/process/massgap-resonant-return-certificates.json": "1ebfec18138e9857cc4d7604359a1ffdd6e50bf71fb6f1ec80316d8d183f92ae",
+          "lab/process/bet-mass-gap-resonant-return.json#scientific_payload": "9ec7385075d2098942a94496d01adc2d216e21e5a839a5bb1d19a803986ad3bd"
+        },
+        "scope": "Four artifacts, scientific payload,9 evidence and5 certificate dependencies checked; native receiver and graph proof independently reviewed. No heavy rerun."
+      },
+      {
+        "reviewer": "mrr_hostile_review",
+        "role": "Hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md": "5963f7d09f004a103627a08061e00d26be9f3dcca54e3e3b2363e2968f06fda2",
+          "tests/program-focus/massgap_resonant_return_probe.py": "147f4564f49a3892142b5cc9b224b29e767d373b335c577dcf11574b0f60e2d1",
+          "Lean/GUFormalization/MassgapResonantReturn.lean": "449ffb99a514af7bb1fd95ed71d132f1d64fb7af643f52fd20cc1cb12f92ce8f",
+          "lab/process/massgap-resonant-return-certificates.json": "1ebfec18138e9857cc4d7604359a1ffdd6e50bf71fb6f1ec80316d8d183f92ae",
+          "lab/process/bet-mass-gap-resonant-return.json#scientific_payload": "9ec7385075d2098942a94496d01adc2d216e21e5a839a5bb1d19a803986ad3bd"
+        },
+        "scope": "Four artifacts, scientific payload,9 evidence and5 certificate dependencies checked; native receiver and graph proof independently reviewed. No heavy rerun."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Native new sparse Phi evaluation and finite Lean homological algebra; full block completeness and graph domain argument reviewed prose."
+  },
+  "effect_line": "Applied nonabsorbed LC resonant-return evidence under standing Joe28 mission; no source/ledger/pillar verdict, policy, schedule or physical choice change."
+}

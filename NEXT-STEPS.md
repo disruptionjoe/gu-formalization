@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Deleted light branch and resonant return
+
+[Result](explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md) · [Evidence](lab/process/bet-mass-gap-resonant-return.json). Actual retained H1 inputs resonantly force the deleted A1 mode. A regular stationary nonlinear graph over all eighteen retained branches cannot admit this pair, even with nonlinear base dynamics.44 exact controls/replay,13 finiteLean cores and T1 review. History-dependent/singular selection and the physical quantum gap remain open. Nonabsorbed LC evidence; verdicts unchanged.
+
 ## 2026-11-28 — Wedge kernel constraint and normal packets
 
 [Result](explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md) · [Evidence](lab/process/wedge-kernel-constraint.json). Reused closed-time theorem transfers to the native wedge: local kernel constraint is algebraic. Actual lower terms retain arbitrarily fast frozen connection growth and finite-loss failure; coupled metric, variable coefficients and physical admission remain open.43exact/replay,11finiteLean and T1review; no verdict change.

@@ -5220,6 +5220,71 @@
         "receipt_ref": "lab/process/wedge-kernel-constraint.json#verification",
         "scope": "43exact/replay;11finiteLean; differential/native and determinant/Rouche/packet proofs reviewed prose."
       }
+    },
+    {
+      "id": "bet-mass-gap-resonant-return-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md",
+      "tested_statement": "Two retained H1 modes have a nonzero full A1 left-null forcing; a regular stationary nonlinear graph deleting A1 cannot admit this pair, even with nonlinear reduced dynamics",
+      "signature": {
+        "object": "Regular nonlinear completion of whole-A1 modal deletion",
+        "carrier": "Selected frozen K95 printed equation; retained H1 characters in strict common CW core",
+        "convention": "Physical q=-kappa\u00b2/(4a), zeta=i xi; primary-minus real quadratures",
+        "class": "Selected frozen low-Phi K95 printed equation; branch-saturated eighteen-branch linear base on the strict common-CW core; instantaneous space-translation-equivariant C2 graphs admitting the displayed characters, or smooth bilinear Fourier graph kernels at their triad",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+          "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+          "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+          "explorations/conditional-build/cw-nonlinear-completion-2026-11-27.md",
+          "tests/program-focus/cw_all_threshold_boundary_probe.py",
+          "lab/process/cw-fullsystem-domain-certificates.json"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/bet-mass-gap-resonant-return.json#status",
+      "source_bridge_ref": "lab/process/bet-mass-gap-resonant-return.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/massgap-resonant-return-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/massgap_resonant_return_probe.py",
+        "Lean/GUFormalization/MassgapResonantReturn.lean"
+      ],
+      "survivors_ref": "lab/process/bet-mass-gap-resonant-return.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-mass-gap-resonant-return.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md",
+            "sha256": "5963f7d09f004a103627a08061e00d26be9f3dcca54e3e3b2363e2968f06fda2"
+          },
+          {
+            "path": "tests/program-focus/massgap_resonant_return_probe.py",
+            "sha256": "147f4564f49a3892142b5cc9b224b29e767d373b335c577dcf11574b0f60e2d1"
+          },
+          {
+            "path": "Lean/GUFormalization/MassgapResonantReturn.lean",
+            "sha256": "449ffb99a514af7bb1fd95ed71d132f1d64fb7af643f52fd20cc1cb12f92ce8f"
+          },
+          {
+            "path": "lab/process/massgap-resonant-return-certificates.json",
+            "sha256": "1ebfec18138e9857cc4d7604359a1ffdd6e50bf71fb6f1ec80316d8d183f92ae"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/massgap_resonant_return_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-mass-gap-resonant-return.json#verification",
+        "scope": "44 exact controls;13 finiteLean; full Clifford block/graph theorem reviewed prose."
+      }
     }
   ]
 }

@@ -1,0 +1,237 @@
+{
+  "status": "PASS",
+  "checks": 44,
+  "check_names": [
+    "actual output Clifford square",
+    "output deleted A1 shell",
+    "output strictly inside core",
+    "output nonzero time frequency",
+    "plus physical square minus36",
+    "plus normal square core",
+    "plus transverse form",
+    "plus symmetric hook wedge zero",
+    "plus hook trace zero",
+    "plus compact native binding",
+    "plus H1 eigenvalue square",
+    "plus actual massive kernel",
+    "plus nonzero mode",
+    "plus real primary minus",
+    "plus imaginary primary minus",
+    "minus physical square minus36",
+    "minus normal square core",
+    "minus transverse form",
+    "minus symmetric hook wedge zero",
+    "minus hook trace zero",
+    "minus compact native binding",
+    "minus H1 eigenvalue square",
+    "minus actual massive kernel",
+    "minus nonzero mode",
+    "minus real primary minus",
+    "minus imaginary primary minus",
+    "real quadratures isolate mixed output",
+    "triad sum exact",
+    "A1 receiver nonzero",
+    "A1 receiver gamma normalization",
+    "actual A1 forward",
+    "actual A1 back",
+    "receiver left null on control",
+    "actual force compact native binding",
+    "receiver left null on actual force",
+    "nonzero actual resonant projection",
+    "receiver bivector transverse to output",
+    "all retained temporal squares distinct from output",
+    "output temporal derivative of shell nonzero",
+    "diagonal repeated-polarization null control",
+    "null control has nonzero force",
+    "wrong receiver sign detects range and must fail",
+    "resonance allows history secular solution",
+    "off resonance regular graph control"
+  ],
+  "input_factors": [
+    1,
+    1
+  ],
+  "output_factor": -1,
+  "kappa": 12,
+  "input_covectors": [
+    {
+      "0": "27/2",
+      "4": "21/2",
+      "5": "6"
+    },
+    {
+      "0": "-9",
+      "4": "-3",
+      "5": "-6"
+    }
+  ],
+  "output_covector": {
+    "0": "9/2",
+    "4": "15/2"
+  },
+  "mode_terms": [
+    8,
+    17
+  ],
+  "force_terms": 26,
+  "force": [
+    [
+      1,
+      4,
+      "2160"
+    ],
+    [
+      1,
+      5,
+      "-3240*I"
+    ],
+    [
+      1,
+      20,
+      "-1080*I"
+    ],
+    [
+      1,
+      36,
+      "-4320*I"
+    ],
+    [
+      2,
+      6,
+      "288*I"
+    ],
+    [
+      2,
+      55,
+      "864"
+    ],
+    [
+      4,
+      1,
+      "-2160"
+    ],
+    [
+      4,
+      16,
+      "720"
+    ],
+    [
+      4,
+      32,
+      "2880"
+    ],
+    [
+      8,
+      61,
+      "-864"
+    ],
+    [
+      16,
+      4,
+      "720"
+    ],
+    [
+      16,
+      5,
+      "-1944*I"
+    ],
+    [
+      16,
+      20,
+      "-648*I"
+    ],
+    [
+      16,
+      36,
+      "-2592*I"
+    ],
+    [
+      32,
+      4,
+      "2880"
+    ],
+    [
+      32,
+      5,
+      "-1728*I"
+    ],
+    [
+      32,
+      20,
+      "-576*I"
+    ],
+    [
+      32,
+      36,
+      "-2304*I"
+    ],
+    [
+      64,
+      117,
+      "-864"
+    ],
+    [
+      128,
+      181,
+      "-864"
+    ],
+    [
+      256,
+      309,
+      "-864"
+    ],
+    [
+      512,
+      565,
+      "-864"
+    ],
+    [
+      1024,
+      1077,
+      "-864"
+    ],
+    [
+      2048,
+      2101,
+      "-864"
+    ],
+    [
+      4096,
+      4149,
+      "-864"
+    ],
+    [
+      8192,
+      8245,
+      "-864"
+    ]
+  ],
+  "resonant_receiver": [
+    [
+      5,
+      "-1080"
+    ],
+    [
+      20,
+      "-648"
+    ],
+    [
+      36,
+      "-576"
+    ]
+  ],
+  "diagonal_control_receiver": [],
+  "control_receiver": [
+    [
+      6,
+      "2"
+    ]
+  ],
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/printed-state-completion-certificates.json": "ec0aafeace76b0d47f9ec9a7b142be29b6c7349e2c3397283029d14fe3e88977",
+    "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5"
+  }
+}

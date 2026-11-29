@@ -3696,3 +3696,7 @@ consistency workflow.
 ## 2026-11-28 — Wedge kernel constraint
 
 `explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md` and `lab/process/wedge-kernel-constraint.json`: exact local constraint and frozen native normal growth; physical/coupled scope open.
+
+## 2026-11-28 — Resonant return
+
+`explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md` and `lab/process/bet-mass-gap-resonant-return.json`: actual deleted-A1 forcing and regular nonlinear graph scope.
