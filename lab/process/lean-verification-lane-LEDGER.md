@@ -859,3 +859,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Observer-polarization finite core
 
 `Lean/GUFormalization/ObserverPolarization.lean`: ten finite symplectic, neutrality, phase and off-range obstruction statements. Integral transforms, native 128-spinor computation, PDE domains and physical quantization remain reviewed prose or exact probes in the observer-polarization report.
+
+## 2026-11-29 — Fixed-linear Shiab coefficient classification
+
+`Lean/GUFormalization/ShiabMatrix.lean` and `Lean/GUFormalization/ShiabClassification.lean` replace supplied classification premises with actual universal matrix proofs. The latter constructs trace adjoints, derives cyclicity from the finite response Hessian, eliminates the central remainder, and proves the solution class is exactly zero. Characteristic-zero fields, finite nonempty matrix indices, raw quadratic identity and diagonal chirality parity are explicit. Targeted compiler/axiom receipt is in the [scoped result](../../explorations/conditional-build/shiab-classification-formalization-2026-11-29.md). Smooth action, exterior forms, native real-form and Spin application bridges remain written; no anomaly, source-wide, K77/K95 or full-project build claim. The older `FullShiabConsistency.lean` retains its original finite scope.

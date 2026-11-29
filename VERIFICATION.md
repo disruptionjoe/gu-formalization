@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Fixed-linear Shiab coefficient classification
+
+[Result](explorations/conditional-build/shiab-classification-formalization-2026-11-29.md) · [Evidence](lab/process/shiab-classification-formalization.json). Universal matrix/finite-Hessian classification and exact hypothesis-removal controls. Targeted compiler, axiom and review receipts live in the evidence; smooth/Spin/source bridges remain separate. No full-project compilation claim.
+
 ## 2026-11-29 — Polarization, transform range and physical norm
 
 Two specialist and one hostile internal reviews accept the scoped arguments; exact action/Clifford and native-interaction probes plus ten finite Lean statements support [observer-polarization](explorations/conditional-build/observer-polarization-2026-11-29.md). Analytic completion and physical/source applicability are not Lean-certified. No verdict changes.

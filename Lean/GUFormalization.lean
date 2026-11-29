@@ -248,3 +248,5 @@ import GUFormalization.JointRecordTransfer
 import GUFormalization.JohnRange
 
 import GUFormalization.ObserverPolarization
+import GUFormalization.ShiabMatrix
+import GUFormalization.ShiabClassification

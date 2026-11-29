@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-29 — Fixed-linear Shiab coefficient classification
+
+[Result](explorations/conditional-build/shiab-classification-formalization-2026-11-29.md) · [Evidence](lab/process/shiab-classification-formalization.json). The directed formalization is complete at the pointwise coefficient level. The remaining source-shaped smooth, real-form and Spin adapters are named in the report. This is a handoff, not new steering; program_focus and ordinary cadence remain authoritative.
+
 ## 2026-11-29 — Polarization, transform range and physical norm
 
 The directed M03/M06/PH05 tests are complete. The surviving bridge and exact revival inputs are recorded in [observer-polarization](explorations/conditional-build/observer-polarization-2026-11-29.md). This is a handoff, not new steering: `program_focus` and ordinary cadence retain priority authority.

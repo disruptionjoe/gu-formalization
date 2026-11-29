@@ -1,0 +1,111 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "scientific_payload": {
+    "scope": "Fixed-linear full matrix coefficient class; written smooth, real-form and Spin application bridges only. Not all GU or all Shiab operators.",
+    "actual_delta": "Lean proves the fixed-linear coefficient class is exactly zero from cubic Hessian symmetry, the principal quadratic identity and chirality parity, constructing all adjoints and matrix-algebra steps. No classification oracle remains; smooth action, real-form and Spin bridges stay separately stated.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Not applicable; ambient off-shell algebra only.",
+    "next_condition": "Formalize source-shaped exterior, real-form and Spin adapters for a specified operator; do not repeat matrix classification.",
+    "linkage": "Held Shiab and trace pairing jointly force cubic and quadratic matching to zero; physical readout, state, scale and anomalies undetermined.",
+    "cost_calibration": {
+      "predicted": "One bounded proof wave",
+      "actual": "Universal parity shortcut plus constructed adjoints and finite Hessian; no large matrix expansion",
+      "redo_avoided": "Reused source conventions and real-form adapter; did not rerun W2 or prior representation censuses"
+    }
+  },
+  "report": "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
+  "lean": [
+    "Lean/GUFormalization/ShiabMatrix.lean",
+    "Lean/GUFormalization/ShiabClassification.lean"
+  ],
+  "reproduction": {
+    "python_control_source": "import sympy as s\nX, Y, Z = [s.Matrix(2, 2, s.symbols(prefix + '0:4')) for prefix in ('x','y','z')]\nP = s.diag(1,-1)\nA = s.Matrix([[0,1],[0,0]])\nbr = lambda U,V: U*V-V*U\nzero = lambda E: all(s.expand(e)==0 for e in E) if isinstance(E,s.MatrixBase) else s.expand(E)==0\nmaps = {'without_parity': lambda U: U, 'without_quadratic': lambda U: s.trace(U)*A,\n        'without_cubic': lambda U: A*U+U*A}\nexpected = {'without_parity': (True,True,False), 'without_quadratic': (True,False,True),\n            'without_cubic': (False,True,True)}\nfor name,L in maps.items():\n    # K_i^{jk}=epsilon_ijk L. Cyclic epsilon is unchanged, and epsilon_kji=-epsilon_ijk.\n    tests = (zero(s.trace(X*L(br(Y,Z)))-s.trace(Y*L(br(Z,X)))),\n             zero(s.trace(X*L(Y))-s.trace(Y*L(X))), zero(P*L(X)*P+L(P*X*P)))\n    assert tests == expected[name], (name, tests)\n    assert not zero(L(X))\n    print(name, dict(zip(('cubic','quadratic','parity'),tests)), 'nonzero=True')\nL=maps['without_cubic']; X0=s.eye(2); Y0=s.diag(1,0); Z0=A.T\nassert s.trace(X0*L(br(Y0,Z0))) == -2 and s.trace(Y0*L(br(Z0,X0))) == 0\nprint('cubic counterexample: -2 != 0; all three hypothesis-removal controls PASS')\n"
+  },
+  "controls": {
+    "method": "Exact symbolic Mat2 rational identities with arbitrary inputs; exterior epsilon3",
+    "without_parity": {
+      "cubic": true,
+      "quadratic": true,
+      "parity": false
+    },
+    "without_quadratic": {
+      "cubic": true,
+      "quadratic": false,
+      "parity": true
+    },
+    "without_cubic": {
+      "cubic": false,
+      "quadratic": true,
+      "parity": true
+    },
+    "explicit_cubic_failure": [
+      -2,
+      0
+    ]
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "accepted",
+    "review": "lab/process/hostile-reviews/2026-11-29-shiab-classification-review.md",
+    "ceiling": "Kernel matrix/finite Hessian proof; no formal smooth action, real-form or Spin adapter; internal agent reviews are not independent human certification.",
+    "lean_check": {
+      "toolchain": "leanprover/lean4:v4.32.0-rc1",
+      "mathlib_revision": "96ec947e9b66a5e6059131fc9c6d13a14cef756e",
+      "command": "lake env lean -j1; isolated -R source root, output oleans in temporary directory, injected LEAN_PATH after lake env for module 2 and import/axiom audit",
+      "compiled_modules": [
+        "Lean/GUFormalization/ShiabMatrix.lean",
+        "Lean/GUFormalization/ShiabClassification.lean"
+      ],
+      "exit_codes": [
+        0,
+        0,
+        0
+      ],
+      "full_project_build": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axiom_receipt": "'GUFormalization.ShiabMatrix.odd_quasicentroid_traceless_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.ShiabClassification.variational_classification' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.ShiabClassification.cubic_of_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GUFormalization.ShiabClassification.hessian_variational_classification' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.ShiabClassification.admissible_iff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "declarations": {
+        "Lean/GUFormalization/ShiabMatrix.lean": 14,
+        "Lean/GUFormalization/ShiabClassification.lean": 23
+      }
+    },
+    "exact_controls": "Three symbolic hypothesis-removal controls; all retained identities verified for arbitrary Mat2 rational inputs; explicit cubic -2 != 0.",
+    "reviewers": {
+      "shiab_variation_review": "ACCEPT",
+      "shiab_final_algebra_review": "ACCEPT",
+      "shiab_hostile_review": "ACCEPT",
+      "shiab_algebra_review": "development collaborator; not counted among independent acceptance specialists"
+    },
+    "process_note": "A duplicate compile briefly overlapped after a polling result was misread; no further concurrent verification. Final targeted compilation and axiom checks completed. Existing linter warnings only.",
+    "process_gates": {
+      "passed": [
+        "program_focus",
+        "kill_target",
+        "source_native_comparator_routing",
+        "frontmatter_status_schema",
+        "lean_certificate_surface",
+        "current_state_absolute_currency",
+        "conditional_evidence_delta",
+        "research_context_reader",
+        "git_diff_check"
+      ],
+      "baseline_failures": [
+        "typed_carrier: existing joint-record-transfer review lacks typed block",
+        "reverse_scaffold_direction: existing missing literal control sentence"
+      ],
+      "new_failures": []
+    }
+  },
+  "artifact_sha256": {
+    "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md": "11af55f60103515379f33a6f46d3dd9b2234249ff0c43df11264846f70d657a2",
+    "Lean/GUFormalization/ShiabMatrix.lean": "12b6e534c2ddebd561c7190b7598c44d10dcd004849c872cb02a01ab5e81b286",
+    "Lean/GUFormalization/ShiabClassification.lean": "3bab43d8950ff055481f28d1b5167f745609932006a71c2fee10509b89cc116f",
+    "lab/process/hostile-reviews/2026-11-29-shiab-classification-review.md": "9d26b42529a3a995085a03f835b97257e21384f8f968fea3636d1674635bb029"
+  }
+}

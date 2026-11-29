@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-29 — Fixed-linear Shiab coefficient classification
+
+[Result](explorations/conditional-build/shiab-classification-formalization-2026-11-29.md) · [Evidence](lab/process/shiab-classification-formalization.json). Lean proves the fixed-linear coefficient class is exactly zero from cubic Hessian symmetry, the principal quadratic identity and chirality parity, constructing all adjoints and matrix-algebra steps. No classification oracle remains; smooth action, real-form and Spin bridges stay separately stated. No source, ledger or pillar verdict changes.
+
 ## 2026-11-29 — Polarization, transform range and physical norm
 
 Regular residual-square first shells supply real polarizations but no stationary positive compatible structure on the retained repeated-root mode. John states admit an injective tempered-distribution completion with unitary translation, while native quadratic forcing leaves the unchanged exact range. The native spinor H/J construction gives neutral inertia (128,128), not a positive physical norm; moving positive alternatives remain open. See [the scoped result](explorations/conditional-build/observer-polarization-2026-11-29.md). Source observer selection and physical quantum interpretation remain open; no ledger/pillar change.

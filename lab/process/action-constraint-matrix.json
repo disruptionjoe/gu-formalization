@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 91,
+      "runs": 92,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 178,
+    "count": 179,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -8647,6 +8647,20 @@
       "lab/process/observer-polarization.json"
     ],
     "next": "M03/M06/PH05 bounded tests consumed. Next bridge: source fermionic canonical form with independent bars, then simultaneous partial-readout and current descent on a declared graded domain. Nonlinear John deformation needs an explicit physical-readout consuming map. Do not repeat isotropy, auxiliary norm or signature matches. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "shiab_classification_formalization_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Lean proves the fixed-linear coefficient class is exactly zero from cubic Hessian symmetry, the principal quadratic identity and chirality parity, constructing all adjoints and matrix-algebra steps. No classification oracle remains; smooth action, real-form and Spin bridges stay separately stated.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Actual universal matrix proof; smooth variational, full-u(H) and Spin-parity identification remain written bridges, not exhaustive source representation."
+    },
+    "evidence": [
+      "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
+      "lab/process/shiab-classification-formalization.json"
+    ],
+    "next": "Formalize source-shaped exterior, real-form and Spin adapters for a specified operator; do not repeat matrix classification. Ordinary cadence unchanged.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

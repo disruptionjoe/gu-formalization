@@ -245,6 +245,23 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+shiab_classification_formalization_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: Lean proves the fixed-linear coefficient class is exactly zero from cubic Hessian symmetry,
+    the principal quadratic identity and chirality parity, constructing all adjoints and matrix-algebra
+    steps. No classification oracle remains; smooth action, real-form and Spin bridges stay separately
+    stated.
+  source_bridge:
+    status: conditional
+    reason: Actual universal matrix proof; smooth variational, full-u(H) and Spin-parity identification
+      remain written bridges, not exhaustive source representation.
+  evidence:
+  - explorations/conditional-build/shiab-classification-formalization-2026-11-29.md
+  - lab/process/shiab-classification-formalization.json
+  next: Formalize source-shaped exterior, real-form and Spin adapters for a specified operator; do not
+    repeat matrix classification. Ordinary cadence unchanged.
+  verdict_effect: No source, scientific matrix-cell, canon, ledger or pillar verdict change.
+
 observer_polarization_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: Regular residual-square first shells supply real polarizations but no stationary positive

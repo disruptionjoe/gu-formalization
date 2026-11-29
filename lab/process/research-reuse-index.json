@@ -6356,6 +6356,36 @@
       "reopen_condition_ref": "explorations/conditional-build/observer-polarization-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+    },
+    {
+      "id": "shiab-classification-formalization-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
+      "tested_statement": "Lean proves the fixed-linear coefficient class is exactly zero from cubic Hessian symmetry, the principal quadratic identity and chirality parity, constructing all adjoints and matrix-algebra steps. No classification oracle remains; smooth action, real-form and Spin bridges stay separately stated.",
+      "signature": {
+        "object": "Fixed-linear Shiab variational coefficient family",
+        "carrier": "Full finite matrices over characteristic-zero field; application Fin14/Mat128(C)",
+        "convention": "Bilinear trace; pairing-normalized exterior coefficients; separately matched endpoints; diagonal chirality parity",
+        "class": "All fixed linear coefficient families satisfying cubic Hessian, quadratic principal and parity identities",
+        "premises": [
+          "explorations/conditional-build/full-shiab-variational-consistency-2026-11-27.md",
+          "explorations/conditional-build/riemann-realform-transfer-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/shiab-classification-formalization.json",
+      "source_bridge_ref": "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
+      "certificate_refs": [
+        "Lean/GUFormalization/ShiabMatrix.lean",
+        "Lean/GUFormalization/ShiabClassification.lean"
+      ],
+      "control_refs": [
+        "lab/process/shiab-classification-formalization.json#reproduction.python_control_source"
+      ],
+      "survivors_ref": "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Proof hardening only; no scientific verdict change or novelty claim."
     }
   ]
 }
