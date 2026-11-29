@@ -1,0 +1,24 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "scientific_payload": {
+    "scope": "GU* selected complex frozen low-Phi K95 operator, nonzero kappa; no K77 or full-source transfer",
+    "actual_delta": "An injective John transform lifts to nonzero frozen native A1 solutions with spectator momentum, but exact componentwise John range and the full native equation have only the zero solution in global spatial L2. No CW-to-observer intertwiner is supplied.",
+    "next_condition": "Bounded exact-John test consumed. Prioritize physical current/readout on admitted partial views. Promote K2 only with an explicit massive-range/spectral transform on the owned domain plus source-section/readout intertwiner; do not repeat signature or half-rank matches. Ordinary cadence unchanged.",
+    "new_physical_choices": 0,
+    "verdict_changes": []
+  },
+  "report": "explorations/conditional-build/k2-john-range-2026-11-29.md",
+  "probe": "tests/program-focus/k2_john_range_probe.py",
+  "certificate": "lab/process/k2-john-range-certificates.json",
+  "verification": {
+    "tier": "T1",
+    "status": "accepted",
+    "exact_checks": 29,
+    "review": "lab/process/hostile-reviews/2026-11-29-k2-range-wave-review.md",
+    "ceiling": "Internal agent reviews; analytic/domain arguments reviewed in prose. Not external certification or a source-selected physical result.",
+    "lean_finite_statements": 9,
+    "lean_check": "Pinned lake env lean -j1 absolute JohnRange.lean; exit0; finite algebra only."
+  },
+  "lean": "Lean/GUFormalization/JohnRange.lean"
+}

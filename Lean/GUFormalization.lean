@@ -244,3 +244,5 @@ import GUFormalization.PartialViewTransfer
 
 import GUFormalization.JointViewCover
 import GUFormalization.JointRecordTransfer
+
+import GUFormalization.JohnRange

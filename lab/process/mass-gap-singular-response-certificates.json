@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checks": 18,
+  "check_names": [
+    "owned certificate44 checks",
+    "dependency tests/program-focus/printed_equation_jets_symbol_probe.py",
+    "dependency tests/program-focus/source_action_deep_algebra.py",
+    "dependency tests/program-focus/cw_fullsystem_domain_probe.py",
+    "dependency lab/process/printed-state-completion-certificates.json",
+    "dependency explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+    "owned nonzero complete receiver",
+    "retained frequencies",
+    "deleted output frequency",
+    "phase zero",
+    "simple phase derivative",
+    "shell equals4 phase times frequency sum",
+    "nonzero shell normal coefficient",
+    "boundary value algebra",
+    "opposite prescriptions difference",
+    "simple pole inverse control",
+    "residue homogeneous on shell",
+    "wrong pole residue fails"
+  ],
+  "phase_derivative": "-8/9",
+  "shell_over_phase_on_resonance": "36",
+  "receiver_normalization": "owned RQ is nonzero; not identified with unit temporal residue",
+  "owned_certificate_sha256": "1ebfec18138e9857cc4d7604359a1ffdd6e50bf71fb6f1ec80316d8d183f92ae",
+  "distribution_scope": "local smooth-coefficient multiplication and distributional division, not bilinear Sobolev boundedness or nonlinear closure"
+}

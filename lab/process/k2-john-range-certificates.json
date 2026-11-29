@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "checks": 29,
+  "check_names": [
+    "Q22 equals4John",
+    "Gaussian John calibration",
+    "Gaussian nonzero",
+    "19 distinct nonzero factors",
+    "massless scalarizer",
+    "native mass shell",
+    "wrong spectator mass not a native shell",
+    "base active null",
+    "base actual compact binding",
+    "base native square144",
+    "base full native kernel",
+    "base grade1 injectivity",
+    "base commonCW interior",
+    "mixed active null",
+    "mixed actual compact binding",
+    "mixed native square144",
+    "mixed full native kernel",
+    "mixed grade1 injectivity",
+    "mixed commonCW interior",
+    "normal active null",
+    "normal actual compact binding",
+    "normal native square144",
+    "normal full native kernel",
+    "normal grade1 injectivity",
+    "normal commonCW interior",
+    "wrong spectator full residual",
+    "half rank squared identity",
+    "threshold half rank",
+    "away half rank"
+  ],
+  "scalarizer_at_zero": "kap^40",
+  "active_axes": [
+    0,
+    1,
+    2,
+    10
+  ],
+  "spectator_axis": 4,
+  "spectator_frequency": 6,
+  "native_seed": [
+    [
+      64,
+      128,
+      "1"
+    ],
+    [
+      128,
+      64,
+      "-1"
+    ]
+  ],
+  "claim_ceiling": "native sparse examples bind the analytic A1 proof; no L2 or source-observer bridge certified by finite code",
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/printed-state-completion-certificates.json": "ec0aafeace76b0d47f9ec9a7b142be29b6c7349e2c3397283029d14fe3e88977",
+    "explorations/conditional-build/cw-state-lifting-2026-11-28.md": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
+  }
+}

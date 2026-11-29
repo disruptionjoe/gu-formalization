@@ -851,3 +851,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Joint-view cover finite cores
 
 `Lean/GUFormalization/JointViewCover.lean`:10 finite joint-decoder, compatibility, positive-extension and dimension statements; native/domain proof in `explorations/conditional-build/joint-view-cover-2026-11-29.md`.
+
+## 2026-11-29 — John-range finite cores
+
+`Lean/GUFormalization/JohnRange.lean`:9 finite coordinate, scalarizer, lift, nonvanishing, cluster and resonance statements; pinned Lean exit0. Transform/PDE/L2 and distribution arguments remain reviewed prose in the paired November29 reports. No source applicability formalized.

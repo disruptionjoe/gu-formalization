@@ -6264,6 +6264,65 @@
       "reopen_condition_ref": "explorations/conditional-build/joint-record-transfer-2026-11-29.md#6-layer-linkage-and-next-discriminator",
       "superseded_by": null,
       "scope_note": "No physical record, state, current, PDE, CW or finality rule derived. No source/ledger/pillar verdict or choice-budget change."
+    },
+    {
+      "id": "k2-john-range-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/k2-john-range-2026-11-29.md",
+      "tested_statement": "An injective John transform lifts to nonzero frozen native A1 solutions with spectator momentum, but exact componentwise John range and the full native equation have only the zero solution in global spatial L2. No CW-to-observer intertwiner is supplied.",
+      "signature": {
+        "object": "Native transform range and global spatial L2",
+        "carrier": "Frozen complex low-Phi K95 TstarY tensor End(S128)",
+        "convention": "Nonzero kappa; exact differential versus physical Fourier signs; no physical norm/readout assumed",
+        "class": "Componentwise exact John Q22, R13 global spatial L2; smooth spectator lift outside it",
+        "premises": [
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/k2-john-range.json",
+      "source_bridge_ref": "explorations/conditional-build/k2-john-range-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/k2-john-range-certificates.json",
+        "Lean/GUFormalization/JohnRange.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/k2_john_range_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/k2-john-range-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/k2-john-range-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+    },
+    {
+      "id": "bet-mass-gap-singular-response-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+      "tested_statement": "The owned resonant triad has transverse phase derivative -8/9. Local full-carrier distributional response exists with arbitrary kernel-valued delta data; no Sobolev boundedness, nonlinear state rule or quantum gap is derived.",
+      "signature": {
+        "object": "Singular quadratic response at actual H1/H1 to A1 resonance",
+        "carrier": "Frozen complex low-Phi K95 TstarY tensor End(S128)",
+        "convention": "Nonzero kappa; exact differential versus physical Fourier signs; no physical norm/readout assumed",
+        "class": "Local frequency distributions near simple resonant triad; smooth input polarizations",
+        "premises": [
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T2_reviewed",
+      "status_ref": "lab/process/bet-mass-gap-singular-response.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/mass-gap-singular-response-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mass_gap_singular_response_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "No source, scientific matrix-cell, canon, ledger or pillar verdict change. Nonabsorbed LC."
     }
   ]
 }

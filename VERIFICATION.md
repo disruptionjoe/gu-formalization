@@ -22758,3 +22758,7 @@ integral, action column, `R_ref`, K152 or physical conclusion.
 ## Effective tensor symmetry and finite measures (2026-11-25)
 
 `Lean/GUFormalization/LorentzMeasureCore.lean` verifies that the three displayed rational boosts preserve the Lorentz form and that their common fixed symmetric4x4 matrices are exactly its scalar multiples. The first targeted attempt needed the ordinary noncomputable-real definitions and explicit matrix extensionality; the corrected module passes. No proof placeholder or new axiom. This checks the actual finite matrix core, not probability compactness, integration, weak convergence, source necessity or class-C membership. Those remain independently reviewed written arguments. 37 exact controls include gauge compensation, null rotations, scalar-flat curvature and directional limits. [Proof and scope](explorations/conditional-build/tensor-stabilizer-normalization-2026-11-25.md).
+
+## 2026-11-29 — Exact John range and singular response
+
+`tests/program-focus/k2_john_range_probe.py --verify` checks29 identities and native sparse controls; `mass_gap_singular_response_probe.py --verify` checks18 phase/residue and authenticated-owner controls. `Lean/GUFormalization/JohnRange.lean` verifies9 finite algebraic statements. Reviewed prose owns the transform injectivity, L2 exclusion and frequency-distribution argument; none of these tools certifies a physical observer or quantum gap. See `lab/process/hostile-reviews/2026-11-29-k2-range-wave-review.md`.

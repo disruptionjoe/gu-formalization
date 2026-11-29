@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 89,
+      "runs": 90,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 175,
+    "count": 177,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4352,6 +4352,24 @@
       "counter_after": 175,
       "lane": "LB-CLASS",
       "selection": "Directed joint-record update and outside-plane information test; no source or scientific-cell verdict. Next LC cadence preserved."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go",
+      "item": "bet-mass-gap-singular-response",
+      "counter_before": 175,
+      "counter_after": 176,
+      "lane": "LC-BETS",
+      "selection": "Due LC then bounded directed K2 exact-transform/domain test; no scientific cell or verdict change."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go",
+      "item": "k2-john-range",
+      "counter_before": 176,
+      "counter_after": 177,
+      "lane": "LB-CLASS",
+      "selection": "Due LC then bounded directed K2 exact-transform/domain test; no scientific cell or verdict change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8593,5 +8611,19 @@
     ],
     "next": "Counter171 normal LC-BETS: select active bet by remaining time under rule2. For the next eligible B slot, the exact CW slow regular-data/inner-center multiscale estimate outranks another fixed positive-matrix census. A fixed-form normal-spin failure also occurs for Dirac and cannot be used as a physical GU kill. Reuse the modal bound, actual generalized chain and proper-subspace control; test a common interacting source-grounded domain only with its current and moving-background bridge.",
     "verdict_effect": "No source,scientific-cell,canon,ledger or pillar verdict change."
+  },
+  "k2_john_range_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "An injective John transform lifts to nonzero frozen native A1 solutions with spectator momentum, but exact componentwise John range and the full native equation have only the zero solution in global spatial L2. No CW-to-observer intertwiner is supplied.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Selected frozen low-Phi K95 reconstruction; source does not select transform/domain, physical state/current or observation rule."
+    },
+    "evidence": [
+      "explorations/conditional-build/k2-john-range-2026-11-29.md",
+      "lab/process/k2-john-range.json"
+    ],
+    "next": "Bounded exact-John test consumed. Prioritize physical current/readout on admitted partial views. Promote K2 only with an explicit massive-range/spectral transform on the owned domain plus source-section/readout intertwiner; do not repeat signature or half-rank matches. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

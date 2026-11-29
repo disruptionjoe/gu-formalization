@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: a74ec7e2fdcd10c5681f1a4a552d6435add82b83
+revision_basis: b9a0e526aa208452877af563474775eb4f3602ff
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,39 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+k2_john_range_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: An injective John transform lifts to nonzero frozen native A1 solutions with spectator
+    momentum, but exact componentwise John range and the full native equation have only the zero solution
+    in global spatial L2. No CW-to-observer intertwiner is supplied.
+  source_bridge:
+    status: conditional
+    reason: Selected frozen low-Phi K95 reconstruction; source does not select transform/domain, physical
+      state/current or observation rule.
+  evidence:
+  - explorations/conditional-build/k2-john-range-2026-11-29.md
+  - lab/process/k2-john-range.json
+  next: Bounded exact-John test consumed. Prioritize physical current/readout on admitted partial views.
+    Promote K2 only with an explicit massive-range/spectral transform on the owned domain plus source-section/readout
+    intertwiner; do not repeat signature or half-rank matches. Ordinary cadence unchanged.
+  verdict_effect: No source, scientific matrix-cell, canon, ledger or pillar verdict change.
+bet_mass_gap_singular_response_2026_11_29:
+  status: internal_T2_reviewed
+  actual_delta: The owned resonant triad has transverse phase derivative -8/9. Local full-carrier distributional
+    response exists with arbitrary kernel-valued delta data; no Sobolev boundedness, nonlinear state rule
+    or quantum gap is derived.
+  source_bridge:
+    status: conditional
+    reason: Selected frozen low-Phi K95 reconstruction; source does not select transform/domain, physical
+      state/current or observation rule.
+  evidence:
+  - explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md
+  - lab/process/bet-mass-gap-singular-response.json
+  next: Next MASS-GAP needs a stated bilinear function-space estimate or source-constrained homogeneous-data
+    prescription; do not repeat regular graph or triad census. Nonabsorbed LC evidence only.
+  verdict_effect: No source, scientific matrix-cell, canon, ledger or pillar verdict change.
+  lane: LC-BETS
+  scientific_matrix_or_ledger_effect: none; nonabsorbed discovery context only
 joint_record_transfer_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: The rank384 joint record exactly updates under the known noncommuting C4(T45)/C5(T45)

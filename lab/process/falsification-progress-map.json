@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "a74ec7e2fdcd10c5681f1a4a552d6435add82b83",
+  "basis_revision": "b9a0e526aa208452877af563474775eb4f3602ff",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "recurring_structural_findings": {
@@ -70,6 +70,14 @@
       "evidence": [
         "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
         "explorations/conditional-build/joint-view-cover-2026-11-29.md"
+      ]
+    },
+    "john_range_domain_boundary": {
+      "scope": "GU* frozen selected K95 only; exact fixed Q22 split",
+      "ESTABLISHED": "An injective John transform lifts to nonzero frozen native A1 solutions with spectator momentum, but exact componentwise John range and the full native equation have only the zero solution in global spatial L2. No CW-to-observer intertwiner is supplied.",
+      "NOT_MODELED_UNDETERMINED": "Massive/curved integral transform on admitted data and actual source observation map; no identification of CW with John range.",
+      "evidence": [
+        "explorations/conditional-build/k2-john-range-2026-11-29.md"
       ]
     }
   },
@@ -2900,5 +2908,35 @@
     ],
     "next": "Directed record test complete. This route needs a physical current/readout map on admitted solution data, then tests whether it supplies the missing response or excludes the kernel witness. The pair-update and one-response rank are covered; do not re-census them. Scheduled priority unchanged; live counter175 retains the next LC-BETS slot.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "k2_john_range_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "An injective John transform lifts to nonzero frozen native A1 solutions with spectator momentum, but exact componentwise John range and the full native equation have only the zero solution in global spatial L2. No CW-to-observer intertwiner is supplied.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Selected frozen low-Phi K95 reconstruction; source does not select transform/domain, physical state/current or observation rule."
+    },
+    "evidence": [
+      "explorations/conditional-build/k2-john-range-2026-11-29.md",
+      "lab/process/k2-john-range.json"
+    ],
+    "next": "Bounded exact-John test consumed. Prioritize physical current/readout on admitted partial views. Promote K2 only with an explicit massive-range/spectral transform on the owned domain plus source-section/readout intertwiner; do not repeat signature or half-rank matches. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "bet_mass_gap_singular_response_2026_11_29": {
+    "status": "internal_T2_reviewed",
+    "actual_delta": "The owned resonant triad has transverse phase derivative -8/9. Local full-carrier distributional response exists with arbitrary kernel-valued delta data; no Sobolev boundedness, nonlinear state rule or quantum gap is derived.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Selected frozen low-Phi K95 reconstruction; source does not select transform/domain, physical state/current or observation rule."
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+      "lab/process/bet-mass-gap-singular-response.json"
+    ],
+    "next": "Next MASS-GAP needs a stated bilinear function-space estimate or source-constrained homogeneous-data prescription; do not repeat regular graph or triad census. Nonabsorbed LC evidence only.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change.",
+    "lane": "LC-BETS",
+    "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
   }
 }
