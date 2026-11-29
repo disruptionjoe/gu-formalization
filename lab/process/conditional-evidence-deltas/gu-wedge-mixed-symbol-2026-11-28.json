@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-MIXED-SYMBOL-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+    "lab/process/wedge-mixed-symbol.json"
+  ],
+  "source_disposition": "The connection metric and own-wedge leading functional are reconstructed GU*; a finite off-conformal physical reference, complete matter/stress/state/detector maps and native quotient remain unselected",
+  "claim_ceiling": "Complete leading principal geometry and conditional source/reference results; no native physical ghost, cosmology or source-GU verdict.",
+  "proposed_effect": {
+    "summary": "Append mixed-curvature sixth-order cost, positive shifted countercontrol and exact physical-transfer burdens; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:native-gravity-response",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

@@ -4898,6 +4898,70 @@
         "receipt_ref": "lab/process/wedge-matter-duration.json#verification",
         "scope": "49 exact controls,13 finiteLean cores; integration and applicability reviewed prose."
       }
+    },
+    {
+      "id": "wedge-mixed-symbol-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+      "tested_statement": "Nonzero sixth-order gravity with a classified zero-shift kernel; positive shifted references can cancel its pure-time part, but an exact cancellation control retains a nonhyperbolic TT principal polynomial",
+      "signature": {
+        "object": "Native mixed-Ricci sixth-order metric principal form",
+        "carrier": "K95 fibre and base metric jets; separate ordinary stress controls",
+        "convention": "Full doubled mixed contraction, temporal gauge quotient and complete TT symbol; positive scalar volume",
+        "class": "Existing order-h K95 wedge quadratic metric principal form at flat base jets; positive zero-relative-shift fibre metrics and a separate compact shifted observer-reference countercontrol; no finite-kappa parent or physical-state identification",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/native-matter-order-2026-11-28.md",
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-mixed-symbol.json#status",
+      "source_bridge_ref": "lab/process/wedge-mixed-symbol.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-mixed-symbol-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_mixed_symbol_probe.py",
+        "Lean/GUFormalization/WedgeMixedSymbol.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-mixed-symbol.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-mixed-symbol.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+            "sha256": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428"
+          },
+          {
+            "path": "tests/program-focus/wedge_mixed_symbol_probe.py",
+            "sha256": "97a3b7511e480480563426c350437a20fb399ceac229471f55c2db0be507b041"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeMixedSymbol.lean",
+            "sha256": "c1b55b4dc7e391fae099a8dca8eb139587b50d0908e056551fc703b15f422f83"
+          },
+          {
+            "path": "lab/process/wedge-mixed-symbol-certificates.json",
+            "sha256": "81c340699d802b3da600731898bcdf2ec4edb70621cd5e336ad6d02ec443ecd5"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_mixed_symbol_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-mixed-symbol.json#verification",
+        "scope": "84 exact controls;17 finiteLean; general geometry/measure and physical transfer reviewed prose."
+      }
     }
   ]
 }

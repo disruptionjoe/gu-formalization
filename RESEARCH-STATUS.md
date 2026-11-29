@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Native mixed-curvature gravity symbol
+
+[Result](explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md) · [Evidence](lab/process/wedge-mixed-symbol.json). Off-conformal order-three contacts come with degree-six gravity. Zero-shift positive references have an exact kernel/no-cancellation theorem; a shifted positive countercontrol cancels pure-time order six but retains a nonhyperbolic TT principal symbol. Native stress, full parent and physical domain remain conditional.84 exact checks/replay,17 finiteLean cores and T1 review. No source or ledger verdict change.
+
 ## 2026-11-28 — All-H matter-like duration bound
 
 [Result](explorations/conditional-build/wedge-matter-duration-2026-11-28.md) · [Evidence](lab/process/wedge-matter-duration.json). In the fixed-clock positive-reference leading reduction, any conserved NEC perfect fluid spends less than0.827 e-fold in each contiguous epsilon[1.4,1.6] interval. Lower-H and broad-reference states do not evade it. Native stress/clock and parent validity remain conditional.49 exact checks/replay,13 finite Lean cores and internal T1 review; no source or ledger verdict change.

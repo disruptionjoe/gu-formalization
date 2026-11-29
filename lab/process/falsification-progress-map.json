@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "96785b5dbdbf077fd6f25502824435202a981e9c",
+  "basis_revision": "ecb0c78337e240a8b745556057aa35162ecf3839",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "9e7d1e6d1488ce9a2214787a682319f8652222c24e7c69054567d9c8b398abda"
+      "sha256": "6fbe73148a37deec152d594f40a9a50490732d7b470cef75e35364f4e4cca878"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -351,6 +351,10 @@
     {
       "ref": "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
       "sha256": "04ed3c67b2c2c3c542d359b3f5d27d13a12cf67468448844585a2a0136ba92d0"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+      "sha256": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428"
     }
   ],
   "pillars": [
@@ -372,10 +376,10 @@
         },
         "class": {
           "attributed_status": "Internal T1 source-facing candidate finding; no source-register verdict",
-          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. The linked positive-moment wedge class has no tunable Einstein-A Hubble-scale derivative limit; a finite local inverse does not uniformly approximate its exact retarded compact-pulse response. Exact Einstein-metric source matching requires lambda L T, including contacts; local on-shell independent-current freedom does not select that physical stress lift. Complete source weight<=2 cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer (native membership conditional). Independently, the positive-reference leading flatFLRW reduction with any conserved NEC perfect fluid admits no contiguous epsilon[7/5,8/5] interval longer than0.827 e-fold, at any H or reference-moment spread.",
-          "open": "Ownwedge native largecoupling stationary branch is established; physical finite reduction, native fullh energy/quotient, kappa1 and source-selected member remain open. Field-dependent/differential/nonlocal variants and class-C representativeness remain conditional. Slow particular responses and independent-Lambda EFT are conditional survivors; source physical domain and parent/UV justification remain open. Zero-m0 Einstein repair cancels a hypothetical same-profile horizontal kinetic term and makes profiles{1,s} indefinite on a non-null polarization; actual retained GU gauge carrier remains unbuilt, so no native gauge-loss verdict. Native current/stress/state/detector ownership and full retained source/gravity matching remain open; off-conformal native mixed curvature is order3 and cannot be attached to unchanged reduced gravity. Nonminimal/NEC-violating stress, signed reference, curvature or changed clock may fall outside the duration theorem.",
+          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. The linked positive-moment wedge class has no tunable Einstein-A Hubble-scale derivative limit; a finite local inverse does not uniformly approximate its exact retarded compact-pulse response. Exact Einstein-metric source matching requires lambda L T, including contacts; local on-shell independent-current freedom does not select that physical stress lift. Complete source weight<=2 cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer (native membership conditional). Independently, the positive-reference leading flatFLRW reduction with any conserved NEC perfect fluid admits no contiguous epsilon[7/5,8/5] interval longer than0.827 e-fold, at any H or reference-moment spread. In the nonconformal positive zero-shift class and displayed shifted countercontrol, unchanged fourth-order gravity is excluded by the same leading action's sixth-order form; general full-fibre cancellation remains undetermined. Positive zero-relative-shift references cancel its whole temporal form only on conformal support. A separate positive shifted temporal-cancellation control retains nonreal TT frequencies in its frozen principal symbol; no physical mode verdict.",
+          "open": "Ownwedge native largecoupling stationary branch is established; physical finite reduction, native fullh energy/quotient, kappa1 and source-selected member remain open. Field-dependent/differential/nonlocal variants and class-C representativeness remain conditional. Slow particular responses and independent-Lambda EFT are conditional survivors; source physical domain and parent/UV justification remain open. Zero-m0 Einstein repair cancels a hypothetical same-profile horizontal kinetic term and makes profiles{1,s} indefinite on a non-null polarization; actual retained GU gauge carrier remains unbuilt, so no native gauge-loss verdict. Native current/stress/state/detector ownership and full retained source/gravity matching remain open; off-conformal native mixed curvature is order3 and cannot be attached to unchanged reduced gravity. Nonminimal/NEC-violating stress, signed reference, curvature or changed clock may fall outside the duration theorem. Shifted/full-reference and retained-parent operators, physical stress/state/detector and quantum induced hierarchy remain. Complete same-metric low-weight forcing mismatch needs an admitted nonzero weight-five stress target. Latest conformal steelman: source-constrained gauge/constraint identity before hierarchy; trace deletion alone leaves rank5 mixed temporal form. No gauge rescue adopted.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Counter154 ordinary B: prefer a supplied-input matrix discriminator. Native gravity continuation must compare the retained mixed-curvature gravitational symbol and same-owner source together, or supply the existing physical stress/state/detector tuple; do not repeat square, receiver, finite-reference support or lower-H duration scans. Missing native inputs cause an autonomous pivot, not a stop. Preserve LC cadence at counter155.",
+          "cheapest_next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
           "evidence_refs": [
             "explorations/conditional-build/printed-shiab-endpoint-audit-2026-11-27.md",
             "explorations/conditional-build/shiab-graded-derivation-class-2026-11-27.md",
@@ -397,14 +401,16 @@
             "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
             "explorations/conditional-build/native-onshell-current-2026-11-28.md",
             "explorations/conditional-build/native-matter-order-2026-11-28.md",
-            "explorations/conditional-build/wedge-matter-duration-2026-11-28.md"
+            "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+            "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md"
           ],
           "positive_fit": "All algebraic companions are coefficient-linear wedge pairs; a real primary-minus anticommutator wedge pair gives2G14 and an LC-parallel differential identity. This survives the companion test only; prior fixed-Euler exclusion still applies. Full ambient LC source is first-normal blind for every Ricci-flat base but responds quadratically for Schwarzschild in the existing reconstructed metric; not a solution. Unrestricted printed translations match each finite residual jet at sufficiently large coupling; actual fixed-coupling curved PDE remains open. Selected printed nonnull symbol has a finite frozen descriptor inverse, not a physical evolution result. Actual analytic curved linear printed solutions exist at sufficiently large finite coupling under coherentLC/parallelPhi; the nonlinear endpoint is not solved. Ownwedge consistent firstaction and native invariantlargecoupling branch survive. Actualconnectionmetric supplies an Einstein cross-term; finitepositive references give exact momentcone, withoutselectedNewton scale.",
           "survivors": [
             "Integration datum as conditional curvature freedom, changed coefficient/domain/higher-order models and source variable-one-form mechanism; no physical selection supplied.",
             "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical improvement-source restriction only, or changed equation/reference/physical-domain classes; no source repair selected.",
             "The former critical improvement-source exception is now only a restricted-source cancellation, not a full-source escape; changed equation/ratio/domain and physical-source restrictions remain unexcluded.",
-            "Geometric trace-ratio match and reciprocal Einstein-pole-plus-contact identity survive conditionally; physical coupling, universal light detector and retained Schur contacts remain unselected. Matter-era state-only lower-H escape is closed in the NEC reduced class."
+            "Geometric trace-ratio match and reciprocal Einstein-pole-plus-contact identity survive conditionally; physical coupling, universal light detector and retained Schur contacts remain unselected. Matter-era state-only lower-H escape is closed in the NEC reduced class.",
+            "Positive shifted references can genuinely reverse curvature coefficients and cancel the pure-time sixth form, while keeping positive volume. This is a countercontrol, not a source-selected or healthy complete reduction."
           ]
         },
         "candidate": {
@@ -1511,7 +1517,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter154 ordinary B: prefer a supplied-input matrix discriminator. Native gravity continuation must compare the retained mixed-curvature gravitational symbol and same-owner source together, or supply the existing physical stress/state/detector tuple; do not repeat square, receiver, finite-reference support or lower-H duration scans. Missing native inputs cause an autonomous pivot, not a stop. Preserve LC cadence at counter155.",
+    "top_next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1918,19 +1924,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Supplied-input matrix bridge; native retained gravity/source symbol only with consistent ownership",
-      "mandatory_basis": "Counter154 ordinary B; no ready packet or new policy.",
-      "scope": "Declared whole operator/reference class, not a neighboring invented coupling.",
-      "source_relevance": "Native physical source and parent equations separately from reduction-level cosmological tests.",
-      "shared_prerequisite": "Same physical stress/clock/reference affects Newton/light and cosmology.",
+      "target": "BET-MASS-GAP under mandatory LC cadence",
+      "mandatory_basis": "Counter155 mod4=3; select active bet with most remaining budget.",
+      "scope": "Actual declared A1 domain/readout; no arbitrary compact comparator transfer.",
+      "source_relevance": "Test remaining physical-sector mass-gap bridge; native/noncompact/quantum transfer explicit.",
+      "shared_prerequisite": "Admissible states and observation/current readout.",
       "outcomes": [
-        "Owned principal symbols decide compatibility",
-        "Changed parent operator retains or excludes a structural class",
-        "Missing inputs trigger next eligible matrix alternative"
+        "Analytic constraints/readout preserve arbitrarily light visible packets",
+        "A concrete nonanalytic/disconnected or exceptional-shell mechanism supplies a threshold",
+        "Missing inputs pivot within active bet under existing rules"
       ],
-      "remaining_cost": "One bounded discriminator; no repeated local receiver or lower-H scan.",
-      "strongest_eligible_alternative": "A distinct supplied-input matrix bridge; preserve analytic mass-gap discovery readout for LC slot.",
-      "evidence": "lab/process/wedge-matter-duration.json#follow_through"
+      "remaining_cost": "One bounded rank/minor discriminator before parameter or inverse scans.",
+      "strongest_eligible_alternative": "Other active bet only per budget/reroute rule; native gravity complete-reference test retained for next B slot.",
+      "evidence": "lab/process/wedge-mixed-symbol.json#follow_through"
     },
     "alternatives": [
       {
@@ -2382,6 +2388,20 @@
       "lab/process/wedge-matter-duration.json"
     ],
     "next": "Counter154 ordinary B: prefer a supplied-input matrix discriminator. Native gravity continuation must compare the retained mixed-curvature gravitational symbol and same-owner source together, or supply the existing physical stress/state/detector tuple; do not repeat square, receiver, finite-reference support or lower-H duration scans. Missing native inputs cause an autonomous pivot, not a stop. Preserve LC cadence at counter155.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_mixed_symbol_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Nonzero sixth-order gravity with a classified zero-shift kernel; positive shifted references can cancel its pure-time part, but an exact cancellation control retains a nonhyperbolic TT principal polynomial",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The connection metric and own-wedge leading functional are reconstructed GU*; a finite off-conformal physical reference, complete matter/stress/state/detector maps and native quotient remain unselected"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+      "lab/process/wedge-mixed-symbol.json"
+    ],
+    "next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

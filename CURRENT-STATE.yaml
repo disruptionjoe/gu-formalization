@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 96785b5dbdbf077fd6f25502824435202a981e9c
+revision_basis: ecb0c78337e240a8b745556057aa35162ecf3839
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,23 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_mixed_symbol_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Nonzero sixth-order gravity with a classified zero-shift kernel; positive shifted references
+    can cancel its pure-time part, but an exact cancellation control retains a nonhyperbolic TT principal
+    polynomial
+  source_bridge:
+    status: conditional
+    reason: The connection metric and own-wedge leading functional are reconstructed GU*; a finite off-conformal
+      physical reference, complete matter/stress/state/detector maps and native quotient remain unselected
+  evidence:
+  - explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md
+  - lab/process/wedge-mixed-symbol.json
+  next: 'Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP).
+    The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity
+    work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square
+    or single-coefficient cancellation loop.'
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 wedge_matter_duration_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Every contiguous interval with epsilon between 7/5 and 8/5 lasts less than 0.827 e-fold

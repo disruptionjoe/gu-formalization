@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 73,
+      "runs": 74,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 154,
+    "count": 155,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4163,6 +4163,15 @@
       "counter_after": 154,
       "lane": "LB-CLASS",
       "selection": "Independent full-equation all-H NEC duration theorem; no automatic LC absorption, new action or bet debit."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-mixed-symbol",
+      "counter_before": 154,
+      "counter_after": 155,
+      "lane": "LB-CLASS",
+      "selection": "Existing leading native off-conformal gravity/source class; positive shifted cancellation countercontrol; no new adopted action or reference."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7187,7 +7196,7 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Exact matching needs the complete physical stress/source and admitted on-shell symbol. Low-weight source cannot dress a nonzero kinetic stress at nonnull transfer. Native mixed curvature may have order3; use its same-owner gravity operator. Physical membership remains unproved.",
+      "remaining": "Native mixed source comes with sixth-order gravity; zero-shift positive references cannot cancel it off conformal support. Shifted positive references can cancel temporal part, but fullTT symbol of explicit control retains negative squared-frequency branch. Actual full reference/operator and physical stress/current/state/detector remain unselected.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
       "material_matching_ref": "lab/process/wedge-material-matching.json",
@@ -7196,7 +7205,8 @@
       "shared_object_links_ref": "lab/process/native-onshell-current.json#shared_object_links",
       "matter_order_ref": "lab/process/native-matter-order.json",
       "matter_duration_ref": "lab/process/wedge-matter-duration.json",
-      "cosmology_remaining": "Leading positive-reference conserved-NEC fluid cannot sustain contiguous epsilon[1.4,1.6] beyond0.827 e-fold at any H. Native stress/clock/NEC and parent reduction remain conditional; state-only selection cannot rescue unchanged class."
+      "cosmology_remaining": "Leading positive-reference conserved-NEC fluid cannot sustain contiguous epsilon[1.4,1.6] beyond0.827 e-fold at any H. Native stress/clock/NEC and parent reduction remain conditional; state-only selection cannot rescue unchanged class.",
+      "mixed_symbol_ref": "lab/process/wedge-mixed-symbol.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8160,6 +8170,20 @@
       "lab/process/wedge-matter-duration.json"
     ],
     "next": "Counter154 ordinary B: prefer a supplied-input matrix discriminator. Native gravity continuation must compare the retained mixed-curvature gravitational symbol and same-owner source together, or supply the existing physical stress/state/detector tuple; do not repeat square, receiver, finite-reference support or lower-H duration scans. Missing native inputs cause an autonomous pivot, not a stop. Preserve LC cadence at counter155.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_mixed_symbol_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Nonzero sixth-order gravity with a classified zero-shift kernel; positive shifted references can cancel its pure-time part, but an exact cancellation control retains a nonhyperbolic TT principal polynomial",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The connection metric and own-wedge leading functional are reconstructed GU*; a finite off-conformal physical reference, complete matter/stress/state/detector maps and native quotient remain unselected"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+      "lab/process/wedge-mixed-symbol.json"
+    ],
+    "next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

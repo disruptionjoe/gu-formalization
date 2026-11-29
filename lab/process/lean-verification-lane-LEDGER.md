@@ -767,3 +767,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Duration finite core
 
 `Lean/GUFormalization/WedgeMatterDuration.lean` checks13 finite algebra and threshold inequalities. ODE integration and native physical applicability remain reviewed prose in `explorations/conditional-build/wedge-matter-duration-2026-11-28.md`.
+
+## 2026-11-28 — Mixed-symbol finite core
+
+`Lean/GUFormalization/WedgeMixedSymbol.lean` checks17 finite coefficient, kernel arithmetic and polynomial sign lemmas. Geometry, measure integration and native physical applicability remain reviewed prose in `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md`.

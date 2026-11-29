@@ -1,0 +1,204 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Determine the same-owner gravitational cost of the native off-conformal third-order current channel",
+  "actual_delta": "Nonzero sixth-order gravity with a classified zero-shift kernel; positive shifted references can cancel its pure-time part, but an exact cancellation control retains a nonhyperbolic TT principal polynomial",
+  "class_covered": "Existing order-h K95 wedge quadratic metric principal form at flat base jets; positive zero-relative-shift fibre metrics and a separate compact shifted observer-reference countercontrol; no finite-kappa parent or physical-state identification",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The connection metric and own-wedge leading functional are reconstructed GU*; a finite off-conformal physical reference, complete matter/stress/state/detector maps and native quotient remain unselected"
+  },
+  "kill_condition": "Exclude unchanged fourth-order gravity in the nonconformal positive zero-shift class and displayed shifted countercontrol; other full-fibre cancellation remains undetermined. Source-order exclusions bind admitted witnesses, not source GU.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "ecb0c78337e240a8b745556057aa35162ecf3839",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical off-conformal reference and full same-owner source/stress/state/detector/quotient, plus validity of leading elimination; principal symbols do not establish actual unstable solutions.",
+  "class_C_representativeness": "Quantified existing GU* leading metric geometry/reference subfamily and separate countercontrols; not a width witness or full class-C/finite-kappa verdict.",
+  "results": {
+    "geometry": "Q6=1/2 y^XXprime K(D_X,D_Xprime) is the complete quadratic degree-six form at orderh. BH3 is the sole base-order3 block; scalar trace is zero.",
+    "zero_shift": "For y=diag(-b,c1,c2,c3), Q6=-sum_aj (b-cj)^2/(ca cj)*(dt3Haj)^2/(4b^3). Kernel Sym\u00b2{ci=b}; rank6-k(k+1)/2.",
+    "positive_integration": "For zero-relative-shift positive references with integrable inverse-metric coefficient weights, integrated kernel is a.e. intersection; full temporal cancellation iff conformal support.",
+    "shifted_escape": "For y=[[-1,vT],[v,I]], |v|1, temporalQ6=(||H||\u00b2+3||Hv||\u00b2)/32, sphereaverage||H||\u00b2/16. Positive2/3lapse(-2,1,1,1)+1/3sphere cancels temporalQ6; no signed volume.",
+    "complete_control": "Same mixture TT symbol k\u00b2(623omega\u2074-608k\u00b2omega\u00b2-149k\u2074)/5040 retains a negative omega\u00b2/k\u00b2 root. Frozen principal only, not physical ghost or actual native evolution.",
+    "source_order": "Same-metric Einstein target with admitted first-order conserved stress requires weight5 E6 S2^-1t1. Nonzero target cannot equal complete forcing weight<=4; actual native admission/complete-source weight remain conditional. Dirac and Maxwell controls are separate."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Native sixth-order metric contribution and exact zero-shift kernel",
+      "Positive measure with opposite curvature signs and pure-time cancellation countercontrol",
+      "Full TT residual and conditional source-weight criterion"
+    ],
+    "RULED_OUT": [
+      "Unchanged fourth-order gravity in nonconformal positive zero-shift class and displayed shifted countercontrol; general full-fibre cancellation undetermined",
+      "Healthy real-characteristic interpretation of displayed pure-time cancellation at frozen principal level",
+      "Universal same-metric Einstein matching by stated complete low-weight class with admitted nonzero target"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected finite full-fibre reference and stable complete operator",
+      "Physical ghosts, causal propagation, actual stationary native solution",
+      "Universality/light/2+1 current, new gauge kinetic composition and enlarged cosmology"
+    ]
+  },
+  "survivors": [
+    "Shifted positive references outside zero-shift theorem; complete symbol still must pass",
+    "Signed/distributional/nonlocal/derivative-dependent references with full variation",
+    "Restricted physical stress/jet graph or different observable",
+    "Retained dynamical displacement/full parent and higher h terms",
+    "Quantum matter-induced Einstein hierarchy with actual native spectrum/regulator"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; countercontrols are not adopted physical references."
+  },
+  "selection": {
+    "mandatory_basis": "Counter154 ordinary B, no open T1 or ready priority packet; LB-CLASS same-owner structural bridge.",
+    "reuse_delta": "Completed square and low-order source result reused; new complete sixth principal gravity and full shifted-reference countercontrol.",
+    "source_relevance": "Tests the native geometric channel named as escape, while physical source/reference remains conditional.",
+    "shared_prerequisite": "One reference and source/physical quotient affects gravity, matter/light, gauge kinetic and cosmology.",
+    "strongest_alternative": "K77 stress import and source2+1 re-audit lack a new same-owner physical tuple; prior custody already resolves their source-only conclusions.",
+    "cost": "One bounded wave;84 exact controls and replay,17 finiteLean cores,2 specialists+hostile.",
+    "outcomes": "ZeroQ6 would retain unchanged-order escape; nonzeroQ6 forces paired gravity/source reclassification; shifted countercontrol tests whether positivity alone forbids cancellation.",
+    "forecast_vs_actual": "Predicted zero-shift nonzeroQ6 established; full-fibre consideration revealed a genuine positive temporal cancellation, which the fullTT symbol then rejects as healthy at principal level."
+  },
+  "follow_through": {
+    "consumed": [
+      "Assuming third-order native current can be appended to old fourth-order gravity",
+      "Inferring signed scalar volume from indefinite metric",
+      "Extending zero-shift same-sign theorem to full fibre",
+      "Treating pure-time coefficient cancellation as complete operator cancellation"
+    ],
+    "next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
+    "shared_objects_ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md#7-latest-hierarchy-suggestions-and-shared-objects",
+    "no_loop": "No adopted reference. Source-required or complete operator-class delta needed before more coefficient constructions."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md",
+      "sha256": "7037bb9d31e05d9966ec05e9d4ca124d0772e5dd3a51295c2904a956b75478bc"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/native-matter-order-2026-11-28.md",
+      "sha256": "e57d85a4fbf8b4102a1d0071cfc7319fe1a8f86bbed19ca2e8b07c1aafcd2917"
+    },
+    {
+      "ref": "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+      "sha256": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://arxiv.org/html/gr-qc/0204062v1",
+      "location": "eq18-23",
+      "use": "Induced gravity comparator: spectrum/coupling/cutoff-dependent Einstein and curvature-squared coefficients; no GU transfer."
+    },
+    {
+      "url": "https://arxiv.org/html/1506.02210v2",
+      "location": "sections2 and5",
+      "use": "Higher-derivative/degeneracy prior art; principal form is not a completed physical quotient."
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/wedge_mixed_symbol_probe.py",
+    "certificate_ref": "lab/process/wedge-mixed-symbol-certificates.json",
+    "checks": 84,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/WedgeMixedSymbol.lean",
+    "lean_count": 17,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-wedge-mixed-symbol-review.md",
+    "reviews": [
+      {
+        "reviewer": "mixed_geometry_review",
+        "role": "Native geometry and principal-symbol specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428",
+          "tests/program-focus/wedge_mixed_symbol_probe.py": "97a3b7511e480480563426c350437a20fb399ceac229471f55c2db0be507b041",
+          "Lean/GUFormalization/WedgeMixedSymbol.lean": "c1b55b4dc7e391fae099a8dca8eb139587b50d0908e056551fc703b15f422f83",
+          "lab/process/wedge-mixed-symbol-certificates.json": "81c340699d802b3da600731898bcdf2ec4edb70621cd5e336ad6d02ec443ecd5",
+          "lab/process/wedge-mixed-symbol.json#scientific_payload": "976d9b17fc51efb937d1b55fff7c8b5b81bd22e0d654ae9c006c1b4c5b238b64"
+        },
+        "scope": "All4 artifacts, scientific payload and9 dependencies checked read-only. No heavy rerun. Geometry/measure integration, solution-jet admission and source applicability reviewed prose."
+      },
+      {
+        "reviewer": "mixed_reference_review",
+        "role": "Reference integration and source-order specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428",
+          "tests/program-focus/wedge_mixed_symbol_probe.py": "97a3b7511e480480563426c350437a20fb399ceac229471f55c2db0be507b041",
+          "Lean/GUFormalization/WedgeMixedSymbol.lean": "c1b55b4dc7e391fae099a8dca8eb139587b50d0908e056551fc703b15f422f83",
+          "lab/process/wedge-mixed-symbol-certificates.json": "81c340699d802b3da600731898bcdf2ec4edb70621cd5e336ad6d02ec443ecd5",
+          "lab/process/wedge-mixed-symbol.json#scientific_payload": "976d9b17fc51efb937d1b55fff7c8b5b81bd22e0d654ae9c006c1b4c5b238b64"
+        },
+        "scope": "All4 artifacts, scientific payload and9 dependencies checked read-only. No heavy rerun. Geometry/measure integration, solution-jet admission and source applicability reviewed prose."
+      },
+      {
+        "reviewer": "mixed_hostile_review",
+        "role": "Hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428",
+          "tests/program-focus/wedge_mixed_symbol_probe.py": "97a3b7511e480480563426c350437a20fb399ceac229471f55c2db0be507b041",
+          "Lean/GUFormalization/WedgeMixedSymbol.lean": "c1b55b4dc7e391fae099a8dca8eb139587b50d0908e056551fc703b15f422f83",
+          "lab/process/wedge-mixed-symbol-certificates.json": "81c340699d802b3da600731898bcdf2ec4edb70621cd5e336ad6d02ec443ecd5",
+          "lab/process/wedge-mixed-symbol.json#scientific_payload": "976d9b17fc51efb937d1b55fff7c8b5b81bd22e0d654ae9c006c1b4c5b238b64"
+        },
+        "scope": "All4 artifacts, scientific payload and9 dependencies checked read-only. No heavy rerun. Geometry/measure integration, solution-jet admission and source applicability reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite exact geometry/sphere/coefficient/controls. General measure argument, solution-jet and native applicability reviewed prose."
+  },
+  "effect_line": "Applied native sixth-symbol evidence and retained genuine shifted-reference countercontrol under Joe28 mission; no governance, scientific verdict, schedule or physical-choice change. Automation effect not yet observed.",
+  "conformal_steelman": {
+    "status": "scoped premise check; no physical choice adopted",
+    "native_trace": "K_y(y,y)=-4; traceless fibre complement signature(6,3). Not identification of metric scalaron or a gauge identity.",
+    "restriction_control": "For M6>0, restricting metric H to trace-free leaves rank5 temporal form; full constrained parent remains undetermined.",
+    "universality": "Species-independent paired maps do not by themselves cancel extra poles.",
+    "ranking": "Constraint/gauge identity before constrained-reference hierarchy; then retained operator/sign/composition. Mandatory LC unchanged.",
+    "source_cosmology": "SC-COS-50/51 propose adjoint-one-form DE, not a demonstrated viable replacement after scalar removal."
+  }
+}
