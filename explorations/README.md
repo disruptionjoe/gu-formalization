@@ -5382,3 +5382,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Canonical gravity rule
 
 `explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md` and `lab/process/bet-cosmology-canonical-rule.json`: actual variational form, rolling tensor operator and source-shaped decoder.
+
+## 2026-11-28 — Source layer and state closure
+
+`explorations/conditional-build/source-layer-state-closure-2026-11-28.md` and `lab/process/source-layer-state-closure.json`: actual lift/compact closure, moving-positive survivor and source residual-square canonical restriction.

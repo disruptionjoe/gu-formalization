@@ -1,0 +1,270 @@
+{
+  "status": "PASS",
+  "new_checks": 99,
+  "native_replayed_checks": 29,
+  "checks": {
+    "compact antiadjoint (0, 1)": true,
+    "allhidden compact commutator (0, 1)": true,
+    "actual resonant packet detector (0, 1)": true,
+    "compact antiadjoint (0, 2)": true,
+    "allhidden compact commutator (0, 2)": true,
+    "actual resonant packet detector (0, 2)": true,
+    "compact antiadjoint (0, 3)": true,
+    "allhidden compact commutator (0, 3)": true,
+    "actual resonant packet detector (0, 3)": true,
+    "compact antiadjoint (0, 4)": true,
+    "allhidden compact commutator (0, 4)": true,
+    "actual resonant packet detector (0, 4)": true,
+    "compact antiadjoint (0, 5)": true,
+    "allhidden compact commutator (0, 5)": true,
+    "actual resonant packet detector (0, 5)": true,
+    "compact antiadjoint (1, 2)": true,
+    "allhidden compact commutator (1, 2)": true,
+    "actual resonant packet detector (1, 2)": true,
+    "compact antiadjoint (1, 3)": true,
+    "allhidden compact commutator (1, 3)": true,
+    "actual resonant packet detector (1, 3)": true,
+    "compact antiadjoint (1, 4)": true,
+    "allhidden compact commutator (1, 4)": true,
+    "actual resonant packet detector (1, 4)": true,
+    "compact antiadjoint (1, 5)": true,
+    "allhidden compact commutator (1, 5)": true,
+    "actual resonant packet detector (1, 5)": true,
+    "compact antiadjoint (2, 3)": true,
+    "allhidden compact commutator (2, 3)": true,
+    "actual resonant packet detector (2, 3)": true,
+    "compact antiadjoint (2, 4)": true,
+    "allhidden compact commutator (2, 4)": true,
+    "actual resonant packet detector (2, 4)": true,
+    "compact antiadjoint (2, 5)": true,
+    "allhidden compact commutator (2, 5)": true,
+    "actual resonant packet detector (2, 5)": true,
+    "compact antiadjoint (3, 4)": true,
+    "allhidden compact commutator (3, 4)": true,
+    "actual resonant packet detector (3, 4)": true,
+    "compact antiadjoint (3, 5)": true,
+    "allhidden compact commutator (3, 5)": true,
+    "actual resonant packet detector (3, 5)": true,
+    "compact antiadjoint (4, 5)": true,
+    "allhidden compact commutator (4, 5)": true,
+    "actual resonant packet detector (4, 5)": true,
+    "compact antiadjoint (6, 7)": true,
+    "allhidden compact commutator (6, 7)": true,
+    "actual resonant packet detector (6, 7)": true,
+    "compact antiadjoint (6, 8)": true,
+    "allhidden compact commutator (6, 8)": true,
+    "actual resonant packet detector (6, 8)": true,
+    "compact antiadjoint (6, 9)": true,
+    "allhidden compact commutator (6, 9)": true,
+    "actual resonant packet detector (6, 9)": true,
+    "compact antiadjoint (7, 8)": true,
+    "allhidden compact commutator (7, 8)": true,
+    "actual resonant packet detector (7, 8)": true,
+    "compact antiadjoint (7, 9)": true,
+    "allhidden compact commutator (7, 9)": true,
+    "actual resonant packet detector (7, 9)": true,
+    "compact antiadjoint (8, 9)": true,
+    "allhidden compact commutator (8, 9)": true,
+    "actual resonant packet detector (8, 9)": true,
+    "tenedge determinant absolute4": true,
+    "full compact Gram 6": true,
+    "triangle deletion genuine survivor 6": true,
+    "full compact Gram 4": true,
+    "triangle deletion genuine survivor 4": true,
+    "arbitrary lift cancels": true,
+    "forced chain eigenvector": true,
+    "forced chain generalized vector": true,
+    "nonresonant eigenlift": true,
+    "resonant lift impossible": true,
+    "allmoving form": true,
+    "moving conservation": true,
+    "moving determinant fixed": true,
+    "moving conserved pullback": true,
+    "finite positive control minors": true,
+    "Jordan singular determinant": true,
+    "Jordan singular Rayleigh lower": true,
+    "moving trace quadratic": true,
+    "stationary PSD loses first vector": true,
+    "stationary indefinite survivor": true,
+    "stationary Hermitian forces a0 realz0": true,
+    "free moving form neednot conserve interaction": true,
+    "normalized dual current graph": true,
+    "frequency derivative commutator": true,
+    "frequency mixing diagonal conjugacy": true,
+    "fourthorder generalized modes": true,
+    "firstshell restriction zero": true,
+    "fullspace actual Green matrix": true,
+    "firstshell not fullspace radical": true,
+    "I1 square addition unchanged": true,
+    "null residual not zero": true,
+    "null residual Jzero": true,
+    "null residual secondvariation": true,
+    "null stationary Green nonzero": true,
+    "moving finitejet pairing drops on shell": true,
+    "firstorder residual fullspace pair": true
+  },
+  "compact_detectors": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "norm2": "0"
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "norm2": "0"
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "norm2": "4/3"
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "norm2": "4/9"
+    },
+    {
+      "pair": [
+        0,
+        5
+      ],
+      "norm2": "32/9"
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "norm2": "0"
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "norm2": "4/3"
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "norm2": "4/9"
+    },
+    {
+      "pair": [
+        1,
+        5
+      ],
+      "norm2": "32/9"
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "norm2": "4/3"
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "norm2": "4/9"
+    },
+    {
+      "pair": [
+        2,
+        5
+      ],
+      "norm2": "32/9"
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "norm2": "16/9"
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "norm2": "44/9"
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "norm2": "4"
+    },
+    {
+      "pair": [
+        6,
+        7
+      ],
+      "norm2": "16/3"
+    },
+    {
+      "pair": [
+        6,
+        8
+      ],
+      "norm2": "16/3"
+    },
+    {
+      "pair": [
+        6,
+        9
+      ],
+      "norm2": "16/3"
+    },
+    {
+      "pair": [
+        7,
+        8
+      ],
+      "norm2": "0"
+    },
+    {
+      "pair": [
+        7,
+        9
+      ],
+      "norm2": "0"
+    },
+    {
+      "pair": [
+        8,
+        9
+      ],
+      "norm2": "0"
+    }
+  ],
+  "incidence_determinants": [
+    "2",
+    "2"
+  ],
+  "moving_form": "Matrix([[a, -a*t + x + I*y], [-a*t + x - I*y, a*t**2 + b - 2*t*x]])",
+  "oscillator_Green_matrix": "Matrix([[0, 0, -2, 0], [0, 0, 0, -2], [2, 0, 0, -2], [0, 2, 2, 0]])",
+  "dependencies": {
+    "tests/program-focus/paired_current_probe.py": "b01d5c7e16e3ad1620674d25ae06c67d72cfabfc32bf8443a35a413947d1f96a",
+    "tests/program-focus/two_plus_one_resonant_current_probe.py": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f",
+    "lab/process/fermion-response-certificates.json": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+    "explorations/conditional-build/selected-k77-stationary-two-layer-hessian-factorization-2026-08-08.md": "6d92a08fc0d333ca2127bde9f8ad9e597cc1db8edffb549e8928cceb5c61a85d",
+    "lab/sources/selected-k77-residual-pairing-source-reinspection-2026-08-08.md": "db9a124c3617a183bb011d6725d606beab2457a8e351dbe4f825ee3af30bf26f",
+    "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4"
+  },
+  "scope": "Actual K95 Clifford/normalized temporal receiver, all-hidden compact identity and finite symbolic controls. General common cores, unbounded forms, finite-order Green derivation, conditioning inequality and source relevance are reviewed prose."
+}

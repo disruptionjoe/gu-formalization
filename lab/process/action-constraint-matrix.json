@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 83,
+      "runs": 84,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 168,
+    "count": 169,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4289,6 +4289,15 @@
       "counter_after": 168,
       "lane": "LC-BETS",
       "selection": "Mandatory COS slot; action canonical/readout and rolling tensor compatibility; no scientific matrix/ledger effect."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "source-layer-state-closure",
+      "counter_before": 168,
+      "counter_after": 169,
+      "lane": "LB-CLASS",
+      "selection": "Actual observed evolution/compact closure, moving positive form and source residual-shell canonical restriction."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7349,6 +7358,11 @@
       "reference_ref": "lab/process/cubic-global-check.json",
       "status": "conditional structural survivors; corrected premise",
       "remaining": "Global nonlinear history inverse and descriptor-constraint persistence; independently, source full-U/physical-quotient/Pfaffian anomaly identification."
+    },
+    "source_layer_state_closure_2026_11_28": {
+      "reference_ref": "lab/process/source-layer-state-closure.json",
+      "status": "scoped physical-rule constraints and survivor, no new physical choice",
+      "remaining": "Source-selected physical domain/readout/current, physical compact-interaction admission and sole-I2 first-shell selection; no common wedge/fermion or CW intertwiner."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8453,5 +8467,19 @@
     ],
     "next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
     "verdict_effect": "No source, scientific matrix or ledger verdict change."
+  },
+  "source_layer_state_closure_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Observed resonance forces a hidden Jordan pair for every lift; the full compact vertex family separates every hidden vector and forbids a stationary Fourier-multiplier PSD same-current quotient retaining resonant packets. Moving positive forms survive freely but have quartic conditioning cost. The source residual-square canonical form vanishes on first-layer tangent solutions, not on the full second-layer space.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT04 selects bosonic residual-square grammar, not restriction to its first shell as the sole physical canonical space. Independent source fermions do not select the completed operator, common domain, physical PSD pairing, full compact interaction admission or same-pairing bar graph."
+    },
+    "evidence": [
+      "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+      "lab/process/source-layer-state-closure.json"
+    ],
+    "next": "Counter169 ordinary B. Compare the actual compact-interaction invariant core of ker(P+B|Eomega), with subgroup survivor controls, against an uncovered nonlinear full-system CW edge and an actual source-selected canonical/readout tuple. No repeated anomaly census, residual Gram factorization, old Jordan witness or closed-time kernel cancellation. No source/wedge/fermion transfer without an owned map.",
+    "verdict_effect": "No source, scientific matrix cell, canon, ledger or pillar verdict change."
   }
 }

@@ -1,0 +1,201 @@
+{
+  "program_target": "LB-CLASS source-layer-state-closure; secondary X-P1-P2",
+  "tier": "T1",
+  "expected_delta": "Derive hidden admission from actual observed evolution; classify the moving-positive survivor; decide the source residual-square canonical restriction.",
+  "actual_delta": "Observed resonance forces a hidden Jordan pair for every lift; the full compact vertex family separates every hidden vector and forbids a stationary Fourier-multiplier PSD same-current quotient retaining resonant packets. Moving positive forms survive freely but have quartic conditioning cost. The source residual-square canonical form vanishes on first-layer tangent solutions, not on the full second-layer space.",
+  "class_covered": "Separate structural classes: completed frozen K95 fermion carrier with a stationary conserved Fourier-multiplier PSD form on a Fourier-local evolution/compact-vertex common form core; conserved positive forms on its Jordan chains; finite-order local bosonic residual-square actions at exact residual-zero backgrounds with no independent boundary canonical term.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "SC-ACT04 selects bosonic residual-square grammar, not restriction to its first shell as the sole physical canonical space. Independent source fermions do not select the completed operator, common domain, physical PSD pairing, full compact interaction admission or same-pairing bar graph."
+  },
+  "kill_condition": "Exclude the conjunction of resonant observed admission, evolution/compact-vertex closure, stationary conserved Fourier-multiplier PSD form and literal readout/same-pairing-current descent. Exclude uniform positive norm equivalence for the retained Jordan chain over the whole future. Exclude sole-I2 nondegenerate canonical structure on an unchanged first-shell space with nonzero readout.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "f2e255721ae6a0b821085993694d262ae9d2f3a8",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source-selected physical domain/readout/current, physical compact-interaction admission and sole-I2 first-shell selection; no common wedge/fermion or CW intertwiner.",
+  "class_C_representativeness": "Three declared proper structural classes, not an exhaustive source-required or width-certified class C.",
+  "results": {
+    "lift": "For every hidden lift of an observed eigenpacket, (M\u00b2+omega\u00b2)d=2iomega(P+Bo,0). Evolution closure forces the Jordan pair; same-frequency eigenlifts exist exactly on ker(P+B|Eomega).",
+    "compact": "Actual normalized compact vertices separate the entire hidden gamma kernel. Ten unsigned-incidence edges have determinant4; full6/4 block Grams are4I+ones and2I+ones. Stationary Fourier-multiplier PSD conserved same-current/readout quotient plus interaction closure cannot retain resonant packets.",
+    "moving": "Every conserved positive chain form is U^-dagger G0 U^-1; finite-time positive but condition number at least(1+t\u00b2)\u00b2/condG0, asymptotic a\u00b2/Delta t4. Full-fibre free-adjoint graph exists; no interacting physical bar law claimed.",
+    "source_square": "Exact residual-zero bosonic backgrounds give omega2=GJ(v,KJu)-GJ(u,KJv); first-layer tangent restriction zero. Generalized second-layer modes can pair; I1+lambdaI2 retains I1 restricted form. Nonzero Krein-null residual countercontrol blocks overextension."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Arbitrary hidden-lift forcing and exact observed eigenlift kernel",
+      "Full compact detector injectivity on actual hidden carrier",
+      "Conserved moving-positive classification and unbounded future conditioning",
+      "General residual-square first-shell symplectic restriction and countercontrols"
+    ],
+    "RULED_OUT": [
+      "Resonant observed admission with stationary conserved Fourier-multiplier PSD form, literal readout and same-pairing current under actual evolution/compact closure",
+      "Uniformly equivalent conserved positive norm over whole future retaining the chain",
+      "Sole-I2 nondegenerate first-shell canonical theory retaining a nonzero linear readout"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source selected physical quotient, current, bar graph or shell",
+      "Interacting conservation/variation of moving forms",
+      "Actual compact-invariant survivor core inside nonresonant observed kernel",
+      "R1-R8 joint rule and common CW/wedge/fermion evolution owner"
+    ]
+  },
+  "survivors": [
+    "Changed interaction admission, nonlocal form domains, readout, current or pairing",
+    "Nonresonant observed eigenlift kernel, pending repeated interaction closure",
+    "Moving positive free metrics on every finite interval, with conditioning and physical-selection costs",
+    "Full second-layer generalized modes, supplied I1, boundary symplectic terms or changed state/readout/noncanonical quantization",
+    "Stationary positive frequency-mixing Jordan comparator via T=-i partial_k; not a selected GU current or covariance rule."
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged at its original candidate scope; displayed G0 freedom is not adopted."
+  },
+  "selection": {
+    "mandatory_basis": "Counter168 ordinary B; prior T1 complete; packets done or explicitly blocked. LB-CLASS structural test, secondary X-P1-P2.",
+    "reuse_delta": "Derive Jordan/image admission from observation and evolution, full compact rather than fixed detector; classify actual moving form cost; extend August Hessian to Green restriction. Fresh B replay, not LC verdict absorption.",
+    "source_relevance": "Residual-square grammar source-owned; sole-shell canonical restriction and completed fermion physical-current tuple conditional.",
+    "shared_prerequisite": "Physical rule must preserve observation and current/canonical response; three owners remain separate.",
+    "outcomes": "Forced resonance restricts domains, moving forms preserve a finite-time survivor with priced robustness, residual-square restriction names extra phase-space data.",
+    "strongest_alternative": "Uncovered nonlinear printed full-system CW edge; no cross-owner intertwiner.",
+    "remaining_cost": "One bounded wave of exact native and finite algebra, three independent reviews and finite Lean.",
+    "forecast_vs_actual": "Compact all-hidden separation strengthened the planned fixed-packet test using ten incidence edges, avoiding dense spinor census. Reuse caught already-solved retained normal-constraint cancellation before recomputation. Independent review exposed the need for the form itself to be Fourier-multiplier; an exact frequency-mixing positive control preserves the escape."
+  },
+  "council_disposition": {
+    "anomaly": "Already covered ordinary-spin extending determinant class and existing local/RS controls; native physical tuple remains missing. No ambient-label recount.",
+    "internal_adversary": "Fresh-context source-first hostile review, separate from three reconnaissance contributors.",
+    "bold_conjecture": "Actually tests a stationary positive unchanged-readout/current rule and the moving-positive alternative, without installing a new law.",
+    "benchmarks": "Exact generalized oscillator, indefinite nonzero-null residual, deleted compact triangle, stationary indefinite and moving-positive controls.",
+    "full_operator": "Uses actual temporal normalization and all compact block identities; no dense arbitrary discretization.",
+    "synthesis": "Necessary kernel condition is not a complete interacting rule; no count of all R1-R8 solutions.",
+    "process": "Existing map, choice budget, run budget and reuse index; no new dashboard, governance, mandatory per-cycle conjecture or stop."
+  },
+  "follow_through": {
+    "consumed": [
+      "Separately assuming hidden Jordan admission despite observed evolution closure",
+      "Testing only one compact vertex when all hidden directions can be separated",
+      "Treating I2 Gram factorization as sufficient canonical data",
+      "Historical retained-symbol normal K burden already superseded by closed-time kernel-constraint theorem"
+    ],
+    "next": "Counter169 ordinary B. Compare the actual compact-interaction invariant core of ker(P+B|Eomega), with subgroup survivor controls, against an uncovered nonlinear full-system CW edge and an actual source-selected canonical/readout tuple. No repeated anomaly census, residual Gram factorization, old Jordan witness or closed-time kernel cancellation. No source/wedge/fermion transfer without an owned map.",
+    "revival": "A physical rule changing the exact failed premise, with source custody, current/variation and shared reference checked. Source residual theorem requires exact zero, not null residual norm."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+      "sha256": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/selected-k77-stationary-two-layer-hessian-factorization-2026-08-08.md",
+      "sha256": "6d92a08fc0d333ca2127bde9f8ad9e597cc1db8edffb549e8928cceb5c61a85d"
+    },
+    {
+      "ref": "lab/sources/selected-k77-residual-pairing-source-reinspection-2026-08-08.md",
+      "sha256": "db9a124c3617a183bb011d6725d606beab2457a8e351dbe4f825ee3af30bf26f"
+    },
+    {
+      "ref": "tests/program-focus/paired_current_probe.py",
+      "sha256": "b01d5c7e16e3ad1620674d25ae06c67d72cfabfc32bf8443a35a413947d1f96a"
+    },
+    {
+      "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+      "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+      "sha256": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/source_layer_state_closure_probe.py",
+    "certificate_ref": "lab/process/source-layer-state-closure-certificates.json",
+    "checks": 99,
+    "native_replayed_checks": 29,
+    "replay": "identical corrected99-check PASS",
+    "lean_ref": "Lean/GUFormalization/SourceLayerStateClosure.lean",
+    "lean_count": 12,
+    "lean_status": "PASS lake env lean -j1;12 finite lemmas, no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-source-layer-state-closure-review.md",
+    "reviews": [
+      {
+        "reviewer": "state_closure_review",
+        "role": "Independent Clifford/operator and positive-form specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1",
+          "tests/program-focus/source_layer_state_closure_probe.py": "4e12c74ce3bbe6e09c9766cb5bf41ea5b6641407ebca0e6afeb0bfc0fb1d8b3f",
+          "Lean/GUFormalization/SourceLayerStateClosure.lean": "c3b81bcf07a27b8519d9109e9a70dcf8e2de4838f4981728a21b77a1bc02595b",
+          "lab/process/source-layer-state-closure-certificates.json": "1ce68b2e9573cb831453a25ae8f08ed95f4deab1b67f5d2a567a2accb0097f32",
+          "lab/process/source-layer-state-closure.json#scientific_payload": "f1948b8648371552edb1b8205f2a2883d4ded00d83204c74c7fa9baf45e86db1"
+        },
+        "scope": "Read-only mathematical/source/implementation review; all five final hashes independently checked, including scientific JSON. Root serialized native exact,replay,Lean and gates."
+      },
+      {
+        "reviewer": "residual_shell_review",
+        "role": "Independent variational/symplectic specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1",
+          "tests/program-focus/source_layer_state_closure_probe.py": "4e12c74ce3bbe6e09c9766cb5bf41ea5b6641407ebca0e6afeb0bfc0fb1d8b3f",
+          "Lean/GUFormalization/SourceLayerStateClosure.lean": "c3b81bcf07a27b8519d9109e9a70dcf8e2de4838f4981728a21b77a1bc02595b",
+          "lab/process/source-layer-state-closure-certificates.json": "1ce68b2e9573cb831453a25ae8f08ed95f4deab1b67f5d2a567a2accb0097f32",
+          "lab/process/source-layer-state-closure.json#scientific_payload": "f1948b8648371552edb1b8205f2a2883d4ded00d83204c74c7fa9baf45e86db1"
+        },
+        "scope": "Read-only mathematical/source/implementation review; all five final hashes independently checked, including scientific JSON. Root serialized native exact,replay,Lean and gates."
+      },
+      {
+        "reviewer": "source_state_hostile",
+        "role": "Source-first hostile reviewer without consideration notes",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1",
+          "tests/program-focus/source_layer_state_closure_probe.py": "4e12c74ce3bbe6e09c9766cb5bf41ea5b6641407ebca0e6afeb0bfc0fb1d8b3f",
+          "Lean/GUFormalization/SourceLayerStateClosure.lean": "c3b81bcf07a27b8519d9109e9a70dcf8e2de4838f4981728a21b77a1bc02595b",
+          "lab/process/source-layer-state-closure-certificates.json": "1ce68b2e9573cb831453a25ae8f08ed95f4deab1b67f5d2a567a2accb0097f32",
+          "lab/process/source-layer-state-closure.json#scientific_payload": "f1948b8648371552edb1b8205f2a2883d4ded00d83204c74c7fa9baf45e86db1"
+        },
+        "scope": "Read-only mathematical/source/implementation review; all five final hashes independently checked, including scientific JSON. Root serialized native exact,replay,Lean and gates."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "99 finite exact checks plus native prefix replay;12 finite Lean algebraic cores. General common domains, Green derivation, condition-number inequality and source bridges reviewed prose."
+  },
+  "effect_line": "Applied scoped B state-rule constraints and a stale continuation repair under Joe28 mission; no physical choice, source/canon/ledger/pillar verdict, governance or schedule change. Later automation effect not yet observed."
+}

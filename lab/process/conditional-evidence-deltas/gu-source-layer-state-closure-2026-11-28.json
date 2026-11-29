@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-SOURCE-LAYER-STATE-CLOSURE-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+    "lab/process/source-layer-state-closure.json"
+  ],
+  "source_disposition": "SC-ACT04 selects bosonic residual-square grammar, not restriction to its first shell as the sole physical canonical space. Independent source fermions do not select the completed operator, common domain, physical PSD pairing, full compact interaction admission or same-pairing bar graph.",
+  "claim_ceiling": "Declared stationary-positive completed-carrier rule class and source-shaped residual-square first-shell canonical restriction only; no source physical quotient selected.",
+  "proposed_effect": {
+    "summary": "Append scoped physical-rule constraints and free survivor; verdict unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout"
+  ],
+  "integration": null
+}

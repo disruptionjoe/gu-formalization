@@ -5800,6 +5800,72 @@
         "receipt_ref": "lab/process/bet-cosmology-canonical-rule.json#verification",
         "scope": "48 exact/pin checks,10 finite Lean; geometry and analytic scope reviewed prose."
       }
+    },
+    {
+      "id": "source-layer-state-closure-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+      "tested_statement": "Observed resonance forces a hidden Jordan pair for every lift; the full compact vertex family separates every hidden vector and forbids a stationary Fourier-multiplier PSD same-current quotient retaining resonant packets. Moving positive forms survive freely but have quartic conditioning cost. The source residual-square canonical form vanishes on first-layer tangent solutions, not on the full second-layer space.",
+      "signature": {
+        "object": "Actual observed admission and compact quotient; moving positive form; separate source residual canonical shell",
+        "carrier": "K95 completed oneform-spinor/scalar fibres; finite-order bosonic residual action",
+        "convention": "Actual normalized primitive compact vertex, nonzero constant chiral weights, common form core; exact residual zero and no independent corner form; stationary PSD form itself is Fourier multiplier",
+        "class": "Separate structural classes: completed frozen K95 fermion carrier with a stationary conserved Fourier-multiplier PSD form on a Fourier-local evolution/compact-vertex common form core; conserved positive forms on its Jordan chains; finite-order local bosonic residual-square actions at exact residual-zero backgrounds with no independent boundary canonical term.",
+        "premises": [
+          "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+          "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/selected-k77-stationary-two-layer-hessian-factorization-2026-08-08.md",
+          "lab/sources/selected-k77-residual-pairing-source-reinspection-2026-08-08.md",
+          "tests/program-focus/paired_current_probe.py",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py",
+          "lab/process/fermion-response-certificates.json",
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/source-layer-state-closure.json#status",
+      "source_bridge_ref": "lab/process/source-layer-state-closure.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/source-layer-state-closure-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/source_layer_state_closure_probe.py",
+        "Lean/GUFormalization/SourceLayerStateClosure.lean"
+      ],
+      "survivors_ref": "lab/process/source-layer-state-closure.json#survivors",
+      "reopen_condition_ref": "lab/process/source-layer-state-closure.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+            "sha256": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
+          },
+          {
+            "path": "tests/program-focus/source_layer_state_closure_probe.py",
+            "sha256": "4e12c74ce3bbe6e09c9766cb5bf41ea5b6641407ebca0e6afeb0bfc0fb1d8b3f"
+          },
+          {
+            "path": "Lean/GUFormalization/SourceLayerStateClosure.lean",
+            "sha256": "c3b81bcf07a27b8519d9109e9a70dcf8e2de4838f4981728a21b77a1bc02595b"
+          },
+          {
+            "path": "lab/process/source-layer-state-closure-certificates.json",
+            "sha256": "1ce68b2e9573cb831453a25ae8f08ed95f4deab1b67f5d2a567a2accb0097f32"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/source_layer_state_closure_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/source-layer-state-closure.json#verification",
+        "scope": "99 exact checks plus native prefix;12 finite Lean cores; analytic/source transfer reviewed prose."
+      }
     }
   ]
 }
