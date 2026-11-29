@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 211ee1129db1f3dcc8d0201e0de32020bb467a79
+revision_basis: f626e4813e4523624cfca8881b83ad90231c7f61
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,25 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+slow_mode_current_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: A full-dimensional local L2 bound clears the forced off-band slow-input modal constituent;
+    native generalized data expose an unresolved stronger kernel. Local-phase form locality and a calibrated
+    three-control PSD exclusion are proved, with single-control and proper-subspace survivors.
+  source_bridge:
+    status: conditional
+    reason: SC-ACT-02 p45 eq9.8 supplies the printed equation, not this nonlocal completion. The completed
+      fermion operator, fixed positive form and physical admission of all normal spin-frame profiles are
+      not selected by source independent barred fields or SC-FER-06.
+  evidence:
+  - explorations/conditional-build/slow-mode-current-2026-11-29.md
+  - lab/process/slow-mode-current.json
+  next: 'Counter171 normal LC-BETS: select active bet by remaining time under rule2. For the next eligible
+    B slot, the exact CW slow regular-data/inner-center multiscale estimate outranks another fixed positive-matrix
+    census. A fixed-form normal-spin failure also occurs for Dirac and cannot be used as a physical GU
+    kill. Reuse the modal bound, actual generalized chain and proper-subspace control; test a common interacting
+    source-grounded domain only with its current and moving-background bridge.'
+  verdict_effect: No source,scientific-cell,canon,ledger or pillar verdict change.
 compact_invariant_state_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: The actual horizontal compact module has a1792-dimensional invariant kernel (irreducible

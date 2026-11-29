@@ -831,3 +831,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Compact-state finite cores
 
 `Lean/GUFormalization/CompactInvariantState.lean`:16 finite algebraic cores. Native module lift, closed forms and physical source bridges remain reviewed prose in `explorations/conditional-build/compact-invariant-state-2026-11-29.md`.
+
+## 2026-11-29 — Slow-mode/current finite cores
+
+`Lean/GUFormalization/SlowModeCurrent.lean`:11 finite algebraic checks; analytic and native source bridge reviewed in `explorations/conditional-build/slow-mode-current-2026-11-29.md`.

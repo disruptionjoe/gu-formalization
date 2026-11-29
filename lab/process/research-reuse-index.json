@@ -5935,6 +5935,74 @@
         "receipt_ref": "lab/process/compact-invariant-state.json#verification",
         "scope": "Exact rational Clifford identities, modular nonzero-minor certificates and native exact replay;16 finite Lean cores. General module proof, closed-form domains and source transfer reviewed prose."
       }
+    },
+    {
+      "id": "slow-mode-current-2026-11-29",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/slow-mode-current-2026-11-29.md",
+      "tested_statement": "A full-dimensional local L2 bound clears the forced off-band slow-input modal constituent; native generalized data expose an unresolved stronger kernel. Local-phase form locality and a calibrated three-control PSD exclusion are proved, with single-control and proper-subspace survivors.",
+      "signature": {
+        "object": "Slow CW cubic modal constituent and fixed local positive state forms",
+        "carrier": "Frozen printed bosonic and separately completed fullDirac K95 carriers",
+        "convention": "kappa12 slow a=-1; fixedform primitive normalspin controls; source physical rule unselected",
+        "class": "Selected frozen printed low-Phi K95 kappa12 packet classes; separately the completed K95 fermion carrier with a fixed closed positive form and specified local connection controls.",
+        "premises": [
+          "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+          "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+          "tests/program-focus/printed_equation_jets_symbol_probe.py",
+          "tests/program-focus/source_action_deep_algebra.py",
+          "tests/program-focus/cw_fullsystem_domain_probe.py",
+          "lab/process/cw-fullsystem-domain-certificates.json",
+          "tests/program-focus/compact_invariant_state_probe.py",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/slow-mode-current.json#status",
+      "source_bridge_ref": "lab/process/slow-mode-current.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/slow-mode-current-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/slow_mode_current_probe.py",
+        "Lean/GUFormalization/SlowModeCurrent.lean"
+      ],
+      "survivors_ref": "lab/process/slow-mode-current.json#survivors",
+      "reopen_condition_ref": "lab/process/slow-mode-current.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/slow-mode-current-2026-11-29.md",
+            "sha256": "87939b5cfbdc3e2a764fdc07e27e7eb049fe1662bb2b4e3194f0a24d9ad96bbd"
+          },
+          {
+            "path": "tests/program-focus/slow_mode_current_probe.py",
+            "sha256": "24c06d98148929e1c066cdd00bdb5e7cda4d7617d8c5474a395b2a1e00348f6f"
+          },
+          {
+            "path": "Lean/GUFormalization/SlowModeCurrent.lean",
+            "sha256": "eb2a853ecff8315516eb6b603cd3f8c12b35949a0ca94c6332d1a539af907c2e"
+          },
+          {
+            "path": "lab/process/slow-mode-current-certificates.json",
+            "sha256": "6ab963a1bad9411eed9a7343d4d933d47f0f37bcb2f24482f03b25799f36d544"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/slow_mode_current_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/slow-mode-current.json#verification",
+        "scope": "Exact rational Clifford/scalar controls and native sparse replay;11finiteLean cores only. Closed-form/coarea/PDE-domain and source arguments reviewed prose."
+      }
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-SLOW-MODE-CURRENT-20261129",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/slow-mode-current-2026-11-29.md",
+    "lab/process/slow-mode-current.json"
+  ],
+  "source_disposition": "SC-ACT-02 p45 eq9.8 supplies the printed equation, not this nonlocal completion. The completed fermion operator, fixed positive form and physical admission of all normal spin-frame profiles are not selected by source independent barred fields or SC-FER-06.",
+  "claim_ceiling": "Slow signed-modal component and conditional fixedform controls only; no full nonlinear/physical quotient verdict.",
+  "proposed_effect": {
+    "summary": "Append scoped modal and calibrated state-rule evidence; verdict unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict,target and reasonkind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout"
+  ],
+  "integration": null
+}

@@ -1,0 +1,6710 @@
+{
+  "schema": "gu-slow-mode-current-v1",
+  "status": "PASS",
+  "probe_sha256": "24c06d98148929e1c066cdd00bdb5e7cda4d7617d8c5474a395b2a1e00348f6f",
+  "dependencies_sha256": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/cw-fullsystem-domain-certificates.json": "8ede03f10d6bd28570a3028eb5c320d297de67a827d8b51c545ee5da76314be5",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  },
+  "checks_passed": 740,
+  "compact": {
+    "status": "PASS",
+    "checks": 52,
+    "check_names": [
+      "all nine owned Clifford functions resolved",
+      "owned raw symbol Clifford similarity 0",
+      "owned raw symbol Clifford similarity 1",
+      "owned raw symbol Clifford similarity 2",
+      "owned raw symbol Clifford similarity 3",
+      "owned raw symbol Clifford similarity 4",
+      "owned raw symbol Clifford similarity 5",
+      "owned raw symbol Clifford similarity 6",
+      "owned raw symbol Clifford similarity 7",
+      "owned raw symbol Clifford similarity 8",
+      "owned raw symbol Clifford similarity 9",
+      "owned raw symbol Clifford similarity 10",
+      "owned raw symbol Clifford similarity 11",
+      "owned raw symbol Clifford similarity 12",
+      "owned raw symbol Clifford similarity 13",
+      "owned normalized C4T45 equals P tensor H",
+      "normal spin factor has positive square one eighth",
+      "normal spin factor coefficient Hermitian",
+      "normal compact T45 coefficient antiHermitian",
+      "temporal compact slot signs (4, 5)",
+      "temporal compact invertible (4, 5)",
+      "temporal compact slot signs (4, 6)",
+      "temporal compact invertible (4, 6)",
+      "temporal compact slot signs (5, 6)",
+      "temporal compact invertible (5, 6)",
+      "positive square radical seed 1",
+      "positive square radical seed 2",
+      "positive square radical seed 3",
+      "positive square radical seed 6",
+      "positive square radical seed 7",
+      "positive square radical seed 8",
+      "positive square radical seed 9",
+      "positive square radical seed 10",
+      "positive square radical seed 11",
+      "positive square radical seed 12",
+      "positive square radical seed 13",
+      "compact splits seed into slot six",
+      "remaining four-slot relation",
+      "T46 separates slot four",
+      "T56 separates slot five",
+      "normal vertex sends slot four onto slot zero",
+      "five-dimensional characteristic polynomial",
+      "five-dimensional Cayley-Hamilton remainder zero",
+      "single vertex projection idempotent",
+      "single vertex projection commutes",
+      "single vertex projection rank two by trace",
+      "single vertex projection image is slots zero and four",
+      "single vertex nonzero PSD symmetrizer",
+      "proper two-slot range invariant under normal control",
+      "proper two-slot normal restriction skew",
+      "proper two-slot range NOT horizontal symbol invariant",
+      "ordinary Dirac normal-spin calibration same H"
+    ],
+    "source_sha256": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "scalar_normal_vertex": {
+      "dimension": 15,
+      "identity_difference_dimension": 10,
+      "characteristic_polynomial": "(x-1)^11 (x^2+1) (x^2+11x/6+1)",
+      "spin_factor": "gamma0 gamma5/4",
+      "spin_factor_square": "1/8"
+    },
+    "common_PSD_obstruction": [
+      "C4(T45)",
+      "C0(T46)",
+      "C0(T56)"
+    ],
+    "single_C4_positive_control_rank": 256,
+    "claim_ceiling": "Fixed-form spin-frame control class on completed frozen K95 full carrier only. No free-M, frequency, source-domain or physical-current necessity inferred. Ordinary Dirac fixed-coframe spin-connection comparator also fails."
+  },
+  "native": {
+    "status": "PASS",
+    "kind": "native-slow-branch-and-constituent",
+    "checks": 673,
+    "check_names": [
+      "actual inner residue is threshold kernel",
+      "owned inner normalization",
+      "third spatial transport",
+      "outer transform metric",
+      "outer target transport",
+      "Lorentz transform 5",
+      "native Phi1 transport",
+      "Lorentz transform 7",
+      "outer kernel transport",
+      "base A1 square (2, 3)",
+      "Lorentz transform 10",
+      "nonzero slow mode (2, 3)",
+      "slow native kernel (2, 3)",
+      "regular third Jordan chain (2, 3)",
+      "nonzero generalized state (2, 3)",
+      "Lorentz transform 15",
+      "outer row null on constituent (2, 3)",
+      "Lorentz transform 17",
+      "Lorentz transform 18",
+      "base A1 square (2, 4)",
+      "Lorentz transform 20",
+      "nonzero slow mode (2, 4)",
+      "slow native kernel (2, 4)",
+      "regular third Jordan chain (2, 4)",
+      "nonzero generalized state (2, 4)",
+      "Lorentz transform 25",
+      "outer row null on constituent (2, 4)",
+      "Lorentz transform 27",
+      "Lorentz transform 28",
+      "base A1 square (2, 5)",
+      "Lorentz transform 30",
+      "nonzero slow mode (2, 5)",
+      "slow native kernel (2, 5)",
+      "regular third Jordan chain (2, 5)",
+      "nonzero generalized state (2, 5)",
+      "Lorentz transform 35",
+      "outer row null on constituent (2, 5)",
+      "Lorentz transform 37",
+      "Lorentz transform 38",
+      "base A1 square (2, 6)",
+      "Lorentz transform 40",
+      "nonzero slow mode (2, 6)",
+      "slow native kernel (2, 6)",
+      "regular third Jordan chain (2, 6)",
+      "nonzero generalized state (2, 6)",
+      "Lorentz transform 45",
+      "outer row null on constituent (2, 6)",
+      "Lorentz transform 47",
+      "Lorentz transform 48",
+      "base A1 square (2, 7)",
+      "Lorentz transform 50",
+      "nonzero slow mode (2, 7)",
+      "slow native kernel (2, 7)",
+      "regular third Jordan chain (2, 7)",
+      "nonzero generalized state (2, 7)",
+      "Lorentz transform 55",
+      "outer row null on constituent (2, 7)",
+      "Lorentz transform 57",
+      "Lorentz transform 58",
+      "base A1 square (2, 8)",
+      "Lorentz transform 60",
+      "nonzero slow mode (2, 8)",
+      "slow native kernel (2, 8)",
+      "regular third Jordan chain (2, 8)",
+      "nonzero generalized state (2, 8)",
+      "Lorentz transform 65",
+      "outer row null on constituent (2, 8)",
+      "Lorentz transform 67",
+      "Lorentz transform 68",
+      "base A1 square (2, 9)",
+      "Lorentz transform 70",
+      "nonzero slow mode (2, 9)",
+      "slow native kernel (2, 9)",
+      "regular third Jordan chain (2, 9)",
+      "nonzero generalized state (2, 9)",
+      "Lorentz transform 75",
+      "outer row null on constituent (2, 9)",
+      "Lorentz transform 77",
+      "Lorentz transform 78",
+      "base A1 square (2, 10)",
+      "Lorentz transform 80",
+      "nonzero slow mode (2, 10)",
+      "slow native kernel (2, 10)",
+      "regular third Jordan chain (2, 10)",
+      "nonzero generalized state (2, 10)",
+      "Lorentz transform 85",
+      "outer row null on constituent (2, 10)",
+      "Lorentz transform 87",
+      "Lorentz transform 88",
+      "base A1 square (2, 11)",
+      "Lorentz transform 90",
+      "nonzero slow mode (2, 11)",
+      "slow native kernel (2, 11)",
+      "regular third Jordan chain (2, 11)",
+      "nonzero generalized state (2, 11)",
+      "Lorentz transform 95",
+      "outer row null on constituent (2, 11)",
+      "Lorentz transform 97",
+      "Lorentz transform 98",
+      "base A1 square (2, 12)",
+      "Lorentz transform 100",
+      "nonzero slow mode (2, 12)",
+      "slow native kernel (2, 12)",
+      "regular third Jordan chain (2, 12)",
+      "nonzero generalized state (2, 12)",
+      "Lorentz transform 105",
+      "outer row null on constituent (2, 12)",
+      "Lorentz transform 107",
+      "Lorentz transform 108",
+      "base A1 square (2, 13)",
+      "Lorentz transform 110",
+      "nonzero slow mode (2, 13)",
+      "slow native kernel (2, 13)",
+      "regular third Jordan chain (2, 13)",
+      "nonzero generalized state (2, 13)",
+      "Lorentz transform 115",
+      "outer row null on constituent (2, 13)",
+      "Lorentz transform 117",
+      "Lorentz transform 118",
+      "base A1 square (3, 4)",
+      "Lorentz transform 120",
+      "nonzero slow mode (3, 4)",
+      "slow native kernel (3, 4)",
+      "regular third Jordan chain (3, 4)",
+      "nonzero generalized state (3, 4)",
+      "Lorentz transform 125",
+      "outer row null on constituent (3, 4)",
+      "Lorentz transform 127",
+      "Lorentz transform 128",
+      "base A1 square (3, 5)",
+      "Lorentz transform 130",
+      "nonzero slow mode (3, 5)",
+      "slow native kernel (3, 5)",
+      "regular third Jordan chain (3, 5)",
+      "nonzero generalized state (3, 5)",
+      "Lorentz transform 135",
+      "outer row null on constituent (3, 5)",
+      "Lorentz transform 137",
+      "Lorentz transform 138",
+      "base A1 square (3, 6)",
+      "Lorentz transform 140",
+      "nonzero slow mode (3, 6)",
+      "slow native kernel (3, 6)",
+      "regular third Jordan chain (3, 6)",
+      "nonzero generalized state (3, 6)",
+      "Lorentz transform 145",
+      "outer row null on constituent (3, 6)",
+      "Lorentz transform 147",
+      "Lorentz transform 148",
+      "base A1 square (3, 7)",
+      "Lorentz transform 150",
+      "nonzero slow mode (3, 7)",
+      "slow native kernel (3, 7)",
+      "regular third Jordan chain (3, 7)",
+      "nonzero generalized state (3, 7)",
+      "Lorentz transform 155",
+      "outer row null on constituent (3, 7)",
+      "Lorentz transform 157",
+      "Lorentz transform 158",
+      "base A1 square (3, 8)",
+      "Lorentz transform 160",
+      "nonzero slow mode (3, 8)",
+      "slow native kernel (3, 8)",
+      "regular third Jordan chain (3, 8)",
+      "nonzero generalized state (3, 8)",
+      "Lorentz transform 165",
+      "outer row null on constituent (3, 8)",
+      "Lorentz transform 167",
+      "Lorentz transform 168",
+      "base A1 square (3, 9)",
+      "Lorentz transform 170",
+      "nonzero slow mode (3, 9)",
+      "slow native kernel (3, 9)",
+      "regular third Jordan chain (3, 9)",
+      "nonzero generalized state (3, 9)",
+      "Lorentz transform 175",
+      "outer row null on constituent (3, 9)",
+      "Lorentz transform 177",
+      "Lorentz transform 178",
+      "base A1 square (3, 10)",
+      "Lorentz transform 180",
+      "nonzero slow mode (3, 10)",
+      "slow native kernel (3, 10)",
+      "regular third Jordan chain (3, 10)",
+      "nonzero generalized state (3, 10)",
+      "Lorentz transform 185",
+      "outer row null on constituent (3, 10)",
+      "Lorentz transform 187",
+      "Lorentz transform 188",
+      "base A1 square (3, 11)",
+      "Lorentz transform 190",
+      "nonzero slow mode (3, 11)",
+      "slow native kernel (3, 11)",
+      "regular third Jordan chain (3, 11)",
+      "nonzero generalized state (3, 11)",
+      "Lorentz transform 195",
+      "outer row null on constituent (3, 11)",
+      "Lorentz transform 197",
+      "Lorentz transform 198",
+      "base A1 square (3, 12)",
+      "Lorentz transform 200",
+      "nonzero slow mode (3, 12)",
+      "slow native kernel (3, 12)",
+      "regular third Jordan chain (3, 12)",
+      "nonzero generalized state (3, 12)",
+      "Lorentz transform 205",
+      "outer row null on constituent (3, 12)",
+      "Lorentz transform 207",
+      "Lorentz transform 208",
+      "base A1 square (3, 13)",
+      "Lorentz transform 210",
+      "nonzero slow mode (3, 13)",
+      "slow native kernel (3, 13)",
+      "regular third Jordan chain (3, 13)",
+      "nonzero generalized state (3, 13)",
+      "Lorentz transform 215",
+      "outer row null on constituent (3, 13)",
+      "Lorentz transform 217",
+      "Lorentz transform 218",
+      "base A1 square (4, 5)",
+      "Lorentz transform 220",
+      "nonzero slow mode (4, 5)",
+      "slow native kernel (4, 5)",
+      "regular third Jordan chain (4, 5)",
+      "nonzero generalized state (4, 5)",
+      "Lorentz transform 225",
+      "outer row null on constituent (4, 5)",
+      "Lorentz transform 227",
+      "Lorentz transform 228",
+      "base A1 square (4, 6)",
+      "Lorentz transform 230",
+      "nonzero slow mode (4, 6)",
+      "slow native kernel (4, 6)",
+      "regular third Jordan chain (4, 6)",
+      "nonzero generalized state (4, 6)",
+      "Lorentz transform 235",
+      "outer row null on constituent (4, 6)",
+      "Lorentz transform 237",
+      "Lorentz transform 238",
+      "base A1 square (4, 7)",
+      "Lorentz transform 240",
+      "nonzero slow mode (4, 7)",
+      "slow native kernel (4, 7)",
+      "regular third Jordan chain (4, 7)",
+      "nonzero generalized state (4, 7)",
+      "Lorentz transform 245",
+      "outer row null on constituent (4, 7)",
+      "Lorentz transform 247",
+      "Lorentz transform 248",
+      "base A1 square (4, 8)",
+      "Lorentz transform 250",
+      "nonzero slow mode (4, 8)",
+      "slow native kernel (4, 8)",
+      "regular third Jordan chain (4, 8)",
+      "nonzero generalized state (4, 8)",
+      "Lorentz transform 255",
+      "outer row null on constituent (4, 8)",
+      "Lorentz transform 257",
+      "Lorentz transform 258",
+      "base A1 square (4, 9)",
+      "Lorentz transform 260",
+      "nonzero slow mode (4, 9)",
+      "slow native kernel (4, 9)",
+      "regular third Jordan chain (4, 9)",
+      "nonzero generalized state (4, 9)",
+      "Lorentz transform 265",
+      "outer row null on constituent (4, 9)",
+      "Lorentz transform 267",
+      "Lorentz transform 268",
+      "base A1 square (4, 10)",
+      "Lorentz transform 270",
+      "nonzero slow mode (4, 10)",
+      "slow native kernel (4, 10)",
+      "regular third Jordan chain (4, 10)",
+      "nonzero generalized state (4, 10)",
+      "Lorentz transform 275",
+      "outer row null on constituent (4, 10)",
+      "Lorentz transform 277",
+      "Lorentz transform 278",
+      "base A1 square (4, 11)",
+      "Lorentz transform 280",
+      "nonzero slow mode (4, 11)",
+      "slow native kernel (4, 11)",
+      "regular third Jordan chain (4, 11)",
+      "nonzero generalized state (4, 11)",
+      "Lorentz transform 285",
+      "outer row null on constituent (4, 11)",
+      "Lorentz transform 287",
+      "Lorentz transform 288",
+      "base A1 square (4, 12)",
+      "Lorentz transform 290",
+      "nonzero slow mode (4, 12)",
+      "slow native kernel (4, 12)",
+      "regular third Jordan chain (4, 12)",
+      "nonzero generalized state (4, 12)",
+      "Lorentz transform 295",
+      "outer row null on constituent (4, 12)",
+      "Lorentz transform 297",
+      "Lorentz transform 298",
+      "base A1 square (4, 13)",
+      "Lorentz transform 300",
+      "nonzero slow mode (4, 13)",
+      "slow native kernel (4, 13)",
+      "regular third Jordan chain (4, 13)",
+      "nonzero generalized state (4, 13)",
+      "Lorentz transform 305",
+      "outer row null on constituent (4, 13)",
+      "Lorentz transform 307",
+      "Lorentz transform 308",
+      "base A1 square (5, 6)",
+      "Lorentz transform 310",
+      "nonzero slow mode (5, 6)",
+      "slow native kernel (5, 6)",
+      "regular third Jordan chain (5, 6)",
+      "nonzero generalized state (5, 6)",
+      "Lorentz transform 315",
+      "outer row null on constituent (5, 6)",
+      "Lorentz transform 317",
+      "Lorentz transform 318",
+      "base A1 square (5, 7)",
+      "Lorentz transform 320",
+      "nonzero slow mode (5, 7)",
+      "slow native kernel (5, 7)",
+      "regular third Jordan chain (5, 7)",
+      "nonzero generalized state (5, 7)",
+      "Lorentz transform 325",
+      "outer row null on constituent (5, 7)",
+      "Lorentz transform 327",
+      "Lorentz transform 328",
+      "base A1 square (5, 8)",
+      "Lorentz transform 330",
+      "nonzero slow mode (5, 8)",
+      "slow native kernel (5, 8)",
+      "regular third Jordan chain (5, 8)",
+      "nonzero generalized state (5, 8)",
+      "Lorentz transform 335",
+      "outer row null on constituent (5, 8)",
+      "Lorentz transform 337",
+      "Lorentz transform 338",
+      "base A1 square (5, 9)",
+      "Lorentz transform 340",
+      "nonzero slow mode (5, 9)",
+      "slow native kernel (5, 9)",
+      "regular third Jordan chain (5, 9)",
+      "nonzero generalized state (5, 9)",
+      "Lorentz transform 345",
+      "outer row null on constituent (5, 9)",
+      "Lorentz transform 347",
+      "Lorentz transform 348",
+      "base A1 square (5, 10)",
+      "Lorentz transform 350",
+      "nonzero slow mode (5, 10)",
+      "slow native kernel (5, 10)",
+      "regular third Jordan chain (5, 10)",
+      "nonzero generalized state (5, 10)",
+      "Lorentz transform 355",
+      "outer row null on constituent (5, 10)",
+      "Lorentz transform 357",
+      "Lorentz transform 358",
+      "base A1 square (5, 11)",
+      "Lorentz transform 360",
+      "nonzero slow mode (5, 11)",
+      "slow native kernel (5, 11)",
+      "regular third Jordan chain (5, 11)",
+      "nonzero generalized state (5, 11)",
+      "Lorentz transform 365",
+      "outer row null on constituent (5, 11)",
+      "Lorentz transform 367",
+      "Lorentz transform 368",
+      "base A1 square (5, 12)",
+      "Lorentz transform 370",
+      "nonzero slow mode (5, 12)",
+      "slow native kernel (5, 12)",
+      "regular third Jordan chain (5, 12)",
+      "nonzero generalized state (5, 12)",
+      "Lorentz transform 375",
+      "outer row null on constituent (5, 12)",
+      "Lorentz transform 377",
+      "Lorentz transform 378",
+      "base A1 square (5, 13)",
+      "Lorentz transform 380",
+      "nonzero slow mode (5, 13)",
+      "slow native kernel (5, 13)",
+      "regular third Jordan chain (5, 13)",
+      "nonzero generalized state (5, 13)",
+      "Lorentz transform 385",
+      "outer row null on constituent (5, 13)",
+      "Lorentz transform 387",
+      "Lorentz transform 388",
+      "base A1 square (6, 7)",
+      "Lorentz transform 390",
+      "nonzero slow mode (6, 7)",
+      "slow native kernel (6, 7)",
+      "regular third Jordan chain (6, 7)",
+      "nonzero generalized state (6, 7)",
+      "Lorentz transform 395",
+      "outer row null on constituent (6, 7)",
+      "Lorentz transform 397",
+      "Lorentz transform 398",
+      "base A1 square (6, 8)",
+      "Lorentz transform 400",
+      "nonzero slow mode (6, 8)",
+      "slow native kernel (6, 8)",
+      "regular third Jordan chain (6, 8)",
+      "nonzero generalized state (6, 8)",
+      "Lorentz transform 405",
+      "outer row null on constituent (6, 8)",
+      "Lorentz transform 407",
+      "Lorentz transform 408",
+      "base A1 square (6, 9)",
+      "Lorentz transform 410",
+      "nonzero slow mode (6, 9)",
+      "slow native kernel (6, 9)",
+      "regular third Jordan chain (6, 9)",
+      "nonzero generalized state (6, 9)",
+      "Lorentz transform 415",
+      "outer row null on constituent (6, 9)",
+      "Lorentz transform 417",
+      "Lorentz transform 418",
+      "base A1 square (6, 10)",
+      "Lorentz transform 420",
+      "nonzero slow mode (6, 10)",
+      "slow native kernel (6, 10)",
+      "regular third Jordan chain (6, 10)",
+      "nonzero generalized state (6, 10)",
+      "Lorentz transform 425",
+      "outer row null on constituent (6, 10)",
+      "Lorentz transform 427",
+      "Lorentz transform 428",
+      "base A1 square (6, 11)",
+      "Lorentz transform 430",
+      "nonzero slow mode (6, 11)",
+      "slow native kernel (6, 11)",
+      "regular third Jordan chain (6, 11)",
+      "nonzero generalized state (6, 11)",
+      "Lorentz transform 435",
+      "outer row null on constituent (6, 11)",
+      "Lorentz transform 437",
+      "Lorentz transform 438",
+      "base A1 square (6, 12)",
+      "Lorentz transform 440",
+      "nonzero slow mode (6, 12)",
+      "slow native kernel (6, 12)",
+      "regular third Jordan chain (6, 12)",
+      "nonzero generalized state (6, 12)",
+      "Lorentz transform 445",
+      "outer row null on constituent (6, 12)",
+      "Lorentz transform 447",
+      "Lorentz transform 448",
+      "base A1 square (6, 13)",
+      "Lorentz transform 450",
+      "nonzero slow mode (6, 13)",
+      "slow native kernel (6, 13)",
+      "regular third Jordan chain (6, 13)",
+      "nonzero generalized state (6, 13)",
+      "Lorentz transform 455",
+      "outer row null on constituent (6, 13)",
+      "Lorentz transform 457",
+      "Lorentz transform 458",
+      "base A1 square (7, 8)",
+      "Lorentz transform 460",
+      "nonzero slow mode (7, 8)",
+      "slow native kernel (7, 8)",
+      "regular third Jordan chain (7, 8)",
+      "nonzero generalized state (7, 8)",
+      "Lorentz transform 465",
+      "outer row null on constituent (7, 8)",
+      "Lorentz transform 467",
+      "Lorentz transform 468",
+      "base A1 square (7, 9)",
+      "Lorentz transform 470",
+      "nonzero slow mode (7, 9)",
+      "slow native kernel (7, 9)",
+      "regular third Jordan chain (7, 9)",
+      "nonzero generalized state (7, 9)",
+      "Lorentz transform 475",
+      "outer row null on constituent (7, 9)",
+      "Lorentz transform 477",
+      "Lorentz transform 478",
+      "base A1 square (7, 10)",
+      "Lorentz transform 480",
+      "nonzero slow mode (7, 10)",
+      "slow native kernel (7, 10)",
+      "regular third Jordan chain (7, 10)",
+      "nonzero generalized state (7, 10)",
+      "Lorentz transform 485",
+      "outer row null on constituent (7, 10)",
+      "Lorentz transform 487",
+      "Lorentz transform 488",
+      "base A1 square (7, 11)",
+      "Lorentz transform 490",
+      "nonzero slow mode (7, 11)",
+      "slow native kernel (7, 11)",
+      "regular third Jordan chain (7, 11)",
+      "nonzero generalized state (7, 11)",
+      "Lorentz transform 495",
+      "outer row null on constituent (7, 11)",
+      "Lorentz transform 497",
+      "Lorentz transform 498",
+      "base A1 square (7, 12)",
+      "Lorentz transform 500",
+      "nonzero slow mode (7, 12)",
+      "slow native kernel (7, 12)",
+      "regular third Jordan chain (7, 12)",
+      "nonzero generalized state (7, 12)",
+      "Lorentz transform 505",
+      "outer row null on constituent (7, 12)",
+      "Lorentz transform 507",
+      "Lorentz transform 508",
+      "base A1 square (7, 13)",
+      "Lorentz transform 510",
+      "nonzero slow mode (7, 13)",
+      "slow native kernel (7, 13)",
+      "regular third Jordan chain (7, 13)",
+      "nonzero generalized state (7, 13)",
+      "Lorentz transform 515",
+      "outer row null on constituent (7, 13)",
+      "Lorentz transform 517",
+      "Lorentz transform 518",
+      "base A1 square (8, 9)",
+      "Lorentz transform 520",
+      "nonzero slow mode (8, 9)",
+      "slow native kernel (8, 9)",
+      "regular third Jordan chain (8, 9)",
+      "nonzero generalized state (8, 9)",
+      "Lorentz transform 525",
+      "outer row null on constituent (8, 9)",
+      "Lorentz transform 527",
+      "Lorentz transform 528",
+      "base A1 square (8, 10)",
+      "Lorentz transform 530",
+      "nonzero slow mode (8, 10)",
+      "slow native kernel (8, 10)",
+      "regular third Jordan chain (8, 10)",
+      "nonzero generalized state (8, 10)",
+      "Lorentz transform 535",
+      "outer row null on constituent (8, 10)",
+      "Lorentz transform 537",
+      "Lorentz transform 538",
+      "base A1 square (8, 11)",
+      "Lorentz transform 540",
+      "nonzero slow mode (8, 11)",
+      "slow native kernel (8, 11)",
+      "regular third Jordan chain (8, 11)",
+      "nonzero generalized state (8, 11)",
+      "Lorentz transform 545",
+      "outer row null on constituent (8, 11)",
+      "Lorentz transform 547",
+      "Lorentz transform 548",
+      "base A1 square (8, 12)",
+      "Lorentz transform 550",
+      "nonzero slow mode (8, 12)",
+      "slow native kernel (8, 12)",
+      "regular third Jordan chain (8, 12)",
+      "nonzero generalized state (8, 12)",
+      "Lorentz transform 555",
+      "outer row null on constituent (8, 12)",
+      "Lorentz transform 557",
+      "Lorentz transform 558",
+      "base A1 square (8, 13)",
+      "Lorentz transform 560",
+      "nonzero slow mode (8, 13)",
+      "slow native kernel (8, 13)",
+      "regular third Jordan chain (8, 13)",
+      "nonzero generalized state (8, 13)",
+      "Lorentz transform 565",
+      "outer row null on constituent (8, 13)",
+      "Lorentz transform 567",
+      "Lorentz transform 568",
+      "base A1 square (9, 10)",
+      "Lorentz transform 570",
+      "nonzero slow mode (9, 10)",
+      "slow native kernel (9, 10)",
+      "regular third Jordan chain (9, 10)",
+      "nonzero generalized state (9, 10)",
+      "Lorentz transform 575",
+      "outer row null on constituent (9, 10)",
+      "Lorentz transform 577",
+      "Lorentz transform 578",
+      "base A1 square (9, 11)",
+      "Lorentz transform 580",
+      "nonzero slow mode (9, 11)",
+      "slow native kernel (9, 11)",
+      "regular third Jordan chain (9, 11)",
+      "nonzero generalized state (9, 11)",
+      "Lorentz transform 585",
+      "outer row null on constituent (9, 11)",
+      "Lorentz transform 587",
+      "Lorentz transform 588",
+      "base A1 square (9, 12)",
+      "Lorentz transform 590",
+      "nonzero slow mode (9, 12)",
+      "slow native kernel (9, 12)",
+      "regular third Jordan chain (9, 12)",
+      "nonzero generalized state (9, 12)",
+      "Lorentz transform 595",
+      "outer row null on constituent (9, 12)",
+      "Lorentz transform 597",
+      "Lorentz transform 598",
+      "base A1 square (9, 13)",
+      "Lorentz transform 600",
+      "nonzero slow mode (9, 13)",
+      "slow native kernel (9, 13)",
+      "regular third Jordan chain (9, 13)",
+      "nonzero generalized state (9, 13)",
+      "Lorentz transform 605",
+      "outer row null on constituent (9, 13)",
+      "Lorentz transform 607",
+      "Lorentz transform 608",
+      "base A1 square (10, 11)",
+      "Lorentz transform 610",
+      "nonzero slow mode (10, 11)",
+      "slow native kernel (10, 11)",
+      "regular third Jordan chain (10, 11)",
+      "nonzero generalized state (10, 11)",
+      "Lorentz transform 615",
+      "outer row null on constituent (10, 11)",
+      "Lorentz transform 617",
+      "Lorentz transform 618",
+      "base A1 square (10, 12)",
+      "Lorentz transform 620",
+      "nonzero slow mode (10, 12)",
+      "slow native kernel (10, 12)",
+      "regular third Jordan chain (10, 12)",
+      "nonzero generalized state (10, 12)",
+      "Lorentz transform 625",
+      "outer row null on constituent (10, 12)",
+      "Lorentz transform 627",
+      "Lorentz transform 628",
+      "base A1 square (10, 13)",
+      "Lorentz transform 630",
+      "nonzero slow mode (10, 13)",
+      "slow native kernel (10, 13)",
+      "regular third Jordan chain (10, 13)",
+      "nonzero generalized state (10, 13)",
+      "Lorentz transform 635",
+      "outer row null on constituent (10, 13)",
+      "Lorentz transform 637",
+      "Lorentz transform 638",
+      "base A1 square (11, 12)",
+      "Lorentz transform 640",
+      "nonzero slow mode (11, 12)",
+      "slow native kernel (11, 12)",
+      "regular third Jordan chain (11, 12)",
+      "nonzero generalized state (11, 12)",
+      "Lorentz transform 645",
+      "outer row null on constituent (11, 12)",
+      "Lorentz transform 647",
+      "Lorentz transform 648",
+      "base A1 square (11, 13)",
+      "Lorentz transform 650",
+      "nonzero slow mode (11, 13)",
+      "slow native kernel (11, 13)",
+      "regular third Jordan chain (11, 13)",
+      "nonzero generalized state (11, 13)",
+      "Lorentz transform 655",
+      "outer row null on constituent (11, 13)",
+      "Lorentz transform 657",
+      "Lorentz transform 658",
+      "base A1 square (12, 13)",
+      "Lorentz transform 660",
+      "nonzero slow mode (12, 13)",
+      "slow native kernel (12, 13)",
+      "regular third Jordan chain (12, 13)",
+      "nonzero generalized state (12, 13)",
+      "Lorentz transform 665",
+      "outer row null on constituent (12, 13)",
+      "Lorentz transform 667",
+      "Lorentz transform 668",
+      "pair13 forcing and homogeneous gap",
+      "pair23 forcing and homogeneous gap",
+      "pair13 all center gap",
+      "pair23 unique center"
+    ],
+    "dependencies": {
+      "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+      "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+      "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+      "lab/process/cw-fullsystem-domain-certificates.json": "8ede03f10d6bd28570a3028eb5c320d297de67a827d8b51c545ee5da76314be5",
+      "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+    },
+    "UF": [
+      [
+        1,
+        1,
+        "-19357696/13"
+      ],
+      [
+        1,
+        2,
+        "1584128"
+      ],
+      [
+        1,
+        1025,
+        "-19357696*I/13"
+      ],
+      [
+        1,
+        1026,
+        "1584128*I"
+      ],
+      [
+        2,
+        1,
+        "-1584128"
+      ],
+      [
+        2,
+        2,
+        "21942784/13"
+      ],
+      [
+        2,
+        1025,
+        "-1584128*I"
+      ],
+      [
+        2,
+        1026,
+        "21942784*I/13"
+      ],
+      [
+        4,
+        4,
+        "-235008/13"
+      ],
+      [
+        4,
+        1028,
+        "-235008*I/13"
+      ],
+      [
+        8,
+        8,
+        "-235008/13"
+      ],
+      [
+        8,
+        1032,
+        "-235008*I/13"
+      ],
+      [
+        16,
+        16,
+        "-235008/13"
+      ],
+      [
+        16,
+        1040,
+        "-235008*I/13"
+      ],
+      [
+        32,
+        32,
+        "-235008/13"
+      ],
+      [
+        32,
+        1056,
+        "-235008*I/13"
+      ],
+      [
+        64,
+        64,
+        "-235008/13"
+      ],
+      [
+        64,
+        1088,
+        "-235008*I/13"
+      ],
+      [
+        128,
+        128,
+        "-235008/13"
+      ],
+      [
+        128,
+        1152,
+        "-235008*I/13"
+      ],
+      [
+        256,
+        256,
+        "-235008/13"
+      ],
+      [
+        256,
+        1280,
+        "-235008*I/13"
+      ],
+      [
+        512,
+        512,
+        "-235008/13"
+      ],
+      [
+        512,
+        1536,
+        "-235008*I/13"
+      ],
+      [
+        2048,
+        2048,
+        "-235008/13"
+      ],
+      [
+        2048,
+        3072,
+        "235008*I/13"
+      ],
+      [
+        4096,
+        4096,
+        "-235008/13"
+      ],
+      [
+        4096,
+        5120,
+        "235008*I/13"
+      ],
+      [
+        8192,
+        8192,
+        "-235008/13"
+      ],
+      [
+        8192,
+        9216,
+        "235008*I/13"
+      ]
+    ],
+    "third_K": {
+      "1": "6",
+      "2": "3",
+      "10": "3"
+    },
+    "outer_K": {
+      "1": "6",
+      "2": "3",
+      "10": "9"
+    },
+    "polarizations": [
+      {
+        "base_pair": [
+          2,
+          3
+        ],
+        "v0": [
+          [
+            2,
+            8,
+            "-1/2"
+          ],
+          [
+            2,
+            10,
+            "I/2"
+          ],
+          [
+            2,
+            12,
+            "I/4"
+          ],
+          [
+            2,
+            1032,
+            "I/4"
+          ],
+          [
+            4,
+            8,
+            "7/8"
+          ],
+          [
+            4,
+            10,
+            "-7*I/8"
+          ],
+          [
+            4,
+            12,
+            "-7*I/16"
+          ],
+          [
+            4,
+            1032,
+            "-7*I/16"
+          ],
+          [
+            8,
+            2,
+            "1/2"
+          ],
+          [
+            8,
+            4,
+            "-7/8"
+          ],
+          [
+            8,
+            6,
+            "9*I/8"
+          ],
+          [
+            8,
+            1024,
+            "-1/8"
+          ],
+          [
+            8,
+            1026,
+            "-I/8"
+          ],
+          [
+            8,
+            1028,
+            "I/2"
+          ],
+          [
+            1024,
+            8,
+            "-1/8"
+          ],
+          [
+            1024,
+            10,
+            "I/8"
+          ],
+          [
+            1024,
+            12,
+            "I/16"
+          ],
+          [
+            1024,
+            1032,
+            "I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            9,
+            "-1/12"
+          ],
+          [
+            4,
+            9,
+            "7/48"
+          ],
+          [
+            8,
+            3,
+            "1/12"
+          ],
+          [
+            8,
+            5,
+            "-7/48"
+          ],
+          [
+            8,
+            1025,
+            "-1/48"
+          ],
+          [
+            1024,
+            9,
+            "-1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          4
+        ],
+        "v0": [
+          [
+            2,
+            16,
+            "-1/2"
+          ],
+          [
+            2,
+            18,
+            "I/2"
+          ],
+          [
+            2,
+            20,
+            "I/4"
+          ],
+          [
+            2,
+            1040,
+            "I/4"
+          ],
+          [
+            4,
+            16,
+            "7/8"
+          ],
+          [
+            4,
+            18,
+            "-7*I/8"
+          ],
+          [
+            4,
+            20,
+            "-7*I/16"
+          ],
+          [
+            4,
+            1040,
+            "-7*I/16"
+          ],
+          [
+            16,
+            2,
+            "1/2"
+          ],
+          [
+            16,
+            4,
+            "-7/8"
+          ],
+          [
+            16,
+            6,
+            "9*I/8"
+          ],
+          [
+            16,
+            1024,
+            "-1/8"
+          ],
+          [
+            16,
+            1026,
+            "-I/8"
+          ],
+          [
+            16,
+            1028,
+            "I/2"
+          ],
+          [
+            1024,
+            16,
+            "-1/8"
+          ],
+          [
+            1024,
+            18,
+            "I/8"
+          ],
+          [
+            1024,
+            20,
+            "I/16"
+          ],
+          [
+            1024,
+            1040,
+            "I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            17,
+            "-1/12"
+          ],
+          [
+            4,
+            17,
+            "7/48"
+          ],
+          [
+            16,
+            3,
+            "1/12"
+          ],
+          [
+            16,
+            5,
+            "-7/48"
+          ],
+          [
+            16,
+            1025,
+            "-1/48"
+          ],
+          [
+            1024,
+            17,
+            "-1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          5
+        ],
+        "v0": [
+          [
+            2,
+            32,
+            "-1/2"
+          ],
+          [
+            2,
+            34,
+            "I/2"
+          ],
+          [
+            2,
+            36,
+            "I/4"
+          ],
+          [
+            2,
+            1056,
+            "I/4"
+          ],
+          [
+            4,
+            32,
+            "7/8"
+          ],
+          [
+            4,
+            34,
+            "-7*I/8"
+          ],
+          [
+            4,
+            36,
+            "-7*I/16"
+          ],
+          [
+            4,
+            1056,
+            "-7*I/16"
+          ],
+          [
+            32,
+            2,
+            "1/2"
+          ],
+          [
+            32,
+            4,
+            "-7/8"
+          ],
+          [
+            32,
+            6,
+            "9*I/8"
+          ],
+          [
+            32,
+            1024,
+            "-1/8"
+          ],
+          [
+            32,
+            1026,
+            "-I/8"
+          ],
+          [
+            32,
+            1028,
+            "I/2"
+          ],
+          [
+            1024,
+            32,
+            "-1/8"
+          ],
+          [
+            1024,
+            34,
+            "I/8"
+          ],
+          [
+            1024,
+            36,
+            "I/16"
+          ],
+          [
+            1024,
+            1056,
+            "I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            33,
+            "-1/12"
+          ],
+          [
+            4,
+            33,
+            "7/48"
+          ],
+          [
+            32,
+            3,
+            "1/12"
+          ],
+          [
+            32,
+            5,
+            "-7/48"
+          ],
+          [
+            32,
+            1025,
+            "-1/48"
+          ],
+          [
+            1024,
+            33,
+            "-1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          6
+        ],
+        "v0": [
+          [
+            2,
+            64,
+            "-1/2"
+          ],
+          [
+            2,
+            66,
+            "I/2"
+          ],
+          [
+            2,
+            68,
+            "I/4"
+          ],
+          [
+            2,
+            1088,
+            "I/4"
+          ],
+          [
+            4,
+            64,
+            "7/8"
+          ],
+          [
+            4,
+            66,
+            "-7*I/8"
+          ],
+          [
+            4,
+            68,
+            "-7*I/16"
+          ],
+          [
+            4,
+            1088,
+            "-7*I/16"
+          ],
+          [
+            64,
+            2,
+            "1/2"
+          ],
+          [
+            64,
+            4,
+            "-7/8"
+          ],
+          [
+            64,
+            6,
+            "9*I/8"
+          ],
+          [
+            64,
+            1024,
+            "-1/8"
+          ],
+          [
+            64,
+            1026,
+            "-I/8"
+          ],
+          [
+            64,
+            1028,
+            "I/2"
+          ],
+          [
+            1024,
+            64,
+            "-1/8"
+          ],
+          [
+            1024,
+            66,
+            "I/8"
+          ],
+          [
+            1024,
+            68,
+            "I/16"
+          ],
+          [
+            1024,
+            1088,
+            "I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            65,
+            "-1/12"
+          ],
+          [
+            4,
+            65,
+            "7/48"
+          ],
+          [
+            64,
+            3,
+            "1/12"
+          ],
+          [
+            64,
+            5,
+            "-7/48"
+          ],
+          [
+            64,
+            1025,
+            "-1/48"
+          ],
+          [
+            1024,
+            65,
+            "-1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          7
+        ],
+        "v0": [
+          [
+            2,
+            128,
+            "-1/2"
+          ],
+          [
+            2,
+            130,
+            "I/2"
+          ],
+          [
+            2,
+            132,
+            "I/4"
+          ],
+          [
+            2,
+            1152,
+            "I/4"
+          ],
+          [
+            4,
+            128,
+            "7/8"
+          ],
+          [
+            4,
+            130,
+            "-7*I/8"
+          ],
+          [
+            4,
+            132,
+            "-7*I/16"
+          ],
+          [
+            4,
+            1152,
+            "-7*I/16"
+          ],
+          [
+            128,
+            2,
+            "1/2"
+          ],
+          [
+            128,
+            4,
+            "-7/8"
+          ],
+          [
+            128,
+            6,
+            "9*I/8"
+          ],
+          [
+            128,
+            1024,
+            "-1/8"
+          ],
+          [
+            128,
+            1026,
+            "-I/8"
+          ],
+          [
+            128,
+            1028,
+            "I/2"
+          ],
+          [
+            1024,
+            128,
+            "-1/8"
+          ],
+          [
+            1024,
+            130,
+            "I/8"
+          ],
+          [
+            1024,
+            132,
+            "I/16"
+          ],
+          [
+            1024,
+            1152,
+            "I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            129,
+            "-1/12"
+          ],
+          [
+            4,
+            129,
+            "7/48"
+          ],
+          [
+            128,
+            3,
+            "1/12"
+          ],
+          [
+            128,
+            5,
+            "-7/48"
+          ],
+          [
+            128,
+            1025,
+            "-1/48"
+          ],
+          [
+            1024,
+            129,
+            "-1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          8
+        ],
+        "v0": [
+          [
+            2,
+            256,
+            "-1/2"
+          ],
+          [
+            2,
+            258,
+            "I/2"
+          ],
+          [
+            2,
+            260,
+            "I/4"
+          ],
+          [
+            2,
+            1280,
+            "I/4"
+          ],
+          [
+            4,
+            256,
+            "7/8"
+          ],
+          [
+            4,
+            258,
+            "-7*I/8"
+          ],
+          [
+            4,
+            260,
+            "-7*I/16"
+          ],
+          [
+            4,
+            1280,
+            "-7*I/16"
+          ],
+          [
+            256,
+            2,
+            "1/2"
+          ],
+          [
+            256,
+            4,
+            "-7/8"
+          ],
+          [
+            256,
+            6,
+            "9*I/8"
+          ],
+          [
+            256,
+            1024,
+            "-1/8"
+          ],
+          [
+            256,
+            1026,
+            "-I/8"
+          ],
+          [
+            256,
+            1028,
+            "I/2"
+          ],
+          [
+            1024,
+            256,
+            "-1/8"
+          ],
+          [
+            1024,
+            258,
+            "I/8"
+          ],
+          [
+            1024,
+            260,
+            "I/16"
+          ],
+          [
+            1024,
+            1280,
+            "I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            257,
+            "-1/12"
+          ],
+          [
+            4,
+            257,
+            "7/48"
+          ],
+          [
+            256,
+            3,
+            "1/12"
+          ],
+          [
+            256,
+            5,
+            "-7/48"
+          ],
+          [
+            256,
+            1025,
+            "-1/48"
+          ],
+          [
+            1024,
+            257,
+            "-1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          9
+        ],
+        "v0": [
+          [
+            2,
+            512,
+            "-1/2"
+          ],
+          [
+            2,
+            514,
+            "I/2"
+          ],
+          [
+            2,
+            516,
+            "I/4"
+          ],
+          [
+            2,
+            1536,
+            "I/4"
+          ],
+          [
+            4,
+            512,
+            "7/8"
+          ],
+          [
+            4,
+            514,
+            "-7*I/8"
+          ],
+          [
+            4,
+            516,
+            "-7*I/16"
+          ],
+          [
+            4,
+            1536,
+            "-7*I/16"
+          ],
+          [
+            512,
+            2,
+            "1/2"
+          ],
+          [
+            512,
+            4,
+            "-7/8"
+          ],
+          [
+            512,
+            6,
+            "9*I/8"
+          ],
+          [
+            512,
+            1024,
+            "-1/8"
+          ],
+          [
+            512,
+            1026,
+            "-I/8"
+          ],
+          [
+            512,
+            1028,
+            "I/2"
+          ],
+          [
+            1024,
+            512,
+            "-1/8"
+          ],
+          [
+            1024,
+            514,
+            "I/8"
+          ],
+          [
+            1024,
+            516,
+            "I/16"
+          ],
+          [
+            1024,
+            1536,
+            "I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            513,
+            "-1/12"
+          ],
+          [
+            4,
+            513,
+            "7/48"
+          ],
+          [
+            512,
+            3,
+            "1/12"
+          ],
+          [
+            512,
+            5,
+            "-7/48"
+          ],
+          [
+            512,
+            1025,
+            "-1/48"
+          ],
+          [
+            1024,
+            513,
+            "-1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            4,
+            "1/2"
+          ],
+          [
+            2,
+            6,
+            "-I/2"
+          ],
+          [
+            2,
+            1024,
+            "-1/2"
+          ],
+          [
+            2,
+            1026,
+            "I/2"
+          ],
+          [
+            4,
+            2,
+            "-1/2"
+          ],
+          [
+            4,
+            6,
+            "-I/4"
+          ],
+          [
+            4,
+            1024,
+            "1"
+          ],
+          [
+            4,
+            1026,
+            "-3*I/4"
+          ],
+          [
+            4,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            2,
+            "-1/2"
+          ],
+          [
+            1024,
+            4,
+            "1"
+          ],
+          [
+            1024,
+            6,
+            "-5*I/4"
+          ],
+          [
+            1024,
+            1026,
+            "I/4"
+          ],
+          [
+            1024,
+            1028,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            5,
+            "1/12"
+          ],
+          [
+            2,
+            1025,
+            "-1/12"
+          ],
+          [
+            4,
+            3,
+            "-1/12"
+          ],
+          [
+            4,
+            1025,
+            "1/6"
+          ],
+          [
+            1024,
+            3,
+            "-1/12"
+          ],
+          [
+            1024,
+            5,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "2088960/13",
+        "generalized_outer_coefficient": "43828992*I/65",
+        "leading_nonzero": true,
+        "generalized_nonzero": true,
+        "vertex_terms": 74
+      },
+      {
+        "base_pair": [
+          2,
+          11
+        ],
+        "v0": [
+          [
+            2,
+            2048,
+            "-1/2"
+          ],
+          [
+            2,
+            2050,
+            "I/2"
+          ],
+          [
+            2,
+            2052,
+            "I/4"
+          ],
+          [
+            2,
+            3072,
+            "-I/4"
+          ],
+          [
+            4,
+            2048,
+            "7/8"
+          ],
+          [
+            4,
+            2050,
+            "-7*I/8"
+          ],
+          [
+            4,
+            2052,
+            "-7*I/16"
+          ],
+          [
+            4,
+            3072,
+            "7*I/16"
+          ],
+          [
+            1024,
+            2048,
+            "-1/8"
+          ],
+          [
+            1024,
+            2050,
+            "I/8"
+          ],
+          [
+            1024,
+            2052,
+            "I/16"
+          ],
+          [
+            1024,
+            3072,
+            "-I/16"
+          ],
+          [
+            2048,
+            2,
+            "-1/2"
+          ],
+          [
+            2048,
+            4,
+            "7/8"
+          ],
+          [
+            2048,
+            6,
+            "-9*I/8"
+          ],
+          [
+            2048,
+            1024,
+            "1/8"
+          ],
+          [
+            2048,
+            1026,
+            "I/8"
+          ],
+          [
+            2048,
+            1028,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            2049,
+            "-1/12"
+          ],
+          [
+            4,
+            2049,
+            "7/48"
+          ],
+          [
+            1024,
+            2049,
+            "-1/48"
+          ],
+          [
+            2048,
+            3,
+            "-1/12"
+          ],
+          [
+            2048,
+            5,
+            "7/48"
+          ],
+          [
+            2048,
+            1025,
+            "1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          12
+        ],
+        "v0": [
+          [
+            2,
+            4096,
+            "-1/2"
+          ],
+          [
+            2,
+            4098,
+            "I/2"
+          ],
+          [
+            2,
+            4100,
+            "I/4"
+          ],
+          [
+            2,
+            5120,
+            "-I/4"
+          ],
+          [
+            4,
+            4096,
+            "7/8"
+          ],
+          [
+            4,
+            4098,
+            "-7*I/8"
+          ],
+          [
+            4,
+            4100,
+            "-7*I/16"
+          ],
+          [
+            4,
+            5120,
+            "7*I/16"
+          ],
+          [
+            1024,
+            4096,
+            "-1/8"
+          ],
+          [
+            1024,
+            4098,
+            "I/8"
+          ],
+          [
+            1024,
+            4100,
+            "I/16"
+          ],
+          [
+            1024,
+            5120,
+            "-I/16"
+          ],
+          [
+            4096,
+            2,
+            "-1/2"
+          ],
+          [
+            4096,
+            4,
+            "7/8"
+          ],
+          [
+            4096,
+            6,
+            "-9*I/8"
+          ],
+          [
+            4096,
+            1024,
+            "1/8"
+          ],
+          [
+            4096,
+            1026,
+            "I/8"
+          ],
+          [
+            4096,
+            1028,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            4097,
+            "-1/12"
+          ],
+          [
+            4,
+            4097,
+            "7/48"
+          ],
+          [
+            1024,
+            4097,
+            "-1/48"
+          ],
+          [
+            4096,
+            3,
+            "-1/12"
+          ],
+          [
+            4096,
+            5,
+            "7/48"
+          ],
+          [
+            4096,
+            1025,
+            "1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          2,
+          13
+        ],
+        "v0": [
+          [
+            2,
+            8192,
+            "-1/2"
+          ],
+          [
+            2,
+            8194,
+            "I/2"
+          ],
+          [
+            2,
+            8196,
+            "I/4"
+          ],
+          [
+            2,
+            9216,
+            "-I/4"
+          ],
+          [
+            4,
+            8192,
+            "7/8"
+          ],
+          [
+            4,
+            8194,
+            "-7*I/8"
+          ],
+          [
+            4,
+            8196,
+            "-7*I/16"
+          ],
+          [
+            4,
+            9216,
+            "7*I/16"
+          ],
+          [
+            1024,
+            8192,
+            "-1/8"
+          ],
+          [
+            1024,
+            8194,
+            "I/8"
+          ],
+          [
+            1024,
+            8196,
+            "I/16"
+          ],
+          [
+            1024,
+            9216,
+            "-I/16"
+          ],
+          [
+            8192,
+            2,
+            "-1/2"
+          ],
+          [
+            8192,
+            4,
+            "7/8"
+          ],
+          [
+            8192,
+            6,
+            "-9*I/8"
+          ],
+          [
+            8192,
+            1024,
+            "1/8"
+          ],
+          [
+            8192,
+            1026,
+            "I/8"
+          ],
+          [
+            8192,
+            1028,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            8193,
+            "-1/12"
+          ],
+          [
+            4,
+            8193,
+            "7/48"
+          ],
+          [
+            1024,
+            8193,
+            "-1/48"
+          ],
+          [
+            8192,
+            3,
+            "-1/12"
+          ],
+          [
+            8192,
+            5,
+            "7/48"
+          ],
+          [
+            8192,
+            1025,
+            "1/48"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 67
+      },
+      {
+        "base_pair": [
+          3,
+          4
+        ],
+        "v0": [
+          [
+            8,
+            16,
+            "1"
+          ],
+          [
+            8,
+            18,
+            "-I"
+          ],
+          [
+            8,
+            20,
+            "-I/2"
+          ],
+          [
+            8,
+            1040,
+            "-I/2"
+          ],
+          [
+            16,
+            8,
+            "-1"
+          ],
+          [
+            16,
+            10,
+            "I"
+          ],
+          [
+            16,
+            12,
+            "I/2"
+          ],
+          [
+            16,
+            1032,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            17,
+            "1/6"
+          ],
+          [
+            16,
+            9,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          5
+        ],
+        "v0": [
+          [
+            8,
+            32,
+            "1"
+          ],
+          [
+            8,
+            34,
+            "-I"
+          ],
+          [
+            8,
+            36,
+            "-I/2"
+          ],
+          [
+            8,
+            1056,
+            "-I/2"
+          ],
+          [
+            32,
+            8,
+            "-1"
+          ],
+          [
+            32,
+            10,
+            "I"
+          ],
+          [
+            32,
+            12,
+            "I/2"
+          ],
+          [
+            32,
+            1032,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            33,
+            "1/6"
+          ],
+          [
+            32,
+            9,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          6
+        ],
+        "v0": [
+          [
+            8,
+            64,
+            "1"
+          ],
+          [
+            8,
+            66,
+            "-I"
+          ],
+          [
+            8,
+            68,
+            "-I/2"
+          ],
+          [
+            8,
+            1088,
+            "-I/2"
+          ],
+          [
+            64,
+            8,
+            "-1"
+          ],
+          [
+            64,
+            10,
+            "I"
+          ],
+          [
+            64,
+            12,
+            "I/2"
+          ],
+          [
+            64,
+            1032,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            65,
+            "1/6"
+          ],
+          [
+            64,
+            9,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          7
+        ],
+        "v0": [
+          [
+            8,
+            128,
+            "1"
+          ],
+          [
+            8,
+            130,
+            "-I"
+          ],
+          [
+            8,
+            132,
+            "-I/2"
+          ],
+          [
+            8,
+            1152,
+            "-I/2"
+          ],
+          [
+            128,
+            8,
+            "-1"
+          ],
+          [
+            128,
+            10,
+            "I"
+          ],
+          [
+            128,
+            12,
+            "I/2"
+          ],
+          [
+            128,
+            1032,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            129,
+            "1/6"
+          ],
+          [
+            128,
+            9,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          8
+        ],
+        "v0": [
+          [
+            8,
+            256,
+            "1"
+          ],
+          [
+            8,
+            258,
+            "-I"
+          ],
+          [
+            8,
+            260,
+            "-I/2"
+          ],
+          [
+            8,
+            1280,
+            "-I/2"
+          ],
+          [
+            256,
+            8,
+            "-1"
+          ],
+          [
+            256,
+            10,
+            "I"
+          ],
+          [
+            256,
+            12,
+            "I/2"
+          ],
+          [
+            256,
+            1032,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            257,
+            "1/6"
+          ],
+          [
+            256,
+            9,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          9
+        ],
+        "v0": [
+          [
+            8,
+            512,
+            "1"
+          ],
+          [
+            8,
+            514,
+            "-I"
+          ],
+          [
+            8,
+            516,
+            "-I/2"
+          ],
+          [
+            8,
+            1536,
+            "-I/2"
+          ],
+          [
+            512,
+            8,
+            "-1"
+          ],
+          [
+            512,
+            10,
+            "I"
+          ],
+          [
+            512,
+            12,
+            "I/2"
+          ],
+          [
+            512,
+            1032,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            513,
+            "1/6"
+          ],
+          [
+            512,
+            9,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            8,
+            "1/2"
+          ],
+          [
+            2,
+            10,
+            "-I/2"
+          ],
+          [
+            2,
+            12,
+            "-I/4"
+          ],
+          [
+            2,
+            1032,
+            "-I/4"
+          ],
+          [
+            4,
+            8,
+            "1/8"
+          ],
+          [
+            4,
+            10,
+            "-I/8"
+          ],
+          [
+            4,
+            12,
+            "-I/16"
+          ],
+          [
+            4,
+            1032,
+            "-I/16"
+          ],
+          [
+            8,
+            2,
+            "-1/2"
+          ],
+          [
+            8,
+            4,
+            "-1/8"
+          ],
+          [
+            8,
+            6,
+            "-I/8"
+          ],
+          [
+            8,
+            1024,
+            "9/8"
+          ],
+          [
+            8,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            8,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            8,
+            "9/8"
+          ],
+          [
+            1024,
+            10,
+            "-9*I/8"
+          ],
+          [
+            1024,
+            12,
+            "-9*I/16"
+          ],
+          [
+            1024,
+            1032,
+            "-9*I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            9,
+            "1/12"
+          ],
+          [
+            4,
+            9,
+            "1/48"
+          ],
+          [
+            8,
+            3,
+            "-1/12"
+          ],
+          [
+            8,
+            5,
+            "-1/48"
+          ],
+          [
+            8,
+            1025,
+            "3/16"
+          ],
+          [
+            1024,
+            9,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          3,
+          11
+        ],
+        "v0": [
+          [
+            8,
+            2048,
+            "1"
+          ],
+          [
+            8,
+            2050,
+            "-I"
+          ],
+          [
+            8,
+            2052,
+            "-I/2"
+          ],
+          [
+            8,
+            3072,
+            "I/2"
+          ],
+          [
+            2048,
+            8,
+            "1"
+          ],
+          [
+            2048,
+            10,
+            "-I"
+          ],
+          [
+            2048,
+            12,
+            "-I/2"
+          ],
+          [
+            2048,
+            1032,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            2049,
+            "1/6"
+          ],
+          [
+            2048,
+            9,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          12
+        ],
+        "v0": [
+          [
+            8,
+            4096,
+            "1"
+          ],
+          [
+            8,
+            4098,
+            "-I"
+          ],
+          [
+            8,
+            4100,
+            "-I/2"
+          ],
+          [
+            8,
+            5120,
+            "I/2"
+          ],
+          [
+            4096,
+            8,
+            "1"
+          ],
+          [
+            4096,
+            10,
+            "-I"
+          ],
+          [
+            4096,
+            12,
+            "-I/2"
+          ],
+          [
+            4096,
+            1032,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            4097,
+            "1/6"
+          ],
+          [
+            4096,
+            9,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          3,
+          13
+        ],
+        "v0": [
+          [
+            8,
+            8192,
+            "1"
+          ],
+          [
+            8,
+            8194,
+            "-I"
+          ],
+          [
+            8,
+            8196,
+            "-I/2"
+          ],
+          [
+            8,
+            9216,
+            "I/2"
+          ],
+          [
+            8192,
+            8,
+            "1"
+          ],
+          [
+            8192,
+            10,
+            "-I"
+          ],
+          [
+            8192,
+            12,
+            "-I/2"
+          ],
+          [
+            8192,
+            1032,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            8,
+            8193,
+            "1/6"
+          ],
+          [
+            8192,
+            9,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          5
+        ],
+        "v0": [
+          [
+            16,
+            32,
+            "1"
+          ],
+          [
+            16,
+            34,
+            "-I"
+          ],
+          [
+            16,
+            36,
+            "-I/2"
+          ],
+          [
+            16,
+            1056,
+            "-I/2"
+          ],
+          [
+            32,
+            16,
+            "-1"
+          ],
+          [
+            32,
+            18,
+            "I"
+          ],
+          [
+            32,
+            20,
+            "I/2"
+          ],
+          [
+            32,
+            1040,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            33,
+            "1/6"
+          ],
+          [
+            32,
+            17,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          6
+        ],
+        "v0": [
+          [
+            16,
+            64,
+            "1"
+          ],
+          [
+            16,
+            66,
+            "-I"
+          ],
+          [
+            16,
+            68,
+            "-I/2"
+          ],
+          [
+            16,
+            1088,
+            "-I/2"
+          ],
+          [
+            64,
+            16,
+            "-1"
+          ],
+          [
+            64,
+            18,
+            "I"
+          ],
+          [
+            64,
+            20,
+            "I/2"
+          ],
+          [
+            64,
+            1040,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            65,
+            "1/6"
+          ],
+          [
+            64,
+            17,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          7
+        ],
+        "v0": [
+          [
+            16,
+            128,
+            "1"
+          ],
+          [
+            16,
+            130,
+            "-I"
+          ],
+          [
+            16,
+            132,
+            "-I/2"
+          ],
+          [
+            16,
+            1152,
+            "-I/2"
+          ],
+          [
+            128,
+            16,
+            "-1"
+          ],
+          [
+            128,
+            18,
+            "I"
+          ],
+          [
+            128,
+            20,
+            "I/2"
+          ],
+          [
+            128,
+            1040,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            129,
+            "1/6"
+          ],
+          [
+            128,
+            17,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          8
+        ],
+        "v0": [
+          [
+            16,
+            256,
+            "1"
+          ],
+          [
+            16,
+            258,
+            "-I"
+          ],
+          [
+            16,
+            260,
+            "-I/2"
+          ],
+          [
+            16,
+            1280,
+            "-I/2"
+          ],
+          [
+            256,
+            16,
+            "-1"
+          ],
+          [
+            256,
+            18,
+            "I"
+          ],
+          [
+            256,
+            20,
+            "I/2"
+          ],
+          [
+            256,
+            1040,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            257,
+            "1/6"
+          ],
+          [
+            256,
+            17,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          9
+        ],
+        "v0": [
+          [
+            16,
+            512,
+            "1"
+          ],
+          [
+            16,
+            514,
+            "-I"
+          ],
+          [
+            16,
+            516,
+            "-I/2"
+          ],
+          [
+            16,
+            1536,
+            "-I/2"
+          ],
+          [
+            512,
+            16,
+            "-1"
+          ],
+          [
+            512,
+            18,
+            "I"
+          ],
+          [
+            512,
+            20,
+            "I/2"
+          ],
+          [
+            512,
+            1040,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            513,
+            "1/6"
+          ],
+          [
+            512,
+            17,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            16,
+            "1/2"
+          ],
+          [
+            2,
+            18,
+            "-I/2"
+          ],
+          [
+            2,
+            20,
+            "-I/4"
+          ],
+          [
+            2,
+            1040,
+            "-I/4"
+          ],
+          [
+            4,
+            16,
+            "1/8"
+          ],
+          [
+            4,
+            18,
+            "-I/8"
+          ],
+          [
+            4,
+            20,
+            "-I/16"
+          ],
+          [
+            4,
+            1040,
+            "-I/16"
+          ],
+          [
+            16,
+            2,
+            "-1/2"
+          ],
+          [
+            16,
+            4,
+            "-1/8"
+          ],
+          [
+            16,
+            6,
+            "-I/8"
+          ],
+          [
+            16,
+            1024,
+            "9/8"
+          ],
+          [
+            16,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            16,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            16,
+            "9/8"
+          ],
+          [
+            1024,
+            18,
+            "-9*I/8"
+          ],
+          [
+            1024,
+            20,
+            "-9*I/16"
+          ],
+          [
+            1024,
+            1040,
+            "-9*I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            17,
+            "1/12"
+          ],
+          [
+            4,
+            17,
+            "1/48"
+          ],
+          [
+            16,
+            3,
+            "-1/12"
+          ],
+          [
+            16,
+            5,
+            "-1/48"
+          ],
+          [
+            16,
+            1025,
+            "3/16"
+          ],
+          [
+            1024,
+            17,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          4,
+          11
+        ],
+        "v0": [
+          [
+            16,
+            2048,
+            "1"
+          ],
+          [
+            16,
+            2050,
+            "-I"
+          ],
+          [
+            16,
+            2052,
+            "-I/2"
+          ],
+          [
+            16,
+            3072,
+            "I/2"
+          ],
+          [
+            2048,
+            16,
+            "1"
+          ],
+          [
+            2048,
+            18,
+            "-I"
+          ],
+          [
+            2048,
+            20,
+            "-I/2"
+          ],
+          [
+            2048,
+            1040,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            2049,
+            "1/6"
+          ],
+          [
+            2048,
+            17,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          12
+        ],
+        "v0": [
+          [
+            16,
+            4096,
+            "1"
+          ],
+          [
+            16,
+            4098,
+            "-I"
+          ],
+          [
+            16,
+            4100,
+            "-I/2"
+          ],
+          [
+            16,
+            5120,
+            "I/2"
+          ],
+          [
+            4096,
+            16,
+            "1"
+          ],
+          [
+            4096,
+            18,
+            "-I"
+          ],
+          [
+            4096,
+            20,
+            "-I/2"
+          ],
+          [
+            4096,
+            1040,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            4097,
+            "1/6"
+          ],
+          [
+            4096,
+            17,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          4,
+          13
+        ],
+        "v0": [
+          [
+            16,
+            8192,
+            "1"
+          ],
+          [
+            16,
+            8194,
+            "-I"
+          ],
+          [
+            16,
+            8196,
+            "-I/2"
+          ],
+          [
+            16,
+            9216,
+            "I/2"
+          ],
+          [
+            8192,
+            16,
+            "1"
+          ],
+          [
+            8192,
+            18,
+            "-I"
+          ],
+          [
+            8192,
+            20,
+            "-I/2"
+          ],
+          [
+            8192,
+            1040,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            16,
+            8193,
+            "1/6"
+          ],
+          [
+            8192,
+            17,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          5,
+          6
+        ],
+        "v0": [
+          [
+            32,
+            64,
+            "1"
+          ],
+          [
+            32,
+            66,
+            "-I"
+          ],
+          [
+            32,
+            68,
+            "-I/2"
+          ],
+          [
+            32,
+            1088,
+            "-I/2"
+          ],
+          [
+            64,
+            32,
+            "-1"
+          ],
+          [
+            64,
+            34,
+            "I"
+          ],
+          [
+            64,
+            36,
+            "I/2"
+          ],
+          [
+            64,
+            1056,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            32,
+            65,
+            "1/6"
+          ],
+          [
+            64,
+            33,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          5,
+          7
+        ],
+        "v0": [
+          [
+            32,
+            128,
+            "1"
+          ],
+          [
+            32,
+            130,
+            "-I"
+          ],
+          [
+            32,
+            132,
+            "-I/2"
+          ],
+          [
+            32,
+            1152,
+            "-I/2"
+          ],
+          [
+            128,
+            32,
+            "-1"
+          ],
+          [
+            128,
+            34,
+            "I"
+          ],
+          [
+            128,
+            36,
+            "I/2"
+          ],
+          [
+            128,
+            1056,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            32,
+            129,
+            "1/6"
+          ],
+          [
+            128,
+            33,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          5,
+          8
+        ],
+        "v0": [
+          [
+            32,
+            256,
+            "1"
+          ],
+          [
+            32,
+            258,
+            "-I"
+          ],
+          [
+            32,
+            260,
+            "-I/2"
+          ],
+          [
+            32,
+            1280,
+            "-I/2"
+          ],
+          [
+            256,
+            32,
+            "-1"
+          ],
+          [
+            256,
+            34,
+            "I"
+          ],
+          [
+            256,
+            36,
+            "I/2"
+          ],
+          [
+            256,
+            1056,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            32,
+            257,
+            "1/6"
+          ],
+          [
+            256,
+            33,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          5,
+          9
+        ],
+        "v0": [
+          [
+            32,
+            512,
+            "1"
+          ],
+          [
+            32,
+            514,
+            "-I"
+          ],
+          [
+            32,
+            516,
+            "-I/2"
+          ],
+          [
+            32,
+            1536,
+            "-I/2"
+          ],
+          [
+            512,
+            32,
+            "-1"
+          ],
+          [
+            512,
+            34,
+            "I"
+          ],
+          [
+            512,
+            36,
+            "I/2"
+          ],
+          [
+            512,
+            1056,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            32,
+            513,
+            "1/6"
+          ],
+          [
+            512,
+            33,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          5,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            32,
+            "1/2"
+          ],
+          [
+            2,
+            34,
+            "-I/2"
+          ],
+          [
+            2,
+            36,
+            "-I/4"
+          ],
+          [
+            2,
+            1056,
+            "-I/4"
+          ],
+          [
+            4,
+            32,
+            "1/8"
+          ],
+          [
+            4,
+            34,
+            "-I/8"
+          ],
+          [
+            4,
+            36,
+            "-I/16"
+          ],
+          [
+            4,
+            1056,
+            "-I/16"
+          ],
+          [
+            32,
+            2,
+            "-1/2"
+          ],
+          [
+            32,
+            4,
+            "-1/8"
+          ],
+          [
+            32,
+            6,
+            "-I/8"
+          ],
+          [
+            32,
+            1024,
+            "9/8"
+          ],
+          [
+            32,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            32,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            32,
+            "9/8"
+          ],
+          [
+            1024,
+            34,
+            "-9*I/8"
+          ],
+          [
+            1024,
+            36,
+            "-9*I/16"
+          ],
+          [
+            1024,
+            1056,
+            "-9*I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            33,
+            "1/12"
+          ],
+          [
+            4,
+            33,
+            "1/48"
+          ],
+          [
+            32,
+            3,
+            "-1/12"
+          ],
+          [
+            32,
+            5,
+            "-1/48"
+          ],
+          [
+            32,
+            1025,
+            "3/16"
+          ],
+          [
+            1024,
+            33,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          5,
+          11
+        ],
+        "v0": [
+          [
+            32,
+            2048,
+            "1"
+          ],
+          [
+            32,
+            2050,
+            "-I"
+          ],
+          [
+            32,
+            2052,
+            "-I/2"
+          ],
+          [
+            32,
+            3072,
+            "I/2"
+          ],
+          [
+            2048,
+            32,
+            "1"
+          ],
+          [
+            2048,
+            34,
+            "-I"
+          ],
+          [
+            2048,
+            36,
+            "-I/2"
+          ],
+          [
+            2048,
+            1056,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            32,
+            2049,
+            "1/6"
+          ],
+          [
+            2048,
+            33,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          5,
+          12
+        ],
+        "v0": [
+          [
+            32,
+            4096,
+            "1"
+          ],
+          [
+            32,
+            4098,
+            "-I"
+          ],
+          [
+            32,
+            4100,
+            "-I/2"
+          ],
+          [
+            32,
+            5120,
+            "I/2"
+          ],
+          [
+            4096,
+            32,
+            "1"
+          ],
+          [
+            4096,
+            34,
+            "-I"
+          ],
+          [
+            4096,
+            36,
+            "-I/2"
+          ],
+          [
+            4096,
+            1056,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            32,
+            4097,
+            "1/6"
+          ],
+          [
+            4096,
+            33,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          5,
+          13
+        ],
+        "v0": [
+          [
+            32,
+            8192,
+            "1"
+          ],
+          [
+            32,
+            8194,
+            "-I"
+          ],
+          [
+            32,
+            8196,
+            "-I/2"
+          ],
+          [
+            32,
+            9216,
+            "I/2"
+          ],
+          [
+            8192,
+            32,
+            "1"
+          ],
+          [
+            8192,
+            34,
+            "-I"
+          ],
+          [
+            8192,
+            36,
+            "-I/2"
+          ],
+          [
+            8192,
+            1056,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            32,
+            8193,
+            "1/6"
+          ],
+          [
+            8192,
+            33,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          6,
+          7
+        ],
+        "v0": [
+          [
+            64,
+            128,
+            "1"
+          ],
+          [
+            64,
+            130,
+            "-I"
+          ],
+          [
+            64,
+            132,
+            "-I/2"
+          ],
+          [
+            64,
+            1152,
+            "-I/2"
+          ],
+          [
+            128,
+            64,
+            "-1"
+          ],
+          [
+            128,
+            66,
+            "I"
+          ],
+          [
+            128,
+            68,
+            "I/2"
+          ],
+          [
+            128,
+            1088,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            64,
+            129,
+            "1/6"
+          ],
+          [
+            128,
+            65,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          6,
+          8
+        ],
+        "v0": [
+          [
+            64,
+            256,
+            "1"
+          ],
+          [
+            64,
+            258,
+            "-I"
+          ],
+          [
+            64,
+            260,
+            "-I/2"
+          ],
+          [
+            64,
+            1280,
+            "-I/2"
+          ],
+          [
+            256,
+            64,
+            "-1"
+          ],
+          [
+            256,
+            66,
+            "I"
+          ],
+          [
+            256,
+            68,
+            "I/2"
+          ],
+          [
+            256,
+            1088,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            64,
+            257,
+            "1/6"
+          ],
+          [
+            256,
+            65,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          6,
+          9
+        ],
+        "v0": [
+          [
+            64,
+            512,
+            "1"
+          ],
+          [
+            64,
+            514,
+            "-I"
+          ],
+          [
+            64,
+            516,
+            "-I/2"
+          ],
+          [
+            64,
+            1536,
+            "-I/2"
+          ],
+          [
+            512,
+            64,
+            "-1"
+          ],
+          [
+            512,
+            66,
+            "I"
+          ],
+          [
+            512,
+            68,
+            "I/2"
+          ],
+          [
+            512,
+            1088,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            64,
+            513,
+            "1/6"
+          ],
+          [
+            512,
+            65,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          6,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            64,
+            "1/2"
+          ],
+          [
+            2,
+            66,
+            "-I/2"
+          ],
+          [
+            2,
+            68,
+            "-I/4"
+          ],
+          [
+            2,
+            1088,
+            "-I/4"
+          ],
+          [
+            4,
+            64,
+            "1/8"
+          ],
+          [
+            4,
+            66,
+            "-I/8"
+          ],
+          [
+            4,
+            68,
+            "-I/16"
+          ],
+          [
+            4,
+            1088,
+            "-I/16"
+          ],
+          [
+            64,
+            2,
+            "-1/2"
+          ],
+          [
+            64,
+            4,
+            "-1/8"
+          ],
+          [
+            64,
+            6,
+            "-I/8"
+          ],
+          [
+            64,
+            1024,
+            "9/8"
+          ],
+          [
+            64,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            64,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            64,
+            "9/8"
+          ],
+          [
+            1024,
+            66,
+            "-9*I/8"
+          ],
+          [
+            1024,
+            68,
+            "-9*I/16"
+          ],
+          [
+            1024,
+            1088,
+            "-9*I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            65,
+            "1/12"
+          ],
+          [
+            4,
+            65,
+            "1/48"
+          ],
+          [
+            64,
+            3,
+            "-1/12"
+          ],
+          [
+            64,
+            5,
+            "-1/48"
+          ],
+          [
+            64,
+            1025,
+            "3/16"
+          ],
+          [
+            1024,
+            65,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          6,
+          11
+        ],
+        "v0": [
+          [
+            64,
+            2048,
+            "1"
+          ],
+          [
+            64,
+            2050,
+            "-I"
+          ],
+          [
+            64,
+            2052,
+            "-I/2"
+          ],
+          [
+            64,
+            3072,
+            "I/2"
+          ],
+          [
+            2048,
+            64,
+            "1"
+          ],
+          [
+            2048,
+            66,
+            "-I"
+          ],
+          [
+            2048,
+            68,
+            "-I/2"
+          ],
+          [
+            2048,
+            1088,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            64,
+            2049,
+            "1/6"
+          ],
+          [
+            2048,
+            65,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          6,
+          12
+        ],
+        "v0": [
+          [
+            64,
+            4096,
+            "1"
+          ],
+          [
+            64,
+            4098,
+            "-I"
+          ],
+          [
+            64,
+            4100,
+            "-I/2"
+          ],
+          [
+            64,
+            5120,
+            "I/2"
+          ],
+          [
+            4096,
+            64,
+            "1"
+          ],
+          [
+            4096,
+            66,
+            "-I"
+          ],
+          [
+            4096,
+            68,
+            "-I/2"
+          ],
+          [
+            4096,
+            1088,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            64,
+            4097,
+            "1/6"
+          ],
+          [
+            4096,
+            65,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          6,
+          13
+        ],
+        "v0": [
+          [
+            64,
+            8192,
+            "1"
+          ],
+          [
+            64,
+            8194,
+            "-I"
+          ],
+          [
+            64,
+            8196,
+            "-I/2"
+          ],
+          [
+            64,
+            9216,
+            "I/2"
+          ],
+          [
+            8192,
+            64,
+            "1"
+          ],
+          [
+            8192,
+            66,
+            "-I"
+          ],
+          [
+            8192,
+            68,
+            "-I/2"
+          ],
+          [
+            8192,
+            1088,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            64,
+            8193,
+            "1/6"
+          ],
+          [
+            8192,
+            65,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          7,
+          8
+        ],
+        "v0": [
+          [
+            128,
+            256,
+            "1"
+          ],
+          [
+            128,
+            258,
+            "-I"
+          ],
+          [
+            128,
+            260,
+            "-I/2"
+          ],
+          [
+            128,
+            1280,
+            "-I/2"
+          ],
+          [
+            256,
+            128,
+            "-1"
+          ],
+          [
+            256,
+            130,
+            "I"
+          ],
+          [
+            256,
+            132,
+            "I/2"
+          ],
+          [
+            256,
+            1152,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            128,
+            257,
+            "1/6"
+          ],
+          [
+            256,
+            129,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          7,
+          9
+        ],
+        "v0": [
+          [
+            128,
+            512,
+            "1"
+          ],
+          [
+            128,
+            514,
+            "-I"
+          ],
+          [
+            128,
+            516,
+            "-I/2"
+          ],
+          [
+            128,
+            1536,
+            "-I/2"
+          ],
+          [
+            512,
+            128,
+            "-1"
+          ],
+          [
+            512,
+            130,
+            "I"
+          ],
+          [
+            512,
+            132,
+            "I/2"
+          ],
+          [
+            512,
+            1152,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            128,
+            513,
+            "1/6"
+          ],
+          [
+            512,
+            129,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          7,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            128,
+            "1/2"
+          ],
+          [
+            2,
+            130,
+            "-I/2"
+          ],
+          [
+            2,
+            132,
+            "-I/4"
+          ],
+          [
+            2,
+            1152,
+            "-I/4"
+          ],
+          [
+            4,
+            128,
+            "1/8"
+          ],
+          [
+            4,
+            130,
+            "-I/8"
+          ],
+          [
+            4,
+            132,
+            "-I/16"
+          ],
+          [
+            4,
+            1152,
+            "-I/16"
+          ],
+          [
+            128,
+            2,
+            "-1/2"
+          ],
+          [
+            128,
+            4,
+            "-1/8"
+          ],
+          [
+            128,
+            6,
+            "-I/8"
+          ],
+          [
+            128,
+            1024,
+            "9/8"
+          ],
+          [
+            128,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            128,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            128,
+            "9/8"
+          ],
+          [
+            1024,
+            130,
+            "-9*I/8"
+          ],
+          [
+            1024,
+            132,
+            "-9*I/16"
+          ],
+          [
+            1024,
+            1152,
+            "-9*I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            129,
+            "1/12"
+          ],
+          [
+            4,
+            129,
+            "1/48"
+          ],
+          [
+            128,
+            3,
+            "-1/12"
+          ],
+          [
+            128,
+            5,
+            "-1/48"
+          ],
+          [
+            128,
+            1025,
+            "3/16"
+          ],
+          [
+            1024,
+            129,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          7,
+          11
+        ],
+        "v0": [
+          [
+            128,
+            2048,
+            "1"
+          ],
+          [
+            128,
+            2050,
+            "-I"
+          ],
+          [
+            128,
+            2052,
+            "-I/2"
+          ],
+          [
+            128,
+            3072,
+            "I/2"
+          ],
+          [
+            2048,
+            128,
+            "1"
+          ],
+          [
+            2048,
+            130,
+            "-I"
+          ],
+          [
+            2048,
+            132,
+            "-I/2"
+          ],
+          [
+            2048,
+            1152,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            128,
+            2049,
+            "1/6"
+          ],
+          [
+            2048,
+            129,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          7,
+          12
+        ],
+        "v0": [
+          [
+            128,
+            4096,
+            "1"
+          ],
+          [
+            128,
+            4098,
+            "-I"
+          ],
+          [
+            128,
+            4100,
+            "-I/2"
+          ],
+          [
+            128,
+            5120,
+            "I/2"
+          ],
+          [
+            4096,
+            128,
+            "1"
+          ],
+          [
+            4096,
+            130,
+            "-I"
+          ],
+          [
+            4096,
+            132,
+            "-I/2"
+          ],
+          [
+            4096,
+            1152,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            128,
+            4097,
+            "1/6"
+          ],
+          [
+            4096,
+            129,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          7,
+          13
+        ],
+        "v0": [
+          [
+            128,
+            8192,
+            "1"
+          ],
+          [
+            128,
+            8194,
+            "-I"
+          ],
+          [
+            128,
+            8196,
+            "-I/2"
+          ],
+          [
+            128,
+            9216,
+            "I/2"
+          ],
+          [
+            8192,
+            128,
+            "1"
+          ],
+          [
+            8192,
+            130,
+            "-I"
+          ],
+          [
+            8192,
+            132,
+            "-I/2"
+          ],
+          [
+            8192,
+            1152,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            128,
+            8193,
+            "1/6"
+          ],
+          [
+            8192,
+            129,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          8,
+          9
+        ],
+        "v0": [
+          [
+            256,
+            512,
+            "1"
+          ],
+          [
+            256,
+            514,
+            "-I"
+          ],
+          [
+            256,
+            516,
+            "-I/2"
+          ],
+          [
+            256,
+            1536,
+            "-I/2"
+          ],
+          [
+            512,
+            256,
+            "-1"
+          ],
+          [
+            512,
+            258,
+            "I"
+          ],
+          [
+            512,
+            260,
+            "I/2"
+          ],
+          [
+            512,
+            1280,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            256,
+            513,
+            "1/6"
+          ],
+          [
+            512,
+            257,
+            "-1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          8,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            256,
+            "1/2"
+          ],
+          [
+            2,
+            258,
+            "-I/2"
+          ],
+          [
+            2,
+            260,
+            "-I/4"
+          ],
+          [
+            2,
+            1280,
+            "-I/4"
+          ],
+          [
+            4,
+            256,
+            "1/8"
+          ],
+          [
+            4,
+            258,
+            "-I/8"
+          ],
+          [
+            4,
+            260,
+            "-I/16"
+          ],
+          [
+            4,
+            1280,
+            "-I/16"
+          ],
+          [
+            256,
+            2,
+            "-1/2"
+          ],
+          [
+            256,
+            4,
+            "-1/8"
+          ],
+          [
+            256,
+            6,
+            "-I/8"
+          ],
+          [
+            256,
+            1024,
+            "9/8"
+          ],
+          [
+            256,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            256,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            256,
+            "9/8"
+          ],
+          [
+            1024,
+            258,
+            "-9*I/8"
+          ],
+          [
+            1024,
+            260,
+            "-9*I/16"
+          ],
+          [
+            1024,
+            1280,
+            "-9*I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            257,
+            "1/12"
+          ],
+          [
+            4,
+            257,
+            "1/48"
+          ],
+          [
+            256,
+            3,
+            "-1/12"
+          ],
+          [
+            256,
+            5,
+            "-1/48"
+          ],
+          [
+            256,
+            1025,
+            "3/16"
+          ],
+          [
+            1024,
+            257,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          8,
+          11
+        ],
+        "v0": [
+          [
+            256,
+            2048,
+            "1"
+          ],
+          [
+            256,
+            2050,
+            "-I"
+          ],
+          [
+            256,
+            2052,
+            "-I/2"
+          ],
+          [
+            256,
+            3072,
+            "I/2"
+          ],
+          [
+            2048,
+            256,
+            "1"
+          ],
+          [
+            2048,
+            258,
+            "-I"
+          ],
+          [
+            2048,
+            260,
+            "-I/2"
+          ],
+          [
+            2048,
+            1280,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            256,
+            2049,
+            "1/6"
+          ],
+          [
+            2048,
+            257,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          8,
+          12
+        ],
+        "v0": [
+          [
+            256,
+            4096,
+            "1"
+          ],
+          [
+            256,
+            4098,
+            "-I"
+          ],
+          [
+            256,
+            4100,
+            "-I/2"
+          ],
+          [
+            256,
+            5120,
+            "I/2"
+          ],
+          [
+            4096,
+            256,
+            "1"
+          ],
+          [
+            4096,
+            258,
+            "-I"
+          ],
+          [
+            4096,
+            260,
+            "-I/2"
+          ],
+          [
+            4096,
+            1280,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            256,
+            4097,
+            "1/6"
+          ],
+          [
+            4096,
+            257,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          8,
+          13
+        ],
+        "v0": [
+          [
+            256,
+            8192,
+            "1"
+          ],
+          [
+            256,
+            8194,
+            "-I"
+          ],
+          [
+            256,
+            8196,
+            "-I/2"
+          ],
+          [
+            256,
+            9216,
+            "I/2"
+          ],
+          [
+            8192,
+            256,
+            "1"
+          ],
+          [
+            8192,
+            258,
+            "-I"
+          ],
+          [
+            8192,
+            260,
+            "-I/2"
+          ],
+          [
+            8192,
+            1280,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            256,
+            8193,
+            "1/6"
+          ],
+          [
+            8192,
+            257,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          9,
+          10
+        ],
+        "v0": [
+          [
+            2,
+            512,
+            "1/2"
+          ],
+          [
+            2,
+            514,
+            "-I/2"
+          ],
+          [
+            2,
+            516,
+            "-I/4"
+          ],
+          [
+            2,
+            1536,
+            "-I/4"
+          ],
+          [
+            4,
+            512,
+            "1/8"
+          ],
+          [
+            4,
+            514,
+            "-I/8"
+          ],
+          [
+            4,
+            516,
+            "-I/16"
+          ],
+          [
+            4,
+            1536,
+            "-I/16"
+          ],
+          [
+            512,
+            2,
+            "-1/2"
+          ],
+          [
+            512,
+            4,
+            "-1/8"
+          ],
+          [
+            512,
+            6,
+            "-I/8"
+          ],
+          [
+            512,
+            1024,
+            "9/8"
+          ],
+          [
+            512,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            512,
+            1028,
+            "-I/2"
+          ],
+          [
+            1024,
+            512,
+            "9/8"
+          ],
+          [
+            1024,
+            514,
+            "-9*I/8"
+          ],
+          [
+            1024,
+            516,
+            "-9*I/16"
+          ],
+          [
+            1024,
+            1536,
+            "-9*I/16"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            513,
+            "1/12"
+          ],
+          [
+            4,
+            513,
+            "1/48"
+          ],
+          [
+            512,
+            3,
+            "-1/12"
+          ],
+          [
+            512,
+            5,
+            "-1/48"
+          ],
+          [
+            512,
+            1025,
+            "3/16"
+          ],
+          [
+            1024,
+            513,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          9,
+          11
+        ],
+        "v0": [
+          [
+            512,
+            2048,
+            "1"
+          ],
+          [
+            512,
+            2050,
+            "-I"
+          ],
+          [
+            512,
+            2052,
+            "-I/2"
+          ],
+          [
+            512,
+            3072,
+            "I/2"
+          ],
+          [
+            2048,
+            512,
+            "1"
+          ],
+          [
+            2048,
+            514,
+            "-I"
+          ],
+          [
+            2048,
+            516,
+            "-I/2"
+          ],
+          [
+            2048,
+            1536,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            512,
+            2049,
+            "1/6"
+          ],
+          [
+            2048,
+            513,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          9,
+          12
+        ],
+        "v0": [
+          [
+            512,
+            4096,
+            "1"
+          ],
+          [
+            512,
+            4098,
+            "-I"
+          ],
+          [
+            512,
+            4100,
+            "-I/2"
+          ],
+          [
+            512,
+            5120,
+            "I/2"
+          ],
+          [
+            4096,
+            512,
+            "1"
+          ],
+          [
+            4096,
+            514,
+            "-I"
+          ],
+          [
+            4096,
+            516,
+            "-I/2"
+          ],
+          [
+            4096,
+            1536,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            512,
+            4097,
+            "1/6"
+          ],
+          [
+            4096,
+            513,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          9,
+          13
+        ],
+        "v0": [
+          [
+            512,
+            8192,
+            "1"
+          ],
+          [
+            512,
+            8194,
+            "-I"
+          ],
+          [
+            512,
+            8196,
+            "-I/2"
+          ],
+          [
+            512,
+            9216,
+            "I/2"
+          ],
+          [
+            8192,
+            512,
+            "1"
+          ],
+          [
+            8192,
+            514,
+            "-I"
+          ],
+          [
+            8192,
+            516,
+            "-I/2"
+          ],
+          [
+            8192,
+            1536,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            512,
+            8193,
+            "1/6"
+          ],
+          [
+            8192,
+            513,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          10,
+          11
+        ],
+        "v0": [
+          [
+            2,
+            2048,
+            "-1/2"
+          ],
+          [
+            2,
+            2050,
+            "I/2"
+          ],
+          [
+            2,
+            2052,
+            "I/4"
+          ],
+          [
+            2,
+            3072,
+            "-I/4"
+          ],
+          [
+            4,
+            2048,
+            "-1/8"
+          ],
+          [
+            4,
+            2050,
+            "I/8"
+          ],
+          [
+            4,
+            2052,
+            "I/16"
+          ],
+          [
+            4,
+            3072,
+            "-I/16"
+          ],
+          [
+            1024,
+            2048,
+            "-9/8"
+          ],
+          [
+            1024,
+            2050,
+            "9*I/8"
+          ],
+          [
+            1024,
+            2052,
+            "9*I/16"
+          ],
+          [
+            1024,
+            3072,
+            "-9*I/16"
+          ],
+          [
+            2048,
+            2,
+            "-1/2"
+          ],
+          [
+            2048,
+            4,
+            "-1/8"
+          ],
+          [
+            2048,
+            6,
+            "-I/8"
+          ],
+          [
+            2048,
+            1024,
+            "9/8"
+          ],
+          [
+            2048,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            2048,
+            1028,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            2049,
+            "-1/12"
+          ],
+          [
+            4,
+            2049,
+            "-1/48"
+          ],
+          [
+            1024,
+            2049,
+            "-3/16"
+          ],
+          [
+            2048,
+            3,
+            "-1/12"
+          ],
+          [
+            2048,
+            5,
+            "-1/48"
+          ],
+          [
+            2048,
+            1025,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          10,
+          12
+        ],
+        "v0": [
+          [
+            2,
+            4096,
+            "-1/2"
+          ],
+          [
+            2,
+            4098,
+            "I/2"
+          ],
+          [
+            2,
+            4100,
+            "I/4"
+          ],
+          [
+            2,
+            5120,
+            "-I/4"
+          ],
+          [
+            4,
+            4096,
+            "-1/8"
+          ],
+          [
+            4,
+            4098,
+            "I/8"
+          ],
+          [
+            4,
+            4100,
+            "I/16"
+          ],
+          [
+            4,
+            5120,
+            "-I/16"
+          ],
+          [
+            1024,
+            4096,
+            "-9/8"
+          ],
+          [
+            1024,
+            4098,
+            "9*I/8"
+          ],
+          [
+            1024,
+            4100,
+            "9*I/16"
+          ],
+          [
+            1024,
+            5120,
+            "-9*I/16"
+          ],
+          [
+            4096,
+            2,
+            "-1/2"
+          ],
+          [
+            4096,
+            4,
+            "-1/8"
+          ],
+          [
+            4096,
+            6,
+            "-I/8"
+          ],
+          [
+            4096,
+            1024,
+            "9/8"
+          ],
+          [
+            4096,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            4096,
+            1028,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            4097,
+            "-1/12"
+          ],
+          [
+            4,
+            4097,
+            "-1/48"
+          ],
+          [
+            1024,
+            4097,
+            "-3/16"
+          ],
+          [
+            4096,
+            3,
+            "-1/12"
+          ],
+          [
+            4096,
+            5,
+            "-1/48"
+          ],
+          [
+            4096,
+            1025,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          10,
+          13
+        ],
+        "v0": [
+          [
+            2,
+            8192,
+            "-1/2"
+          ],
+          [
+            2,
+            8194,
+            "I/2"
+          ],
+          [
+            2,
+            8196,
+            "I/4"
+          ],
+          [
+            2,
+            9216,
+            "-I/4"
+          ],
+          [
+            4,
+            8192,
+            "-1/8"
+          ],
+          [
+            4,
+            8194,
+            "I/8"
+          ],
+          [
+            4,
+            8196,
+            "I/16"
+          ],
+          [
+            4,
+            9216,
+            "-I/16"
+          ],
+          [
+            1024,
+            8192,
+            "-9/8"
+          ],
+          [
+            1024,
+            8194,
+            "9*I/8"
+          ],
+          [
+            1024,
+            8196,
+            "9*I/16"
+          ],
+          [
+            1024,
+            9216,
+            "-9*I/16"
+          ],
+          [
+            8192,
+            2,
+            "-1/2"
+          ],
+          [
+            8192,
+            4,
+            "-1/8"
+          ],
+          [
+            8192,
+            6,
+            "-I/8"
+          ],
+          [
+            8192,
+            1024,
+            "9/8"
+          ],
+          [
+            8192,
+            1026,
+            "-7*I/8"
+          ],
+          [
+            8192,
+            1028,
+            "-I/2"
+          ]
+        ],
+        "g": [
+          [
+            2,
+            8193,
+            "-1/12"
+          ],
+          [
+            4,
+            8193,
+            "-1/48"
+          ],
+          [
+            1024,
+            8193,
+            "-3/16"
+          ],
+          [
+            8192,
+            3,
+            "-1/12"
+          ],
+          [
+            8192,
+            5,
+            "-1/48"
+          ],
+          [
+            8192,
+            1025,
+            "3/16"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 56
+      },
+      {
+        "base_pair": [
+          11,
+          12
+        ],
+        "v0": [
+          [
+            2048,
+            4096,
+            "-1"
+          ],
+          [
+            2048,
+            4098,
+            "I"
+          ],
+          [
+            2048,
+            4100,
+            "I/2"
+          ],
+          [
+            2048,
+            5120,
+            "-I/2"
+          ],
+          [
+            4096,
+            2048,
+            "1"
+          ],
+          [
+            4096,
+            2050,
+            "-I"
+          ],
+          [
+            4096,
+            2052,
+            "-I/2"
+          ],
+          [
+            4096,
+            3072,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            2048,
+            4097,
+            "-1/6"
+          ],
+          [
+            4096,
+            2049,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          11,
+          13
+        ],
+        "v0": [
+          [
+            2048,
+            8192,
+            "-1"
+          ],
+          [
+            2048,
+            8194,
+            "I"
+          ],
+          [
+            2048,
+            8196,
+            "I/2"
+          ],
+          [
+            2048,
+            9216,
+            "-I/2"
+          ],
+          [
+            8192,
+            2048,
+            "1"
+          ],
+          [
+            8192,
+            2050,
+            "-I"
+          ],
+          [
+            8192,
+            2052,
+            "-I/2"
+          ],
+          [
+            8192,
+            3072,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            2048,
+            8193,
+            "-1/6"
+          ],
+          [
+            8192,
+            2049,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      },
+      {
+        "base_pair": [
+          12,
+          13
+        ],
+        "v0": [
+          [
+            4096,
+            8192,
+            "-1"
+          ],
+          [
+            4096,
+            8194,
+            "I"
+          ],
+          [
+            4096,
+            8196,
+            "I/2"
+          ],
+          [
+            4096,
+            9216,
+            "-I/2"
+          ],
+          [
+            8192,
+            4096,
+            "1"
+          ],
+          [
+            8192,
+            4098,
+            "-I"
+          ],
+          [
+            8192,
+            4100,
+            "-I/2"
+          ],
+          [
+            8192,
+            5120,
+            "I/2"
+          ]
+        ],
+        "g": [
+          [
+            4096,
+            8193,
+            "-1/6"
+          ],
+          [
+            8192,
+            4097,
+            "1/6"
+          ]
+        ],
+        "leading_outer_coefficient": "0",
+        "generalized_outer_coefficient": "0",
+        "leading_nonzero": false,
+        "generalized_nonzero": false,
+        "vertex_terms": 41
+      }
+    ],
+    "limits": [
+      "No execution of whole historical probes or dense matrix calculation.",
+      "A nonzero constituent does not certify total response, unbounded operator norm or source transfer.",
+      "The general regular third Cauchy data include the generalized vector; modal-amplitude norms alone do not control it uniformly as omega approaches zero.",
+      "Full all-tree cubic histories, pair states and phase-space packet estimate remain required."
+    ]
+  },
+  "analytic": {
+    "checks": 15,
+    "check_names": [
+      "exact regular third divided difference",
+      "positive zero-nu odd kernel",
+      "modal kernel homogeneous degree minus three",
+      "regular odd kernel homogeneous degree minus four",
+      "Lorentzian convolution residue identity",
+      "omega integral primitive",
+      "omega integral exact",
+      "local positive Jordan metric determinant",
+      "local positive Jordan metric PDE",
+      "local positive Jordan exact flow",
+      "fixed-first-input four-variable coarea minor",
+      "native nonzero leading coefficient",
+      "internal commuting compact Dirac control is skew",
+      "fixed spin-frame control is Hermitian",
+      "fixed spin-frame control positive square"
+    ],
+    "coarea_minor": "-24192/13",
+    "modal_kernel": "[(lambda-i nu)(mu-i(omega+nu))(mu+lambda-i omega)]^-1",
+    "odd_kernel": "(2mu+lambda-i nu)/[(lambda-i nu)((mu-i nu)^2+omega^2)((mu+lambda)^2+omega^2)]",
+    "limits": [
+      "Modal component bound does not establish regular Cauchy-data or complete cubic-boundary boundedness.",
+      "Failure of squared-kernel integrability is not failure of the multilinear operator."
+    ]
+  }
+}

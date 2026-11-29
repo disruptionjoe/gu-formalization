@@ -3740,3 +3740,7 @@ consistency workflow.
 ## 2026-11-29 — Compact-invariant states
 
 `explorations/conditional-build/compact-invariant-state-2026-11-29.md` and `lab/process/compact-invariant-state.json`: native quotient, exact normal-current obstruction, homogeneous closed forms and frequency-mixing free survivor.
+
+## 2026-11-29 — Slow-mode and current calibration
+
+`explorations/conditional-build/slow-mode-current-2026-11-29.md` and `lab/process/slow-mode-current.json`: slow-input modal bound, regular-data seam, local-phase forms and calibrated normal controls.

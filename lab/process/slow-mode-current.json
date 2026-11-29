@@ -1,0 +1,201 @@
+{
+  "program_target": "LB-CLASS slow-mode-current; secondary X-P1-P2",
+  "tier": "T1",
+  "expected_delta": "Test the uncovered slow-input CW corner and the background-independent positive-state premise without repeating prior anomaly or module calculations.",
+  "actual_delta": "A full-dimensional local L2 bound clears the forced off-band slow-input modal constituent; native generalized data expose an unresolved stronger kernel. Local-phase form locality and a calibrated three-control PSD exclusion are proved, with single-control and proper-subspace survivors.",
+  "class_covered": "Selected frozen printed low-Phi K95 kappa12 packet classes; separately the completed K95 fermion carrier with a fixed closed positive form and specified local connection controls.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "SC-ACT-02 p45 eq9.8 supplies the printed equation, not this nonlocal completion. The completed fermion operator, fixed positive form and physical admission of all normal spin-frame profiles are not selected by source independent barred fields or SC-FER-06."
+  },
+  "kill_condition": "Only a full native nonadmissible boundary output would exclude the tested CW completion. The three-control PSD exclusion closes a fixed-background form class, not a source-required physical rule.",
+  "schema_version": "1.0",
+  "created": "2026-11-29",
+  "basis_revision": "f626e4813e4523624cfca8881b83ad90231c7f61",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/slow-mode-current-2026-11-29.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source-selected full interacting physical state/domain/current; low-Phi future completion and completed fermion carrier are conditional, with no common wedge/fermion/CW intertwiner.",
+  "class_C_representativeness": "Declared printed frozen and completed-fermion classes only; not exhaustive or source-necessary class C.",
+  "results": {
+    "cw_modal": "Actual a=-1 slow input, inner/outer a1 thresholds. Four-invariant coarea minor -24192/13 and exact kernel integral give local trilinear L2 for forced off-band12 signed-modal constituent; both signs and independent off-band decays covered. Not all cubic histories.",
+    "cw_regular": "Actual slow Jordan chains for66 transverse seeds. Nonzero receiver2088960/13 for one native constituent. Regular third initial data bring degree-4 odd kernel; ordinary regular-state norm and inner-center histories unresolved. Scalar squared-kernel divergence is not an operator counterexample.",
+    "locality": "Closed fixed forms invariant under all local scalar phases are position-multiplier forms, possibly unbounded and on measurable subbundle ranges.",
+    "controls": "C4(T45),C0(T46),C0(T56) admit no nonzero common PSD form on full1920 carrier. No free-M assumption. A singleC admits rank256 PSD; a proper256 subbundle passes thethree but leaks under N1. Ordinary fixed-coframe Dirac normal-spin control fails too."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Slow off-band modal constituent localL2 bound",
+      "Actual slow regular Jordan chain and nonzero native coupling",
+      "Closed local-phase form locality",
+      "Sufficient three-control full-carrier PSD exclusion with comparator/subspace controls"
+    ],
+    "RULED_OUT": [
+      "Nonzero fixed full-carrier PSD form under the three specified completed spin-frame controls"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Complete regular-Cauchy-data cubic norm including inner-center histories",
+      "Full nonlinear CW constraint/history inverse",
+      "Source-selected physical positivity/current/domain and source independent-bar law",
+      "Common cross-sector observer rule satisfying R1-R8"
+    ]
+  },
+  "survivors": [
+    "Off-band slow signed-modal boundary term",
+    "Rank256 PSD for one normal vertex",
+    "Proper256 subbundle positive for threecontrols, but not full horizontal dynamics",
+    "Connection-dependent or moving geometry/form/current/domain prescriptions outside the fixed-form class"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged at its original candidate scope. Tested modal topology and control forms are not adopted physical rules."
+  },
+  "selection": {
+    "mandatory_basis": "Counter170 ordinary B; prior T1 accepted; listed priority packets done/blocked. LB-CLASS slow-mode-current, secondary X-P1-P2.",
+    "reuse_delta": "Previous cubic theorem excluded slow a=-1 input; prior compact-module theorem assumed stationary Fourier fibres. This wave treats actual slow input and fixed local connection profiles independently of free evolution.",
+    "source_relevance": "Printed endpoint evidence is closer to source than arbitrary off-shell descriptor perturbations; physical future domain remains unselected. Spin-frame no-go is calibrated and not source evidence.",
+    "shared_prerequisite": "Admissible state/current/domain across interactions; bosonic/fermion owners still separate.",
+    "outcomes": "Modal bound preserves completion component; regular-state gap becomes exact. Three-control exclusion limits fixed fullcarrier forms; comparator failure prevents physical overclaim.",
+    "strongest_alternative": "Nonlinear descriptor rank stability on an admitted background, not arbitrary off-shell B.",
+    "remaining_cost": "One exact structural wave plus internal T1 acceptance. No full dense spectrum or new physical rule.",
+    "forecast_vs_actual": "Slow input did not produce the anticipated cheap kill: retained decay and actual coarea restore a modal bound. Regular data are genuinely stronger, but failed sufficient estimate is not a falsification. Normal controls yielded a quick no-go whose Dirac comparator and proper-subspace controls sharply limit relevance."
+  },
+  "council_disposition": {
+    "anomaly": "Already owned ordinary local/RS and ordinary-spin classes; missing native physical tuple, no repeat census.",
+    "calibration": "Ordinary Dirac internal-gauge control passes; fixed-frame normal-spin control fails. Do not treat the latter requirement as necessary for all physical Dirac/GU constructions.",
+    "bold_conjecture": "Existing one-sided completion attacked at uncovered slowedge; actual state-rule class tested, no new chosen coupling.",
+    "internal_review": "Two separate specialists and source-first hostile reviewer; no outside-review waiting dependency.",
+    "compute": "Exact15slot Clifford factorization plus actual sparse fullsymbol action replaces dense1920 or229376 spectra.",
+    "process": "Use existing assumptions, progressmap and reuseindex; no new process/schedule/governance."
+  },
+  "follow_through": {
+    "consumed": [
+      "Treating the old trace third input as capable of reaching zero in the common CW band",
+      "Inferring L2 failure from divergent fixed-output or squared-kernel estimate",
+      "Applying frozen Jordan positivity to arbitrary position-dependent forms",
+      "Calling three sufficient controls minimal",
+      "Promoting fixed-normal-spin norm failure to a physical gauge or GU obstruction"
+    ],
+    "next": "Counter171 normal LC-BETS: select active bet by remaining time under rule2. For the next eligible B slot, the exact CW slow regular-data/inner-center multiscale estimate outranks another fixed positive-matrix census. A fixed-form normal-spin failure also occurs for Dirac and cannot be used as a physical GU kill. Reuse the modal bound, actual generalized chain and proper-subspace control; test a common interacting source-grounded domain only with its current and moving-background bridge.",
+    "revival": "A full regular-state multiscale estimate or factorized native packet countersequence including center histories; alternatively a source-grounded profile-dependent state/current law with actual common domain."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+      "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+      "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
+    },
+    {
+      "ref": "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+      "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966"
+    },
+    {
+      "ref": "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+      "sha256": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
+    },
+    {
+      "ref": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "sha256": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988"
+    },
+    {
+      "ref": "tests/program-focus/printed_equation_jets_symbol_probe.py",
+      "sha256": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8"
+    },
+    {
+      "ref": "tests/program-focus/source_action_deep_algebra.py",
+      "sha256": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598"
+    },
+    {
+      "ref": "tests/program-focus/cw_fullsystem_domain_probe.py",
+      "sha256": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d"
+    },
+    {
+      "ref": "lab/process/cw-fullsystem-domain-certificates.json",
+      "sha256": "8ede03f10d6bd28570a3028eb5c320d297de67a827d8b51c545ee5da76314be5"
+    },
+    {
+      "ref": "tests/program-focus/compact_invariant_state_probe.py",
+      "sha256": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/slow_mode_current_probe.py",
+    "certificate_ref": "lab/process/slow-mode-current-certificates.json",
+    "checks": 740,
+    "replay": "PASS final deterministic certificate byte-identical",
+    "lean_ref": "Lean/GUFormalization/SlowModeCurrent.lean",
+    "lean_count": 11,
+    "lean_status": "PASS no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-29-slow-mode-current-review.md",
+    "reviews": [
+      {
+        "reviewer": "sm_control_review",
+        "role": "Independent closed-form and exact-control specialist, sections3-4",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/slow-mode-current-2026-11-29.md": "87939b5cfbdc3e2a764fdc07e27e7eb049fe1662bb2b4e3194f0a24d9ad96bbd",
+          "tests/program-focus/slow_mode_current_probe.py": "24c06d98148929e1c066cdd00bdb5e7cda4d7617d8c5474a395b2a1e00348f6f",
+          "lab/process/slow-mode-current-certificates.json": "6ab963a1bad9411eed9a7343d4d933d47f0f37bcb2f24482f03b25799f36d544",
+          "Lean/GUFormalization/SlowModeCurrent.lean": "eb2a853ecff8315516eb6b603cd3f8c12b35949a0ca94c6332d1a539af907c2e",
+          "lab/process/slow-mode-current.json#scientific_payload": "7865f3a34f1f46d29fa10bac2c286a14d4324f927e2ad3bc1bca3a9dfc78d16e"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five frozen hashes. Root serialized full exact replay, Lean and gates."
+      },
+      {
+        "reviewer": "sm_cw_review",
+        "role": "Independent PDE/coarea and slow-boundary specialist, section2",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/slow-mode-current-2026-11-29.md": "87939b5cfbdc3e2a764fdc07e27e7eb049fe1662bb2b4e3194f0a24d9ad96bbd",
+          "tests/program-focus/slow_mode_current_probe.py": "24c06d98148929e1c066cdd00bdb5e7cda4d7617d8c5474a395b2a1e00348f6f",
+          "lab/process/slow-mode-current-certificates.json": "6ab963a1bad9411eed9a7343d4d933d47f0f37bcb2f24482f03b25799f36d544",
+          "Lean/GUFormalization/SlowModeCurrent.lean": "eb2a853ecff8315516eb6b603cd3f8c12b35949a0ca94c6332d1a539af907c2e",
+          "lab/process/slow-mode-current.json#scientific_payload": "7865f3a34f1f46d29fa10bac2c286a14d4324f927e2ad3bc1bca3a9dfc78d16e"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five frozen hashes. Root serialized full exact replay, Lean and gates."
+      },
+      {
+        "reviewer": "sm_source_hostile",
+        "role": "Source-first hostile reviewer; later evidence inspection exposed embedded council_disposition",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/slow-mode-current-2026-11-29.md": "87939b5cfbdc3e2a764fdc07e27e7eb049fe1662bb2b4e3194f0a24d9ad96bbd",
+          "tests/program-focus/slow_mode_current_probe.py": "24c06d98148929e1c066cdd00bdb5e7cda4d7617d8c5474a395b2a1e00348f6f",
+          "lab/process/slow-mode-current-certificates.json": "6ab963a1bad9411eed9a7343d4d933d47f0f37bcb2f24482f03b25799f36d544",
+          "Lean/GUFormalization/SlowModeCurrent.lean": "eb2a853ecff8315516eb6b603cd3f8c12b35949a0ca94c6332d1a539af907c2e",
+          "lab/process/slow-mode-current.json#scientific_payload": "7865f3a34f1f46d29fa10bac2c286a14d4324f927e2ad3bc1bca3a9dfc78d16e"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five frozen hashes. Root serialized full exact replay, Lean and gates."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Exact rational Clifford/scalar controls and native sparse replay;11finiteLean cores only. Closed-form/coarea/PDE-domain and source arguments reviewed prose."
+  },
+  "effect_line": "Applied native slowedge and fixed-form calibration evidence under Joe28 mission. No source/ledger/pillar verdict, choice, governance or schedule change; later automation effect not yet observed."
+}

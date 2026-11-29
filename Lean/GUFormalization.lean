@@ -235,3 +235,5 @@ import GUFormalization.CosmoCanonicalRule
 import GUFormalization.SourceLayerStateClosure
 
 import GUFormalization.CompactInvariantState
+
+import GUFormalization.SlowModeCurrent

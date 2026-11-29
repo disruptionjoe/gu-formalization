@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 85,
+      "runs": 86,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 170,
+    "count": 171,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4307,6 +4307,15 @@
       "counter_after": 170,
       "lane": "LB-CLASS",
       "selection": "Actual compact module, positive quotient and normal-interaction obstruction; homogeneous closed forms and native frequency-mixing control."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "slow-mode-current",
+      "counter_before": 170,
+      "counter_after": 171,
+      "lane": "LB-CLASS",
+      "selection": "Slow printed-CW edge and calibrated local positive-form domain; bets unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7377,6 +7386,11 @@
       "reference_ref": "lab/process/compact-invariant-state.json",
       "status": "scoped physical-rule constraints and survivors, no new physical choice",
       "remaining": "Source-selected state/domain, physical interaction admission, readout and independent-bar realization; no common wedge/fermion/CW owner."
+    },
+    "slow_mode_current_2026_11_29": {
+      "reference_ref": "lab/process/slow-mode-current.json",
+      "status": "Scoped modal survivor and fixedform exclusion with controls; no new physicalchoice",
+      "remaining": "Source-selected full interacting physical state/domain/current; low-Phi future completion and completed fermion carrier are conditional, with no common wedge/fermion/CW intertwiner."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8509,5 +8523,19 @@
     ],
     "next": "Counter170 ordinary B. Compare an actual nonlocal/domain rule that survives the identified normal-vertex/current obstruction with the uncovered printed full-system CW generated-frequency/nonlinear descriptor-history edge. Reuse the exact horizontal quotient and module classification; do not repeat compact algebra, anomaly multiplicities or the canceled quadratic/cubic pole. A wedge/fermion/CW combination requires an owned intertwiner. Counter171 retains normal LC cadence.",
     "verdict_effect": "No source, scientific matrix cell, canon, ledger or pillar verdict change."
+  },
+  "slow_mode_current_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A full-dimensional local L2 bound clears the forced off-band slow-input modal constituent; native generalized data expose an unresolved stronger kernel. Local-phase form locality and a calibrated three-control PSD exclusion are proved, with single-control and proper-subspace survivors.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-02 p45 eq9.8 supplies the printed equation, not this nonlocal completion. The completed fermion operator, fixed positive form and physical admission of all normal spin-frame profiles are not selected by source independent barred fields or SC-FER-06."
+    },
+    "evidence": [
+      "explorations/conditional-build/slow-mode-current-2026-11-29.md",
+      "lab/process/slow-mode-current.json"
+    ],
+    "next": "Counter171 normal LC-BETS: select active bet by remaining time under rule2. For the next eligible B slot, the exact CW slow regular-data/inner-center multiscale estimate outranks another fixed positive-matrix census. A fixed-form normal-spin failure also occurs for Dirac and cannot be used as a physical GU kill. Reuse the modal bound, actual generalized chain and proper-subspace control; test a common interacting source-grounded domain only with its current and moving-background bridge.",
+    "verdict_effect": "No source,scientific-cell,canon,ledger or pillar verdict change."
   }
 }

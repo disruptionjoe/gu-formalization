@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-29 — Slow modes and fixed-form calibration
+
+[Result](explorations/conditional-build/slow-mode-current-2026-11-29.md) · [Evidence](lab/process/slow-mode-current.json). A native slow signed-modal cubic constituent remains locally L2 bounded; regular Cauchy data require a stronger estimate. Local phase invariance determines form locality. Three normal/spin controls exclude a fixed full-carrier PSD form, with a Dirac false-positive calibration and proper-subspace survivor. Exact probe and11 finite Lean cores; no source or ledger verdict change.
+
 ## 2026-11-29 — Compact-invariant states and positive-rule boundaries
 
 [Result](explorations/conditional-build/compact-invariant-state-2026-11-29.md) · [Evidence](lab/process/compact-invariant-state.json). An exact horizontal Dirac quotient survives positive compact bookkeeping with changed readout; a native normal compact vertex breaks its extension. Closed homogeneous forms are multipliers, while an actual nonhomogeneous positive free form has current-domain and origin costs. Exact certificates and16 finite Lean cores; acceptance details in evidence. No source or ledger verdict change.
