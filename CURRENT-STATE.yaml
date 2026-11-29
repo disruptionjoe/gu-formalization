@@ -1,10 +1,10 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 890c42115b7fb5dcc6496312b0c08e946a9abc39
+revision_basis: 8dd0eb9480cdcff576204a6705edf84d7afde1eb
 program_focus:
-  version: 2026-11-27-v3
-  authority: joe_direct_chat_2026_11_27_k
+  version: 2026-11-29-v1
+  authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
   - lab/process/work-packets/quick-win-sequence-2026-11-27.md
   - lab/process/work-packets/source-required-class-tests-2026-11-24.md
@@ -75,6 +75,10 @@ program_focus:
   - source_bridge (proved, conditional or absent, with reason)
   - reuse/decision record per lab/methods/research-reuse-and-calibration.md (one compact record, no duplicate
     ledger)
+  - 'observer_readout_premise: name retained modes/domain, fixed or moving views, pairing requirements
+    (positive, conserved or passive), and literal or modified readout. State whether a single view retains
+    every relevant mode and whether individual dynamical autonomy is assumed. For exclusions, name the
+    affected view class and surviving partial/moving alternatives; use not applicable elsewhere.'
   postflight_required:
   - update the matrix or bet file (status, evidence, lane_state counters)
   - one line of actual_delta, or "none"
@@ -85,6 +89,10 @@ program_focus:
     pinned program_focus section, never above it (program_focus_audit.py fails otherwise)
   - record actual versus expected delta/cost, covered successors and survivors in existing wave evidence;
     update the reuse index only for changed coverage
+  - 'linkage: in existing wave evidence, shared objects (reference, displacement elimination, Shiab member,
+    section contraction, CW/arrow rule, quotient) -> affected ledger/pillar items, with ESTABLISHED,
+    RULED OUT or NOT MODELED / UNDETERMINED status and evidence pointers; record conflicts or none.
+    This line adds no separate ledger or scientific credit.'
   kitem_frontmatter: Every new explorations/conditional-build/*-YYYY-MM-DD.md result dated 2026-11-09
     or later carries program_target (matrix cell such as P3xglobal_index, intersection such as X-P1-P2,
     bet id, or LB-CLASS task), tier (T1, T2 or T3), expected_delta and actual_delta in its frontmatter.

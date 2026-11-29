@@ -2,7 +2,7 @@
 title: "GU Objects: Geometer and Physics Construction Routing"
 status: active_research
 doc_type: object-routing-authority
-updated_at: "2026-10-05"
+updated_at: "2026-11-29"
 ---
 
 # GU objects: the geometer's construction vs the physics default (read before attacking any GU object)
@@ -26,6 +26,10 @@ bridge. These reminders constrain inference, not permission to continue work.
   `Y=Met(X)`; the fibre is symmetric metric variations, not exterior grades.
   Native Frobenius trace reversal uses `lambda=1/2`; matching signature at
   `lambda=1` does not match coefficients.
+  On a Lorentz four-metric fibre, `K_g(g,g)=4-(1/2)16=-4`; the
+  trace-orthogonal traceless complement has signature `(6,3)`, giving `(6,4)`.
+  This fibre-tangent sign is neither a gauge identity nor a signed integration
+  measure, and is distinct from a tachyonic mass sign.
   [Normalization](explorations/gimmel-dewitt-normalization-ledger-2026-07-20.md);
   [14D type distinction](explorations/geometry-curvature-emergence/graded-exterior-bundle-14d-comparator-2026-07-26.md).
 
@@ -40,12 +44,22 @@ bridge. These reminders constrain inference, not permission to continue work.
 - **T03 Trace reversal and gravity.** Vertical Frobenius, ambient Einstein
   and observed Einstein traces are different maps. Full-`II` norm and
   a Gauss-identity curvature term do not establish physical Einstein dynamics.
+  The leading K95 wedge class has no pure local Weyl gauge identity at the
+  stated coefficient/positive-reference scope; a negative conformal direction
+  does not authorize deleting it.
+  [Shape and Weyl scope](explorations/conditional-build/wedge-shape-factorization-2026-11-28.md).
   [Three traces](explorations/precontract-wave-0b-trace-reversal-robustness-2026-08-05.md);
   [Scoped norm result](explorations/conditional-build/selected-moving-k77-vacuum-p2-norm-placement-2026-08-05.md).
 
 - **T04 Observation and transport.** Section pullback is contraction, not
   arbitrary projection. Equal dimensions do not supply a natural map;
   ambient gamma kernels need not descend. Prove the relevant intertwining.
+  Reduced 4D gravity sourced by an ordinary minimally coupled monopole tests
+  that imported source, not GU-native matter. A native comparison needs the
+  same-owner current-to-stress, section-contraction and source/detector maps;
+  source-native matching remains a separate burden.
+  [Static source scope](explorations/conditional-build/wedge-static-gravity-2026-11-28.md);
+  [Required material matching](explorations/conditional-build/wedge-material-matching-2026-11-28.md).
   [Observation obstruction](explorations/source-native-spin64-observation-sector-obstruction-2026-08-30.md).
 
 - **T05 Generations and labels.** SC-GEN-01 DISAVOWS three simply repeated
@@ -123,6 +137,13 @@ bridge. These reminders constrain inference, not permission to continue work.
   proves inconsistency nor clears ghosts. SC-META-53 remains UNCERTAIN.
   Invariant positive physical dynamics, functional measure and regulator
   require more than finite pairings/determinants.
+  Distinguish a global, possibly indefinite native state from a partial positive
+  view/quotient. A global-positive-view exclusion is not an exclusion of that
+  state or all partial/moving views; state the retained modes, readout and
+  autonomy premises. Summed quotient norms differ from extensions preserving
+  local restriction forms. Joint information coverage is separate from overlap
+  agreement; moving readouts may transport the target observable too.
+  [Joint views and exact limits](explorations/conditional-build/joint-view-cover-2026-11-29.md).
   [Probability boundary](explorations/conditional-build/k1032-k1031-indefinite-born-obstruction-2026-10-04.md);
   [Functional measure boundary](explorations/conditional-build/k130-k129-compact-cylindrical-gauss-pairing-fock-measure-boundary-wave-2026-09-07.md).
 

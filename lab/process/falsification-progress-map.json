@@ -1,8 +1,78 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "890c42115b7fb5dcc6496312b0c08e946a9abc39",
+  "basis_revision": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
+  "recurring_structural_findings": {
+    "scope": "Pointers to conditional-build evidence, not new claims, verdicts or a joint-sector theorem. Each owner retains its grade, premises and SOURCE/GU* bridge; discovery-bet evidence remains nonabsorbed unless separately rederived under the existing process.",
+    "readout_positivity_domain_compatibility": {
+      "ESTABLISHED": "Different scoped conflicts involve wedge passive quotients, the 2+1 same-pairing current, canonical/future-bounded modes, compact quotients, fixed interaction-stable domains and inter-view transfer. They do not all assume the same global positive observer. Joint native partial summaries can recover an interaction output; a third detects the tested chain. The free receiver hull is proper.",
+      "RULED_OUT": "Only the exact combinations of retained states, forms, readouts, current and domain premises excluded by each cited owner; no general global-state or partial-view exclusion.",
+      "NOT_MODELED_UNDETERMINED": "A source-selected physical partial/moving view family with compatible interactions and currents; a common CW/wedge/fermion gluing rule or native discrete contextuality class.",
+      "evidence": [
+        "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+        "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+        "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+        "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+        "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+        "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+        "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+        "explorations/conditional-build/joint-view-cover-2026-11-29.md"
+      ]
+    },
+    "wedge_classical_status": {
+      "scope": "Leading K95 positive-reference reduced metric class, with the specific matter/clock, domain and background premises of each owner; not the full parent or source GU.",
+      "ESTABLISHED": "Tensor growth and absence of tunable Hubble-to-scalar scale separation in the linked positive conformal-moment class. With conserved total NEC matter in the declared flat FLRW dictionary, every contiguous matter-like interval with epsilon in [7/5,8/5] lasts less than 0.827 e-fold, uniformly in positive coefficients, state and Hubble scale.",
+      "RULED_OUT": "Uniform arbitrarily-short-scale Newton correspondence for the ordinary minimal monopole in the declared full reduced equation; exact matching for the separately declared low-jet source family. These are not finite-distance data exclusions or native-matter verdicts.",
+      "NOT_MODELED_UNDETERMINED": "Viable native matter/stress/readout matching, full-parent correspondence and physical reduction validity. Retained displacement (frozen order at most four), non-positive/observer-dependent/anomalous references, altered full-fibre reduction and the full parent remain scoped alternatives, not demonstrated rescues. Independent-Lambda and slow particular-response controls retain their own limits.",
+      "evidence": [
+        "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+        "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+        "explorations/conditional-build/native-matter-order-2026-11-28.md",
+        "explorations/conditional-build/wedge-matter-duration-2026-11-28.md",
+        "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+        "explorations/conditional-build/wedge-eft-control-2026-11-28.md",
+        "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+        "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md",
+        "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md"
+      ]
+    },
+    "CW_rule": {
+      "ESTABLISHED": "Global finite-loss compatible-state lifting for the selected frozen printed low-Phi bosonic descriptor; a local L2 bound for the isolated three-packet cubic cross-output with retained pair-state freedoms.",
+      "NOT_MODELED_UNDETERMINED": "Full nonlinear closure and a common physical current/readout law; this is not observer gluing or transfer to wedge gravity or fermions without an intertwiner.",
+      "evidence": [
+        "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+        "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+        "explorations/conditional-build/joint-view-cover-2026-11-29.md"
+      ]
+    },
+    "ordinary_spin_anomaly": {
+      "ESTABLISHED": "Trivial ordinary-spin standard complex determinant global anomaly for the declared four-dimensional Spin(6,4) representation class whose compact reduction extends to Spin(10), including the stated stable tangent twists.",
+      "RULED_OUT": "The old compact pi4 rationale for the noncompact parity conclusion; the corrected extension argument is the owner.",
+      "NOT_MODELED_UNDETERMINED": "The full U(64,64), native physical quotient, Pfaffian and fourteen-dimensional source anomaly theory.",
+      "evidence": [
+        "explorations/conditional-build/cubic-global-check-2026-11-28.md"
+      ]
+    },
+    "observer_rule_requirements": {
+      "status": "NOT MODELED / UNDETERMINED as a joint physical rule; requirements to reconcile, not adopted laws or eight independent proven constraints.",
+      "draft": [
+        "nonzero Einstein scale",
+        "exclude or physically remove runaway packets",
+        "specified gravity/fermion readout and representative-independent current",
+        "universal matter dressing and reciprocity",
+        "arrow/CW compatibility",
+        "common-reference composition across gravity/gauge/fermions",
+        "overlap agreement",
+        "naturality and perturbation stability"
+      ],
+      "scope": "Requirement owners differ. Verify applicability and redundancy before conjunction or counting; the rule form and its cause/activation remain separate. Joint-cover success does not supply physical admission.",
+      "evidence": [
+        "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+        "explorations/conditional-build/joint-view-cover-2026-11-29.md"
+      ]
+    }
+  },
   "dependencies": [
     {
       "ref": "explorations/conditional-build/bet-cosmology-conservation-descent-2026-11-27.md",
