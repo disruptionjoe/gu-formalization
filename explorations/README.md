@@ -5334,3 +5334,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Analytic shielding
 
 `explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md` and `lab/process/bet-mass-gap-analytic-shielding.json`: joint-rank packet theorem, whole-branch gap controls and nonlinear selector cost.
+
+## 2026-11-28 — Fibre shape coefficients
+
+`explorations/conditional-build/wedge-shape-factorization-2026-11-28.md` and `lab/process/wedge-shape-factorization.json`: native Q4 and product-reference rigidity, correlated escape, scoped Weyl test.

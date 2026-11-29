@@ -5026,6 +5026,70 @@
         "receipt_ref": "lab/process/bet-mass-gap-analytic-shielding.json#verification",
         "scope": "64 exact finite controls;15 finiteLean; analytic/packet arguments reviewed prose; native vertex inherited."
       }
+    },
+    {
+      "id": "wedge-shape-factorization-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+      "tested_statement": "Exact general curvature-square coefficient; positive product-reference rigidity with correlated countercontrol; pure local Weyl deletion excluded in the leading metric class",
+      "signature": {
+        "object": "Native Q4 shape and reference rigidity",
+        "carrier": "K95 ambient metric, primitive base jets, positive product references",
+        "convention": "lambda1/2 trace reversal; tensor moments not physical action variation",
+        "class": "Owned leading order-h K95 wedge connection-metric functional; algebraic curvature jets and finite positive scale-shape product references on the zero-shift rotational family; ordinary metric-only local Weyl variation at coefficient level and for nonzero positive conformal-reference reductions",
+        "premises": [
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/sources/source-claim-register.yaml",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+          "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+          "explorations/hardening/uv-gravity-claim-grade-and-overlap-audit-2026-08-23.md",
+          "explorations/H61a-rank2-verdict-and-convergence-2026-07-11.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-shape-factorization.json#status",
+      "source_bridge_ref": "lab/process/wedge-shape-factorization.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-shape-factorization-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_shape_factorization_probe.py",
+        "Lean/GUFormalization/WedgeShapeFactorization.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-shape-factorization.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-shape-factorization.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+            "sha256": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7"
+          },
+          {
+            "path": "tests/program-focus/wedge_shape_factorization_probe.py",
+            "sha256": "bf0f178d07f748ff7bf3aa7566faa1d32fb92865c25bad5a677f0d1cedf2206a"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeShapeFactorization.lean",
+            "sha256": "7509fa677dc2651701f20a59bb45eeddbcf61beec9facd8f2a8055806c0072bd"
+          },
+          {
+            "path": "lab/process/wedge-shape-factorization-certificates.json",
+            "sha256": "4cadb4359b64dc740a0a8a4a694b0e2d10856865ca4dd59d907f52cde7a25bae"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_shape_factorization_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-shape-factorization.json#verification",
+        "scope": "65exact controls/replay;16finite Lean; general geometry/integration/source application reviewed prose."
+      }
     }
   ]
 }

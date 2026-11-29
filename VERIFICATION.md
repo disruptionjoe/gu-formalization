@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Fibre shape and gravity coefficients
+
+[Result](explorations/conditional-build/wedge-shape-factorization-2026-11-28.md) · [Evidence](lab/process/wedge-shape-factorization.json). Exact native Q4 has93/8 mixed-curvature contraction. Positive product references restoring the Einstein moment preserve the old temporal ratio only on conformal support; correlated references escape but retainQ6. Pure metric-only Weyl deletion fails; full parent and physical hierarchy remain open.65exact controls/replay,16finiteLean and T1 review. Source and ledger verdicts unchanged.
+
 ## 2026-11-28 — Analytic shielding and whole-branch cost
 
 [Result](explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md) · [Evidence](lab/process/bet-mass-gap-analytic-shielding.json). An analytic packet-complete A1 readout either hides its whole continuum or retains arbitrarily light visible packets. Local whole-branch deletion can give a linear modal gap; unchanged scalar filters retaining the owned trace pair fail quadratic closure.64 exact controls/replay,15 finiteLean cores and T1 review. Nonabsorbed LC evidence; physical quantum gap and source verdict unchanged.

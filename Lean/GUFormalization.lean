@@ -207,3 +207,5 @@ import GUFormalization.WedgeMatterDuration
 import GUFormalization.WedgeMixedSymbol
 
 import GUFormalization.AnalyticShielding
+
+import GUFormalization.WedgeShapeFactorization

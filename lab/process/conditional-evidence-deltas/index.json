@@ -186,6 +186,11 @@
       "delta_id": "GU-WEDGE-MIXED-SYMBOL-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-mixed-symbol-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-SHAPE-FACTORIZATION-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-shape-factorization-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

@@ -1,0 +1,183 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide common-factor inference and the conformal constraint premise before a full-fibre hierarchy calculation",
+  "actual_delta": "Exact general curvature-square coefficient; positive product-reference rigidity with correlated countercontrol; pure local Weyl deletion excluded in the leading metric class",
+  "class_covered": "Owned leading order-h K95 wedge connection-metric functional; algebraic curvature jets and finite positive scale-shape product references on the zero-shift rotational family; ordinary metric-only local Weyl variation at coefficient level and for nonzero positive conformal-reference reductions",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source supplies the geometric/action grammar but not this wedge realization, finite reference, physical reduction or quotient; no source-wide exclusion follows"
+  },
+  "kill_condition": "Close common-multiplier inference and unchanged temporal curvature-square ratio under the stated positive product-reference Einstein-moment condition; not general full-fibre hierarchy or GU",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "993a7a678799c553cbde17bdc4f323c7dbe5f547",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source-selected finite reference, complete variation/physical reduction, current and quotient; coefficient matching does not establish a physical Einstein regime.",
+  "class_C_representativeness": "Quantified existing leading K95 GU* metric/reference subfamily, not a full C width witness or source necessity.",
+  "results": {
+    "general_Q4": "tr(y^-1 Ric y^-1 Ric)+(5/2)r_y\u00b2+(93/8)O_y; vertical trace annihilation fixes coefficient.",
+    "homogeneity": "Density-weighted Einstein,Q4,Q6 scale as s,1,s^-1, with distinct tensor shape maps; logarithmic native integrals divergent.",
+    "product_rigidity": "y=s diag(-u\u00b3,u^-1,u^-1,u^-1), positive product lambda nu, finite stated moments: Einstein first moment requires int f=0; int(B-11A)=-int D<=0, equality exactly conformal support.",
+    "correlated_escape": "Positive two-atom correlated scale/shape reference can restore both Einstein moment and old temporal Q4 ratio; Q6 remains nonzero. No full operator rescue.",
+    "Weyl_test": "p=phi eta has principal Q4=(51/2)a^-2(Box phi)^2 at y=a eta; for nonzero h excludes pure metric local Weyl identity at coefficient level and nonzero positive conformal-reference reduction only, not arbitrary integrated reference or retained parent.",
+    "history": "H57 native UV headline already failed August23 hardening; H61a gauge wording speculative; no new UV verdict or beta functions."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Different full coefficient maps and complete algebraic Q4",
+      "Positive product-reference rigidity with exact correlated countercontrol",
+      "Nonzero pure metric Weyl principal variation"
+    ],
+    "RULED_OUT": [
+      "Flat intrinsic trace implies universal full-action multiplier",
+      "Offconformal positive product reference preserving Einstein first moment and old temporal ratio11",
+      "Pure metric-only local Weyl deletion at coefficient level and in nonzero positive conformal-reference reductions"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Physical hierarchy and healthy full mass spectrum",
+      "Source-selected finite reference/constraint/state/current/quotient",
+      "Full parent and native quantum transmutation"
+    ]
+  },
+  "survivors": [
+    "Correlated positive scale/shape references; two coefficient conditions insufficient for full reduction",
+    "Shifted, signed, distributional or derivative-dependent reference with complete variation",
+    "Mixed transformations with retained displacement/connection or independent physical constraint",
+    "Native quantum hierarchy only after actual spectrum/action/ghost/regulator/physical quotient"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; controls are not adopted physical references or parameter dimension."
+  },
+  "selection": {
+    "mandatory_basis": "Counter156 ordinary B, no openT1 or ready packet; LB-CLASS existing leading geometry/reference family.",
+    "reuse_delta": "Flat trace/ambient distinction and Q6 reused; new complete Q4, shape rigidity and correlated escape, local Weyl symbol.",
+    "source_relevance": "Tests proposed source-geometric rescue while physical reduction and reference are conditional.",
+    "shared_prerequisite": "One reference/constraint affects gravity, gauge kinetic composition, matter and cosmology.",
+    "strongest_alternative": "Native current/stress bridge if concrete same-owner physical tuple supplied; previous generic source/current re-audits already consumed.",
+    "cost": "One bounded wave;65 exact controls/replay,16 finite Lean,2 specialists+hostile.",
+    "outcomes": "Common factor would close hierarchy in declared class; independent tensor coefficients preserve it with new operator burden; actual constraint could license deletion, nonzero Weyl symbol closes only pure metric identity.",
+    "forecast_vs_actual": "Common-factor shortcut disproved; stronger conditional product rigidity found and correlated countercontrol retained. No hierarchy or mass claim."
+  },
+  "follow_through": {
+    "consumed": [
+      "Assuming intrinsic trace splitting factors the full ambient action",
+      "Carrying old Q4 ratio after positive product shape averaging",
+      "Calling pure local Weyl variation gauge without its identity",
+      "Reviving H57 headline without August hardening",
+      "Universality iff cancellation general assertion"
+    ],
+    "next": "Counter157 ordinary B: compare a concrete same-owner physical stress/readout or joint constraint bridge with another live source-relevant target. Do not tune further arbitrary reference moments or revive parked H57; full-reference continuation requires complete variation/operator and an actual selecting condition. Retained parent remains open; LC at159 unchanged.",
+    "no_loop": "A new physical selection/current/constraint or full-operator discriminator is required before further moment controls."
+  },
+  "dependencies": [
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+      "sha256": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f"
+    },
+    {
+      "ref": "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md",
+      "sha256": "7037bb9d31e05d9966ec05e9d4ca124d0772e5dd3a51295c2904a956b75478bc"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+      "sha256": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428"
+    },
+    {
+      "ref": "explorations/hardening/uv-gravity-claim-grade-and-overlap-audit-2026-08-23.md",
+      "sha256": "8f57765fa70be9a3683d44b9adc26e2a8131137135af8d6cb5364f29052c89a0"
+    },
+    {
+      "ref": "explorations/H61a-rank2-verdict-and-convergence-2026-07-11.md",
+      "sha256": "66de3398304aad1bf04cf024d7cc026711b400e5f751ee007f212412e8c0d857"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/wedge_shape_factorization_probe.py",
+    "certificate_ref": "lab/process/wedge-shape-factorization-certificates.json",
+    "checks": 65,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/WedgeShapeFactorization.lean",
+    "lean_count": 16,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-wedge-shape-factorization-review.md",
+    "reviews": [
+      {
+        "reviewer": "shape_geometry_review",
+        "role": "Native curvature and variational specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7",
+          "tests/program-focus/wedge_shape_factorization_probe.py": "bf0f178d07f748ff7bf3aa7566faa1d32fb92865c25bad5a677f0d1cedf2206a",
+          "Lean/GUFormalization/WedgeShapeFactorization.lean": "7509fa677dc2651701f20a59bb45eeddbcf61beec9facd8f2a8055806c0072bd",
+          "lab/process/wedge-shape-factorization-certificates.json": "4cadb4359b64dc740a0a8a4a694b0e2d10856865ca4dd59d907f52cde7a25bae",
+          "lab/process/wedge-shape-factorization.json#scientific_payload": "cf09d7f033e735078661726dafe482d904dfbe2a57c1c894d43ed79173d629d4"
+        },
+        "scope": "Final4artifact and scientific payload hashes plus9dependencies checked; no heavy rerun. General geometry/measure/physical transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "shape_measure_review",
+        "role": "Positive-reference measure specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7",
+          "tests/program-focus/wedge_shape_factorization_probe.py": "bf0f178d07f748ff7bf3aa7566faa1d32fb92865c25bad5a677f0d1cedf2206a",
+          "Lean/GUFormalization/WedgeShapeFactorization.lean": "7509fa677dc2651701f20a59bb45eeddbcf61beec9facd8f2a8055806c0072bd",
+          "lab/process/wedge-shape-factorization-certificates.json": "4cadb4359b64dc740a0a8a4a694b0e2d10856865ca4dd59d907f52cde7a25bae",
+          "lab/process/wedge-shape-factorization.json#scientific_payload": "cf09d7f033e735078661726dafe482d904dfbe2a57c1c894d43ed79173d629d4"
+        },
+        "scope": "Final4artifact and scientific payload hashes plus9dependencies checked; no heavy rerun. General geometry/measure/physical transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "shape_hostile_review",
+        "role": "Hostile scope reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7",
+          "tests/program-focus/wedge_shape_factorization_probe.py": "bf0f178d07f748ff7bf3aa7566faa1d32fb92865c25bad5a677f0d1cedf2206a",
+          "Lean/GUFormalization/WedgeShapeFactorization.lean": "7509fa677dc2651701f20a59bb45eeddbcf61beec9facd8f2a8055806c0072bd",
+          "lab/process/wedge-shape-factorization-certificates.json": "4cadb4359b64dc740a0a8a4a694b0e2d10856865ca4dd59d907f52cde7a25bae",
+          "lab/process/wedge-shape-factorization.json#scientific_payload": "cf09d7f033e735078661726dafe482d904dfbe2a57c1c894d43ed79173d629d4"
+        },
+        "scope": "Final4artifact and scientific payload hashes plus9dependencies checked; no heavy rerun. General geometry/measure/physical transfer remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite exact BH block, coefficient and countercontrol algebra. General measure equality, geometric application and physical/source scope reviewed prose."
+  },
+  "effect_line": "Applied full tensor coefficient evidence and conformal/UV lineage corrections under Joe28 mission; no policy, schedule, source/ledger/pillar verdict or physical-choice change. Automation effect not yet observed."
+}

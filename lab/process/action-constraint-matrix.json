@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 74,
+      "runs": 75,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 156,
+    "count": 157,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4181,6 +4181,15 @@
       "counter_after": 156,
       "lane": "LC-BETS",
       "selection": "Mandatory active bet with most remaining budget; no scientific matrix/ledger effect."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-shape-factorization",
+      "counter_before": 156,
+      "counter_after": 157,
+      "lane": "LB-CLASS",
+      "selection": "Actual full tensor coefficients and product-reference rigidity; no selected measure or action."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7205,7 +7214,7 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Native mixed source comes with sixth-order gravity; zero-shift positive references cannot cancel it off conformal support. Shifted positive references can cancel temporal part, but fullTT symbol of explicit control retains negative squared-frequency branch. Actual full reference/operator and physical stress/current/state/detector remain unselected.",
+      "remaining": "Distinct Einstein/Q4/Q6 tensor maps; positive product reference restoring Einstein moment changes old temporalQ4 ratio unless conformal. Correlated countercontrol survives but retainsQ6. Actual physical source/readout/reference variation and full operator remain missing; no inherited mass or hierarchy.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
       "material_matching_ref": "lab/process/wedge-material-matching.json",
@@ -7215,7 +7224,8 @@
       "matter_order_ref": "lab/process/native-matter-order.json",
       "matter_duration_ref": "lab/process/wedge-matter-duration.json",
       "cosmology_remaining": "Leading positive-reference conserved-NEC fluid cannot sustain contiguous epsilon[1.4,1.6] beyond0.827 e-fold at any H. Native stress/clock/NEC and parent reduction remain conditional; state-only selection cannot rescue unchanged class.",
-      "mixed_symbol_ref": "lab/process/wedge-mixed-symbol.json"
+      "mixed_symbol_ref": "lab/process/wedge-mixed-symbol.json",
+      "shape_factorization_ref": "lab/process/wedge-shape-factorization.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8193,6 +8203,20 @@
       "lab/process/wedge-mixed-symbol.json"
     ],
     "next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_shape_factorization_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Exact general curvature-square coefficient; positive product-reference rigidity with correlated countercontrol; pure local Weyl deletion excluded in the leading metric class",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source supplies the geometric/action grammar but not this wedge realization, finite reference, physical reduction or quotient; no source-wide exclusion follows"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+      "lab/process/wedge-shape-factorization.json"
+    ],
+    "next": "Counter157 ordinary B: compare a concrete same-owner physical stress/readout or joint constraint bridge with another live source-relevant target. Do not tune further arbitrary reference moments or revive parked H57; full-reference continuation requires complete variation/operator and an actual selecting condition. Retained parent remains open; LC at159 unchanged.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

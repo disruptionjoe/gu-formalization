@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: bac8358984721688efe2de256157c1b9e3ceac68
+revision_basis: 993a7a678799c553cbde17bdc4f323c7dbe5f547
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_shape_factorization_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Exact general curvature-square coefficient; positive product-reference rigidity with correlated
+    countercontrol; pure local Weyl deletion excluded in the leading metric class
+  source_bridge:
+    status: conditional
+    reason: Source supplies the geometric/action grammar but not this wedge realization, finite reference,
+      physical reduction or quotient; no source-wide exclusion follows
+  evidence:
+  - explorations/conditional-build/wedge-shape-factorization-2026-11-28.md
+  - lab/process/wedge-shape-factorization.json
+  next: 'Counter157 ordinary B: compare a concrete same-owner physical stress/readout or joint constraint
+    bridge with another live source-relevant target. Do not tune further arbitrary reference moments or
+    revive parked H57; full-reference continuation requires complete variation/operator and an actual
+    selecting condition. Retained parent remains open; LC at159 unchanged.'
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 bet_mass_gap_analytic_shielding_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Analytic packet-complete shielding is all-or-nothing on the A1 continuum; whole-branch

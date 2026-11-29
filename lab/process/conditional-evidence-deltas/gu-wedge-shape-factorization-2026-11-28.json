@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-SHAPE-FACTORIZATION-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+    "lab/process/wedge-shape-factorization.json"
+  ],
+  "source_disposition": "Source supplies the geometric/action grammar but not this wedge realization, finite reference, physical reduction or quotient; no source-wide exclusion follows",
+  "claim_ceiling": "Exact leading native coefficients and conditional reference/Weyl statements; no full hierarchy, mass, physical constraint or source-GU verdict.",
+  "proposed_effect": {
+    "summary": "Append actual Q4/shape rigidity with correlated escape and scoped Weyl identity; no verdict change.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:native-gravity-response",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

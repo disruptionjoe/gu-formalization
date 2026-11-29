@@ -5127,5 +5127,19 @@
       }
     ],
     "next_gravity": "Use full BH1-BH3 tensor coefficient maps at controlled shape points before assuming scalar A/alpha/beta or a common shape factor; keep sixth-order term and reference variation. Actual constraint identity precedes imposing conformal deletion. Quantum hierarchy stays conditional on action/spectrum/regulator/physical quotient."
+  },
+  "wedge_shape_factorization_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Exact general curvature-square coefficient; positive product-reference rigidity with correlated countercontrol; pure local Weyl deletion excluded in the leading metric class",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source supplies the geometric/action grammar but not this wedge realization, finite reference, physical reduction or quotient; no source-wide exclusion follows"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+      "lab/process/wedge-shape-factorization.json"
+    ],
+    "next": "Counter157 ordinary B: compare a concrete same-owner physical stress/readout or joint constraint bridge with another live source-relevant target. Do not tune further arbitrary reference moments or revive parked H57; full-reference continuation requires complete variation/operator and an actual selecting condition. Retained parent remains open; LC at159 unchanged.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

@@ -775,3 +775,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Analytic shielding finite algebra
 
 `Lean/GUFormalization/AnalyticShielding.lean`:15 factor/kernel, mass-bound and filter-closure lemmas. Analytic continuation, bundle/coarea and native state transfer remain reviewed prose in `explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md`.
+
+## 2026-11-28 — Shape-reference finite core
+
+`Lean/GUFormalization/WedgeShapeFactorization.lean` checks16 finite coefficient, positivity and ratio lemmas. Geometry, measure equality and physical applicability remain reviewed prose in `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md`.
