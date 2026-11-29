@@ -209,3 +209,5 @@ import GUFormalization.WedgeMixedSymbol
 import GUFormalization.AnalyticShielding
 
 import GUFormalization.WedgeShapeFactorization
+
+import GUFormalization.WedgeRetainedSymbol

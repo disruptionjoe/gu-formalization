@@ -3688,3 +3688,7 @@ consistency workflow.
 ## 2026-11-28 — Fibre shape coefficients
 
 `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md` and `lab/process/wedge-shape-factorization.json`: native Q4 and product-reference rigidity, correlated escape, scoped Weyl test.
+
+## 2026-11-28 — Retained wedge symbol
+
+`explorations/conditional-build/wedge-retained-symbol-2026-11-28.md` and `lab/process/wedge-retained-symbol.json`: native frozen order and exact source closure; full domain stays open.

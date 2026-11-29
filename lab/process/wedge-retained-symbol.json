@@ -1,0 +1,184 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide whether the leading eliminated degree-six gravity symbol persists in the retained own-wedge parent and test regular mixed-Weyl descent",
+  "actual_delta": "Exact curvature-source blocks; native large-kappa nonnull frozen Schur order four with kernel retained; formal gauge-descent condition and explicit vertical-domain burden",
+  "class_covered": "Existing own-wedge K95 first action and native analytic large-absolute-kappa branch; finite full-ambient frozen symbols on fixed nonnull horizontal directions; separately formal same-reference parent reductions",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source does not select this wedge realization, reference, admissible state or physical quotient; frozen and formal results do not establish a source propagator"
+  },
+  "kill_condition": "Close inherited degree-six nonnull frozen-parent inference and regular mixed-Weyl extension only under the stated same-parent effective-action premise; no source-wide or physical-stability exclusion",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "fee69383380588b03ba97a35a21d07f7e6df694f",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Normal differential kernel-compressed inverse/domain and uniform physical reduction; finite frozen matrix and formal elimination do not supply physical states.",
+  "class_C_representativeness": "Existing own-wedge structural family/native analytic branch with explicit frozen/formal ceilings; not full class-C or source necessity.",
+  "results": {
+    "source_closure": "Symmetric transverse Einstein grade1 splits into STF P\u00b2=4q and trace P\u00b2=576q; Fourier mass-plus-principal denominators kappa\u00b2+4rho\u00b2q and kappa\u00b2+576rho\u00b2q. Native lower mixing not omitted from later theorem.",
+    "kernel": "Full P is semisimple at nonnull q by complex Euclidean auxiliary HS argument. Original pairing yields nondegenerate kerP and imP.",
+    "native_frozen": "Actual normal-frame C0=kappaI+O(kappa^-1), hence finite kernel compression invertible large|kappa|. M3 tracefree/Bianchi; M3-adjoint P^-1 M3 zero by grades. Complete frozen Schur at most degree4.",
+    "fourth_witness": "S4=-kappa M3-adjoint M3/(4q)+O(kappa^-1); native zero-shift temporal TT witness gives kappa/32+O(kappa^-1), per unit native volume. No two-derivative recovery.",
+    "formal_gauge": "A regular joint gauge with leading metric Weyl part descends through a gauge-compatible same-parent/reference formal elimination; contradicted where leading F has owned Weyl obstruction. Gauge-breaking reductions cannot refute parent symmetry.",
+    "domain": "Partial base Fourier leaves vertical differential CKK; frozen kappa dominance is not its inverse. Null cones/poles and uniform integration remain open."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Own-wedge source blocks and nonnull semisimple kernel",
+      "Native large-kappa finite frozen Schur order4 with explicit nonzero witness",
+      "Formal same-parent gauge-descent implication"
+    ],
+    "RULED_OUT": [
+      "Transferring reduced leading-h degree6 as retained nonnull frozen high-frequency order",
+      "Regular mixed-Weyl extension only in the declared same-reference gauge-compatible formal class with nonzero leading obstruction"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Native global/normal differential inverse and propagated physical state",
+      "Healthy spectrum, kappa1, observed Newton limit",
+      "Source-selected finite reference/current/readout/quotient"
+    ]
+  },
+  "survivors": [
+    "Native retained parent may differ from reduced instability; order4 does not prove health",
+    "Null/domain-restricted or nonlocal completions require actual common state space",
+    "Gauge-transforming reference, different parent leading functional or nonregular symmetry outside conditional Weyl result"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; no comparator or reference adopted."
+  },
+  "selection": {
+    "mandatory_basis": "Counter157 ordinaryB; no openT1 or ready packet; LB-CLASS existing retained own-wedge family.",
+    "reuse_delta": "W2 generic range/parity, native leadingQ6/Q4 and scoped Weyl reused; new exact own-wedge source blocks, semisimple whole kernel and actual native frozen large-kappa compression.",
+    "source_relevance": "Tests retained-parent escape without inventing an action; source selection and physical domain remain conditional.",
+    "shared_prerequisite": "One normal operator/domain affects gravity, observation and source/detector reduction.",
+    "strongest_alternative": "Actual source physical current/stress tuple remains unselected; arbitrary coefficient tuning less decisive.",
+    "cost": "One wave;158exact/replay,16finiteLean,2independent specialists+hostile.",
+    "outcomes": "Persistence would strengthen reduced obstruction; order change reopens parent under new domain burden; mixed gauge must descend through same reference.",
+    "forecast_vs_actual": "Nonnull finite parent softens6 to4; no full-domain or physical-health inference. Kernel compression and formal reference premise explicitly retained."
+  },
+  "follow_through": {
+    "consumed": [
+      "Treating leading-h eliminated degree6 as uniform high-frequency parent operator",
+      "Reusing W2 action-specific coefficients in own-wedge parent",
+      "Pseudoinverting away longitudinal kernel",
+      "Using a gauge-breaking reduced reference to reject parent symmetry"
+    ],
+    "next": "Counter158 ordinary B: rank the actual normal kernel-compressed operator/domain (or source-supplied admissibility that determines it) against another source-relevant bridge. No repeat frozen source block, generic W2 parity, arbitrary moments or parked H57. LC159 unchanged.",
+    "no_loop": "Next calculation must reach actual normal-domain/constraint or source-observable bridge, not another frozen block census."
+  },
+  "dependencies": [
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+      "sha256": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+      "sha256": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+      "sha256": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7"
+    },
+    {
+      "ref": "explorations/conditional-build/source-action-predictive-realization-2026-11-25.md",
+      "sha256": "4263d860b786f34e4e8cb4cf7f32b1cc8da723a9292e4eb598eee526a70ca55a"
+    },
+    {
+      "ref": "tests/program-focus/shiab_graded_derivation_probe.py",
+      "sha256": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0"
+    },
+    {
+      "ref": "tests/program-focus/shiab_bianchi_companion_probe.py",
+      "sha256": "ec24e1a970c99b3c9665495e9cadce996563a4a2d3e1b25621bfdc31ac2f9933"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/wedge_retained_symbol_probe.py",
+    "certificate_ref": "lab/process/wedge-retained-symbol-certificates.json",
+    "checks": 158,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/WedgeRetainedSymbol.lean",
+    "lean_count": 16,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-wedge-retained-symbol-review.md",
+    "reviews": [
+      {
+        "reviewer": "retained_algebra_review",
+        "role": "Clifford and kernel compression specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md": "f008c333d23b3b76ac646144d8afff720c1917bc1e63020e13f80f521f8ea790",
+          "tests/program-focus/wedge_retained_symbol_probe.py": "fdefc69d7686026646c9ab474502278682b0b4ef94c33646948de8ecd8abc5fe",
+          "Lean/GUFormalization/WedgeRetainedSymbol.lean": "30455304ccd9730e72a9377444e43ffbf155a22e292f09ed9b6517b58935a036",
+          "lab/process/wedge-retained-symbol-certificates.json": "351aaf3eb70a63d9e392cb298ee76a7d6868ff228ba7b3115acccceb556824bd",
+          "lab/process/wedge-retained-symbol.json#scientific_payload": "769902b92a133c9404d5aba543fdd3c73514dab5fd8ecd3d8b2186e7ac81e48d"
+        },
+        "scope": "Final4artifact and scientific payload hashes plus10dependencies checked; no heavy rerun. General geometry/measure/physical transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "retained_variation_review",
+        "role": "Primitive variation and Noether specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md": "f008c333d23b3b76ac646144d8afff720c1917bc1e63020e13f80f521f8ea790",
+          "tests/program-focus/wedge_retained_symbol_probe.py": "fdefc69d7686026646c9ab474502278682b0b4ef94c33646948de8ecd8abc5fe",
+          "Lean/GUFormalization/WedgeRetainedSymbol.lean": "30455304ccd9730e72a9377444e43ffbf155a22e292f09ed9b6517b58935a036",
+          "lab/process/wedge-retained-symbol-certificates.json": "351aaf3eb70a63d9e392cb298ee76a7d6868ff228ba7b3115acccceb556824bd",
+          "lab/process/wedge-retained-symbol.json#scientific_payload": "769902b92a133c9404d5aba543fdd3c73514dab5fd8ecd3d8b2186e7ac81e48d"
+        },
+        "scope": "Final4artifact and scientific payload hashes plus10dependencies checked; no heavy rerun. General geometry/measure/physical transfer remain reviewed prose."
+      },
+      {
+        "reviewer": "retained_hostile_review",
+        "role": "Hostile scope reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md": "f008c333d23b3b76ac646144d8afff720c1917bc1e63020e13f80f521f8ea790",
+          "tests/program-focus/wedge_retained_symbol_probe.py": "fdefc69d7686026646c9ab474502278682b0b4ef94c33646948de8ecd8abc5fe",
+          "Lean/GUFormalization/WedgeRetainedSymbol.lean": "30455304ccd9730e72a9377444e43ffbf155a22e292f09ed9b6517b58935a036",
+          "lab/process/wedge-retained-symbol-certificates.json": "351aaf3eb70a63d9e392cb298ee76a7d6868ff228ba7b3115acccceb556824bd",
+          "lab/process/wedge-retained-symbol.json#scientific_payload": "769902b92a133c9404d5aba543fdd3c73514dab5fd8ecd3d8b2186e7ac81e48d"
+        },
+        "scope": "Final4artifact and scientific payload hashes plus10dependencies checked; no heavy rerun. General geometry/measure/physical transfer remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite exact source-block/compression controls and finiteLean. Semisimplicity/native asymptotics/formal Noether/source and domain transfer are reviewed prose."
+  },
+  "effect_line": "Applied retained-parent frozen order and formal gauge evidence under Joe28 mission; no source/ledger/pillar verdict, policy, schedule or physical choice. Later automation effect not yet observed."
+}

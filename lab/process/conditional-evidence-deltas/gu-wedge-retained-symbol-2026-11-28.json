@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-RETAINED-SYMBOL-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+    "lab/process/wedge-retained-symbol.json"
+  ],
+  "source_disposition": "Source does not select this wedge realization, reference, admissible state or physical quotient; frozen and formal results do not establish a source propagator",
+  "claim_ceiling": "Native frozen and formal same-owner structural results; no full differential inverse, physical spectrum, Newton or source-GU verdict.",
+  "proposed_effect": {
+    "summary": "Append retained frozen order correction and precise remaining normal-domain/gauge-reference bridge; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:native-gravity-response",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

@@ -779,3 +779,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Shape-reference finite core
 
 `Lean/GUFormalization/WedgeShapeFactorization.lean` checks16 finite coefficient, positivity and ratio lemmas. Geometry, measure equality and physical applicability remain reviewed prose in `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md`.
+
+## 2026-11-28 — Retained-symbol finite core
+
+`Lean/GUFormalization/WedgeRetainedSymbol.lean` checks16 finite coefficient, inverse and formal-series arithmetic lemmas. Semisimplicity, native asymptotics, Noether/domain scope remain reviewed prose in `explorations/conditional-build/wedge-retained-symbol-2026-11-28.md`.

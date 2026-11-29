@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 75,
+      "runs": 76,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 157,
+    "count": 158,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4190,6 +4190,15 @@
       "counter_after": 157,
       "lane": "LB-CLASS",
       "selection": "Actual full tensor coefficients and product-reference rigidity; no selected measure or action."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-retained-symbol",
+      "counter_before": 157,
+      "counter_after": 158,
+      "lane": "LB-CLASS",
+      "selection": "Actual retained own-wedge frozen source/kernel/metric structural test; no new action or reference."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7214,7 +7223,7 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Distinct Einstein/Q4/Q6 tensor maps; positive product reference restoring Einstein moment changes old temporalQ4 ratio unless conformal. Correlated countercontrol survives but retainsQ6. Actual physical source/readout/reference variation and full operator remain missing; no inherited mass or hierarchy.",
+      "remaining": "Leading-h degree6 is not retained nonnull frozen high-frequency order: actual large-kappa native Schur is4. Physical normal differential inverse, uniform reference, constraints/current/readout remain unowned. Formal Weyl exclusion needs same-parent gauge-compatible reference.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
       "material_matching_ref": "lab/process/wedge-material-matching.json",
@@ -7225,7 +7234,8 @@
       "matter_duration_ref": "lab/process/wedge-matter-duration.json",
       "cosmology_remaining": "Leading positive-reference conserved-NEC fluid cannot sustain contiguous epsilon[1.4,1.6] beyond0.827 e-fold at any H. Native stress/clock/NEC and parent reduction remain conditional; state-only selection cannot rescue unchanged class.",
       "mixed_symbol_ref": "lab/process/wedge-mixed-symbol.json",
-      "shape_factorization_ref": "lab/process/wedge-shape-factorization.json"
+      "shape_factorization_ref": "lab/process/wedge-shape-factorization.json",
+      "retained_symbol_ref": "lab/process/wedge-retained-symbol.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8217,6 +8227,20 @@
       "lab/process/wedge-shape-factorization.json"
     ],
     "next": "Counter157 ordinary B: compare a concrete same-owner physical stress/readout or joint constraint bridge with another live source-relevant target. Do not tune further arbitrary reference moments or revive parked H57; full-reference continuation requires complete variation/operator and an actual selecting condition. Retained parent remains open; LC at159 unchanged.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_retained_symbol_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Exact curvature-source blocks; native large-kappa nonnull frozen Schur order four with kernel retained; formal gauge-descent condition and explicit vertical-domain burden",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source does not select this wedge realization, reference, admissible state or physical quotient; frozen and formal results do not establish a source propagator"
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+      "lab/process/wedge-retained-symbol.json"
+    ],
+    "next": "Counter158 ordinary B: rank the actual normal kernel-compressed operator/domain (or source-supplied admissibility that determines it) against another source-relevant bridge. No repeat frozen source block, generic W2 parity, arbitrary moments or parked H57. LC159 unchanged.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Retained wedge source and metric symbol
+
+[Result](explorations/conditional-build/wedge-retained-symbol-2026-11-28.md) · [Evidence](lab/process/wedge-retained-symbol.json). Own-wedge curvature sources close in factor4/576 blocks; actual native large-kappa finite frozen compression retains the kernel and gives order4, not inherited leading-h order6. Normal differential domain and physical response remain open. Formal mixed-Weyl descent requires the same gauge-compatible reference.158exact/replay,16finiteLean,T1review; no verdict change.
+
 ## 2026-11-28 — Fibre shape and gravity coefficients
 
 [Result](explorations/conditional-build/wedge-shape-factorization-2026-11-28.md) · [Evidence](lab/process/wedge-shape-factorization.json). Exact native Q4 has93/8 mixed-curvature contraction. Positive product references restoring the Einstein moment preserve the old temporal ratio only on conformal support; correlated references escape but retainQ6. Pure metric-only Weyl deletion fails; full parent and physical hierarchy remain open.65exact controls/replay,16finiteLean and T1 review. Source and ledger verdicts unchanged.
