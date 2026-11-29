@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "checks_passed": 38,
+  "checks": {
+    "ten native normal rows and joint-cover Clifford identities": true,
+    "all normal observations have exact right inverse": true,
+    "all normal view nonzero kernel family": true,
+    "each native view rank256": true,
+    "native combined rank384": true,
+    "shared observable rowspace exactly F": true,
+    "target not determined by plus alone": true,
+    "target not determined by minus alone": true,
+    "fiber product surjective plus": true,
+    "fiber product surjective minus": true,
+    "joint target decode": true,
+    "positive bookkeeping has rank384 not1920": true,
+    "native eigenchain lies in F kernel": true,
+    "native summary Gram rank agrees": true,
+    "third normal view sees actual resonant packet": true,
+    "three views cover actual native Jordan chain": true,
+    "all normal views cover native chain": true,
+    "auxiliary Jordan H is indefinite Hermitian": true,
+    "auxiliary H conserved by native chain evolution": true,
+    "moving restrictions conserve H": true,
+    "positive moving line 1": true,
+    "positive moving line 2": true,
+    "positive moving line 3": true,
+    "two partial line readouts jointly determine Jordan chain": true,
+    "positive plane with common overlap 1": true,
+    "positive plane with common overlap 2": true,
+    "positive plane with common overlap 3": true,
+    "plane overlap exactly common spectator (1, 0)": true,
+    "plane overlap exactly common spectator (2, 0)": true,
+    "plane overlap exactly common spectator (2, 1)": true,
+    "planes span global indefinite carrier": true,
+    "positive extension constraints force indefinite minor": true,
+    "remaining real offdiagonal cannot repair determinant": true,
+    "continuous gluing determinant": true,
+    "pairwise positive principal controls": true,
+    "nontrivial-overlap no-positive-extension witness": true,
+    "positive extension survivor control": true,
+    "comoving summary does not fix original target": true
+  },
+  "inherited_checks_passed": 23,
+  "native_clifford_scope": "Ten universal normal rows, exact right inverse, individual kernel witnesses and joint decoder, rational Clifford algebra in declared K95 Gram.",
+  "native_cover": {
+    "individual_rank": 256,
+    "joint_rank": 384,
+    "overlap_rank": 128,
+    "joint_kernel_dimension": 1536,
+    "target_rank": 128,
+    "chain_summary_rank": 1,
+    "chain_Gram": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "24"
+      ]
+    ],
+    "chain_Gram_det": "0",
+    "three_view_chain_Gram": [
+      [
+        "24",
+        "0"
+      ],
+      [
+        "0",
+        "24"
+      ]
+    ],
+    "three_view_chain_det": "576",
+    "all_normal_rank": 1408,
+    "all_normal_kernel_dimension": 512,
+    "all_normal_chain_Gram": [
+      [
+        "400/3",
+        "0"
+      ],
+      [
+        "0",
+        "24"
+      ]
+    ]
+  },
+  "positive_gluing": {
+    "Jordan_readout_determinant": "I",
+    "extension_solution": {
+      "A": "0",
+      "B": "0",
+      "z": "1"
+    },
+    "continuous_control_det": "(rho - 1)**2*(2*rho + 1)"
+  },
+  "scope": "GU* auxiliary partial-view controls on held K95 coefficients and declared compact packet patch; no physical norm/observer rule or CW intertwiner selected.",
+  "dependencies_sha256": {
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/fermion_common_module_probe.py": "9da0f73e27dca51b0cfbe3f31ac8631d9a6ebd981111946de51c45c735ad80e0",
+    "tests/program-focus/two_plus_one_resonant_current_probe.py": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "lab/process/fermion-response-certificates.json": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+    "explorations/conditional-build/partial-view-transfer-2026-11-29.md": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965",
+    "lab/process/partial-view-transfer-certificates.json": "9b3a62adc5f7622e2c0ff8bcdefdefe22cc990a191695e48ccc57ca566ead427",
+    "explorations/conditional-build/compact-invariant-state-2026-11-29.md": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966",
+    "explorations/conditional-build/source-layer-state-closure-2026-11-28.md": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
+  },
+  "probe_sha256": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582"
+}

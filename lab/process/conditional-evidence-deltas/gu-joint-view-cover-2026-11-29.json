@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-JOINT-VIEW-COVER-20261129",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+    "lab/process/joint-view-cover.json"
+  ],
+  "source_disposition": "Draft p46 eq9.16\u201320 supplies independent fields and current grammar, not physical partial views, their positive forms, normal-frame summaries, overlap law or a bosonic-CW/fermion intertwiner. These are GU* controls, not a selected source observer rule.",
+  "claim_ceiling": "GU* linear native information cover and auxiliary positive-extension controls; no selected physical observer or global-observer exclusion.",
+  "proposed_effect": {
+    "summary": "Append scoped cover/moving-view evidence after canonical owner integration; verdict unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict,target and reasonkind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout"
+  ],
+  "integration": null
+}

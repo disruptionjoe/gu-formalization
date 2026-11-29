@@ -6136,6 +6136,77 @@
         "receipt_ref": "lab/process/partial-view-transfer.json#verification",
         "scope": "Exact native receiver/derivative rank and Clifford lift, finite controls; analytic form/current/domain arguments reviewed prose; no physical/fullambient proof."
       }
+    },
+    {
+      "id": "joint-view-cover-2026-11-29",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+      "tested_statement": "Two native summaries recover the normal interaction output with rank384 joint information and rank128 overlap; they miss the actual resonant vector, but a third view covers the full rank2 chain. All normal views retain1408 of1920 coefficients and detect the entire1152-dimensional hidden normal gamma kernel. Moving positive restrictions are coherent controls; pairwise agreement need not admit a positive extension. The receiver hull is proper. No CW-to-view gluing map is owned.",
+      "signature": {
+        "object": "Native joint information cover and moving positive-view amalgamation",
+        "carrier": "Held K95 fullDirac1920, normal gamma kernel1152, actual compact chain; separate finite gluing controls",
+        "convention": "Global indefinite state allowed; no individual autonomy; auxiliary output forms not physical norms; independent bars",
+        "class": "GU* linear partial summaries on the held completed K95 full-Dirac oneform/scalar coefficient carrier, fixed normal frame, independent bars and compact smooth eigenchain packet patches. Separate finite-dimensional positive-restriction/amalgamation controls. Global indefinite states are allowed; views need not be autonomous. No physical observer/norm or source-selected rule.",
+        "premises": [
+          "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+          "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+          "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "tests/program-focus/compact_invariant_state_probe.py",
+          "tests/program-focus/fermion_common_module_probe.py",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py",
+          "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+          "lab/process/fermion-response-certificates.json",
+          "lab/process/partial-view-transfer-certificates.json",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/joint-view-cover.json#status",
+      "source_bridge_ref": "lab/process/joint-view-cover.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/joint-view-cover-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/joint_view_cover_probe.py",
+        "Lean/GUFormalization/JointViewCover.lean"
+      ],
+      "survivors_ref": "lab/process/joint-view-cover.json#survivors",
+      "reopen_condition_ref": "lab/process/joint-view-cover.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+            "sha256": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f"
+          },
+          {
+            "path": "tests/program-focus/joint_view_cover_probe.py",
+            "sha256": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582"
+          },
+          {
+            "path": "Lean/GUFormalization/JointViewCover.lean",
+            "sha256": "fc731f6ee233978b297049ac63dcb7dc44ddc9959d6d9d313c256611b076b617"
+          },
+          {
+            "path": "lab/process/joint-view-cover-certificates.json",
+            "sha256": "6aa87e59a79c4a06fd5c372cedd778ff17c13a125f1b44d85944427a16575fec"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/joint_view_cover_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/joint-view-cover.json#verification",
+        "scope": "Universal exact Clifford rows/right inverses, native packet Gram, finite moving/gluing controls; analytic domain/source argument reviewed prose; no full physical theory proof."
+      }
     }
   ]
 }

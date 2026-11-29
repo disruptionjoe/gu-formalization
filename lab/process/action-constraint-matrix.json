@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 87,
+      "runs": 88,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 173,
+    "count": 174,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4334,6 +4334,15 @@
       "counter_after": 173,
       "lane": "LB-CLASS",
       "selection": "Directed native partial-view transfer, exact information ranks and positive receiving/current control; no source or scientific-cell verdict."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_partial_view_followup",
+      "item": "joint-view-cover",
+      "counter_before": 173,
+      "counter_after": 174,
+      "lane": "LB-CLASS",
+      "selection": "Directed joint native information cover, moving positive restrictions, positive-extension controls and proper receiver hull; no source or scientific-cell verdict."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7419,6 +7428,11 @@
       "reference_ref": "lab/process/partial-view-transfer.json",
       "status": "Internally reviewed directed linear-view interface evidence; no adopted physical choice or verdict",
       "remaining": "Physical admission of partial views, primitive interactions, current/readout and context-transition law; full ambient/native state domain not selected."
+    },
+    "joint_view_cover_2026_11_29": {
+      "reference_ref": "lab/process/joint-view-cover.json",
+      "status": "Internally reviewed directed joint-view evidence; no adopted physical choice or verdict",
+      "remaining": "Physical admission and selection of observer summaries, pairings, current/bar law and common coupled sector; no CW-to-fermion overlap map."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {

@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Joint native views over a global state
+
+[Result](explorations/conditional-build/joint-view-cover-2026-11-29.md) · [Evidence](lab/process/joint-view-cover.json). Joint target information and packet coverage differ: two native summaries decode the output; a third detects the missed resonance. The normal-view family covers hiddenH while retaining a proper full-state kernel. Moving positive/gluing controls preserve the global-state versus positive-observer distinction; CW observer bridge remains open. Verdicts unchanged.
+
 ## 2026-11-29 — Partial positive views and interaction transfer
 
 [Result](explorations/conditional-build/partial-view-transfer-2026-11-29.md) · [Evidence](lab/process/partial-view-transfer.json). Native quotient transfer has a quantified information cost. The pushed positive receiver supports integrated smooth independent-bar current functionals but fails native free invariance and bounded literal readout in its inherited norm. Physical views and overlap law remain open; verdicts unchanged. Acceptance and exact validation status live in the evidence.

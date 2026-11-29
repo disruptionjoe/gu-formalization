@@ -5402,3 +5402,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-29 — Partial-view transfer
 
 `explorations/conditional-build/partial-view-transfer-2026-11-29.md` and `lab/process/partial-view-transfer.json`: actual transfer/current and positive receiver with precise dynamic and information costs.
+
+## 2026-11-29 — Joint-view cover
+
+`explorations/conditional-build/joint-view-cover-2026-11-29.md` and `lab/process/joint-view-cover.json`: native joint information, moving partial positivity and exact gluing distinctions.

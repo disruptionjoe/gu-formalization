@@ -1,0 +1,220 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Decide joint native output and packet coverage without individual autonomy, distinguish positive-form gluing from global-state existence, and determine whether the receiver hull is proper.",
+  "actual_delta": "Two native summaries recover the normal interaction output with rank384 joint information and rank128 overlap; they miss the actual resonant vector, but a third view covers the full rank2 chain. All normal views retain1408 of1920 coefficients and detect the entire1152-dimensional hidden normal gamma kernel. Moving positive restrictions are coherent controls; pairwise agreement need not admit a positive extension. The receiver hull is proper. No CW-to-view gluing map is owned.",
+  "class_covered": "GU* linear partial summaries on the held completed K95 full-Dirac oneform/scalar coefficient carrier, fixed normal frame, independent bars and compact smooth eigenchain packet patches. Separate finite-dimensional positive-restriction/amalgamation controls. Global indefinite states are allowed; views need not be autonomous. No physical observer/norm or source-selected rule.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Draft p46 eq9.16\u201320 supplies independent fields and current grammar, not physical partial views, their positive forms, normal-frame summaries, overlap law or a bosonic-CW/fermion intertwiner. These are GU* controls, not a selected source observer rule."
+  },
+  "kill_condition": "A joint-kernel vector with nonzero output excludes that declared information cover. A forced negative Gram direction excludes a positive extension preserving those local restriction forms; neither excludes global indefinite states or all observer architectures.",
+  "schema_version": "1.0",
+  "created": "2026-11-29",
+  "basis_revision": "890c42115b7fb5dcc6496312b0c08e946a9abc39",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+  "track": "GU* conditional controls; no selected physical rule",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical admission and selection of observer summaries, pairings, current/bar law and common coupled sector; no CW-to-fermion overlap map.",
+  "class_C_representativeness": "Held K95 linear native summaries and separate finite gluing controls; not exhaustive of source C.",
+  "results": {
+    "joint_target": "q\u00b1=(F,FN4\u00b1FN5) each rank256, shared rowspaceF128, joint rank384/kernel1536. d=FC4(T45)=FN5/2=(y+\u2212y\u2212)/4; each alone fails. Shared F agreement is necessary and sufficient for compatible native tuples; exact right inverse.",
+    "packet_cover": "Actual two-view chain Gram diag(0,24) misses r. Adding q7 gives diag(24,24); full normal-family Gram diag(400/3,24). Small compact packet patch only.",
+    "normal_cover": "All q_a=(F,FNa) retain1408 of1920 coefficients and have explicit512-dimensional kernel. They reconstruct H1152 and every algebraic independent-bar current on H; complete current information on E is not retained.",
+    "moving": "Global U transports positive partial summaries/restrictions. Comoving q_i U(-t) determines transported dU(-t), not automatically fixed instantaneous d. No individual autonomy imposed.",
+    "positive_amalgamation": "Auxiliary moving Jordan-positive planes with common spectator overlap have no positive extension preserving all local restriction forms; global indefinite state exists. Separate continuous rho Gram control; no native discrete/cohomological class.",
+    "hull": "Native free Hull(C2(T47)K) subset W1792 proper in E1920, old exactrank4 lower bound. Arbitrary normal interactions outside scope.",
+    "CW": "Owned frozen bosonic CW compatible-state lifting/cubic bounds are not observer gluing; common carrier/maps/readouts/current/domains not built."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Native joint target decoder and compatible-tuple lift",
+      "Three-view native chain information coverage",
+      "Full normal-summary information cover of H and proper full-E kernel",
+      "Moving partial positive controls and scoped positive-extension obstruction",
+      "Proper native free receiving hull by owned W invariance"
+    ],
+    "RULED_OUT": [
+      "Two-view pair as complete information cover of the actual chain",
+      "Positive extensions preserving all local forms in declared finite controls",
+      "Descent of every separating independent-dual current through the full-E normal-summary cover with its512-dimensional kernel and an invertible admitted primitive"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected physical partial-view family or positive observer",
+      "Joint CW/wedge/fermion readout/current rule",
+      "Native contextuality or Z2/\u010cech obstruction",
+      "Physical restricted-bar current descent through the normal-summary cover on E"
+    ]
+  },
+  "survivors": [
+    "Global indefinite state with partial positive views",
+    "Fixed summaries reading an evolving state without individual autonomous dynamics",
+    "Moving/history-dependent quotient or restriction forms with explicit target transport",
+    "Three-view chain cover and full normal family on H",
+    "Positive global bookkeeping norms distinct from locally prescribed restriction extensions"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged at its original scope; proposed auxiliary observer frames/norms/controls are not adopted physical laws."
+  },
+  "selection": {
+    "mandatory_basis": "Direct Joe follow-up; counter173 ordinary B, LB-CLASS. Explicitly separate global state from positive observer; no individual autonomy requirement.",
+    "reuse_delta": "Reuse890c42115 and211ee112; test joint cover and positive amalgamation rather than another invariant-closure requirement.",
+    "source_relevance": "Native primitives are reconstructed source-shaped objects; output forms and physical observer law not source-selected.",
+    "shared_prerequisite": "Physical current/readout/pairing and coupled owner maps",
+    "outcomes": "Joint-kernel defect or decoder; packet failure or extended cover; positive extension or explicit obstruction; CW bridge or precise type gap.",
+    "strongest_alternative": "Dense exact receiving-hull dimension has lower value once W proves properness. Broader regular-CW remains separately ranked, unchanged.",
+    "remaining_cost": "One directed joint-cover/gluing wave with exact native controls and review.",
+    "forecast_vs_actual": "Two-view target decoder succeeds but misses r; third native view restores chain information. Whole normal family covers H while retaining a proper full-state kernel. Positive-extension obstruction is coherent but auxiliary, not physical GU."
+  },
+  "follow_through": {
+    "consumed": [
+      "Single-view autonomy as a required observer premise",
+      "Whole-carrier closure as assumed outcome of the old receiver",
+      "Equating output determinacy with resonant-packet coverage",
+      "Identifying CW compatible-state lifting with observer gluing without maps"
+    ],
+    "next": "Directed follow-up complete after acceptance. Test current/readout compatibility of a specified moving cover under admitted interactions, or source selection of its maps. Exact hull dimension is not needed to decide properness. Scheduled ranking/cadence remains governed by live controls; no autonomous goal recreated.",
+    "revival": "A source-selected view/current tuple or a common coupled sector with observer transition/overlap maps. No generic positivity or sheaf label alone."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+      "sha256": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965"
+    },
+    {
+      "ref": "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+      "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966"
+    },
+    {
+      "ref": "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+      "sha256": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
+    },
+    {
+      "ref": "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+      "sha256": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+      "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
+    },
+    {
+      "ref": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+      "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "tests/program-focus/compact_invariant_state_probe.py",
+      "sha256": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+    },
+    {
+      "ref": "tests/program-focus/fermion_common_module_probe.py",
+      "sha256": "9da0f73e27dca51b0cfbe3f31ac8631d9a6ebd981111946de51c45c735ad80e0"
+    },
+    {
+      "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+      "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+    },
+    {
+      "ref": "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+      "sha256": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    },
+    {
+      "ref": "lab/process/partial-view-transfer-certificates.json",
+      "sha256": "9b3a62adc5f7622e2c0ff8bcdefdefe22cc990a191695e48ccc57ca566ead427"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/joint_view_cover_probe.py",
+    "certificate_ref": "lab/process/joint-view-cover-certificates.json",
+    "checks": 38,
+    "inherited_checks": 23,
+    "replay": "PASS final deterministic certificate byte-identical: 38 new and 23 inherited construction checks",
+    "lean_ref": "Lean/GUFormalization/JointViewCover.lean",
+    "lean_count": 10,
+    "lean_status": "PASS 10 finite statements, no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-29-joint-view-cover-review.md",
+    "reviews": [
+      {
+        "reviewer": "jvc_algebra_review",
+        "role": "Independent native algebra, ranks and current specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+          "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+          "lab/process/joint-view-cover-certificates.json": "6aa87e59a79c4a06fd5c372cedd778ff17c13a125f1b44d85944427a16575fec",
+          "Lean/GUFormalization/JointViewCover.lean": "fc731f6ee233978b297049ac63dcb7dc44ddc9959d6d9d313c256611b076b617",
+          "lab/process/joint-view-cover.json#scientific_payload": "7886ea97f915f53643a22d87102be5a0bc732daf7119a022f49e92b557b3b32c"
+        },
+        "scope": "Read-only review; checked final five hashes and dependencies, independently rederived critical identities and limitations. Root serialized replay, Lean and gates."
+      },
+      {
+        "reviewer": "jvc_gluing_review",
+        "role": "Independent moving forms, domains and gluing specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+          "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+          "lab/process/joint-view-cover-certificates.json": "6aa87e59a79c4a06fd5c372cedd778ff17c13a125f1b44d85944427a16575fec",
+          "Lean/GUFormalization/JointViewCover.lean": "fc731f6ee233978b297049ac63dcb7dc44ddc9959d6d9d313c256611b076b617",
+          "lab/process/joint-view-cover.json#scientific_payload": "7886ea97f915f53643a22d87102be5a0bc732daf7119a022f49e92b557b3b32c"
+        },
+        "scope": "Read-only review; checked final five hashes and dependencies, independently rederived critical identities and limitations. Root serialized replay, Lean and gates."
+      },
+      {
+        "reviewer": "jvc_hostile_review",
+        "role": "Independent source-custody and claim-scope hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+          "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+          "lab/process/joint-view-cover-certificates.json": "6aa87e59a79c4a06fd5c372cedd778ff17c13a125f1b44d85944427a16575fec",
+          "Lean/GUFormalization/JointViewCover.lean": "fc731f6ee233978b297049ac63dcb7dc44ddc9959d6d9d313c256611b076b617",
+          "lab/process/joint-view-cover.json#scientific_payload": "7886ea97f915f53643a22d87102be5a0bc732daf7119a022f49e92b557b3b32c"
+        },
+        "scope": "Read-only review; checked final five hashes and dependencies, independently rederived critical identities and limitations. Root serialized replay, Lean and gates."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Universal exact Clifford rows/right inverses, native packet Gram, finite moving/gluing controls; analytic domain/source argument reviewed prose; no full physical theory proof."
+  },
+  "effect_line": "Applied scoped GU* joint-cover evidence under Joe follow-up; no source/ledger/pillar verdict or policy/scheduler change; downstream effect not yet observed.",
+  "review_corrections": [
+    "Corrected native horizontal intertwiner to F C2=alpha2 T F; proper-hull conclusion unchanged.",
+    "Distinguished transported-target co-transport from recovering fixed instantaneous target.",
+    "CW scope: isolated three-packet cross-output; homogeneous kernel data decay off threshold and are stationary at threshold.",
+    "Probe documentation now distinguishes rational native algebra from the SymPy inherited chain/control section.",
+    "Classified the full separating independent-dual current failure as RULED_OUT; only physical restricted-bar current selection remains UNDETERMINED."
+  ]
+}
