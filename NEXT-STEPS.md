@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Canonical gravity rule and rolling tensor transport
+
+[Result](explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md) · [Evidence](lab/process/bet-cosmology-canonical-rule.json). Future-bounded scalar/tensor decays are visible radicals of the actual symplectic form. Exact full tensor right division constrains local luminal sectors; positive F plus NEC forces constant H. A transported theta decoder is conserved at leading order but differs from the action Euler tensor.48 exact/pin controls and10 finite Lean cores; acceptance details in evidence. Nonabsorbed LC result; source and ledger verdicts unchanged.
+
 ## 2026-11-28 — Cubic compatibility and corrected global anomaly class
 
 [Result](explorations/conditional-build/cubic-global-check-2026-11-28.md) · [Evidence](lab/process/cubic-global-check.json). The actual isolated cubic cross-output is locally L2-bounded with retained decay, all pair states and algebraic offsets. Separately, corrected real-group topology and compact extension establish anomaly cancellation for ordinary-spin complex determinants in the declared extending class. Full nonlinear and native physical-source bridges remain open.62 exact controls,88 legacy anomaly checks and10 finite Lean cores; T1 review in evidence. No source or ledger verdict change.

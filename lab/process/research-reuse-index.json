@@ -5738,6 +5738,68 @@
         "receipt_ref": "lab/process/cubic-global-check.json#verification",
         "scope": "62 exact controls/replay;10finiteLean; analytic/global topology inputs reviewed prose."
       }
+    },
+    {
+      "id": "bet-cosmology-canonical-rule-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+      "tested_statement": "Future-bounded scalar and massive-tensor decays are observable symplectic radicals; exact luminal friction-only tensor sectors require constant Einstein-frame H and, with positive F and NEC, constant Jordan H; the explicit theta decoder is conserved to leading order but differs from the action Euler tensor.",
+      "signature": {
+        "object": "Future-bounded metric canonical phase space, full rolling TT factor and theta decoder",
+        "carrier": "Own-wedge K95 leading reduced metric; separate actual connection-metric source-shaped one-form",
+        "convention": "Lorentz minus-plus-plus-plus, beta=5alpha/2; actual antisymmetric variational form, transported real Clifford trace",
+        "class": "Existing leading own-wedge K95 reduced four-metric action with constant alpha nonzero and beta=5alpha/2; future-bounded nonzero Fourier states on expanding de Sitter with positive reference; rolling on-shell flat FLRW with zero tensor anisotropic stress; separate formal source-shaped decoder on the held actual connection metric.",
+        "premises": [
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+          "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/source-action-theta-divergence-2026-11-27.md",
+          "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/bet-cosmology-canonical-rule.json#status",
+      "source_bridge_ref": "lab/process/bet-cosmology-canonical-rule.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/cosmo-canonical-rule-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmo_canonical_rule_probe.py",
+        "Lean/GUFormalization/CosmoCanonicalRule.lean"
+      ],
+      "survivors_ref": "lab/process/bet-cosmology-canonical-rule.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-cosmology-canonical-rule.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+            "sha256": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d"
+          },
+          {
+            "path": "tests/program-focus/cosmo_canonical_rule_probe.py",
+            "sha256": "c420a0e05628732b57f52aef07b80c55c8fc33d2e13aa35d4535eeb42e7b2ddf"
+          },
+          {
+            "path": "Lean/GUFormalization/CosmoCanonicalRule.lean",
+            "sha256": "f6eef16e2849d7c14503e49e73fa1488e5cd977c07adb32baa74abfe3af15390"
+          },
+          {
+            "path": "lab/process/cosmo-canonical-rule-certificates.json",
+            "sha256": "7303a00a514b30991d309aa17ee33bb8a29ebc5c857121868b2211a147017205"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/cosmo_canonical_rule_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-cosmology-canonical-rule.json#verification",
+        "scope": "48 exact/pin checks,10 finite Lean; geometry and analytic scope reviewed prose."
+      }
     }
   ]
 }

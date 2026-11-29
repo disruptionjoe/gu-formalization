@@ -477,3 +477,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Cubic/anomaly finite cores
 
 `GUFormalization/CubicGlobalCheck.lean`:10 finite cancellation, stable-twist and arithmetic lemmas. Native PDE applicability, topology, bordism and APS are reviewed prose/literature in `explorations/conditional-build/cubic-global-check-2026-11-28.md`.
+
+## 2026-11-28 — Canonical gravity finite cores
+
+`GUFormalization/CosmoCanonicalRule.lean`:10 algebraic cores for operator division, pump, positivity, factor weights and decoder mismatch. Geometric/PDE/source bridges remain reviewed prose in `explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md`.

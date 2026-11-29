@@ -1,0 +1,98 @@
+{
+  "schema": "gu-cosmo-canonical-rule-v1",
+  "status": "PASS",
+  "probe_sha256": "c420a0e05628732b57f52aef07b80c55c8fc33d2e13aa35d4535eeb42e7b2ddf",
+  "dependencies": {
+    "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a",
+    "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md": "292c6a9f027fd1b0c570563bd72a160d414646bfee5d1abc25a4f8235f2c21b0",
+    "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md": "08226201d0e2be5f23d4bd94ee3c2506814ae4ec7927e3e83151c690d74e9d1d",
+    "explorations/conditional-build/wedge-native-contact-2026-11-28.md": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "explorations/conditional-build/source-action-theta-divergence-2026-11-27.md": "db8e440623173743596a83bef6f9db53e702246332bf59e299dea2e394f7dcdf",
+    "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f"
+  },
+  "check_count": 48,
+  "check_names": [
+    "reuse explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+    "reuse explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+    "reuse explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+    "reuse explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+    "reuse explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+    "reuse explorations/conditional-build/source-action-theta-divergence-2026-11-27.md",
+    "reuse explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+    "complete right division",
+    "factor differential reduction",
+    "log derivative criterion",
+    "factor survivor constant",
+    "factor survivor inverse_affine",
+    "rolling power law fails factor",
+    "zero mode exceptional",
+    "action Euler operator",
+    "pure fR comparator",
+    "Einstein pump factor",
+    "Einstein H derivative",
+    "GR residual conformal jets",
+    "GR h coefficient cosmic",
+    "GR derivative coefficient cosmic",
+    "independent Bianchi shear coefficient",
+    "wedge B coefficient",
+    "conformal action homogeneous consistency",
+    "scalar-pole shear relation",
+    "full Green identity",
+    "de Sitter conformal/cosmic operator match",
+    "distinct nonzero factor slopes",
+    "cross-factor symplectic zero",
+    "massless symplectic weight",
+    "massive symplectic weight",
+    "homogeneous full canonical rank",
+    "future bounded TT rank",
+    "future TT radical stable line",
+    "massless block nondegenerate",
+    "nonzero stable Weyl coefficient",
+    "homogeneous constant shear gauge control",
+    "full scalar canonical rank",
+    "stable scalar restriction rank",
+    "radical readout cannot descend",
+    "positive reference tau identity",
+    "all grade3-grade1 anticommutators pure grade2",
+    "grade2-grade1 scalar trace zero",
+    "solder normalized trace metric",
+    "formal decoder trace",
+    "Euler fourth derivative coefficient",
+    "decoder lacks fourth derivative",
+    "conditional Einstein renormalization"
+  ],
+  "canonical_control_matrix": [
+    [
+      "0",
+      "54",
+      "0",
+      "0"
+    ],
+    [
+      "-54",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-162"
+    ],
+    [
+      "0",
+      "0",
+      "162",
+      "0"
+    ]
+  ],
+  "factor_criterion": "pprime=p\u00b2/2,Qprime=pQ; Q nonzero =>2QQsecond\u22123Qprime\u00b2=0",
+  "decoder": "h(Einstein+21g/4)+O(h\u00b3), formal; homogeneous analytic branch conserved",
+  "limits": [
+    "Finite algebra only: mode asymptotics, geometry and matter transfer reviewed prose.",
+    "No native14D quantum norm, physical matter/clock/detector or source-selected rule.",
+    "Actual geometric coefficient and phase-space inputs are pinned reuse, not recalculated as new results."
+  ]
+}

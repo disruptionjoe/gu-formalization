@@ -229,3 +229,5 @@ import GUFormalization.ObserverRuleCompatibility
 import GUFormalization.CWStateLifting
 
 import GUFormalization.CubicGlobalCheck
+
+import GUFormalization.CosmoCanonicalRule

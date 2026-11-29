@@ -1,0 +1,181 @@
+{
+  "program_target": "BET-COSMOLOGY",
+  "tier": "T1",
+  "expected_delta": "Test the actual canonical/readout cost of future stability, exact tensor transport on rolling backgrounds, and the minimal conserved theta decoder.",
+  "actual_delta": "Future-bounded scalar and massive-tensor decays are observable symplectic radicals; exact luminal friction-only tensor sectors require constant Einstein-frame H and, with positive F and NEC, constant Jordan H; the explicit theta decoder is conserved to leading order but differs from the action Euler tensor.",
+  "class_covered": "Existing leading own-wedge K95 reduced four-metric action with constant alpha nonzero and beta=5alpha/2; future-bounded nonzero Fourier states on expanding de Sitter with positive reference; rolling on-shell flat FLRW with zero tensor anisotropic stress; separate formal source-shaped decoder on the held actual connection metric.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "SOURCE selects neither this GU* reduction/reference nor its physical state, detector or theta-to-stress map. All exclusions bind explicitly declared constructions."
+  },
+  "kill_condition": "Observable radical excludes unchanged nondegenerate canonical phase space; nonzero right remainder excludes an entire stated luminal tensor sector; derivative-order mismatch excludes constant algebraic identification of the decoder with the reduced Euler tensor.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "af2e1b9594c5f287ad081115a9760741615c5134",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+  "lane": "LC-BETS",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source does not select the reduced metric action, physical state/domain/readout or the proposed theta decoder; no full14D/source transfer.",
+  "class_C_representativeness": "Explicit existing K95 leading own-wedge class only; not all class C.",
+  "results": {
+    "canonical": "Actual reduced metric symplectic form: future-bounded nonzero-k TT dimension4->3/rank4->2, scalar dimension2->1/rank2->0. Retained decays have nonzero gauge-invariant curvature, so radical quotient cannot keep unchanged curvature readout. Central classical labels and changed quantization are not excluded.",
+    "rolling": "Complete right division: L2=D\u00b2+pD+k\u00b2 embeds into unchanged full tensor L4 iff pprime=p\u00b2/2 and Qprime=pQ, Q=ell\u00b2F/alpha. For positiveF and minimally coupled NEC matter, the same-action background forces constant Jordan H. Exact sectors, not approximate laws or isolated waveforms.",
+    "decoder": "Transported solder decoder of theta=T has Q=h(Einstein+21g/4)+O(h\u00b3); h\u00b2 trace vanishes by grade. Homogeneous analytic branch exactly conserved. Leading trace lacks the reduced Euler boxR term, forbidding regular constant algebraic identification when h m0 nonzero."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Actual canonical restriction and curvature readout mismatch",
+      "Exact full tensor right-factor criterion and conditional NEC consequence",
+      "Explicit conserved leading decoder and homogeneous all-orders control",
+      "Leading decoder/Euler derivative-order mismatch"
+    ],
+    "RULED_OUT": [
+      "Unchanged nondegenerate canonical phase space retaining all future-bounded modes and literal curvature",
+      "Exact local luminal friction-only full tensor solution sector on rolling positiveF NEC backgrounds",
+      "Constant algebraic identification of leading decoder and action Euler tensor when h m0 nonzero"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Native physical quotient and quantum norm",
+      "Full14D transfer and nonlinear cross-sector closure",
+      "Source selection of decoder, physical matter/clock/detector",
+      "R1-R8 joint rule, observed data exclusion"
+    ]
+  },
+  "survivors": [
+    "Modified state/readout/boundary symplectic structure or central classical radical labels",
+    "Nonlocal, altered-speed/mass or approximate tensor transport; special waveforms",
+    "ConstantH,alpha0 or non-NEC/other excluded-premise classes",
+    "Derivative/nonlocal stress decoder or different action/m0zero",
+    "Native source state/quotient remains unselected"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged at original scope. Linear state-mode counts are not law choices."
+  },
+  "selection": {
+    "mandatory_basis": "Counter167 mod4=3;COSMOLOGY15remaining exceeds2PLUS1/MASSGAP14.",
+    "reuse_delta": "Actual action symplectic form differs from prior frozen PSD quotient. Full Weyl TT row differs from K2286 purefR. Decoder composition differs from already-owned geometric coefficient.",
+    "source_relevance": "Conditional GU* reduction and held source-shaped dictionary; no proved source-necessary exclusion.",
+    "shared_prerequisite": "State/readout law must preserve physical response across gravity and fermions; a conserved tensor is not automatically the action stress.",
+    "outcomes": "Canonical nondegeneracy, tensor factorization and stress identity either preserve a specific bridge or supply a precise counterexample.",
+    "strongest_alternative": "Actual full-system nonlinear CW next-order edge; no unproved transfer to wedge.",
+    "cost": "One bounded wave;48 exact/pin checks,10 finite Lean cores and independent T1 review.",
+    "forecast_vs_actual": "Exact differential right division strengthened the planned GR-only test to every local luminal friction-only two-data sector. Coefficient check caught a scratch conformal cubic-term typo before acceptance."
+  },
+  "council_disposition": {
+    "anomaly": "Immediately prior ordinary-spin extending complex determinant result plus existing local/RS controls already cover this class; no fullU/native physical quotient selected. No repeat or source verdict.",
+    "benchmarks": "Existing GR/Stelle/Higuchi controls retained; this probe adds actual action, purefR, dS, nonzero-k and full/stable canonical controls.",
+    "bold_conjecture": "Future-bounded completion plus unchanged canonical phase space/readout tested explicitly; no new physical rule installed.",
+    "internal_adversary": "Fresh-context hostile reviewer receives source and candidate derivation without consideration notes.",
+    "full_operator_numerics": "Not selected: missing physical domain and available exact reduced operator division make a numerical census lower value now.",
+    "synthesis": "Finite-jet synthesis cannot exhaust nonlocal survivors; only supplied class with jointly executable constraints could earn a rule count.",
+    "governance": "Budgets, reuse, auxiliary choice view and progress map reused; no duplicate dashboard, standing council or new governance."
+  },
+  "follow_through": {
+    "consumed": [
+      "Future-bounded same-canonical-form/readout conjunction",
+      "Importing purefR tensor friction into a rolling full wedge without checking Weyl term",
+      "Identifying a conserved algebraic theta decoder with Hilbert/Euler stress"
+    ],
+    "next": "Counter168 ordinary B. Rank a genuine source-backed cross-sector state/readout or composition bridge against an uncovered full-system CW nonlinear edge. Current LC exclusions require B rederivation before scientific matrix/ledger absorption. No repeat dS growth, pure-fR siren dictionary, positive-matrix ansatz, lower-H matter-era test, or ambient-label anomaly census. The native physical quotient/readout remains the shared input; external review is never a research dependency.",
+    "revival": "Actual physical rule changing the exact failed premise, tested with same reference and fermion current; source custody and equation-owner bridge required."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+      "sha256": "292c6a9f027fd1b0c570563bd72a160d414646bfee5d1abc25a4f8235f2c21b0"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+      "sha256": "08226201d0e2be5f23d4bd94ee3c2506814ae4ec7927e3e83151c690d74e9d1d"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-native-contact-2026-11-28.md",
+      "sha256": "4f475dde43f445e183d7af2a83e12ed12042426221871ff06c9546862eb508ab"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "sha256": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+    },
+    {
+      "ref": "explorations/conditional-build/source-action-theta-divergence-2026-11-27.md",
+      "sha256": "db8e440623173743596a83bef6f9db53e702246332bf59e299dea2e394f7dcdf"
+    },
+    {
+      "ref": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+      "sha256": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/cosmo_canonical_rule_probe.py",
+    "certificate_ref": "lab/process/cosmo-canonical-rule-certificates.json",
+    "checks": 48,
+    "replay": "identical PASS",
+    "lean_ref": "Lean/GUFormalization/CosmoCanonicalRule.lean",
+    "lean_count": 10,
+    "lean_status": "PASS lake env lean -j1;10 finite lemmas, no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-cosmo-canonical-rule-review.md",
+    "reviews": [
+      {
+        "reviewer": "canonical_phase_review",
+        "role": "Independent symplectic/PDE specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d",
+          "tests/program-focus/cosmo_canonical_rule_probe.py": "c420a0e05628732b57f52aef07b80c55c8fc33d2e13aa35d4535eeb42e7b2ddf",
+          "Lean/GUFormalization/CosmoCanonicalRule.lean": "f6eef16e2849d7c14503e49e73fa1488e5cd977c07adb32baa74abfe3af15390",
+          "lab/process/cosmo-canonical-rule-certificates.json": "7303a00a514b30991d309aa17ee33bb8a29ebc5c857121868b2211a147017205"
+        },
+        "scope": "Read-only mathematics and implementation inspection; root serialized all exact, Lean and gate execution."
+      },
+      {
+        "reviewer": "rolling_decoder_review",
+        "role": "Independent geometry/cosmology specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d",
+          "tests/program-focus/cosmo_canonical_rule_probe.py": "c420a0e05628732b57f52aef07b80c55c8fc33d2e13aa35d4535eeb42e7b2ddf",
+          "Lean/GUFormalization/CosmoCanonicalRule.lean": "f6eef16e2849d7c14503e49e73fa1488e5cd977c07adb32baa74abfe3af15390",
+          "lab/process/cosmo-canonical-rule-certificates.json": "7303a00a514b30991d309aa17ee33bb8a29ebc5c857121868b2211a147017205"
+        },
+        "scope": "Read-only mathematics and implementation inspection; root serialized all exact, Lean and gate execution."
+      },
+      {
+        "reviewer": "canonical_rule_hostile",
+        "role": "Source-first hostile reviewer without consideration notes",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d",
+          "tests/program-focus/cosmo_canonical_rule_probe.py": "c420a0e05628732b57f52aef07b80c55c8fc33d2e13aa35d4535eeb42e7b2ddf",
+          "Lean/GUFormalization/CosmoCanonicalRule.lean": "f6eef16e2849d7c14503e49e73fa1488e5cd977c07adb32baa74abfe3af15390",
+          "lab/process/cosmo-canonical-rule-certificates.json": "7303a00a514b30991d309aa17ee33bb8a29ebc5c857121868b2211a147017205"
+        },
+        "scope": "Read-only mathematics and implementation inspection; root serialized all exact, Lean and gate execution."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Exact finite differential/Clifford identities and10 Lean algebraic cores. Mode asymptotics, geometric/variational and source bridges reviewed prose.",
+    "payload_review": "canonical_phase_review independently reproduced scientific payload hash; hostile inspected scope but did not recompute payload hash."
+  },
+  "effect_line": "Applied nonabsorbed LC compatibility evidence under Joe28 mission; no source/scientific matrix/ledger/pillar verdict, physical choice, policy or schedule change."
+}

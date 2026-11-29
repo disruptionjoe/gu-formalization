@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "5ffd7528dba5e35763424db425f32cebb11fa4e2",
+  "basis_revision": "af2e1b9594c5f287ad081115a9760741615c5134",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "7232394d70eeeeffb9e20137403e36d9077b9f88af698f67cf9858012a2d7f1e"
+      "sha256": "50a3d751f3fb7895ece972a92434e133ce413fa657cb503e64bf2f2b2b40a63b"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -403,6 +403,10 @@
     {
       "ref": "explorations/conditional-build/cubic-global-check-2026-11-28.md",
       "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+      "sha256": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d"
     }
   ],
   "pillars": [
@@ -1585,7 +1589,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
+    "top_next": "Counter168 ordinary B. Rank a genuine source-backed cross-sector state/readout or composition bridge against an uncovered full-system CW nonlinear edge. Current LC exclusions require B rederivation before scientific matrix/ledger absorption. No repeat dS growth, pure-fR siren dictionary, positive-matrix ansatz, lower-H matter-era test, or ambient-label anomaly census. The native physical quotient/readout remains the shared input; external review is never a research dependency.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1992,19 +1996,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Mandatory LC-BETS then uncovered nonlinear or physical-readout discriminator",
-      "mandatory_basis": "Counter167 LC cadence; nextB ranked by new delta.",
-      "scope": "Existing bet owner or one explicit source/native operator-domain tuple",
-      "source_relevance": "No physical rule selected by cubic or anomaly survivor.",
-      "shared_prerequisite": "Physical admissibility/readout and interaction closure",
+      "target": "Ordinary B source/state/readout bridge versus uncovered nonlinear full-system edge",
+      "mandatory_basis": "Counter168 ordinaryB; LC result not absorbed.",
+      "scope": "Actual shared rule, current and readout; no copied purefR or ambient anomaly census.",
+      "source_relevance": "Native physical quotient and source rule remain unselected.",
+      "shared_prerequisite": "Physical observation must support conserved/current and canonical responses across sectors.",
       "outcomes": [
-        "Existing bet discriminator resolves",
-        "New nonlinear edge or inverse failure excludes a completion class",
-        "Source-native quotient/current bridge constrains observable content"
+        "A supplied rule earns a second-sector consequence",
+        "Exact rule premise fails with survivor scope",
+        "Missing owner remains a named incompleteness"
       ],
-      "remaining_cost": "Reuse first; one bounded wave per named discriminator.",
-      "strongest_eligible_alternative": "Retained gravity/gauge composition with a shared reference.",
-      "evidence": "lab/process/cubic-global-check.json#follow_through"
+      "remaining_cost": "One bounded reuse-first discriminator.",
+      "strongest_eligible_alternative": "Uncovered actual CW nonlinear interaction/inverse, with source fidelity.",
+      "evidence": "lab/process/bet-cosmology-canonical-rule.json#follow_through"
     },
     "alternatives": [
       {
@@ -2679,5 +2683,20 @@
     ],
     "next": "Counter167 is mandatory LC-BETS: select a concrete remaining bet discriminator using current evidence. At the next B slot, compare a genuinely uncovered generated-frequency/nonlinear descriptor-inverse test with an actual cross-sector physical current/quotient bridge. Do not rerun cancelled cubic poles, quadratic censuses or ordinary-spin extending-representation anomaly multiplicities.",
     "verdict_effect": "No source, scientific matrix or ledger verdict change."
+  },
+  "bet_cosmology_canonical_rule_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Future-bounded scalar and massive-tensor decays are observable symplectic radicals; exact luminal friction-only tensor sectors require constant Einstein-frame H and, with positive F and NEC, constant Jordan H; the explicit theta decoder is conserved to leading order but differs from the action Euler tensor.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SOURCE selects neither this GU* reduction/reference nor its physical state, detector or theta-to-stress map. All exclusions bind explicitly declared constructions."
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+      "lab/process/bet-cosmology-canonical-rule.json"
+    ],
+    "next": "Counter168 ordinary B. Rank a genuine source-backed cross-sector state/readout or composition bridge against an uncovered full-system CW nonlinear edge. Current LC exclusions require B rederivation before scientific matrix/ledger absorption. No repeat dS growth, pure-fR siren dictionary, positive-matrix ansatz, lower-H matter-era test, or ambient-label anomaly census. The native physical quotient/readout remains the shared input; external review is never a research dependency.",
+    "lane": "LC-BETS",
+    "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
   }
 }
