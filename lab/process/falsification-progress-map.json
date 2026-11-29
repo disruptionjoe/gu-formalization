@@ -116,6 +116,15 @@
       "evidence": [
         "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md"
       ]
+    },
+    "fixed_generator_control_classification": {
+      "scope": "Completed frozen K95 E1920 to S128, held F=3GammaH zetaH-5nu and actual lower L; V(a)=-sum a_b Nb T_hat45 with one fixed real momentum-independent14-vector a. Complex-linear readout and reduced generator may deform C1 independently at the two tested axial momenta. Also continuous-symbol a.e. reductions under the explicitly stated regularity and measure assumptions.",
+      "ESTABLISHED": "ESTABLISHED exact finite-interaction survivor with unchangedF and reducedK0=-T45,Kj=-gamma0 gammaj T45; no physical-current/norm credit. ESTABLISHED joint axis1 rank9 with kernel R u_star, null shape diag(-1,1,0,0); its axis1-only tangent remains UNDETERMINED.",
+      "RULED_OUT": "RULED OUT nonzero fixed real normal components admitting C1 stationary quotient deformation through F at both axes, fixedT45. Combined exact real rank10.",
+      "NOT_MODELED_UNDETERMINED": "NOT MODELED / UNDETERMINED source physical state/current/reality, nonlinear coupled system, other generators/seeds/domains or moving/history rules.",
+      "evidence": [
+        "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md"
+      ]
     }
   },
   "dependencies": [
@@ -3054,6 +3063,20 @@
       "lab/process/dirac-quotient-deformation.json"
     ],
     "next": "In this route, test the witness-blind real null four-plane against every resonant eigenspace, or solve the full Sylvester equation; tangent solvability would still require finite-interaction, current and reality checks. Preserve moving, nonsmooth, approximate, changed-domain and coordinate-dependent exits. Ordinary program_focus ranking and LC cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "dirac_quotient_null_plane_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Exact witnesses at both frequency signs on axis1 leave one real normal-control line; a second spatial direction detects that line. In the fixed T45 real14-control family, smooth stationary continuation through the held Dirac quotient at both directions exists exactly for purely horizontal controls, which retain the quotient at finite interaction strength.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The completed K95 coefficient operator, full-carrier admission, seed physical quotient and smooth stationary continuation are not source-selected. This is a family of insertion directions for one held compact generator, not all source interactions or all Shiab members."
+    },
+    "evidence": [
+      "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
+      "lab/process/dirac-quotient-null-plane.json"
+    ],
+    "next": "Directed test decided. Counter183 makes the next ordinary slot LC: select the active bet with most time box left under program_focus. In this route require an authenticated state/readout bridge or genuinely moving interacting current; do not solve the axis1-only line to rescue a fixed all-direction control already excluded. Momentum-dependent or altered-generator variants need a new source/domain reason.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

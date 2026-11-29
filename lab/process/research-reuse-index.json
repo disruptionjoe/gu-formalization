@@ -6537,6 +6537,37 @@
       "reopen_condition_ref": "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Conditional-build only. Quotient autonomy, smooth seed continuation and fixed-fibre admission are premises; partial-view cooperation, approximate/history/singular/coordinate-dependent and changed-domain routes remain open."
+    },
+    {
+      "id": "dirac-quotient-null-plane-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
+      "tested_statement": "Exact witnesses at both frequency signs on axis1 leave one real normal-control line; a second spatial direction detects that line. In the fixed T45 real14-control family, smooth stationary continuation through the held Dirac quotient at both directions exists exactly for purely horizontal controls, which retain the quotient at finite interaction strength.",
+      "signature": {
+        "object": "Real14 fixed-generator control classification for C1 stationary quotient continuation",
+        "carrier": "Completed frozen K95 E1920 toS128; two axial momentum directions",
+        "convention": "Actual lowerL, heldF; fixedT45 and fixed real control; plus/minus spectral detectors",
+        "class": "Completed frozen K95 E1920 to S128, held F=3GammaH zetaH-5nu and actual lower L; V(a)=-sum a_b Nb T_hat45 with one fixed real momentum-independent14-vector a. Complex-linear readout and reduced generator may deform C1 independently at the two tested axial momenta. Also continuous-symbol a.e. reductions under the explicitly stated regularity and measure assumptions.",
+        "premises": [
+          "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+          "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/dirac-quotient-null-plane.json",
+      "source_bridge_ref": "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/dirac-quotient-null-plane-certificates.json",
+        "Lean/GUFormalization/DiracQuotientNullPlane.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/dirac_quotient_null_plane_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Closes the prior four-plane as an all-direction fixed-control repair. Axis1-only tangent uncomputed; no source or arbitrary-view conclusion. Continuous-a.e. extension has explicit additional premises."
     }
   ]
 }

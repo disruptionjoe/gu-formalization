@@ -1,0 +1,1726 @@
+{
+  "status": "PASS",
+  "inherited_checks": 83,
+  "new_checks_passed": 49,
+  "checks": {
+    "axis2 free quotient": true,
+    "axis2 spectral projector": true,
+    "axis2 projector idempotent": true,
+    "minus Fw0 zero": true,
+    "minus Fw1 zero": true,
+    "minus principal w0": true,
+    "minus lower w1 zero": true,
+    "minus all-k coefficient identity": true,
+    "axis2 Fw0 zero": true,
+    "axis2 Fw1 zero": true,
+    "axis2 principal w0": true,
+    "axis2 lower w1 zero": true,
+    "axis2 all-k coefficient identity": true,
+    "axis1 both full spectral row blocks": true,
+    "minus w0 receiver zero 4": true,
+    "minus w0 receiver zero 5": true,
+    "minus w0 receiver zero 6": true,
+    "minus w0 receiver zero 7": true,
+    "minus w0 receiver zero 8": true,
+    "minus w0 receiver zero 9": true,
+    "minus w0 receiver zero 10": true,
+    "minus w0 receiver zero 11": true,
+    "minus w0 receiver zero 12": true,
+    "minus w0 receiver zero 13": true,
+    "two axis1 witnesses leave line": true,
+    "axis1 real rank9": true,
+    "old blind four-plane now rank3": true,
+    "axis2 line w0 receiver zero": true,
+    "axis2 line exact receiver": true,
+    "two directions real rank10": true,
+    "line shape propagation plane": true,
+    "line normal null": true,
+    "axis2 full frequency -2": true,
+    "axis2 scaled receiver -2": true,
+    "axis2 full frequency 1": true,
+    "axis2 scaled receiver 1": true,
+    "axis2 full frequency 3": true,
+    "axis2 scaled receiver 3": true,
+    "horizontal exact quotient 0": true,
+    "horizontal exact generator 0": true,
+    "horizontal exact quotient 1": true,
+    "horizontal free symbol 1": true,
+    "horizontal exact generator 1": true,
+    "horizontal exact quotient 2": true,
+    "horizontal free symbol 2": true,
+    "horizontal exact generator 2": true,
+    "horizontal exact quotient 3": true,
+    "horizontal free symbol 3": true,
+    "horizontal exact generator 3": true
+  },
+  "native": {
+    "minus_seed": [
+      [
+        0,
+        "1"
+      ],
+      [
+        3,
+        "-1"
+      ],
+      [
+        5,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        6,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        9,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        10,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        12,
+        "sqrt(3)*I/3"
+      ],
+      [
+        15,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        17,
+        "-1"
+      ],
+      [
+        18,
+        "-1"
+      ],
+      [
+        20,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        23,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        24,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        27,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        29,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        30,
+        "-sqrt(3)*I/3"
+      ]
+    ],
+    "axis2_seed": [
+      [
+        0,
+        "1"
+      ],
+      [
+        3,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        5,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        6,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        9,
+        "-I"
+      ],
+      [
+        10,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        12,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        15,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        17,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        18,
+        "-I"
+      ],
+      [
+        20,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        23,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        24,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        27,
+        "1"
+      ],
+      [
+        29,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        30,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ]
+    ],
+    "minus_w0": [
+      [
+        0,
+        "1"
+      ],
+      [
+        3,
+        "-1"
+      ],
+      [
+        5,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        6,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        9,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        10,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        12,
+        "sqrt(3)*I/3"
+      ],
+      [
+        15,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        17,
+        "-1"
+      ],
+      [
+        18,
+        "-1"
+      ],
+      [
+        20,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        23,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        24,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        27,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        29,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        30,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        128,
+        "-1"
+      ],
+      [
+        131,
+        "1"
+      ],
+      [
+        133,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        134,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        137,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        138,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        140,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        143,
+        "sqrt(3)*I/3"
+      ],
+      [
+        145,
+        "1"
+      ],
+      [
+        146,
+        "1"
+      ],
+      [
+        148,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        151,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        152,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        155,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        157,
+        "sqrt(3)*I/3"
+      ],
+      [
+        158,
+        "sqrt(3)*I/3"
+      ],
+      [
+        352,
+        "I"
+      ],
+      [
+        355,
+        "-I"
+      ],
+      [
+        357,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        358,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        361,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        362,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        364,
+        "-sqrt(3)/3"
+      ],
+      [
+        367,
+        "sqrt(3)/3"
+      ],
+      [
+        369,
+        "-I"
+      ],
+      [
+        370,
+        "-I"
+      ],
+      [
+        372,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        375,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        376,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        379,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        381,
+        "sqrt(3)/3"
+      ],
+      [
+        382,
+        "sqrt(3)/3"
+      ],
+      [
+        480,
+        "-1"
+      ],
+      [
+        483,
+        "1"
+      ],
+      [
+        485,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        486,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        489,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        490,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        492,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        495,
+        "sqrt(3)*I/3"
+      ],
+      [
+        497,
+        "1"
+      ],
+      [
+        498,
+        "1"
+      ],
+      [
+        500,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        503,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        504,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        507,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        509,
+        "sqrt(3)*I/3"
+      ],
+      [
+        510,
+        "sqrt(3)*I/3"
+      ],
+      [
+        577,
+        "-2*sqrt(2)*I/5"
+      ],
+      [
+        578,
+        "-2*sqrt(2)*I/5"
+      ],
+      [
+        580,
+        "2*sqrt(6)/15 + 4*sqrt(3)*I/15"
+      ],
+      [
+        583,
+        "2*sqrt(6)/15 + 4*sqrt(3)*I/15"
+      ],
+      [
+        584,
+        "-4/15 + 2*sqrt(2)*I/15"
+      ],
+      [
+        587,
+        "-4/15 + 2*sqrt(2)*I/15"
+      ],
+      [
+        589,
+        "2*sqrt(6)/15"
+      ],
+      [
+        590,
+        "2*sqrt(6)/15"
+      ],
+      [
+        592,
+        "2*sqrt(2)*I/5"
+      ],
+      [
+        595,
+        "-2*sqrt(2)*I/5"
+      ],
+      [
+        597,
+        "2*sqrt(6)/15 + 4*sqrt(3)*I/15"
+      ],
+      [
+        598,
+        "-2*sqrt(6)/15 - 4*sqrt(3)*I/15"
+      ],
+      [
+        601,
+        "-4/15 + 2*sqrt(2)*I/15"
+      ],
+      [
+        602,
+        "4/15 - 2*sqrt(2)*I/15"
+      ],
+      [
+        604,
+        "-2*sqrt(6)/15"
+      ],
+      [
+        607,
+        "2*sqrt(6)/15"
+      ],
+      [
+        1856,
+        "-12*I/5"
+      ],
+      [
+        1859,
+        "12*I/5"
+      ],
+      [
+        1861,
+        "-4*sqrt(3)/5 - 4*sqrt(6)*I/5"
+      ],
+      [
+        1862,
+        "4*sqrt(3)/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1865,
+        "4*sqrt(2)/5 - 4*I/5"
+      ],
+      [
+        1866,
+        "-4*sqrt(2)/5 + 4*I/5"
+      ],
+      [
+        1868,
+        "4*sqrt(3)/5"
+      ],
+      [
+        1871,
+        "-4*sqrt(3)/5"
+      ],
+      [
+        1873,
+        "12*I/5"
+      ],
+      [
+        1874,
+        "12*I/5"
+      ],
+      [
+        1876,
+        "-4*sqrt(3)/5 - 4*sqrt(6)*I/5"
+      ],
+      [
+        1879,
+        "-4*sqrt(3)/5 - 4*sqrt(6)*I/5"
+      ],
+      [
+        1880,
+        "4*sqrt(2)/5 - 4*I/5"
+      ],
+      [
+        1883,
+        "4*sqrt(2)/5 - 4*I/5"
+      ],
+      [
+        1885,
+        "-4*sqrt(3)/5"
+      ],
+      [
+        1886,
+        "-4*sqrt(3)/5"
+      ]
+    ],
+    "minus_w1": [
+      [
+        625,
+        "-1"
+      ],
+      [
+        626,
+        "-1"
+      ],
+      [
+        628,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        631,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        632,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        635,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        637,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        638,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        1664,
+        "I"
+      ],
+      [
+        1667,
+        "-I"
+      ],
+      [
+        1669,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        1670,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        1673,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        1674,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        1676,
+        "-sqrt(3)/3"
+      ],
+      [
+        1679,
+        "sqrt(3)/3"
+      ],
+      [
+        1681,
+        "-I"
+      ],
+      [
+        1682,
+        "-I"
+      ],
+      [
+        1684,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        1687,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        1688,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        1691,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        1693,
+        "sqrt(3)/3"
+      ],
+      [
+        1694,
+        "sqrt(3)/3"
+      ]
+    ],
+    "axis2_w0": [
+      [
+        0,
+        "1"
+      ],
+      [
+        3,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        5,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        6,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        9,
+        "-I"
+      ],
+      [
+        10,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        12,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        15,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        17,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        18,
+        "-I"
+      ],
+      [
+        20,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        23,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        24,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        27,
+        "1"
+      ],
+      [
+        29,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        30,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        96,
+        "I"
+      ],
+      [
+        99,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        101,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        102,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        105,
+        "1"
+      ],
+      [
+        106,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        108,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        111,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        113,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        114,
+        "1"
+      ],
+      [
+        116,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        119,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        120,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        123,
+        "I"
+      ],
+      [
+        125,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        126,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        128,
+        "-1"
+      ],
+      [
+        131,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        133,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        134,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        137,
+        "I"
+      ],
+      [
+        138,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        140,
+        "-2*sqrt(3)/3 + sqrt(6)/3 - sqrt(6)*I/3 + sqrt(3)*I/3"
+      ],
+      [
+        143,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        145,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        146,
+        "I"
+      ],
+      [
+        148,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        151,
+        "-2*sqrt(3)/3 + sqrt(6)/3 - sqrt(6)*I/3 + sqrt(3)*I/3"
+      ],
+      [
+        152,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        155,
+        "-1"
+      ],
+      [
+        157,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        158,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        224,
+        "I"
+      ],
+      [
+        227,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        229,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        230,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        233,
+        "1"
+      ],
+      [
+        234,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        236,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        239,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        241,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        242,
+        "1"
+      ],
+      [
+        244,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        247,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        248,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        251,
+        "I"
+      ],
+      [
+        253,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        254,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        256,
+        "1"
+      ],
+      [
+        259,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        261,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        262,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        265,
+        "-I"
+      ],
+      [
+        266,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        268,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        271,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        273,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        274,
+        "-I"
+      ],
+      [
+        276,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        279,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        280,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        283,
+        "1"
+      ],
+      [
+        285,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        286,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        352,
+        "I"
+      ],
+      [
+        355,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        357,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        358,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        361,
+        "1"
+      ],
+      [
+        362,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        364,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        367,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        369,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        370,
+        "1"
+      ],
+      [
+        372,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        375,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        376,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        379,
+        "I"
+      ],
+      [
+        381,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        382,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        384,
+        "-I"
+      ],
+      [
+        387,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        389,
+        "-2*sqrt(3)/3 + sqrt(6)/3 - sqrt(6)*I/3 + sqrt(3)*I/3"
+      ],
+      [
+        390,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        393,
+        "-1"
+      ],
+      [
+        394,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        396,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        399,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        401,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        402,
+        "-1"
+      ],
+      [
+        404,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        407,
+        "-sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        408,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        411,
+        "-I"
+      ],
+      [
+        413,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        414,
+        "-2*sqrt(3)/3 + sqrt(6)/3 - sqrt(6)*I/3 + sqrt(3)*I/3"
+      ],
+      [
+        480,
+        "-1"
+      ],
+      [
+        483,
+        "-sqrt(2)/2 + 1 - I + sqrt(2)*I/2"
+      ],
+      [
+        485,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        486,
+        "-sqrt(3)/3 + sqrt(6)/6 - sqrt(3)*I/3 - sqrt(6)*I/6"
+      ],
+      [
+        489,
+        "I"
+      ],
+      [
+        490,
+        "-sqrt(2)/2 + 1 - sqrt(2)*I/2 + I"
+      ],
+      [
+        492,
+        "-2*sqrt(3)/3 + sqrt(6)/3 - sqrt(6)*I/3 + sqrt(3)*I/3"
+      ],
+      [
+        495,
+        "-sqrt(3)/3 - sqrt(6)/6 - sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        497,
+        "-1 + sqrt(2)/2 - I + sqrt(2)*I/2"
+      ],
+      [
+        498,
+        "I"
+      ],
+      [
+        500,
+        "sqrt(6)/6 + sqrt(3)/3 - sqrt(3)*I/3 + sqrt(6)*I/6"
+      ],
+      [
+        503,
+        "-2*sqrt(3)/3 + sqrt(6)/3 - sqrt(6)*I/3 + sqrt(3)*I/3"
+      ],
+      [
+        504,
+        "-1 + sqrt(2)/2 - sqrt(2)*I/2 + I"
+      ],
+      [
+        507,
+        "-1"
+      ],
+      [
+        509,
+        "-sqrt(6)/6 + sqrt(3)/3 + sqrt(6)*I/6 + sqrt(3)*I/3"
+      ],
+      [
+        510,
+        "-sqrt(6)/3 + sqrt(3)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        545,
+        "-2*sqrt(2)/5 + 2/5 - 2*sqrt(2)*I/5 + 2*I/5"
+      ],
+      [
+        546,
+        "2*sqrt(2)*I/5"
+      ],
+      [
+        548,
+        "2*sqrt(3)/15 + 2*sqrt(6)/15 - 2*sqrt(6)*I/15 + 2*sqrt(3)*I/15"
+      ],
+      [
+        551,
+        "-4*sqrt(6)/15 + 4*sqrt(3)/15 - 4*sqrt(3)*I/15 + 2*sqrt(6)*I/15"
+      ],
+      [
+        552,
+        "-2*sqrt(2)/5 + 2/5 - 2*I/5 + 2*sqrt(2)*I/5"
+      ],
+      [
+        555,
+        "-2*sqrt(2)/5"
+      ],
+      [
+        557,
+        "-2*sqrt(3)/15 + 2*sqrt(6)/15 + 2*sqrt(3)*I/15 + 2*sqrt(6)*I/15"
+      ],
+      [
+        558,
+        "-4*sqrt(3)/15 + 2*sqrt(6)/15 - 4*sqrt(3)*I/15 + 4*sqrt(6)*I/15"
+      ],
+      [
+        560,
+        "-2*sqrt(2)/5"
+      ],
+      [
+        563,
+        "-2/5 + 2*sqrt(2)/5 - 2*sqrt(2)*I/5 + 2*I/5"
+      ],
+      [
+        565,
+        "-4*sqrt(3)/15 + 2*sqrt(6)/15 - 4*sqrt(3)*I/15 + 4*sqrt(6)*I/15"
+      ],
+      [
+        566,
+        "-2*sqrt(6)/15 + 2*sqrt(3)/15 - 2*sqrt(6)*I/15 - 2*sqrt(3)*I/15"
+      ],
+      [
+        569,
+        "2*sqrt(2)*I/5"
+      ],
+      [
+        570,
+        "-2/5 + 2*sqrt(2)/5 - 2*I/5 + 2*sqrt(2)*I/5"
+      ],
+      [
+        572,
+        "-4*sqrt(6)/15 + 4*sqrt(3)/15 - 4*sqrt(3)*I/15 + 2*sqrt(6)*I/15"
+      ],
+      [
+        575,
+        "-2*sqrt(6)/15 - 2*sqrt(3)/15 - 2*sqrt(3)*I/15 + 2*sqrt(6)*I/15"
+      ],
+      [
+        577,
+        "-2*sqrt(2)/5 + 2/5 - 2*I/5 + 2*sqrt(2)*I/5"
+      ],
+      [
+        578,
+        "2*sqrt(2)/5"
+      ],
+      [
+        580,
+        "-2*sqrt(6)/15 + 2*sqrt(3)/15 - 2*sqrt(6)*I/15 - 2*sqrt(3)*I/15"
+      ],
+      [
+        583,
+        "-4*sqrt(3)/15 + 2*sqrt(6)/15 - 4*sqrt(3)*I/15 + 4*sqrt(6)*I/15"
+      ],
+      [
+        584,
+        "-2/5 + 2*sqrt(2)/5 - 2*I/5 + 2*sqrt(2)*I/5"
+      ],
+      [
+        587,
+        "2*sqrt(2)*I/5"
+      ],
+      [
+        589,
+        "2*sqrt(3)/15 + 2*sqrt(6)/15 - 2*sqrt(6)*I/15 + 2*sqrt(3)*I/15"
+      ],
+      [
+        590,
+        "-4*sqrt(3)/15 + 4*sqrt(6)/15 - 2*sqrt(6)*I/15 + 4*sqrt(3)*I/15"
+      ],
+      [
+        592,
+        "2*sqrt(2)*I/5"
+      ],
+      [
+        595,
+        "-2*sqrt(2)/5 + 2/5 - 2*sqrt(2)*I/5 + 2*I/5"
+      ],
+      [
+        597,
+        "-4*sqrt(3)/15 + 4*sqrt(6)/15 - 2*sqrt(6)*I/15 + 4*sqrt(3)*I/15"
+      ],
+      [
+        598,
+        "-2*sqrt(6)/15 - 2*sqrt(3)/15 - 2*sqrt(3)*I/15 + 2*sqrt(6)*I/15"
+      ],
+      [
+        601,
+        "2*sqrt(2)/5"
+      ],
+      [
+        602,
+        "-2/5 + 2*sqrt(2)/5 - 2*sqrt(2)*I/5 + 2*I/5"
+      ],
+      [
+        604,
+        "-4*sqrt(3)/15 + 2*sqrt(6)/15 - 4*sqrt(3)*I/15 + 4*sqrt(6)*I/15"
+      ],
+      [
+        607,
+        "-2*sqrt(3)/15 + 2*sqrt(6)/15 + 2*sqrt(3)*I/15 + 2*sqrt(6)*I/15"
+      ],
+      [
+        1824,
+        "12/5"
+      ],
+      [
+        1827,
+        "-12/5 + 6*sqrt(2)/5 - 6*sqrt(2)*I/5 + 12*I/5"
+      ],
+      [
+        1829,
+        "-4*sqrt(3)/5 + 4*sqrt(6)/5 - 8*sqrt(3)*I/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1830,
+        "-2*sqrt(6)/5 + 4*sqrt(3)/5 + 2*sqrt(6)*I/5 + 4*sqrt(3)*I/5"
+      ],
+      [
+        1833,
+        "-12*I/5"
+      ],
+      [
+        1834,
+        "-12/5 + 6*sqrt(2)/5 - 12*I/5 + 6*sqrt(2)*I/5"
+      ],
+      [
+        1836,
+        "-4*sqrt(6)/5 + 8*sqrt(3)/5 - 4*sqrt(3)*I/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1839,
+        "2*sqrt(6)/5 + 4*sqrt(3)/5 - 4*sqrt(3)*I/5 + 2*sqrt(6)*I/5"
+      ],
+      [
+        1841,
+        "-6*sqrt(2)/5 + 12/5 - 6*sqrt(2)*I/5 + 12*I/5"
+      ],
+      [
+        1842,
+        "-12*I/5"
+      ],
+      [
+        1844,
+        "-4*sqrt(3)/5 - 2*sqrt(6)/5 - 2*sqrt(6)*I/5 + 4*sqrt(3)*I/5"
+      ],
+      [
+        1847,
+        "-4*sqrt(6)/5 + 8*sqrt(3)/5 - 4*sqrt(3)*I/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1848,
+        "-6*sqrt(2)/5 + 12/5 - 12*I/5 + 6*sqrt(2)*I/5"
+      ],
+      [
+        1851,
+        "12/5"
+      ],
+      [
+        1853,
+        "-4*sqrt(3)/5 + 2*sqrt(6)/5 - 4*sqrt(3)*I/5 - 2*sqrt(6)*I/5"
+      ],
+      [
+        1854,
+        "-4*sqrt(3)/5 + 4*sqrt(6)/5 - 8*sqrt(3)*I/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1856,
+        "-12*I/5"
+      ],
+      [
+        1859,
+        "-6*sqrt(2)/5 + 12/5 - 6*sqrt(2)*I/5 + 12*I/5"
+      ],
+      [
+        1861,
+        "-8*sqrt(3)/5 + 4*sqrt(6)/5 - 4*sqrt(6)*I/5 + 4*sqrt(3)*I/5"
+      ],
+      [
+        1862,
+        "2*sqrt(6)/5 + 4*sqrt(3)/5 - 4*sqrt(3)*I/5 + 2*sqrt(6)*I/5"
+      ],
+      [
+        1865,
+        "-12/5"
+      ],
+      [
+        1866,
+        "-12/5 + 6*sqrt(2)/5 - 6*sqrt(2)*I/5 + 12*I/5"
+      ],
+      [
+        1868,
+        "-4*sqrt(3)/5 + 4*sqrt(6)/5 - 8*sqrt(3)*I/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1871,
+        "-4*sqrt(3)/5 + 2*sqrt(6)/5 - 4*sqrt(3)*I/5 - 2*sqrt(6)*I/5"
+      ],
+      [
+        1873,
+        "-6*sqrt(2)/5 + 12/5 - 12*I/5 + 6*sqrt(2)*I/5"
+      ],
+      [
+        1874,
+        "-12/5"
+      ],
+      [
+        1876,
+        "-2*sqrt(6)/5 + 4*sqrt(3)/5 + 2*sqrt(6)*I/5 + 4*sqrt(3)*I/5"
+      ],
+      [
+        1879,
+        "-4*sqrt(3)/5 + 4*sqrt(6)/5 - 8*sqrt(3)*I/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1880,
+        "-12/5 + 6*sqrt(2)/5 - 12*I/5 + 6*sqrt(2)*I/5"
+      ],
+      [
+        1883,
+        "-12*I/5"
+      ],
+      [
+        1885,
+        "-4*sqrt(3)/5 - 2*sqrt(6)/5 - 2*sqrt(6)*I/5 + 4*sqrt(3)*I/5"
+      ],
+      [
+        1886,
+        "-8*sqrt(3)/5 + 4*sqrt(6)/5 - 4*sqrt(6)*I/5 + 4*sqrt(3)*I/5"
+      ]
+    ],
+    "axis2_w1": [
+      [
+        512,
+        "-3*sqrt(2)/4 + 1 - I/2 + 3*sqrt(2)*I/4"
+      ],
+      [
+        515,
+        "3*sqrt(2)/4 - I/2 + sqrt(2)*I/4"
+      ],
+      [
+        517,
+        "-sqrt(6)/4 + sqrt(3)/3 - sqrt(3)*I/2 - sqrt(6)*I/12"
+      ],
+      [
+        518,
+        "-2*sqrt(3)/3 + sqrt(6)/4 - sqrt(3)*I/2 + 5*sqrt(6)*I/12"
+      ],
+      [
+        521,
+        "sqrt(2)/4 + 1/2 + sqrt(2)*I/4"
+      ],
+      [
+        522,
+        "-sqrt(2)/4 + 1/2 - I + 3*sqrt(2)*I/4"
+      ],
+      [
+        524,
+        "-sqrt(6)/12 + sqrt(3)/6 - 5*sqrt(6)*I/12 + 2*sqrt(3)*I/3"
+      ],
+      [
+        527,
+        "sqrt(6)/12 + sqrt(3)/6 + sqrt(6)*I/12 + sqrt(3)*I/3"
+      ],
+      [
+        529,
+        "-1/2 + sqrt(2)/4 + sqrt(2)*I/4 + I"
+      ],
+      [
+        530,
+        "-3*sqrt(2)/4 + 3/2 - 3*sqrt(2)*I/4 + I"
+      ],
+      [
+        532,
+        "-5*sqrt(3)/6 + 7*sqrt(6)/12 - 5*sqrt(6)*I/12 + sqrt(3)*I/3"
+      ],
+      [
+        535,
+        "-5*sqrt(6)/12 - sqrt(3)/6 - sqrt(6)*I/12 + sqrt(3)*I/3"
+      ],
+      [
+        536,
+        "sqrt(2)/4 - sqrt(2)*I/4 + I/2"
+      ],
+      [
+        539,
+        "sqrt(2)/4 - sqrt(2)*I/4 + I/2"
+      ],
+      [
+        541,
+        "sqrt(6)/12 - sqrt(3)*I/6 + sqrt(6)*I/4"
+      ],
+      [
+        542,
+        "sqrt(6)/12 - sqrt(3)*I/6 + sqrt(6)*I/4"
+      ],
+      [
+        608,
+        "-1/2 + 3*sqrt(2)/4 - I + 3*sqrt(2)*I/4"
+      ],
+      [
+        611,
+        "-1/2 + sqrt(2)/4 - 3*sqrt(2)*I/4"
+      ],
+      [
+        613,
+        "-sqrt(3)/2 - sqrt(6)/12 - sqrt(3)*I/3 + sqrt(6)*I/4"
+      ],
+      [
+        614,
+        "-sqrt(3)/2 + 5*sqrt(6)/12 - sqrt(6)*I/4 + 2*sqrt(3)*I/3"
+      ],
+      [
+        617,
+        "sqrt(2)/4 - I/2 - sqrt(2)*I/4"
+      ],
+      [
+        618,
+        "-1 + 3*sqrt(2)/4 - I/2 + sqrt(2)*I/4"
+      ],
+      [
+        620,
+        "-5*sqrt(6)/12 + 2*sqrt(3)/3 - sqrt(3)*I/6 + sqrt(6)*I/12"
+      ],
+      [
+        623,
+        "sqrt(6)/12 + sqrt(3)/3 - sqrt(3)*I/6 - sqrt(6)*I/12"
+      ],
+      [
+        625,
+        "sqrt(2)/4 + 1 - sqrt(2)*I/4 + I/2"
+      ],
+      [
+        626,
+        "-3*sqrt(2)/4 + 1 - 3*I/2 + 3*sqrt(2)*I/4"
+      ],
+      [
+        628,
+        "-5*sqrt(6)/12 + sqrt(3)/3 - 7*sqrt(6)*I/12 + 5*sqrt(3)*I/6"
+      ],
+      [
+        631,
+        "-sqrt(6)/12 + sqrt(3)/3 + sqrt(3)*I/6 + 5*sqrt(6)*I/12"
+      ],
+      [
+        632,
+        "-sqrt(2)/4 + 1/2 - sqrt(2)*I/4"
+      ],
+      [
+        635,
+        "-sqrt(2)/4 + 1/2 - sqrt(2)*I/4"
+      ],
+      [
+        637,
+        "-sqrt(3)/6 + sqrt(6)/4 - sqrt(6)*I/12"
+      ],
+      [
+        638,
+        "-sqrt(3)/6 + sqrt(6)/4 - sqrt(6)*I/12"
+      ],
+      [
+        1664,
+        "-2*I"
+      ],
+      [
+        1667,
+        "-sqrt(2) + 2 - sqrt(2)*I + 2*I"
+      ],
+      [
+        1669,
+        "-4*sqrt(3)/3 + 2*sqrt(6)/3 - 2*sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        1670,
+        "sqrt(6)/3 + 2*sqrt(3)/3 - 2*sqrt(3)*I/3 + sqrt(6)*I/3"
+      ],
+      [
+        1673,
+        "-2"
+      ],
+      [
+        1674,
+        "-2 + sqrt(2) - sqrt(2)*I + 2*I"
+      ],
+      [
+        1676,
+        "-2*sqrt(3)/3 + 2*sqrt(6)/3 - 4*sqrt(3)*I/3 + 2*sqrt(6)*I/3"
+      ],
+      [
+        1679,
+        "-2*sqrt(3)/3 + sqrt(6)/3 - 2*sqrt(3)*I/3 - sqrt(6)*I/3"
+      ],
+      [
+        1681,
+        "-sqrt(2) + 2 - 2*I + sqrt(2)*I"
+      ],
+      [
+        1682,
+        "-2"
+      ],
+      [
+        1684,
+        "-sqrt(6)/3 + 2*sqrt(3)/3 + sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        1687,
+        "-2*sqrt(3)/3 + 2*sqrt(6)/3 - 4*sqrt(3)*I/3 + 2*sqrt(6)*I/3"
+      ],
+      [
+        1688,
+        "-2 + sqrt(2) - 2*I + sqrt(2)*I"
+      ],
+      [
+        1691,
+        "-2*I"
+      ],
+      [
+        1693,
+        "-2*sqrt(3)/3 - sqrt(6)/3 - sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ],
+      [
+        1694,
+        "-4*sqrt(3)/3 + 2*sqrt(6)/3 - 2*sqrt(6)*I/3 + 2*sqrt(3)*I/3"
+      ]
+    ],
+    "joint_axis1_real_rank": 9,
+    "joint_axis1_kernel": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      -2,
+      0,
+      0,
+      0,
+      -2
+    ],
+    "joint_axis1_minor": {
+      "rows": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        13,
+        128,
+        131,
+        133
+      ],
+      "cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "det": "-81/16384"
+    },
+    "old_blind_plane_detector_rank": 3,
+    "axis2_line_receiver": "3*sqrt(2)/(4*k)",
+    "two_direction_real_rank": 10,
+    "two_direction_minor": {
+      "rows": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        13,
+        128,
+        131,
+        133,
+        256
+      ],
+      "cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "det": "243*sqrt(2)/131072"
+    },
+    "axis2_detector_row32": [
+      "-3/8 + 3*sqrt(2)/8",
+      "-3/8 + 3*sqrt(2)/8",
+      "0",
+      "3*sqrt(2)/8",
+      "-1/4 + sqrt(2)/8",
+      "1/4 - sqrt(2)/8",
+      "3/8 - 3*sqrt(2)/8",
+      "3/8 - 3*sqrt(2)/8",
+      "0",
+      "-3/8"
+    ]
+  },
+  "scope": "Fixed background/basis/T45, real momentum-independent normal control, C1 stationary quotient through F at both axes. Pointwise axis1 line solvability is not decided. Continuous residual+a.e. equality requires open-positive measure and epsilon differentiability at tested points.",
+  "dependencies_sha256": {
+    "tests/program-focus/dirac_quotient_deformation_probe.py": "3fa8c3ec9f7d416a7da3a7eec9d841e7342a66ba56ea4ef9fa4cd27ba2e273dd",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+  },
+  "probe_sha256": "4876a03d43a153abc5b2dac42519fa899dce0493ec2af31c94dc566549471d28"
+}

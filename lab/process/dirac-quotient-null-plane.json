@@ -1,0 +1,88 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "basis_revision": "21d7cd5591aac385462bf74c008744d0ebdad00a",
+  "scientific_payload": {
+    "scope": "Completed frozen K95 E1920 to S128, held F=3GammaH zetaH-5nu and actual lower L; V(a)=-sum a_b Nb T_hat45 with one fixed real momentum-independent14-vector a. Complex-linear readout and reduced generator may deform C1 independently at the two tested axial momenta. Also continuous-symbol a.e. reductions under the explicitly stated regularity and measure assumptions.",
+    "actual_delta": "Exact witnesses at both frequency signs on axis1 leave one real normal-control line; a second spatial direction detects that line. In the fixed T45 real14-control family, smooth stationary continuation through the held Dirac quotient at both directions exists exactly for purely horizontal controls, which retain the quotient at finite interaction strength.",
+    "next_condition": "Directed test decided. Counter183 makes the next ordinary slot LC: select the active bet with most time box left under program_focus. In this route require an authenticated state/readout bridge or genuinely moving interacting current; do not solve the axis1-only line to rescue a fixed all-direction control already excluded. Momentum-dependent or altered-generator variants need a new source/domain reason.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "outcomes": {
+      "normal_controls": "RULED OUT nonzero fixed real normal components admitting C1 stationary quotient deformation through F at both axes, fixedT45. Combined exact real rank10.",
+      "horizontal_controls": "ESTABLISHED exact finite-interaction survivor with unchangedF and reducedK0=-T45,Kj=-gamma0 gammaj T45; no physical-current/norm credit.",
+      "last_line": "ESTABLISHED joint axis1 rank9 with kernel R u_star, null shape diag(-1,1,0,0); its axis1-only tangent remains UNDETERMINED.",
+      "symbol_transfer": "ESTABLISHED conditional continuous-residual+a.e. transfer on an open-positive-measure domain containing both points, with epsilon differentiability at both; general measurable/frequency-mixing symbols remain UNDETERMINED.",
+      "physical_bridge": "NOT MODELED / UNDETERMINED source physical state/current/reality, nonlinear coupled system, other generators/seeds/domains or moving/history rules."
+    },
+    "observer_readout_premise": "Ambient indefinite state, arbitrary changed quotient readout, autonomy only of this candidate quotient. No positivity, same-current or full literal-retention premise; cooperating partial views are not generally excluded.",
+    "property_layer": "Auxiliary ambient coefficient dynamics to autonomous quotient; physical current, norm and records unselected.",
+    "close_match": "Finite resonant quotient perturbation and continuous-a.e. equality; no new physical identification or novelty claim.",
+    "linkage": "Same full M,F,T45 gives real14-control iff classification, exact horizontal survivor and geometry of witness-blind line. Current, CW gluing, records, Einstein scale and generation interpretations remain open.",
+    "selection_record": {
+      "mandatory_basis": "Joe direct Go after quotient-deformation; counter182 no due LC or unfinished T1",
+      "premise_delta": "Opposite frequency plus second propagation direction with fixed control, rather than one witness",
+      "shared_prerequisite": "Interaction-compatible state/readout with physical current",
+      "strongest_eligible_alternative": "Source-native current or admitted-state bridge; selected cheap all-direction screen first",
+      "outcomes_to_action": {
+        "joint_detector_nonzero": "Close fixed-control class and avoid pointwise-only construction",
+        "actual_tangent": "Check finite interaction/current/reality before survivor credit"
+      }
+    },
+    "cost_calibration": {
+      "predicted": "One bounded full-resonance or Sylvester wave",
+      "actual": "Two new sparse witnesses close all normal controls at two axes; no full inverse required",
+      "redo_avoided": "Reused83 exact fixture/control checks and old resonance theorem; did not promote modular complete-nullspace zeros or solve irrelevant axis1-only line",
+      "dead_end": "Per-entry Sympy algebraic embedding/simplification was slow. Reuse explicit simple-radical coefficients and recursive exact number-field conversion. Sparse detector composition replaced full1920 inverse.",
+      "review_correction": "Removed guessed seed transport; independent seeds. Added full128-column axis1 spectral adapter; distinguished real controls, fixed frame, all-k membership versus detector scaling and pointwise differentiability for continuous-a.e. transfer."
+    }
+  },
+  "report": "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/dirac_quotient_null_plane_probe.py"
+  ],
+  "certificates": [
+    "lab/process/dirac-quotient-null-plane-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/DiracQuotientNullPlane.lean",
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_with_unchanged_baseline_process_defects",
+    "new_exact_checks": 49,
+    "inherited_exact_checks": 83,
+    "replay": "byte-identical certificate",
+    "lean_finite_statements": 7,
+    "review": "lab/process/hostile-reviews/2026-11-29-dirac-quotient-null-plane-review.md",
+    "report_sha256": "8041031ae6877212b9c4394aa340cb3c77d62f4b998c3d1bd9f8369902009743",
+    "probe_sha256": "4876a03d43a153abc5b2dac42519fa899dce0493ec2af31c94dc566549471d28",
+    "certificate_sha256": "6a4fc77035bbf29a9ffc3fd3826510cb3b3b78e7936e24d5f52ff61d04614586",
+    "lean_sha256": "e0e95c55a471a9a36b8e81353377d46696c92fcd997753c150a6c1d8c515c5a4",
+    "ceiling": "Two specialist and hostile internal reviews. Seven finite Lean cores; exact Clifford/rank data independently replayed outside Lean. No physical/source or general PDE certification.",
+    "process_gates": {
+      "results": {
+        "program_focus_audit": 0,
+        "kill_target_claim_audit": 0,
+        "source_native_comparator_routing_audit": 0,
+        "frontmatter_status_schema_audit": 0,
+        "lean_certificate_surface_audit": 0,
+        "current_state_absolute_currency_audit": 0,
+        "conditional_evidence_delta_gate": 0,
+        "research_context_reader_audit": 0,
+        "typed_carrier_declaration_audit": 1,
+        "reverse_scaffold_direction_audit": 1
+      },
+      "baseline_revision": "21d7cd5591aac385462bf74c008744d0ebdad00a",
+      "exceptions": "Same three prior typed-carrier defects and same missing reverse-scaffold sentence as clean baseline; no new failing diagnostics.",
+      "footprint": "17 admitted native paths",
+      "protected": "program_focus, scientific cell/ledger/pillar verdicts, choice budget and private Runtime binding/service-state/progress unchanged"
+    },
+    "lean_compile": "PASS isolated seven-core compilation",
+    "lean_import_axioms": "PASS isolated import and #print axioms; standard propext/Classical.choice/Quot.sound only, no sorryAx or custom axioms",
+    "reviewers": {
+      "quotient_algebra_review": "ACCEPT final report SHA 8041031ae6877212b9c4394aa340cb3c77d62f4b998c3d1bd9f8369902009743",
+      "quotient_native_review": "ACCEPT final report SHA 8041031ae6877212b9c4394aa340cb3c77d62f4b998c3d1bd9f8369902009743",
+      "quotient_hostile_review": "ACCEPT final report SHA 8041031ae6877212b9c4394aa340cb3c77d62f4b998c3d1bd9f8369902009743"
+    }
+  }
+}

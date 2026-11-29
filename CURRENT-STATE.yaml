@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 47a79116200d2b17dffdd04a4cb14abeac7d5a7e
+revision_basis: 21d7cd5591aac385462bf74c008744d0ebdad00a
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,26 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+dirac_quotient_null_plane_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: Exact witnesses at both frequency signs on axis1 leave one real normal-control line; a
+    second spatial direction detects that line. In the fixed T45 real14-control family, smooth stationary
+    continuation through the held Dirac quotient at both directions exists exactly for purely horizontal
+    controls, which retain the quotient at finite interaction strength.
+  source_bridge:
+    status: conditional
+    reason: The completed K95 coefficient operator, full-carrier admission, seed physical quotient and
+      smooth stationary continuation are not source-selected. This is a family of insertion directions
+      for one held compact generator, not all source interactions or all Shiab members.
+  evidence:
+  - explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md
+  - lab/process/dirac-quotient-null-plane.json
+  next: 'Directed test decided. Counter183 makes the next ordinary slot LC: select the active bet with
+    most time box left under program_focus. In this route require an authenticated state/readout bridge
+    or genuinely moving interacting current; do not solve the axis1-only line to rescue a fixed all-direction
+    control already excluded. Momentum-dependent or altered-generator variants need a new source/domain
+    reason.'
+  verdict_effect: No source, scientific matrix-cell, canon, ledger or pillar verdict change.
 dirac_quotient_deformation_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: A native resonant witness excludes every differentiable stationary deformation of the

@@ -256,3 +256,5 @@ import GUFormalization.FermionCanonicalView
 import GUFormalization.MovingViewCurrent
 
 import GUFormalization.DiracQuotientDeformation
+
+import GUFormalization.DiracQuotientNullPlane

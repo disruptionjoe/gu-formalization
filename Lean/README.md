@@ -529,3 +529,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — Dirac quotient deformation finite core
 
 `GUFormalization/DiracQuotientDeformation.lean`: eight finite resonance/tangent, moving-identity, rank-core, nonzero-scalar and secular-derivative statements. Exact native Clifford/all-frequency witness and rank-six control filter use 83 algebraic checks and byte-identical replay. C1 differentiation, PDE domains and physical quotient/current remain outside Lean. Evidence: `lab/process/dirac-quotient-deformation.json`.
+
+## 2026-11-29 — Two-direction quotient filter
+
+`GUFormalization/DiracQuotientNullPlane.lean`: seven finite filter-composition, horizontal/zero survivor, nonzero-receiver and continuous-a.e. transfer statements. Native rank9/rank10 Clifford certificates use49 new exact checks plus83 inherited checks; differentiability and physical/PDE bridges stay outside Lean. Evidence: `lab/process/dirac-quotient-null-plane.json`.
