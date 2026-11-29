@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-STATE-QUOTIENT-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR6b",
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+    "lab/process/wedge-state-quotient.json"
+  ],
+  "source_disposition": "The wedge member, unrestricted frozen state category and literal connection readout are not a source-selected physical theory or observable. The source does not provide the represented physical charge, norm or quotient. This is a native GUstar compatibility test, not source falsification.",
+  "claim_ceiling": "Native local gauge-image exclusion; frozen literal observed unstable cluster and stationary PSD passive/conserved multiplier quotient only. No physical observable, native propagation or source-GU verdict.",
+  "proposed_effect": {
+    "summary": "Append native state/readout/quotient compatibility evidence; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:native-gravity-response",
+    "LT-GR6b:physical-domain",
+    "LT-SM8:physical-quotient"
+  ],
+  "integration": null
+}

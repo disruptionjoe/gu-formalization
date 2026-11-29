@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Wedge observed state and positive quotient
+
+[Result](explorations/conditional-build/wedge-state-quotient-2026-11-28.md) · [Evidence](lab/process/wedge-state-quotient.json). A native unstable frozen cluster has nonzero literal section readout. Stationary positive conserved/passive multiplier quotients must change admission or readout; ordinary local gauge removal is separately excluded on the actual local equations.37exact/replay,11finiteLean and T1review; physical/source verdicts unchanged.
+
 ## 2026-11-28 — Native wedge coupled sector
 
 [Result](explorations/conditional-build/wedge-coupled-sector-2026-11-28.md) · [Evidence](lab/process/wedge-coupled-sector.json). Coefficient conjugation makes the imaginary connection sector autonomous in the actual coupled quadratic first action. Native growth in the Noether-reduced frozen system survives metric constraints; variable-coefficient, nonlinear and physical admission remain open.65exact/replay,11finiteLean and T1review; no verdict change.

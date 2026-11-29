@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "9194f72b15b7c06ea232511c5b6f07c709f725d3",
+  "basis_revision": "7eb04a557c6653c50e8579d13105b761fa5fb172",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "a83a4f8d281859c9ae2ba82259ebea06f2b5ee7bce031dd86b159705d3242cd9"
+      "sha256": "3f00d2e25fe7ae2571acac24f5462959e14c882affc6fbed9b78a8a7ca9bf27d"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -379,6 +379,10 @@
     {
       "ref": "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
       "sha256": "f46bde12a76875b78afcb99e830ed97185c93f0c48bc7dceb789607edf097fe9"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+      "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031"
     }
   ],
   "pillars": [
@@ -400,10 +404,10 @@
         },
         "class": {
           "attributed_status": "Internal T1 source-facing candidate finding; no source-register verdict",
-          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. The linked positive-moment wedge class has no tunable Einstein-A Hubble-scale derivative limit; a finite local inverse does not uniformly approximate its exact retarded compact-pulse response. Exact Einstein-metric source matching requires lambda L T, including contacts; local on-shell independent-current freedom does not select that physical stress lift. Complete source weight<=2 cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer (native membership conditional). Independently, the positive-reference leading flatFLRW reduction with any conserved NEC perfect fluid admits no contiguous epsilon[7/5,8/5] interval longer than0.827 e-fold, at any H or reference-moment spread. In the nonconformal positive zero-shift class and displayed shifted countercontrol, unchanged fourth-order gravity is excluded by the same leading action's sixth-order form; general full-fibre cancellation remains undetermined. Positive zero-relative-shift references cancel its whole temporal form only on conformal support. A separate positive shifted temporal-cancellation control retains nonreal TT frequencies in its frozen principal symbol; no physical mode verdict. Intrinsic flat trace does not supply a common full-action shape multiplier. Within the stated positive product rotational reference class, simultaneous Einstein first-moment and old temporalQ4 ratio forces conformal support. Pure metric-only local Weyl identity fails at coefficient level and for nonzero positive conformal-reference reductions; arbitrary integrated references and parent constraints are not excluded. Leading-h reduced degree6 cannot be inherited as the retained nonnull frozen native high-frequency order: complete large-kappa Schur has order4. Conditional regular mixed-Weyl extension fails only through a same-reference gauge-compatible formal reduction with the owned leading obstruction. In the actual large-kappa wedge, closed-time kernel constraints are algebraic; they do not remove arbitrarily fast native frozen negative-normal connection packets, including lower terms. This excludes unrestricted finite-loss frozen connection evolution only. On the real native wedge branch, coefficient conjugation makes the imaginary connection sector autonomous in all coupled quadratic first-action rows; metric constraints cannot remove all growth in the Noether-reduced frozen system.",
-          "open": "Ownwedge native largecoupling stationary branch is established; physical finite reduction, native fullh energy/quotient, kappa1 and source-selected member remain open. Field-dependent/differential/nonlocal variants and class-C representativeness remain conditional. Slow particular responses and independent-Lambda EFT are conditional survivors; source physical domain and parent/UV justification remain open. Zero-m0 Einstein repair cancels a hypothetical same-profile horizontal kinetic term and makes profiles{1,s} indefinite on a non-null polarization; actual retained GU gauge carrier remains unbuilt, so no native gauge-loss verdict. Native current/stress/state/detector ownership and full retained source/gravity matching remain open; off-conformal native mixed curvature is order3 and cannot be attached to unchanged reduced gravity. Nonminimal/NEC-violating stress, signed reference, curvature or changed clock may fall outside the duration theorem. Shifted/full-reference and retained-parent operators, physical stress/state/detector and quantum induced hierarchy remain. Complete same-metric low-weight forcing mismatch needs an admitted nonzero weight-five stress target. Latest conformal steelman: source-constrained gauge/constraint identity before hierarchy; trace deletion alone leaves rank5 mixed temporal form. No gauge rescue adopted. Correlated scale/shape references escape that ratio theorem but retainQ6; hierarchy, full reference variation, physical current/readout and mixed parent constraint remain undetermined. Local closed-time kernel inversion is settled; native variable-coefficient range evolution, null cones and physical state/reference remain open. Coupled-metric admission is settled for that odd sector; remaining physical/gauge or state restriction, native variable-coefficient propagation and nonlinear closure are separate.",
+          "closed": "Every nonzero map in the declared fixed-linear full-Spin/full-U family fails exact Euler correspondence, even after any fixed invertible zero-order covector multiplier. Separately, every full pointwise exterior-degree11 Spin-equivariant associative or gradedLie derivation is Riemann-silent, without Euler/Hessian premises. Selected displayed map has no universal full-curvature exterior companion; inherited eight individual K77 maps cannot combine that property with nonzero Riemann response. Leading local4D finitepositive metric-only reference reductions of the ownwedge density admit a growing real scalar mode on deSitter; this excludes stability only in that declared reduction/state class. Unimodularity plus integration-constant selection alone does not stabilize the declared negative-mass quadratic local metric class; an exact determinant-tangent fullrow mode covers every deSitter sector includingF0=0. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. The linked positive-moment wedge class has no tunable Einstein-A Hubble-scale derivative limit; a finite local inverse does not uniformly approximate its exact retarded compact-pulse response. Exact Einstein-metric source matching requires lambda L T, including contacts; local on-shell independent-current freedom does not select that physical stress lift. Complete source weight<=2 cannot universally dress a nonzero first-order conserved stress at admitted nonnull transfer (native membership conditional). Independently, the positive-reference leading flatFLRW reduction with any conserved NEC perfect fluid admits no contiguous epsilon[7/5,8/5] interval longer than0.827 e-fold, at any H or reference-moment spread. In the nonconformal positive zero-shift class and displayed shifted countercontrol, unchanged fourth-order gravity is excluded by the same leading action's sixth-order form; general full-fibre cancellation remains undetermined. Positive zero-relative-shift references cancel its whole temporal form only on conformal support. A separate positive shifted temporal-cancellation control retains nonreal TT frequencies in its frozen principal symbol; no physical mode verdict. Intrinsic flat trace does not supply a common full-action shape multiplier. Within the stated positive product rotational reference class, simultaneous Einstein first-moment and old temporalQ4 ratio forces conformal support. Pure metric-only local Weyl identity fails at coefficient level and for nonzero positive conformal-reference reductions; arbitrary integrated references and parent constraints are not excluded. Leading-h reduced degree6 cannot be inherited as the retained nonnull frozen native high-frequency order: complete large-kappa Schur has order4. Conditional regular mixed-Weyl extension fails only through a same-reference gauge-compatible formal reduction with the owned leading obstruction. In the actual large-kappa wedge, closed-time kernel constraints are algebraic; they do not remove arbitrarily fast native frozen negative-normal connection packets, including lower terms. This excludes unrestricted finite-loss frozen connection evolution only. On the real native wedge branch, coefficient conjugation makes the imaginary connection sector autonomous in all coupled quadratic first-action rows; metric constraints cannot remove all growth in the Noether-reduced frozen system. On the real large-positive-kappa own-wedge branch, ordinary local arbitrary-function gauge cannot erase odd dressed modes. Actual native unstable frozen modes have literal section readout; no stationary PSD conserved/passive multiplier radical quotient can admit them all and preserve that readout.",
+          "open": "Ownwedge native largecoupling stationary branch is established; physical finite reduction, native fullh energy/quotient, kappa1 and source-selected member remain open. Field-dependent/differential/nonlocal variants and class-C representativeness remain conditional. Slow particular responses and independent-Lambda EFT are conditional survivors; source physical domain and parent/UV justification remain open. Zero-m0 Einstein repair cancels a hypothetical same-profile horizontal kinetic term and makes profiles{1,s} indefinite on a non-null polarization; actual retained GU gauge carrier remains unbuilt, so no native gauge-loss verdict. Native current/stress/state/detector ownership and full retained source/gravity matching remain open; off-conformal native mixed curvature is order3 and cannot be attached to unchanged reduced gravity. Nonminimal/NEC-violating stress, signed reference, curvature or changed clock may fall outside the duration theorem. Shifted/full-reference and retained-parent operators, physical stress/state/detector and quantum induced hierarchy remain. Complete same-metric low-weight forcing mismatch needs an admitted nonzero weight-five stress target. Latest conformal steelman: source-constrained gauge/constraint identity before hierarchy; trace deletion alone leaves rank5 mixed temporal form. No gauge rescue adopted. Correlated scale/shape references escape that ratio theorem but retainQ6; hierarchy, full reference variation, physical current/readout and mixed parent constraint remain undetermined. Local closed-time kernel inversion is settled; native variable-coefficient range evolution, null cones and physical state/reference remain open. Coupled-metric admission is settled for that odd sector; remaining physical/gauge or state restriction, native variable-coefficient propagation and nonlinear closure are separate. Native physical readout/state/current and nonlinear closure remain; changed admission or coarser readout can escape the new quotient theorem.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Counter161 ordinary B: compare a same-owner physical/gauge or state-admission discriminator with controlled variable-coefficient packet transfer. The actual metric-row-removal route is closed on this real branch. Do not repeat a frozen census or spatial temperedness alone. Native current/stress binding remains a distinct eligible bridge.",
+          "cheapest_next": "Counter162 ordinary B: rank an actual source-compatible state/current/readout closure test against a different eligible pillar. Native local gauge and stationary positive/passive quotient re-audits are consumed. All-real vacuum restriction needs its own matter/dual/current compatibility; one-sided/nonlocal restriction needs actual interactions. Do not import W2 matter or printed CW closure. LC163 follows existing cadence.",
           "evidence_refs": [
             "explorations/conditional-build/printed-shiab-endpoint-audit-2026-11-27.md",
             "explorations/conditional-build/shiab-graded-derivation-class-2026-11-27.md",
@@ -430,7 +434,8 @@
             "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
             "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
             "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
-            "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md"
+            "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+            "explorations/conditional-build/wedge-state-quotient-2026-11-28.md"
           ],
           "positive_fit": "All algebraic companions are coefficient-linear wedge pairs; a real primary-minus anticommutator wedge pair gives2G14 and an LC-parallel differential identity. This survives the companion test only; prior fixed-Euler exclusion still applies. Full ambient LC source is first-normal blind for every Ricci-flat base but responds quadratically for Schwarzschild in the existing reconstructed metric; not a solution. Unrestricted printed translations match each finite residual jet at sufficiently large coupling; actual fixed-coupling curved PDE remains open. Selected printed nonnull symbol has a finite frozen descriptor inverse, not a physical evolution result. Actual analytic curved linear printed solutions exist at sufficiently large finite coupling under coherentLC/parallelPhi; the nonlinear endpoint is not solved. Ownwedge consistent firstaction and native invariantlargecoupling branch survive. Actualconnectionmetric supplies an Einstein cross-term; finitepositive references give exact momentcone, withoutselectedNewton scale.",
           "survivors": [
@@ -441,7 +446,8 @@
             "Positive shifted references can genuinely reverse curvature coefficients and cancel the pure-time sixth form, while keeping positive volume. This is a countercontrol, not a source-selected or healthy complete reduction.",
             "Positive correlated reference restores two coefficient conditions without eliminatingQ6; not a complete physical reduction.",
             "Retained parent differs from leading eliminated truncation; actual source/current/domain and full physical constraints still needed.",
-            "Physical quotient/state restriction may still exclude the coupled odd sector; variable-coefficient/nonlinear admission not proved."
+            "Physical quotient/state restriction may still exclude the coupled odd sector; variable-coefficient/nonlinear admission not proved.",
+            "Wedge restricted unstable-packet admission, coarser physical readout, time-dependent or non-multiplier/domain-changing forms; no source-selected repair."
           ]
         },
         "candidate": {
@@ -607,10 +613,10 @@
         },
         "class": {
           "attributed_status": "Scoped energy/domain implications; not a physical ghost theorem",
-          "closed": "Declared local gauge and first-graph/finite-order remedies do not remove the held obstruction. Separately, coclosure-only local observed readouts cannot carry nonzero compact excitation energy in the full cutoff-admissible class. Strict all-field commonstable Fouriercutoff failsactual nonlinearpacket closure; finiteinitialslicejets remainincomplete inthislineardomain. Stated C2 translation-equivariant ordinarySobolev instantaneous elimination graphs fail on a fixed-packet threshold collar. Conserved PSD multiplier quotients finite on admitted actual decay packets cannot retain their literal observation; unbounded frequency weights do not evade this while admitting the packets. Minimal threshold-only quotient fails actual quadratic representative independence. Finite invariant fibre measure on conformal ray cannot host unchanged actual operator on all smooth value-equivalence classes; not a physical norm no-go.",
-          "open": "Source-selected physical domain, quotient/norm, interaction and observation map. Tested norm and history exclusions do not exclude all changed completions.",
+          "closed": "Declared local gauge and first-graph/finite-order remedies do not remove the held obstruction. Separately, coclosure-only local observed readouts cannot carry nonzero compact excitation energy in the full cutoff-admissible class. Strict all-field commonstable Fouriercutoff failsactual nonlinearpacket closure; finiteinitialslicejets remainincomplete inthislineardomain. Stated C2 translation-equivariant ordinarySobolev instantaneous elimination graphs fail on a fixed-packet threshold collar. Conserved PSD multiplier quotients finite on admitted actual decay packets cannot retain their literal observation; unbounded frequency weights do not evade this while admitting the packets. Minimal threshold-only quotient fails actual quadratic representative independence. Finite invariant fibre measure on conformal ray cannot host unchanged actual operator on all smooth value-equivalence classes; not a physical norm no-go. On the real large-positive-kappa own-wedge branch, ordinary local arbitrary-function gauge cannot erase odd dressed modes. Actual native unstable frozen modes have literal section readout; no stationary PSD conserved/passive multiplier radical quotient can admit them all and preserve that readout.",
+          "open": "Source-selected physical domain, quotient/norm, interaction and observation map. Tested norm and history exclusions do not exclude all changed completions. Native physical readout/state/current and nonlinear closure remain; changed admission or coarser readout can escape the new quotient theorem.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Compare the next executable source/physical gate against a concrete minimal GU* repair. Prioritize the joint question whether a state prescription can remove the wedge scalar growth while retaining the Einstein response and nonlinear closure; first reuse existing scalar and CW results and test the actual repaired equation owner, not the printed descriptor by analogy. Observer-measure mechanisms must specify a new physical functional; repeated positive-moment scans are consumed.",
+          "cheapest_next": "Counter162 ordinary B: rank an actual source-compatible state/current/readout closure test against a different eligible pillar. Native local gauge and stationary positive/passive quotient re-audits are consumed. All-real vacuum restriction needs its own matter/dual/current compatibility; one-sided/nonlocal restriction needs actual interactions. Do not import W2 matter or printed CW closure. LC163 follows existing cadence.",
           "evidence_refs": [
             "explorations/conditional-build/source-action-finite-loss-completions-2026-11-27.md",
             "explorations/conditional-build/source-action-full-auxiliary-map-2026-11-26.md",
@@ -619,12 +625,14 @@
             "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
             "explorations/conditional-build/cw-nonlinear-completion-2026-11-27.md",
             "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
-            "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md"
+            "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
+            "explorations/conditional-build/wedge-state-quotient-2026-11-28.md"
           ],
           "survivors": [
             "Full compatible frozen linear modal evolution; bounded nonresonant offsupport response; nonlinear enlargement remainsunproved.",
             "Positive contractive decaying subsystem norms, stable-domain modal norms and changed readout/domain constructions remain distinct; no physical quotient selected.",
-            "Selected normal-jet or physical output rules, extra-tensor causal/measure constructions and nonlocal state spaces; finite measures remain legitimate reduction references."
+            "Selected normal-jet or physical output rules, extra-tensor causal/measure constructions and nonlocal state spaces; finite measures remain legitimate reduction references.",
+            "Wedge restricted unstable-packet admission, coarser physical readout, time-dependent or non-multiplier/domain-changing forms; no source-selected repair."
           ],
           "arrow_applicability_ref": "lab/process/arrow-admissibility-observer-bit.json"
         },
@@ -1548,7 +1556,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter161 ordinary B: compare a same-owner physical/gauge or state-admission discriminator with controlled variable-coefficient packet transfer. The actual metric-row-removal route is closed on this real branch. Do not repeat a frozen census or spatial temperedness alone. Native current/stress binding remains a distinct eligible bridge.",
+    "top_next": "Counter162 ordinary B: rank an actual source-compatible state/current/readout closure test against a different eligible pillar. Native local gauge and stationary positive/passive quotient re-audits are consumed. All-real vacuum restriction needs its own matter/dual/current compatibility; one-sided/nonlocal restriction needs actual interactions. Do not import W2 matter or printed CW closure. LC163 follows existing cadence.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1955,19 +1963,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Same-owner physical/gauge or state admission; compare variable-coefficient transfer",
-      "mandatory_basis": "Counter161 ordinary B; coupled metric-row-removal route consumed.",
-      "scope": "Real large-kappa native wedge imaginary sector; frozen/variable/physical layers separate.",
-      "source_relevance": "GUstar action and physical state bridges conditional.",
-      "shared_prerequisite": "One physical state/current bridge affects gravity, evolution and observable response.",
+      "target": "Actual state/current/readout closure or another eligible pillar",
+      "mandatory_basis": "Counter162 ordinary B; local gauge and unchanged positive/passive quotient routes consumed.",
+      "scope": "Native wedge physical readout/state bridge; no generic frozen census.",
+      "source_relevance": "Physical observable/quotient remains conditional; no source-native matter import without actual owner.",
+      "shared_prerequisite": "One state/current/readout law must address growth, positivity and observation together.",
       "outcomes": [
-        "Physical restriction excludes sector",
-        "Admitted variable-coefficient packet strengthens obstruction",
-        "A source-compatible same-owner state law gives a survivor with explicit closure burdens"
+        "Source-compatible restriction closes under actual interactions",
+        "Current forces the removed sector or destroys quotient descent",
+        "A distinct pillar offers faster source-facing delta"
       ],
-      "remaining_cost": "Bounded discriminator, no full frozen census or metric-row replay.",
-      "strongest_eligible_alternative": "Source-native current/stress binding; LC2plus1 current descent waits cadence.",
-      "evidence": "lab/process/wedge-coupled-sector.json#follow_through"
+      "remaining_cost": "Bounded reuse-first owner test, not new arbitrary norm/BRST construction.",
+      "strongest_eligible_alternative": "Source-native matter/stress binding or forthcoming LC2plus1 current descent.",
+      "evidence": "lab/process/wedge-state-quotient.json#follow_through"
     },
     "alternatives": [
       {
@@ -2556,6 +2564,20 @@
       "lab/process/wedge-coupled-sector.json"
     ],
     "next": "Counter161 ordinary B: compare a same-owner physical/gauge or state-admission discriminator with controlled variable-coefficient packet transfer. The actual metric-row-removal route is closed on this real branch. Do not repeat a frozen census or spatial temperedness alone. Native current/stress binding remains a distinct eligible bridge.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_state_quotient_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The actual native large-positive-kappa unstable frozen cluster has nonzero literal section readout. Any stationary positive semidefinite conserved or unforced-contractive Fourier multiplier form admitting that cluster erases it in its radical, so unchanged literal readout cannot descend. Ordinary local arbitrary-function gauge removal is separately excluded by a reused exact differential lemma.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The wedge member, unrestricted frozen state category and literal connection readout are not a source-selected physical theory or observable. The source does not provide the represented physical charge, norm or quotient. This is a native GUstar compatibility test, not source falsification."
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+      "lab/process/wedge-state-quotient.json"
+    ],
+    "next": "Counter162 ordinary B: rank an actual source-compatible state/current/readout closure test against a different eligible pillar. Native local gauge and stationary positive/passive quotient re-audits are consumed. All-real vacuum restriction needs its own matter/dual/current compatibility; one-sided/nonlocal restriction needs actual interactions. Do not import W2 matter or printed CW closure. LC163 follows existing cadence.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

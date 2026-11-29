@@ -795,3 +795,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Coupled-sector finite core
 
 `Lean/GUFormalization/WedgeCoupledSector.lean` checks11 finite symmetry, invariant-space, uniqueness and growth-control lemmas. Native branch/Hessian transfer and Rouche/packet arguments remain reviewed prose in `explorations/conditional-build/wedge-coupled-sector-2026-11-28.md`.
+
+## 2026-11-28 — State-quotient finite core
+
+`Lean/GUFormalization/WedgeStateQuotient.lean` checks11 finite dressing, visibility, positive-radical and scaling lemmas. Native differential transfer, Riesz continuity and multiplier packet proof remain reviewed prose in `explorations/conditional-build/wedge-state-quotient-2026-11-28.md`.

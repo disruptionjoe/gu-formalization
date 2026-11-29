@@ -3704,3 +3704,7 @@ consistency workflow.
 ## 2026-11-28 — Wedge coupled sector
 
 `explorations/conditional-build/wedge-coupled-sector-2026-11-28.md` and `lab/process/wedge-coupled-sector.json`: native mixed metric-row decoupling and coupled frozen growth; physical/nonlinear scope open.
+
+## 2026-11-28 — Wedge state quotient
+
+`explorations/conditional-build/wedge-state-quotient-2026-11-28.md` and `lab/process/wedge-state-quotient.json`: native visible unstable cluster versus stationary positive/passive quotient; physical readout and state law open.

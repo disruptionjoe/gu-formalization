@@ -5351,6 +5351,73 @@
         "receipt_ref": "lab/process/wedge-coupled-sector.json#verification",
         "scope": "65exact/replay;11finiteLean; same-owner branch/Hessian and restricted growth proofs reviewed prose."
       }
+    },
+    {
+      "id": "wedge-state-quotient-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+      "tested_statement": "The actual native large-positive-kappa unstable frozen cluster has nonzero literal section readout. Any stationary positive semidefinite conserved or unforced-contractive Fourier multiplier form admitting that cluster erases it in its radical, so unchanged literal readout cannot descend. Ordinary local arbitrary-function gauge removal is separately excluded by a reused exact differential lemma.",
+      "signature": {
+        "object": "Native wedge literal observed unstable cluster and positive/passive quotient",
+        "carrier": "Odd dressed full-U connection, actual primitive metric and flat-section contraction",
+        "convention": "K95; exact local gauge theorem; Noether reduction then freezing then finite Schur; positive kappa",
+        "class": "Existing first own-wedge K95 real analytic large-positive-kappa branch, full primary-minus U carrier, zero matter and real fixed reference. Exact local dressed gauge-image result; frozen Noether-reduced independent system with full native lower matrix, actual flat-section contraction, and stationary PSD Fourier-multiplier storage admitting arbitrary localized unstable-cluster data.",
+        "premises": [
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/sources/source-claim-register.yaml",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/source-action-steelman-datum-2026-11-26.md",
+          "explorations/conditional-build/source-action-finite-loss-completions-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+          "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
+          "tests/program-focus/shiab_graded_derivation_probe.py",
+          "tests/program-focus/shiab_bianchi_companion_probe.py"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-state-quotient.json#status",
+      "source_bridge_ref": "lab/process/wedge-state-quotient.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-state-quotient-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_state_quotient_probe.py",
+        "Lean/GUFormalization/WedgeStateQuotient.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-state-quotient.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-state-quotient.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+            "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031"
+          },
+          {
+            "path": "tests/program-focus/wedge_state_quotient_probe.py",
+            "sha256": "afe4a7a185068303ffc6929e35a11b865a69c5713bc6fc701b6312f190dd0543"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeStateQuotient.lean",
+            "sha256": "4057aab34cfd3a9f2ffc8f66bedbd638871dec42c23fadf65373c72aa68d04b6"
+          },
+          {
+            "path": "lab/process/wedge-state-quotient-certificates.json",
+            "sha256": "968e1187ea1f1efb88773503414e8b522a2bfee09f9be1eb8324b8f304eb89a8"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_state_quotient_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-state-quotient.json#verification",
+        "scope": "37exact/replay;11finiteLean; same-owner differential, Riesz continuity and multiplier packet proof reviewed prose."
+      }
     }
   ]
 }
