@@ -6417,6 +6417,38 @@
       "reopen_condition_ref": "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Conditional-build only, no physical state or source verdict selected."
+    },
+    {
+      "id": "moving-view-current-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/moving-view-current-2026-11-29.md",
+      "tested_statement": "Moving canonical transport exists, but the actual lower operator immediately destroys the original C4/C5 current descent. No finite positive current-real quotient cover can retain the full owned joint record with one common current convention, even at one time. Finite-jet universal conserved forms cannot adapt to arbitrary connection controls; history-dependent norms survive with changed readout/current obligations.",
+      "signature": {
+        "object": "Moving canonical readouts, bare currents, positive covers and finite-jet/history norms",
+        "carrier": "Held K95 E1920, old joint O onto V384; finite coefficient controls",
+        "convention": "Independent dual bars; common-phase positive local-current graphs separately required",
+        "class": "Differentiable constant-rank linear readouts on the full held finite K95 E1920 coefficient carrier, fixed primitive insertion currents and common phase; finite positive quotient covers retaining O onto V384; separately C1 finite-jet conserved forms for arbitrary smooth real controls. No physical source domain or K77 transfer.",
+        "premises": [
+          "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/moving-view-current.json",
+      "source_bridge_ref": "explorations/conditional-build/moving-view-current-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/moving-view-current-certificates.json",
+        "Lean/GUFormalization/MovingViewCurrent.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/moving_view_current_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/moving-view-current-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/moving-view-current-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Conditional-build only. Cross-view indefinite joint currents and proper-domain views remain open."
     }
   ]
 }

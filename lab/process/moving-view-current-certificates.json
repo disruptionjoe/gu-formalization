@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "checks_passed": 43,
+  "checks": {
+    "owned kernel projector": true,
+    "initial current descends 4": true,
+    "initial current descends 5": true,
+    "held native Gram": true,
+    "literal F kills native lower": true,
+    "joint record not free lower closed": true,
+    "moving current principal defect vanishes (4, 1)": true,
+    "moving current principal defect vanishes (5, 1)": true,
+    "moving current principal defect vanishes (4, 2)": true,
+    "moving current principal defect vanishes (5, 2)": true,
+    "moving current principal defect vanishes (4, 3)": true,
+    "moving current principal defect vanishes (5, 3)": true,
+    "derivative witness initially discarded": true,
+    "actual lower moving-current defect 4": true,
+    "defect literal F row zero 4": true,
+    "actual lower moving-current defect 5": true,
+    "defect literal F row zero 5": true,
+    "exact C4 derivative receiver": true,
+    "exact C5 derivative receiver": true,
+    "mixed square sectors retained": true,
+    "moving record has zero induced generator": true,
+    "moving record is not instantaneous invariant": true,
+    "dual annihilator moves compatibly": true,
+    "unchanged current leaves moving kernel": true,
+    "transported current restores kernel": true,
+    "transported current obeys commutator": true,
+    "moving cover is complete": true,
+    "positive cover transported": true,
+    "current reality not repaired": true,
+    "Dirac norm conservation": true,
+    "Dirac current reality": true,
+    "Dirac partial current descent 0": true,
+    "Dirac partial current descent 1": true,
+    "view-specific phases evade common-phase condition": true,
+    "cross-view indefinite joint current survives": true,
+    "positive coordinate cover has no local positive current": true,
+    "endpoint jet agreement 0": true,
+    "endpoint jet agreement 1": true,
+    "endpoint jet agreement 2": true,
+    "endpoint jet agreement 3": true,
+    "history has nonzero integral": true,
+    "first-jet affine scalar conserved form impossible": true,
+    "history positive graph transport": true
+  },
+  "native_derivative_receivers": {
+    "4": {
+      "(1, 0)": {
+        "1058": "3/32",
+        "2084": "3/32",
+        "4136": "3/32",
+        "545": "3/64",
+        "8225": "5/128"
+      },
+      "(2, 0)": {
+        "1042": "-3/32",
+        "2068": "-3/32",
+        "4120": "-3/32",
+        "529": "-3/64",
+        "8209": "-5/128"
+      }
+    },
+    "5": {
+      "(1, 0)": {
+        "1042": "3/32",
+        "2068": "3/32",
+        "4120": "3/32",
+        "529": "3/64",
+        "8209": "5/128"
+      },
+      "(2, 0)": {
+        "1058": "3/32",
+        "2084": "3/32",
+        "4136": "3/32",
+        "545": "3/64",
+        "8225": "5/128"
+      }
+    }
+  },
+  "scope": "Held K95 frozen coefficients and finite symbolic controls. General moving-cover/finite-jet theorems in reviewed prose; no physical state or global PDE claim.",
+  "dependencies_sha256": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "lab/process/fermion-canonical-view-certificates.json": "adc2a7718d7602d7394608b4d44ee7ccb30f547f50bd5edfdc0a485d306cfd73"
+  },
+  "probe_sha256": "2696b2501ba875feb9fda8d15d6aa2b0d45e9645615ae2c5ca47df40f7e3f8c0"
+}

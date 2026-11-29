@@ -88,6 +88,15 @@
       "evidence": [
         "explorations/conditional-build/fermion-canonical-view-2026-11-29.md"
       ]
+    },
+    "moving_views_and_current": {
+      "scope": "Differentiable constant-rank linear readouts on the full held finite K95 E1920 coefficient carrier, fixed primitive insertion currents and common phase; finite positive quotient covers retaining O onto V384; separately C1 finite-jet conserved forms for arbitrary smooth real controls. No physical source domain or K77 transfer.",
+      "ESTABLISHED": "ESTABLISHED finite-dimensional history transport; no physical rule selected.",
+      "RULED_OUT": "RULED OUT through old O under actual free lower L, all horizontal momenta in frozen class. RULED OUT for finite onto full-E positive local-current views with common phase retaining all old O; no individual evolution closure imposed.",
+      "NOT_MODELED_UNDETERMINED": "ESTABLISHED finite comparators; source-selected physical cross-view pairing, current and state domain NOT MODELED / UNDETERMINED.",
+      "evidence": [
+        "explorations/conditional-build/moving-view-current-2026-11-29.md"
+      ]
     }
   },
   "dependencies": [
@@ -2988,6 +2997,20 @@
       "lab/process/fermion-canonical-view.json"
     ],
     "next": "Test moving partial record O(t), dual annihilator and real graph G(t) together against actual native M and insertion algebra; include dot O and dot G. No broader John deformation before an action/current-compatible consuming map. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "moving_view_current_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Moving canonical transport exists, but the actual lower operator immediately destroys the original C4/C5 current descent. No finite positive current-real quotient cover can retain the full owned joint record with one common current convention, even at one time. Finite-jet universal conserved forms cannot adapt to arbitrary connection controls; history-dependent norms survive with changed readout/current obligations.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 equations9.16-20 supplies independent-bar grammar; completed K95 operator, admitted primitive controls, linear full-carrier views, physical current convention and positive reality rule are not source-selected."
+    },
+    "evidence": [
+      "explorations/conditional-build/moving-view-current-2026-11-29.md",
+      "lab/process/moving-view-current.json"
+    ],
+    "next": "Test whether source-native simultaneous geometric/current variation supplies a cross-view indefinite current or a restricted physical state class. Do not retry moving positive covers retaining all O with unchanged local currents; no broader John deformation before a physical consuming map. Ordinary cadence unchanged.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

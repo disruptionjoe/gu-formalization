@@ -867,3 +867,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Independent-bar canonical/current finite core
 
 `Lean/GUFormalization/FermionCanonicalView.lean`: ten finite factorization, current obstruction, cotangent gluing, moving-graph and spectral-sign arithmetic statements. Native Clifford blocks are exact sparse certificates; graded field theory, real-graph reduction, domains and physical quantization remain reviewed prose. Evidence: `lab/process/fermion-canonical-view.json`.
+
+## 2026-11-29 — Moving-view/current finite core
+
+`Lean/GUFormalization/MovingViewCurrent.lean`: ten finite moving-identity, summed-current, jet-coefficient, transport and phase statements. Native Clifford derivatives are exact sparse certificates; general differentiable flow, PSD spectral-quotient, finite-jet and physical-domain claims remain reviewed prose. Evidence: `lab/process/moving-view-current.json`.

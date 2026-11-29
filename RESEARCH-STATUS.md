@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-29 — Moving views and native current
+
+[Result](explorations/conditional-build/moving-view-current-2026-11-29.md) · [Evidence](lab/process/moving-view-current.json). Moving canonical transport exists, but the actual lower operator immediately destroys the original C4/C5 current descent. No finite positive current-real quotient cover can retain the full owned joint record with one common current convention, even at one time. Finite-jet universal conserved forms cannot adapt to arbitrary connection controls; history-dependent norms survive with changed readout/current obligations. No source, ledger or pillar verdict change. Next: Test whether source-native simultaneous geometric/current variation supplies a cross-view indefinite current or a restricted physical state class. Do not retry moving positive covers retaining all O with unchanged local currents; no broader John deformation before a physical consuming map. Ordinary cadence unchanged.
+
 ## 2026-11-29 — Independent-bar canonical current and joint views
 
 [Result](explorations/conditional-build/fermion-canonical-view-2026-11-29.md) · [Evidence](lab/process/fermion-canonical-view.json). A selected independent-bar coisotropic reduction carries the owned two-generator joint record and current; a third native insertion defeats it. Moving positive reality does not automatically make the bare current Hermitian, and an indefinite ambient reality graph need not descend. Two-view cotangent gluing works conditionally, without a physical norm or CW identification. No source, ledger or pillar verdict change. Next: Test moving partial record O(t), dual annihilator and real graph G(t) together against actual native M and insertion algebra; include dot O and dot G. No broader John deformation before an action/current-compatible consuming map. Ordinary cadence unchanged.

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 93,
+      "runs": 94,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 180,
+    "count": 181,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4388,6 +4388,15 @@
       "counter_after": 180,
       "lane": "LB-CLASS",
       "selection": "Directed canonical/current wave takes precedence over ordinarily due LC slot; no schedule or verdict change."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go",
+      "item": "moving-view-current",
+      "counter_before": 180,
+      "counter_after": 181,
+      "lane": "LB-CLASS",
+      "selection": "Directed moving-view/current continuation; no due LC at opening, no schedule or verdict change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8684,6 +8693,20 @@
       "lab/process/fermion-canonical-view.json"
     ],
     "next": "Test moving partial record O(t), dual annihilator and real graph G(t) together against actual native M and insertion algebra; include dot O and dot G. No broader John deformation before an action/current-compatible consuming map. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "moving_view_current_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Moving canonical transport exists, but the actual lower operator immediately destroys the original C4/C5 current descent. No finite positive current-real quotient cover can retain the full owned joint record with one common current convention, even at one time. Finite-jet universal conserved forms cannot adapt to arbitrary connection controls; history-dependent norms survive with changed readout/current obligations.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 equations9.16-20 supplies independent-bar grammar; completed K95 operator, admitted primitive controls, linear full-carrier views, physical current convention and positive reality rule are not source-selected."
+    },
+    "evidence": [
+      "explorations/conditional-build/moving-view-current-2026-11-29.md",
+      "lab/process/moving-view-current.json"
+    ],
+    "next": "Test whether source-native simultaneous geometric/current variation supplies a cross-view indefinite current or a restricted physical state class. Do not retry moving positive covers retaining all O with unchanged local currents; no broader John deformation before a physical consuming map. Ordinary cadence unchanged.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }
