@@ -221,6 +221,11 @@
       "delta_id": "GU-OBSERVER-RULE-COMPATIBILITY-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-observer-rule-compatibility-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-CW-STATE-LIFTING-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-cw-state-lifting-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

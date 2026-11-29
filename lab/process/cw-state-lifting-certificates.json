@@ -1,0 +1,174 @@
+{
+  "schema": "gu-cw-state-lifting-v1",
+  "status": "PASS",
+  "probe_sha256": "2459904b20ea671c09292ba3976d3018dd7a19344f30e6905bb3234dc73e1f2d",
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/cw-fullsystem-domain-certificates.json": "8ede03f10d6bd28570a3028eb5c320d297de67a827d8b51c545ee5da76314be5",
+    "lab/process/cw-one-sided-boundary-certificates.json": "f4e6666601b25a18bb1288d2fa19493df432e6b3f194fe17b301cf70d81e0ea2",
+    "lab/process/cw-global-quadratic-boundary-certificates.json": "d6f688e462ab51cb86c34af7a511d63cf26315b8c1ac11edf6b3132eec31d891"
+  },
+  "check_count": 47,
+  "check_names": [
+    "reuse tests/program-focus/printed_equation_jets_symbol_probe.py",
+    "reuse tests/program-focus/source_action_deep_algebra.py",
+    "reuse tests/program-focus/cw_fullsystem_domain_probe.py",
+    "reuse lab/process/cw-fullsystem-domain-certificates.json",
+    "reuse lab/process/cw-one-sided-boundary-certificates.json",
+    "reuse lab/process/cw-global-quadratic-boundary-certificates.json",
+    "nineteen distinct factors",
+    "compatible and algebraic dimensions",
+    "distinct paired residue 1",
+    "distinct paired residue 12",
+    "distinct paired residue 22",
+    "distinct paired residue 30",
+    "distinct paired residue 36",
+    "distinct paired residue 40",
+    "distinct paired residue 42",
+    "distinct paired residue -1",
+    "distinct paired residue -2",
+    "distinct paired residue -3",
+    "distinct paired residue -4",
+    "distinct paired residue -5",
+    "distinct paired residue -6",
+    "distinct paired residue -7",
+    "distinct paired residue -8",
+    "distinct paired residue -9",
+    "distinct paired residue -10",
+    "distinct paired residue -11",
+    "distinct paired residue -12",
+    "native resolvent z2 row",
+    "native resolvent z1 row",
+    "native resolvent z0 row",
+    "native threshold nonzero kernel",
+    "companion constant rank factor",
+    "companion MP identities",
+    "threshold image equals kernel",
+    "oblique raw MP countercontrol",
+    "oblique projected lift",
+    "rank drop countercontrol",
+    "squarezero singleton countercontrol",
+    "descriptor exact two-sided inverse",
+    "descriptor polynomial identities",
+    "descriptor left and right residue",
+    "algebraic offset cluster invisible",
+    "all forced descriptor rows",
+    "forcing derivative term essential",
+    "prescribed finite cluster preserved",
+    "free decay all descriptor rows",
+    "degree one polynomial remainder"
+  ],
+  "residues": {
+    "1": {
+      "multiplicity": 45057,
+      "q": "36",
+      "paired_denominator": "953134398395046040305618683447338196021725386855256424448000"
+    },
+    "12": {
+      "multiplicity": 13,
+      "q": "3",
+      "paired_denominator": "-9514601039771488174177453333631510972989440000"
+    },
+    "22": {
+      "multiplicity": 78,
+      "q": "18/11",
+      "paired_denominator": "629770856833040368061381398457164661195146667604993638400000/45949729863572161"
+    },
+    "30": {
+      "multiplicity": 286,
+      "q": "6/5",
+      "paired_denominator": "-3073103578831499928612128948597007182393899638325248/6103515625"
+    },
+    "36": {
+      "multiplicity": 715,
+      "q": "1",
+      "paired_denominator": "80528253633636726149717210555756838912000"
+    },
+    "40": {
+      "multiplicity": 1287,
+      "q": "9/10",
+      "paired_denominator": "-45094751646046236745728672737968325280905142730752/1220703125"
+    },
+    "42": {
+      "multiplicity": 1716,
+      "q": "6/7",
+      "paired_denominator": "286495239604764409567302149144488374926342042419200000/4747561509943"
+    },
+    "-1": {
+      "multiplicity": 78,
+      "q": "-36",
+      "paired_denominator": "19706975350038895830314706985862920965509821496092419686400"
+    },
+    "-2": {
+      "multiplicity": 286,
+      "q": "-18",
+      "paired_denominator": "-25603333997498975793051017385784296425676259039641600"
+    },
+    "-3": {
+      "multiplicity": 715,
+      "q": "-12",
+      "paired_denominator": "8570966837723705816177553876206198808222105600000"
+    },
+    "-4": {
+      "multiplicity": 1287,
+      "q": "-9",
+      "paired_denominator": "-32916375947512934588243595853780319779946496000"
+    },
+    "-5": {
+      "multiplicity": 1716,
+      "q": "-36/5",
+      "paired_denominator": "3302214765634065031104754398083136524720626495219826688/6103515625"
+    },
+    "-6": {
+      "multiplicity": 1716,
+      "q": "-6",
+      "paired_denominator": "-24545351952844508392706393362956339589939200"
+    },
+    "-7": {
+      "multiplicity": 1287,
+      "q": "-36/7",
+      "paired_denominator": "11627081242454674946090864330435572346644628869899878400/4747561509943"
+    },
+    "-8": {
+      "multiplicity": 715,
+      "q": "-9/2",
+      "paired_denominator": "-475226461600979705472332029428655718400000"
+    },
+    "-9": {
+      "multiplicity": 286,
+      "q": "-4",
+      "paired_denominator": "169091127485884457510830019776773881856000"
+    },
+    "-10": {
+      "multiplicity": 78,
+      "q": "-18/5",
+      "paired_denominator": "-134000661205035018312996453326720851245652569489408/1220703125"
+    },
+    "-11": {
+      "multiplicity": 13,
+      "q": "-36/11",
+      "paired_denominator": "6389523490964960750661421605179910196245148726465029734400/45949729863572161"
+    },
+    "-12": {
+      "multiplicity": 1,
+      "q": "-3",
+      "paired_denominator": "-441106054326830561137532384334308809113600"
+    }
+  },
+  "results": {
+    "finite_rank": 114660,
+    "algebraic_rank": 114716,
+    "lift_loss": "some finite m, unoptimized; reviewed semialgebraic proof",
+    "quadratic_composed_loss": "45+m",
+    "forcing_reconstruction": "T=sum x-H0 F-H1 Fprime; Pi_a T=x_a",
+    "H0_spatial_degree_max": 1,
+    "H1_spatial_degree_max": 0
+  },
+  "limits": [
+    "Exact finite controls do not formalize all-frequency native rank or the semialgebraic growth theorem.",
+    "Auxiliary coefficient norm, fixed nonzero kappa, frozen printed low-Phi K95 owner only.",
+    "No nonlinear iteration, physical quotient, own-wedge transfer or source-selected prediction."
+  ]
+}

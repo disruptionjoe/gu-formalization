@@ -1,0 +1,201 @@
+{
+  "program_target": "X-P1-P2",
+  "tier": "T1",
+  "expected_delta": "Resolve global lifting of the owned intrinsic future-boundary field through every threshold, with a finite regularity cost and complete forced descriptor reconstruction.",
+  "actual_delta": "Every closed off-band cluster has constant half-rank and a globally polynomially bounded right inverse. The intrinsic quadratic boundary field lifts with finite Sobolev loss; independent decays are contractive. A degree-one polynomial resolvent remainder restores every forced descriptor row.",
+  "class_covered": "Selected full frozen printed low-Phi K95 bosonic descriptor at fixed real nonzero kappa; all nineteen clusters, all real spatial frequencies, auxiliary coefficient Sobolev norms and suitably differentiable prescribed forcing.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The printed endpoint template is SC-ACT-02 p45 eq9.8, but the selected low-Phi realization, frozen coefficients and auxiliary state completion are not source-selected physical laws. No transfer to the own-wedge, K77 or fermion operator."
+  },
+  "kill_condition": "A finite-frequency rank loss or failure of the two-sided residue identity would invalidate this global lifting route; no all-GU verdict follows.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "4519b82dfc01ac32b0ee16944beeea4d6bb26e0a",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Full nonlinear forced-history/iteration estimate and source selection; no intertwiner to the retained own-wedge or completed fermion owner.",
+  "class_C_representativeness": "Full frozen selected printed low-Phi K95 descriptor at fixed nonzero kappa; not all class C, own-wedge, variable coefficients or a physical state law.",
+  "results": {
+    "rank": "Each closed off-band G=N+sqrt(delta)Pi has rank r; every threshold consists of r size-two chains. Sum finite state rank114660; algebraic rank114716.",
+    "lift": "Projected Moore-Penrose right inverse is continuous semialgebraic on closed off-band set and polynomially bounded in full Euclidean spatial frequency. Some finite Sobolev loss m; no explicit optimal m.",
+    "quadratic_boundary": "Owned45-derivative tame Y lifts with45+m loss; no fixed-regularity contraction is inferred.",
+    "free_decay": "Independent compatible kernel data decay as exp(-sqrt(delta)t); coefficient-norm contraction per cluster, including stationary threshold.",
+    "forced_descriptor": "T=sum x_a-H0F-H1Fprime, x_a prime=N_a x_a-V_aF; H0 affine spatial, H1 constant. All rows and Pi_aT=x_a hold. Right identities exhaust classical solutions.",
+    "source_custody": "C5 zero-order current survives; whole literal NE=d_A remains unproved. Passive reference transport is not fixed-reference affine variation.",
+    "anomaly_custody": "AC-1 compact-to-noncompact pi4 rationale needs correction; corrected ordinary Spin(6,4) two-SU2 parities still even. Potential Spin10 bordism pullback remains a separately scoped task, not an accepted full-U verdict."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "All-threshold rank and finite-loss state lift for selected frozen printed owner",
+      "Contractive independent decay in auxiliary coefficient norm",
+      "All-row forced descriptor reconstruction including forcing-dependent algebraic offset"
+    ],
+    "RULED_OUT": [
+      "A finite-frequency threshold rank obstruction to this lift under the declared full-symbol hypotheses"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Nonlinear invariant domain and global forced-history bounds",
+      "Physical norm, current, admissibility and source-selected rule",
+      "Retained-wedge or fermion transfer",
+      "Arrow orientation and slice determination"
+    ]
+  },
+  "survivors": [
+    "Global finite-loss initial-state lift for intrinsic future-boundary data",
+    "Independent compatible decaying states retained as free data",
+    "Nonlinear completion contingent on tame history and interaction estimates",
+    "Source/physical domain alternatives not selected by this auxiliary lift"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged. Auxiliary pseudoinverse is a proof tool, not an adopted physical selector; free decays remain."
+  },
+  "selection": {
+    "mandatory_basis": "Counter165 ordinary B; prior T1 complete, closed/blocked priority packets unchanged.",
+    "reuse_delta": "Owned global quadratic Y had45-derivative bound but global compatible-state lift remained explicitly open. New constant-rank semialgebraic shortcut closes that map and full forced algebraic reconstruction.",
+    "source_relevance": "Selected printed endpoint SC-ACT-02 p45eq9.8, conditional low-Phi realization. No physical source rule or wedge transfer.",
+    "shared_prerequisite": "Actual compatible state rather than intrinsic boundary alone is necessary for a nonlinear selection law.",
+    "strongest_alternative": "Literal fermion primitive/current covariance; source reread finds active/passive distinction and missing transformation law, not automatic inconsistency.",
+    "outcomes": "Native threshold rank drop would kill uniform lift. Constant rank gives finite loss; forcing reconstruction decides whether projected states satisfy all rows.",
+    "cost": "One bounded extension after owned CW boundary budget;47 exact controls,9 finite Lean cores, two independent specialists and hostile review. No dense229376-square inversion.",
+    "forecast_vs_actual": "Global lift and descriptor completion obtained by polynomial residues and semialgebraic growth. No explicit optimal exponent or nonlinear closure obtained."
+  },
+  "council_disposition": {
+    "anomalies": "Reuse local and RS trace/parity checks; audit actual global group/bundles/complex. Compact-to-noncompact error retained here; no new cleared-local-sum credit.",
+    "benchmarks": "Actual sparse hook plus companion, oblique-projector, rank-drop and constrained-forcing controls. Standard GR/Stelle/Higuchi calibrations reused only where relevant.",
+    "bold_conjecture": "This wave tests whether the owned boundary functional defines controlled compatible state; no rule installed merely to pass.",
+    "full_operator_numerics": "Full all-threshold structure follows from owned decomposition, not a small-block spectrum extrapolation. Sparse native witness checks implementation.",
+    "blind_adversary": "Source/ledger-only audit and noncontributing specialist/hostile reviews used internally. No outside-review dependency.",
+    "solver": "Joint R1-R8 owner and executable constraints still missing; finite-jet synthesis does not cover nonlocal candidates.",
+    "budgets_dashboard": "Existing reuse, progress map and branch budgets retained. This bounded reopening is tied to an explicit unclosed state-lift burden.",
+    "harvest": "Standard semialgebraic/descriptor methods applied to native owner; no world-novelty or publication claim.",
+    "steering": "Joe joint-sector rule and internal-council note; main shortcut emerged from independent reconnaissance. No quantitative hit rate inferred from one wave."
+  },
+  "follow_through": {
+    "consumed": [
+      "Global initial-state lift and full forced descriptor reconstruction as unnamed CW blockers",
+      "Repeated threshold-kernel census or already-owned local anomaly sums as a new killer"
+    ],
+    "next": "Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.",
+    "revival": "Explicit failure of native multiplicity/resolvent hypothesis; changed operator/convention; nonlinear forcing/variable coefficients require new delta."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+      "sha256": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+      "sha256": "d8f19854135ed4100e91bc4e07d2cba245a6509c1dc38febff432a8ca7e9d683"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+      "sha256": "220b44e29aa64ba32906141215dc17c77d3d08005117bc90ac6566dd5d3cdc05"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-edge-decay-and-global-norm-2026-11-28.md",
+      "sha256": "2bce6a254034846b6ef9117d31a3cd8a2082db2e833180da095af2f2ba397777"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-global-quadratic-boundary-2026-11-28.md",
+      "sha256": "7d3912f04c78bea9f3fc4e449b71f7506e6d784d2c73278c3800f87d8abeccc3"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/source-gauge-mixing-quotient-2026-11-24.md",
+      "sha256": "91b6e37ff5f813a74f55ab33466ef922a690a6aed474d0edb988e2df46ac672d"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md",
+      "sha256": "d9e061b54ee505e6fa563d2550c88a5b9d58e15ca9c3c16b067e074390413ce8"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://arxiv.org/pdf/2611.31550",
+      "status": "Coste authored2002 notes, Proposition2.11 pp30-31 verified primary; standard semialgebraic polynomial growth, not GU proof"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/cw_state_lifting_probe.py",
+    "certificate_ref": "lab/process/cw-state-lifting-certificates.json",
+    "checks": 47,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/CWStateLifting.lean",
+    "lean_count": 9,
+    "lean_status": "PASS targeted lake env lean -j1; no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-cw-state-lifting-review.md",
+    "reviews": [
+      {
+        "reviewer": "cw_lift_analysis_review",
+        "role": "Analysis and semialgebraic growth specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690",
+          "tests/program-focus/cw_state_lifting_probe.py": "2459904b20ea671c09292ba3976d3018dd7a19344f30e6905bb3234dc73e1f2d",
+          "Lean/GUFormalization/CWStateLifting.lean": "0ce4e2debfb6f731518a6807f7aac1d76de2a64ffbb7d81dfd12d18e4e7072a6",
+          "lab/process/cw-state-lifting-certificates.json": "441b42b718c2cf8faa2ed7dfa22b4f202a3d611f4e154c58179a13a3c101a8c3",
+          "lab/process/cw-state-lifting.json#scientific_payload": "a757fc4ba56a595dc86c4af832f392f82ed8f5e55a1665737d7d4f336fda7092"
+        },
+        "scope": "Final four scientific artifacts and evidence payload; finite exact/Lean root-executed. Native rank and analytic general statements remain reviewed prose."
+      },
+      {
+        "reviewer": "cw_lift_descriptor_review",
+        "role": "Full-symbol and descriptor specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690",
+          "tests/program-focus/cw_state_lifting_probe.py": "2459904b20ea671c09292ba3976d3018dd7a19344f30e6905bb3234dc73e1f2d",
+          "Lean/GUFormalization/CWStateLifting.lean": "0ce4e2debfb6f731518a6807f7aac1d76de2a64ffbb7d81dfd12d18e4e7072a6",
+          "lab/process/cw-state-lifting-certificates.json": "441b42b718c2cf8faa2ed7dfa22b4f202a3d611f4e154c58179a13a3c101a8c3",
+          "lab/process/cw-state-lifting.json#scientific_payload": "a757fc4ba56a595dc86c4af832f392f82ed8f5e55a1665737d7d4f336fda7092"
+        },
+        "scope": "Final four scientific artifacts and evidence payload; finite exact/Lean root-executed. Native rank and analytic general statements remain reviewed prose."
+      },
+      {
+        "reviewer": "cw_lift_hostile_review",
+        "role": "Hostile mathematical and source-transfer reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690",
+          "tests/program-focus/cw_state_lifting_probe.py": "2459904b20ea671c09292ba3976d3018dd7a19344f30e6905bb3234dc73e1f2d",
+          "Lean/GUFormalization/CWStateLifting.lean": "0ce4e2debfb6f731518a6807f7aac1d76de2a64ffbb7d81dfd12d18e4e7072a6",
+          "lab/process/cw-state-lifting-certificates.json": "441b42b718c2cf8faa2ed7dfa22b4f202a3d611f4e154c58179a13a3c101a8c3",
+          "lab/process/cw-state-lifting.json#scientific_payload": "a757fc4ba56a595dc86c4af832f392f82ed8f5e55a1665737d7d4f336fda7092"
+        },
+        "scope": "Final four scientific artifacts and evidence payload; finite exact/Lean root-executed. Native rank and analytic general statements remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite controls and algebraic Lean cores; native full-rank and semialgebraic/function-space statements remain reviewed prose."
+  },
+  "effect_line": "Applied finite-loss CW state-lift evidence under Joe28 mission; no source/ledger/pillar verdict, governance, schedule or physical-choice change. Later automation effect not yet observed."
+}

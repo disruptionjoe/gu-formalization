@@ -5607,6 +5607,72 @@
         "receipt_ref": "lab/process/observer-rule-compatibility.json#verification",
         "scope": "38 exact/replay and9 finite Lean; commutant/domain/native-transfer proofs reviewed prose."
       }
+    },
+    {
+      "id": "cw-state-lifting-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+      "tested_statement": "Every closed off-band cluster has constant half-rank and a globally polynomially bounded right inverse. The intrinsic quadratic boundary field lifts with finite Sobolev loss; independent decays are contractive. A degree-one polynomial resolvent remainder restores every forced descriptor row.",
+      "signature": {
+        "object": "Intrinsic CW future boundary to compatible full descriptor state",
+        "carrier": "Full frozen Clifford-valued bosonic oneforms;19 polynomial clusters",
+        "convention": "Selected printed low-Phi K95 at fixed nonzero kappa; auxiliary positive coefficient norms",
+        "class": "Selected full frozen printed low-Phi K95 bosonic descriptor at fixed real nonzero kappa; all nineteen clusters, all real spatial frequencies, auxiliary coefficient Sobolev norms and suitably differentiable prescribed forcing.",
+        "premises": [
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "explorations/conditional-build/cw-one-sided-boundary-2026-11-27.md",
+          "explorations/conditional-build/cw-edge-decay-and-global-norm-2026-11-28.md",
+          "explorations/conditional-build/cw-global-quadratic-boundary-2026-11-28.md",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/source-gauge-mixing-quotient-2026-11-24.md",
+          "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/cw-state-lifting.json#status",
+      "source_bridge_ref": "lab/process/cw-state-lifting.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/cw-state-lifting-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cw_state_lifting_probe.py",
+        "Lean/GUFormalization/CWStateLifting.lean"
+      ],
+      "survivors_ref": "lab/process/cw-state-lifting.json#survivors",
+      "reopen_condition_ref": "lab/process/cw-state-lifting.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+            "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
+          },
+          {
+            "path": "tests/program-focus/cw_state_lifting_probe.py",
+            "sha256": "2459904b20ea671c09292ba3976d3018dd7a19344f30e6905bb3234dc73e1f2d"
+          },
+          {
+            "path": "Lean/GUFormalization/CWStateLifting.lean",
+            "sha256": "0ce4e2debfb6f731518a6807f7aac1d76de2a64ffbb7d81dfd12d18e4e7072a6"
+          },
+          {
+            "path": "lab/process/cw-state-lifting-certificates.json",
+            "sha256": "441b42b718c2cf8faa2ed7dfa22b4f202a3d611f4e154c58179a13a3c101a8c3"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/cw_state_lifting_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/cw-state-lifting.json#verification",
+        "scope": "47 exact/replay and9 finite Lean; all-threshold native and semialgebraic completion reviewed prose."
+      }
     }
   ]
 }

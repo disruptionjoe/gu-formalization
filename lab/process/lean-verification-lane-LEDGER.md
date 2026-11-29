@@ -811,3 +811,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Observer compatibility finite core
 
 `Lean/GUFormalization/ObserverRuleCompatibility.lean` checks9 finite normalization, non-descent, receiver and moment lemmas. Functional analysis, arbitrary jets and native applicability remain reviewed prose in `explorations/conditional-build/observer-rule-compatibility-2026-11-28.md`.
+
+## 2026-11-28 — CW lifting finite algebra
+
+`Lean/GUFormalization/CWStateLifting.lean` checks9 finite lift, descriptor, threshold and dimension lemmas. Native rank, semialgebraic growth and function-space estimates remain reviewed prose in `explorations/conditional-build/cw-state-lifting-2026-11-28.md`.

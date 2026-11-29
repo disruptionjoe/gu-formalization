@@ -125,7 +125,7 @@
     "baseline_program_counter": 87,
     "baseline_revision": "2b9273a1b8ca6376c39ddc7a57bd3aa59aa67e53",
     "interval_scientific_waves": 10,
-    "last_review_counter": 151,
+    "last_review_counter": 166,
     "state": "bounded_retrospective_refreshed",
     "counter_source": "lab/process/action-constraint-matrix.json#program_run_counter/count",
     "records": "Existing wave evidence: forecast cost/delta, actual cost/delta, reuse, unsuccessful shortcuts and pivot rationale. Unknown telemetry stays unknown.",
@@ -134,27 +134,23 @@
     "latest_review": {
       "date": "2026-11-28",
       "counter_range": [
-        141,
-        151
+        165,
+        166
       ],
-      "wave_count": 11,
-      "coverage": "Review was overdue since counter101; this is a bounded recent11-wave window, not a reconstructed audit of the entire interval since101.",
+      "wave_count": 1,
+      "coverage": "Bounded current-wave shortcut and prior source-correction retrospective; not a reconstructed aggregate of counter151..166.",
       "evidence": [
-        "lab/process/action-constraint-matrix.json#manual_run_accounting",
-        "lab/process/wedge-eft-control.json",
-        "lab/process/wedge-native-contact.json",
-        "lab/process/native-onshell-current.json"
+        "lab/process/cw-state-lifting.json",
+        "lab/process/observer-rule-compatibility.json"
       ],
       "observations": [
-        "The recent ordinary-source result became a precise native-current identity rather than a source-GU kill.",
-        "Exact geometric coefficient matching did not select physical matter; the present local-germ theorem closes the equation-only selector and ends this receiver-variant sequence.",
-        "Small covariant identities and two-mode blocks avoided full inverse censuses. Physical/global source admission remains the shared bottleneck.",
-        "All source/ledger verdicts remain unchanged; conditional scope deltas must not be reported as empirical falsification.",
-        "The completed-square consideration was tested within the current source-selection arc: automatic elimination form does not select physical stress, and owned future convergence does not select the exact Einstein branch."
+        "Global state lifting was explicitly unclosed although local spectral/boundary algebra was owned.",
+        "Constant-rank semialgebraic inversion and two-sided residues replace dense full-operator numerics.",
+        "Internal source and anomaly audits prevent familiar comparator objects from silently becoming native premises."
       ],
-      "shortcut_effect": "Use arbitrary local jets and a two-mode residue control before a full coupled inverse. Preserve source/detector/contact and local-versus-spectral distinctions.",
-      "forecast_vs_actual": "Present wave forecast local selector and residue decisions; both were obtained. No consistent aggregate token or wall-time telemetry exists here, so no numerical efficiency ratio is claimed.",
-      "continuation": "Counter151 requires LC-BETS first. Afterwards pivot from receiver coefficient variants to actual physical current/state admission or native retained-connection response; local equations alone and unchanged-current quotients no longer supply the missing selector. Carry source/detector, frequency-support and coupled-bosonic burdens explicitly.",
+      "shortcut_effect": "Reused full native multiplicity decomposition;47 sparse/algebraic controls check the new map without another kernel census.",
+      "forecast_vs_actual": "Global lift and descriptor completion obtained by polynomial residues and semialgebraic growth. No explicit optimal exponent or nonlinear closure obtained.",
+      "continuation": "Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.",
       "source_verdict_effect": "none",
       "process_credit": 0
     },
@@ -180,6 +176,33 @@
         "shortcut_effect": "Standard theorem plus small lattice witness removes an entire topology branch; no new computational engine or process rule.",
         "forecast_vs_actual": "This wave forecast standard-theorem application and small exact controls; that is the executed method. Earlier total token/wall-time forecasts are not consistently recorded, so no aggregate efficiency ratio is claimed.",
         "continuation": "Prefer distinct supplied-input necessary consequences; absolute existence is no longer a substitute for physical selection. This uses existing selection rules.",
+        "source_verdict_effect": "none",
+        "process_credit": 0
+      },
+      {
+        "date": "2026-11-28",
+        "counter_range": [
+          141,
+          151
+        ],
+        "wave_count": 11,
+        "coverage": "Review was overdue since counter101; this is a bounded recent11-wave window, not a reconstructed audit of the entire interval since101.",
+        "evidence": [
+          "lab/process/action-constraint-matrix.json#manual_run_accounting",
+          "lab/process/wedge-eft-control.json",
+          "lab/process/wedge-native-contact.json",
+          "lab/process/native-onshell-current.json"
+        ],
+        "observations": [
+          "The recent ordinary-source result became a precise native-current identity rather than a source-GU kill.",
+          "Exact geometric coefficient matching did not select physical matter; the present local-germ theorem closes the equation-only selector and ends this receiver-variant sequence.",
+          "Small covariant identities and two-mode blocks avoided full inverse censuses. Physical/global source admission remains the shared bottleneck.",
+          "All source/ledger verdicts remain unchanged; conditional scope deltas must not be reported as empirical falsification.",
+          "The completed-square consideration was tested within the current source-selection arc: automatic elimination form does not select physical stress, and owned future convergence does not select the exact Einstein branch."
+        ],
+        "shortcut_effect": "Use arbitrary local jets and a two-mode residue control before a full coupled inverse. Preserve source/detector/contact and local-versus-spectral distinctions.",
+        "forecast_vs_actual": "Present wave forecast local selector and residue decisions; both were obtained. No consistent aggregate token or wall-time telemetry exists here, so no numerical efficiency ratio is claimed.",
+        "continuation": "Counter151 requires LC-BETS first. Afterwards pivot from receiver coefficient variants to actual physical current/state admission or native retained-connection response; local equations alone and unchanged-current quotients no longer supply the missing selector. Carry source/detector, frequency-support and coupled-bosonic burdens explicitly.",
         "source_verdict_effect": "none",
         "process_credit": 0
       }
@@ -208,6 +231,19 @@
       "evidence": [
         "lab/process/wedge-matter-duration.json",
         "lab/process/falsification-progress-map.json#pillars"
+      ],
+      "process_credit": 0
+    },
+    {
+      "date": "2026-11-28",
+      "basis_revision": "4519b82dfc01ac32b0ee16944beeea4d6bb26e0a",
+      "trigger": "Independent source review narrowed the previous literal-operator bridge; current anomaly reread finds compact/noncompact topology mismatch.",
+      "failure_mode": "Replacing an actual source block or noncompact group by a familiar same-named object before proving membership.",
+      "repair": "Retain C5 zero-order current, withhold full d_A identification; record AC-1 topology correction burden and reuse even ordinary parities.",
+      "effect": "Changed the next-wave comparison: unresolved source dictionary versus a genuinely open CW state lift. No token savings or source verdict claimed.",
+      "evidence": [
+        "lab/process/observer-rule-compatibility.json",
+        "lab/process/cw-state-lifting.json"
       ],
       "process_credit": 0
     }

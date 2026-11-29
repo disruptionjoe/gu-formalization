@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-CW-STATE-LIFTING-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+    "lab/process/cw-state-lifting.json"
+  ],
+  "source_disposition": "The printed endpoint template is SC-ACT-02 p45 eq9.8, but the selected low-Phi realization, frozen coefficients and auxiliary state completion are not source-selected physical laws. No transfer to the own-wedge, K77 or fermion operator.",
+  "claim_ceiling": "Frozen selected printed K95 state completion only; no physical selection, nonlinear invariant manifold or own-wedge transfer.",
+  "proposed_effect": {
+    "summary": "Append scoped positive state-lifting evidence; verdict unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout"
+  ],
+  "integration": null
+}

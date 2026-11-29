@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Global CW compatible-state lift
+
+[Result](explorations/conditional-build/cw-state-lifting-2026-11-28.md) · [Evidence](lab/process/cw-state-lifting.json). All nineteen closed off-band clusters have constant half-rank. Standard semialgebraic inversion supplies a global finite-Sobolev-loss lift of the owned boundary field. Independent decays contract; a degree-one polynomial resolvent remainder restores all forced descriptor rows. Selected frozen printed low-Phi K95 only; nonlinear history and physical source selection remain open.47 exact/replay and9 finite Lean cores; T1 review recorded in evidence. No source or ledger verdict change.
+
 ## 2026-11-28 — Observer-rule interaction and reference compatibility
 
 [Result](explorations/conditional-build/observer-rule-compatibility-2026-11-28.md) · [Evidence](lab/process/observer-rule-compatibility.json). Fixed spectral ranges fail unrestricted local interaction admission in the matched-coefficient covariant class; literal source membership remains unproved. Native retained-wedge conormal output prevents unrestricted reference-value/finite-jet state descent. Adaptive domains and action-only references survive.38 exact/replay and9 finite Lean cores; independent T1 review in evidence. No source or ledger verdict change.

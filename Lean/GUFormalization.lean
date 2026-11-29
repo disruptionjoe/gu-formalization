@@ -225,3 +225,5 @@ import GUFormalization.WedgeReferenceScaling
 import GUFormalization.PairedCurrent
 
 import GUFormalization.ObserverRuleCompatibility
+
+import GUFormalization.CWStateLifting

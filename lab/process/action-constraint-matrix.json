@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 81,
+      "runs": 82,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 165,
+    "count": 166,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4262,6 +4262,15 @@
       "counter_after": 165,
       "lane": "LB-CLASS",
       "selection": "Owner-specific fixed-rule and finite-reference compatibility; source bridge narrowed after independent review."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "cw-state-lifting",
+      "counter_before": 165,
+      "counter_after": 166,
+      "lane": "LB-CLASS",
+      "selection": "Global compatible state lift and complete forced descriptor at selected frozen printed owner; finite-loss survivor."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7312,6 +7321,11 @@
       "reference_ref": "lab/process/observer-rule-compatibility.json",
       "status": "conditional compatibility-class result",
       "remaining": "Matched source primitive and common physical state/readout not established. Reference-action use survives; moving domains retained. No lane-C fermion conclusion promoted."
+    },
+    "cw_state_lifting_2026_11_28": {
+      "reference_ref": "lab/process/cw-state-lifting.json",
+      "status": "conditional structural survivor",
+      "remaining": "Full nonlinear forced-history/iteration estimate and source selection; no intertwiner to the retained own-wedge or completed fermion owner."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8387,6 +8401,20 @@
       "lab/process/observer-rule-compatibility.json"
     ],
     "next": "Authenticate the actual primitive/operator and an interaction-dependent state/readout tuple before testing a shared rule. In parallel selection, retained gauge I2B residual-square kinetic owner is an alternative; do not substitute ordinary Yang-Mills or rerun fixed PSD/moment classifications. Preserve discovery-bet cadence.",
+    "verdict_effect": "No source, scientific matrix or ledger verdict change."
+  },
+  "cw_state_lifting_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Every closed off-band cluster has constant half-rank and a globally polynomially bounded right inverse. The intrinsic quadratic boundary field lifts with finite Sobolev loss; independent decays are contractive. A degree-one polynomial resolvent remainder restores every forced descriptor row.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The printed endpoint template is SC-ACT-02 p45 eq9.8, but the selected low-Phi realization, frozen coefficients and auxiliary state completion are not source-selected physical laws. No transfer to the own-wedge, K77 or fermion operator."
+    },
+    "evidence": [
+      "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+      "lab/process/cw-state-lifting.json"
+    ],
+    "next": "Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.",
     "verdict_effect": "No source, scientific matrix or ledger verdict change."
   }
 }

@@ -5370,3 +5370,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Observer-rule compatibility
 
 `explorations/conditional-build/observer-rule-compatibility-2026-11-28.md` and `lab/process/observer-rule-compatibility.json`: fixed interaction-domain and native finite-reference descent restrictions, source-binding countercontrol and internal council disposition.
+
+## 2026-11-28 — Global CW state lifting
+
+`explorations/conditional-build/cw-state-lifting-2026-11-28.md` and `lab/process/cw-state-lifting.json`: finite-loss compatible lift and full prescribed-forcing reconstruction, with source/owner limits.

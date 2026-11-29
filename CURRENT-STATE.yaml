@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 275ec983ea71a43c70132f455b119dadcbd9eebe
+revision_basis: 4519b82dfc01ac32b0ee16944beeea4d6bb26e0a
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -259,6 +259,25 @@ bet_2plus1_paired_current_2026_11_28:
     bridge remains open.
   lane: LC-BETS
   scientific_matrix_or_ledger_effect: none; nonabsorbed discovery context only
+cw_state_lifting_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Every closed off-band cluster has constant half-rank and a globally polynomially bounded
+    right inverse. The intrinsic quadratic boundary field lifts with finite Sobolev loss; independent
+    decays are contractive. A degree-one polynomial resolvent remainder restores every forced descriptor
+    row.
+  source_bridge:
+    status: conditional
+    reason: The printed endpoint template is SC-ACT-02 p45 eq9.8, but the selected low-Phi realization,
+      frozen coefficients and auxiliary state completion are not source-selected physical laws. No transfer
+      to the own-wedge, K77 or fermion operator.
+  evidence:
+  - explorations/conditional-build/cw-state-lifting-2026-11-28.md
+  - lab/process/cw-state-lifting.json
+  next: Compare an actual nonlinear forced-history/derivative-loss closure test on the printed owner with
+    the source-native fermion covariance/current bridge and retained I2B gauge composition. No rerun of
+    threshold census or quadratic boundary bound. Correct AC-1 noncompact topology reasoning in a separately
+    scoped internal audit; ordinary parities already cancel. Preserve discovery-bet cadence.
+  verdict_effect: No source, scientific matrix or ledger verdict change.
 observer_rule_compatibility_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Temporal central spinor variations force a fixed closed translation-invariant interaction-stable
