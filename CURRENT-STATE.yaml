@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 269065556152b1cc3a8803140b1a1a592cf4ea96
+revision_basis: 47a79116200d2b17dffdd04a4cb14abeac7d5a7e
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,25 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+dirac_quotient_deformation_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: A native resonant witness excludes every differentiable stationary deformation of the
+    seed Dirac quotient for C4(T45), at every nonzero axial momentum; the principal-only tangent survives.
+    The ten-normal-control witness detector has real rank six with a maximal null four-plane kernel. Moving
+    quotients survive with a forced secular first-order correction.
+  source_bridge:
+    status: conditional
+    reason: The completed K95 coefficient operator, full-carrier physical admission and seed physical
+      quotient are not source-selected. Source p46 equations9.16-20 supplies primitive independent-bar
+      grammar but does not require this smooth stationary reduction.
+  evidence:
+  - explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md
+  - lab/process/dirac-quotient-deformation.json
+  next: In this route, test the witness-blind real null four-plane against every resonant eigenspace,
+    or solve the full Sylvester equation; tangent solvability would still require finite-interaction,
+    current and reality checks. Preserve moving, nonsmooth, approximate, changed-domain and coordinate-dependent
+    exits. Ordinary program_focus ranking and LC cadence unchanged.
+  verdict_effect: No source, scientific matrix-cell, canon, ledger or pillar verdict change.
 layer_aware_observer_synthesis_2026_11_29:
   status: synthesis_proposal
   actual_delta: The missing object is an interaction-compatible physical observable/state reduction, not

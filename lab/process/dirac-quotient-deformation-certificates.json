@@ -1,0 +1,816 @@
+{
+  "status": "PASS",
+  "checks_passed": 83,
+  "checks": {
+    "held normal Gram": true,
+    "F principal intertwiner": true,
+    "F full lower zero": true,
+    "Pauli adapter all fourteen squares": true,
+    "Pauli adapter all ninety-one anticommutators": true,
+    "seed nonzero": true,
+    "F w0 zero": true,
+    "F w1 zero": true,
+    "principal w0 eigen minus": true,
+    "lower w1 zero": true,
+    "frequency family coefficient identity": true,
+    "full native k1 eigenvector": true,
+    "full lower is essential": true,
+    "same frequency receiver": true,
+    "left Dirac eigenrow": true,
+    "no resonant w0 receiver": true,
+    "w1 resonant receiver": true,
+    "sample full frequency -3": true,
+    "sample resonant receiver -3": true,
+    "sample full frequency -1": true,
+    "sample resonant receiver -1": true,
+    "sample full frequency 1": true,
+    "sample resonant receiver 1": true,
+    "sample full frequency 2": true,
+    "sample resonant receiver 2": true,
+    "principal quotient section": true,
+    "principal tangent residual factors F": true,
+    "principal tangent explicit D1": true,
+    "full tangent residual has nonzero XL": true,
+    "full tangent residual resonance": true,
+    "full tangent residual w1 zero": true,
+    "w0 no resonant control 0": true,
+    "horizontal quotient control 0": true,
+    "w0 no resonant control 1": true,
+    "horizontal quotient control 1": true,
+    "w0 no resonant control 2": true,
+    "horizontal quotient control 2": true,
+    "w0 no resonant control 3": true,
+    "horizontal quotient control 3": true,
+    "w0 no resonant control 4": true,
+    "individual normal detector 4": true,
+    "w0 no resonant control 5": true,
+    "individual normal detector 5": true,
+    "w0 no resonant control 6": true,
+    "individual normal detector 6": true,
+    "w0 no resonant control 7": true,
+    "individual normal detector 7": true,
+    "w0 no resonant control 8": true,
+    "individual normal detector 8": true,
+    "w0 no resonant control 9": true,
+    "individual normal detector 9": true,
+    "w0 no resonant control 10": true,
+    "individual normal detector 10": true,
+    "w0 no resonant control 11": true,
+    "individual normal detector 11": true,
+    "w0 no resonant control 12": true,
+    "individual normal detector 12": true,
+    "w0 no resonant control 13": true,
+    "individual normal detector 13": true,
+    "annihilator spinor nonzero": true,
+    "normal annihilator factorization 4": true,
+    "normal annihilator factorization 5": true,
+    "normal annihilator factorization 6": true,
+    "normal annihilator factorization 7": true,
+    "normal annihilator factorization 8": true,
+    "normal annihilator factorization 9": true,
+    "normal annihilator factorization 10": true,
+    "normal annihilator factorization 11": true,
+    "normal annihilator factorization 12": true,
+    "normal annihilator factorization 13": true,
+    "complex annihilator exact rank5": true,
+    "four blind controls": true,
+    "blind controls independent": true,
+    "normal detector exact rank6": true,
+    "blind control plane totally null": true,
+    "not old null plane -1": true,
+    "not old null plane 1": true,
+    "continuous nonsmooth quotient countercontrol": true,
+    "resonant first order inconsistent": true,
+    "nonresonant tangent survivor": true,
+    "moving resonant slope": true,
+    "forced secular response": true,
+    "real pair norm detects both": true
+  },
+  "native": {
+    "seed": [
+      [
+        1,
+        "1"
+      ],
+      [
+        2,
+        "-1"
+      ],
+      [
+        4,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        7,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        8,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        11,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        13,
+        "sqrt(3)*I/3"
+      ],
+      [
+        14,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        16,
+        "1"
+      ],
+      [
+        19,
+        "1"
+      ],
+      [
+        21,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        22,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        25,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        26,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        28,
+        "sqrt(3)*I/3"
+      ],
+      [
+        31,
+        "sqrt(3)*I/3"
+      ]
+    ],
+    "w0_support": [
+      [
+        65,
+        "1"
+      ],
+      [
+        66,
+        "-1"
+      ],
+      [
+        68,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        71,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        72,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        75,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        77,
+        "sqrt(3)*I/3"
+      ],
+      [
+        78,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        80,
+        "1"
+      ],
+      [
+        83,
+        "1"
+      ],
+      [
+        85,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        86,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        89,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        90,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        92,
+        "sqrt(3)*I/3"
+      ],
+      [
+        95,
+        "sqrt(3)*I/3"
+      ],
+      [
+        193,
+        "1"
+      ],
+      [
+        194,
+        "-1"
+      ],
+      [
+        196,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        199,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        200,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        203,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        205,
+        "sqrt(3)*I/3"
+      ],
+      [
+        206,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        208,
+        "1"
+      ],
+      [
+        211,
+        "1"
+      ],
+      [
+        213,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        214,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        217,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        218,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        220,
+        "sqrt(3)*I/3"
+      ],
+      [
+        223,
+        "sqrt(3)*I/3"
+      ],
+      [
+        289,
+        "-I"
+      ],
+      [
+        290,
+        "I"
+      ],
+      [
+        292,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        295,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        296,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        299,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        301,
+        "sqrt(3)/3"
+      ],
+      [
+        302,
+        "-sqrt(3)/3"
+      ],
+      [
+        304,
+        "-I"
+      ],
+      [
+        307,
+        "-I"
+      ],
+      [
+        309,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        310,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        313,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        314,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        316,
+        "sqrt(3)/3"
+      ],
+      [
+        319,
+        "sqrt(3)/3"
+      ],
+      [
+        417,
+        "1"
+      ],
+      [
+        418,
+        "-1"
+      ],
+      [
+        420,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        423,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        424,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        427,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        429,
+        "sqrt(3)*I/3"
+      ],
+      [
+        430,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        432,
+        "1"
+      ],
+      [
+        435,
+        "1"
+      ],
+      [
+        437,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        438,
+        "sqrt(6)/3 - sqrt(3)*I/3"
+      ],
+      [
+        441,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        442,
+        "1/3 + sqrt(2)*I/3"
+      ],
+      [
+        444,
+        "sqrt(3)*I/3"
+      ],
+      [
+        447,
+        "sqrt(3)*I/3"
+      ],
+      [
+        512,
+        "-2*sqrt(2)*I/5"
+      ],
+      [
+        515,
+        "-2*sqrt(2)*I/5"
+      ],
+      [
+        517,
+        "-2*sqrt(6)/15 - 4*sqrt(3)*I/15"
+      ],
+      [
+        518,
+        "-2*sqrt(6)/15 - 4*sqrt(3)*I/15"
+      ],
+      [
+        521,
+        "4/15 - 2*sqrt(2)*I/15"
+      ],
+      [
+        522,
+        "4/15 - 2*sqrt(2)*I/15"
+      ],
+      [
+        524,
+        "2*sqrt(6)/15"
+      ],
+      [
+        527,
+        "2*sqrt(6)/15"
+      ],
+      [
+        529,
+        "-2*sqrt(2)*I/5"
+      ],
+      [
+        530,
+        "2*sqrt(2)*I/5"
+      ],
+      [
+        532,
+        "2*sqrt(6)/15 + 4*sqrt(3)*I/15"
+      ],
+      [
+        535,
+        "-2*sqrt(6)/15 - 4*sqrt(3)*I/15"
+      ],
+      [
+        536,
+        "-4/15 + 2*sqrt(2)*I/15"
+      ],
+      [
+        539,
+        "4/15 - 2*sqrt(2)*I/15"
+      ],
+      [
+        541,
+        "2*sqrt(6)/15"
+      ],
+      [
+        542,
+        "-2*sqrt(6)/15"
+      ],
+      [
+        1793,
+        "-12*I/5"
+      ],
+      [
+        1794,
+        "12*I/5"
+      ],
+      [
+        1796,
+        "4*sqrt(3)/5 + 4*sqrt(6)*I/5"
+      ],
+      [
+        1799,
+        "-4*sqrt(3)/5 - 4*sqrt(6)*I/5"
+      ],
+      [
+        1800,
+        "-4*sqrt(2)/5 + 4*I/5"
+      ],
+      [
+        1803,
+        "4*sqrt(2)/5 - 4*I/5"
+      ],
+      [
+        1805,
+        "4*sqrt(3)/5"
+      ],
+      [
+        1806,
+        "-4*sqrt(3)/5"
+      ],
+      [
+        1808,
+        "-12*I/5"
+      ],
+      [
+        1811,
+        "-12*I/5"
+      ],
+      [
+        1813,
+        "-4*sqrt(3)/5 - 4*sqrt(6)*I/5"
+      ],
+      [
+        1814,
+        "-4*sqrt(3)/5 - 4*sqrt(6)*I/5"
+      ],
+      [
+        1817,
+        "4*sqrt(2)/5 - 4*I/5"
+      ],
+      [
+        1818,
+        "4*sqrt(2)/5 - 4*I/5"
+      ],
+      [
+        1820,
+        "4*sqrt(3)/5"
+      ],
+      [
+        1823,
+        "4*sqrt(3)/5"
+      ]
+    ],
+    "w1_support": [
+      [
+        560,
+        "-1"
+      ],
+      [
+        563,
+        "-1"
+      ],
+      [
+        565,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        566,
+        "-sqrt(6)/3 + sqrt(3)*I/3"
+      ],
+      [
+        569,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        570,
+        "-1/3 - sqrt(2)*I/3"
+      ],
+      [
+        572,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        575,
+        "-sqrt(3)*I/3"
+      ],
+      [
+        1729,
+        "-I"
+      ],
+      [
+        1730,
+        "I"
+      ],
+      [
+        1732,
+        "sqrt(3)/3 + sqrt(6)*I/3"
+      ],
+      [
+        1735,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        1736,
+        "-sqrt(2)/3 + I/3"
+      ],
+      [
+        1739,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        1741,
+        "sqrt(3)/3"
+      ],
+      [
+        1742,
+        "-sqrt(3)/3"
+      ],
+      [
+        1744,
+        "-I"
+      ],
+      [
+        1747,
+        "-I"
+      ],
+      [
+        1749,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        1750,
+        "-sqrt(3)/3 - sqrt(6)*I/3"
+      ],
+      [
+        1753,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        1754,
+        "sqrt(2)/3 - I/3"
+      ],
+      [
+        1756,
+        "sqrt(3)/3"
+      ],
+      [
+        1759,
+        "sqrt(3)/3"
+      ]
+    ],
+    "frequency": "w(k)=w0+w1/k, every real nonzero axial k",
+    "same_frequency_receiver": "3*sqrt(2)*I/(8*k)",
+    "normal_row1_receivers_at_k1": [
+      "3*sqrt(2)*I/8",
+      "3*sqrt(2)/8",
+      "-1/4 + sqrt(2)*I/8",
+      "sqrt(2)/8 + I/4",
+      "sqrt(2)/8 + I/4",
+      "sqrt(2)/8 - I/8",
+      "3*sqrt(2)/8",
+      "-3*sqrt(2)*I/8",
+      "-3*sqrt(2)/8",
+      "3*I/8"
+    ],
+    "normal_detector_real_rank": 6,
+    "normal_detector_complex_rank": 5,
+    "annihilator_spinor": [
+      [
+        65,
+        "1/2"
+      ],
+      [
+        66,
+        "-1/2"
+      ],
+      [
+        68,
+        "-sqrt(6)/6 + sqrt(3)*I/6"
+      ],
+      [
+        71,
+        "sqrt(6)/6 - sqrt(3)*I/6"
+      ],
+      [
+        72,
+        "-1/6 - sqrt(2)*I/6"
+      ],
+      [
+        75,
+        "1/6 + sqrt(2)*I/6"
+      ],
+      [
+        77,
+        "sqrt(3)*I/6"
+      ],
+      [
+        78,
+        "-sqrt(3)*I/6"
+      ],
+      [
+        80,
+        "-1/2"
+      ],
+      [
+        83,
+        "-1/2"
+      ],
+      [
+        85,
+        "-sqrt(6)/6 + sqrt(3)*I/6"
+      ],
+      [
+        86,
+        "-sqrt(6)/6 + sqrt(3)*I/6"
+      ],
+      [
+        89,
+        "-1/6 - sqrt(2)*I/6"
+      ],
+      [
+        90,
+        "-1/6 - sqrt(2)*I/6"
+      ],
+      [
+        92,
+        "-sqrt(3)*I/6"
+      ],
+      [
+        95,
+        "-sqrt(3)*I/6"
+      ]
+    ],
+    "blind_control_basis_columns": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        4,
+        0,
+        0,
+        -2
+      ],
+      [
+        -2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -2
+      ]
+    ],
+    "nonzero_minor": {
+      "rows": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        13
+      ],
+      "cols": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "det": "-3*sqrt(6)/2048"
+    },
+    "old_null_plane_joined_ranks": [
+      6,
+      7
+    ]
+  },
+  "principal_control": "F1=i*(gamma0 gamma1*FV/2)/k; R= X N1-gamma0 gamma1 X+FV; D1=R J, J_scalar=-I/5; R= D1 F exactly. Only first order claimed.",
+  "scope": "Completed frozen K95, fixed T45, all nonzero axial momenta; no source physical quotient, current, positivity, K77, arbitrary momentum rotation or PDE claim. Blind kernel is necessary only.",
+  "dependencies_sha256": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+  },
+  "probe_sha256": "3fa8c3ec9f7d416a7da3a7eec9d841e7342a66ba56ea4ef9fa4cd27ba2e273dd"
+}

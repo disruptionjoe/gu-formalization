@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-29 — Native quotient deformation
+
+[Result](explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md) · [Evidence](lab/process/dirac-quotient-deformation.json). A native resonant witness excludes every differentiable stationary deformation of the seed Dirac quotient for C4(T45), at every nonzero axial momentum; the principal-only tangent survives. The ten-normal-control witness detector has real rank six with a maximal null four-plane kernel. Moving quotients survive with a forced secular first-order correction. No source, ledger or pillar verdict change. Next: In this route, test the witness-blind real null four-plane against every resonant eigenspace, or solve the full Sylvester equation; tangent solvability would still require finite-interaction, current and reality checks. Preserve moving, nonsmooth, approximate, changed-domain and coordinate-dependent exits. Ordinary program_focus ranking and LC cadence unchanged.
+
 ## 2026-11-29 — Moving views and native current
 
 [Result](explorations/conditional-build/moving-view-current-2026-11-29.md) · [Evidence](lab/process/moving-view-current.json). Moving canonical transport exists, but the actual lower operator immediately destroys the original C4/C5 current descent. No finite positive current-real quotient cover can retain the full owned joint record with one common current convention, even at one time. Finite-jet universal conserved forms cannot adapt to arbitrary connection controls; history-dependent norms survive with changed readout/current obligations. No source, ledger or pillar verdict change. Next: Test whether source-native simultaneous geometric/current variation supplies a cross-view indefinite current or a restricted physical state class. Do not retry moving positive covers retaining all O with unchanged local currents; no broader John deformation before a physical consuming map. Ordinary cadence unchanged.

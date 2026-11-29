@@ -107,6 +107,15 @@
         "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
         "lab/process/layer-aware-observer-synthesis.json"
       ]
+    },
+    "smooth_stationary_quotient_deformation": {
+      "scope": "Complex-linear quotient and generator families differentiable at zero on the full held completed K95 E1920 carrier, F0=3GammaH zetaH-5nu, M(k)=-ikN1+L, D0=-ik gamma0 gamma1, constant V=-C4(T45), or the stated real normal-control class. All real axial k nonzero; no general Fourier-domain or source physical-state claim.",
+      "ESTABLISHED": "ESTABLISHED real rank6, complex rank5, real totally null4 annihilator; blind controls are necessary-condition survivors only. ESTABLISHED moving onto readout and forced secular first derivative. Nonsmooth dependence also survives in a finite comparator.",
+      "RULED_OUT": "RULED OUT for every C1 stationary readout/generator deformation through the seed under C4(T45), all nonzero axial k. One witness excludes all real controls outside a null four-plane.",
+      "NOT_MODELED_UNDETERMINED": "NOT MODELED / UNDETERMINED source state/current/reality, all-spatial L2 admission, arbitrary momentum, joint sectors or nonlinear parent.",
+      "evidence": [
+        "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md"
+      ]
     }
   },
   "dependencies": [
@@ -3032,5 +3041,19 @@
     ],
     "next": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
     "effect": "No scientific credit, verdict, physical choice, cadence or mandatory-rule change; process additions proposed only."
+  },
+  "dirac_quotient_deformation_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A native resonant witness excludes every differentiable stationary deformation of the seed Dirac quotient for C4(T45), at every nonzero axial momentum; the principal-only tangent survives. The ten-normal-control witness detector has real rank six with a maximal null four-plane kernel. Moving quotients survive with a forced secular first-order correction.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The completed K95 coefficient operator, full-carrier physical admission and seed physical quotient are not source-selected. Source p46 equations9.16-20 supplies primitive independent-bar grammar but does not require this smooth stationary reduction."
+    },
+    "evidence": [
+      "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+      "lab/process/dirac-quotient-deformation.json"
+    ],
+    "next": "In this route, test the witness-blind real null four-plane against every resonant eigenspace, or solve the full Sylvester equation; tangent solvability would still require finite-interaction, current and reality checks. Preserve moving, nonsmooth, approximate, changed-domain and coordinate-dependent exits. Ordinary program_focus ranking and LC cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

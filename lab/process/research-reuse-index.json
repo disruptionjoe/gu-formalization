@@ -6505,6 +6505,38 @@
       "reopen_condition_ref": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "No new theorem or scientific credit; record the candidate specification, not a survivor verdict."
+    },
+    {
+      "id": "dirac-quotient-deformation-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+      "tested_statement": "A native resonant witness excludes every differentiable stationary deformation of the seed Dirac quotient for C4(T45), at every nonzero axial momentum; the principal-only tangent survives. The ten-normal-control witness detector has real rank six with a maximal null four-plane kernel. Moving quotients survive with a forced secular first-order correction.",
+      "signature": {
+        "object": "C1 stationary deformation of onto horizontal Dirac quotient; moving and real-control boundaries",
+        "carrier": "Completed K95 E1920 to S128, all nonzero axial k",
+        "convention": "M=-ikN1+L actual lower, F=3GammaH zetaH-5nu, D=-ik gamma0 gamma1, V=-C4(T45)",
+        "class": "Complex-linear quotient and generator families differentiable at zero on the full held completed K95 E1920 carrier, F0=3GammaH zetaH-5nu, M(k)=-ikN1+L, D0=-ik gamma0 gamma1, constant V=-C4(T45), or the stated real normal-control class. All real axial k nonzero; no general Fourier-domain or source physical-state claim.",
+        "premises": [
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+          "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "explorations/conditional-build/moving-view-current-2026-11-29.md",
+          "explorations/conditional-build/fermion-common-module-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/dirac-quotient-deformation.json",
+      "source_bridge_ref": "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/dirac-quotient-deformation-certificates.json",
+        "Lean/GUFormalization/DiracQuotientDeformation.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/dirac_quotient_deformation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Conditional-build only. Quotient autonomy, smooth seed continuation and fixed-fibre admission are premises; partial-view cooperation, approximate/history/singular/coordinate-dependent and changed-domain routes remain open."
     }
   ]
 }

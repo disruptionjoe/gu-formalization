@@ -254,3 +254,5 @@ import GUFormalization.ShiabClassification
 import GUFormalization.FermionCanonicalView
 
 import GUFormalization.MovingViewCurrent
+
+import GUFormalization.DiracQuotientDeformation

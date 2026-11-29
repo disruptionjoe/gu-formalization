@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 94,
+      "runs": 95,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 181,
+    "count": 182,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4397,6 +4397,15 @@
       "counter_after": 181,
       "lane": "LB-CLASS",
       "selection": "Directed moving-view/current continuation; no due LC at opening, no schedule or verdict change."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go",
+      "item": "dirac-quotient-deformation",
+      "counter_before": 181,
+      "counter_after": 182,
+      "lane": "LB-CLASS",
+      "selection": "Directed native quotient-deformation test after layer synthesis; schedule and verdicts unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8707,6 +8716,20 @@
       "lab/process/moving-view-current.json"
     ],
     "next": "Test whether source-native simultaneous geometric/current variation supplies a cross-view indefinite current or a restricted physical state class. Do not retry moving positive covers retaining all O with unchanged local currents; no broader John deformation before a physical consuming map. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "dirac_quotient_deformation_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A native resonant witness excludes every differentiable stationary deformation of the seed Dirac quotient for C4(T45), at every nonzero axial momentum; the principal-only tangent survives. The ten-normal-control witness detector has real rank six with a maximal null four-plane kernel. Moving quotients survive with a forced secular first-order correction.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The completed K95 coefficient operator, full-carrier physical admission and seed physical quotient are not source-selected. Source p46 equations9.16-20 supplies primitive independent-bar grammar but does not require this smooth stationary reduction."
+    },
+    "evidence": [
+      "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+      "lab/process/dirac-quotient-deformation.json"
+    ],
+    "next": "In this route, test the witness-blind real null four-plane against every resonant eigenspace, or solve the full Sylvester equation; tangent solvability would still require finite-interaction, current and reality checks. Preserve moving, nonsmooth, approximate, changed-domain and coordinate-dependent exits. Ordinary program_focus ranking and LC cadence unchanged.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

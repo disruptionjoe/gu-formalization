@@ -525,3 +525,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — Moving-view/current finite core
 
 `GUFormalization/MovingViewCurrent.lean`: ten finite moving-identity, summed-current, jet-coefficient, transport and phase statements. Native Clifford derivatives are exact sparse certificates; general differentiable flow, PSD spectral-quotient, finite-jet and physical-domain claims remain reviewed prose. Evidence: `lab/process/moving-view-current.json`.
+
+## 2026-11-29 — Dirac quotient deformation finite core
+
+`GUFormalization/DiracQuotientDeformation.lean`: eight finite resonance/tangent, moving-identity, rank-core, nonzero-scalar and secular-derivative statements. Exact native Clifford/all-frequency witness and rank-six control filter use 83 algebraic checks and byte-identical replay. C1 differentiation, PDE domains and physical quotient/current remain outside Lean. Evidence: `lab/process/dirac-quotient-deformation.json`.

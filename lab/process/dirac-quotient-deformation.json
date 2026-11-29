@@ -1,0 +1,86 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "basis_revision": "47a79116200d2b17dffdd04a4cb14abeac7d5a7e",
+  "scientific_payload": {
+    "scope": "Complex-linear quotient and generator families differentiable at zero on the full held completed K95 E1920 carrier, F0=3GammaH zetaH-5nu, M(k)=-ikN1+L, D0=-ik gamma0 gamma1, constant V=-C4(T45), or the stated real normal-control class. All real axial k nonzero; no general Fourier-domain or source physical-state claim.",
+    "actual_delta": "A native resonant witness excludes every differentiable stationary deformation of the seed Dirac quotient for C4(T45), at every nonzero axial momentum; the principal-only tangent survives. The ten-normal-control witness detector has real rank six with a maximal null four-plane kernel. Moving quotients survive with a forced secular first-order correction.",
+    "next_condition": "In this route, test the witness-blind real null four-plane against every resonant eigenspace, or solve the full Sylvester equation; tangent solvability would still require finite-interaction, current and reality checks. Preserve moving, nonsmooth, approximate, changed-domain and coordinate-dependent exits. Ordinary program_focus ranking and LC cadence unchanged.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "outcomes": {
+      "stationary_deformation": "RULED OUT for every C1 stationary readout/generator deformation through the seed under C4(T45), all nonzero axial k. One witness excludes all real controls outside a null four-plane.",
+      "principal_tangent": "ESTABLISHED first-order principal-only solution; full residual iXL/k is nonzero and coefficient-wise O(1/|k|). No exact finite-interaction or uniform-time approximation claimed.",
+      "control_filter": "ESTABLISHED real rank6, complex rank5, real totally null4 annihilator; blind controls are necessary-condition survivors only.",
+      "history": "ESTABLISHED moving onto readout and forced secular first derivative. Nonsmooth dependence also survives in a finite comparator.",
+      "physical_bridge": "NOT MODELED / UNDETERMINED source state/current/reality, all-spatial L2 admission, arbitrary momentum, joint sectors or nonlinear parent."
+    },
+    "observer_readout_premise": "Full indefinite native state is held; only the proposed quotient is required to be autonomous. Readout may change and no positivity/current assumption is used. Cooperating partial views need not satisfy autonomy and are not generally excluded.",
+    "property_layer": "Auxiliary ambient coefficient dynamics to an autonomous quotient; physical norm/current/records not credited.",
+    "close_match": "Elementary resonant invariant-quotient perturbation. Prior interacting-QED comparator remains unbridged; no new literature or novelty claim.",
+    "linkage": "One exact M,F,V yields stationary obstruction, principal-only tangent and mandatory moving correction; normal controls factor through a Clifford annihilator. Physical current, CW gluing, records, Einstein scale and 2+1 particle interpretation remain unselected.",
+    "selection_record": {
+      "mandatory_basis": "Joe direct Go after accepted layer synthesis; counter181, no LC due or unfinished T1 at opening",
+      "shared_prerequisite": "Interaction-compatible physical state/readout and action-derived current",
+      "strongest_eligible_alternative": "Same-action current extraction or proper physical state restriction",
+      "outcomes_to_action": {
+        "resonance": "Close smooth stationary seed; inspect control filter and history boundary",
+        "tangent": "Check norm, current, reality and further interactions before credit"
+      }
+    },
+    "cost_calibration": {
+      "predicted": "One bounded native deformation/control wave",
+      "actual": "Exact all-axial-frequency exclusion, principal control, real-control null-plane filter and moving/secular boundary",
+      "redo_avoided": "Reused owned Clifford grammar and complete lower geometry; no compact-module or fixed-form reclassification",
+      "dead_end": "Dense full-carrier powers were unnecessary; sparse resonance witness and coefficient identities decide the gate. Modular reconnaissance discovered only; exact replay certifies.",
+      "review_correction": "Added concrete Pauli adapter and exact complex-rank assertion; distinguished quotient autonomy, axial/a.e. domains, tangent versus finite interaction, blind controls, approximate and coordinate-dependent exits."
+    }
+  },
+  "report": "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/dirac_quotient_deformation_probe.py"
+  ],
+  "certificates": [
+    "lab/process/dirac-quotient-deformation-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/DiracQuotientDeformation.lean",
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_with_unchanged_baseline_process_defects",
+    "exact_checks": 83,
+    "replay": "byte-identical exact certificate",
+    "lean_finite_statements": 8,
+    "review": "lab/process/hostile-reviews/2026-11-29-dirac-quotient-deformation-review.md",
+    "report_sha256": "aada69c5e92d09583b5a00174c49ce2721969389aa7ae05ade6a3268f2f9ef0a",
+    "probe_sha256": "3fa8c3ec9f7d416a7da3a7eec9d841e7342a66ba56ea4ef9fa4cd27ba2e273dd",
+    "certificate_sha256": "eb704a7b85443383701d336f9fe6e3ef745e4e9ad689081c0f7bc4d2a59f41f9",
+    "lean_sha256": "99378c4d75461ccd00e49d4a467d7e1b3de66910c77629eda2aaaa3e06e0cd0d",
+    "ceiling": "Internal two-specialist plus hostile review. Lean checks finite abstract cores, not native Clifford witness, differentiability bridge, PDE or physical GU. Native witness is exact algebraic-field replay.",
+    "process_gates": {
+      "results": {
+        "program_focus_audit": 0,
+        "kill_target_claim_audit": 0,
+        "source_native_comparator_routing_audit": 0,
+        "frontmatter_status_schema_audit": 0,
+        "lean_certificate_surface_audit": 0,
+        "current_state_absolute_currency_audit": 0,
+        "conditional_evidence_delta_gate": 0,
+        "research_context_reader_audit": 0,
+        "typed_carrier_declaration_audit": 1,
+        "reverse_scaffold_direction_audit": 1
+      },
+      "baseline_revision": "47a79116200d2b17dffdd04a4cb14abeac7d5a7e",
+      "exceptions": "Same three pre-existing typed-carrier defects and same missing reverse-scaffold sentence as clean baseline. No new failing diagnostics.",
+      "footprint": "17 admitted paths only",
+      "protected": "program_focus, source/ledger/pillar verdicts and Runtime binding/service-state/progress unchanged"
+    },
+    "lean_compile": "PASS isolated eight-core compilation",
+    "lean_import_axioms": "PASS isolated module import and #print axioms; only propext, Classical.choice, Quot.sound; no sorryAx or custom axioms",
+    "reviewers": {
+      "quotient_algebra_review": "ACCEPT after both incorporated wording corrections",
+      "quotient_native_review": "ACCEPT final report hash; independent receiver/witness/annihilator derivation",
+      "quotient_hostile_review": "ACCEPT; sole later terminology narrowing recorded in review receipt"
+    }
+  }
+}
