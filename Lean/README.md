@@ -509,3 +509,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 `GUFormalization/JointRecordTransfer.lean`: nine finite record-update, equal-record obstruction, augmentation and scalar statements. Native Clifford and physical/PDE scope remain in the dated joint-record-transfer report.
 
 - `GUFormalization/JohnRange.lean`: exact coordinate/scalarizer, native-lift and resonance algebra only; integral geometry and L2/source applicability remain reviewed prose.
+
+## 2026-11-29 — Observer-polarization finite core
+
+`GUFormalization/ObserverPolarization.lean`: ten finite symplectic, neutrality, phase and off-range obstruction statements. Integral transforms, native 128-spinor computation, PDE domains and physical quantization remain reviewed prose or exact probes in the observer-polarization report.

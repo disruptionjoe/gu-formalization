@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "b9a0e526aa208452877af563474775eb4f3602ff",
+  "basis_revision": "269065556152b1cc3a8803140b1a1a592cf4ea96",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "recurring_structural_findings": {
@@ -2938,5 +2938,19 @@
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change.",
     "lane": "LC-BETS",
     "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
+  },
+  "observer_polarization_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Regular residual-square first shells supply real polarizations but no stationary positive compatible structure on the retained repeated-root mode. John states admit an injective tempered-distribution completion with unitary translation, while native quadratic forcing leaves the unchanged exact range. The native spinor H/J construction gives neutral inertia (128,128), not a positive physical norm; moving positive alternatives remain open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-04 supplies residual-square grammar; source does not select the finite-mode realization, John topology/readout or physical polarization/norm. Three distinct carriers; no automatic K77 transfer."
+    },
+    "evidence": [
+      "explorations/conditional-build/observer-polarization-2026-11-29.md",
+      "lab/process/observer-polarization.json"
+    ],
+    "next": "M03/M06/PH05 bounded tests consumed. Next bridge: source fermionic canonical form with independent bars, then simultaneous partial-readout and current descent on a declared graded domain. Nonlinear John deformation needs an explicit physical-readout consuming map. Do not repeat isotropy, auxiliary norm or signature matches. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: b9a0e526aa208452877af563474775eb4f3602ff
+revision_basis: 269065556152b1cc3a8803140b1a1a592cf4ea96
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,25 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+observer_polarization_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: Regular residual-square first shells supply real polarizations but no stationary positive
+    compatible structure on the retained repeated-root mode. John states admit an injective tempered-distribution
+    completion with unitary translation, while native quadratic forcing leaves the unchanged exact range.
+    The native spinor H/J construction gives neutral inertia (128,128), not a positive physical norm;
+    moving positive alternatives remain open.
+  source_bridge:
+    status: conditional
+    reason: SC-ACT-04 supplies residual-square grammar; source does not select the finite-mode realization,
+      John topology/readout or physical polarization/norm. Three distinct carriers; no automatic K77 transfer.
+  evidence:
+  - explorations/conditional-build/observer-polarization-2026-11-29.md
+  - lab/process/observer-polarization.json
+  next: 'M03/M06/PH05 bounded tests consumed. Next bridge: source fermionic canonical form with independent
+    bars, then simultaneous partial-readout and current descent on a declared graded domain. Nonlinear
+    John deformation needs an explicit physical-readout consuming map. Do not repeat isotropy, auxiliary
+    norm or signature matches. Ordinary cadence unchanged.'
+  verdict_effect: No source, scientific matrix-cell, canon, ledger or pillar verdict change.
 k2_john_range_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: An injective John transform lifts to nonzero frozen native A1 solutions with spectator

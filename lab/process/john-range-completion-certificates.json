@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": 16,
+  "check_names": [
+    "source time transport Jacobian one",
+    "John base-time transport intertwiner",
+    "John real spectral cone",
+    "regular packet chart determinant",
+    "source packet chart 0",
+    "source packet chart 1",
+    "active John null 0",
+    "full native linear solution 0",
+    "real stable CW interior 0",
+    "active John null 1",
+    "full native linear solution 1",
+    "real stable CW interior 1",
+    "quadratic forcing exact receiver",
+    "quadratic forcing off John range",
+    "spectator mixed sum separated from conjugates",
+    "cross-sum separate from both self-sums"
+  ],
+  "native_cross_force_rows": 12,
+  "native_cross_force_component_1_1": "2240",
+  "active_sum_symbol": "-4",
+  "claim_ceiling": "Exact plane-wave native obstruction plus source-chart controls; Schwartz packet extension and distribution completion require written proof. No CW-to-physical-observer map.",
+  "dependencies": {
+    "tests/program-focus/k2_john_range_probe.py": "a3b9d39b583fb20f2a33df20da475a8f06eb870f2809afb485108134e12caabe",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d"
+  }
+}

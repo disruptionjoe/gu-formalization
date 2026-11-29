@@ -246,3 +246,5 @@ import GUFormalization.JointViewCover
 import GUFormalization.JointRecordTransfer
 
 import GUFormalization.JohnRange
+
+import GUFormalization.ObserverPolarization

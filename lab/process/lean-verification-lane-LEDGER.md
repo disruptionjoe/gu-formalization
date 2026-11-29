@@ -855,3 +855,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — John-range finite cores
 
 `Lean/GUFormalization/JohnRange.lean`:9 finite coordinate, scalarizer, lift, nonvanishing, cluster and resonance statements; pinned Lean exit0. Transform/PDE/L2 and distribution arguments remain reviewed prose in the paired November29 reports. No source applicability formalized.
+
+## 2026-11-29 — Observer-polarization finite core
+
+`Lean/GUFormalization/ObserverPolarization.lean`: ten finite symplectic, neutrality, phase and off-range obstruction statements. Integral transforms, native 128-spinor computation, PDE domains and physical quantization remain reviewed prose or exact probes in the observer-polarization report.

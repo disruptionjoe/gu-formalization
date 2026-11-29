@@ -1,0 +1,69 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "scientific_payload": {
+    "scope": "Three separate conditional GU* carriers: regular finite residual squares, frozen low-Phi K95 John/A1 fields, and native S128 H/J. No action/quantization identification or K77 transfer.",
+    "actual_delta": "Regular residual-square first shells supply real polarizations but no stationary positive compatible structure on the retained repeated-root mode. John states admit an injective tempered-distribution completion with unitary translation, while native quadratic forcing leaves the unchanged exact range. The native spinor H/J construction gives neutral inertia (128,128), not a positive physical norm; moving positive alternatives remain open.",
+    "next_condition": "M03/M06/PH05 bounded tests consumed. Next bridge: source fermionic canonical form with independent bars, then simultaneous partial-readout and current descent on a declared graded domain. Nonlinear John deformation needs an explicit physical-readout consuming map. Do not repeat isotropy, auxiliary norm or signature matches. Ordinary cadence unchanged.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "outcomes": {
+      "M03": "ESTABLISHED real polarization; RULED OUT whole repeated-root stationary positive compatibility; moving structures survive.",
+      "M06": "ESTABLISHED injective source-L2 to tempered-distribution completion and unitary translation; RULED OUT unchanged exact-range quadratic closure retaining tested packets.",
+      "PH05": "ESTABLISHED neutral native OmegaJ; RULED OUT positivity from this construction and fixed positive mixed-boost invariance; moving C-type forms survive.",
+      "physical_observer_quantization": "NOT MODELED / UNDETERMINED"
+    },
+    "linkage": "The sole-residual action Green form vanishes on the first-shell John states, so it cannot equal the nonzero pullback norm form. Spinor J induces an involution, not a complex structure, on End(S). No common physical structure supplied.",
+    "observer_readout_premise": "Partial/moving views allowed, no individual autonomy. Stationary full-carrier hypotheses only in named exclusions; no physical domain/readout installed.",
+    "selection_record": {
+      "mandatory_basis": "Joe direct M03/M06/PH05 tests; no due LC or unfinished T1",
+      "scope": "Regular class theorem plus held native Clifford and native quadratic witnesses",
+      "source_relevance": "Conditional; missing physical action/readout bridge separately from mathematical breadth",
+      "shared_prerequisite": "Source-owned fermion canonical form, physical domain/current/readout",
+      "remaining_cost": "One bounded bridge discriminator before any nonlinear range development",
+      "strongest_eligible_alternative": "Actual partial-view/current descent; ordinary LC cadence retained"
+    },
+    "cost_calibration": {
+      "predicted": "One bounded joint wave resolving three bridges",
+      "actual": "One wave; real polarization and changed-domain survivors plus two interaction/positivity exclusions",
+      "redo_avoided": "Reused first-shell isotropy, moving forms, John lift and H/J identities; computed only missing bridges",
+      "review_correction": "Strengthened D-prime completion to S-prime before partial Fourier; source timestamp and positive-compatibility terminology corrected."
+    }
+  },
+  "report": "explorations/conditional-build/observer-polarization-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/observer_polarization_probe.py",
+    "tests/program-focus/john_range_completion_probe.py"
+  ],
+  "certificates": [
+    "lab/process/observer-polarization-certificates.json",
+    "lab/process/john-range-completion-certificates.json"
+  ],
+  "verification": {
+    "tier": "T1",
+    "status": "accepted",
+    "exact_checks": 70,
+    "review": "lab/process/hostile-reviews/2026-11-29-observer-polarization-review.md",
+    "ceiling": "Internal read-only specialist/hostile reviews, not independent human certification. Analytic and source bridges not Lean formalized.",
+    "lean_finite_statements": 10,
+    "lean_check": "Pinned lake env lean -j1 Lean/GUFormalization/ObserverPolarization.lean; finite algebra only. Pinned compiler exit0; no placeholders.",
+    "process_gates": {
+      "passed": [
+        "program_focus",
+        "kill_target",
+        "source_native_comparator_routing",
+        "frontmatter_status_population",
+        "lean_certificate_surface",
+        "current_state_absolute_currency",
+        "conditional_evidence_delta",
+        "research_context_reader"
+      ],
+      "baseline_failures": [
+        "typed_carrier: prior joint-record-transfer review lacks typed block",
+        "reverse_scaffold_direction: missing pre-existing literal control sentence"
+      ],
+      "new_failures": []
+    }
+  },
+  "lean": "Lean/GUFormalization/ObserverPolarization.lean"
+}

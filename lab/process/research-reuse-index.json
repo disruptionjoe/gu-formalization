@@ -6323,6 +6323,39 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "No source, scientific matrix-cell, canon, ledger or pillar verdict change. Nonabsorbed LC."
+    },
+    {
+      "id": "observer-polarization-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/observer-polarization-2026-11-29.md",
+      "tested_statement": "Regular residual-square first shells supply real polarizations but no stationary positive compatible structure on the retained repeated-root mode. John states admit an injective tempered-distribution completion with unitary translation, while native quadratic forcing leaves the unchanged exact range. The native spinor H/J construction gives neutral inertia (128,128), not a positive physical norm; moving positive alternatives remain open.",
+      "signature": {
+        "object": "Action polarization, completed John range and native quaternionic norm bridge",
+        "carrier": "Separate regular real residual-mode phase space, frozen low-Phi K95 A1 fields and S128 spinors",
+        "convention": "Ostrogradsky Omega; supplied source L2 norm; owned minus-sharp H/J. No shared physical domain assumed.",
+        "class": "Regular constant residual squares; smooth packet subclass of source L2 John completion; held native H/J and admitted mixed boost",
+        "premises": [
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+          "explorations/conditional-build/k2-john-range-2026-11-29.md",
+          "explorations/conditional-build/source-action-dynamics-and-continuation-2026-11-25.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/observer-polarization.json",
+      "source_bridge_ref": "explorations/conditional-build/observer-polarization-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/observer-polarization-certificates.json",
+        "lab/process/john-range-completion-certificates.json",
+        "Lean/GUFormalization/ObserverPolarization.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/observer_polarization_probe.py",
+        "tests/program-focus/john_range_completion_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/observer-polarization-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/observer-polarization-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
     }
   ]
 }

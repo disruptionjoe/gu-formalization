@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "artifact": "ACTION_CONSTRAINT_MATRIX",
   "version": "v1-seed",
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-29",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "action_class_ref": "lab/process/action-class.json",
@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 90,
+      "runs": 91,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 177,
+    "count": 178,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4370,6 +4370,15 @@
       "counter_after": 177,
       "lane": "LB-CLASS",
       "selection": "Due LC then bounded directed K2 exact-transform/domain test; no scientific cell or verdict change."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_M03_M06_PH05_tests",
+      "item": "observer-polarization",
+      "counter_before": 177,
+      "counter_after": 178,
+      "lane": "LB-CLASS",
+      "selection": "Directed bounded three-bridge T1 wave; no due LC, no scientific cell or verdict change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8624,6 +8633,20 @@
       "lab/process/k2-john-range.json"
     ],
     "next": "Bounded exact-John test consumed. Prioritize physical current/readout on admitted partial views. Promote K2 only with an explicit massive-range/spectral transform on the owned domain plus source-section/readout intertwiner; do not repeat signature or half-rank matches. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "observer_polarization_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Regular residual-square first shells supply real polarizations but no stationary positive compatible structure on the retained repeated-root mode. John states admit an injective tempered-distribution completion with unitary translation, while native quadratic forcing leaves the unchanged exact range. The native spinor H/J construction gives neutral inertia (128,128), not a positive physical norm; moving positive alternatives remain open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-04 supplies residual-square grammar; source does not select the finite-mode realization, John topology/readout or physical polarization/norm. Three distinct carriers; no automatic K77 transfer."
+    },
+    "evidence": [
+      "explorations/conditional-build/observer-polarization-2026-11-29.md",
+      "lab/process/observer-polarization.json"
+    ],
+    "next": "M03/M06/PH05 bounded tests consumed. Next bridge: source fermionic canonical form with independent bars, then simultaneous partial-readout and current descent on a declared graded domain. Nonlinear John deformation needs an explicit physical-readout consuming map. Do not repeat isotropy, auxiliary norm or signature matches. Ordinary cadence unchanged.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

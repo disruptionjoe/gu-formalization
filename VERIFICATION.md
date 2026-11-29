@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Polarization, transform range and physical norm
+
+Two specialist and one hostile internal reviews accept the scoped arguments; exact action/Clifford and native-interaction probes plus ten finite Lean statements support [observer-polarization](explorations/conditional-build/observer-polarization-2026-11-29.md). Analytic completion and physical/source applicability are not Lean-certified. No verdict changes.
+
 ## 2026-11-29 — Joint records under native interactions
 
 [Result](explorations/conditional-build/joint-record-transfer-2026-11-29.md) · [Evidence](lab/process/joint-record-transfer.json). The shared record updates exactly under a known noncommuting native pair although neither view does alone. An independent normal interaction exposes128 missing complex response coordinates. The sharp one-response augmentation is a mathematical control; physical records, current descent and PDE admission remain open. Internal T1 review,27 exact checks and9 finite Lean statements; no source or ledger verdict change.
