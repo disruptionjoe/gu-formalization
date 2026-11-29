@@ -3748,3 +3748,7 @@ consistency workflow.
 ## 2026-11-29 — Common fermion module
 
 `explorations/conditional-build/fermion-common-module-2026-11-29.md` and `lab/process/fermion-common-module.json`: source-shaped natural-channel/SE transfer, exact current receiver; LC context only.
+
+## 2026-11-29 — Partial-view transfer
+
+`explorations/conditional-build/partial-view-transfer-2026-11-29.md` and `lab/process/partial-view-transfer.json`: actual transfer/current and positive receiver with precise dynamic and information costs.

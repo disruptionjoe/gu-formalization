@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-PARTIAL-VIEW-TRANSFER-20261129",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+    "lab/process/partial-view-transfer.json"
+  ],
+  "source_disposition": "Draftp46 eq9.16\u201320 supplies independent fields and current grammar, but not this completed operator, physical view/domain/pairing, detector or transition rule. The actual native map tests a conditional reconstruction, not a source-necessary global observer.",
+  "claim_ceiling": "Linear interface theorem and held completedK95 receiver only; no source-selected positive physical state or globalobserver verdict.",
+  "proposed_effect": {
+    "summary": "Append scoped interaction-transfer and receiver-domain evidence after canonical owner integration; verdict unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict,target and reasonkind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout"
+  ],
+  "integration": null
+}

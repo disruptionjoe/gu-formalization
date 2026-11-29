@@ -6070,6 +6070,72 @@
         "receipt_ref": "lab/process/fermion-common-module.json#verification",
         "scope": "Exact native raw-channel and symbolic temporal-inverse checks; finite Lean algebra only. Packet/domain and source bridges reviewed prose."
       }
+    },
+    {
+      "id": "partial-view-transfer-2026-11-29",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+      "tested_statement": "Native normal transfer from the Dirac quotient requires exactly128 additional complex linear coordinates for one output; a hidden horizontal receiver has rank128 but the full independent-bar current separates1152 dimensions. The interaction image inherits a positive form and smooth-core current representatives, but its rank2 native fibre is not invariant (rank4 after one derivative), and literal readout is unbounded in the inherited form norm.",
+      "signature": {
+        "object": "Partial-view interaction transfer, minimal information and pushed positive receiver",
+        "carrier": "K95 fullDirac oneform/scalar, actual native compact vertices; general linear view class",
+        "convention": "Independentbars, completed held geometry, radial positive free form; no physical norm identification",
+        "class": "Linear deterministic view summaries and native primitive interactions on the held completed K95 flat-section oneform-spinor plus scalar reference, full Dirac S128, F=U=0,b=H and independent bars. Abstract factorization is algebraic; topological continuity has an additional bound. Native rank counts are pointwise complex-linear information, not physical states. Positive receiving construction is on an owned compact angular-annulus packet core. No wedge/CW transfer or source-selected physical rule.",
+        "premises": [
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+          "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+          "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "tests/program-focus/fermion_common_module_probe.py",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py",
+          "tests/program-focus/fermion_response_probe.py",
+          "lab/process/fermion-response-certificates.json",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/partial-view-transfer.json#status",
+      "source_bridge_ref": "lab/process/partial-view-transfer.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/partial-view-transfer-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/partial_view_transfer_probe.py",
+        "Lean/GUFormalization/PartialViewTransfer.lean"
+      ],
+      "survivors_ref": "lab/process/partial-view-transfer.json#survivors",
+      "reopen_condition_ref": "lab/process/partial-view-transfer.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+            "sha256": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965"
+          },
+          {
+            "path": "tests/program-focus/partial_view_transfer_probe.py",
+            "sha256": "47dd4a35e4a619d21d6c51336c7a95dbc4c6818fcc90331c85f7a9276633b221"
+          },
+          {
+            "path": "Lean/GUFormalization/PartialViewTransfer.lean",
+            "sha256": "ccffd84400b8a6696997ec63231add6da37ee9536878a8df8a5342e36e720cd7"
+          },
+          {
+            "path": "lab/process/partial-view-transfer-certificates.json",
+            "sha256": "9b3a62adc5f7622e2c0ff8bcdefdefe22cc990a191695e48ccc57ca566ead427"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/partial_view_transfer_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/partial-view-transfer.json#verification",
+        "scope": "Exact native receiver/derivative rank and Clifford lift, finite controls; analytic form/current/domain arguments reviewed prose; no physical/fullambient proof."
+      }
     }
   ]
 }

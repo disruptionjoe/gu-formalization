@@ -1,0 +1,195 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Test the actual transfer between owned positive fermion views, quantify information lost by quotienting, and construct or obstruct a positive receiving view.",
+  "actual_delta": "Native normal transfer from the Dirac quotient requires exactly128 additional complex linear coordinates for one output; a hidden horizontal receiver has rank128 but the full independent-bar current separates1152 dimensions. The interaction image inherits a positive form and smooth-core current representatives, but its rank2 native fibre is not invariant (rank4 after one derivative), and literal readout is unbounded in the inherited form norm.",
+  "class_covered": "Linear deterministic view summaries and native primitive interactions on the held completed K95 flat-section oneform-spinor plus scalar reference, full Dirac S128, F=U=0,b=H and independent bars. Abstract factorization is algebraic; topological continuity has an additional bound. Native rank counts are pointwise complex-linear information, not physical states. Positive receiving construction is on an owned compact angular-annulus packet core. No wedge/CW transfer or source-selected physical rule.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Draftp46 eq9.16\u201320 supplies independent fields and current grammar, but not this completed operator, physical view/domain/pairing, detector or transition rule. The actual native map tests a conditional reconstruction, not a source-necessary global observer."
+  },
+  "kill_condition": "Nonzero output on a discarded representative excludes a deterministic transfer from that quotient using its summary alone. Failure of invariance excludes the instantaneous pushed image as an autonomous native receiver. Richer history/context rules and changed readouts remain open.",
+  "schema_version": "1.0",
+  "created": "2026-11-29",
+  "basis_revision": "23c0654e604f70d92966b8b06db3e22e1fcc2503",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical admission of partial views, primitive interactions, current/readout and context-transition law; full ambient/native state domain not selected.",
+  "class_C_representativeness": "Structural linear-view interface with a held K95 reconstruction witness; no all-source class representation claim.",
+  "results": {
+    "transfer": "q_j C factors through q_i iff C ker q_i subset ker q_j; bounded extensions additionally require a norm inequality.",
+    "minimal_information": "rank(q_i,q_j C)-rank q_i equals rank((q_j C)|ker q_i). Native F->F normal output needs128 additional complex coordinates, totalrank256. Horizontal literal output on hidden gamma kernelH rank128; complete arbitrary independentbar currents separate dimH1152.",
+    "positive_receiver": "C K_chain with pulled form B_C(Cx,Cy)=B_Q(x,y) is positive and closed relative to the coefficient-plus-form topology. Smooth independent-bar integrated/smeared current functionals have exact receiving representatives with up to two radial derivatives; no pointwise current-density identity.",
+    "native_test": "Actual w=Cr,u=Cg rank2; [w,u,Mw,Mu] rank4, explicit nonzero minor. Instantaneous pushed image not native-invariant. Literal readout unbounded in inherited Q norm.",
+    "coverage": "Finite jointly faithful positive-definite stationary view forms on a common finite-dimensional carrier with common dynamics pull back and sum to a positive conserved form. Different domains, moving carriers and statistical contexts remain outside.",
+    "primitive_scope": "C_j is an instantaneous normalized primitive response, not finite integrated interaction or observer coordinate transition.",
+    "normal_rank_proof": "Arbitrary-v Clifford derivation in report section 3 proves rank128. The exact replay uses one native spinor plus invertible gamma0; it is not itself an all-column check."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Algebraic and bounded transfer criteria",
+      "Native one-step information ranks",
+      "Positive pushed receiver and exact smooth-core integrated independent-bar current functionals",
+      "Native receiver noninvariance and literal readout derivative cost"
+    ],
+    "RULED_OUT": [
+      "Autonomous deterministic transfer of distinguishing output from a summary erasing its input",
+      "Simplest pushed rank2 receiver as a native-invariant free sector"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected physical partial-view theory or overlap law",
+      "Native invariant enlarged receiver with interacting current and detector",
+      "CW/fermion/wedge common rule",
+      "Contextuality or Cech/Z2 obstruction, observer activation, physical count"
+    ]
+  },
+  "survivors": [
+    "Exact horizontal F->F quotient transfers",
+    "Positive partial views with richer state/history driving interactions",
+    "Moving forms and view domains; altered or restricted readouts and interactions",
+    "Statistical conditional switching with explicitly specified law",
+    "Native invariant hull of receiving carrier not yet classified"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged at original candidate scope. Information ranks do not count choice families; positive receiver is a control, not adopted physical law."
+  },
+  "selection": {
+    "mandatory_basis": "Joe direct Go for interaction-compatible partial-view test; counter172 ordinary B, LB-CLASS; existing tiers and cadence unchanged.",
+    "reuse_delta": "Owned positive quotient/chain and normal receiver reused; cross-view information cost, native pushed-image closure and smooth-current transfer computed.",
+    "source_relevance": "Independent field/current source grammar motivates interface but selects no physical domain or view. Mathematical class breadth is not source necessity.",
+    "shared_prerequisite": "Physical state/current/readout and interaction admission",
+    "outcomes": "Exact transition survivor or representative defect; positive receiver or native noninvariance; explicit data/regularity burden in either case.",
+    "strongest_alternative": "Within directed scope, abstract sheaf/gluing construction waits on actual maps. Wider regularCW route preserved, not reranked.",
+    "remaining_cost": "One bounded native transfer/current wave plus independent T1 validation.",
+    "forecast_vs_actual": "Positive receiver and smoothbar transport survive mathematically, but native evolution doubles its fibre span at first derivative. Information ranks distinguish output from fullcurrent."
+  },
+  "follow_through": {
+    "consumed": [
+      "Assuming a family of observers by itself evades local invariant-sector obstructions",
+      "Simple handoff of Cr from chain to the existing Dirac quotient",
+      "Treating positivity transported through C as native evolution closure"
+    ],
+    "next": "Directed test complete after acceptance. In this partial-view route, test the actual native invariant hull of C K_chain with current and detector domains, or a source-grounded inter-view law. Do not infer a joint CW/wedge/fermion rule or repeat compact-module classification. Scheduled ranking and cadence remain governed by the live counter; regular-CW full-history work is retained as a separate option.",
+    "revival": "Actual enlarged/moving domains and shared current/readout maps; no generic extra observer label alone."
+  },
+  "dependencies": [
+    {
+      "ref": "explorations/conditional-build/compact-invariant-state-2026-11-29.md",
+      "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966"
+    },
+    {
+      "ref": "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+      "sha256": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+      "sha256": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "tests/program-focus/fermion_common_module_probe.py",
+      "sha256": "9da0f73e27dca51b0cfbe3f31ac8631d9a6ebd981111946de51c45c735ad80e0"
+    },
+    {
+      "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+      "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+    },
+    {
+      "ref": "tests/program-focus/fermion_response_probe.py",
+      "sha256": "c1f6613baf13ae229d500a7e936bd270646d299aaf1386703aeda6de79a2dfb5"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/partial_view_transfer_probe.py",
+    "certificate_ref": "lab/process/partial-view-transfer-certificates.json",
+    "checks": 25,
+    "inherited_checks": 72,
+    "replay": "PASS final deterministic certificate byte-identical: 25 new and 72 inherited checks",
+    "lean_ref": "Lean/GUFormalization/PartialViewTransfer.lean",
+    "lean_count": 9,
+    "lean_status": "PASS finite transfer/algebra cores; no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-29-partial-view-transfer-review.md",
+    "reviews": [
+      {
+        "reviewer": "pvt_algebra_review",
+        "role": "Independent native algebra and exact-rank specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/partial-view-transfer-2026-11-29.md": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965",
+          "tests/program-focus/partial_view_transfer_probe.py": "47dd4a35e4a619d21d6c51336c7a95dbc4c6818fcc90331c85f7a9276633b221",
+          "lab/process/partial-view-transfer-certificates.json": "9b3a62adc5f7622e2c0ff8bcdefdefe22cc990a191695e48ccc57ca566ead427",
+          "Lean/GUFormalization/PartialViewTransfer.lean": "ccffd84400b8a6696997ec63231add6da37ee9536878a8df8a5342e36e720cd7",
+          "lab/process/partial-view-transfer.json#scientific_payload": "943ab94fed22dcde3b98f8868364d06c486ddec41e2d06c2c8468f509c526738"
+        },
+        "scope": "Read-only review; independently checked all five frozen hashes and rederived critical identities. Root serialized exact replay, Lean and gates."
+      },
+      {
+        "reviewer": "pvt_domain_review",
+        "role": "Independent positive-form, current and domain specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/partial-view-transfer-2026-11-29.md": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965",
+          "tests/program-focus/partial_view_transfer_probe.py": "47dd4a35e4a619d21d6c51336c7a95dbc4c6818fcc90331c85f7a9276633b221",
+          "lab/process/partial-view-transfer-certificates.json": "9b3a62adc5f7622e2c0ff8bcdefdefe22cc990a191695e48ccc57ca566ead427",
+          "Lean/GUFormalization/PartialViewTransfer.lean": "ccffd84400b8a6696997ec63231add6da37ee9536878a8df8a5342e36e720cd7",
+          "lab/process/partial-view-transfer.json#scientific_payload": "943ab94fed22dcde3b98f8868364d06c486ddec41e2d06c2c8468f509c526738"
+        },
+        "scope": "Read-only review; independently checked all five frozen hashes and rederived critical identities. Root serialized exact replay, Lean and gates."
+      },
+      {
+        "reviewer": "pvt_hostile_review",
+        "role": "Independent source-custody and scope hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/partial-view-transfer-2026-11-29.md": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965",
+          "tests/program-focus/partial_view_transfer_probe.py": "47dd4a35e4a619d21d6c51336c7a95dbc4c6818fcc90331c85f7a9276633b221",
+          "lab/process/partial-view-transfer-certificates.json": "9b3a62adc5f7622e2c0ff8bcdefdefe22cc990a191695e48ccc57ca566ead427",
+          "Lean/GUFormalization/PartialViewTransfer.lean": "ccffd84400b8a6696997ec63231add6da37ee9536878a8df8a5342e36e720cd7",
+          "lab/process/partial-view-transfer.json#scientific_payload": "943ab94fed22dcde3b98f8868364d06c486ddec41e2d06c2c8468f509c526738"
+        },
+        "scope": "Read-only review; independently checked all five frozen hashes and rederived critical identities. Root serialized exact replay, Lean and gates."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Exact native receiver/derivative rank and Clifford lift, finite controls; analytic form/current/domain arguments reviewed prose; no physical/fullambient proof."
+  },
+  "effect_line": "Directed partial-view evidence under Joe29 Go; no source/ledger/pillar verdict, physical rule, governance or scheduler change; downstream effect not yet observed.",
+  "review_corrections": [
+    "Defined current result as an integrated/smeared weighted-L2 functional, not pointwise current-density equality.",
+    "Separated instantaneous primitive response from finite interaction or observer coordinate transition.",
+    "Added arbitrary-v normal-output Clifford proof and labeled the exact probe witness scope honestly.",
+    "Required positive-definite view forms in finite-cover argument; retained explicit moving native receiver countercontrol."
+  ]
+}

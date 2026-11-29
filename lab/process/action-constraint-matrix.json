@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 86,
+      "runs": 87,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 172,
+    "count": 173,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4325,6 +4325,15 @@
       "counter_after": 172,
       "lane": "LC-BETS",
       "selection": "BET-2PLUS1 source-shaped common module; no scientific matrix absorption."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go",
+      "item": "partial-view-transfer",
+      "counter_before": 172,
+      "counter_after": 173,
+      "lane": "LB-CLASS",
+      "selection": "Directed native partial-view transfer, exact information ranks and positive receiving/current control; no source or scientific-cell verdict."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7405,6 +7414,11 @@
       "reference_ref": "lab/process/fermion-common-module.json",
       "status": "Nonabsorbed LC context; common conditional module/current, no new physicalchoice",
       "remaining": "Physical admission of the common resonant module and compact vertex images, source contraction/density/normal jets, current/bar law and full ambient extension."
+    },
+    "partial_view_transfer_2026_11_29": {
+      "reference_ref": "lab/process/partial-view-transfer.json",
+      "status": "Internally reviewed directed linear-view interface evidence; no adopted physical choice or verdict",
+      "remaining": "Physical admission of partial views, primitive interactions, current/readout and context-transition law; full ambient/native state domain not selected."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {

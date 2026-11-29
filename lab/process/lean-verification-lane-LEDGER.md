@@ -839,3 +839,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Common fermion module finite cores
 
 `Lean/GUFormalization/FermionCommonModule.lean`:8 finite algebraic statements; full native/domain argument in `explorations/conditional-build/fermion-common-module-2026-11-29.md`.
+
+## 2026-11-29 — Partial-view transfer finite cores
+
+`Lean/GUFormalization/PartialViewTransfer.lean`:9 finite factorization, composition, positivity and dimension statements; native/domain proof in `explorations/conditional-build/partial-view-transfer-2026-11-29.md`.

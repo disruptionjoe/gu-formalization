@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "2cbf6836be7357d67c46b81a05771ebf2055fe0f",
+  "basis_revision": "23c0654e604f70d92966b8b06db3e22e1fcc2503",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "8e9caf71af7a08a04d573cd4244cc65fba2c10a044b04ecebd8f840d75401c0b"
+      "sha256": "3422a20ae74f18f70e6aa23e9b68041923c4b42ba66b5214f8444af0e133527a"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -423,6 +423,10 @@
     {
       "ref": "explorations/conditional-build/fermion-common-module-2026-11-29.md",
       "sha256": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c"
+    },
+    {
+      "ref": "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+      "sha256": "1a597168ad0656f6b5c9cf6d5feecb8a4d95af1665ad291247053322aa16e965"
     }
   ],
   "pillars": [
@@ -2780,5 +2784,19 @@
     ],
     "next": "Counter172 ordinary B: rank actual regular-CW/inner-center multiscale estimate against a source-grounded physical state/current bridge that changes admission of the now common fermion module. Do not repeat southeast or scalar natural-weight scans. Next eligible MASS-GAP: construct/test the singular quadratic packet normal form at the owned resonant triad (PV response and delta freedom), without a Sobolev or quantum-gap claim. All LC evidence needs B rederivation before scientific matrix/ledger absorption.",
     "verdict_effect": "Nonabsorbed LC only; no source,scientific-cell,canon,ledger or pillar verdict change."
+  },
+  "partial_view_transfer_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Native normal transfer from the Dirac quotient requires exactly128 additional complex linear coordinates for one output; a hidden horizontal receiver has rank128 but the full independent-bar current separates1152 dimensions. The interaction image inherits a positive form and smooth-core current representatives, but its rank2 native fibre is not invariant (rank4 after one derivative), and literal readout is unbounded in the inherited form norm.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Draftp46 eq9.16\u201320 supplies independent fields and current grammar, but not this completed operator, physical view/domain/pairing, detector or transition rule. The actual native map tests a conditional reconstruction, not a source-necessary global observer."
+    },
+    "evidence": [
+      "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+      "lab/process/partial-view-transfer.json"
+    ],
+    "next": "Directed test complete after acceptance. In this partial-view route, test the actual native invariant hull of C K_chain with current and detector domains, or a source-grounded inter-view law. Do not infer a joint CW/wedge/fermion rule or repeat compact-module classification. Scheduled ranking and cadence remain governed by the live counter; regular-CW full-history work is retained as a separate option.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

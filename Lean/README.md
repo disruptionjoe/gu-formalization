@@ -497,3 +497,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — Common fermion module finite cores
 
 `GUFormalization/FermionCommonModule.lean`:8 finite algebraic statements; full native/domain argument in `explorations/conditional-build/fermion-common-module-2026-11-29.md`.
+
+## 2026-11-29 — Partial-view transfer finite cores
+
+`GUFormalization/PartialViewTransfer.lean`:9 finite factorization, composition, positivity and dimension statements; native/domain proof in `explorations/conditional-build/partial-view-transfer-2026-11-29.md`.

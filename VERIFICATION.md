@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Partial positive views and interaction transfer
+
+[Result](explorations/conditional-build/partial-view-transfer-2026-11-29.md) · [Evidence](lab/process/partial-view-transfer.json). Native quotient transfer has a quantified information cost. The pushed positive receiver supports integrated smooth independent-bar current functionals but fails native free invariance and bounded literal readout in its inherited norm. Physical views and overlap law remain open; verdicts unchanged. Acceptance and exact validation status live in the evidence.
+
 ## 2026-11-29 — Common natural-channel fermion module
 
 [Result](explorations/conditional-build/fermion-common-module-2026-11-29.md) · [Evidence](lab/process/fermion-common-module.json). The actual secular history survives both natural NW channels, displayed southeast zero and linear SE-only changes. Its compact vertex remains literally visible throughout the time-nondegenerate family. Discovery evidence only; physical state/current/count open, verdicts unchanged. Exact replay and finite Lean scope recorded with internal acceptance.

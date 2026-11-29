@@ -251,6 +251,11 @@
       "delta_id": "GU-FERMION-COMMON-MODULE-20261129",
       "path": "lab/process/conditional-evidence-deltas/gu-fermion-common-module-2026-11-29.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-PARTIAL-VIEW-TRANSFER-20261129",
+      "path": "lab/process/conditional-evidence-deltas/gu-partial-view-transfer-2026-11-29.json",
+      "status": "pending"
     }
   ]
 }

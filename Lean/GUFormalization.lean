@@ -239,3 +239,5 @@ import GUFormalization.CompactInvariantState
 import GUFormalization.SlowModeCurrent
 
 import GUFormalization.FermionCommonModule
+
+import GUFormalization.PartialViewTransfer
