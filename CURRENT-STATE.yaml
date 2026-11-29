@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 6a136b4e848328c77562b2dd2a4e9eae3182a7f8
+revision_basis: 275ec983ea71a43c70132f455b119dadcbd9eebe
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -259,6 +259,26 @@ bet_2plus1_paired_current_2026_11_28:
     bridge remains open.
   lane: LC-BETS
   scientific_matrix_or_ledger_effect: none; nonabsorbed discovery context only
+observer_rule_compatibility_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Temporal central spinor variations force a fixed closed translation-invariant interaction-stable
+    L2 domain to have constant internal range. Separately, the actual retained own-wedge conormal symbol
+    obstructs unchanged finite-reference value and finite-jet state descent. Moving domains and references
+    used only as action functionals remain open.
+  source_bridge:
+    status: conditional
+    reason: The source supplies the full-U center and operator grammar, but literal eq9.16 membership
+      in the matched-coefficient covariant class is unproved because its derivative/central blocks differ
+      under literal ambient labels. Neither fixed L2 filters nor arbitrary admitted perturbations nor
+      finite-reference field norms nor a coupled quotient are source-selected.
+  evidence:
+  - explorations/conditional-build/observer-rule-compatibility-2026-11-28.md
+  - lab/process/observer-rule-compatibility.json
+  next: Authenticate the actual primitive/operator and an interaction-dependent state/readout tuple before
+    testing a shared rule. In parallel selection, retained gauge I2B residual-square kinetic owner is
+    an alternative; do not substitute ordinary Yang-Mills or rerun fixed PSD/moment classifications. Preserve
+    discovery-bet cadence.
+  verdict_effect: No source, scientific matrix or ledger verdict change.
 wedge_reference_scaling_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Every finite linear dilation-invariant functional kills the leading Einstein and sixth-order

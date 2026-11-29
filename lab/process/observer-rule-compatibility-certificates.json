@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "checks": 38,
+  "passed": {
+    "actual own-wedge conormal identity": true,
+    "horizontal output nonzero": true,
+    "horizontal coefficient norm square": true,
+    "input and output native imaginary grades": true,
+    "true tracefree shape direction": true,
+    "negative native DeWitt direction": true,
+    "shape defining function vanishes on ray": true,
+    "shape defining derivative nonzero": true,
+    "conormal scaling identity": true,
+    "longitudinal zero conormal control": true,
+    "vanishing input jet 0": true,
+    "first-order output jet 0": true,
+    "vanishing input jet 1": true,
+    "first-order output jet 1": true,
+    "vanishing input jet 2": true,
+    "first-order output jet 2": true,
+    "vanishing input jet 3": true,
+    "first-order output jet 3": true,
+    "vanishing input jet 4": true,
+    "first-order output jet 4": true,
+    "vanishing input jet 5": true,
+    "first-order output jet 5": true,
+    "vanishing input jet 6": true,
+    "first-order output jet 6": true,
+    "temporal central complete normalization": true,
+    "omitted scalar connection countercontrol": true,
+    "literal source support does not establish covariant membership": true,
+    "finite translation multiplier commutant scalar": true,
+    "spectral cutoff shifted out": true,
+    "real local potential fails cutoff": true,
+    "internal projector multiplier control": true,
+    "internal projector translation control": true,
+    "moving projector idempotent": true,
+    "moving projector intertwining": true,
+    "fixed projector is different": true,
+    "composition first moment multiplies": true,
+    "delta1 zero variance": true,
+    "covariant scale mixture not idempotent": true
+  },
+  "native_conormal": {
+    "axis": 10,
+    "input": "i times grade3 U from transverse fourblade1234",
+    "horizontal_output": [
+      [
+        "(2, 1052)",
+        "6*I"
+      ],
+      [
+        "(4, 1050)",
+        "-6*I"
+      ],
+      [
+        "(8, 1046)",
+        "6*I"
+      ]
+    ],
+    "coefficient_norm2": "108",
+    "scope": "coefficient witness, not physical norm"
+  },
+  "dependencies": {
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "tests/program-focus/shiab_bianchi_companion_probe.py": "ec24e1a970c99b3c9665495e9cadce996563a4a2d3e1b25621bfdc31ac2f9933",
+    "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md": "f008c333d23b3b76ac646144d8afff720c1917bc1e63020e13f80f521f8ea790",
+    "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md": "f46bde12a76875b78afcb99e830ed97185c93f0c48bc7dceb789607edf097fe9",
+    "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md": "673bb7f43786e9065017b4325d25997389b16c6d0423de0512625c37da9cbbc7",
+    "explorations/conditional-build/source-prescription-current-2026-11-13.md": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+  },
+  "scope": "Exact native conormal and finite controls. Central identity only in matched-coefficient covariant spinor class; literal eq9.16 membership unproved. Infinite-domain commutant theorem, finite reference and all-order jet statements are written proofs; no joint coupled action or physical quotient."
+}

@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-28 — Observer-rule interaction and reference compatibility
+
+[Result](explorations/conditional-build/observer-rule-compatibility-2026-11-28.md) · [Evidence](lab/process/observer-rule-compatibility.json). Fixed spectral ranges fail unrestricted local interaction admission in the matched-coefficient covariant class; literal source membership remains unproved. Native retained-wedge conormal output prevents unrestricted reference-value/finite-jet state descent. Adaptive domains and action-only references survive.38 exact/replay and9 finite Lean cores; independent T1 review in evidence. No source or ledger verdict change.
+
 ## 2026-11-28 — Same-pairing compact current
 
 [Result](explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md) · [Evidence](lab/process/bet-2plus1-paired-current.json). The time-normalized native compact vertex sends the hidden radical packet to an observed scalar. A conserved PSD quotient retaining that image cannot also retain the same-pairing current. Real diagonal response requires the additional vertex-domain premise.44 new exact controls,23 reused,10 finite Lean cores and independent T1 review recorded in evidence. Nonabsorbed LC result; source and ledger verdicts unchanged.

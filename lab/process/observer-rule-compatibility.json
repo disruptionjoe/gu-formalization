@@ -1,0 +1,201 @@
+{
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "expected_delta": "Test fixed spectral state rules and finite-reference state quotients against their actual native operator owners; reconcile joint-sector requirements without conflating constructions.",
+  "actual_delta": "Temporal central spinor variations force a fixed closed translation-invariant interaction-stable L2 domain to have constant internal range. Separately, the actual retained own-wedge conormal symbol obstructs unchanged finite-reference value and finite-jet state descent. Moving domains and references used only as action functionals remain open.",
+  "class_covered": "Time-regular covariant spinor systems with matched derivative/connection coefficients and held remainder, fixed closed translation-invariant coefficient-L2 state subspaces and arbitrary compact temporal central variations; independently, retained first own-wedge K95 displacement operator on unrestricted smooth germs and finite nonzero positive metric-only covariant fibre references.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source supplies the full-U center and operator grammar, but literal eq9.16 membership in the matched-coefficient covariant class is unproved because its derivative/central blocks differ under literal ambient labels. Neither fixed L2 filters nor arbitrary admitted perturbations nor finite-reference field norms nor a coupled quotient are source-selected."
+  },
+  "kill_condition": "Nonzero temporal central coefficient excludes genuinely momentum-dependent fixed domains under local interaction admission; a nonzero retained-wedge conormal receiver excludes unrestricted value/finite-jet descent through the same singular reference. No source claim or all-GU exclusion.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "275ec983ea71a43c70132f455b119dadcbd9eebe",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Literal eq9.16 membership in matched derivative/connection class, and source-selected state/interaction admission; source center alone is insufficient.",
+  "class_C_representativeness": "Declared covariant spinor class and separate retained own-wedge K95 class; no joint coupled system or all-C coverage.",
+  "results": {
+    "fixed_domain": "Closed complex coefficient-L2 subspace invariant under translations and all compact smooth scalar multipliers is L2(Rd,W), constant internal W. Dynamic application requires matched covariant coefficients and common-core perturbation admission.",
+    "source_countercontrol": "Literal eq9.16 derivative and diagonal-central block supports differ under ambient labels. Known grading collision prevents automatic source or completed-operator membership.",
+    "reference_state": "Native retained-wedge P(nu)U=-6Uc(nu), negative tracefree conormal, three horizontal coefficients +/-6i. Unrestricted fields identified by conformal-reference values or finite jets do not support unchanged differential output.",
+    "rule_count": "Only constant-internal Grassmannian strata classified for first test; no admissible R1-R8 physical rule count or comparison with historical choice families.",
+    "owner_map": "Printed CW, retained wedge, leading reference, conditional gauge kinetics and completed fermion bet remain separate owners."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Fixed-domain commutant theorem with conditional covariant interaction application",
+      "Native retained-wedge conormal receiver and unrestricted value/finite-jet non-descent",
+      "Source-binding countercontrol and owner-specific requirements map"
+    ],
+    "RULED_OUT": [
+      "Genuinely momentum-dependent fixed L2 state range admitting every local temporal central interaction in the matched-coefficient class",
+      "Unrestricted finite-reference value or finite-jet quotient retaining unchanged own-wedge differential output"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Literal eq9.16 matched-coefficient membership",
+      "Shared adaptive gravity/fermion rule and its activation",
+      "Physical quotient, native symmetric stress/detector and common gauge kinetic owner",
+      "Out-of-sample observable"
+    ]
+  },
+  "survivors": [
+    "Connection-dependent or history-dependent admissible domain",
+    "Restricted source-admitted primitive variations or changed interaction, explicitly costed if adopted",
+    "Constant internal subspace subject to remaining dynamics and readout",
+    "Reference only as action functional, with independently specified state/domain",
+    "Selected normal-jet relations, nonlocal state space or changed output"
+  ],
+  "choice_budget": {
+    "new_actions": 0,
+    "new_physical_choices": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; requirements and abstract controls are not installed choices."
+  },
+  "selection": {
+    "mandatory_basis": "Counter164 ordinary B; earlier packets and T1 acceptances complete.",
+    "reuse_delta": "General multiplier rigidity and reference support were already owned. New quantified conditional class plus actual retained-wedge conormal receiver; no lane-C paired-current absorption.",
+    "source_relevance": "GUstar compatibility restrictions; full-U center is sourced but literal coefficient matching and state admission are not.",
+    "shared_prerequisite": "Domain/readout must admit interactions and compose with the reference across sectors; no combined owner supplied.",
+    "strongest_alternative": "Actual retained I2B gauge kinetic owner for shared-reference positivity; field/current map still missing.",
+    "outcomes": "An invariant fixed nonlocal range would retain a cheap rule; rigidity requires adaptive domain or changed premises. Conormal receiver excludes reference-as-state identification, not reference-as-action.",
+    "cost": "One bounded wave;38 exact controls and replay,9 finite Lean lemmas, two specialists and hostile review.",
+    "forecast_vs_actual": "Independent geometry review caught unproved eq9.16 coefficient matching. Narrowed class and added exact support countercontrol; retained-wedge result unaffected."
+  },
+  "council_disposition": {
+    "source_blind_audit": "Executed by separate agent given source and ledger, without current notes/draft. Local anomalies including RS factors are already owned; global tuple remains unselected. See report section7.",
+    "anomaly_next": "Internal audit of AC-1 section2.5 compact-to-noncompact topology rationale, then actual global group/bundles/fermionic complex if a source-required target is found. No global verdict change.",
+    "benchmarks": "Reuse calibrated controls; add relevant comparator only for a new diagnostic.",
+    "conjectures": "Test explicit scoped GUstar conjectures without installing a repair merely to pass.",
+    "full_operator": "Require actual domain; use smallest decisive exact block before large numerics.",
+    "solver": "Shared executable owner requirements needed before finite-rule synthesis.",
+    "budgets_dashboard": "Existing budgets/map/reuse/choice view retained; no parallel governance or new dashboard.",
+    "steering_provenance": "Joe observer-rule joint-sector consideration and internal scientist-council follow-up; proof narrowing came from independent source review."
+  },
+  "follow_through": {
+    "consumed": [
+      "Unchanged fixed spectral-domain search with arbitrary matched central interactions",
+      "Using finite positive metric-only reference as an unrestricted finite-jet own-wedge state quotient",
+      "Repeating already-computed local anomaly sums as a new killer"
+    ],
+    "next": "Authenticate the actual primitive/operator and an interaction-dependent state/readout tuple before testing a shared rule. In parallel selection, retained gauge I2B residual-square kinetic owner is an alternative; do not substitute ordinary Yang-Mills or rerun fixed PSD/moment classifications. Preserve discovery-bet cadence.",
+    "revival": "Actual matched source operator, restricted admitted perturbations, adaptive domain/readout or coupled physical tuple with independently testable consequence."
+  },
+  "dependencies": [
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+      "sha256": "f008c333d23b3b76ac646144d8afff720c1917bc1e63020e13f80f521f8ea790"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+      "sha256": "f46bde12a76875b78afcb99e830ed97185c93f0c48bc7dceb789607edf097fe9"
+    },
+    {
+      "ref": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "sha256": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+    },
+    {
+      "ref": "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
+      "sha256": "673bb7f43786e9065017b4325d25997389b16c6d0423de0512625c37da9cbbc7"
+    },
+    {
+      "ref": "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md",
+      "sha256": "d9e061b54ee505e6fa563d2550c88a5b9d58e15ca9c3c16b067e074390413ce8"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://www.math.umd.edu/~jmr/StoneVNart.pdf",
+      "status": "verified primary source; abstract commutant prior art only"
+    },
+    {
+      "url": "https://doi.org/10.4153/S0008439520000107",
+      "status": "verified primary source; abstract commutant prior art only"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/observer_rule_compatibility_probe.py",
+    "certificate_ref": "lab/process/observer-rule-compatibility-certificates.json",
+    "checks": 38,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/ObserverRuleCompatibility.lean",
+    "lean_count": 9,
+    "lean_status": "PASS targeted lake env lean -j1; no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-observer-rule-compatibility-review.md",
+    "reviews": [
+      {
+        "reviewer": "observer_rule_analysis_review",
+        "role": "Functional analysis and domain specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988",
+          "tests/program-focus/observer_rule_compatibility_probe.py": "11f22ad979a287b10028fdae8fec7a9bb03a26f5bf5e0b2d180cb74cc54c5f56",
+          "Lean/GUFormalization/ObserverRuleCompatibility.lean": "ba05cc557612db327c406b93cd932b9189e14112ac51d5a25db1f11c632acb59",
+          "lab/process/observer-rule-compatibility-certificates.json": "f2f815061dcf32b30f3770892c70cd29e7227baf52ef7737951639680ec42220",
+          "lab/process/observer-rule-compatibility.json#scientific_payload": "42f3b3eccaa6c1f50f59e6bad4d3abe44b922483262349576dc70d92072386fd"
+        },
+        "scope": "Final four scientific artifacts and evidence payload; finite exact/Lean executed by root. Infinite-domain and native applicability remain reviewed prose."
+      },
+      {
+        "reviewer": "observer_rule_geometry_review",
+        "role": "Native geometry and source custody specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988",
+          "tests/program-focus/observer_rule_compatibility_probe.py": "11f22ad979a287b10028fdae8fec7a9bb03a26f5bf5e0b2d180cb74cc54c5f56",
+          "Lean/GUFormalization/ObserverRuleCompatibility.lean": "ba05cc557612db327c406b93cd932b9189e14112ac51d5a25db1f11c632acb59",
+          "lab/process/observer-rule-compatibility-certificates.json": "f2f815061dcf32b30f3770892c70cd29e7227baf52ef7737951639680ec42220",
+          "lab/process/observer-rule-compatibility.json#scientific_payload": "42f3b3eccaa6c1f50f59e6bad4d3abe44b922483262349576dc70d92072386fd"
+        },
+        "scope": "Final four scientific artifacts and evidence payload; finite exact/Lean executed by root. Infinite-domain and native applicability remain reviewed prose."
+      },
+      {
+        "reviewer": "observer_rule_hostile_review",
+        "role": "Hostile mathematical and owner-transfer review",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988",
+          "tests/program-focus/observer_rule_compatibility_probe.py": "11f22ad979a287b10028fdae8fec7a9bb03a26f5bf5e0b2d180cb74cc54c5f56",
+          "Lean/GUFormalization/ObserverRuleCompatibility.lean": "ba05cc557612db327c406b93cd932b9189e14112ac51d5a25db1f11c632acb59",
+          "lab/process/observer-rule-compatibility-certificates.json": "f2f815061dcf32b30f3770892c70cd29e7227baf52ef7737951639680ec42220",
+          "lab/process/observer-rule-compatibility.json#scientific_payload": "42f3b3eccaa6c1f50f59e6bad4d3abe44b922483262349576dc70d92072386fd"
+        },
+        "scope": "Final four scientific artifacts and evidence payload; finite exact/Lean executed by root. Infinite-domain and native applicability remain reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite exact controls and Lean cores only; functional analysis, arbitrary jets and native applicability are reviewed prose."
+  },
+  "effect_line": "Applied scoped compatibility evidence under Joe28 mission; no source/ledger/pillar verdict, policy, schedule or physical choice. Independent review narrowed a source bridge; automation effect not yet observed."
+}

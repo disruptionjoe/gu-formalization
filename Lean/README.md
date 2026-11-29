@@ -465,3 +465,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Same-pairing current finite core
 
 `GUFormalization/PairedCurrent.lean`:10 finite radical, normalization and real-response lemmas. Native Clifford/packet/domain/current transfer remains exact computation or reviewed prose in `explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md`.
+
+## 2026-11-28 — Observer compatibility finite core
+
+`GUFormalization/ObserverRuleCompatibility.lean` checks9 finite normalization, non-descent, receiver and moment lemmas. Functional analysis, arbitrary jets and native applicability remain reviewed prose in `explorations/conditional-build/observer-rule-compatibility-2026-11-28.md`.

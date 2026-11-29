@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 80,
+      "runs": 81,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 164,
+    "count": 165,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4253,6 +4253,15 @@
       "counter_after": 164,
       "lane": "LC-BETS",
       "selection": "Mandatory LC tie; same-pairing current discriminator. No scientific matrix/ledger effect."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "observer-rule-compatibility",
+      "counter_before": 164,
+      "counter_after": 165,
+      "lane": "LB-CLASS",
+      "selection": "Owner-specific fixed-rule and finite-reference compatibility; source bridge narrowed after independent review."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7298,6 +7307,11 @@
       "reference_ref": "lab/process/wedge-reference-scaling.json",
       "status": "conditional regularization-class result",
       "remaining": "A nonzero leading Einstein coefficient requires leaving fixed active dilation invariance or another declared premise. Observer-dependent references can be covariant and remain live; native physical composition not proved."
+    },
+    "observer_rule_compatibility_2026_11_28": {
+      "reference_ref": "lab/process/observer-rule-compatibility.json",
+      "status": "conditional compatibility-class result",
+      "remaining": "Matched source primitive and common physical state/readout not established. Reference-action use survives; moving domains retained. No lane-C fermion conclusion promoted."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8359,6 +8373,20 @@
       "lab/process/wedge-reference-scaling.json"
     ],
     "next": "Counter163 mandatory LC by existing cadence: choose active bet with greatest remaining box (2PLUS1/COSMOLOGY tie, MASSGAP less); source2plus1 physical current descent is an executable tie candidate. Subsequent B compares an actual observer-dependent common-reference composition with another source bridge. Do not repeat invariant-moment arithmetic or choose finite parts to recover gravity.",
+    "verdict_effect": "No source, scientific matrix or ledger verdict change."
+  },
+  "observer_rule_compatibility_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Temporal central spinor variations force a fixed closed translation-invariant interaction-stable L2 domain to have constant internal range. Separately, the actual retained own-wedge conormal symbol obstructs unchanged finite-reference value and finite-jet state descent. Moving domains and references used only as action functionals remain open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source supplies the full-U center and operator grammar, but literal eq9.16 membership in the matched-coefficient covariant class is unproved because its derivative/central blocks differ under literal ambient labels. Neither fixed L2 filters nor arbitrary admitted perturbations nor finite-reference field norms nor a coupled quotient are source-selected."
+    },
+    "evidence": [
+      "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "lab/process/observer-rule-compatibility.json"
+    ],
+    "next": "Authenticate the actual primitive/operator and an interaction-dependent state/readout tuple before testing a shared rule. In parallel selection, retained gauge I2B residual-square kinetic owner is an alternative; do not substitute ordinary Yang-Mills or rerun fixed PSD/moment classifications. Preserve discovery-bet cadence.",
     "verdict_effect": "No source, scientific matrix or ledger verdict change."
   }
 }

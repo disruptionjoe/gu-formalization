@@ -5366,3 +5366,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Same-pairing compact current
 
 `explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md` and `lab/process/bet-2plus1-paired-current.json`: actual normalized vertex, quotient/current compatibility and explicit domain escapes.
+
+## 2026-11-28 — Observer-rule compatibility
+
+`explorations/conditional-build/observer-rule-compatibility-2026-11-28.md` and `lab/process/observer-rule-compatibility.json`: fixed interaction-domain and native finite-reference descent restrictions, source-binding countercontrol and internal council disposition.

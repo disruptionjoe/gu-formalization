@@ -5543,6 +5543,70 @@
         "receipt_ref": "lab/process/bet-2plus1-paired-current.json#verification",
         "scope": "44 new exact controls,23 reused;10 finite Lean; analytic/current transfer reviewed prose."
       }
+    },
+    {
+      "id": "observer-rule-compatibility-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "tested_statement": "Temporal central spinor variations force a fixed closed translation-invariant interaction-stable L2 domain to have constant internal range. Separately, the actual retained own-wedge conormal symbol obstructs unchanged finite-reference value and finite-jet state descent. Moving domains and references used only as action functionals remain open.",
+      "signature": {
+        "object": "Fixed interaction domain and finite-reference state descent",
+        "carrier": "Matched covariant complex spinors; separately native retained-wedge imaginary displacement",
+        "convention": "K95 retained wedge; coefficient L2 auxiliary; literal eq9.16 membership unproved",
+        "class": "Time-regular covariant spinor systems with matched derivative/connection coefficients and held remainder, fixed closed translation-invariant coefficient-L2 state subspaces and arbitrary compact temporal central variations; independently, retained first own-wedge K95 displacement operator on unrestricted smooth germs and finite nonzero positive metric-only covariant fibre references.",
+        "premises": [
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+          "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
+          "lab/active-research/joe-directed/anomaly-cancellation/ac1-rs-content-cannot-obstruct-and-anomalies-cannot-select-2026-08-14.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/observer-rule-compatibility.json#status",
+      "source_bridge_ref": "lab/process/observer-rule-compatibility.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/observer-rule-compatibility-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/observer_rule_compatibility_probe.py",
+        "Lean/GUFormalization/ObserverRuleCompatibility.lean"
+      ],
+      "survivors_ref": "lab/process/observer-rule-compatibility.json#survivors",
+      "reopen_condition_ref": "lab/process/observer-rule-compatibility.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+            "sha256": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988"
+          },
+          {
+            "path": "tests/program-focus/observer_rule_compatibility_probe.py",
+            "sha256": "11f22ad979a287b10028fdae8fec7a9bb03a26f5bf5e0b2d180cb74cc54c5f56"
+          },
+          {
+            "path": "Lean/GUFormalization/ObserverRuleCompatibility.lean",
+            "sha256": "ba05cc557612db327c406b93cd932b9189e14112ac51d5a25db1f11c632acb59"
+          },
+          {
+            "path": "lab/process/observer-rule-compatibility-certificates.json",
+            "sha256": "f2f815061dcf32b30f3770892c70cd29e7227baf52ef7737951639680ec42220"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/observer_rule_compatibility_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/observer-rule-compatibility.json#verification",
+        "scope": "38 exact/replay and9 finite Lean; commutant/domain/native-transfer proofs reviewed prose."
+      }
     }
   ]
 }

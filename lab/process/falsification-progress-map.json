@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8",
+  "basis_revision": "275ec983ea71a43c70132f455b119dadcbd9eebe",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "96e1eb04b4df4442c83952ba826e7d287f09fdc6969306ae7ea569b1758092dd"
+      "sha256": "a4c5ac3687703950b76fe10c1fdeecd7046049a2f6c1e8ef50ea1af9e8f93d98"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -391,6 +391,10 @@
     {
       "ref": "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
       "sha256": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc"
+    },
+    {
+      "ref": "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "sha256": "08681133976e6ff5da8453764ecc9349176ac1454362dccaf93d083dc162b988"
     }
   ],
   "pillars": [
@@ -520,10 +524,10 @@
         },
         "class": {
           "attributed_status": "Scoped exclusions with local, linear finite-loss and global tame quadratic survivors",
-          "closed": "Every fixed finite Sobolev-loss graph-Duhamel estimate fails on the named interior core, including specified finite-order norm repairs retaining it. Fully boost-equivariant repeatedE fourterm symbols with firstorder endarrows admit no integer-order homogeneous exact middle in n14. Exact frozen selected printed real trace modes exclude every fixed finite-loss estimate on unrestricted states; no actual variable/nonlinear or physical-domain transfer. Frozen actual printedQ strict all-field stable-support cutoff admitting the tested pair fails second-order closure; same-leading scalarizer correction around actualsmallh branch fails at h5. Neither is source-required physicaldata. Declared regular equivariant quadratic slaving of the actual resonant printed pair is excluded; secular forced dynamics survives. A full nonlinear CW-type constraint remains a candidate test, not a selected source law. Strict all-field commonstable Fouriercutoff failsactual nonlinearpacket closure; finiteinitialslicejets remainincomplete inthislineardomain. Stated C2 translation-equivariant ordinarySobolev instantaneous elimination graphs fail on a fixed-packet threshold collar. Same-order global ordinary coefficient Hs evolution on the selected full CW compatible core is excluded at fixed time by actual stable hook packets; finite derivative loss remains. This same coefficient-norm cost persists on the observed-Lorentz core if the tested compatible hook polarizations are admitted. Global unweighted H_modal L2 x L2 to intrinsic boundary coefficient L2 mapping fails by actual full13D packets. A real Theta-fixed common-CW packet direction still excludes C2 two-sided tempered/coefficient-L2 complete histories under the stated derivative premise. Robust Lorentz-natural closed pointed cone with pure horizontal interior excluded; finite unrestricted normal-jet state tower does not close actual differential output. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional.",
-          "open": "Source-selected physical domain, quotient/norm, interaction and observation map. Tested norm and history exclusions do not exclude all changed completions.",
+          "closed": "Every fixed finite Sobolev-loss graph-Duhamel estimate fails on the named interior core, including specified finite-order norm repairs retaining it. Fully boost-equivariant repeatedE fourterm symbols with firstorder endarrows admit no integer-order homogeneous exact middle in n14. Exact frozen selected printed real trace modes exclude every fixed finite-loss estimate on unrestricted states; no actual variable/nonlinear or physical-domain transfer. Frozen actual printedQ strict all-field stable-support cutoff admitting the tested pair fails second-order closure; same-leading scalarizer correction around actualsmallh branch fails at h5. Neither is source-required physicaldata. Declared regular equivariant quadratic slaving of the actual resonant printed pair is excluded; secular forced dynamics survives. A full nonlinear CW-type constraint remains a candidate test, not a selected source law. Strict all-field commonstable Fouriercutoff failsactual nonlinearpacket closure; finiteinitialslicejets remainincomplete inthislineardomain. Stated C2 translation-equivariant ordinarySobolev instantaneous elimination graphs fail on a fixed-packet threshold collar. Same-order global ordinary coefficient Hs evolution on the selected full CW compatible core is excluded at fixed time by actual stable hook packets; finite derivative loss remains. This same coefficient-norm cost persists on the observed-Lorentz core if the tested compatible hook polarizations are admitted. Global unweighted H_modal L2 x L2 to intrinsic boundary coefficient L2 mapping fails by actual full13D packets. A real Theta-fixed common-CW packet direction still excludes C2 two-sided tempered/coefficient-L2 complete histories under the stated derivative premise. Robust Lorentz-natural closed pointed cone with pure horizontal interior excluded; finite unrestricted normal-jet state tower does not close actual differential output. Causal future-scalar-bounded linearized response to all independent compact improvement stresses is excluded in the negative-mass, nonzero-residue quadratic de Sitter class; physical source admission remains unproved. Localized full-row causal future-bounded rho/S response to all compact diagnostic stresses is excluded for every nonzero beta=5alpha/2 deSitter coefficient, including F0=0; physical admission remains conditional. Fixed translation-invariant closed L2 spinor ranges admitting every local temporal central interaction in the matched-coefficient covariant class are constant internal; literal eq9.16 membership unproved. Actual retained-wedge conormal receiver obstructs unrestricted finite-reference value and finite-jet state descent.",
+          "open": "Source-selected physical domain, quotient/norm, interaction and observation map. Tested norm and history exclusions do not exclude all changed completions. Adaptive/history-dependent domains, restricted primitive admission, changed readout and references used only for actions survive; no joint physical tuple.",
           "shared_missing_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
-          "cheapest_next": "Identify actual physical sources/quotient before transferring this localized response theorem; no repeat nonzero coefficient sign scan.",
+          "cheapest_next": "Authenticate the actual primitive/operator and an interaction-dependent state/readout tuple before testing a shared rule. In parallel selection, retained gauge I2B residual-square kinetic owner is an alternative; do not substitute ordinary Yang-Mills or rerun fixed PSD/moment classifications. Preserve discovery-bet cadence.",
           "evidence_refs": [
             "explorations/conditional-build/source-action-finite-loss-completions-2026-11-27.md",
             "explorations/conditional-build/null-boost-symbol-trace-2026-11-27.md",
@@ -542,7 +546,8 @@
             "explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md",
             "explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md",
             "explorations/conditional-build/wedge-causal-source-response-2026-11-28.md",
-            "explorations/conditional-build/localized-gravity-response-2026-11-28.md"
+            "explorations/conditional-build/localized-gravity-response-2026-11-28.md",
+            "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md"
           ],
           "positive_fit": "Full exterior deRham remains exact in indefinite signature; source background-owned auxiliarypositive Cartan structure is retained at its smaller symmetry. Neither is the full GU complex. TypeI covariant observer law can staytight along a balancedDapproach; no positive universalD escape bound. ExactD endpointlaw still excluded in Weyl-onlycategory. Unrestricted printed translations match each finite residual jet at sufficiently large coupling; actual fixed-coupling curved PDE remains open. Selected printed nonnull symbol has a finite frozen descriptor inverse, not a physical evolution result. Actual analytic curved linear printed solutions exist at sufficiently large finite coupling under coherentLC/parallelPhi; the nonlinear endpoint is not solved.",
           "survivors": [
@@ -555,7 +560,8 @@
             "Positive contractive decaying subsystem norms, stable-domain modal norms and changed readout/domain constructions remain distinct; no physical quotient selected.",
             "Selected normal-jet or physical output rules, extra-tensor causal/measure constructions and nonlocal state spaces; finite measures remain legitimate reduction references.",
             "Compact correlated zeta=L psi sources, future-tuned state/source restrictions, critical improvement-source restriction only, or changed equation/reference/physical-domain classes; no source repair selected.",
-            "The former critical improvement-source exception is now only a restricted-source cancellation, not a full-source escape; changed equation/ratio/domain and physical-source restrictions remain unexcluded."
+            "The former critical improvement-source exception is now only a restricted-source cancellation, not a full-source escape; changed equation/ratio/domain and physical-source restrictions remain unexcluded.",
+            "Adaptive state/readout compatible with actual interactions; finite reference as action-only functional."
           ],
           "arrow_applicability_ref": "lab/process/arrow-admissibility-observer-bit.json"
         },
@@ -1566,7 +1572,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter164 ordinary B under existing selection. Compare an actual observer-dependent common-reference composition test with a source-backed current/stress or state-rule discriminator; reuse completed invariant-reference and quotient results. Next2PLUS1 needs a stated physical domain/current law that changes admission or readout, not another positive-matrix ansatz or compact census. COSMOLOGY lower-H successor is already covered by the B matter-duration result; its physical stress/reference/clock bridge remains open.",
+    "top_next": "Authenticate the actual primitive/operator and an interaction-dependent state/readout tuple before testing a shared rule. In parallel selection, retained gauge I2B residual-square kinetic owner is an alternative; do not substitute ordinary Yang-Mills or rerun fixed PSD/moment classifications. Preserve discovery-bet cadence.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1973,19 +1979,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Ordinary B common-reference composition versus native source/current bridge",
-      "mandatory_basis": "Counter164 ordinary B; current LC result not absorbed.",
-      "scope": "Actual shared objects and changed state/current admission; no arbitrary matrix or moment scan.",
-      "source_relevance": "Physical pairing, domain and common reference remain source-open.",
-      "shared_prerequisite": "One physical rule must support observation and interaction; one reference must compose across gravity and gauge.",
+      "target": "Actual operator membership and adaptive interaction/readout, versus retained gauge residual-square owner",
+      "mandatory_basis": "Counter165 ordinaryB; normal cadence unchanged.",
+      "scope": "One named source or GUstar operator/domain tuple",
+      "source_relevance": "Literal operator bridge must be checked before current/domain theorem application.",
+      "shared_prerequisite": "State/readout and common reference affect several pillars, but distinct owners cannot be conjoined.",
       "outcomes": [
-        "Shared reference constrains a second sector",
-        "Actual state/current rule passes or fails owned obstruction",
-        "Exact missing physical tuple remains named"
+        "Actual primitive admits joint adaptive rule",
+        "Named class excluded under calibrated tests",
+        "Missing tuple component explicitly identified"
       ],
-      "remaining_cost": "One reuse-first structural discriminator.",
-      "strongest_eligible_alternative": "Source2plus1 physical incidence when an actual tuple is supplied.",
-      "evidence": "lab/process/bet-2plus1-paired-current.json#follow_through"
+      "remaining_cost": "One reuse-first wave; no arbitrary BRST/current/measure selection.",
+      "strongest_eligible_alternative": "Global anomaly typing after source-blind audit; local anomaly arithmetic consumed.",
+      "evidence": "lab/process/observer-rule-compatibility.json#follow_through"
     },
     "alternatives": [
       {
@@ -2618,5 +2624,19 @@
     "next": "Counter164 ordinary B under existing selection. Compare an actual observer-dependent common-reference composition test with a source-backed current/stress or state-rule discriminator; reuse completed invariant-reference and quotient results. Next2PLUS1 needs a stated physical domain/current law that changes admission or readout, not another positive-matrix ansatz or compact census. COSMOLOGY lower-H successor is already covered by the B matter-duration result; its physical stress/reference/clock bridge remains open.",
     "lane": "LC-BETS",
     "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
+  },
+  "observer_rule_compatibility_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Temporal central spinor variations force a fixed closed translation-invariant interaction-stable L2 domain to have constant internal range. Separately, the actual retained own-wedge conormal symbol obstructs unchanged finite-reference value and finite-jet state descent. Moving domains and references used only as action functionals remain open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source supplies the full-U center and operator grammar, but literal eq9.16 membership in the matched-coefficient covariant class is unproved because its derivative/central blocks differ under literal ambient labels. Neither fixed L2 filters nor arbitrary admitted perturbations nor finite-reference field norms nor a coupled quotient are source-selected."
+    },
+    "evidence": [
+      "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+      "lab/process/observer-rule-compatibility.json"
+    ],
+    "next": "Authenticate the actual primitive/operator and an interaction-dependent state/readout tuple before testing a shared rule. In parallel selection, retained gauge I2B residual-square kinetic owner is an alternative; do not substitute ordinary Yang-Mills or rerun fixed PSD/moment classifications. Preserve discovery-bet cadence.",
+    "verdict_effect": "No source, scientific matrix or ledger verdict change."
   }
 }

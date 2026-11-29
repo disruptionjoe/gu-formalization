@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-OBSERVER-RULE-COMPATIBILITY-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-SM8",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/observer-rule-compatibility-2026-11-28.md",
+    "lab/process/observer-rule-compatibility.json"
+  ],
+  "source_disposition": "The source supplies the full-U center and operator grammar, but literal eq9.16 membership in the matched-coefficient covariant class is unproved because its derivative/central blocks differ under literal ambient labels. Neither fixed L2 filters nor arbitrary admitted perturbations nor finite-reference field norms nor a coupled quotient are source-selected.",
+  "claim_ceiling": "Two declared compatibility classes only; no coupled physical quotient, all-GU obstruction or source-selected rule.",
+  "proposed_effect": {
+    "summary": "Append scoped interaction/reference-state evidence; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-SM8:state-readout",
+    "LT-GR7:reference-state"
+  ],
+  "integration": null
+}
