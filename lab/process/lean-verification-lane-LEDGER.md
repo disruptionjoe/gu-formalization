@@ -803,3 +803,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Reference scaling finite core
 
 `Lean/GUFormalization/WedgeReferenceScaling.lean` checks11 finite homogeneous-functional, cutoff-defect, observer and positivity-bound statements. Integral domains and native reduction are reviewed prose in `explorations/conditional-build/wedge-reference-scaling-2026-11-28.md`.
+
+## 2026-11-28 — Same-pairing current finite core
+
+`Lean/GUFormalization/PairedCurrent.lean`:10 finite radical, normalization and real-response lemmas. Native Clifford/packet/domain/current transfer remains exact computation or reviewed prose in `explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md`.

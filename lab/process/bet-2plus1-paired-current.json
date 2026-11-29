@@ -1,0 +1,174 @@
+{
+  "program_target": "BET-2PLUS1",
+  "tier": "T1",
+  "expected_delta": "Test whether identifying the current through the conserved PSD pairing removes the independent-bar quotient obstruction.",
+  "actual_delta": "The actual normalized compact vertex sends the forced radical packet to a literally observed scalar component. If that image is admitted, observation descent and a current built from the same conserved PSD form cannot coexist. With the stated additional vertex domain, the real diagonal response also depends on the radical representative.",
+  "class_covered": "Existing completed K95 flat-section weighted wedge and reciprocal southeast reference, F=U=0 and b=H; actual Jordan packets, stationary conserved PSD Fourier forms, literal observation descent, admitted normalized compact-vertex images, and a declared same-pairing current. Constant primitive variation first; stronger free-dual and compact-test realization requires separate regularity assumptions.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source supplies independent fields and primitive connection variation, not the selected completed operator, stationary physical pairing, image-admitting state domain, same-pairing bar graph or physical current/family map."
+  },
+  "kill_condition": "Exclude a current-descending radical quotient with the stated same-pairing current and image-admission hypotheses. No source claim, physical family count, all-GU or bet-wide kill.",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+  "lane": "LC-BETS",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Source does not select this physical pairing/current or the image-admitting domain. Observation descent and same-pairing current are explicit tested premises.",
+  "class_C_representativeness": "Completed K95 flat-section fermion reference and quantified pairing/domain class only; not all class C.",
+  "results": {
+    "actual_normalized_vertex": "Temporal raw A0 row is exactly nu. Compact horizontal primitive C=A0^-1 V sends the owned hidden normal gamma-kernel to an observed scalar gamma0 c_j v_T; unit-weight coefficient norm squared4/3. Nonzero constant chiral weights preserve nonvanishing.",
+    "full_inverse": "Sparse exact formula verifies all15 block rows and independent input data; no1920-square inversion. Raw scalar vertex is zero, normalized scalar is not.",
+    "same_pairing": "Conserved PSD form forces Jordan eigenpacket r into radical N. N subset ker q and admitted w=C r with q w nonzero imply B(w,w)>0, contradicting descent of B(x,C y) at x=w,y=r. No independent bars.",
+    "real_diagonal": "With Cw also admitted, J_a(x+r)-J_a(x)=|a|\u00b2B(w,w)>0 for x=a w and any nonzero convention factor a.",
+    "free_dual": "Full matrix Lyapunov identity gives actual free adjoint bar ell=a xdagger G A0^-1. Local compact-test realization additionally assumes local integrability and admitted smooth finite-time packets.",
+    "controls": "Central and geometrically compensated variations have zero normalized scalar receiver. Changed current can descend. Restricted domain omitting Cr escapes the theorem."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Actual normalized compact visible receiver",
+      "Conditional same-pairing quotient/current incompatibility",
+      "Real diagonal and free-dual corollaries under separately stated domain/regularity premises"
+    ],
+    "RULED_OUT": [
+      "The declared simultaneous stationary conserved PSD quotient, literal observation descent and unchanged same-pairing current with admitted Jordan packets and vertex images"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected physical pairing/domain/bar/current",
+      "Physical weak or colour identification",
+      "Realized2plus1 families or count; input is not imposter",
+      "Nonlinear coupled or quantum dynamics"
+    ]
+  },
+  "survivors": [
+    "State law excludes Jordan data or current images",
+    "Changed/projected current or correlated geometric variation",
+    "Changed literal readout",
+    "Time-dependent, indefinite, history-dependent or other pairing classes",
+    "Independent source bars remain distinct from tested same-pairing graph"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged in its original scope; no pairing/current/domain selected."
+  },
+  "selection": {
+    "mandatory_basis": "Counter163 mod4=3;2PLUS1 and COSMOLOGY both15 remaining, MASSGAP14.",
+    "reuse_delta": "Prior compact and positive-current tests retained independent barred probes. New actual normalized vertex and same-pairing current remove that premise.",
+    "source_relevance": "Conditional completed fermion reference; source independent fields and candidate operator do not select physical dual or state domain.",
+    "shared_prerequisite": "Positive physical quotient must support both observation and retained interactions.",
+    "outcomes": "Zero normalized receiver would preserve escape; nonzero admitted receiver excludes unchanged same-pairing descent; omitted image leaves exact state-rule burden.",
+    "strongest_alternative": "COSMOLOGY native stress/reference/clock bridge; previous lower-H task already covered and not new LC credit.",
+    "cost": "One bounded wave;44 new exact controls plus23 reused,10 finite Lean cores, two independent specialists and hostile review.",
+    "forecast_vs_actual": "Temporal-row cancellation avoided full inverse; full sparse inverse and generic-input control still checked. Real diagonal response isolates the additional Cw-domain premise."
+  },
+  "follow_through": {
+    "consumed": [
+      "Same-pairing current escape on unchanged image-admitting conserved PSD domain",
+      "Repeat compact-generator census or arbitrary PSD ansatz"
+    ],
+    "next": "Counter164 ordinary B under existing selection. Compare an actual observer-dependent common-reference composition test with a source-backed current/stress or state-rule discriminator; reuse completed invariant-reference and quotient results. Next2PLUS1 needs a stated physical domain/current law that changes admission or readout, not another positive-matrix ansatz or compact census. COSMOLOGY lower-H successor is already covered by the B matter-duration result; its physical stress/reference/clock bridge remains open.",
+    "revival": "Source-backed change of state/current/readout or nonstationary physical form, with actual interaction admission and source custody."
+  },
+  "dependencies": [
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "explorations/conditional-build/source-prescription-current-2026-11-13.md",
+      "sha256": "6ec3109bb811e49463228b8a7a780303260997c6622baa48b213aa07558e7194"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+      "sha256": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
+      "sha256": "30e5425ff06d317b9812b01d5c2b73299384be5b9f1c6850d9adc1fa38cc598b"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/paired_current_probe.py",
+    "certificate_ref": "lab/process/paired-current-certificates.json",
+    "checks": 44,
+    "reused_checks": 23,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/PairedCurrent.lean",
+    "lean_count": 10,
+    "lean_status": "PASS targeted 10 finite statements; no sorry",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-paired-current-review.md",
+    "reviews": [
+      {
+        "reviewer": "paired_current_analysis_review",
+        "role": "Functional-analysis and current-domain specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc",
+          "tests/program-focus/paired_current_probe.py": "b01d5c7e16e3ad1620674d25ae06c67d72cfabfc32bf8443a35a413947d1f96a",
+          "Lean/GUFormalization/PairedCurrent.lean": "db5f9380d01f87a633e4332a465c5727259edd6e65b9e4cccb6325e7b7d24c7a",
+          "lab/process/paired-current-certificates.json": "7f4447a1b44d91d67e053fe39dc94cc6740aeb1a1f9240c75c1c95848d5841c8",
+          "lab/process/bet-2plus1-paired-current.json#scientific_payload": "7179744384bcaa2320d06e95a6e07207c5bdda9d5414b49ce089ccb8eb2ad019"
+        },
+        "scope": "Final four artifacts and scientific payload independently inspected. Exact/replay and finite Lean executed by root; analytic/source transfer remains reviewed prose."
+      },
+      {
+        "reviewer": "paired_current_geometry_review",
+        "role": "Native Clifford geometry and source-custody specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc",
+          "tests/program-focus/paired_current_probe.py": "b01d5c7e16e3ad1620674d25ae06c67d72cfabfc32bf8443a35a413947d1f96a",
+          "Lean/GUFormalization/PairedCurrent.lean": "db5f9380d01f87a633e4332a465c5727259edd6e65b9e4cccb6325e7b7d24c7a",
+          "lab/process/paired-current-certificates.json": "7f4447a1b44d91d67e053fe39dc94cc6740aeb1a1f9240c75c1c95848d5841c8",
+          "lab/process/bet-2plus1-paired-current.json#scientific_payload": "7179744384bcaa2320d06e95a6e07207c5bdda9d5414b49ce089ccb8eb2ad019"
+        },
+        "scope": "Final four artifacts and scientific payload independently inspected. Exact/replay and finite Lean executed by root; analytic/source transfer remains reviewed prose."
+      },
+      {
+        "reviewer": "paired_current_hostile_review",
+        "role": "Hostile quotient/current and counterconstruction reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc",
+          "tests/program-focus/paired_current_probe.py": "b01d5c7e16e3ad1620674d25ae06c67d72cfabfc32bf8443a35a413947d1f96a",
+          "Lean/GUFormalization/PairedCurrent.lean": "db5f9380d01f87a633e4332a465c5727259edd6e65b9e4cccb6325e7b7d24c7a",
+          "lab/process/paired-current-certificates.json": "7f4447a1b44d91d67e053fe39dc94cc6740aeb1a1f9240c75c1c95848d5841c8",
+          "lab/process/bet-2plus1-paired-current.json#scientific_payload": "7179744384bcaa2320d06e95a6e07207c5bdda9d5414b49ce089ccb8eb2ad019"
+        },
+        "scope": "Final four artifacts and scientific payload independently inspected. Exact/replay and finite Lean executed by root; analytic/source transfer remains reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Native exact Clifford/normalization and finite Lean cores; packet, functional domain and conditional local dual transfer reviewed prose."
+  },
+  "effect_line": "Applied nonabsorbed LC same-pairing evidence under Joe28 mission; no source, scientific matrix, ledger, pillar verdict, policy, schedule or physical choice change."
+}

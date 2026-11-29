@@ -221,3 +221,5 @@ import GUFormalization.WedgeCoupledSector
 import GUFormalization.WedgeStateQuotient
 
 import GUFormalization.WedgeReferenceScaling
+
+import GUFormalization.PairedCurrent

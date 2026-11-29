@@ -5362,3 +5362,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Wedge reference scaling
 
 `explorations/conditional-build/wedge-reference-scaling-2026-11-28.md` and `lab/process/wedge-reference-scaling.json`: invariant regularized trace moments, end-cutoff defect, and observer-reference countercontrol.
+
+## 2026-11-28 — Same-pairing compact current
+
+`explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md` and `lab/process/bet-2plus1-paired-current.json`: actual normalized vertex, quotient/current compatibility and explicit domain escapes.

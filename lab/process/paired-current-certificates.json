@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "new_checks": 44,
+  "checks": {
+    "actual R literal hidden": true,
+    "temporal NW block zero 0": true,
+    "temporal NW block zero 1": true,
+    "temporal NW block zero 2": true,
+    "temporal NW block zero 3": true,
+    "temporal NW block zero 4": true,
+    "temporal NW block zero 5": true,
+    "temporal NW block zero 6": true,
+    "temporal NW block zero 7": true,
+    "temporal NW block zero 8": true,
+    "temporal NW block zero 9": true,
+    "temporal NW block zero 10": true,
+    "temporal NW block zero 11": true,
+    "temporal NW block zero 12": true,
+    "temporal NW block zero 13": true,
+    "temporal NE identity": true,
+    "compact generator antiHermitian": true,
+    "compact defect norm4over3": true,
+    "complete inverse alloneform rows": true,
+    "complete inverse scalar row": true,
+    "raw scalar vertex zero": true,
+    "normalized scalar equals temporal raw row": true,
+    "actual normalized scalar receiver": true,
+    "normalized receiver norm4over3": true,
+    "normalized receiver visible": true,
+    "sparse inverse independent data": true,
+    "allweight invertible product": true,
+    "compact even weight commutation": true,
+    "allweight receiver identity": true,
+    "central normalized control hidden": true,
+    "geometric compensated input trace0": true,
+    "geometric normalized control hidden": true,
+    "Jordan conservation control": true,
+    "radical and literal hidden": true,
+    "samepairing current nonzero": true,
+    "real diagonal representative dependence": true,
+    "Hermitian current part also fails": true,
+    "changed current quotient control": true,
+    "samepairing Hermitian compatibility criterion": true,
+    "restricted domain misses image": true,
+    "restricted domain current invisible": true,
+    "adjoint conservation identity": true,
+    "dual time normalization": true,
+    "current time normalization": true
+  },
+  "reused_checks": 23,
+  "witness": {
+    "compact_normal_pair": [
+      0,
+      3
+    ],
+    "horizontal_leg": 2,
+    "raw_scalar_receiver": "0",
+    "normalized_scalar_norm2": "4/3",
+    "normalized_scalar_support": [
+      [
+        97,
+        "sqrt(2)*I/4"
+      ],
+      [
+        98,
+        "sqrt(2)*I/4"
+      ],
+      [
+        100,
+        "sqrt(6)/12 + sqrt(3)*I/6"
+      ],
+      [
+        103,
+        "sqrt(6)/12 + sqrt(3)*I/6"
+      ],
+      [
+        104,
+        "-1/6 + sqrt(2)*I/12"
+      ],
+      [
+        107,
+        "-1/6 + sqrt(2)*I/12"
+      ],
+      [
+        109,
+        "-sqrt(6)/12"
+      ],
+      [
+        110,
+        "-sqrt(6)/12"
+      ],
+      [
+        112,
+        "sqrt(2)*I/4"
+      ],
+      [
+        115,
+        "-sqrt(2)*I/4"
+      ],
+      [
+        117,
+        "I*(-2*sqrt(3) + sqrt(6)*I)/12"
+      ],
+      [
+        118,
+        "sqrt(6)/12 + sqrt(3)*I/6"
+      ],
+      [
+        121,
+        "1/6 - sqrt(2)*I/12"
+      ],
+      [
+        122,
+        "-1/6 + sqrt(2)*I/12"
+      ],
+      [
+        124,
+        "-sqrt(6)/12"
+      ],
+      [
+        127,
+        "sqrt(6)/12"
+      ]
+    ]
+  },
+  "dependencies": {
+    "tests/program-focus/two_plus_one_resonant_current_probe.py": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f",
+    "tests/program-focus/compact_current_probe.py": "b101a0a307b3fdeb204be905c73fc50129eba8c4dc514693e0594b947760df5e",
+    "lab/process/fermion-response-certificates.json": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9",
+    "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md": "f0be2272a7ee50be5a15fd7905ce11b3d204d41165ec9e5b02824248016dff29",
+    "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md": "30e5425ff06d317b9812b01d5c2b73299384be5b9f1c6850d9adc1fa38cc598b"
+  },
+  "scope": "Actual native normalized receiver; finite same-pairing quotient/current controls. General domains, packet/current and source transfer remain reviewed prose."
+}

@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Same-pairing compact current
+
+[Result](explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md) · [Evidence](lab/process/bet-2plus1-paired-current.json). The time-normalized native compact vertex sends the hidden radical packet to an observed scalar. A conserved PSD quotient retaining that image cannot also retain the same-pairing current. Real diagonal response requires the additional vertex-domain premise.44 new exact controls,23 reused,10 finite Lean cores and independent T1 review recorded in evidence. Nonabsorbed LC result; source and ledger verdicts unchanged.
+
 ## 2026-11-28 — Native trace regularization and Einstein coefficient
 
 [Result](explorations/conditional-build/wedge-reference-scaling-2026-11-28.md) · [Evidence](lab/process/wedge-reference-scaling.json). Finite linear fixed-dilation-invariant regularization kills the leading Einstein and sixth-order weights; end cutoffs force a logarithmic defect. Observer-dependent references remain open.33 exact/replay and finite Lean core; independent T1 acceptance recorded in evidence. Source and ledger verdicts unchanged.
