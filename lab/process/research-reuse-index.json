@@ -6207,6 +6207,33 @@
         "receipt_ref": "lab/process/joint-view-cover.json#verification",
         "scope": "Universal exact Clifford rows/right inverses, native packet Gram, finite moving/gluing controls; analytic domain/source argument reviewed prose; no full physical theory proof."
       }
+    },
+    {
+      "id": "cross-repo-finality-puzzle-2026-11-29",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md",
+      "tested_statement": "Attributed cross-repo puzzle map: joint-view output recovery is not record finality; causal-future record agreement, positive-form extension and boundary selection are distinct; cutoff log defect does not itself give a quantum Einstein scale. Three unbuilt bridge tests are scoped, no scientific promotion.",
+      "signature": {
+        "object": "Partial-view, record-finality and scale-selection interfaces",
+        "carrier": "Existing conditional K95 GU branches and separate pinned sibling finite record/capability fixtures",
+        "convention": "Global native state distinct from partial moving positive view; no individual autonomy; no K77 transfer; sibling grades preserved",
+        "class": "T3 evidence synthesis only; no common physical observer, thermodynamic record or quantum action constructed",
+        "premises": [
+          "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+          "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md",
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "T3_synthesis_no_scientific_acceptance",
+      "status_ref": "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md#6-return-and-verification-scope",
+      "source_bridge_ref": "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md#1-custody-layers-and-requirements",
+      "certificate_refs": [],
+      "control_refs": [],
+      "survivors_ref": "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md#4-conflicts-and-missing-interfaces",
+      "reopen_condition_ref": "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md#5-three-unfitted-connections-worth-testing-next",
+      "superseded_by": null,
+      "scope_note": "Lookup only. Original owners retain grades. No new theorem, counter credit, choice, priority, source/ledger/pillar change; sibling pins are unchanged from earlier import audit."
     }
   ]
 }

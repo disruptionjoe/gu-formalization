@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 8dd0eb9480cdcff576204a6705edf84d7afde1eb
+revision_basis: 2b881a6a633b350aa6f33db22283076c15ebc894
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
