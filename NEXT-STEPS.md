@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-29 — Joint records under native interactions
+
+[Result](explorations/conditional-build/joint-record-transfer-2026-11-29.md) · [Evidence](lab/process/joint-record-transfer.json). The shared record updates exactly under a known noncommuting native pair although neither view does alone. An independent normal interaction exposes128 missing complex response coordinates. The sharp one-response augmentation is a mathematical control; physical records, current descent and PDE admission remain open. Internal T1 review,27 exact checks and9 finite Lean statements; no source or ledger verdict change.
+
 ## 2026-11-29 — Joint native views over a global state
 
 [Result](explorations/conditional-build/joint-view-cover-2026-11-29.md) · [Evidence](lab/process/joint-view-cover.json). Joint target information and packet coverage differ: two native summaries decode the output; a third detects the missed resonance. The normal-view family covers hiddenH while retaining a proper full-state kernel. Moving positive/gluing controls preserve the global-state versus positive-observer distinction; CW observer bridge remains open. Verdicts unchanged.

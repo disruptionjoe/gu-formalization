@@ -6234,6 +6234,36 @@
       "reopen_condition_ref": "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md#5-three-unfitted-connections-worth-testing-next",
       "superseded_by": null,
       "scope_note": "Lookup only. Original owners retain grades. No new theorem, counter credit, choice, priority, source/ledger/pillar change; sibling pins are unchanged from earlier import audit."
+    },
+    {
+      "id": "joint-record-transfer-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+      "tested_statement": "The rank384 joint record exactly updates under the known noncommuting C4(T45)/C5(T45) pair, while either view alone fails. C6(T45) exposes rank128 response information absent from the joint record; a targeted rank512 one-response record suffices, but adding FN6 alone does not. Physical records, current descent and PDE domains remain open.",
+      "signature": {
+        "object": "Stored joint coefficient records under known native interactions",
+        "carrier": "K95 completed full-Dirac oneform/scalar1920 complex coefficients",
+        "convention": "Fixed native normal frame, independent bars; finite coefficient generator control; no individual observer autonomy",
+        "class": "All decoders through the declared joint record; exact linear extra-message cost; two-generator restricted survivor",
+        "premises": [
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/compact-invariant-state-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/joint-record-transfer.json",
+      "source_bridge_ref": "explorations/conditional-build/joint-record-transfer-2026-11-29.md#1-preflight-reuse-and-claim-ceiling",
+      "certificate_refs": [
+        "lab/process/joint-record-transfer-certificates.json",
+        "Lean/GUFormalization/JointRecordTransfer.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/joint_record_transfer_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/joint-record-transfer-2026-11-29.md#3-exact-native-two-generator-survivor",
+      "reopen_condition_ref": "explorations/conditional-build/joint-record-transfer-2026-11-29.md#6-layer-linkage-and-next-discriminator",
+      "superseded_by": null,
+      "scope_note": "No physical record, state, current, PDE, CW or finality rule derived. No source/ledger/pillar verdict or choice-budget change."
     }
   ]
 }

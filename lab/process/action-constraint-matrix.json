@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 88,
+      "runs": 89,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 174,
+    "count": 175,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4343,6 +4343,15 @@
       "counter_after": 174,
       "lane": "LB-CLASS",
       "selection": "Directed joint native information cover, moving positive restrictions, positive-extension controls and proper receiver hull; no source or scientific-cell verdict."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go",
+      "item": "joint-record-transfer",
+      "counter_before": 174,
+      "counter_after": 175,
+      "lane": "LB-CLASS",
+      "selection": "Directed joint-record update and outside-plane information test; no source or scientific-cell verdict. Next LC cadence preserved."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7433,6 +7442,11 @@
       "reference_ref": "lab/process/joint-view-cover.json",
       "status": "Internally reviewed directed joint-view evidence; no adopted physical choice or verdict",
       "remaining": "Physical admission and selection of observer summaries, pairings, current/bar law and common coupled sector; no CW-to-fermion overlap map."
+    },
+    "joint_record_transfer_2026_11_29": {
+      "reference_ref": "lab/process/joint-record-transfer.json",
+      "status": "Internally reviewed joint-record coefficient evidence; no adopted physical choice or verdict",
+      "remaining": "Physical record/current map and admitted solution/control domain. Known control inputs needed; pairwise difference criterion for nonlinear admitted sets. No CW/finality transfer."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {

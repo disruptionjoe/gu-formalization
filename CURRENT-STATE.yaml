@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 2b881a6a633b350aa6f33db22283076c15ebc894
+revision_basis: a74ec7e2fdcd10c5681f1a4a552d6435add82b83
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,24 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+joint_record_transfer_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: The rank384 joint record exactly updates under the known noncommuting C4(T45)/C5(T45)
+    pair, while either view alone fails. C6(T45) exposes rank128 response information absent from the
+    joint record; a targeted rank512 one-response record suffices, but adding FN6 alone does not. Physical
+    records, current descent and PDE domains remain open.
+  source_bridge:
+    status: conditional
+    reason: Draft p46 eq9.16–20 supplies independent-field/current grammar, not the held reconstructed
+      primitives, physical record maps, admitted control domain or an observer rule.
+  evidence:
+  - explorations/conditional-build/joint-record-transfer-2026-11-29.md
+  - lab/process/joint-record-transfer.json
+  next: Directed record test complete. This route needs a physical current/readout map on admitted solution
+    data, then tests whether it supplies the missing response or excludes the kernel witness. The pair-update
+    and one-response rank are covered; do not re-census them. Scheduled priority unchanged; live counter175
+    retains the next LC-BETS slot.
+  verdict_effect: No source, scientific matrix-cell, canon, ledger or pillar verdict change.
 joint_view_cover_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: Two native summaries recover the normal interaction output with rank384 joint information

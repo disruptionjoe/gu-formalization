@@ -1,0 +1,27 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "scientific_payload": {
+    "scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
+    "survivor": "rank384 joint record intertwines C4(T45), C5(T45), including known switching",
+    "exclusion": "same record insufficient for d after C6(T45), defect rank128",
+    "one_task_survivor": "augment by R=dC6, rank512; exact linear lower bound128",
+    "negative_control": "adding FN6 alone does not supply R",
+    "physical_bridge": "UNDETERMINED; no PDE domain, current descent, physical record, CW, positivity or finality result",
+    "choice_budget_change": 0,
+    "verdict_changes": []
+  },
+  "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+  "probe": "tests/program-focus/joint_record_transfer_probe.py",
+  "certificate": "lab/process/joint-record-transfer-certificates.json",
+  "lean": "Lean/GUFormalization/JointRecordTransfer.lean",
+  "verification": {
+    "tier": "T1",
+    "status": "accepted",
+    "exact_checks": 27,
+    "lean_finite_statements": 9,
+    "lean_check": "lake env lean -j1 /private/tmp/gu-record-transfer-20261129/Lean/GUFormalization/JointRecordTransfer.lean; mounted clean pinned cache; exit0",
+    "review": "lab/process/hostile-reviews/2026-11-29-joint-record-transfer-review.md",
+    "ceiling": "Internal agent review, exact rational certificate and finite Lean core; not external expert certification or physical/source validation."
+  }
+}

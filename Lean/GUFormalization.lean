@@ -243,3 +243,4 @@ import GUFormalization.FermionCommonModule
 import GUFormalization.PartialViewTransfer
 
 import GUFormalization.JointViewCover
+import GUFormalization.JointRecordTransfer

@@ -35,6 +35,10 @@ replication. Those stay in owner prose and machine certificates. Status vocabula
   decomposition, never a count.
 - `PROSE`: written argument only.
 
+## 2026-11-29 — Joint record transfer
+
+`Lean/GUFormalization/JointRecordTransfer.lean`: LEAN-VERIFIED (nine finite statements, pinned compiler, `-j1`, no sorry). Abstract record word/iterate updates, equal-record obstruction, decoder/augmentation and scalar arithmetic only. Native Clifford identities remain exact Python certificates; no physical/source/PDE claim. [Scope and review](hostile-reviews/2026-11-29-joint-record-transfer-review.md).
+
 ## November certificate inventory reconciliation (2026-11-25)
 
 Eight existing finite kernels are now included in the default entrypoint. Their

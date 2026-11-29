@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "checks_passed": 27,
+  "checks": {
+    "inherited joint record right inverse": true,
+    "joint kernel projection": true,
+    "announced native leg4 exact joint update": true,
+    "leg4 unique update from onto record": true,
+    "leg4 preserves joint record kernel": true,
+    "announced native leg5 exact joint update": true,
+    "leg5 unique update from onto record": true,
+    "leg5 preserves joint record kernel": true,
+    "noncommuting native pair": true,
+    "mixed word transfer control": true,
+    "record generator fourth power": true,
+    "view 1 alone identical record control": true,
+    "view 1 alone cannot update even common F": true,
+    "view -1 alone identical record control": true,
+    "view -1 alone cannot update even common F": true,
+    "outside-plane witness joint record zero": true,
+    "outside-plane witness old target zero": true,
+    "outside-plane response exact invertible block": true,
+    "gamma6 square normalization": true,
+    "defect response right inverse within joint kernel": true,
+    "one-step augmented record onto512": true,
+    "augmented record recovers old target": true,
+    "augmented record recovers new derivative": true,
+    "same announced step distinguishes equal records": true,
+    "one-step decoder control": true,
+    "obvious third normal summary onto control": true,
+    "third normal summary is not response derivative": true
+  },
+  "ranks_complex": {
+    "carrier": 1920,
+    "joint_record": 384,
+    "joint_kernel": 1536,
+    "response_defect": 128,
+    "one_step_augmented_record": 512
+  },
+  "scientific_ceiling": "Held GU* K95 coefficient algebra; known two-generator record update. No physical record, PDE control, positivity, finality or source-selected rule.",
+  "dependencies_sha256": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  },
+  "probe_sha256": "19bff814ee8a29681d8456866513397ac3903c5a253fb9612cee87ad69d10026"
+}

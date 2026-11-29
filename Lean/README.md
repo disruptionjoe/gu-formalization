@@ -505,3 +505,5 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — Joint-view cover finite cores
 
 `GUFormalization/JointViewCover.lean`:10 finite joint-decoder, compatibility, positive-extension and dimension statements; native/domain proof in `explorations/conditional-build/joint-view-cover-2026-11-29.md`.
+
+`GUFormalization/JointRecordTransfer.lean`: nine finite record-update, equal-record obstruction, augmentation and scalar statements. Native Clifford and physical/PDE scope remain in the dated joint-record-transfer report.
