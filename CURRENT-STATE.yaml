@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 24d1b75fc6a131d182fd463bb0b4d4a8ae6f96a5
+revision_basis: 9194f72b15b7c06ea232511c5b6f07c709f725d3
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,24 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+wedge_coupled_sector_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Coefficient conjugation makes the imaginary connection sector autonomous in the full coupled
+    quadratic first action; native lower-matrix frozen growth persists in this sector, so the metric row
+    does not remove all growing packets.
+  source_bridge:
+    status: conditional
+    reason: The own-wedge GU* first action is not source-selected or the printed unit endpoint; the source
+      supplies no physical state/quotient admitting these unrestricted frozen packets. The result tests
+      that declared repair and its actual coupled constraints.
+  evidence:
+  - explorations/conditional-build/wedge-coupled-sector-2026-11-28.md
+  - lab/process/wedge-coupled-sector.json
+  next: 'Counter161 ordinary B: compare a same-owner physical/gauge or state-admission discriminator with
+    controlled variable-coefficient packet transfer. The actual metric-row-removal route is closed on
+    this real branch. Do not repeat a frozen census or spatial temperedness alone. Native current/stress
+    binding remains a distinct eligible bridge.'
+  verdict_effect: No source, scientific cell/intersection or ledger verdict change.
 bet_mass_gap_resonant_return_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Two retained H1 modes have a nonzero full A1 left-null forcing; a regular stationary nonlinear

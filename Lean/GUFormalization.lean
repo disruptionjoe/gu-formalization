@@ -215,3 +215,5 @@ import GUFormalization.WedgeRetainedSymbol
 import GUFormalization.WedgeKernelConstraint
 
 import GUFormalization.MassgapResonantReturn
+
+import GUFormalization.WedgeCoupledSector

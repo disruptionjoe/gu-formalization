@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-28 — Native wedge coupled sector
+
+[Result](explorations/conditional-build/wedge-coupled-sector-2026-11-28.md) · [Evidence](lab/process/wedge-coupled-sector.json). Coefficient conjugation makes the imaginary connection sector autonomous in the actual coupled quadratic first action. Native growth in the Noether-reduced frozen system survives metric constraints; variable-coefficient, nonlinear and physical admission remain open.65exact/replay,11finiteLean and T1review; no verdict change.
+
 ## 2026-11-28 — Deleted light branch and resonant return
 
 [Result](explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md) · [Evidence](lab/process/bet-mass-gap-resonant-return.json). Actual retained H1 inputs resonantly force the deleted A1 mode. A regular stationary nonlinear graph over all eighteen retained branches cannot admit this pair, even with nonlinear base dynamics.44 exact controls/replay,13 finiteLean cores and T1 review. History-dependent/singular selection and the physical quantum gap remain open. Nonabsorbed LC evidence; verdicts unchanged.

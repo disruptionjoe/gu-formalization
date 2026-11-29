@@ -5350,3 +5350,7 @@ keeps the `lambda_def` alias, nonlinear BV and null/Green domain explicit.
 ## 2026-11-28 — Resonant return
 
 `explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md` and `lab/process/bet-mass-gap-resonant-return.json`: actual deleted-A1 forcing and regular nonlinear graph scope.
+
+## 2026-11-28 — Wedge coupled sector
+
+`explorations/conditional-build/wedge-coupled-sector-2026-11-28.md` and `lab/process/wedge-coupled-sector.json`: native mixed metric-row decoupling and coupled frozen growth; physical/nonlinear scope open.

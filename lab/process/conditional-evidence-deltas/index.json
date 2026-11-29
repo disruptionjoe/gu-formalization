@@ -201,6 +201,11 @@
       "delta_id": "GU-WEDGE-KERNEL-CONSTRAINT-20261128",
       "path": "lab/process/conditional-evidence-deltas/gu-wedge-kernel-constraint-2026-11-28.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-WEDGE-COUPLED-SECTOR-20261128",
+      "path": "lab/process/conditional-evidence-deltas/gu-wedge-coupled-sector-2026-11-28.json",
+      "status": "pending"
     }
   ]
 }

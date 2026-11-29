@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-WEDGE-COUPLED-SECTOR-20261128",
+  "status": "pending",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR6b",
+    "LT-GR7"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+    "lab/process/wedge-coupled-sector.json"
+  ],
+  "source_disposition": "The own-wedge GU* first action is not source-selected or the printed unit endpoint; the source supplies no physical state/quotient admitting these unrestricted frozen packets. The result tests that declared repair and its actual coupled constraints.",
+  "claim_ceiling": "Exact mixed metric decoupling and Noether-reduced coupled frozen growth; no independently frozen expanded epsilon row, variable/nonlinear/physical propagation or source-GU verdict.",
+  "proposed_effect": {
+    "summary": "Append native mixed metric decoupling and coupled frozen normal-growth evidence; verdicts unchanged.",
+    "requested_row_changes": [
+      "Evidence only; retain verdict, target and reason kind."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:native-gravity-response",
+    "LT-GR6b:physical-domain",
+    "LT-GR7:finite-reference"
+  ],
+  "integration": null
+}

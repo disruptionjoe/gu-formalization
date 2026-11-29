@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 77,
+      "runs": 78,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 160,
+    "count": 161,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4217,6 +4217,15 @@
       "counter_after": 160,
       "lane": "LC-BETS",
       "selection": "Mandatory LC, tied budgets; actual on-shell nonlinear state discriminator. No scientific matrix/ledger effect."
+    },
+    {
+      "date": "2026-11-28",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "wedge-coupled-sector",
+      "counter_before": 160,
+      "counter_after": 161,
+      "lane": "LB-CLASS",
+      "selection": "Actual native mixed metric row and invariant sector transfer; no new action/reference."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7241,7 +7250,7 @@
       "source_fixed": "Printed action/observation grammar",
       "source_constrained": "Physical current/state and induced metric interpretation",
       "repo_chosen": "Existing finite-positive-reference leading wedge; ordinary minimal conserved classical source and local metric/readout used conditionally",
-      "remaining": "Local closed-time K constraint is algebraic and invertible on large-kappa compact nonnull patches. Actual frozen connection packets still grow arbitrarily fast; their full coupled primitive metric/physical state admission and variable-coefficient propagation remain unowned. Not a full GU* or source failure.",
+      "remaining": "Actual primitive metric/epsilon constraints do not remove the imaginary frozen growing sector of the real native branch. Physical gauge/quotient and state selection, variable-coefficient propagation and nonlinear closure remain open. No source-GU or full GUstar verdict.",
       "physical_choices_added": 0,
       "counting_note": "No new action,adoptedphysical prescription orsource-selectedprediction.",
       "material_matching_ref": "lab/process/wedge-material-matching.json",
@@ -7254,7 +7263,8 @@
       "mixed_symbol_ref": "lab/process/wedge-mixed-symbol.json",
       "shape_factorization_ref": "lab/process/wedge-shape-factorization.json",
       "retained_symbol_ref": "lab/process/wedge-retained-symbol.json",
-      "kernel_constraint_ref": "lab/process/wedge-kernel-constraint.json"
+      "kernel_constraint_ref": "lab/process/wedge-kernel-constraint.json",
+      "coupled_sector_ref": "lab/process/wedge-coupled-sector.json"
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {
@@ -8274,6 +8284,20 @@
       "lab/process/wedge-kernel-constraint.json"
     ],
     "next": "Counter159 is mandatory LC-BETS; all three active bets have15 runs remaining, select the strongest eligible actual bridge at the tie. Retain for the next B slot: does the actual primitive metric row or a declared same-owner state rule exclude the reconstructed negative-normal packets? No repeated K inverse or full frozen spectrum census.",
+    "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "wedge_coupled_sector_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Coefficient conjugation makes the imaginary connection sector autonomous in the coupled quadratic first action; native lower-matrix frozen growth persists in this sector, so the metric row does not remove all growing packets.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The own-wedge GU* first action is not source-selected or the printed unit endpoint; the source supplies no physical state/quotient admitting these unrestricted frozen packets. The result tests that declared repair and its actual coupled constraints."
+    },
+    "evidence": [
+      "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+      "lab/process/wedge-coupled-sector.json"
+    ],
+    "next": "Counter161 ordinary B: compare a same-owner physical/gauge or state-admission discriminator with controlled variable-coefficient packet transfer. The actual metric-row-removal route is closed on this real branch. Do not repeat a frozen census or spatial temperedness alone. Native current/stress binding remains a distinct eligible bridge.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
   }
 }

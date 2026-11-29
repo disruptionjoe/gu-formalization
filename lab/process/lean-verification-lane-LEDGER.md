@@ -791,3 +791,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Resonant return finite algebra
 
 `Lean/GUFormalization/MassgapResonantReturn.lean`:13 homological, receiver and fixture lemmas. Native Phi, full Clifford completeness and graph-domain analysis remain reviewed prose in `explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md`.
+
+## 2026-11-28 — Coupled-sector finite core
+
+`Lean/GUFormalization/WedgeCoupledSector.lean` checks11 finite symmetry, invariant-space, uniqueness and growth-control lemmas. Native branch/Hessian transfer and Rouche/packet arguments remain reviewed prose in `explorations/conditional-build/wedge-coupled-sector-2026-11-28.md`.

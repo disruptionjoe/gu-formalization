@@ -5285,6 +5285,72 @@
         "receipt_ref": "lab/process/bet-mass-gap-resonant-return.json#verification",
         "scope": "44 exact controls;13 finiteLean; full Clifford block/graph theorem reviewed prose."
       }
+    },
+    {
+      "id": "wedge-coupled-sector-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+      "tested_statement": "Coefficient conjugation makes the imaginary connection sector autonomous in the coupled quadratic first action; native lower-matrix frozen growth persists in this sector, so the metric row does not remove all growing packets.",
+      "signature": {
+        "object": "Own-wedge coefficient-conjugation and coupled quadratic admission",
+        "carrier": "Full primary-minus U, imaginary grades0,3; actual primitive g(X)",
+        "convention": "K95 coefficient-real first action, real branch, Fourier conjugation separate; exact epsilon Noether reduction precedes freezing",
+        "class": "Real coefficient-conjugation invariant first own-wedge action on the K95 full primary-minus U carrier, zero matter, unique real analytic large-absolute-kappa native stationary branch, real fixed reference; exact mixed Hessian decoupling and unrestricted frozen Schwartz connection evolution. No full nonlinear or physical-domain claim. Frozen diagnostic eliminates the exact redundant epsilon equation before coefficient freezing.",
+        "premises": [
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/sources/source-claim-register.yaml",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/source-action-coupled-ghost-2026-11-25.md",
+          "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "tests/program-focus/wedge_shiab_dynamics_probe.py",
+          "tests/program-focus/shiab_graded_derivation_probe.py",
+          "tests/program-focus/shiab_bianchi_companion_probe.py"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/wedge-coupled-sector.json#status",
+      "source_bridge_ref": "lab/process/wedge-coupled-sector.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/wedge-coupled-sector-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_coupled_sector_probe.py",
+        "Lean/GUFormalization/WedgeCoupledSector.lean"
+      ],
+      "survivors_ref": "lab/process/wedge-coupled-sector.json#survivors",
+      "reopen_condition_ref": "lab/process/wedge-coupled-sector.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md",
+            "sha256": "f46bde12a76875b78afcb99e830ed97185c93f0c48bc7dceb789607edf097fe9"
+          },
+          {
+            "path": "tests/program-focus/wedge_coupled_sector_probe.py",
+            "sha256": "d92651c81520b80307fb0fbc3c9a58fe100822af524191e0f046db99b086b540"
+          },
+          {
+            "path": "Lean/GUFormalization/WedgeCoupledSector.lean",
+            "sha256": "e11664556b06bcca720f76afe5113a8307f5880918bd4d7e01dfdc00956f4f44"
+          },
+          {
+            "path": "lab/process/wedge-coupled-sector-certificates.json",
+            "sha256": "f92d99f002a0cfcfd7d986ad11aa59f298fd8dead9cc4847718c1fa1337d5db3"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/wedge_coupled_sector_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/wedge-coupled-sector.json#verification",
+        "scope": "65exact/replay;11finiteLean; same-owner branch/Hessian and restricted growth proofs reviewed prose."
+      }
     }
   ]
 }
