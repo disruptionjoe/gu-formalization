@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-11-29 — Independent-bar canonical current and joint views
+
+[Result](explorations/conditional-build/fermion-canonical-view-2026-11-29.md) · [Evidence](lab/process/fermion-canonical-view.json). A selected independent-bar coisotropic reduction carries the owned two-generator joint record and current; a third native insertion defeats it. Moving positive reality does not automatically make the bare current Hermitian, and an indefinite ambient reality graph need not descend. Two-view cotangent gluing works conditionally, without a physical norm or CW identification. No source, ledger or pillar verdict change. Next: Test moving partial record O(t), dual annihilator and real graph G(t) together against actual native M and insertion algebra; include dot O and dot G. No broader John deformation before an action/current-compatible consuming map. Ordinary cadence unchanged.
+
 ## 2026-11-29 — Fixed-linear Shiab coefficient classification
 
 [Result](explorations/conditional-build/shiab-classification-formalization-2026-11-29.md) · [Evidence](lab/process/shiab-classification-formalization.json). Lean proves the fixed-linear coefficient class is exactly zero from cubic Hessian symmetry, the principal quadratic identity and chirality parity, constructing all adjoints and matrix-algebra steps. No classification oracle remains; smooth action, real-form and Spin bridges stay separately stated. No source, ledger or pillar verdict changes.

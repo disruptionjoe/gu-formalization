@@ -863,3 +863,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Fixed-linear Shiab coefficient classification
 
 `Lean/GUFormalization/ShiabMatrix.lean` and `Lean/GUFormalization/ShiabClassification.lean` replace supplied classification premises with actual universal matrix proofs. The latter constructs trace adjoints, derives cyclicity from the finite response Hessian, eliminates the central remainder, and proves the solution class is exactly zero. Characteristic-zero fields, finite nonempty matrix indices, raw quadratic identity and diagonal chirality parity are explicit. Targeted compiler/axiom receipt is in the [scoped result](../../explorations/conditional-build/shiab-classification-formalization-2026-11-29.md). Smooth action, exterior forms, native real-form and Spin application bridges remain written; no anomaly, source-wide, K77/K95 or full-project build claim. The older `FullShiabConsistency.lean` retains its original finite scope.
+
+## 2026-11-29 — Independent-bar canonical/current finite core
+
+`Lean/GUFormalization/FermionCanonicalView.lean`: ten finite factorization, current obstruction, cotangent gluing, moving-graph and spectral-sign arithmetic statements. Native Clifford blocks are exact sparse certificates; graded field theory, real-graph reduction, domains and physical quantization remain reviewed prose. Evidence: `lab/process/fermion-canonical-view.json`.

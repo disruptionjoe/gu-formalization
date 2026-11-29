@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-29 — Independent-bar canonical current and joint views
+
+[Result](explorations/conditional-build/fermion-canonical-view-2026-11-29.md) · [Evidence](lab/process/fermion-canonical-view.json). A selected independent-bar coisotropic reduction carries the owned two-generator joint record and current; a third native insertion defeats it. Moving positive reality does not automatically make the bare current Hermitian, and an indefinite ambient reality graph need not descend. Two-view cotangent gluing works conditionally, without a physical norm or CW identification. No source, ledger or pillar verdict change. Next: Test moving partial record O(t), dual annihilator and real graph G(t) together against actual native M and insertion algebra; include dot O and dot G. No broader John deformation before an action/current-compatible consuming map. Ordinary cadence unchanged.
+
 ## 2026-11-29 — Fixed-linear Shiab coefficient classification
 
 [Result](explorations/conditional-build/shiab-classification-formalization-2026-11-29.md) · [Evidence](lab/process/shiab-classification-formalization.json). The directed formalization is complete at the pointwise coefficient level. The remaining source-shaped smooth, real-form and Spin adapters are named in the report. This is a handoff, not new steering; program_focus and ordinary cadence remain authoritative.

@@ -22770,3 +22770,7 @@ integral, action column, `R_ref`, K152 or physical conclusion.
 ## 2026-11-29 — Exact John range and singular response
 
 `tests/program-focus/k2_john_range_probe.py --verify` checks29 identities and native sparse controls; `mass_gap_singular_response_probe.py --verify` checks18 phase/residue and authenticated-owner controls. `Lean/GUFormalization/JohnRange.lean` verifies9 finite algebraic statements. Reviewed prose owns the transform injectivity, L2 exclusion and frequency-distribution argument; none of these tools certifies a physical observer or quantum gap. See `lab/process/hostile-reviews/2026-11-29-k2-range-wave-review.md`.
+
+## 2026-11-29 — Independent-bar canonical/current finite core
+
+`Lean/GUFormalization/FermionCanonicalView.lean`: ten finite factorization, current obstruction, cotangent gluing, moving-graph and spectral-sign arithmetic statements. Native Clifford blocks are exact sparse certificates; graded field theory, real-graph reduction, domains and physical quantization remain reviewed prose. Evidence: `lab/process/fermion-canonical-view.json`.

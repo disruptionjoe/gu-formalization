@@ -1,0 +1,92 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "scientific_payload": {
+    "scope": "Fixed-density first-order independent-bar fermion bilinears with invertible time symbol; separately the held finite K95 S128 coefficient carrier and C4/C5/C6 insertions. No global PDE or source-selected quotient.",
+    "actual_delta": "A selected independent-bar coisotropic reduction carries the owned two-generator joint record and current; a third native insertion defeats it. Moving positive reality does not automatically make the bare current Hermitian, and an indefinite ambient reality graph need not descend. Two-view cotangent gluing works conditionally, without a physical norm or CW identification.",
+    "next_condition": "Test moving partial record O(t), dual annihilator and real graph G(t) together against actual native M and insertion algebra; include dot O and dot G. No broader John deformation before an action/current-compatible consuming map. Ordinary cadence unchanged.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "outcomes": {
+      "canonical_joint_record": "ESTABLISHED under selected independent-bar annihilator restriction; C4/C5 insertions descend.",
+      "interaction_universality": "RULED OUT for unchanged quotient retaining C6 witness; selected response rank128.",
+      "physical_norm_quantization": "NOT MODELED / UNDETERMINED; moving graph/current Hermiticity and reality descent are separate tests.",
+      "two_view_gluing": "ESTABLISHED cotangent gluing after imposed shared coordinate; physical/CW gluing UNDETERMINED."
+    },
+    "observer_readout_premise": "Global indefinite state and partial/moving views permitted; no individual autonomy. O is modified record, not all literal section data. Stationary form exclusion only in declared coefficient flow.",
+    "linkage": "Same O/J supports record, canonical pairing and two insertion responses; C6 defeats unchanged current descent. Canonical gluing supplies no physical norm or CW intertwiner.",
+    "selection_record": {
+      "mandatory_basis": "Joe direct Go to bounded M03/PH05 canonical/current wave; ordinary LC cadence otherwise unchanged",
+      "shared_prerequisite": "Action-derived independent dual, physical real graph and readout/current",
+      "strongest_eligible_alternative": "Moving partial record including actual native dynamics and insertion algebra"
+    },
+    "cost_calibration": {
+      "predicted": "One bounded canonical/current bridge wave",
+      "actual": "One wave: conditional canonical/current survivor, third-insertion defect and separate reality/current conditions",
+      "redo_avoided": "Reused sparse Clifford fixture, O/J and independent-bar source extraction",
+      "review_correction": "Distinguished characteristic two-form, selected-response rank, moment insertion vs conserved Noether current and coefficient positivity vs CAR."
+    }
+  },
+  "report": "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/fermion_canonical_view_probe.py"
+  ],
+  "certificates": [
+    "lab/process/fermion-canonical-view-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/FermionCanonicalView.lean",
+  "verification": {
+    "tier": "T1",
+    "status": "accepted",
+    "exact_checks": 28,
+    "lean_finite_statements": 10,
+    "review": "lab/process/hostile-reviews/2026-11-29-fermion-canonical-view-review.md",
+    "ceiling": "Internal agent reviews plus finite kernel/probe checks; no analytic PDE, supermanifold, physical quantum state or source-selected quotient certified.",
+    "process_gates": {
+      "passed": [
+        "program_focus",
+        "kill_target",
+        "source_native_comparator_routing",
+        "frontmatter_status_population",
+        "lean_certificate_surface",
+        "current_state_absolute_currency",
+        "conditional_evidence_delta",
+        "research_context_reader"
+      ],
+      "baseline_failures": [
+        "typed_carrier: old joint-record-transfer review lacks typed block",
+        "reverse_scaffold_direction: pre-existing missing literal control sentence"
+      ],
+      "new_failures": []
+    },
+    "lean_check": {
+      "toolchain": "leanprover/lean4:v4.32.0-rc1",
+      "mathlib_revision": "96ec947e9b66a5e6059131fc9c6d13a14cef756e",
+      "command": "lake env lean -j1 -R isolated/Lean -o temporary/FermionCanonicalView.olean; isolated import and #print axioms",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "full_project_build": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axiom_receipt": "'GUFormalization.FermionCanonicalView.factor_of_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GUFormalization.FermionCanonicalView.kernel_of_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GUFormalization.FermionCanonicalView.factor_iff_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GUFormalization.FermionCanonicalView.independent_dual_current' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.FermionCanonicalView.response_defect_excludes_factor' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.FermionCanonicalView.cotangent_gluing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GUFormalization.FermionCanonicalView.dual_split_invisible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GUFormalization.FermionCanonicalView.graph_and_current_force_stationary' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.FermionCanonicalView.positive_square_excludes_skew' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.FermionCanonicalView.native_receiver_inverse' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+    },
+    "reviewers": {
+      "fermion_canonical_review": "ACCEPT",
+      "fermion_native_review": "ACCEPT",
+      "fermion_hostile_review": "ACCEPT"
+    },
+    "process_note": "Targeted Lean and axiom audit pass; no full-project build claimed. Fixed wrong initial source path; later compilation serialized. Comparator notice formatting and Lean inventory path corrected; registry unchanged because its derived scope excludes these artifacts."
+  },
+  "artifact_sha256": {
+    "explorations/conditional-build/fermion-canonical-view-2026-11-29.md": "ac1d3d43c5de3e430f483e2db86349c1252be744b297a873aca337f1cc0ac6d4",
+    "Lean/GUFormalization/FermionCanonicalView.lean": "620d4e1e299ea36e775a835dd9af471f00963890f51500a11e8694e789d22d0c",
+    "tests/program-focus/fermion_canonical_view_probe.py": "c592c966657552bf41ebd5c278b3873b4851d2f94913d56fb797e3caebaea6a1",
+    "lab/process/fermion-canonical-view-certificates.json": "adc2a7718d7602d7394608b4d44ee7ccb30f547f50bd5edfdc0a485d306cfd73",
+    "lab/process/hostile-reviews/2026-11-29-fermion-canonical-view-review.md": "3ecdec44dea062c247f4a31c90454bf43d66a01faaf00835dc06b82006ff2142"
+  }
+}

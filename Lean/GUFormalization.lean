@@ -250,3 +250,5 @@ import GUFormalization.JohnRange
 import GUFormalization.ObserverPolarization
 import GUFormalization.ShiabMatrix
 import GUFormalization.ShiabClassification
+
+import GUFormalization.FermionCanonicalView

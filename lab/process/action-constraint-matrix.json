@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 92,
+      "runs": 93,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 179,
+    "count": 180,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4379,6 +4379,15 @@
       "counter_after": 178,
       "lane": "LB-CLASS",
       "selection": "Directed bounded three-bridge T1 wave; no due LC, no scientific cell or verdict change."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go",
+      "item": "fermion-canonical-view",
+      "counter_before": 179,
+      "counter_after": 180,
+      "lane": "LB-CLASS",
+      "selection": "Directed canonical/current wave takes precedence over ordinarily due LC slot; no schedule or verdict change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8661,6 +8670,20 @@
       "lab/process/shiab-classification-formalization.json"
     ],
     "next": "Formalize source-shaped exterior, real-form and Spin adapters for a specified operator; do not repeat matrix classification. Ordinary cadence unchanged.",
+    "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "fermion_canonical_view_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A selected independent-bar coisotropic reduction carries the owned two-generator joint record and current; a third native insertion defeats it. Moving positive reality does not automatically make the bare current Hermitian, and an indefinite ambient reality graph need not descend. Two-view cotangent gluing works conditionally, without a physical norm or CW identification.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source draft p46 equations9.16-20 gives independent barred/unbarred grammar, not the selected density, real graph, quotient, physical current or domain. Held K95 does not transfer to source-asserted K77."
+    },
+    "evidence": [
+      "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+      "lab/process/fermion-canonical-view.json"
+    ],
+    "next": "Test moving partial record O(t), dual annihilator and real graph G(t) together against actual native M and insertion algebra; include dot O and dot G. No broader John deformation before an action/current-compatible consuming map. Ordinary cadence unchanged.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
   }
 }

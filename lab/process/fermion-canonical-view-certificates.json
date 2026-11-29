@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checks_passed": 28,
+  "checks": {
+    "native time symbol invertible": true,
+    "record split exact": true,
+    "current factors for all independent reduced bars leg4": true,
+    "dual annihilator preserved leg4": true,
+    "current factors for all independent reduced bars leg5": true,
+    "dual annihilator preserved leg5": true,
+    "current defect witness is discarded": true,
+    "leg6 current defect nonzero": true,
+    "current defect rank128 exact inverse": true,
+    "native reduced fourth power": true,
+    "positive square spectral projector idempotent": true,
+    "positive square projector nonzero": true,
+    "positive square eigenvalue": true,
+    "negative square projector nonzero": true,
+    "negative square eigenvalue": true,
+    "graded cotangent moment variation": true,
+    "odd variables anticommute": true,
+    "two-view canonical one-form glues": true,
+    "overlap dual splitting is characteristic": true,
+    "quotient current positive control": true,
+    "quotient current negative control": true,
+    "moving graph transport": true,
+    "bare current not Hermitian despite positive metric": true,
+    "ordinary Dirac mode metric conservation": true,
+    "ordinary Dirac mode physical current Hermitian": true,
+    "positive graph reduced metric": true,
+    "indefinite graph can fail reduction": true,
+    "indefinite graph forces retained coordinate zero": true
+  },
+  "scope": "Independent-bar coefficient reduction and finite graded controls on held K95 reference; no physical state selection, source gauge, quantization or full PDE claim.",
+  "dependencies_sha256": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/joint_record_transfer_probe.py": "19bff814ee8a29681d8456866513397ac3903c5a253fb9612cee87ad69d10026"
+  },
+  "probe_sha256": "c592c966657552bf41ebd5c278b3873b4851d2f94913d56fb797e3caebaea6a1"
+}

@@ -6386,6 +6386,37 @@
       "reopen_condition_ref": "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Proof hardening only; no scientific verdict change or novelty claim."
+    },
+    {
+      "id": "fermion-canonical-view-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+      "tested_statement": "A selected independent-bar coisotropic reduction carries the owned two-generator joint record and current; a third native insertion defeats it. Moving positive reality does not automatically make the bare current Hermitian, and an indefinite ambient reality graph need not descend. Two-view cotangent gluing works conditionally, without a physical norm or CW identification.",
+      "signature": {
+        "object": "Independent-bar canonical reduction and joint current",
+        "carrier": "Fixed-density invertible-time-symbol bilinears; held K95 E1920 and V384",
+        "convention": "Independent odd bars; optional p=i chi-dagger G graph separate",
+        "class": "Fixed-density first-order independent-bar fermion bilinears with invertible time symbol; separately the held finite K95 S128 coefficient carrier and C4/C5/C6 insertions. No global PDE or source-selected quotient.",
+        "premises": [
+          "explorations/conditional-build/observer-polarization-2026-11-29.md",
+          "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/fermion-canonical-view.json",
+      "source_bridge_ref": "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/fermion-canonical-view-certificates.json",
+        "Lean/GUFormalization/FermionCanonicalView.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/fermion_canonical_view_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/fermion-canonical-view-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Conditional-build only, no physical state or source verdict selected."
     }
   ]
 }
