@@ -771,3 +771,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-28 — Mixed-symbol finite core
 
 `Lean/GUFormalization/WedgeMixedSymbol.lean` checks17 finite coefficient, kernel arithmetic and polynomial sign lemmas. Geometry, measure integration and native physical applicability remain reviewed prose in `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md`.
+
+## 2026-11-28 — Analytic shielding finite algebra
+
+`Lean/GUFormalization/AnalyticShielding.lean`:15 factor/kernel, mass-bound and filter-closure lemmas. Analytic continuation, bundle/coarea and native state transfer remain reviewed prose in `explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md`.

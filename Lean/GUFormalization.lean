@@ -205,3 +205,5 @@ import GUFormalization.NativeMatterOrder
 import GUFormalization.WedgeMatterDuration
 
 import GUFormalization.WedgeMixedSymbol
+
+import GUFormalization.AnalyticShielding

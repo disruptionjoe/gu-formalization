@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: ecb0c78337e240a8b745556057aa35162ecf3839
+revision_basis: bac8358984721688efe2de256157c1b9e3ceac68
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,24 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+bet_mass_gap_analytic_shielding_2026_11_28:
+  status: internal_T1_reviewed
+  actual_delta: Analytic packet-complete shielding is all-or-nothing on the A1 continuum; whole-branch
+    deletion can give a linear modal gap, but an unchanged scalar selector retaining the owned trace pair
+    fails quadratic closure
+  source_bridge:
+    status: conditional
+    reason: The printed template does not select the low-Phi K95 realization, analytic physical constraints/readout,
+      packet-complete state space or positive physical spectral measure
+  evidence:
+  - explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md
+  - lab/process/bet-mass-gap-analytic-shielding.json
+  next: Counter156 returns to ordinary B. Compare source-constrained full tensor coefficient/reference
+    and actual constraint/gauge identity tests before hierarchy scans; reuse intrinsic-trace versus ambient
+    correction and parked H57 audit. Mass-gap continuation requires a selected nonlinear state/quotient/current
+    or changed spectral carrier, not another analytic partial A1 filter. No LC-to-matrix/ledger absorption.
+  lane: LC-BETS
+  scientific_matrix_or_ledger_effect: none; nonabsorbed discovery context only
 wedge_mixed_symbol_2026_11_28:
   status: internal_T1_reviewed
   actual_delta: Nonzero sixth-order gravity with a classified zero-shift kernel; positive shifted references

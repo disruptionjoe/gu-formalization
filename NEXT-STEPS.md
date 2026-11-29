@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-28 — Analytic shielding and whole-branch cost
+
+[Result](explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md) · [Evidence](lab/process/bet-mass-gap-analytic-shielding.json). An analytic packet-complete A1 readout either hides its whole continuum or retains arbitrarily light visible packets. Local whole-branch deletion can give a linear modal gap; unchanged scalar filters retaining the owned trace pair fail quadratic closure.64 exact controls/replay,15 finiteLean cores and T1 review. Nonabsorbed LC evidence; physical quantum gap and source verdict unchanged.
+
 ## 2026-11-28 — Native mixed-curvature gravity symbol
 
 [Result](explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md) · [Evidence](lab/process/wedge-mixed-symbol.json). Off-conformal order-three contacts come with degree-six gravity. Zero-shift positive references have an exact kernel/no-cancellation theorem; a shifted positive countercontrol cancels pure-time order six but retains a nonhyperbolic TT principal symbol. Native stress, full parent and physical domain remain conditional.84 exact checks/replay,17 finiteLean cores and T1 review. No source or ledger verdict change.

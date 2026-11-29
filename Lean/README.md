@@ -429,3 +429,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-28 — Mixed-symbol finite core
 
 `GUFormalization/WedgeMixedSymbol.lean` checks17 finite coefficient, kernel arithmetic and polynomial sign lemmas. Geometry, measure integration and native physical applicability remain reviewed prose in `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md`.
+
+## 2026-11-28 — Analytic shielding finite algebra
+
+`GUFormalization/AnalyticShielding.lean`:15 factor/kernel, mass-bound and filter-closure lemmas. Analytic continuation, bundle/coarea and native state transfer remain reviewed prose in `explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md`.

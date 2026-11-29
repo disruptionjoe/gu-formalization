@@ -4962,6 +4962,70 @@
         "receipt_ref": "lab/process/wedge-mixed-symbol.json#verification",
         "scope": "84 exact controls;17 finiteLean; general geometry/measure and physical transfer reviewed prose."
       }
+    },
+    {
+      "id": "bet-mass-gap-analytic-shielding-2026-11-28",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+      "tested_statement": "Analytic packet-complete shielding is all-or-nothing on the A1 continuum; whole-branch deletion can give a linear modal gap, but an unchanged scalar selector retaining the owned trace pair fails quadratic closure",
+      "signature": {
+        "object": "Analytic joint constraint/readout on actual A1 continuum plus nonlinear scalar-filter closure",
+        "carrier": "Frozen K95 common-CW shell; ordinary modal L2 and local packets",
+        "convention": "Physical q=-kappa\u00b2/(4a), Q=-Box; section contraction and primary-minus reality",
+        "class": "Connected frozen K95 A1 common-CW shell, finite analytic Fourier-local constraints and readout, modal L2 with measure equivalent to Lebesgue and localized kernel-section packet admission; separate constant-coefficient scalar-selector closure test on the same printed system",
+        "premises": [
+          "lab/sources/source-claim-register.yaml",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md",
+          "explorations/conditional-build/k1136-polynomial-constraint-symbol-dense-open-vanishing-2026-10-05.md",
+          "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+          "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "lab/process/observed-threshold-certificates.json",
+          "lab/process/cw-symmetry-domain-certificates.json"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/bet-mass-gap-analytic-shielding.json#status",
+      "source_bridge_ref": "lab/process/bet-mass-gap-analytic-shielding.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/analytic-shielding-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/analytic_shielding_probe.py",
+        "Lean/GUFormalization/AnalyticShielding.lean"
+      ],
+      "survivors_ref": "lab/process/bet-mass-gap-analytic-shielding.json#survivors",
+      "reopen_condition_ref": "lab/process/bet-mass-gap-analytic-shielding.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+            "sha256": "c3ad68f2fc3ac434a2d62391b0e4a6a42f5988a882b4f57ec1ae4927dd4ac75a"
+          },
+          {
+            "path": "tests/program-focus/analytic_shielding_probe.py",
+            "sha256": "ce41fe281de4d21276218b00b3d1ef59c096f01991c2798d58589315ec86dbe1"
+          },
+          {
+            "path": "Lean/GUFormalization/AnalyticShielding.lean",
+            "sha256": "8dfead126086d56d4e8918a52b3589190b6d0d5c867b555605251c7518dc6b87"
+          },
+          {
+            "path": "lab/process/analytic-shielding-certificates.json",
+            "sha256": "4a2b5939da275c6132ab7ce9a59636a16a4efe9238f00ee6b435bf90a449c92f"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/analytic_shielding_probe.py"
+          ]
+        },
+        "receipt_ref": "lab/process/bet-mass-gap-analytic-shielding.json#verification",
+        "scope": "64 exact finite controls;15 finiteLean; analytic/packet arguments reviewed prose; native vertex inherited."
+      }
     }
   ]
 }

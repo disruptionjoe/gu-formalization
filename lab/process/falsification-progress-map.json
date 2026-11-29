@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "ecb0c78337e240a8b745556057aa35162ecf3839",
+  "basis_revision": "bac8358984721688efe2de256157c1b9e3ceac68",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "6fbe73148a37deec152d594f40a9a50490732d7b470cef75e35364f4e4cca878"
+      "sha256": "7d7564c498811356adfb3667b11a34a5e28fdfc4803446f60d14ceb9356ca94a"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -355,6 +355,10 @@
     {
       "ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
       "sha256": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+      "sha256": "c3ad68f2fc3ac434a2d62391b0e4a6a42f5988a882b4f57ec1ae4927dd4ac75a"
     }
   ],
   "pillars": [
@@ -1517,7 +1521,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
+    "top_next": "Counter156 returns to ordinary B. Compare source-constrained full tensor coefficient/reference and actual constraint/gauge identity tests before hierarchy scans; reuse intrinsic-trace versus ambient correction and parked H57 audit. Mass-gap continuation requires a selected nonlinear state/quotient/current or changed spectral carrier, not another analytic partial A1 filter. No LC-to-matrix/ledger absorption.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -1924,19 +1928,22 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "BET-MASS-GAP under mandatory LC cadence",
-      "mandatory_basis": "Counter155 mod4=3; select active bet with most remaining budget.",
-      "scope": "Actual declared A1 domain/readout; no arbitrary compact comparator transfer.",
-      "source_relevance": "Test remaining physical-sector mass-gap bridge; native/noncompact/quantum transfer explicit.",
-      "shared_prerequisite": "Admissible states and observation/current readout.",
+      "target": "Ordinary B same-owner gravity coefficient/constraint discriminator",
+      "mandatory_basis": "Counter156 not LC; preserve openT1 and ready-packet precedence.",
+      "scope": "Full native tensor coefficient/support or actual constraint identity; no assumed scalar factorization.",
+      "source_relevance": "Tests current GU* reconstruction against source geometry; physical reference remains missing.",
+      "shared_prerequisite": "Reference/constraint impacts gravity, gauge composition and cosmology.",
       "outcomes": [
-        "Analytic constraints/readout preserve arbitrarily light visible packets",
-        "A concrete nonanalytic/disconnected or exceptional-shell mechanism supplies a threshold",
-        "Missing inputs pivot within active bet under existing rules"
+        "Common factor established for a declared class",
+        "Different tensor/derivative coefficients preserve hierarchy question",
+        "Gauge/constraint identity found or absent in the declared owner"
       ],
-      "remaining_cost": "One bounded rank/minor discriminator before parameter or inverse scans.",
-      "strongest_eligible_alternative": "Other active bet only per budget/reroute rule; native gravity complete-reference test retained for next B slot.",
-      "evidence": "lab/process/wedge-mixed-symbol.json#follow_through"
+      "remaining_cost": "Bounded exact shape/principal test before regularization scans.",
+      "strongest_eligible_alternative": "Source-native current/stress bridge if a concrete same-owner tuple is supplied; quantum hierarchy currently parked.",
+      "evidence": [
+        "lab/process/bet-mass-gap-analytic-shielding.json#follow_through",
+        "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md"
+      ]
     },
     "alternatives": [
       {
@@ -2403,5 +2410,57 @@
     ],
     "next": "Counter155 mandatory LC-BETS: select active bet with most remaining budget (currently BET-MASS-GAP). The analytic actual-A1 threshold/constraint-readout discriminator is retained. Subsequent B gravity work must test complete source-constrained operator/reference or retained-parent symbol; no receiver/square or single-coefficient cancellation loop.",
     "verdict_effect": "No source, scientific cell/intersection or ledger verdict change."
+  },
+  "bet_mass_gap_analytic_shielding_2026_11_28": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Analytic packet-complete shielding is all-or-nothing on the A1 continuum; whole-branch deletion can give a linear modal gap, but an unchanged scalar selector retaining the owned trace pair fails quadratic closure",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The printed template does not select the low-Phi K95 realization, analytic physical constraints/readout, packet-complete state space or positive physical spectral measure"
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+      "lab/process/bet-mass-gap-analytic-shielding.json"
+    ],
+    "next": "Counter156 returns to ordinary B. Compare source-constrained full tensor coefficient/reference and actual constraint/gauge identity tests before hierarchy scans; reuse intrinsic-trace versus ambient correction and parked H57 audit. Mass-gap continuation requires a selected nonlinear state/quotient/current or changed spectral carrier, not another analytic partial A1 filter. No LC-to-matrix/ledger absorption.",
+    "lane": "LC-BETS",
+    "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
+  },
+  "conformal_addendum_reuse_2026_11_28": {
+    "status": "owned-evidence reconciliation only; no new theorem or scientific credit",
+    "authority": "Joe28 conformal addendum considered under standing mission",
+    "claims": [
+      {
+        "claim": "Negative vertical trace",
+        "tag": "OWNED",
+        "scope": "K(y,y)=-4; vertical tangent not scalaron/gauge identification; observing g also varies horizontal lift.",
+        "ref": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md"
+      },
+      {
+        "claim": "Flat trace factor",
+        "tag": "OWNED",
+        "scope": "Intrinsic fibre only. Full ambient R(X,t)t=-X/4; no common Einstein/quadratic moment factorization follows.",
+        "ref": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md#curvature-scope-warning-for-reuse"
+      },
+      {
+        "claim": "H57 native transmutation hierarchy",
+        "tag": "SPECULATION_FOR_NATIVE_TRANSFER",
+        "scope": "Older ported/estimated/guessed beta package FAILED_HARDENING_GATE and PARKED_REQUIRES_RECONSTRUCTION; finite Weyl coupling not predicted.",
+        "ref": "explorations/hardening/uv-gravity-claim-grade-and-overlap-audit-2026-08-23.md"
+      },
+      {
+        "claim": "Conformal mode gauge artifact",
+        "tag": "SPECULATION",
+        "scope": "H61a plausibility is not a source-owned constraint/BRST computation.",
+        "ref": "explorations/H61a-rank2-verdict-and-convergence-2026-07-11.md"
+      },
+      {
+        "claim": "Universal dressing iff pole cancellation",
+        "tag": "RULED_OUT_AS_GENERAL_EQUIVALENCE",
+        "scope": "Same nonzero constant d for all species leaves poles in d\u00b2/E; additional numerator zeros are separate.",
+        "ref": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md#conformal-direction-steelman-premise-before-coefficient-scan"
+      }
+    ],
+    "next_gravity": "Use full BH1-BH3 tensor coefficient maps at controlled shape points before assuming scalar A/alpha/beta or a common shape factor; keep sixth-order term and reference variation. Actual constraint identity precedes imposing conformal deletion. Quantum hierarchy stays conditional on action/spectrum/regulator/physical quotient."
   }
 }

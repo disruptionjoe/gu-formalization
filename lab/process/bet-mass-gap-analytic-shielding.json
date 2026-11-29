@@ -1,0 +1,188 @@
+{
+  "program_target": "BET-MASS-GAP",
+  "tier": "T1",
+  "expected_delta": "Decide whether analytic constraints can hide only the low-mass end of the actual A1 continuum while retaining its observable higher-mass states",
+  "actual_delta": "Analytic packet-complete shielding is all-or-nothing on the A1 continuum; whole-branch deletion can give a linear modal gap, but an unchanged scalar selector retaining the owned trace pair fails quadratic closure",
+  "class_covered": "Connected frozen K95 A1 common-CW shell, finite analytic Fourier-local constraints and readout, modal L2 with measure equivalent to Lebesgue and localized kernel-section packet admission; separate constant-coefficient scalar-selector closure test on the same printed system",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The printed template does not select the low-Phi K95 realization, analytic physical constraints/readout, packet-complete state space or positive physical spectral measure"
+  },
+  "kill_condition": "Low-band invisibility plus observable A1 continuum contradicts the declared analytic packet-complete class; unchanged scalar filters with p(kappa\u00b2/48)=0 and p(0)!=0 fail C2 closure if the owned trace packets are admitted; neither kills GU or the bet",
+  "schema_version": "1.0",
+  "created": "2026-11-28",
+  "basis_revision": "bac8358984721688efe2de256157c1b9e3ceac68",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+  "lane": "LC-BETS",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical source-selected state/readout/quotient and nonlinear packet admission; ordinary modal spectrum is not an interacting quantum gap.",
+  "class_C_representativeness": "Selected frozen low-Phi K95 realization and explicitly quantified constraint/readout classes; no class-C width claim.",
+  "results": {
+    "rank_dichotomy": "Generic d=rank[A;R]-rankA equals0 (all L2 continuum invisible) or>0 (visible compact packets in every open shell band). Rank drops may support only changed spectral measures.",
+    "native_binding": "Connected A1 shell N>kappa\u00b2/4 and observed-frequency submersion; actual section contraction/coarea reuse; no global L2 trace bound.",
+    "linear_survivor": "Whole a=-1 deletion retains18 branches with modal infimum kappa\u00b2/8; a=-12-only filter gives11kappa\u00b2/48. Local constraints can create a linear modal gap.",
+    "nonlinear_filter": "Every unchanged scalar p(Q) with p(kappa\u00b2/48)=0,p(0)!=0 fails C2 closure if the owned real trace-pair packets are admitted; p(Q)F nonzero near opposed output0. Nonlinear curved selection remains open. Arbitrary positive kappa follows xi,v scaling by kappa/12 and force scaling by its square.",
+    "force_scope": "Inherited actual Phi trace force reused, not freshly recomputed. Forced regular off-shell W is not a homogeneous massless particle."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Analytic joint-rank A1 shielding dichotomy with packet/coarea binding",
+      "Local whole-branch linear gapped controls",
+      "Same printed interaction tests entire stated scalar-filter class"
+    ],
+    "RULED_OUT": [
+      "Partial-band analytic shielding retaining observable ordinary-L2 A1 continuum under stated admission",
+      "Unchanged full-field scalar filters satisfying the trace-pair criterion"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source physical positive quotient/current/particle or quantum gap",
+      "Nonlinear corrected selector and current descent",
+      "Variable coefficients, frequency correlations, singular shell carriers and nonanalytic rules"
+    ]
+  },
+  "survivors": [
+    "Whole A1 deletion with a compatible nonlinear completion",
+    "Nonanalytic or cross-frequency selection",
+    "Different spectral measures and exceptional-shell physical carriers",
+    "Changed source-compatible operator/domain/current/quantum dynamics",
+    "Matrix-valued or p(0)=0 filters require new interaction tests, not assumed healthy"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged; filters are diagnostic countercontrols, not adopted rules."
+  },
+  "selection": {
+    "mandatory_basis": "Counter155 mod4=3; active MASS-GAP8/24 used versus9/24 each other bet.",
+    "reuse_delta": "K1136 matrix vanishing and actual A1 visibility reused; new varying-kernel rank dichotomy and whole-branch/nonlinear-filter discriminator.",
+    "source_relevance": "Printed endpoint/shielding grammar motivates comparison, but low-Phi K95 physical state and readout remain unselected.",
+    "shared_prerequisite": "Physical states/current/quotient shared by mass gap, positivity and selection law.",
+    "outcomes": "Generic visibility keeps light packets; invisible branch incurs wholesale removal; local whole-branch survivor must pass interactions.",
+    "strongest_alternative": "Actual physical quotient admission lacks a selected map; whole-class analytic test constrains it without inventing one.",
+    "cost": "One bounded wave,64 exact finite controls/replay,15 finiteLean cores,2 specialists+hostile.",
+    "forecast_vs_actual": "Expected rank-minor no-partial-shielding established; whole-branch local selector retained as a genuine linear-gap survivor, then unchanged full-field closure excluded by owned interaction."
+  },
+  "follow_through": {
+    "consumed": [
+      "Repeat zero modal infimum or unconstrained compact A1 readout",
+      "Analytic partial-band filters under same packet premises",
+      "Claim that local constraints can never create a classical modal gap",
+      "Unchanged scalar full-field filters covered by trace-pair criterion"
+    ],
+    "next": "Counter156 returns to ordinary B. Compare source-constrained full tensor coefficient/reference and actual constraint/gauge identity tests before hierarchy scans; reuse intrinsic-trace versus ambient correction and parked H57 audit. Mass-gap continuation requires a selected nonlinear state/quotient/current or changed spectral carrier, not another analytic partial A1 filter. No LC-to-matrix/ledger absorption.",
+    "no_loop": "Generic full-branch and domain alternatives are explicit; no guessed physical constraint added."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    },
+    {
+      "ref": "explorations/conditional-build/k1136-polynomial-constraint-symbol-dense-open-vanishing-2026-10-05.md",
+      "sha256": "9e1e7f8e135782e6f61b382c929ee5ad266840ded9822a14f6a5581fe51846f7"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+      "sha256": "5726617c0c1f0b3a4c316f5644aa64408213d6aebdea1251ef3f8040dcfa836e"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+      "sha256": "da8614ff1e1ffa223fc35f1b89af687d8c0675f1aad964a96905b17fc3b9025a"
+    },
+    {
+      "ref": "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+      "sha256": "d8f19854135ed4100e91bc4e07d2cba245a6509c1dc38febff432a8ca7e9d683"
+    },
+    {
+      "ref": "lab/process/observed-threshold-certificates.json",
+      "sha256": "0a4373248115d6ebb3c80a8eb890b85bca85f2f00f74ab468d1aecf60e2b4ac1"
+    },
+    {
+      "ref": "lab/process/cw-symmetry-domain-certificates.json",
+      "sha256": "e819b6aff7071affe2e12ef9305710a937b3691dfcb5513854d138c13b0b1881"
+    }
+  ],
+  "literature": [
+    {
+      "url": "https://arxiv.org/abs/1512.07276",
+      "use": "Mityagin analytic zero-set measure-zero theorem; standard prior art, not GU physical gap or world novelty."
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/analytic_shielding_probe.py",
+    "certificate_ref": "lab/process/analytic-shielding-certificates.json",
+    "checks": 64,
+    "replay": "identical",
+    "lean_ref": "Lean/GUFormalization/AnalyticShielding.lean",
+    "lean_count": 15,
+    "lean_status": "PASS targeted lake env lean -j1",
+    "review_ref": "lab/process/hostile-reviews/2026-11-28-analytic-shielding-review.md",
+    "reviews": [
+      {
+        "reviewer": "analytic_rank_review",
+        "role": "Analytic geometry and packet specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md": "c3ad68f2fc3ac434a2d62391b0e4a6a42f5988a882b4f57ec1ae4927dd4ac75a",
+          "tests/program-focus/analytic_shielding_probe.py": "ce41fe281de4d21276218b00b3d1ef59c096f01991c2798d58589315ec86dbe1",
+          "Lean/GUFormalization/AnalyticShielding.lean": "8dfead126086d56d4e8918a52b3589190b6d0d5c867b555605251c7518dc6b87",
+          "lab/process/analytic-shielding-certificates.json": "4a2b5939da275c6132ab7ce9a59636a16a4efe9238f00ee6b435bf90a449c92f",
+          "lab/process/bet-mass-gap-analytic-shielding.json#scientific_payload": "b23eef36b66a841c754e515c9eef5a107a82092e06747870731c016f19db62ca"
+        },
+        "scope": "Four artifacts, scientific payload and9 dependency hashes/content checked read-only. No heavy rerun. Analytic/bundle/coarea and native transfer reviewed prose."
+      },
+      {
+        "reviewer": "analytic_native_review",
+        "role": "Native PDE and interaction specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md": "c3ad68f2fc3ac434a2d62391b0e4a6a42f5988a882b4f57ec1ae4927dd4ac75a",
+          "tests/program-focus/analytic_shielding_probe.py": "ce41fe281de4d21276218b00b3d1ef59c096f01991c2798d58589315ec86dbe1",
+          "Lean/GUFormalization/AnalyticShielding.lean": "8dfead126086d56d4e8918a52b3589190b6d0d5c867b555605251c7518dc6b87",
+          "lab/process/analytic-shielding-certificates.json": "4a2b5939da275c6132ab7ce9a59636a16a4efe9238f00ee6b435bf90a449c92f",
+          "lab/process/bet-mass-gap-analytic-shielding.json#scientific_payload": "b23eef36b66a841c754e515c9eef5a107a82092e06747870731c016f19db62ca"
+        },
+        "scope": "Four artifacts, scientific payload and9 dependency hashes/content checked read-only. No heavy rerun. Analytic/bundle/coarea and native transfer reviewed prose."
+      },
+      {
+        "reviewer": "analytic_hostile_review",
+        "role": "Hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_hashes": {
+          "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md": "c3ad68f2fc3ac434a2d62391b0e4a6a42f5988a882b4f57ec1ae4927dd4ac75a",
+          "tests/program-focus/analytic_shielding_probe.py": "ce41fe281de4d21276218b00b3d1ef59c096f01991c2798d58589315ec86dbe1",
+          "Lean/GUFormalization/AnalyticShielding.lean": "8dfead126086d56d4e8918a52b3589190b6d0d5c867b555605251c7518dc6b87",
+          "lab/process/analytic-shielding-certificates.json": "4a2b5939da275c6132ab7ce9a59636a16a4efe9238f00ee6b435bf90a449c92f",
+          "lab/process/bet-mass-gap-analytic-shielding.json#scientific_payload": "b23eef36b66a841c754e515c9eef5a107a82092e06747870731c016f19db62ca"
+        },
+        "scope": "Four artifacts, scientific payload and9 dependency hashes/content checked read-only. No heavy rerun. Analytic/bundle/coarea and native transfer reviewed prose."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Finite rank/filter/fixture arithmetic; analytic continuation, bundle/coarea and nonlinear packet proof reviewed prose. Prior native Phi replay reused, not rerun."
+  },
+  "effect_line": "Applied nonabsorbed LC analytic-shielding evidence under standing Joe28 mission; no source/ledger/pillar verdict, policy, schedule or physical choice change."
+}

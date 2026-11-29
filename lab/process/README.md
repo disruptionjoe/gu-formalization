@@ -3680,3 +3680,7 @@ consistency workflow.
 ## 2026-11-28 — Native sixth-order symbol
 
 `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md` and `lab/process/wedge-mixed-symbol.json`: complete leading mixed metric form, positive-reference sign fork and conditional source matching.
+
+## 2026-11-28 — Analytic shielding
+
+`explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md` and `lab/process/bet-mass-gap-analytic-shielding.json`: joint-rank packet theorem, whole-branch gap controls and nonlinear selector cost.
