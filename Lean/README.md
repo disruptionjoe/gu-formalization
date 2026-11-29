@@ -493,3 +493,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — Slow-mode/current finite cores
 
 `GUFormalization/SlowModeCurrent.lean`:11 finite algebraic checks; analytic and native source bridge reviewed in `explorations/conditional-build/slow-mode-current-2026-11-29.md`.
+
+## 2026-11-29 — Common fermion module finite cores
+
+`GUFormalization/FermionCommonModule.lean`:8 finite algebraic statements; full native/domain argument in `explorations/conditional-build/fermion-common-module-2026-11-29.md`.

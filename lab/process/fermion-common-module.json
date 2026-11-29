@@ -1,0 +1,192 @@
+{
+  "program_target": "BET-2PLUS1",
+  "tier": "T1",
+  "expected_delta": "Test whether source-preferred southeast zero or the principal-semisimple mixed Shiab member removes the actual native resonant solution and its current burden.",
+  "actual_delta": "The actual secular solution annihilates both complete natural NW channels separately and has scalar field identically zero. It survives all constant combinations and every linear southeast-only modification on its domain. For the first-order time-nondegenerate family, the compact vertex remains literally visible after normalization, including the mixed zero-SE member and the scalar-detector exception.",
+  "class_covered": "Held native K95 flat-section restriction with F=U=0, weighted-adjoint normal density jet b=H, coherent normal jets, full Dirac fields, natural two-channel NW contraction, nonzero scalar NE/SW constants and independent bars. First-order current statements assume a e g (a+13c) nonzero and arbitrary southeast principal matrix. The transferred PSD quotient theorem is restricted to stationary Fourier-multiplier forms on admitted finite-form packets. No physical domain or source-selected Shiab is inferred.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Source p46 eq9.16 displays southeast zero and admits unspecified nonzero rivals; it does not select this K95 restriction, natural NW coefficients, density/normal jets, physical current, state admission or observed family map."
+  },
+  "kill_condition": "Exclude repair of this admitted resonance by changing only the southeast operator or the natural NW weights, and exclude the stated stationary-positive same-current/literal-readout conjunction under explicit image admission. No source or bet-wide kill.",
+  "schema_version": "1.0",
+  "created": "2026-11-29",
+  "basis_revision": "2cbf6836be7357d67c46b81a05771ebf2055fe0f",
+  "status": "internal_T1_reviewed",
+  "report_ref": "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+  "source_necessary_exclusion": false,
+  "weakest_unproved_link": "Physical admission of the common resonant module and compact vertex images, source contraction/density/normal jets, current/bar law and full ambient extension.",
+  "class_C_representativeness": "Natural scalar two-channel NW family on one held K95 restriction, not all source-admissible structures.",
+  "results": {
+    "raw_module": "Actual native covariant resonant eigenvector and generalized vector annihilate both complete natural channels separately. Scalar vanishes throughout history, so every linear southeast-only term annihilates it.",
+    "principal_scope": "The actual history lies in the known principal semisimple constraint. Mixed c=-a/12,SE0 is principally semisimple but retains lower-induced resonance. No classification of full kerz propagation.",
+    "current": "For first-order aeg(a+13c)!=0 and arbitrary matrix Zt, scalar normalized detector a(2a+14c)/(e(a+13c)); spatial literal rows delta_hj t v-c/(a+13c)t gamma_h gamma_j v never vanish together. Scalar-only L0 exception resolved.",
+    "conditional_quotient": "Existing stationary Fourier-multiplier same-pairing PSD radical theorem applies only with admitted packets/current images and literal observation; independent scalar bar detects4ig/3 separately."
+  },
+  "three_state": {
+    "ESTABLISHED": [
+      "Common raw natural-channel module",
+      "SE-neutral full history, including displayed-zero fork",
+      "Mixed principal survivor retains lower resonance",
+      "Literal normalized compact-current visibility across time-nondegenerate family"
+    ],
+    "RULED_OUT": [
+      "Removing this admitted history by changing only natural NW scalar weights or linear SE",
+      "Conditional stationary Fourier-multiplier PSD/current/readout conjunction under stated domains"
+    ],
+    "NOT_MODELED_UNDETERMINED": [
+      "Source-selected physical state/bar/current law",
+      "Full ambient/nonlinear solution and source action",
+      "Physical instability, family count, mass or coupling prediction"
+    ]
+  },
+  "survivors": [
+    "State rules excluding common module or current images",
+    "Changed current/readout, time-dependent forms and stationary nonmultiplier forms (owned native free countercontrol; interacting/current compatibility remains open)",
+    "Other NW tensors, source-constrained connection/density/normal jets",
+    "Full ambient physical quotient; no claim it exists or fails"
+  ],
+  "choice_budget": {
+    "new_physical_choices": 0,
+    "new_actions": 0,
+    "new_source_selected_predictions": 0,
+    "historical_grouping": "10/4/net6/0 unchanged at original candidate scope; no rule adopted."
+  },
+  "selection": {
+    "mandatory_basis": "Counter171 mod4=3; all three active bets10/24, selected BET-2PLUS1 by source-fidelity reach and cost.",
+    "reuse_delta": "Principal classification and native resonance/current theorem owned; common-channel actual history and general normalized current receiver untested.",
+    "source_relevance": "Printed southeast-zero fork and mixed natural NW member addressed directly; remaining restriction/source-selected physical law still conditional.",
+    "shared_prerequisite": "Admissible physical domain and current/bar/readout",
+    "outcomes": "Failed raw identity limits transfer; common module rules out same-SE/weight repair while exact literal receiver sharpens current-domain requirement.",
+    "strongest_alternative": "MASS-GAP singular packet quadratic graph; COSMOLOGY curved theta-decoder correction.",
+    "remaining_cost": "One exact family bridge and independent T1 review. No new dense spectrum.",
+    "forecast_vs_actual": "Stronger than expected: both natural channels annihilate history; scalar detector exception has surviving horizontal output. No physical no-go inferred."
+  },
+  "follow_through": {
+    "consumed": [
+      "Treating reciprocal southeast completion as necessary for this resonant history",
+      "Treating principal semisimplicity or kerz admission as removal of this lower resonance",
+      "Treating L0 scalar receiver zero as literal-observation invisibility"
+    ],
+    "next": "Counter172 ordinary B: rank actual regular-CW/inner-center multiscale estimate against a source-grounded physical state/current bridge that changes admission of the now common fermion module. Do not repeat southeast or scalar natural-weight scans. Next eligible MASS-GAP: construct/test the singular quadratic packet normal form at the owned resonant triad (PV response and delta freedom), without a Sobolev or quantum-gap claim. All LC evidence needs B rederivation before scientific matrix/ledger absorption.",
+    "revival": "Changed source-grounded operator/density/normal-jet or physical admission/current/readout, with actual common module tested."
+  },
+  "dependencies": [
+    {
+      "ref": "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+      "sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+    },
+    {
+      "ref": "explorations/conditional-build/source-exterior-connection-2026-11-13.md",
+      "sha256": "23851602d6d7b154386eac3ade598aa266c023b7a520b66b5adfd521b909ee0d"
+    },
+    {
+      "ref": "explorations/conditional-build/source-symbol-quotient-membership-2026-11-12.md",
+      "sha256": "a5cc4279b83beb730bd7848eaa1998c4a8da9c6bcbc89e5d0ff34a09353bd582"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
+      "sha256": "4ea2f23e14c81947286904cf9baf0a483e050b17b04a675fa998360ce7231df0"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+      "sha256": "aee944ccdcf10677542a49009674968ea8abc6028e985c766b5526ec77574dc3"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+      "sha256": "b5147ae5bfad883459a2b41284ce744a9e6c0f3b2369cb0e12284084ffebe8fc"
+    },
+    {
+      "ref": "tests/program-focus/two_plus_one_resonant_current_probe.py",
+      "sha256": "9340e477989a12f9c314ed63b640acc1707524461c021ca8fda83321a2f1347f"
+    },
+    {
+      "ref": "tests/program-focus/fermion_response_probe.py",
+      "sha256": "c1f6613baf13ae229d500a7e936bd270646d299aaf1386703aeda6de79a2dfb5"
+    },
+    {
+      "ref": "lab/process/fermion-response-certificates.json",
+      "sha256": "232ae1467f2a95faa7505268b92e0058f9cbd647250b5cfa71470728a9d477a9"
+    },
+    {
+      "ref": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "eb085d6f89b7f5b49f4f330ea73e4969b6688349ee5046f85c2c754864851bd4"
+    },
+    {
+      "ref": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a"
+    }
+  ],
+  "verification": {
+    "probe_ref": "tests/program-focus/fermion_common_module_probe.py",
+    "certificate_ref": "lab/process/fermion-common-module-certificates.json",
+    "checks": 110,
+    "inherited_checks": 23,
+    "replay": "PASS final deterministic certificate byte-identical:110new+23inherited",
+    "lean_ref": "Lean/GUFormalization/FermionCommonModule.lean",
+    "lean_count": 8,
+    "lean_status": "PASS no sorry;8 finite cores",
+    "review_ref": "lab/process/hostile-reviews/2026-11-29-fermion-common-module-review.md",
+    "reviews": [
+      {
+        "reviewer": "sm_control_review",
+        "role": "Independent raw-channel and native lower-owner specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/fermion-common-module-2026-11-29.md": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c",
+          "tests/program-focus/fermion_common_module_probe.py": "9da0f73e27dca51b0cfbe3f31ac8631d9a6ebd981111946de51c45c735ad80e0",
+          "lab/process/fermion-common-module-certificates.json": "cc1b94c590acf06631255ba3257902f8f8fb7c4f906c1b353560c7d37734e54a",
+          "Lean/GUFormalization/FermionCommonModule.lean": "d38a3e3ab96015b0948358951303889dc8b297241a39a0ef43f4efe2a544c54e",
+          "lab/process/fermion-common-module.json#scientific_payload": "08c1b9d2f81819e7beab5204eee4d196a9a07b1d7808a151f0cfc8fbba9c547b"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five frozen hashes. Root serialized full exact replay, Lean and gates."
+      },
+      {
+        "reviewer": "sm_cw_review",
+        "role": "Independent current-inverse and packet-domain specialist",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/fermion-common-module-2026-11-29.md": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c",
+          "tests/program-focus/fermion_common_module_probe.py": "9da0f73e27dca51b0cfbe3f31ac8631d9a6ebd981111946de51c45c735ad80e0",
+          "lab/process/fermion-common-module-certificates.json": "cc1b94c590acf06631255ba3257902f8f8fb7c4f906c1b353560c7d37734e54a",
+          "Lean/GUFormalization/FermionCommonModule.lean": "d38a3e3ab96015b0948358951303889dc8b297241a39a0ef43f4efe2a544c54e",
+          "lab/process/fermion-common-module.json#scientific_payload": "08c1b9d2f81819e7beab5204eee4d196a9a07b1d7808a151f0cfc8fbba9c547b"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five frozen hashes. Root serialized full exact replay, Lean and gates."
+      },
+      {
+        "reviewer": "sm_source_hostile",
+        "role": "Independent source-custody and physical-inference hostile reviewer",
+        "independent_noncontributing": true,
+        "verdict": "ACCEPT",
+        "frozen_artifact_hashes": {
+          "explorations/conditional-build/fermion-common-module-2026-11-29.md": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c",
+          "tests/program-focus/fermion_common_module_probe.py": "9da0f73e27dca51b0cfbe3f31ac8631d9a6ebd981111946de51c45c735ad80e0",
+          "lab/process/fermion-common-module-certificates.json": "cc1b94c590acf06631255ba3257902f8f8fb7c4f906c1b353560c7d37734e54a",
+          "Lean/GUFormalization/FermionCommonModule.lean": "d38a3e3ab96015b0948358951303889dc8b297241a39a0ef43f4efe2a544c54e",
+          "lab/process/fermion-common-module.json#scientific_payload": "08c1b9d2f81819e7beab5204eee4d196a9a07b1d7808a151f0cfc8fbba9c547b"
+        },
+        "scope": "Read-only mathematical/source/implementation review; independently checked all five frozen hashes. Root serialized full exact replay, Lean and gates."
+      }
+    ],
+    "gates": {
+      "program_focus_audit": "PASS",
+      "typed_carrier_declaration_audit": "PASS",
+      "kill_target_claim_audit": "PASS",
+      "frontmatter_status_schema_audit": "PASS",
+      "source_native_comparator_routing_audit": "PASS",
+      "lean_certificate_surface_audit": "PASS",
+      "current_state_absolute_currency_audit": "PASS",
+      "conditional_evidence_delta_gate": "PASS",
+      "research_context_reader_audit": "PASS"
+    },
+    "scope": "Exact native raw-channel and symbolic temporal-inverse checks; finite Lean algebra only. Packet/domain and source bridges reviewed prose."
+  },
+  "effect_line": "Applied discovery evidence under Joe28 mission; no source/ledger/pillar verdict, physical choice, governance or schedule change; automation effect not yet observed.",
+  "review_corrections": [
+    "Made Fourier-multiplier/phase-isometry premise explicit in every quotient scope; stationary nonmultiplier countercontrol remains outside theorem.",
+    "Explicit common full-field domain admitting history for arbitrary linear southeast statement."
+  ]
+}

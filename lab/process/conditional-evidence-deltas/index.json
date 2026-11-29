@@ -246,6 +246,11 @@
       "delta_id": "GU-SLOW-MODE-CURRENT-20261129",
       "path": "lab/process/conditional-evidence-deltas/gu-slow-mode-current-2026-11-29.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-FERMION-COMMON-MODULE-20261129",
+      "path": "lab/process/conditional-evidence-deltas/gu-fermion-common-module-2026-11-29.json",
+      "status": "pending"
     }
   ]
 }

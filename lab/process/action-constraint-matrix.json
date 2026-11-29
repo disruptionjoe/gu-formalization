@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 171,
+    "count": 172,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4316,6 +4316,15 @@
       "counter_after": 171,
       "lane": "LB-CLASS",
       "selection": "Slow printed-CW edge and calibrated local positive-form domain; bets unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_28",
+      "item": "fermion-common-module",
+      "counter_before": 171,
+      "counter_after": 172,
+      "lane": "LC-BETS",
+      "selection": "BET-2PLUS1 source-shaped common module; no scientific matrix absorption."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7391,6 +7400,11 @@
       "reference_ref": "lab/process/slow-mode-current.json",
       "status": "Scoped modal survivor and fixedform exclusion with controls; no new physicalchoice",
       "remaining": "Source-selected full interacting physical state/domain/current; low-Phi future completion and completed fermion carrier are conditional, with no common wedge/fermion/CW intertwiner."
+    },
+    "fermion_common_module_2026_11_29": {
+      "reference_ref": "lab/process/fermion-common-module.json",
+      "status": "Nonabsorbed LC context; common conditional module/current, no new physicalchoice",
+      "remaining": "Physical admission of the common resonant module and compact vertex images, source contraction/density/normal jets, current/bar law and full ambient extension."
     }
   },
   "directed_lc_carry_2026_11_24_recommendation": {

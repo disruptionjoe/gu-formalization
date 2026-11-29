@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "f626e4813e4523624cfca8881b83ad90231c7f61",
+  "basis_revision": "2cbf6836be7357d67c46b81a05771ebf2055fe0f",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "dependencies": [
@@ -94,7 +94,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "0196859b7b4f71df365dcaf8691e891c3e62b29fb4b62f7f2f811ef953d8ae5a"
+      "sha256": "8e9caf71af7a08a04d573cd4244cc65fba2c10a044b04ecebd8f840d75401c0b"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -419,6 +419,10 @@
     {
       "ref": "explorations/conditional-build/slow-mode-current-2026-11-29.md",
       "sha256": "87939b5cfbdc3e2a764fdc07e27e7eb049fe1662bb2b4e3194f0a24d9ad96bbd"
+    },
+    {
+      "ref": "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+      "sha256": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c"
     }
   ],
   "pillars": [
@@ -1611,7 +1615,7 @@
         "sibling_import_effect": "Reusable scoped guards; no physical bridge or new choice. See per-item progress-map effects."
       }
     ],
-    "top_next": "Counter171 normal LC-BETS: select active bet by remaining time under rule2. For the next eligible B slot, the exact CW slow regular-data/inner-center multiscale estimate outranks another fixed positive-matrix census. A fixed-form normal-spin failure also occurs for Dirac and cannot be used as a physical GU kill. Reuse the modal bound, actual generalized chain and proper-subspace control; test a common interacting source-grounded domain only with its current and moving-background bridge.",
+    "top_next": "Counter172 ordinary B: rank actual regular-CW/inner-center multiscale estimate against a source-grounded physical state/current bridge that changes admission of the now common fermion module. Do not repeat southeast or scalar natural-weight scans. Next eligible MASS-GAP: construct/test the singular quadratic packet normal form at the owned resonant triad (PV response and delta freedom), without a Sobolev or quantum-gap claim. All LC evidence needs B rederivation before scientific matrix/ledger absorption.",
     "track_policy": {
       "status": "applied",
       "authority": [
@@ -2018,19 +2022,19 @@
   "selection_refresh_2026_11_28": {
     "basis": "Existing rule precedence and qualitative source-relevant VOI; old option rank numbers are historical, use live status and this comparison. No fabricated probabilities.",
     "ready_first": {
-      "target": "Normal LC at171, then regular slow-state CW boundary",
-      "mandatory_basis": "Counter171 mod4=3; acceptance of currentT1 before continuation.",
-      "scope": "Active discoverybet; subsequent B full regular data versus modal amplitudes",
-      "source_relevance": "Printed owner, future completion still conditional; normal-spin no-go is calibration limited.",
-      "shared_prerequisite": "Closed interacting domain/current",
+      "target": "Regular CW inner-center estimate or source physical-state discriminator",
+      "mandatory_basis": "Counter172 ordinary B after completed discovery slot.",
+      "scope": "No LC absorption; source/domain bridge required",
+      "source_relevance": "Source-shaped common module narrows reconstruction dependence, not physical admission",
+      "shared_prerequisite": "Admissible state/current domain",
       "outcomes": [
-        "Bound regular cubic histories",
-        "Find actual normalized packet obstruction",
-        "Expose needed domain weight without source promotion"
+        "Bound actual regular cubic histories",
+        "Construct native countersequence",
+        "Identify source-supplied admission law"
       ],
-      "remaining_cost": "One bounded multiscale native test; no repeat modal theorem or anomaly census.",
-      "strongest_eligible_alternative": "Nonlinear descriptor stability on an admissible background",
-      "evidence": "lab/process/slow-mode-current.json#follow_through"
+      "remaining_cost": "Bounded structural test with exact owner",
+      "strongest_eligible_alternative": "Physical current/domain with moving-background bridge",
+      "evidence": "lab/process/fermion-common-module.json#follow_through"
     },
     "alternatives": [
       {
@@ -2762,5 +2766,19 @@
     ],
     "next": "Counter171 normal LC-BETS: select active bet by remaining time under rule2. For the next eligible B slot, the exact CW slow regular-data/inner-center multiscale estimate outranks another fixed positive-matrix census. A fixed-form normal-spin failure also occurs for Dirac and cannot be used as a physical GU kill. Reuse the modal bound, actual generalized chain and proper-subspace control; test a common interacting source-grounded domain only with its current and moving-background bridge.",
     "verdict_effect": "No source,scientific-cell,canon,ledger or pillar verdict change."
+  },
+  "fermion_common_module_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The actual secular solution annihilates both complete natural NW channels separately and has scalar field identically zero. It survives all constant combinations and every linear southeast-only modification on its domain. For the first-order time-nondegenerate family, the compact vertex remains literally visible after normalization, including the mixed zero-SE member and the scalar-detector exception.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16 displays southeast zero and admits unspecified nonzero rivals; it does not select this K95 restriction, natural NW coefficients, density/normal jets, physical current, state admission or observed family map."
+    },
+    "evidence": [
+      "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+      "lab/process/fermion-common-module.json"
+    ],
+    "next": "Counter172 ordinary B: rank actual regular-CW/inner-center multiscale estimate against a source-grounded physical state/current bridge that changes admission of the now common fermion module. Do not repeat southeast or scalar natural-weight scans. Next eligible MASS-GAP: construct/test the singular quadratic packet normal form at the owned resonant triad (PV response and delta freedom), without a Sobolev or quantum-gap claim. All LC evidence needs B rederivation before scientific matrix/ledger absorption.",
+    "verdict_effect": "Nonabsorbed LC only; no source,scientific-cell,canon,ledger or pillar verdict change."
   }
 }

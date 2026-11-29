@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Common natural-channel fermion module
+
+[Result](explorations/conditional-build/fermion-common-module-2026-11-29.md) · [Evidence](lab/process/fermion-common-module.json). The actual secular history survives both natural NW channels, displayed southeast zero and linear SE-only changes. Its compact vertex remains literally visible throughout the time-nondegenerate family. Discovery evidence only; physical state/current/count open, verdicts unchanged. Exact replay and finite Lean scope recorded with internal acceptance.
+
 ## 2026-11-29 — Slow modes and fixed-form calibration
 
 [Result](explorations/conditional-build/slow-mode-current-2026-11-29.md) · [Evidence](lab/process/slow-mode-current.json). A native slow signed-modal cubic constituent remains locally L2 bounded; regular Cauchy data require a stronger estimate. Local phase invariance determines form locality. Three normal/spin controls exclude a fixed full-carrier PSD form, with a Dirac false-positive calibration and proper-subspace survivor. Exact probe and11 finite Lean cores; no source or ledger verdict change.

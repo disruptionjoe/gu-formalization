@@ -6003,6 +6003,73 @@
         "receipt_ref": "lab/process/slow-mode-current.json#verification",
         "scope": "Exact rational Clifford/scalar controls and native sparse replay;11finiteLean cores only. Closed-form/coarea/PDE-domain and source arguments reviewed prose."
       }
+    },
+    {
+      "id": "fermion-common-module-2026-11-29",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+      "tested_statement": "The actual secular solution annihilates both complete natural NW channels separately and has scalar field identically zero. It survives all constant combinations and every linear southeast-only modification on its domain. For the first-order time-nondegenerate family, the compact vertex remains literally visible after normalization, including the mixed zero-SE member and the scalar-detector exception.",
+      "signature": {
+        "object": "Native common natural-channel fermion module/current",
+        "carrier": "K95 full Dirac one-form/scalar on held section restriction",
+        "convention": "Independent bars, scalarNWweights, arbitrary linearSE; firstordercurrent with invertibletime",
+        "class": "Held native K95 flat-section restriction with F=U=0, weighted-adjoint normal density jet b=H, coherent normal jets, full Dirac fields, natural two-channel NW contraction, nonzero scalar NE/SW constants and independent bars. First-order current statements assume a e g (a+13c) nonzero and arbitrary southeast principal matrix. The transferred PSD quotient theorem is restricted to stationary Fourier-multiplier forms on admitted finite-form packets. No physical domain or source-selected Shiab is inferred.",
+        "premises": [
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "explorations/conditional-build/source-exterior-connection-2026-11-13.md",
+          "explorations/conditional-build/source-symbol-quotient-membership-2026-11-12.md",
+          "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
+          "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+          "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+          "tests/program-focus/two_plus_one_resonant_current_probe.py",
+          "tests/program-focus/fermion_response_probe.py",
+          "lab/process/fermion-response-certificates.json",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "lab/methods/source-native-comparator-routing.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/fermion-common-module.json#status",
+      "source_bridge_ref": "lab/process/fermion-common-module.json#source_bridge",
+      "certificate_refs": [
+        "lab/process/fermion-common-module-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/fermion_common_module_probe.py",
+        "Lean/GUFormalization/FermionCommonModule.lean"
+      ],
+      "survivors_ref": "lab/process/fermion-common-module.json#survivors",
+      "reopen_condition_ref": "lab/process/fermion-common-module.json#follow_through",
+      "superseded_by": null,
+      "cache": {
+        "artifacts": [
+          {
+            "path": "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+            "sha256": "95c9392698fd453e4c510eab3750832a7fb08cd4a1bafd550a957c3df97a469c"
+          },
+          {
+            "path": "tests/program-focus/fermion_common_module_probe.py",
+            "sha256": "9da0f73e27dca51b0cfbe3f31ac8631d9a6ebd981111946de51c45c735ad80e0"
+          },
+          {
+            "path": "Lean/GUFormalization/FermionCommonModule.lean",
+            "sha256": "d38a3e3ab96015b0948358951303889dc8b297241a39a0ef43f4efe2a544c54e"
+          },
+          {
+            "path": "lab/process/fermion-common-module-certificates.json",
+            "sha256": "cc1b94c590acf06631255ba3257902f8f8fb7c4f906c1b353560c7d37734e54a"
+          }
+        ],
+        "verifier": {
+          "command": "python3",
+          "args": [
+            "tests/program-focus/fermion_common_module_probe.py",
+            "--verify"
+          ]
+        },
+        "receipt_ref": "lab/process/fermion-common-module.json#verification",
+        "scope": "Exact native raw-channel and symbolic temporal-inverse checks; finite Lean algebra only. Packet/domain and source bridges reviewed prose."
+      }
     }
   ]
 }

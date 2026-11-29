@@ -835,3 +835,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Slow-mode/current finite cores
 
 `Lean/GUFormalization/SlowModeCurrent.lean`:11 finite algebraic checks; analytic and native source bridge reviewed in `explorations/conditional-build/slow-mode-current-2026-11-29.md`.
+
+## 2026-11-29 — Common fermion module finite cores
+
+`Lean/GUFormalization/FermionCommonModule.lean`:8 finite algebraic statements; full native/domain argument in `explorations/conditional-build/fermion-common-module-2026-11-29.md`.

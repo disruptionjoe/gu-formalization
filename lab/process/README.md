@@ -3744,3 +3744,7 @@ consistency workflow.
 ## 2026-11-29 — Slow-mode and current calibration
 
 `explorations/conditional-build/slow-mode-current-2026-11-29.md` and `lab/process/slow-mode-current.json`: slow-input modal bound, regular-data seam, local-phase forms and calibrated normal controls.
+
+## 2026-11-29 — Common fermion module
+
+`explorations/conditional-build/fermion-common-module-2026-11-29.md` and `lab/process/fermion-common-module.json`: source-shaped natural-channel/SE transfer, exact current receiver; LC context only.

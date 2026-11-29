@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: f626e4813e4523624cfca8881b83ad90231c7f61
+revision_basis: 2cbf6836be7357d67c46b81a05771ebf2055fe0f
 program_focus:
   version: 2026-11-27-v3
   authority: joe_direct_chat_2026_11_27_k
@@ -237,6 +237,27 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+fermion_common_module_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: The actual secular solution annihilates both complete natural NW channels separately and
+    has scalar field identically zero. It survives all constant combinations and every linear southeast-only
+    modification on its domain. For the first-order time-nondegenerate family, the compact vertex remains
+    literally visible after normalization, including the mixed zero-SE member and the scalar-detector
+    exception.
+  source_bridge:
+    status: conditional
+    reason: Source p46 eq9.16 displays southeast zero and admits unspecified nonzero rivals; it does not
+      select this K95 restriction, natural NW coefficients, density/normal jets, physical current, state
+      admission or observed family map.
+  evidence:
+  - explorations/conditional-build/fermion-common-module-2026-11-29.md
+  - lab/process/fermion-common-module.json
+  next: 'Counter172 ordinary B: rank actual regular-CW/inner-center multiscale estimate against a source-grounded
+    physical state/current bridge that changes admission of the now common fermion module. Do not repeat
+    southeast or scalar natural-weight scans. Next eligible MASS-GAP: construct/test the singular quadratic
+    packet normal form at the owned resonant triad (PV response and delta freedom), without a Sobolev
+    or quantum-gap claim. All LC evidence needs B rederivation before scientific matrix/ledger absorption.'
+  verdict_effect: Nonabsorbed LC only; no source,scientific-cell,canon,ledger or pillar verdict change.
 slow_mode_current_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: A full-dimensional local L2 bound clears the forced off-band slow-input modal constituent;
