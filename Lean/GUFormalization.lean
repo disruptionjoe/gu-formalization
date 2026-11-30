@@ -268,3 +268,5 @@ import GUFormalization.CWFermionAdmission
 import GUFormalization.CWDrivenFermion
 
 import GUFormalization.FermionInstabilityOrigin
+
+import GUFormalization.StructuralWave

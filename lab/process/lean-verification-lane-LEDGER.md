@@ -899,3 +899,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-30 — Fermion instability origin finite core
 
 `Lean/GUFormalization/FermionInstabilityOrigin.lean`: nine finite involution, eigenmode, joint-admission and rational-cone statements. Native Clifford/interval proof and semigroup/domain analysis remain separate. Evidence: `lab/process/fermion-instability-origin.json`.
+
+## 2026-11-30 — Ordered structural wave finite core
+
+`Lean/GUFormalization/StructuralWave.lean`: nine finite quotient, correction and rational statements; native matrices, spectral/domain arguments and source applicability are separate. Evidence: `lab/process/structural-wave.json`.

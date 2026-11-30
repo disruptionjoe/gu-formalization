@@ -1,0 +1,101 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
+  "report": "explorations/conditional-build/structural-wave-2026-11-30.md",
+  "probes": [
+    "tests/program-focus/structural_wave_probe.py"
+  ],
+  "certificates": [
+    "lab/process/structural-wave-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/StructuralWave.lean",
+  "scientific_payload": {
+    "actual_delta": "The two owned John modes and their coefficient conjugates admit an exact quadratic correction in the tempered finite-Fourier class, including a regular forcing block where the full-symbol scalarizer vanishes. The existing Dirac quotient fails the normal vertex by an invertible rank128 receiver. No common nonzero-bilinear coupled background or native CW-to-metric map is supplied by the audited owners. Joint equation-image admission is explicit but its native evaluation remains open.",
+    "class_covered": "K95 completed fermion coefficient member and its held normal jets; fixed horizontal-compact quotient plus one off-shell normal vertex; separate kappa12 printed frozen connection equation on the two owned John modes and conjugates; section geometry with ADM as a typed comparator. No full coupled physical theory is claimed.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SOURCE asserts K77 and supplies the candidate grammar at p46 eq9.16--20. The held K95 completed fermion member, common coupled background/domain, physical quotient and observed canonical metric map are not source-selected. The printed frozen connection equation has its separately declared normalization."
+    },
+    "next_condition": "Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "outcomes": {
+      "1": {
+        "status": "NOT MODELED / UNDETERMINED",
+        "disposition": "stopped at common-background gate, no nonexistence kill",
+        "signature": "native growth K95; formal order and continuity general"
+      },
+      "2": {
+        "status": "ESTABLISHED horizontal quotient; RULED OUT unchanged quotient with normal vertex; physical selection NOT MODELED / UNDETERMINED",
+        "disposition": "scoped quotient kill; partial/moving routes open",
+        "signature": "native witness K95; descent criterion general"
+      },
+      "3": {
+        "status": "ESTABLISHED joint-image criterion; native evaluation NOT MODELED / UNDETERMINED",
+        "disposition": "conditional connection-only cure fails; no all-rule kill",
+        "signature": "native carrier K95; linear range general"
+      },
+      "4a": {
+        "status": "ESTABLISHED finite-mode quadratic John deformation",
+        "disposition": "survives first interaction order, all10 pairs",
+        "signature": "K95 native calculation"
+      },
+      "4b": {
+        "status": "RULED OUT identity-only ADM implication; native map NOT MODELED / UNDETERMINED",
+        "disposition": "native comparison stopped at map gate",
+        "signature": "geometric countercontrol general, instantiated at9,5"
+      }
+    },
+    "observer_readout_premise": "Full indefinite native state; partial and moving views remain open. The normal-vertex exclusion concerns the unchanged F quotient and declared fixed invariant class.",
+    "property_layer": "Coefficient state and quotient algebra; physical positivity/current/records not supplied.",
+    "close_match": "Constraint-selected BRST positivity, deformed nonlinear transform ranges, and geometric identities versus Einstein constraints; comparator bridges unproved.",
+    "linkage": "No single physical object closes multiple steps. Joint background is shared missing input to1-3; F/vertex links2-3; John/A1/product delivers4a only.",
+    "remaining_ranking": [
+      "overlap rule",
+      "gravity scale",
+      "continuum test after joint coupling/state",
+      "commit rule",
+      "observer activation"
+    ],
+    "reuse_delta": "Reuses interval growth and large compact-module certificate. New native10-pair exact forced cyclic inversions and explicit geometric countercontrol; no spectrum rebuild. 07f688 pointer corrected to canonical-view owner.",
+    "cost_calibration": {
+      "predicted": "Cheap bridge gates plus native first-interaction inversion",
+      "actual": "63 exact/control checks,10 harmonic pairs; cyclic degree5 suffices, including forcing where the full-symbol scalarizer vanishes. No full inverse or new background fitted."
+    },
+    "steering_origin": "Joe direct ordered four-step wave, temporary LC deferral; repeated instruction continues same wave."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_native_exact_Lean_and_internal_review",
+    "checks": 63,
+    "john_pairs": 10,
+    "lean_finite_statements": 9,
+    "report_sha256": "bbeebaf85551c0926f38cd2b8e8a07ddfe98c776562b9d672a8e17ae38c41ded",
+    "probe_sha256": "7a5daf3c90f25f3626f01a2b0023ed46ec3043c84a9934be897621f52cd2ed84",
+    "certificate_sha256": "c89320625689c7b9538c170a524a12a537bd970da227d22f92f091b0d626a7ef",
+    "lean_sha256": "a8a3f53776791d095bf1fe6e6e633abbe7bcc04439252f5793a85fb758944b9c",
+    "review": "lab/process/hostile-reviews/2026-11-30-structural-wave-review.md",
+    "lean_command": "lake env lean -j1 <worktree>/Lean/GUFormalization/StructuralWave.lean",
+    "ceiling": "Finite linear/rational core compiled. Native sparse matrices and cyclic inverses exact; analytic/domain/physical bridges separately reviewed and unproved where marked.",
+    "process_gates": {
+      "passing": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "3 preexisting defects, none in this wave",
+        "reverse_scaffold_direction_audit": "prior missing literal active-control sentence"
+      }
+    },
+    "review_corrections": [
+      "Missing map ownership is a gap, not a kill",
+      "Linear common CW domain required for cokernel",
+      "Small-VEV exact citation and adjoint correction",
+      "Fresh FL,FN1,normal witness separated from inherited horizontal quotient",
+      "q=-Q convention explicit",
+      "Scalarizer root not claimed full-symbol singularity",
+      "Vacuum ADM scope",
+      "Canonical JSON frequency keys for replay"
+    ],
+    "review_sha256": "9238c7578227f204664724f79537c9ed1af09e971ff3cd06ff8a3378991e8071"
+  }
+}

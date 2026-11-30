@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "checks": 63,
+  "check_names": [
+    "bilinear first sourced order",
+    "completed lower invisible to F",
+    "tangential Dirac quotient",
+    "normal witness in F radical",
+    "normal vertex exact rank128 receiver",
+    "receiver invertible Clifford square",
+    "injective current yet unrestricted joint admission",
+    "same bosonic image yet trivial joint admission",
+    "bounded-forward control excludes positive eigenvalue",
+    "imaginary generalized vector is not bounded",
+    "native free John mode 0",
+    "active John null 0",
+    "native free John mode 1",
+    "active John null 1",
+    "cyclic annihilator (0, 0)",
+    "forced cyclic block nonresonant (0, 0)",
+    "actual full residual cancellation (0, 0)",
+    "cyclic annihilator (0, 1)",
+    "forced cyclic block nonresonant (0, 1)",
+    "actual full residual cancellation (0, 1)",
+    "cyclic annihilator (0, 3)",
+    "forced cyclic block nonresonant (0, 3)",
+    "actual full residual cancellation (0, 3)",
+    "cyclic annihilator (1, 1)",
+    "forced cyclic block nonresonant (1, 1)",
+    "actual full residual cancellation (1, 1)",
+    "cyclic annihilator (1, 2)",
+    "forced cyclic block nonresonant (1, 2)",
+    "actual full residual cancellation (1, 2)",
+    "cyclic annihilator (2, 2)",
+    "forced cyclic block nonresonant (2, 2)",
+    "actual full residual cancellation (2, 2)",
+    "cyclic annihilator (2, 3)",
+    "forced cyclic block nonresonant (2, 3)",
+    "actual full residual cancellation (2, 3)",
+    "cyclic annihilator (3, 3)",
+    "forced cyclic block nonresonant (3, 3)",
+    "actual full residual cancellation (3, 3)",
+    "aggregate harmonic residual ((0, 2), (1, 2), (4, 12))",
+    "coefficient reality of correction ((0, 2), (1, 2), (4, 12))",
+    "aggregate harmonic residual ((0, 2), (2, 1), (4, 12), (10, 1))",
+    "coefficient reality of correction ((0, 2), (2, 1), (4, 12), (10, 1))",
+    "aggregate harmonic residual ()",
+    "coefficient reality of correction ()",
+    "aggregate harmonic residual ((1, 2), (2, -1), (10, -1))",
+    "coefficient reality of correction ((1, 2), (2, -1), (10, -1))",
+    "aggregate harmonic residual ((0, 2), (1, -2), (2, 2), (4, 12), (10, 2))",
+    "coefficient reality of correction ((0, 2), (1, -2), (2, 2), (4, 12), (10, 2))",
+    "aggregate harmonic residual ((1, -2), (2, 1), (10, 1))",
+    "coefficient reality of correction ((1, -2), (2, 1), (10, 1))",
+    "aggregate harmonic residual ((0, -2), (1, -2), (4, -12))",
+    "coefficient reality of correction ((0, -2), (1, -2), (4, -12))",
+    "aggregate harmonic residual ((0, -2), (2, -1), (4, -12), (10, -1))",
+    "coefficient reality of correction ((0, -2), (2, -1), (4, -12), (10, -1))",
+    "aggregate harmonic residual ((0, -2), (1, 2), (2, -2), (4, -12), (10, -2))",
+    "coefficient reality of correction ((0, -2), (1, 2), (2, -2), (4, -12), (10, -2))",
+    "cross forcing unchanged John range fails",
+    "cross forced-block minimal polynomial",
+    "difference full-symbol scalarizer zero Aminus9",
+    "difference forcing block remains nonresonant",
+    "ADM rank four kernel eight",
+    "free geometry violates ADM Hamiltonian",
+    "free geometry violates ADM momentum"
+  ],
+  "john_quadratic_pairs": [
+    {
+      "pair": [
+        0,
+        0
+      ],
+      "frequency": {
+        "0": 2,
+        "1": 2,
+        "4": 12
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 6912)*(x**2 + 576)",
+      "inverse": "-x**4/58475520 + x**3/4872960 + 43*x**2/406080 - 43*x/33840 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 59
+    },
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "frequency": {
+        "0": 2,
+        "2": 1,
+        "4": 12,
+        "10": 1
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 6720)*(x**2 + 560)",
+      "inverse": "-x**4/55554048 + x**3/4629504 + 47*x**2/434016 - 47*x/36168 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 78
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "frequency": {},
+      "status": "zero forcing"
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "frequency": {
+        "1": 2,
+        "2": -1,
+        "10": -1
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 192)*(x**2 + 16)",
+      "inverse": "-x**4/92160 + x**3/7680 + x**2/2880 - x/240 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 59
+    },
+    {
+      "pair": [
+        1,
+        1
+      ],
+      "frequency": {
+        "0": 2,
+        "1": -2,
+        "2": 2,
+        "4": 12,
+        "10": 2
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 6912)*(x**2 + 576)",
+      "inverse": "-x**4/58475520 + x**3/4872960 + 43*x**2/406080 - 43*x/33840 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 99
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "frequency": {
+        "1": -2,
+        "2": 1,
+        "10": 1
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 192)*(x**2 + 16)",
+      "inverse": "-x**4/92160 + x**3/7680 + x**2/2880 - x/240 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 59
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "frequency": {},
+      "status": "zero forcing"
+    },
+    {
+      "pair": [
+        2,
+        2
+      ],
+      "frequency": {
+        "0": -2,
+        "1": -2,
+        "4": -12
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 6912)*(x**2 + 576)",
+      "inverse": "-x**4/58475520 + x**3/4872960 + 43*x**2/406080 - 43*x/33840 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 59
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "frequency": {
+        "0": -2,
+        "2": -1,
+        "4": -12,
+        "10": -1
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 6720)*(x**2 + 560)",
+      "inverse": "-x**4/55554048 + x**3/4629504 + 47*x**2/434016 - 47*x/36168 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 78
+    },
+    {
+      "pair": [
+        3,
+        3
+      ],
+      "frequency": {
+        "0": -2,
+        "1": 2,
+        "2": -2,
+        "4": -12,
+        "10": -2
+      },
+      "status": "exact correction",
+      "annihilator": "x*(x**2 - 6912)*(x**2 + 576)",
+      "inverse": "-x**4/58475520 + x**3/4872960 + 43*x**2/406080 - 43*x/33840 + 1/12",
+      "force_rows": 12,
+      "correction_rows": 99
+    }
+  ],
+  "claim_ceiling": "Exact finite harmonic deformation and quotient/ADM controls. No common condensate, physical BRST rule, nonlinear CW domain, arbitrary packet transform, or native ADM identification.",
+  "dependencies": {
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/fermion-instability-origin-certificates.json": "312a6c6a5c18e06d2a8b4ac1990e7ba23213a3c26cb6117fa7638e75549032d2"
+  }
+}

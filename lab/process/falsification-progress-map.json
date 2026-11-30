@@ -184,6 +184,16 @@
         "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
         "lab/process/fermion-instability-origin.json"
       ]
+    },
+    "structural_wave_2026_11_30": {
+      "scope": "K95 completed fermion coefficient member and its held normal jets; fixed horizontal-compact quotient plus one off-shell normal vertex; separate kappa12 printed frozen connection equation on the two owned John modes and conjugates; section geometry with ADM as a typed comparator. No full coupled physical theory is claimed.",
+      "ESTABLISHED": "Two-mode plus conjugate native first-interaction John deformation, including a forced cyclic survivor where the full-symbol scalarizer vanishes.",
+      "RULED_OUT": "Unchanged F quotient with admitted normal vertex (replay); identity-only ADM implication (geometric control).",
+      "NOT_MODELED_UNDETERMINED": "Common nonzero-bilinear coupled background, joint native admission, physical positive state and native metric constraint map.",
+      "evidence": [
+        "explorations/conditional-build/structural-wave-2026-11-30.md",
+        "lab/process/structural-wave.json"
+      ]
     }
   },
   "dependencies": [
@@ -3234,6 +3244,20 @@
       "lab/process/fermion-instability-origin.json"
     ],
     "next": "Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal tangential cone filter and lower-only origin are settled for this completed member. No new stationary seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2 driven estimates and native physical-state/current transfer remain open.",
+    "verdict_effect": "No source, scientific matrix, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "structural_wave_2026_11_30": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The two owned John modes and their coefficient conjugates admit an exact quadratic correction in the tempered finite-Fourier class, including a regular forcing block where the full-symbol scalarizer vanishes. The existing Dirac quotient fails the normal vertex by an invertible rank128 receiver. No common nonzero-bilinear coupled background or native CW-to-metric map is supplied by the audited owners. Joint equation-image admission is explicit but its native evaluation remains open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SOURCE asserts K77 and supplies the candidate grammar at p46 eq9.16--20. The held K95 completed fermion member, common coupled background/domain, physical quotient and observed canonical metric map are not source-selected. The printed frozen connection equation has its separately declared normalization."
+    },
+    "evidence": [
+      "explorations/conditional-build/structural-wave-2026-11-30.md",
+      "lab/process/structural-wave.json"
+    ],
+    "next": "Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.",
     "verdict_effect": "No source, scientific matrix, canon, ledger, pillar or choice-budget verdict change."
   }
 }
