@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Tensor envelope and frozen beating
+
+[Result](explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md) · [Evidence](lab/process/bet-cosmology-tensor-envelope.json). Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport. Twelve exact checks; internal T2 scope, no physical or source verdict. Next: Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.
+
 ## 2026-11-29 — Fixed-linear Shiab coefficient classification
 
 [Result](explorations/conditional-build/shiab-classification-formalization-2026-11-29.md) · [Evidence](lab/process/shiab-classification-formalization.json). Universal matrix/finite-Hessian classification and exact hypothesis-removal controls. Targeted compiler, axiom and review receipts live in the evidence; smooth/Spin/source bridges remain separate. No full-project compilation claim.

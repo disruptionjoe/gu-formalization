@@ -1,0 +1,42 @@
+{
+  "status": "internal_T2_reviewed",
+  "program_target": "BET-COSMOLOGY",
+  "basis_revision": "62309165d7d926e09bbfd65342c24b652ec7157e",
+  "report": "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/cosmology_tensor_envelope_probe.py"
+  ],
+  "review": "lab/process/hostile-reviews/2026-11-29-cosmology-tensor-envelope-review.md",
+  "scientific_payload": {
+    "actual_delta": "Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport.",
+    "class_covered": "Owned leading K95 wedge reduced TT operator on a smooth on-shell flat FLRW background with zero tensor anisotropic stress, nonzero constant alpha and nonzero k; constant Q is a frozen coefficient comparator only.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source selects neither this leading reduction nor the physical tensor state, reference, detector or validity at short wavelengths. No K77 transfer."
+    },
+    "next_condition": "Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Unchanged TT metric readout; no positive full-carrier form or physical state assumption.",
+    "property_layer": "Reduced metric evolution; physical current/norm/detector not identified.",
+    "close_match": "Frozen fourth-order oscillator beating and repeated-root limit; comparator, not Rabi probabilities.",
+    "linkage": "Same Q/alpha/reference -> transport and beat gap established. Fermion intertwiner, physical siren response and records undetermined.",
+    "reuse_delta": "Exact modulation and frozen gap control; existing causal/future and friction-only exclusions reused, not re-counted."
+  },
+  "verification": {
+    "status": "passed_with_unchanged_baseline_gate_failures",
+    "exact_checks": 12,
+    "report_sha256": "fc54b952ada5fe4b27162d1e99fdcb3a39ae6c32423b9801b632e80bab89e609",
+    "probe_sha256": "ae796761ebbf56f144ee854a1718cd77497917640f1a433f7c6f2be1d886f0f7",
+    "lean": "Not required for T2; no Lean or PDE error-estimate claim.",
+    "review_disposition": "ACCEPT read-only quotient_algebra_review; exact identities plus formal/frozen scope only",
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": [
+        "typed_carrier_declaration_audit: same three prior defects",
+        "reverse_scaffold_direction_audit: same missing literal sentence"
+      ]
+    }
+  }
+}

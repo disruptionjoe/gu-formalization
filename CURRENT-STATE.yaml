@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 21d7cd5591aac385462bf74c008744d0ebdad00a
+revision_basis: 62309165d7d926e09bbfd65342c24b652ec7157e
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,22 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+cosmology_tensor_envelope_2026_11_29:
+  status: internal_T2_reviewed
+  actual_delta: Exact carrier modulation retains a second envelope datum; frozen real separated frequencies
+    give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does
+    not supply GR transport.
+  source_bridge:
+    status: conditional
+    reason: The source selects neither this leading reduction nor the physical tensor state, reference,
+      detector or validity at short wavelengths. No K77 transfer.
+  evidence:
+  - explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md
+  - lab/process/bet-cosmology-tensor-envelope.json
+  next: 'Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete
+    reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way
+    leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.'
+  verdict_effect: Nonabsorbed LC; no source, cell, ledger or pillar change.
 dirac_quotient_null_plane_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: Exact witnesses at both frequency signs on axis1 leave one real normal-control line; a

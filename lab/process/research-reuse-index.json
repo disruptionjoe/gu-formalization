@@ -6568,6 +6568,34 @@
       "reopen_condition_ref": "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Closes the prior four-plane as an all-direction fixed-control repair. Axis1-only tangent uncomputed; no source or arbitrary-view conclusion. Continuous-a.e. extension has explicit additional premises."
+    },
+    {
+      "id": "bet-cosmology-tensor-envelope-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+      "tested_statement": "Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport.",
+      "signature": {
+        "object": "Full TT shortwave envelope and frozen coalescence",
+        "carrier": "Leading K95 observed metric TT",
+        "convention": "D4+(2k2-Q)D2-QprimeD+k4-Qk2",
+        "class": "Owned leading K95 wedge reduced TT operator on a smooth on-shell flat FLRW background with zero tensor anisotropic stress, nonzero constant alpha and nonzero k; constant Q is a frozen coefficient comparator only.",
+        "premises": [
+          "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T2_reviewed",
+      "status_ref": "lab/process/bet-cosmology-tensor-envelope.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+      "certificate_refs": [
+        "tests/program-focus/cosmology_tensor_envelope_probe.py"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_tensor_envelope_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Exact identities and frozen comparator; no uniform rolling WKB estimate or physical prediction."
     }
   ]
 }

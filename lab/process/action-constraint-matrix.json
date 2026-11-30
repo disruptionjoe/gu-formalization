@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 183,
+    "count": 184,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4415,6 +4415,15 @@
       "counter_after": 183,
       "lane": "LB-CLASS",
       "selection": "Directed blind-plane continuation; next ordinary slotLC per unchanged cadence."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_ordered_sequence",
+      "item": "bet-cosmology-tensor-envelope",
+      "counter_before": 183,
+      "counter_after": 184,
+      "lane": "LC-BETS",
+      "selection": "Due LC, active cosmology most remaining time box."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8754,5 +8763,19 @@
     ],
     "next": "Directed test decided. Counter183 makes the next ordinary slot LC: select the active bet with most time box left under program_focus. In this route require an authenticated state/readout bridge or genuinely moving interacting current; do not solve the axis1-only line to rescue a fixed all-direction control already excluded. Momentum-dependent or altered-generator variants need a new source/domain reason.",
     "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change."
+  },
+  "cosmology_tensor_envelope_2026_11_29": {
+    "status": "internal_T2_reviewed",
+    "actual_delta": "Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source selects neither this leading reduction nor the physical tensor state, reference, detector or validity at short wavelengths. No K77 transfer."
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+      "lab/process/bet-cosmology-tensor-envelope.json"
+    ],
+    "next": "Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.",
+    "verdict_effect": "Nonabsorbed LC; no source, cell, ledger or pillar change."
   }
 }

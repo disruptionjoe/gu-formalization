@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-11-29 — Tensor envelope and frozen beating
+
+[Result](explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md) · [Evidence](lab/process/bet-cosmology-tensor-envelope.json). Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport. Twelve exact checks; internal T2 scope, no physical or source verdict. Next: Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.
+
 ## 2026-11-29 — Two-direction control classification
 
 [Result](explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md) · [Evidence](lab/process/dirac-quotient-null-plane.json). Exact witnesses at both frequency signs on axis1 leave one real normal-control line; a second spatial direction detects that line. In the fixed T45 real14-control family, smooth stationary continuation through the held Dirac quotient at both directions exists exactly for purely horizontal controls, which retain the quotient at finite interaction strength. No source, ledger or pillar verdict change. Next: Directed test decided. Counter183 makes the next ordinary slot LC: select the active bet with most time box left under program_focus. In this route require an authenticated state/readout bridge or genuinely moving interacting current; do not solve the axis1-only line to rescue a fixed all-direction control already excluded. Momentum-dependent or altered-generator variants need a new source/domain reason.
