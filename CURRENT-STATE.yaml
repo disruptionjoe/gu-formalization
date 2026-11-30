@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 8437fd0eaba55a435aae35cfe643ae1acd311905
+revision_basis: dd6f0a7258ccb2e3a02be0e4b5e5e74718450ca8
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,27 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+cw_driven_fermion_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: Both complete CW quadratures close on O8 and mix its old parity blocks. The traveling
+    history has an exact infinite sideband system. A generalized CW-shell history homogeneous along observed
+    spatial coordinates at kappa1 has an isolated growing rank8 baseline cluster and an injective receiver;
+    analytic periodic perturbation implies exponentially growing readout for every sufficiently small
+    nonzero coupling, with no numerical coupling radius claimed.
+  source_bridge:
+    status: conditional
+    reason: Source connection variation supplies the vertex grammar, not this completed fermion normal-jet
+      rule, common coupled background, global state domain, physical current or quotient. CW-shell compatibility
+      is distinct from global spatial-L2 admission.
+  evidence:
+  - explorations/conditional-build/cw-driven-fermion-2026-11-29.md
+  - lab/process/cw-driven-fermion.json
+  next: 'Counter189 ordinary selection: rank a joint fermion/normal-jet admission or controlled spatial-L2
+    driven-packet estimate against the Gauss-Codazzi metric-constraint bridge. Generalized periodic CW-shell
+    exposure is now established, so do not repeat constant-control or stationary-seed tests. A finite
+    epsilon radius would strengthen coefficient quantification but not pay the physical state/domain debt.
+    Continuum leakage still needs an owned spectral density and coupling; no bath chosen.'
+  verdict_effect: No source, scientific matrix, canon, ledger, pillar or choice-budget change.
 bet_2plus1_cw_admission_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: A complete real A1 mode in the strict all19 CW core has a rank128 hidden-to-F vertex.

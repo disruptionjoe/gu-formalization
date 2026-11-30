@@ -264,3 +264,5 @@ import GUFormalization.DiracDressedQuotient
 import GUFormalization.DiracThresholdMemory
 
 import GUFormalization.CWFermionAdmission
+
+import GUFormalization.CWDrivenFermion

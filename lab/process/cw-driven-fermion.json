@@ -1,0 +1,79 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "basis_revision": "dd6f0a7258ccb2e3a02be0e4b5e5e74718450ca8",
+  "report": "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/cw_driven_fermion_probe.py"
+  ],
+  "certificates": [
+    "lab/process/cw-driven-fermion-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/CWDrivenFermion.lean",
+  "scientific_payload": {
+    "actual_delta": "Both complete CW quadratures close on O8 and mix its old parity blocks. The traveling history has an exact infinite sideband system. A generalized CW-shell history homogeneous along observed spatial coordinates at kappa1 has an isolated growing rank8 baseline cluster and an injective receiver; analytic periodic perturbation implies exponentially growing readout for every sufficiently small nonzero coupling, with no numerical coupling radius claimed.",
+    "class_covered": "K95 completed tangential fermion reference with held normal-jet completion and actual lower L, full spinor-only connection vertex, held F, k=+/-1; generalized homogeneous CW-shell control, not a joint physical domain or global spatial-L2 connection history.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source connection variation supplies the vertex grammar, not this completed fermion normal-jet rule, common coupled background, global state domain, physical current or quotient. CW-shell compatibility is distinct from global spatial-L2 admission."
+    },
+    "next_condition": "Counter189 ordinary selection: rank a joint fermion/normal-jet admission or controlled spatial-L2 driven-packet estimate against the Gauss-Codazzi metric-constraint bridge. Generalized periodic CW-shell exposure is now established, so do not repeat constant-control or stationary-seed tests. A finite epsilon radius would strengthen coefficient quantification but not pay the physical state/domain debt. Continuum leakage still needs an owned spectral density and coupling; no bath chosen.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Full indefinite completed state and held F; no positive global observer or autonomous view demand. F-invisible cluster is not identified with literal q-hidden K.",
+    "property_layer": "Completed coefficient record evolution with held normal jets; no ambient PDE or physical probability/current claim.",
+    "close_match": "Finite-dimensional Floquet continuation and injective output-period observation; no irreversible continuum or quantum resonance identification.",
+    "linkage": "Full A1 quadratures, actual L/N1 and held F jointly deliver exact O8 closure, sidebands and weak periodic visibility. K2 joint-state domain, K4 physical norm, K1 records and source coupled background remain undetermined.",
+    "reuse_delta": "Admitted-shell time-dependent coefficient replaces constant control. Baseline spectral graphs reverified and new full rank8 receiver certified; LC rank128 injection result not used as spectral evidence.",
+    "outcomes": {
+      "record": "ESTABLISHED exact O8 closure for both quadratures, full 1024 support mixes old blocks.",
+      "traveling": "ESTABLISHED exact infinite sideband equation; arbitrary full-record finite-band truncations not invariant.",
+      "generalized_periodic": "ESTABLISHED at kappa1: for all sufficiently weak nonzero amplitudes, an unstable rank8 cluster has exponentially growing period-output norm.",
+      "quantified_radius": "NOT MODELED / UNDETERMINED: no numerical epsilon0 or fixed finite-strength monodromy certified.",
+      "global_L2_and_physical": "NOT MODELED / UNDETERMINED: global CW packet long-time transfer, joint normal-jet admission/current/norm and common coupled background.",
+      "runaway_identity": "NOT MODELED / UNDETERMINED: no identification with wedge imaginary-connection high-frequency packets."
+    },
+    "cost_calibration": {
+      "predicted": "Exact record and Fourier fidelity before full monodromy numerics",
+      "actual": "O8 closes but old parity splits do not; traveling mode needs infinite sidebands. Verified baseline graph plus joint receiver and analytic continuation decides weak homogeneous generalized controls without numerical monodromy. A columnwise error bound replaced an inconclusive whole-matrix estimate.",
+      "scope_discovery": "Exactly periodic homogeneous control is generalized, not spatial-L2; this prevents an unjustified transfer from local packet rank to infinite-time packet growth.",
+      "review_corrections": [
+        "Common maximum cluster disk certified in both baseline complements",
+        "Both baseline block sizes explicitly512",
+        "Amplitude parameter distinguished from source gauge epsilon",
+        "Section normal coordinates and observed-spatial homogeneity explicit",
+        "Radical-entry adapter independently calibrated"
+      ]
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "passed_with_unchanged_baseline_gate_failures",
+    "checks": 26,
+    "baseline_graph_certificates": 4,
+    "joint_receiver_certificates": 2,
+    "lean_finite_statements": 7,
+    "report_sha256": "f4130051aff46484d264a2127d8434f666b21b492a2fc1aa7485f12a973434aa",
+    "probe_sha256": "026eecb00c334e6a8d4573fb8d6f61dbf6f64e1bfdda00124cca3e5b6d76408b",
+    "certificate_sha256": "3661af09fd3fee07092db9a46165beb57a98c1f73c6e56d321f52f215ea7c983",
+    "lean_sha256": "3c0e4ade6dfb54a1e66c99b9d5b90aece7d0e7951caa0cfc2406ce1fb13c7543",
+    "review": "lab/process/hostile-reviews/2026-11-29-cw-driven-fermion-review.md",
+    "lean_command": "lake env lean -j1 <worktree>/Lean/GUFormalization/CWDrivenFermion.lean",
+    "lean_result": "exit0; seven finite implications, no sorry",
+    "ceiling": "Finite Lean core only; native Clifford and interval bounds separately replayed, analytic Floquet theorem reviewed in prose. No PDE/physical state or numerical coupling-radius proof.",
+    "review_disposition": {
+      "algebra": "ACCEPT exact closure, sidebands, joint receiver, alias bound and analytic periodic existence argument; no numerical radius or spatial-L2 transfer.",
+      "native_source": "ACCEPT held normal-jet/completed model only; y=0 and observed-spatial homogeneity explicit, amplitude distinct from source gauge epsilon.",
+      "hostile": "ACCEPT after explicit common maximum disk isolation and512 block-size checks; all common budgets below.620. Joint admission and spatial-L2 coupled evolution remain survivors."
+    },
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": [
+        "typed_carrier_declaration_audit: same three prior defects",
+        "reverse_scaffold_direction_audit: same missing literal sentence"
+      ]
+    },
+    "review_sha256": "4c096e08baacfa141a43df9a3f20f4fcfa8b6700cfd89508c7ccf004b5acdd18"
+  }
+}

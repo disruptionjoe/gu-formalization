@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "checks": 26,
+  "check_names": [
+    "native complete shell and O8 closure travel",
+    "R/I quadratures nonzero travel",
+    "native complete shell and O8 closure homogeneous",
+    "R/I quadratures nonzero homogeneous",
+    "F M0 = D F k-1",
+    "F M0 = D F k1",
+    "rational entry adapter agrees with native serializer",
+    "radical entry adapter direct matrix scalar control",
+    "both traveling sidebands expose hidden input",
+    "two exact baseline blocks k-1",
+    "baseline block dimensions512 k-1",
+    "exact baseline block support k-1",
+    "interaction joins old blocks k-1",
+    "fast admissible frequency excludes all temporal aliases k-1",
+    "common cluster disk isolated in both blocks k-1",
+    "rank8 receiver on entire repeated cluster k-1",
+    "two exact baseline blocks k1",
+    "baseline block dimensions512 k1",
+    "exact baseline block support k1",
+    "interaction joins old blocks k1",
+    "fast admissible frequency excludes all temporal aliases k1",
+    "common cluster disk isolated in both blocks k1",
+    "rank8 receiver on entire repeated cluster k1",
+    "stable commuting periodic control has unit multiplier",
+    "invisible unstable comparator fails receiver",
+    "periodic visible-growth comparator"
+  ],
+  "periodic_certificates": [
+    {
+      "k": -1,
+      "generator_norm_upper": 9.7744249985696,
+      "frequency": "9999/400",
+      "period": "800*pi/9999",
+      "baseline_graphs": [
+        {
+          "rank": 4,
+          "coordinate_radius": 1e-05,
+          "contraction_upper": 0.5973223674463782,
+          "graph_image_upper": 3.777781119517702e-06,
+          "generator_disk_radius": 0.0006012631027044307,
+          "center": [
+            0.73493205418446,
+            0.142618151581387
+          ],
+          "basis_inverse_defect_upper": 2.697114046836622e-10,
+          "complement_inverse_defect_upper": 0.00010109659972879498,
+          "complement_resolvent_norm_upper": 496.72361062671075,
+          "spectral_isolation_budget": 0.597322367446677
+        },
+        {
+          "rank": 4,
+          "coordinate_radius": 1e-05,
+          "contraction_upper": 0.5900866320291401,
+          "graph_image_upper": 3.6786689020258558e-06,
+          "generator_disk_radius": 0.0006343008199755734,
+          "center": [
+            0.73493205418446,
+            0.142618151581387
+          ],
+          "basis_inverse_defect_upper": 2.6643844537219376e-10,
+          "complement_inverse_defect_upper": 9.170808827469503e-05,
+          "complement_resolvent_norm_upper": 465.1478775446623,
+          "spectral_isolation_budget": 0.5900866320294353
+        }
+      ],
+      "common_disk_radius": 0.0006343008199755734,
+      "common_spectral_isolation_budgets": [
+        0.6137329816570775,
+        0.5900866320300256
+      ],
+      "receiver_columns": 8,
+      "receiver_error_upper": 22.8845896389503,
+      "receiver_left_inverse_defect_upper": 0.007450770109332741,
+      "receiver_left_inverse_norm_upper": 0.00032802426999715273,
+      "record_cluster_growth_real_lower": 0.7342977533644843,
+      "epsilon_scope": "There exists epsilon0>0; no numerical value certified. For 0<abs(epsilon)<epsilon0, unstable periodic cluster and nonzero output-period norm follow by analytic continuity."
+    },
+    {
+      "k": 1,
+      "generator_norm_upper": 9.7744249985696,
+      "frequency": "9999/400",
+      "period": "800*pi/9999",
+      "baseline_graphs": [
+        {
+          "rank": 4,
+          "coordinate_radius": 1e-05,
+          "contraction_upper": 0.6113222356245417,
+          "graph_image_upper": 3.902864615336351e-06,
+          "generator_disk_radius": 0.0006105538947079167,
+          "center": [
+            0.73493205418446,
+            0.142618151581387
+          ],
+          "basis_inverse_defect_upper": 2.6364838013716954e-10,
+          "complement_inverse_defect_upper": 9.743960931337078e-05,
+          "complement_resolvent_norm_upper": 500.62990932119175,
+          "spectral_isolation_budget": 0.6113222356248476
+        },
+        {
+          "rank": 4,
+          "coordinate_radius": 1e-05,
+          "contraction_upper": 0.5624736782895373,
+          "graph_image_upper": 3.5817434391273976e-06,
+          "generator_disk_radius": 0.0006269587794807837,
+          "center": [
+            0.73493205418446,
+            0.142618151581387
+          ],
+          "basis_inverse_defect_upper": 2.738384317185214e-10,
+          "complement_inverse_defect_upper": 9.255112058349667e-05,
+          "complement_resolvent_norm_upper": 448.5737069822171,
+          "spectral_isolation_budget": 0.5624736782898186
+        }
+      ],
+      "common_disk_radius": 0.0006269587794807837,
+      "common_spectral_isolation_budgets": [
+        0.6195350116017323,
+        0.5624736782903813
+      ],
+      "receiver_columns": 8,
+      "receiver_error_upper": 22.975179362244297,
+      "receiver_left_inverse_defect_upper": 0.007610362017987799,
+      "receiver_left_inverse_norm_upper": 0.00033378297772557067,
+      "record_cluster_growth_real_lower": 0.7343050954049791,
+      "epsilon_scope": "There exists epsilon0>0; no numerical value certified. For 0<abs(epsilon)<epsilon0, unstable periodic cluster and nonzero output-period norm follow by analytic continuity."
+    }
+  ],
+  "source_revision": "dd6f0a7258ccb2e3a02be0e4b5e5e74718450ca8",
+  "dependencies": {
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/dirac_threshold_memory_probe.py": "b6497a9ee7b9c4282619250f2ebcd3e27c4db0370091249cd3384ccf96b69deb",
+    "tests/program-focus/cw_fermion_admission_probe.py": "12c63483e3435f896519ad8e98bd57bf567770607476ede2d6d476fb88b67368",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598"
+  },
+  "probe_sha256": "026eecb00c334e6a8d4573fb8d6f61dbf6f64e1bfdda00124cca3e5b6d76408b",
+  "limits": [
+    "Native finite record, declared tangential completion, not full ambient fermion PDE.",
+    "No numeric epsilon radius or finite-strength monodromy certified. Analytic existence argument in report.",
+    "Generic spatially traveling wave requires the infinite sideband system.",
+    "Admitted bosonic coefficient does not establish common coupled action/background or physical fermion admission."
+  ]
+}

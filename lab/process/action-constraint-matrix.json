@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 99,
+      "runs": 100,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 188,
+    "count": 189,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4460,6 +4460,15 @@
       "counter_after": 188,
       "lane": "LC-BETS",
       "selection": "Due LC; all bets11/24, choose2PLUS1 for actual CW-to-fermion bridge value. No scientific matrix absorption."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_go_cw_driven",
+      "item": "cw-driven-fermion",
+      "counter_before": 188,
+      "counter_after": 189,
+      "lane": "LB-CLASS",
+      "selection": "Directed full CW-coefficient evolution continuation; rederived mode and vertex, no automatic LC absorption or physical state transfer."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8869,5 +8878,19 @@
     ],
     "next": "Counter188 returns to ordinary B selection. Compare the actual admitted periodic connection mode on the completed fermion system (first prove its interaction record, then test visible unstable response) against a specified joint state/domain map and the Gauss-Codazzi metric bridge. Reuse the tangent and coefficient exclusions; no new stationary seed or assumed continuum bath. Full CW fermion admission still requires common background, joint domain, reality/current quotient and readout. LC findings require B rederivation before scientific matrix/ledger absorption.",
     "verdict_effect": "Nonabsorbed LC; no source, scientific-cell, canon, ledger, pillar or choice-budget change."
+  },
+  "cw_driven_fermion_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "Both complete CW quadratures close on O8 and mix its old parity blocks. The traveling history has an exact infinite sideband system. A generalized CW-shell history homogeneous along observed spatial coordinates at kappa1 has an isolated growing rank8 baseline cluster and an injective receiver; analytic periodic perturbation implies exponentially growing readout for every sufficiently small nonzero coupling, with no numerical coupling radius claimed.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source connection variation supplies the vertex grammar, not this completed fermion normal-jet rule, common coupled background, global state domain, physical current or quotient. CW-shell compatibility is distinct from global spatial-L2 admission."
+    },
+    "evidence": [
+      "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+      "lab/process/cw-driven-fermion.json"
+    ],
+    "next": "Counter189 ordinary selection: rank a joint fermion/normal-jet admission or controlled spatial-L2 driven-packet estimate against the Gauss-Codazzi metric-constraint bridge. Generalized periodic CW-shell exposure is now established, so do not repeat constant-control or stationary-seed tests. A finite epsilon radius would strengthen coefficient quantification but not pay the physical state/domain debt. Continuum leakage still needs an owned spectral density and coupling; no bath chosen.",
+    "verdict_effect": "No source, scientific matrix, canon, ledger, pillar or choice-budget change."
   }
 }

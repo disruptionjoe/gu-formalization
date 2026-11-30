@@ -6724,6 +6724,38 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Nonabsorbed LC; coefficient counterexample not a common coupled state/growth theorem."
+    },
+    {
+      "id": "cw-driven-fermion-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+      "tested_statement": "Both complete CW quadratures close on O8 and mix its old parity blocks. The traveling history has an exact infinite sideband system. A generalized CW-shell history homogeneous along observed spatial coordinates at kappa1 has an isolated growing rank8 baseline cluster and an injective receiver; analytic periodic perturbation implies exponentially growing readout for every sufficiently small nonzero coupling, with no numerical coupling radius claimed.",
+      "signature": {
+        "object": "CW driven completed fermion closure, sidebands and weak periodic observed growth",
+        "carrier": "Completed E1920 through exact O8 to F, with held normal-jet completion",
+        "convention": "K95 full A1 quadratures; observed-spatial homogeneous generalized control; k\u00b11 and kappa1",
+        "class": "K95 completed tangential fermion reference with held normal-jet completion and actual lower L, full spinor-only connection vertex, held F, k=+/-1; generalized homogeneous CW-shell control, not a joint physical domain or global spatial-L2 connection history.",
+        "premises": [
+          "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+          "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+          "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/cw-driven-fermion.json",
+      "source_bridge_ref": "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/cw-driven-fermion-certificates.json",
+        "Lean/GUFormalization/CWDrivenFermion.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/cw_driven_fermion_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Existence of weak-coupling interval; no numeric radius, global spatial-L2 driven PDE, coupled background or physical-state theorem."
     }
   ]
 }

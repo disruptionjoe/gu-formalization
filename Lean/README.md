@@ -545,3 +545,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — CW coefficient and fermion admission finite core
 
 `GUFormalization/CWFermionAdmission.lean`: seven finite bilinear, independent-admission, kernel-invariance, inverse and rational-denominator statements. The native Clifford mode/vertex and smooth-packet argument remain outside Lean; no full coupled-PDE theorem. Evidence: `lab/process/bet-2plus1-cw-admission.json`.
+
+## 2026-11-29 — CW driven fermion finite core
+
+`GUFormalization/CWDrivenFermion.lean`: seven finite record, receiver, sideband and rational-shell statements. Native graph/receiver certificates and analytic Floquet continuation remain outside Lean; no ambient PDE or physical-state claim. Evidence: `lab/process/cw-driven-fermion.json`.
