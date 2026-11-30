@@ -144,6 +144,16 @@
         "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
         "lab/process/ph04-constraint-map-feasibility.json"
       ]
+    },
+    "dirac_hidden_instability_exposure": {
+      "scope": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
+      "ESTABLISHED": "Zero onset of visibility for pre-existing O8 clusters; full record observable at .01/1; exact memory and initial-data forcing.",
+      "RULED_OUT": "Positive weak-coupling visibility threshold; full-state stable estimation from F at zero coupling.",
+      "NOT_MODELED_UNDETERMINED": "CW admitted fermion domain, wedge packet identity, physical current/norm/irreversibility, fullE1920 nonzero-coupling detectability.",
+      "evidence": [
+        "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+        "lab/process/dirac-threshold-memory.json"
+      ]
     }
   },
   "dependencies": [
@@ -3139,5 +3149,19 @@
     ],
     "next": "Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186; no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit. Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.",
     "verdict_effect": "No source, matrix-cell, ledger or pillar verdict change; feasibility/calibration."
+  },
+  "dirac_threshold_memory_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "The O8 record already has F-invisible growing and decaying clusters at zero coupling. For both k signs every nonzero coupling with absolute value at most 1e-9 exposes these clusters; visibility has zero onset threshold. The whole O8 record is observable at epsilon=0.01 and1. Exact elimination gives initial-data forcing and a nonzero memory kernel. CW admission and identity with bosonic wedge runaway remain a named bridge gap.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Completed frozen fermion coefficients and auxiliary readout are not a source-selected physical state/current; bosonic CW and own-wedge operators have different carriers and domains."
+    },
+    "evidence": [
+      "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+      "lab/process/dirac-threshold-memory.json"
+    ],
+    "next": "Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent. Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.",
+    "verdict_effect": "No source, cell, canon, ledger, pillar or choice-budget change."
   }
 }

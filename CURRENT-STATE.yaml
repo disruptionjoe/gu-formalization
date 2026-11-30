@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: c39f7baa75a9c03fc5b56f1852fdc9f9573cb9c0
+revision_basis: f2a15bf39826628f619f12b8213b47a264bd684a
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,24 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+dirac_threshold_memory_2026_11_29:
+  status: internal_T1_reviewed
+  actual_delta: The O8 record already has F-invisible growing and decaying clusters at zero coupling.
+    For both k signs every nonzero coupling with absolute value at most 1e-9 exposes these clusters; visibility
+    has zero onset threshold. The whole O8 record is observable at epsilon=0.01 and1. Exact elimination
+    gives initial-data forcing and a nonzero memory kernel. CW admission and identity with bosonic wedge
+    runaway remain a named bridge gap.
+  source_bridge:
+    status: conditional
+    reason: Completed frozen fermion coefficients and auxiliary readout are not a source-selected physical
+      state/current; bosonic CW and own-wedge operators have different carriers and domains.
+  evidence:
+  - explorations/conditional-build/dirac-threshold-memory-2026-11-29.md
+  - lab/process/dirac-threshold-memory.json
+  next: 'Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission
+    bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent.
+    Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.'
+  verdict_effect: No source, cell, canon, ledger, pillar or choice-budget change.
 ph04_constraint_map_feasibility_2026_11_29:
   status: internal_T3_exact_checked
   actual_delta: Fifteen exact comparator controls confirm the K95 negative shift-plus-trace block and

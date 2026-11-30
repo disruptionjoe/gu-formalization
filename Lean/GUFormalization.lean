@@ -260,3 +260,5 @@ import GUFormalization.DiracQuotientDeformation
 import GUFormalization.DiracQuotientNullPlane
 
 import GUFormalization.DiracDressedQuotient
+
+import GUFormalization.DiracThresholdMemory

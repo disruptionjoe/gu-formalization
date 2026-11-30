@@ -883,3 +883,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Moving Dirac quotient finite core
 
 `Lean/GUFormalization/DiracDressedQuotient.lean`: six finite record/descent, support separation and scalar contraction-budget statements. Eight native Clifford checks and eight directed-interval/bounded-error eigenpairs remain outside Lean. No physical or PDE theorem. Evidence: `lab/process/dirac-dressed-quotient.json`.
+
+## 2026-11-29 — Threshold and memory finite core
+
+`Lean/GUFormalization/DiracThresholdMemory.lean`: six finite projection, invisible output-injection, weak receiver, memory expansion and scalar budget statements. Native Clifford identities, four invariant-graph certificates and eight record-observability certificates remain outside Lean. Evidence: `lab/process/dirac-threshold-memory.json`.

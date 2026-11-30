@@ -1,0 +1,86 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "basis_revision": "f2a15bf39826628f619f12b8213b47a264bd684a",
+  "report": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/dirac_threshold_memory_probe.py"
+  ],
+  "certificates": [
+    "lab/process/dirac-threshold-memory-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/DiracThresholdMemory.lean",
+  "scientific_payload": {
+    "actual_delta": "The O8 record already has F-invisible growing and decaying clusters at zero coupling. For both k signs every nonzero coupling with absolute value at most 1e-9 exposes these clusters; visibility has zero onset threshold. The whole O8 record is observable at epsilon=0.01 and1. Exact elimination gives initial-data forcing and a nonzero memory kernel. CW admission and identity with bosonic wedge runaway remain a named bridge gap.",
+    "class_covered": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Completed frozen fermion coefficients and auxiliary readout are not a source-selected physical state/current; bosonic CW and own-wedge operators have different carriers and domains."
+    },
+    "next_condition": "Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent. Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Held F on an indefinite completed global state; partial views need not evolve autonomously. F-invisible differs from literal q-hidden.",
+    "property_layer": "Coefficient visibility, memory and estimation; not physical probability or records.",
+    "close_match": "Hidden unstable modes exposed by weak coupling; finite linear memory and observability. No automatic noise, irreversibility, Hardy resonance or CW transfer.",
+    "linkage": "Same native L,V,O8,F links growth origin, exact memory and estimation. CW admission, physical current/norm, records and bosonic runaway identity remain undetermined.",
+    "reuse_delta": "Uniform zero-onset visibility and pointwise whole-record observability, distinct from earlier fixed-strength eigenpairs.",
+    "outcomes": {
+      "unrestricted": "ESTABLISHED pre-existing invisible growth; every nonzero |epsilon|<=1e-9 exposes tested clusters at k\u00b11. O8 observable at .01 and1.",
+      "CW_admitted": "NOT MODELED / UNDETERMINED: exact coupled domain/bridge tuple missing.",
+      "wedge_identity": "NOT MODELED / UNDETERMINED: distinct bosonic connection carrier/operator and high-normal-frequency limit.",
+      "memory": "ESTABLISHED deterministic forcing plus memory; contact -9epsilon\u00b2/200; linear-epsilon first lag derivative nonzero.",
+      "physical": "No new source, ledger, pillar or prediction claim."
+    },
+    "cost_calibration": {
+      "predicted": "Baseline cluster and native memory before continuum construction",
+      "actual": "Repeated baseline eigenvalues required a verified invariant graph, not simple eigenpairs. Whole-record observability used sparse column error bounds after a dense bound was inconclusive. No continuum bath chosen.",
+      "review_corrections": [
+        "Certified graphs belong to O8, full trajectories lift without eigenvector-lift claim",
+        "Directed receiver lower bound, explicit inverse premise and exact support checks",
+        "All dynamically loaded native fixture hashes recorded",
+        "Exact output support separation when combining observable parity blocks"
+      ]
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_with_unchanged_baseline_gate_exceptions",
+    "uniform_cluster_certificates": 4,
+    "pointwise_observability_certificates": 8,
+    "lean_finite_statements": 6,
+    "report_sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268",
+    "probe_sha256": "b6497a9ee7b9c4282619250f2ebcd3e27c4db0370091249cd3384ccf96b69deb",
+    "certificate_sha256": "95a8761c0def6b5bab54fb151c40d727fdd24d14f3e62ff15fb95380906d73aa",
+    "lean_sha256": "e1d71e0f7d3c1fcada18922b19a0c8bf92aa61980b2ce954410415d43a434ee0",
+    "review": "lab/process/hostile-reviews/2026-11-29-dirac-threshold-memory-review.md",
+    "lean_command": "lake env lean -j1 <worktree>/Lean/GUFormalization/DiracThresholdMemory.lean",
+    "lean_result": "exit0; six finite statements, no sorry",
+    "ceiling": "Native Clifford identities and numerical bounds outside Lean; internal two-specialist/hostile review, no physical/PDE state theorem.",
+    "internal_reviews": {
+      "algebra": "ACCEPT",
+      "native": "ACCEPT",
+      "hostile": "ACCEPT"
+    },
+    "reviewed_report_sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268",
+    "reviewed_probe_sha256": "b6497a9ee7b9c4282619250f2ebcd3e27c4db0370091249cd3384ccf96b69deb",
+    "reviewed_certificate_sha256": "95a8761c0def6b5bab54fb151c40d727fdd24d14f3e62ff15fb95380906d73aa",
+    "process_gates": {
+      "program_focus_audit": 0,
+      "kill_target_claim_audit": 0,
+      "source_native_comparator_routing_audit": 0,
+      "frontmatter_status_schema_audit": 0,
+      "lean_certificate_surface_audit": 0,
+      "current_state_absolute_currency_audit": 0,
+      "conditional_evidence_delta_gate": 0,
+      "research_context_reader_audit": 0,
+      "typed_carrier_declaration_audit": 1,
+      "reverse_scaffold_direction_audit": 1
+    },
+    "baseline_exceptions": [
+      "typed_carrier: three unchanged defects in fermion-canonical-view and joint-record-transfer review",
+      "reverse_scaffold: prior missing exact reroute sentence in CURRENT-STATE"
+    ]
+  }
+}

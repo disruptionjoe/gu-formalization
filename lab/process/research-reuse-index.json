@@ -6659,6 +6659,39 @@
       "reopen_condition_ref": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Missing native bridge, not universal obstruction or identity; comparator equations calibrated."
+    },
+    {
+      "id": "dirac-threshold-memory-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+      "tested_statement": "The O8 record already has F-invisible growing and decaying clusters at zero coupling. For both k signs every nonzero coupling with absolute value at most 1e-9 exposes these clusters; visibility has zero onset threshold. The whole O8 record is observable at epsilon=0.01 and1. Exact elimination gives initial-data forcing and a nonzero memory kernel. CW admission and identity with bosonic wedge runaway remain a named bridge gap.",
+      "signature": {
+        "object": "Hidden baseline growth, coupling visibility, finite memory and observability",
+        "carrier": "Completed K95 E1920 via O8 toS128; certified invariant graphs inO8",
+        "convention": "Actual lowerL, V=-N4T45, heldF, k\u00b11, unrestricted coefficients",
+        "class": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
+        "premises": [
+          "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+          "explorations/conditional-build/cw-state-lifting-2026-11-28.md",
+          "explorations/conditional-build/cubic-global-check-2026-11-28.md",
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/dirac-threshold-memory.json",
+      "source_bridge_ref": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/dirac-threshold-memory-certificates.json",
+        "Lean/GUFormalization/DiracThresholdMemory.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/dirac_threshold_memory_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Uniform small-coupling cluster result plus record observability at.01/1. No bosonic-to-fermion CW domain transfer."
     }
   ]
 }

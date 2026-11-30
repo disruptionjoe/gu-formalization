@@ -1,0 +1,289 @@
+{
+  "status": "PASS",
+  "scope": "Frozen K95 completed fermion O8; k=+/-1; unrestricted initial coefficients. No CW admission or bosonic-wedge identification.",
+  "exact_memory": [
+    {
+      "k": 1,
+      "A1": {
+        "0,0": {
+          "33": "-1/10"
+        }
+      },
+      "K_at_zero_linear": {},
+      "K_at_zero_quadratic": {
+        "0,0": {
+          "0": "-9/200"
+        }
+      },
+      "K1_nonzero": false,
+      "K2_nonzero": true,
+      "linear_epsilon_memory_jet": [
+        {
+          "derivative_order": 0,
+          "value": {}
+        },
+        {
+          "derivative_order": 1,
+          "value": {
+            "0,0": {
+              "2086": "3*I/80",
+              "4138": "3*I/80",
+              "291": "I/80",
+              "547": "-I/80",
+              "8227": "-I/32",
+              "9": "-3*I/40",
+              "53": "-3*I/80",
+              "163": "3*I/80"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "k": -1,
+      "A1": {
+        "0,0": {
+          "33": "-1/10"
+        }
+      },
+      "K_at_zero_linear": {},
+      "K_at_zero_quadratic": {
+        "0,0": {
+          "0": "-9/200"
+        }
+      },
+      "K1_nonzero": false,
+      "K2_nonzero": true,
+      "linear_epsilon_memory_jet": [
+        {
+          "derivative_order": 0,
+          "value": {}
+        },
+        {
+          "derivative_order": 1,
+          "value": {
+            "0,0": {
+              "2086": "-3*I/80",
+              "4138": "-3*I/80",
+              "291": "-I/80",
+              "547": "I/80",
+              "8227": "I/32",
+              "9": "3*I/40",
+              "53": "3*I/80",
+              "163": "-3*I/80"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "invariant_cluster_certificates": [
+    {
+      "k": 1,
+      "side": 1,
+      "block_dimension": 512,
+      "cluster_dimension": 4,
+      "center": [
+        0.73493205418446,
+        0.142618151581387
+      ],
+      "epsilon_absolute_bound": 1e-09,
+      "graph_radius": 1e-05,
+      "graph_contraction_upper": 0.6113329451505644,
+      "graph_image_upper": 3.997055038611894e-06,
+      "eigenvalue_disk_radius": 0.0006105539411021497,
+      "receiver_coordinate_lower": 0.1748119230803077,
+      "scaled_readout_left_inverse_defect_upper": 0.006358014815502336,
+      "scaled_readout_norm_upper": 0.30471207632426794,
+      "scaled_readout_left_inverse_norm_upper": 17.562418017493087,
+      "basis_inverse_defect_upper": 2.6364838013716954e-10,
+      "B_column_error_upper": [
+        1.6903654775671584e-09,
+        1.9458469123333353e-07
+      ],
+      "complement_resolvent_inverse_defect_upper": 9.743960931337081e-05,
+      "complement_resolvent_norm_upper": 500.62990932119175,
+      "readout_statement": "F X_e has column rank4 for every 0<|epsilon|<=bound; F X_0=0.",
+      "detectability_scope": "This four-dimensional invariant cluster only; full-carrier nonzero-coupling PBH classification not certified."
+    },
+    {
+      "k": 1,
+      "side": -1,
+      "block_dimension": 512,
+      "cluster_dimension": 4,
+      "center": [
+        -0.73493205418446,
+        0.142618151581387
+      ],
+      "epsilon_absolute_bound": 1e-09,
+      "graph_radius": 1e-05,
+      "graph_contraction_upper": 0.592082092933375,
+      "graph_image_upper": 3.842110815786642e-06,
+      "eigenvalue_disk_radius": 0.0006045394588231886,
+      "receiver_coordinate_lower": 0.20089826424525975,
+      "scaled_readout_left_inverse_defect_upper": 0.006526948175866222,
+      "scaled_readout_norm_upper": 0.3103425444224465,
+      "scaled_readout_left_inverse_norm_upper": 17.966722732849504,
+      "basis_inverse_defect_upper": 2.6363372931874565e-10,
+      "B_column_error_upper": [
+        1.6018111784738848e-09,
+        1.9442764545955016e-07
+      ],
+      "complement_resolvent_inverse_defect_upper": 9.523370390539144e-05,
+      "complement_resolvent_norm_upper": 489.68883359328106,
+      "readout_statement": "F X_e has column rank4 for every 0<|epsilon|<=bound; F X_0=0.",
+      "detectability_scope": "This four-dimensional invariant cluster only; full-carrier nonzero-coupling PBH classification not certified."
+    },
+    {
+      "k": -1,
+      "side": 1,
+      "block_dimension": 512,
+      "cluster_dimension": 4,
+      "center": [
+        0.73493205418446,
+        0.142618151581387
+      ],
+      "epsilon_absolute_bound": 1e-09,
+      "graph_radius": 1e-05,
+      "graph_contraction_upper": 0.5973332764518695,
+      "graph_image_upper": 3.868751435041374e-06,
+      "eigenvalue_disk_radius": 0.0006012631522132203,
+      "receiver_coordinate_lower": 0.17432297928151713,
+      "scaled_readout_left_inverse_defect_upper": 0.00624550399749987,
+      "scaled_readout_norm_upper": 0.3032302272575198,
+      "scaled_readout_left_inverse_norm_upper": 17.380071211248676,
+      "basis_inverse_defect_upper": 2.697114046836622e-10,
+      "B_column_error_upper": [
+        1.592763368109973e-09,
+        2.034785147772214e-07
+      ],
+      "complement_resolvent_inverse_defect_upper": 0.00010109659972879501,
+      "complement_resolvent_norm_upper": 496.72361062671075,
+      "readout_statement": "F X_e has column rank4 for every 0<|epsilon|<=bound; F X_0=0.",
+      "detectability_scope": "This four-dimensional invariant cluster only; full-carrier nonzero-coupling PBH classification not certified."
+    },
+    {
+      "k": -1,
+      "side": -1,
+      "block_dimension": 512,
+      "cluster_dimension": 4,
+      "center": [
+        -0.73493205418446,
+        0.142618151581387
+      ],
+      "epsilon_absolute_bound": 1e-09,
+      "graph_radius": 1e-05,
+      "graph_contraction_upper": 0.5957239873344669,
+      "graph_image_upper": 3.882956867298459e-06,
+      "eigenvalue_disk_radius": 0.0006128941466561657,
+      "receiver_coordinate_lower": 0.16366248096034638,
+      "scaled_readout_left_inverse_defect_upper": 0.006429398990649027,
+      "scaled_readout_norm_upper": 0.3066644908883223,
+      "scaled_readout_left_inverse_norm_upper": 17.67397211209873,
+      "basis_inverse_defect_upper": 2.696833407353496e-10,
+      "B_column_error_upper": [
+        1.666569351708062e-09,
+        2.0354485710582784e-07
+      ],
+      "complement_resolvent_inverse_defect_upper": 9.894308843749079e-05,
+      "complement_resolvent_norm_upper": 485.98454696020315,
+      "readout_statement": "F X_e has column rank4 for every 0<|epsilon|<=bound; F X_0=0.",
+      "detectability_scope": "This four-dimensional invariant cluster only; full-carrier nonzero-coupling PBH classification not certified."
+    }
+  ],
+  "record_observability": [
+    {
+      "epsilon": 0.01,
+      "k": 1,
+      "block": 0,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 0.049171511471934305,
+      "left_inverse_norm_upper": 4823006.2889642175,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    },
+    {
+      "epsilon": 0.01,
+      "k": 1,
+      "block": 1,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 0.22203595175592364,
+      "left_inverse_norm_upper": 28974569.127582576,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    },
+    {
+      "epsilon": 1.0,
+      "k": 1,
+      "block": 0,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 2.9577504928114163e-05,
+      "left_inverse_norm_upper": 936.7175862382617,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    },
+    {
+      "epsilon": 1.0,
+      "k": 1,
+      "block": 1,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 2.7350252446182144e-05,
+      "left_inverse_norm_upper": 855.9711405134142,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    },
+    {
+      "epsilon": 0.01,
+      "k": -1,
+      "block": 0,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 0.04917151255168544,
+      "left_inverse_norm_upper": 4823006.2944294745,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    },
+    {
+      "epsilon": 0.01,
+      "k": -1,
+      "block": 1,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 0.22203596528041797,
+      "left_inverse_norm_upper": 28974569.631431058,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    },
+    {
+      "epsilon": 1.0,
+      "k": -1,
+      "block": 0,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 2.9577506126040047e-05,
+      "left_inverse_norm_upper": 936.7175862394133,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    },
+    {
+      "epsilon": 1.0,
+      "k": -1,
+      "block": 1,
+      "columns": 512,
+      "rows": 576,
+      "left_inverse_defect_upper": 2.735025243630224e-05,
+      "left_inverse_norm_upper": 855.971140513482,
+      "conclusion": "Full512 record block observable at this parameter point; arbitrary F-invisible initial data included."
+    }
+  ],
+  "calibrations": [
+    "hidden unstable unobservable mode remains under any output injection",
+    "memory kernel can be linear in epsilon when reverse coupling pre-exists"
+  ],
+  "rounding": "80-digit directed intervals for exact native entries; IEEE binary64 dyadic bases, conservative gamma(16n+64) complex product bounds, norm padding1e-12; no overflow/underflow.",
+  "CW_restricted_status": "NOT MODELED / UNDETERMINED: no owned carrier/generator/domain/readout intertwiner.",
+  "provenance": {
+    "tests/program-focus/dirac_threshold_memory_probe.py": "b6497a9ee7b9c4282619250f2ebcd3e27c4db0370091249cd3384ccf96b69deb",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+  }
+}
