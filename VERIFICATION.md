@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-29 — Fixed-strength moving readout
+
+[Result](explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md) · [Evidence](lab/process/dirac-dressed-quotient.json) · [`Lean/GUFormalization/DiracDressedQuotient.lean`](Lean/GUFormalization/DiracDressedQuotient.lean). An exact eight-spinor record closes the full native interacting generator. At four declared parameter points its readout-visible eigenvalues have real parts of both signs, excluding a uniformly bounded moving Dirac readout with fixed unitary output dynamics or a uniformly bounded invertible output gauge. At unit coupling the original resonant coefficient witness w(k) excites these modes at both propagation signs. The insertion also sends literally hidden data back into the observed sector, so it is not the owned one-way leak. Native interval certificate and finite Lean core; no physical/source verdict. Next: Joe ordered PH04 native CW-to-ADM constraint-map feasibility next. Do not reopen stationary seeds or count arbitrary output normalization as physical selection. For dressed-readout revival require a native state/domain/current or norm bridge; no continuum law inferred from finite normal components.
+
 ## 2026-11-29 — Tensor envelope and frozen beating
 
 [Result](explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md) · [Evidence](lab/process/bet-cosmology-tensor-envelope.json). Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport. Twelve exact checks; internal T2 scope, no physical or source verdict. Next: Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 96,
+      "runs": 97,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 184,
+    "count": 185,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4424,6 +4424,15 @@
       "counter_after": 184,
       "lane": "LC-BETS",
       "selection": "Due LC, active cosmology most remaining time box."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_ordered_sequence",
+      "item": "dirac-dressed-quotient",
+      "counter_before": 184,
+      "counter_after": 185,
+      "lane": "LB-CLASS",
+      "selection": "Directed exact moving-quotient test after LC; PH04 next."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8777,5 +8786,19 @@
     ],
     "next": "Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.",
     "verdict_effect": "Nonabsorbed LC; no source, cell, ledger or pillar change."
+  },
+  "dirac_dressed_quotient_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "An exact eight-spinor record closes the full native interacting generator. At four declared parameter points its readout-visible eigenvalues have real parts of both signs, excluding a uniformly bounded moving Dirac readout with fixed unitary output dynamics or a uniformly bounded invertible output gauge. At unit coupling the original resonant coefficient witness w(k) excites these modes at both propagation signs. The insertion also sends literally hidden data back into the observed sector, so it is not the owned one-way leak.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Frozen completed coefficient model, seed quotient and coefficient norm are not a source-selected interacting physical state, current or reality structure."
+    },
+    "evidence": [
+      "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+      "lab/process/dirac-dressed-quotient.json"
+    ],
+    "next": "Joe ordered PH04 native CW-to-ADM constraint-map feasibility next. Do not reopen stationary seeds or count arbitrary output normalization as physical selection. For dressed-readout revival require a native state/domain/current or norm bridge; no continuum law inferred from finite normal components.",
+    "verdict_effect": "No source, cell, canon, ledger or pillar verdict change."
   }
 }

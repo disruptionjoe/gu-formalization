@@ -6596,6 +6596,38 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Exact identities and frozen comparator; no uniform rolling WKB estimate or physical prediction."
+    },
+    {
+      "id": "dirac-dressed-quotient-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+      "tested_statement": "An exact eight-spinor record closes the full native interacting generator. At four declared parameter points its readout-visible eigenvalues have real parts of both signs, excluding a uniformly bounded moving Dirac readout with fixed unitary output dynamics or a uniformly bounded invertible output gauge. At unit coupling the original resonant coefficient witness w(k) excites these modes at both propagation signs. The insertion also sends literally hidden data back into the observed sector, so it is not the owned one-way leak.",
+      "signature": {
+        "object": "Exact fixed-strength moving Dirac quotient and finite discarded-mode response",
+        "carrier": "Completed K95 E1920 via O8 toS128",
+        "convention": "Actual lowerL, V=-N4 T45, fixed coefficient outputnorm",
+        "class": "Completed frozen K95 E1920, actual lower L, fixed spinor-only C4(T45), real fixed coupling epsilon and tangential momentum; held seed F and fixed Dirac output norm. Four parameter points plus qualitative open neighborhoods. No K77 or source physical-state transfer.",
+        "premises": [
+          "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md",
+          "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md",
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/dirac-dressed-quotient.json",
+      "source_bridge_ref": "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/dirac-dressed-quotient-certificates.json",
+        "Lean/GUFormalization/DiracDressedQuotient.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/dirac_dressed_quotient_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Named parameter points and fixed-axis continuous neighborhoods only; no physical or continuum result."
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "LB-CLASS",
+  "basis_revision": "e29645f99c82306879cdef7db64c67d4fab13f25",
+  "report": "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/dirac_dressed_quotient_probe.py"
+  ],
+  "certificates": [
+    "lab/process/dirac-dressed-quotient-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/DiracDressedQuotient.lean",
+  "scientific_payload": {
+    "actual_delta": "An exact eight-spinor record closes the full native interacting generator. At four declared parameter points its readout-visible eigenvalues have real parts of both signs, excluding a uniformly bounded moving Dirac readout with fixed unitary output dynamics or a uniformly bounded invertible output gauge. At unit coupling the original resonant coefficient witness w(k) excites these modes at both propagation signs. The insertion also sends literally hidden data back into the observed sector, so it is not the owned one-way leak.",
+    "class_covered": "Completed frozen K95 E1920, actual lower L, fixed spinor-only C4(T45), real fixed coupling epsilon and tangential momentum; held seed F and fixed Dirac output norm. Four parameter points plus qualitative open neighborhoods. No K77 or source physical-state transfer.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Frozen completed coefficient model, seed quotient and coefficient norm are not a source-selected interacting physical state, current or reality structure."
+    },
+    "next_condition": "Joe ordered PH04 native CW-to-ADM constraint-map feasibility next. Do not reopen stationary seeds or count arbitrary output normalization as physical selection. For dressed-readout revival require a native state/domain/current or norm bridge; no continuum law inferred from finite normal components.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Moving readout initialized at F, held unitary Dirac output dynamics or uniformly bounded gauge and inverse; no general exclusion of moving partial views.",
+    "property_layer": "Auxiliary ambient coefficient readout; no physical norm/current/record transfer.",
+    "close_match": "Finite spectral exchange and weak-coupling reservoir decay. Native point certificates show complex eigenvalues with real parts of both signs, not Rabi probabilities or golden-rule decay.",
+    "linkage": "Same native L,T45,F,q establishes moving-readout growth and hidden-to-observed feedback. Current, CW gluing, physical records and scale remain undetermined.",
+    "reuse_delta": "Fixed-strength exact temporal behavior, not stationary frequency dressing already excluded by Fw=0.",
+    "cost_calibration": {
+      "predicted": "Sparse recurrence or exact invariant receiver closure",
+      "actual": "Full row-Krylov expansion stalled; O8 exact record reduced1920 to two512 components; interval contraction certified eight eigenpairs.",
+      "review_corrections": [
+        "Exact disjoint output supports exclude cancellation between blocks",
+        "Directed interval residual/Jacobian replaces informal high-precision allowance",
+        "Directed final lower bounds and explicit binary error estimate",
+        "Distinguish F-invisible modes from literal q-hidden and inverse-time from forward-time growth",
+        "No all-strength, globally dominant-rate, physical norm or source claim"
+      ]
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_with_unchanged_baseline_gate_exceptions",
+    "exact_record_checks": 8,
+    "interval_eigenpairs": 8,
+    "lean_finite_statements": 6,
+    "report_sha256": "7d6eef3bf047ed385b2a20913d90bb2e5fadca7fbe0ed255f6e449fa1ef51ebf",
+    "probe_sha256": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "lean_sha256": "9cc26888d47c3c52ffe33fb41e9542a0463ef77cfdf8a8fc38da56a2eff9359d",
+    "review": "lab/process/hostile-reviews/2026-11-29-dirac-dressed-quotient-review.md",
+    "ceiling": "Finite algebra Lean cores; native Clifford identities and bounded-error eigenpair contraction outside Lean. Internal two-specialist/hostile review, no external or full PDE certification.",
+    "certificate_sha256": "30409c005342fd9c1df589dc704f798b5d6a39abcdd067b9870fad5273011639",
+    "lean_command": "lake env lean -j1 <worktree>/Lean/GUFormalization/DiracDressedQuotient.lean",
+    "lean_result": "exit0; six statements, no sorry; one unused-variable lint warning",
+    "internal_reviews": {
+      "algebra": "ACCEPT",
+      "native": "ACCEPT",
+      "hostile": "ACCEPT"
+    },
+    "process_gates": {
+      "program_focus_audit": 0,
+      "kill_target_claim_audit": 0,
+      "source_native_comparator_routing_audit": 0,
+      "frontmatter_status_schema_audit": 0,
+      "lean_certificate_surface_audit": 0,
+      "current_state_absolute_currency_audit": 0,
+      "conditional_evidence_delta_gate": 0,
+      "research_context_reader_audit": 0,
+      "typed_carrier_declaration_audit": 1,
+      "reverse_scaffold_direction_audit": 1
+    },
+    "baseline_exceptions": [
+      "typed_carrier: same three prior defects (fermion-canonical-view and joint-record-transfer review)",
+      "reverse_scaffold: prior missing literal reroute sentence"
+    ]
+  }
+}

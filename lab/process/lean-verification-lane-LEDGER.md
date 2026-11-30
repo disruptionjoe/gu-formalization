@@ -879,3 +879,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-29 — Two-direction quotient filter
 
 `Lean/GUFormalization/DiracQuotientNullPlane.lean`: seven finite filter-composition, horizontal/zero survivor, nonzero-receiver and continuous-a.e. transfer statements. Native rank9/rank10 Clifford certificates use49 new exact checks plus83 inherited checks; differentiability and physical/PDE bridges stay outside Lean. Evidence: `lab/process/dirac-quotient-null-plane.json`.
+
+## 2026-11-29 — Moving Dirac quotient finite core
+
+`Lean/GUFormalization/DiracDressedQuotient.lean`: six finite record/descent, support separation and scalar contraction-budget statements. Eight native Clifford checks and eight directed-interval/bounded-error eigenpairs remain outside Lean. No physical or PDE theorem. Evidence: `lab/process/dirac-dressed-quotient.json`.

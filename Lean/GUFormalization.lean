@@ -258,3 +258,5 @@ import GUFormalization.MovingViewCurrent
 import GUFormalization.DiracQuotientDeformation
 
 import GUFormalization.DiracQuotientNullPlane
+
+import GUFormalization.DiracDressedQuotient
