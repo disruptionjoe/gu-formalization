@@ -266,3 +266,5 @@ import GUFormalization.DiracThresholdMemory
 import GUFormalization.CWFermionAdmission
 
 import GUFormalization.CWDrivenFermion
+
+import GUFormalization.FermionInstabilityOrigin

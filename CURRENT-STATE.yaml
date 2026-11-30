@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: dd6f0a7258ccb2e3a02be0e4b5e5e74718450ca8
+revision_basis: cc23731b21d61b8104f7a536c4e02b84324e918d
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,28 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+fermion_instability_origin_2026_11_30:
+  status: accepted_internal_T1
+  actual_delta: All thirteen completed principal matrices obey the reciprocal K95 Clifford relation. The
+    tangential principal evolution is bounded; the lower term alone has two certified growing rank4 clusters.
+    A uniform-in-tangential-frequency estimate separates this growth from arbitrarily fast normal principal
+    growth. The naive cone cutoff pulled back along i(k)=(k,0_normal) retains the already-owned k=+/-1
+    completed instability. Joint CW admission needs the image of both linearized field equations, not
+    merely a nonzero current derivative.
+  source_bridge:
+    status: conditional
+    reason: Source p46 eq9.16 displays southeast zero and unspecified candidate grammar; this completed
+      member has southeast -11c_j/12 and held normal jets. No common coupled background, fermion-state
+      admission or physical quotient identifies the computed member with a source-required theory.
+  evidence:
+  - explorations/conditional-build/fermion-instability-origin-2026-11-29.md
+  - lab/process/fermion-instability-origin.json
+  next: 'Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion
+    admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal
+    tangential cone filter and lower-only origin are settled for this completed member. No new stationary
+    seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2
+    driven estimates and native physical-state/current transfer remain open.'
+  verdict_effect: No source, scientific matrix, canon, ledger, pillar or choice-budget verdict change.
 cw_driven_fermion_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: Both complete CW quadratures close on O8 and mix its old parity blocks. The traveling

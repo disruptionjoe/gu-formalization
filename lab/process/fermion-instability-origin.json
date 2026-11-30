@@ -1,0 +1,89 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "cc23731b21d61b8104f7a536c4e02b84324e918d",
+  "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/fermion_instability_origin_probe.py"
+  ],
+  "certificates": [
+    "lab/process/fermion-instability-origin-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/FermionInstabilityOrigin.lean",
+  "scientific_payload": {
+    "actual_delta": "All thirteen completed principal matrices obey the reciprocal K95 Clifford relation. The tangential principal evolution is bounded; the lower term alone has two certified growing rank4 clusters. A uniform-in-tangential-frequency estimate separates this growth from arbitrarily fast normal principal growth. The naive cone cutoff pulled back along i(k)=(k,0_normal) retains the already-owned k=+/-1 completed instability. Joint CW admission needs the image of both linearized field equations, not merely a nonzero current derivative.",
+    "class_covered": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16 displays southeast zero and unspecified candidate grammar; this completed member has southeast -11c_j/12 and held normal jets. No common coupled background, fermion-state admission or physical quotient identifies the computed member with a source-required theory."
+    },
+    "next_condition": "Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal tangential cone filter and lower-only origin are settled for this completed member. No new stationary seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2 driven estimates and native physical-state/current transfer remain open.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Full indefinite completed state with partial F, no positive global observer or autonomous-view premise.",
+    "property_layer": "Completed coefficients and linear state admission; physical norm/current and records remain unmodeled.",
+    "close_match": "Oscillatory hyperbolic tangential principal evolution with an unstable bounded lower perturbation; standard joint linear range criterion. No BCS or source Dirac-square identification.",
+    "linkage": "A0/Aj,L,O8,F jointly give the scalar principal factorization, L-only instability and uniform tangential bound; K2 joint admission, K4 norm/current and K1 records remain undetermined.",
+    "reuse_delta": "New exact13-generator relation and L-only certificates; existing k=+/-1 growth and on/off-shell controls reused. Old secular module is a different result. W216 proxy remains conditional; W175 native gap withdrawn.",
+    "outcomes": {
+      "principal": "ESTABLISHED completed time-normalized spatial Clifford relation and scalar wave factorization.",
+      "lower": "ESTABLISHED two exact512 blocks each with certified rank4 growing cluster, real part>1.2353; F-invisible.",
+      "formal_cone_filter": "RULED OUT as a cure when defined by formal i(k)=(k,0_normal) on the completed record. Actual ambient cone admission remains undetermined.",
+      "uniform_tangential": "ESTABLISHED frequency-independent finite semigroup bound for held one-axis completed system; no normal bound.",
+      "joint_admission": "ESTABLISHED abstract criterion (Jprime u,-D u) in range(B,Kc)|D_CW; native tuple NOT MODELED / UNDETERMINED.",
+      "condensate_and_physics": "NOT MODELED / UNDETERMINED native background, quantum response, physical rate and bosonic-wedge identification."
+    },
+    "cost_calibration": {
+      "predicted": "Sparse principal and lower separation before new background or continuum construction.",
+      "actual": "All principal Clifford relations exact. Full lower minimal-polynomial search through16 gave no relation and was abandoned; existing invariant-graph certificate decides two512 blocks cheaply. No all-strength scan or new state needed.",
+      "review_corrections": [
+        "Distinguish spatial square from full spacetime-symbol factorization",
+        "Name formal tangential cone filter in headline and frontmatter",
+        "Guard real lower bound by exact rational comparison",
+        "Fresh temporal inverse identity",
+        "Joint range includes fermion backreaction",
+        "Withdrawn W175 ceiling cannot support condensate transfer",
+        "Inverse-defect/isolation budgets distinguished from resolvent norms"
+      ]
+    },
+    "steering_origin": "Joe false-vacuum/fermionic-CW consideration followed by Go; no numeric lens-vote evidence."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "passed_at_declared_scope",
+    "checks": 108,
+    "lower_spectral_graphs": 2,
+    "lean_finite_statements": 9,
+    "report_sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c",
+    "probe_sha256": "4a36f96100d3b5fad23ed7c10ee3ada69e40f8719fe0da89f2d01b2fa1bdc183",
+    "certificate_sha256": "312a6c6a5c18e06d2a8b4ac1990e7ba23213a3c26cb6117fa7638e75549032d2",
+    "lean_sha256": "65b065f3ea7eb2359fbe25577a8ce0a026b5ee9bb59b95853cd212fc17450884",
+    "review": "lab/process/hostile-reviews/2026-11-29-fermion-instability-origin-review.md",
+    "lean_command": "lake env lean -j1 <worktree>/Lean/GUFormalization/FermionInstabilityOrigin.lean",
+    "ceiling": "Finite algebra core only; exact native Clifford and interval graphs separate. No source/full ambient PDE/physical state proof.",
+    "lean_result": "exit0; nine finite statements; no sorry",
+    "internal_reviews": {
+      "native": "accepted after source/factorization/condensate fences",
+      "algebra": "accepted after formal-cutoff and exact lower-bound corrections",
+      "hostile": "accepted after same fences plus temporal inverse and budget-label corrections"
+    },
+    "process_gates": {
+      "passed": [
+        "program_focus_audit",
+        "kill_target_claim_audit",
+        "source_native_comparator_routing_audit",
+        "frontmatter_status_schema_audit",
+        "lean_certificate_surface_audit",
+        "current_state_absolute_currency_audit",
+        "conditional_evidence_delta_gate",
+        "research_context_reader_audit"
+      ],
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "Three existing defects in fermion-canonical-view report/review and joint-record-transfer review; zero new defects.",
+        "reverse_scaffold_direction_audit": "Existing missing exact CURRENT-STATE sentence A reroute is never zero work or scale reduction."
+      }
+    },
+    "review_sha256": "7625d54cd9f3691056774240520e218bfbcf5cef1720d5e661ad3dfd3de59f25"
+  }
+}

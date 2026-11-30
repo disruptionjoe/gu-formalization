@@ -549,3 +549,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — CW driven fermion finite core
 
 `GUFormalization/CWDrivenFermion.lean`: seven finite record, receiver, sideband and rational-shell statements. Native graph/receiver certificates and analytic Floquet continuation remain outside Lean; no ambient PDE or physical-state claim. Evidence: `lab/process/cw-driven-fermion.json`.
+
+## 2026-11-30 — Fermion instability origin finite core
+
+`GUFormalization/FermionInstabilityOrigin.lean`: nine finite involution, eigenmode, joint-admission and rational-cone statements. Native Clifford/interval proof and semigroup/domain analysis remain separate. Evidence: `lab/process/fermion-instability-origin.json`.

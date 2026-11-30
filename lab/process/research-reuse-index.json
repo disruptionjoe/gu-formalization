@@ -6756,6 +6756,39 @@
       "reopen_condition_ref": "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Existence of weak-coupling interval; no numeric radius, global spatial-L2 driven PDE, coupled background or physical-state theorem."
+    },
+    {
+      "id": "fermion-instability-origin-2026-11-30",
+      "kind": "result",
+      "path": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+      "tested_statement": "All thirteen completed principal matrices obey the reciprocal K95 Clifford relation. The tangential principal evolution is bounded; the lower term alone has two certified growing rank4 clusters. A uniform-in-tangential-frequency estimate separates this growth from arbitrarily fast normal principal growth. The naive cone cutoff pulled back along i(k)=(k,0_normal) retains the already-owned k=+/-1 completed instability. Joint CW admission needs the image of both linearized field equations, not merely a nonzero current derivative.",
+      "signature": {
+        "object": "Completed fermion principal factorization, lower-only instability and joint admission",
+        "carrier": "E1920/O8, held normal jets and F",
+        "convention": "K95 completed wedge/SE=-11c_j/12; actualL; tangential axis1",
+        "class": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
+        "premises": [
+          "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+          "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+          "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+          "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/fermion-instability-origin.json",
+      "source_bridge_ref": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/fermion-instability-origin-certificates.json",
+        "Lean/GUFormalization/FermionInstabilityOrigin.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/fermion_instability_origin_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Formal tangential cone rule only; full ambient admission and source southeast-zero operator not identified. No condensate or physical rate."
     }
   ]
 }
