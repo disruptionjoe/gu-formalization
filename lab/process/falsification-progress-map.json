@@ -135,6 +135,15 @@
         "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
         "lab/process/dirac-dressed-quotient.json"
       ]
+    },
+    "ph04_native_constraint_bridge": {
+      "scope": "Owned frozen K95 printed endpoint descriptor and its CW-compatible state space; flat vacuum ADM comparator at nonzero spatial momentum; K77 relative fibre sign only, no dynamics transfer.",
+      "ESTABLISHED": "K95 negative block and flat ADM controls; native CW holds g fixed.",
+      "NOT_MODELED_UNDETERMINED": "Canonical map R, constraints/gauge correspondence and gluing.",
+      "evidence": [
+        "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+        "lab/process/ph04-constraint-map-feasibility.json"
+      ]
     }
   },
   "dependencies": [
@@ -3116,5 +3125,19 @@
     ],
     "next": "Joe ordered PH04 native CW-to-ADM constraint-map feasibility next. Do not reopen stationary seeds or count arbitrary output normalization as physical selection. For dressed-readout revival require a native state/domain/current or norm bridge; no continuum law inferred from finite normal components.",
     "verdict_effect": "No source, cell, canon, ledger or pillar verdict change."
+  },
+  "ph04_constraint_map_feasibility_2026_11_29": {
+    "status": "internal_T3_exact_checked",
+    "actual_delta": "Fifteen exact comparator controls confirm the K95 negative shift-plus-trace block and the flat ADM symbol, while exposing their different carriers. The owned CW calculation holds the metric fixed and supplies no canonical metric-momentum map. A typed bridge specification replaces the proposed component projection; equivalence and obstruction remain undetermined.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source endpoint template and independent metric and translation variations are owned; the selected CW product dictionary is conditional and no canonical projection or physical state selection is supplied by these results."
+    },
+    "evidence": [
+      "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+      "lab/process/ph04-constraint-map-feasibility.json"
+    ],
+    "next": "Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186; no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit. Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.",
+    "verdict_effect": "No source, matrix-cell, ledger or pillar verdict change; feasibility/calibration."
   }
 }

@@ -6628,6 +6628,37 @@
       "reopen_condition_ref": "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Named parameter points and fixed-axis continuous neighborhoods only; no physical or continuum result."
+    },
+    {
+      "id": "ph04-constraint-map-feasibility-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+      "tested_statement": "Fifteen exact comparator controls confirm the K95 negative shift-plus-trace block and the flat ADM symbol, while exposing their different carriers. The owned CW calculation holds the metric fixed and supplies no canonical metric-momentum map. A typed bridge specification replaces the proposed component projection; equivalence and obstruction remain undetermined.",
+      "signature": {
+        "object": "CW-to-ADM native map feasibility",
+        "carrier": "Separate fixed-g adjointT, fibreSym2 and spatial metric/momentum",
+        "convention": "K95 trace reversal1/2, K77relativeflip only, flat vacuumADM at nonzero k",
+        "class": "Owned frozen K95 printed endpoint descriptor and its CW-compatible state space; flat vacuum ADM comparator at nonzero spatial momentum; K77 relative fibre sign only, no dynamics transfer.",
+        "premises": [
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+          "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "GEOMETER-VS-PHYSICS-OBJECTS.md"
+        ]
+      },
+      "attributed_status": "internal_T3_exact_checked",
+      "status_ref": "lab/process/ph04-constraint-map-feasibility.json",
+      "source_bridge_ref": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+      "certificate_refs": [
+        "tests/program-focus/ph04_constraint_map_probe.py"
+      ],
+      "control_refs": [
+        "tests/program-focus/ph04_constraint_map_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Missing native bridge, not universal obstruction or identity; comparator equations calibrated."
     }
   ]
 }

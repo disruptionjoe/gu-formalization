@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: e29645f99c82306879cdef7db64c67d4fab13f25
+revision_basis: c39f7baa75a9c03fc5b56f1852fdc9f9573cb9c0
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,25 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+ph04_constraint_map_feasibility_2026_11_29:
+  status: internal_T3_exact_checked
+  actual_delta: Fifteen exact comparator controls confirm the K95 negative shift-plus-trace block and
+    the flat ADM symbol, while exposing their different carriers. The owned CW calculation holds the metric
+    fixed and supplies no canonical metric-momentum map. A typed bridge specification replaces the proposed
+    component projection; equivalence and obstruction remain undetermined.
+  source_bridge:
+    status: conditional
+    reason: The source endpoint template and independent metric and translation variations are owned; the selected CW product
+      dictionary is conditional and no canonical projection or physical state selection is supplied by
+      these results.
+  evidence:
+  - explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md
+  - lab/process/ph04-constraint-map-feasibility.json
+  next: Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186;
+    no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map
+    R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit.
+    Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.
+  verdict_effect: No source, matrix-cell, ledger or pillar verdict change; feasibility/calibration.
 dirac_dressed_quotient_2026_11_29:
   status: internal_T1_reviewed
   actual_delta: An exact eight-spinor record closes the full native interacting generator. At four declared

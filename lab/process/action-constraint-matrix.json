@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 97,
+      "runs": 98,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 185,
+    "count": 186,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4433,6 +4433,15 @@
       "counter_after": 185,
       "lane": "LB-CLASS",
       "selection": "Directed exact moving-quotient test after LC; PH04 next."
+    },
+    {
+      "date": "2026-11-29",
+      "authority": "joe_direct_chat_2026_11_29_ordered_sequence",
+      "item": "ph04-constraint-map-feasibility",
+      "counter_before": 185,
+      "counter_after": 186,
+      "lane": "LB-CLASS",
+      "selection": "Third ordered bounded feasibility probe; native run_selection resumes."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -8800,5 +8809,19 @@
     ],
     "next": "Joe ordered PH04 native CW-to-ADM constraint-map feasibility next. Do not reopen stationary seeds or count arbitrary output normalization as physical selection. For dressed-readout revival require a native state/domain/current or norm bridge; no continuum law inferred from finite normal components.",
     "verdict_effect": "No source, cell, canon, ledger or pillar verdict change."
+  },
+  "ph04_constraint_map_feasibility_2026_11_29": {
+    "status": "internal_T3_exact_checked",
+    "actual_delta": "Fifteen exact comparator controls confirm the K95 negative shift-plus-trace block and the flat ADM symbol, while exposing their different carriers. The owned CW calculation holds the metric fixed and supplies no canonical metric-momentum map. A typed bridge specification replaces the proposed component projection; equivalence and obstruction remain undetermined.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source endpoint template and independent metric and translation variations are owned; the selected CW product dictionary is conditional and no canonical projection or physical state selection is supplied by these results."
+    },
+    "evidence": [
+      "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+      "lab/process/ph04-constraint-map-feasibility.json"
+    ],
+    "next": "Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186; no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit. Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.",
+    "verdict_effect": "No source, matrix-cell, ledger or pillar verdict change; feasibility/calibration."
   }
 }

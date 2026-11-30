@@ -1,0 +1,82 @@
+{
+  "status": "internal_T3_exact_checked",
+  "program_target": "LB-CLASS",
+  "basis_revision": "c39f7baa75a9c03fc5b56f1852fdc9f9573cb9c0",
+  "report": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/ph04_constraint_map_probe.py"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Fifteen exact comparator controls confirm the K95 negative shift-plus-trace block and the flat ADM symbol, while exposing their different carriers. The owned CW calculation holds the metric fixed and supplies no canonical metric-momentum map. A typed bridge specification replaces the proposed component projection; equivalence and obstruction remain undetermined.",
+    "class_covered": "Owned frozen K95 printed endpoint descriptor and its CW-compatible state space; flat vacuum ADM comparator at nonzero spatial momentum; K77 relative fibre sign only, no dynamics transfer.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The source endpoint template and independent metric and translation variations are owned; the selected CW product dictionary is conditional and no canonical projection or physical state selection is supplied by these results."
+    },
+    "next_condition": "Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186; no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit. Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "No global positive observer or autonomous partial view assumed; typed ambient-admission versus canonical-initial-data comparison.",
+    "property_layer": "Ambient coefficient admission versus ADM canonical phase data; no physical quotient credit.",
+    "close_match": "ADM/HKT constraint and hypersurface-deformation structure; matching fibre signs is insufficient, native transfer map undetermined.",
+    "linkage": "Shared section/frame/bilinear and printed descriptor calibrate K95/K77 distinction and canonical target. Current, physical norm, gluing and records remain undetermined.",
+    "reuse_delta": "Exact source/target typing and15 known controls; no repeated GU signature claim or new no-map theorem.",
+    "outcomes": {
+      "geometry": "ESTABLISHED K95 negative shift-plus-trace span in chosen frame; relative fibre sign reversal makes it positive.",
+      "comparison": "NOT MODELED / UNDETERMINED native R:E->(delta h,delta pi); direct component projection is not defined.",
+      "exclusion": "No new GU class excluded; no implication from four negative directions to four canonical constraints."
+    }
+  },
+  "verification": {
+    "tier": "T3",
+    "status": "PASS_with_unchanged_baseline_gate_exceptions",
+    "exact_checks": 15,
+    "probe_result": {
+      "status": "PASS",
+      "checks": [
+        "K95 adapted Gram",
+        "basis spans Sym2 R4",
+        "trace conformal norm",
+        "traceless orthogonality",
+        "K95 inertia",
+        "relative sign K77 fibre inertia",
+        "lapse coordinate norm positive",
+        "lapse not trace orthogonal",
+        "flat ADM constraint rank",
+        "flat ADM kernel dimension",
+        "nonzero TT geometry admitted",
+        "spatial conformal control is constrained",
+        "momentum matters independently of metric",
+        "zero geometry and momentum admitted",
+        "same metric distinct ADM admission"
+      ],
+      "count": 15,
+      "K95_fibre_gram": "Matrix([[-2, -2, -2, -4, 12, 2, 6, 2, 2, 2]])",
+      "relative_flip_fibre_gram": "Matrix([[2, 2, 2, 4, -12, -2, -6, -2, -2, -2]])",
+      "ADM_constraint_symbol": "Matrix([[0, k**2, k**2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, -2*I*k, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, -2*I*k, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2*I*k, 0]])",
+      "scope": "Known fibre/ADM controls only; no CW-to-canonical bridge, no K77 dynamics port."
+    },
+    "report_sha256": "2b0586dd4d4d90cf981dd8e057abf497acba86df59b05f64dcc802e3ee10461e",
+    "probe_sha256": "05bec0f3596efdf4ac22612237670c22d0ae1c6d7b2b3cb458bdfb2f9a441787",
+    "lean": "Not required for feasibility/calibration; no new Lean theorem claim.",
+    "optional_native_review": "Scope checked read-only; corrected primitive wording to independent metric/translation variations. No T1 theorem claim.",
+    "comparator_registry_scope": "ADM gravitational comparator is outside the routing registry derived particle-physics scope; notice retained, no scope/gate change.",
+    "process_gates": {
+      "program_focus_audit": 0,
+      "kill_target_claim_audit": 0,
+      "source_native_comparator_routing_audit": 0,
+      "frontmatter_status_schema_audit": 0,
+      "lean_certificate_surface_audit": 0,
+      "current_state_absolute_currency_audit": 0,
+      "conditional_evidence_delta_gate": 0,
+      "research_context_reader_audit": 0,
+      "typed_carrier_declaration_audit": 1,
+      "reverse_scaffold_direction_audit": 1
+    },
+    "baseline_exceptions": [
+      "typed_carrier: same three pre-existing defects",
+      "reverse_scaffold: prior literal reroute sentence missing"
+    ]
+  }
+}
