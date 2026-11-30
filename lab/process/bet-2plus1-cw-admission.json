@@ -1,0 +1,75 @@
+{
+  "status": "internal_T1_reviewed",
+  "program_target": "BET-2PLUS1",
+  "basis_revision": "8437fd0eaba55a435aae35cfe643ae1acd311905",
+  "report": "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+  "probes": [
+    "tests/program-focus/cw_fermion_admission_probe.py"
+  ],
+  "certificates": [
+    "lab/process/cw-fermion-admission-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/CWFermionAdmission.lean",
+  "scientific_payload": {
+    "actual_delta": "A complete real A1 mode in the strict all19 CW core has a rank128 hidden-to-F vertex. The old constant C4(T45) control is off-shell. Under the explicitly stated product-domain/common-background hypothesis, a connection-only constraint leaves the zero-fermion tangent space unchanged because the source current is bilinear. Full coupled fermion admission remains open.",
+    "class_covered": "K95 selected printed frozen connection equation composed locally with the completed spinor-only fermion vertex on E1920; no common coupled background or nonlinear solution is asserted.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16--20 supplies bilinear current and a connection vertex, but not a common selected background, physical fermion admission, reality/current quotient or shared nonlinear domain for the two reconstructions."
+    },
+    "next_condition": "Counter188 returns to ordinary B selection. Compare the actual admitted periodic connection mode on the completed fermion system (first prove its interaction record, then test visible unstable response) against a specified joint state/domain map and the Gauss-Codazzi metric bridge. Reuse the tangent and coefficient exclusions; no new stationary seed or assumed continuum bath. Full CW fermion admission still requires common background, joint domain, reality/current quotient and readout. LC findings require B rederivation before scientific matrix/ledger absorption.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Full indefinite state with partial held readouts; no single positive global observer or autonomy demand. Literal-hidden K differs from the old F-invisible unstable cluster.",
+    "property_layer": "Ambient coefficient vertex and conditional tangent admission, not physical probability or records.",
+    "close_match": "Bilinear matter tangent splitting and kernel-invariance test; exact local algebra, not BRST cohomology or quantum Markovian leak.",
+    "linkage": "CW core and full A1 mode plus native spinor vertex and section kernel give ESTABLISHED nonautomatic fermion kernel protection. K2 joint gluing, R2/R3 physical admission/readout, K1 records and K4 physical norm remain NOT MODELED / UNDETERMINED.",
+    "reuse_delta": "Full admitted coefficient replaces off-shell constant control; exact rank128 defect persists at kappa1 via homogeneous frozen rescaling.",
+    "outcomes": {
+      "constant_control": "ESTABLISHED off-shell for nonzero kappa; temporal envelope alone cannot supply companion rows.",
+      "admitted_CW_coefficient": "ESTABLISHED complete real frozen A1 history/core with complex rank128 FVK, including kappa1.",
+      "automatic_kernel_protection": "RULED OUT in the declared coefficient composition class.",
+      "tangent_admission": "ESTABLISHED conditional common-background/product-tangent lemma; no nonlinear integrability assertion.",
+      "restricted_fermion_evolution": "NOT MODELED / UNDETERMINED: no joint state admission map or common background identified.",
+      "old_runaway_identity": "NOT MODELED / UNDETERMINED; neither K nor the mode identified with the old unstable spectral cluster or bosonic imaginary-sector packets."
+    },
+    "cost_calibration": {
+      "predicted": "Full CW companion construction and native vertex before new state synthesis",
+      "actual": "One exact sparse polarization and Clifford inverse settled coefficient-level protection. No spectral census or new norm/action used.",
+      "review_corrections": [
+        "Separate native q and F codomains in Lean",
+        "Use unital Clifford inverse, no unnecessary faithfulness premise",
+        "Frozen linear admission and complex rank explicit",
+        "Plane wave localized only via compact separated Fourier patches; no uniform trace estimate"
+      ]
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "passed_with_unchanged_baseline_gate_failures",
+    "exact_checks": 34,
+    "lean_finite_statements": 7,
+    "report_sha256": "46339b4ccb67d496adb12bea02923b30a9058a56b9be16f8da2271bc39b04c36",
+    "probe_sha256": "12c63483e3435f896519ad8e98bd57bf567770607476ede2d6d476fb88b67368",
+    "certificate_sha256": "ee249b767caa7a7bfd6508d411022c7b003376f3c82a35548d5935a39e5bc9c7",
+    "lean_sha256": "5c4eb60cd0a2e45a89f0e5b9a6b9c2b4b92dd1b036e60ad5b676f787d2f4ea12",
+    "review": "lab/process/hostile-reviews/2026-11-29-cw-fermion-admission-review.md",
+    "lean_command": "lake env lean -j1 <worktree>/Lean/GUFormalization/CWFermionAdmission.lean",
+    "lean_result": "exit0; seven finite statements, no sorry; q and F have separate codomains",
+    "ceiling": "Lean finite implications only; exact native Clifford computation and written packet/tangent argument separately reviewed. No physical state/PDE theorem.",
+    "review_disposition": {
+      "algebra": "ACCEPT full A1 shell/core, K95 adapter, Clifford inverse and scoped packet/tangent argument; q codomain corrected and Lean replay passed.",
+      "native_source": "ACCEPT; independently derives a4/a5 contributions to R and denominator469504/2187; verifies provenance; common-background/domain identification withheld.",
+      "hostile": "ACCEPT frozen-linear coefficient and conditional tangent scope; complex rank explicit. Mixed admission or moving readout remains a survivor."
+    },
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": [
+        "typed_carrier_declaration_audit: same three prior defects",
+        "reverse_scaffold_direction_audit: same missing literal sentence"
+      ]
+    },
+    "review_sha256": "4fd6dc6c0d0ebc0eace6f27eaabd1817a847316db0b7f8487ab32b530126ed71"
+  }
+}

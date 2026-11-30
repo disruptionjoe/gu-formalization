@@ -1,0 +1,246 @@
+{
+  "status": "PASS",
+  "checks": 34,
+  "check_names": [
+    "constant nonzero control fails kappa+P at kappa12",
+    "temporal-only control has independent companion rows",
+    "temporal-only coefficient rank2",
+    "A1 real dispersion and strict all19 CW core",
+    "full native symbol equals compact implementation",
+    "transverse A1 square",
+    "all companion rows satisfy full printed CW shell",
+    "real primary-minus quadratures",
+    "kappa1 full mode by homogeneous rescaling",
+    "kappa1 strict all19 core",
+    "nonzero compact normal component",
+    "K95 diagonal signs same",
+    "orthonormal Clifford adapter 0",
+    "orthonormal Clifford adapter 1",
+    "orthonormal Clifford adapter 2",
+    "orthonormal Clifford adapter 3",
+    "orthonormal Clifford adapter 4",
+    "orthonormal Clifford adapter 5",
+    "orthonormal Clifford adapter 6",
+    "orthonormal Clifford adapter 7",
+    "orthonormal Clifford adapter 8",
+    "orthonormal Clifford adapter 9",
+    "orthonormal Clifford adapter 10",
+    "orthonormal Clifford adapter 11",
+    "orthonormal Clifford adapter 12",
+    "orthonormal Clifford adapter 13",
+    "adapter reproduces held C4(T45) normalized control",
+    "K is literal hidden: no horizontal or scalar and zero normal contraction",
+    "K is F invisible",
+    "whole CW real quadrature has nonzero hidden readout",
+    "whole CW imag quadrature has nonzero hidden readout",
+    "real quadrature full rank128 by Clifford inverse",
+    "bilinear source current first variation at zero vanishes",
+    "bilinear source current second order remains"
+  ],
+  "kappa": 12,
+  "xi": {
+    "0": "23/9",
+    "1": "1",
+    "4": "58/9"
+  },
+  "q": "36",
+  "spatial_square": "3445/81",
+  "core_margin": "529/81",
+  "minimum_temporal_square": "529/81",
+  "mode": [
+    [
+      1,
+      32,
+      "-1334/243"
+    ],
+    [
+      1,
+      33,
+      "-15341*I/6561"
+    ],
+    [
+      1,
+      34,
+      "667*I/729"
+    ],
+    [
+      1,
+      48,
+      "38686*I/6561"
+    ],
+    [
+      2,
+      32,
+      "-58/27"
+    ],
+    [
+      2,
+      33,
+      "-667*I/729"
+    ],
+    [
+      2,
+      34,
+      "29*I/81"
+    ],
+    [
+      2,
+      48,
+      "1682*I/729"
+    ],
+    [
+      16,
+      32,
+      "-448/243"
+    ],
+    [
+      16,
+      33,
+      "-5152*I/6561"
+    ],
+    [
+      16,
+      34,
+      "224*I/729"
+    ],
+    [
+      16,
+      48,
+      "12992*I/6561"
+    ],
+    [
+      32,
+      1,
+      "-1334/243"
+    ],
+    [
+      32,
+      2,
+      "58/27"
+    ],
+    [
+      32,
+      16,
+      "448/243"
+    ],
+    [
+      32,
+      17,
+      "-46*I/9"
+    ],
+    [
+      32,
+      18,
+      "2*I"
+    ]
+  ],
+  "beta": [
+    [
+      1,
+      32,
+      "-667/1458"
+    ],
+    [
+      2,
+      32,
+      "-29/162"
+    ],
+    [
+      16,
+      32,
+      "-112/729"
+    ],
+    [
+      32,
+      1,
+      "-667/1458"
+    ],
+    [
+      32,
+      2,
+      "29/162"
+    ],
+    [
+      32,
+      16,
+      "112/729"
+    ]
+  ],
+  "temporal_constant_P0": [
+    [
+      1,
+      32,
+      "1/2"
+    ]
+  ],
+  "native_feedback": {
+    "real": [
+      [
+        0,
+        0,
+        [
+          [
+            0,
+            "-1334*sqrt(2)/81"
+          ],
+          [
+            3,
+            "-58*sqrt(2)/9"
+          ],
+          [
+            17,
+            "-896/81"
+          ]
+        ]
+      ]
+    ],
+    "imag": [
+      [
+        0,
+        0,
+        [
+          [
+            1,
+            "-12992*sqrt(2)/2187"
+          ],
+          [
+            16,
+            "-28382/2187"
+          ],
+          [
+            19,
+            "-1234/243"
+          ]
+        ]
+      ]
+    ]
+  },
+  "real_feedback_inverse_denominator": "469504/2187",
+  "dependencies": {
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/observed_threshold_probe.py": "3b51f3c24aa78e4f15c13ec2210e6f12fda189f2507df0bfdd2e3d420c203a01",
+    "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+  },
+  "kappa1": {
+    "xi": {
+      "0": "23/108",
+      "1": "1/12",
+      "4": "29/54"
+    },
+    "core_margin": "529/11664",
+    "mode_scale": "1/12",
+    "feedback_scale": "1/12"
+  },
+  "probe_sha256": "12c63483e3435f896519ad8e98bd57bf567770607476ede2d6d476fb88b67368",
+  "limits": [
+    "CW connection mode and completed fermion vertex are composed at coefficient level, not identified as one source-selected background/action.",
+    "Real/imag mode amplitudes are quadratures of one full real oscillating solution, not separate constant on-shell histories.",
+    "Packet localization and tangent splitting are written arguments, not full nonlinear PDE existence or a physical-state theorem.",
+    "No O8 closure asserted for this vertex; full E1920 used.",
+    "Native fibre K95; no K77 transfer."
+  ]
+}

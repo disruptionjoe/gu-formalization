@@ -6692,6 +6692,38 @@
       "reopen_condition_ref": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
       "superseded_by": null,
       "scope_note": "Uniform small-coupling cluster result plus record observability at.01/1. No bosonic-to-fermion CW domain transfer."
+    },
+    {
+      "id": "bet-2plus1-cw-admission-2026-11-29",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+      "tested_statement": "A complete real A1 mode in the strict all19 CW core has a rank128 hidden-to-F vertex. The old constant C4(T45) control is off-shell. Under the explicitly stated product-domain/common-background hypothesis, a connection-only constraint leaves the zero-fermion tangent space unchanged because the source current is bilinear. Full coupled fermion admission remains open.",
+      "signature": {
+        "object": "CW coefficient admission, native hidden vertex and conditional zero-current tangent splitting",
+        "carrier": "Printed connection T*Y tensor End(S128), local vertex on completed E1920, heldF",
+        "convention": "K95 full real A1 mode with all companion rows; spinor-only normalized vertex; kappa12 and1",
+        "class": "K95 selected printed frozen connection equation composed locally with the completed spinor-only fermion vertex on E1920; no common coupled background or nonlinear solution is asserted.",
+        "premises": [
+          "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+          "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+          "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md"
+        ]
+      },
+      "attributed_status": "internal_T1_reviewed",
+      "status_ref": "lab/process/bet-2plus1-cw-admission.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+      "certificate_refs": [
+        "lab/process/cw-fermion-admission-certificates.json",
+        "Lean/GUFormalization/CWFermionAdmission.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/cw_fermion_admission_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+      "superseded_by": null,
+      "scope_note": "Nonabsorbed LC; coefficient counterexample not a common coupled state/growth theorem."
     }
   ]
 }

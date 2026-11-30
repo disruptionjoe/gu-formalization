@@ -541,3 +541,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-29 — Threshold and memory finite core
 
 `GUFormalization/DiracThresholdMemory.lean`: six finite projection, invisible output-injection, weak receiver, memory expansion and scalar budget statements. Native Clifford identities, four invariant-graph certificates and eight record-observability certificates remain outside Lean. Evidence: `lab/process/dirac-threshold-memory.json`.
+
+## 2026-11-29 — CW coefficient and fermion admission finite core
+
+`GUFormalization/CWFermionAdmission.lean`: seven finite bilinear, independent-admission, kernel-invariance, inverse and rational-denominator statements. The native Clifford mode/vertex and smooth-packet argument remain outside Lean; no full coupled-PDE theorem. Evidence: `lab/process/bet-2plus1-cw-admission.json`.

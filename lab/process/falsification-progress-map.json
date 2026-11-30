@@ -154,6 +154,16 @@
         "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
         "lab/process/dirac-threshold-memory.json"
       ]
+    },
+    "cw_fermion_coefficient_admission": {
+      "scope": "Nonabsorbed LC conditional K95 coefficient composition, not full coupled admission.",
+      "ESTABLISHED": "Full frozen CW admitted mode has complex-rank128 hidden vertex; constant control off-shell; conditional product-tangent admission splits.",
+      "RULED_OUT": "Automatic preservation of literal-hidden kernel by connection coefficient admission alone.",
+      "NOT_MODELED_UNDETERMINED": "Joint fermion state admission, common background, full varying-coefficient growth and memory, physical norm/current/records.",
+      "evidence": [
+        "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+        "lab/process/bet-2plus1-cw-admission.json"
+      ]
     }
   },
   "dependencies": [
@@ -3163,5 +3173,19 @@
     ],
     "next": "Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent. Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.",
     "verdict_effect": "No source, cell, canon, ledger, pillar or choice-budget change."
+  },
+  "bet_2plus1_cw_admission_2026_11_29": {
+    "status": "internal_T1_reviewed",
+    "actual_delta": "A complete real A1 mode in the strict all19 CW core has a rank128 hidden-to-F vertex. The old constant C4(T45) control is off-shell. Under the explicitly stated product-domain/common-background hypothesis, a connection-only constraint leaves the zero-fermion tangent space unchanged because the source current is bilinear. Full coupled fermion admission remains open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16--20 supplies bilinear current and a connection vertex, but not a common selected background, physical fermion admission, reality/current quotient or shared nonlinear domain for the two reconstructions."
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+      "lab/process/bet-2plus1-cw-admission.json"
+    ],
+    "next": "Counter188 returns to ordinary B selection. Compare the actual admitted periodic connection mode on the completed fermion system (first prove its interaction record, then test visible unstable response) against a specified joint state/domain map and the Gauss-Codazzi metric bridge. Reuse the tangent and coefficient exclusions; no new stationary seed or assumed continuum bath. Full CW fermion admission still requires common background, joint domain, reality/current quotient and readout. LC findings require B rederivation before scientific matrix/ledger absorption.",
+    "verdict_effect": "Nonabsorbed LC; no source, scientific-cell, canon, ledger, pillar or choice-budget change."
   }
 }
