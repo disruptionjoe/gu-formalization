@@ -915,3 +915,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-30 — Joint admission finite core
 
 `Lean/GUFormalization/JointAdmissionDefects.lean`: seven finite image/domain/graph statements. Native Clifford blocks and12x12 determinant are separately exact-probe checked, not claimed Lean formalized. Evidence: `lab/process/joint-admission-defects.json`.
+
+## 2026-12-01 — Native graph and dual-current finite core
+
+`Lean/GUFormalization/NativeGraphPreservation.lean`: six finite chart/reconstruction/tangency/annihilator and rational-witness statements. Native Clifford polynomial and analytic propagation estimates are separately checked/reviewed, not Lean PDE-certified. Evidence: `lab/process/native-graph-preservation.json`, `lab/process/native-graph-current.json`.

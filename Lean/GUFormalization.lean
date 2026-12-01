@@ -276,3 +276,5 @@ import GUFormalization.PacketResponse
 import GUFormalization.JohnViewTransfer
 
 import GUFormalization.JointAdmissionDefects
+
+import GUFormalization.NativeGraphPreservation

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": 12,
+  "check_names": [
+    "two oscillator identity",
+    "scaled first order system",
+    "skew high frequency block",
+    "unit nilpotent coupling norm squared",
+    "rank one perturbation norm squared",
+    "exact repeated-wave solution",
+    "two independent bounded envelope data",
+    "nonzero B not plain plane wave",
+    "frozen factor calibration",
+    "planted missing rolling term detected",
+    "GR comparator leading envelope first order",
+    "parameter scaling countercontrol"
+  ],
+  "estimate": "||z_Q(t)-z_0(t)|| <= exp(T+q_T/k) (q_T/k) ||z_initial||, 0<=t<=T, q_T=int_0^T(|Q|+|Qprime|).",
+  "scope": "Exact algebra plus separately reviewed logarithmic-norm/Duhamel proof; no numerical PDE or physical norm.",
+  "probe_sha256": "023cdc522be10a967ba11df157dc31072235af67678ec9bb950e73966bcdff98",
+  "dependencies": {
+    "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md": "fc54b952ada5fe4b27162d1e99fdcb3a39ae6c32423b9801b632e80bab89e609",
+    "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d"
+  }
+}

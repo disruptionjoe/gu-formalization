@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 2bd51b4b8f2070535cca60e8a43af2bb5f67ff1c
+revision_basis: d3980683dcd6286d783248690c6e8ff6be899524
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,63 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+bet_cosmology_uniform_envelope_2026_12_01:
+  status: internal_T2_reviewed
+  actual_delta: A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave
+    control for fixed rolling Q and fixed conformal interval; two envelope data survive.
+  source_bridge:
+    status: conditional
+    reason: Source does not select this reduction, physical tensor state, reference, detector or shortwave
+      validity. K95 remains GUstar; no K77 transfer.
+  evidence:
+  - explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md
+  - lab/process/bet-cosmology-uniform-envelope.json
+  next: 'Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object
+    gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing
+    its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary
+    seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and
+    physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant
+    class test. At199 preserve LC cadence.'
+  verdict_effect: No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.
+native_graph_preservation_2026_12_01:
+  status: accepted_internal_T1
+  actual_delta: The zero graph is not invariant, but an exact compressed-principal polynomial gives a
+    uniformly invertible free graph chart. Bounded actual John coefficients preserve a moving chart for
+    a common short interval independent of base frequency.
+  source_bridge:
+    status: conditional
+    reason: Owned adapted-frame vertex only; source p46 eq9.16-20 does not select the completed member,
+      initial graph, bar, function space or physical reference. K77 not rerun.
+  evidence:
+  - explorations/conditional-build/native-graph-preservation-2026-12-01.md
+  - lab/process/native-graph-preservation.json
+  next: 'Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object
+    gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing
+    its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary
+    seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and
+    physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant
+    class test. At199 preserve LC cadence.'
+  verdict_effect: No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.
+native_graph_current_2026_12_01:
+  status: accepted_internal_T1
+  actual_delta: Primal injectivity removes the old state ambiguity, but the actual first John insertion
+    fails dual-current descent on the natural cotangent quotient already at the initial graph. History-dependent
+    positive norms have compatible subspace restrictions; they do not select a physical bar or repair
+    that ambiguity.
+  source_bridge:
+    status: conditional
+    reason: Source p46 eq9.16-20 uses independent bars; identifying them with the dual of a restricted
+      state domain or with a positive Riesz map is additional structure, not supplied by the source.
+  evidence:
+  - explorations/conditional-build/native-graph-current-2026-12-01.md
+  - lab/process/native-graph-current.json
+  next: 'Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object
+    gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing
+    its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary
+    seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and
+    physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant
+    class test. At199 preserve LC cadence.'
+  verdict_effect: No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.
 joint_admission_defects_2026_11_30:
   status: accepted_internal_T1
   actual_delta: The conditional zero-fermion product tangent condition reduces to the fermion equation,

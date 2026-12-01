@@ -1,0 +1,65 @@
+{
+  "status": "internal_T2_reviewed",
+  "program_target": "BET-COSMOLOGY",
+  "basis_revision": "d3980683dcd6286d783248690c6e8ff6be899524",
+  "report": "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+  "probes": [
+    "tests/program-focus/cosmology_uniform_envelope_probe.py"
+  ],
+  "certificates": [
+    "lab/process/cosmology-uniform-envelope-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.",
+    "class_covered": "Owned leading K95 wedge reduced TT equation on an on-shell flat FLRW background with zero tensor anisotropic stress and nonzero constant alpha; real Q in W1,1 on a fixed compact conformal-time interval and positive k tending to infinity. No physical short-distance applicability asserted.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source does not select this reduction, physical tensor state, reference, detector or shortwave validity. K95 remains GUstar; no K77 transfer."
+    },
+    "next_condition": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Unchanged reduced TT metric readout; no physical state/norm/detector selected.",
+    "property_layer": "Reduced metric propagation, not physical probability or detector.",
+    "close_match": "Bounded perturbation of a skew principal oscillator; no physical amplitude law.",
+    "linkage": "Same rolling tensor Q supplies a uniform two-data envelope; state/reference/detector remain unselected.",
+    "steering_origin": "Joe Go: due LC, actual interaction preservation, current/positivity, combined compatibility; no new stationary seeds.",
+    "reuse_delta": "New uniform estimate / native graph identity / dual-current gate, respectively; prior spectrum and rank results reused.",
+    "cost_calibration": {
+      "predicted": "One bounded LC calculation followed by two linked native structural tests",
+      "actual": "Exact native certificates, finite Lean algebraic core, scoped analytic reviews; physical-object gate remains."
+    },
+    "outcomes": {
+      "uniform_envelope": "ESTABLISHED C0 finite-interval O(1/k) two-data envelope for fixed real W1,1 Q",
+      "physical_GR_transport": "NOT MODELED / UNDETERMINED; no empirical bet verdict"
+    }
+  },
+  "verification": {
+    "tier": "T2",
+    "status": "PASS_scoped_native_exact_internal_review",
+    "checks": 12,
+    "review": "lab/process/hostile-reviews/2026-12-01-native-preservation-review.md",
+    "ceiling": "Native identities exact-probe checked. Lean finite chart/current core only; analytic error/evolution estimates reviewed, not Lean PDE certification.",
+    "report_sha256": "764cf5e86e3e5ff3c1a9d1ae0875575488c16a9c9290e48615e27c577074685a",
+    "probe_sha256": "023cdc522be10a967ba11df157dc31072235af67678ec9bb950e73966bcdff98",
+    "certificate_sha256": "6deeef7ea6ca9b2dcecd5d678a465f4a947cc11d146c380a85a979313be6b38f",
+    "review_disposition": "ACCEPT at stated scope after corrections in review receipt",
+    "review_sha256": "c655c081aea6a4eb0f265e2aacf2ca6c3d74f72cc3eaca59312e8a82b52c31a7",
+    "review_corrections": [
+      "Fixed interval and fixed Q; no C1 envelope claim",
+      "L2(R3) no boundary and separate H1 core estimate",
+      "Pp is a chart, not a propagator",
+      "Native quotient-view positivity not inferred from embedded subspace restrictions",
+      "Actual insertion reconstruction and exact coefficient control",
+      "Normalized source insertion sign and explicit i-current convention"
+    ],
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "same three prior defects, none new",
+        "reverse_scaffold_direction_audit": "pre-existing missing literal active-control sentence"
+      }
+    }
+  }
+}

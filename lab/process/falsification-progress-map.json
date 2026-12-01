@@ -224,6 +224,17 @@
         "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
         "lab/process/joint-admission-defects.json"
       ]
+    },
+    "native_graph_2026_12_01": {
+      "scope": "Conditional K95 base-space completed member, actual prescribed John history through quadratic order",
+      "ESTABLISHED": "Uniform short-time moving graph; unselected positive subspace restrictions.",
+      "RULED_OUT": "Unchanged zero graph and bare insertion current on natural restricted dual for that seed.",
+      "NOT_MODELED_UNDETERMINED": "Physical bar/current, original quotient-view compatibility, common ambient joint admission.",
+      "evidence": [
+        "lab/process/bet-cosmology-uniform-envelope.json",
+        "lab/process/native-graph-preservation.json",
+        "lab/process/native-graph-current.json"
+      ]
     }
   },
   "dependencies": [
@@ -317,7 +328,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "03562adff3f48a666f71aa1bec393662e84e11a895ce63de8aab5dcb7a71c719"
+      "sha256": "6a47dd43725dcdb1620b015919f951bbd107f59e79a0dfed8bce8db4badf76bc"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -654,6 +665,30 @@
     {
       "ref": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
       "sha256": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "sha256": "764cf5e86e3e5ff3c1a9d1ae0875575488c16a9c9290e48615e27c577074685a"
+    },
+    {
+      "ref": "lab/process/cosmology-uniform-envelope-certificates.json",
+      "sha256": "6deeef7ea6ca9b2dcecd5d678a465f4a947cc11d146c380a85a979313be6b38f"
+    },
+    {
+      "ref": "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "sha256": "7e1b1ed510d484238a5db645c629dee66a34ac818d98adbcf725397c26654c75"
+    },
+    {
+      "ref": "lab/process/native-graph-preservation-certificates.json",
+      "sha256": "29dd3559191c3243d80ed48cdb9d48a627ecca5f00d52fb12a7dac2efbea447d"
+    },
+    {
+      "ref": "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "sha256": "c4ed70a32760a8f986bec2e9683d7f4dadc6e9501f7aa6e006a99182ae1fe242"
+    },
+    {
+      "ref": "lab/process/native-graph-current-certificates.json",
+      "sha256": "caa3a0c0190cecce0f0fc1b858f1406c1f5b7e604ec3af9fad0cd566cf2e7b07"
     }
   ],
   "pillars": [
@@ -3330,6 +3365,48 @@
       "lab/process/joint-admission-defects.json"
     ],
     "next": "Counter195: due LC slot first. Then priority2: specify the existing common interaction/domain operator with required base-mode enlargement, and evaluate domain preservation; no new stationary seed. Task-dependent or moving graphs remain candidates. Priority3 current and compatible local/joint positivity; priority4 combined compatibility after objects are specified. Native common-background/ambient joint-CW bridge remains open.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "bet_cosmology_uniform_envelope_2026_12_01": {
+    "status": "internal_T2_reviewed",
+    "actual_delta": "A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source does not select this reduction, physical tensor state, reference, detector or shortwave validity. K95 remains GUstar; no K77 transfer."
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "lab/process/bet-cosmology-uniform-envelope.json"
+    ],
+    "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "native_graph_preservation_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The zero graph is not invariant, but an exact compressed-principal polynomial gives a uniformly invertible free graph chart. Bounded actual John coefficients preserve a moving chart for a common short interval independent of base frequency.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Owned adapted-frame vertex only; source p46 eq9.16-20 does not select the completed member, initial graph, bar, function space or physical reference. K77 not rerun."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "lab/process/native-graph-preservation.json"
+    ],
+    "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "native_graph_current_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "Primal injectivity removes the old state ambiguity, but the actual first John insertion fails dual-current descent on the natural cotangent quotient already at the initial graph. History-dependent positive norms have compatible subspace restrictions; they do not select a physical bar or repair that ambiguity.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16-20 uses independent bars; identifying them with the dual of a restricted state domain or with a positive Riesz map is additional structure, not supplied by the source."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "lab/process/native-graph-current.json"
+    ],
+    "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
     "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
   }
 }

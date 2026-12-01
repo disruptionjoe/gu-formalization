@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": 12,
+  "check_names": [
+    "annihilator vanishes on graph",
+    "annihilator detects actual John insertion",
+    "exact native annihilator coefficient",
+    "insertion reconstructed from split",
+    "transported form conservation",
+    "positive Sylvester minors",
+    "transported form not selected",
+    "Dirac current comparator",
+    "positive norm does not imply real current",
+    "dual ambiguity countercontrol",
+    "tangent insertion control",
+    "shared positive quotient countercontrol"
+  ],
+  "actual_John_annihilator_witness": {
+    "block": [
+      0,
+      1
+    ],
+    "blade": 210,
+    "coefficient": "1/48"
+  },
+  "scope": "K95 transported imJ graph; natural dual quotient by its annihilator, unchanged actual John insertion. Not all graphs or bars.",
+  "probe_sha256": "f1de42f192c945683c031a7168dda485edcb31b4535739ce34a8cfc3739da020",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  }
+}

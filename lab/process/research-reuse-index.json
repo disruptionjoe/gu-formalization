@@ -6974,6 +6974,96 @@
       "reopen_condition_ref": "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations/items",
       "superseded_by": null,
       "scope_note": "Tier C reference-only; no scientific counter, grade, source/ledger/pillar or priority change. Each source URL, revision, hash and original grade is recorded; no sibling edits."
+    },
+    {
+      "id": "bet-cosmology-uniform-envelope-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "tested_statement": "A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.",
+      "signature": {
+        "object": "bet-cosmology-uniform-envelope",
+        "carrier": "Owned leading K95 wedge reduced TT equation on an on-shell flat FLRW background with zero tensor anisotropic stress and nonzero constant alpha; real Q in W1,1 on a fixed compact conformal-time interval and positive k tending to infinity. No physical short-distance applicability asserted.",
+        "convention": "K95 GUstar working member; physical source bridge conditional",
+        "class": "Owned leading K95 wedge reduced TT equation on an on-shell flat FLRW background with zero tensor anisotropic stress and nonzero constant alpha; real Q in W1,1 on a fixed compact conformal-time interval and positive k tending to infinity. No physical short-distance applicability asserted.",
+        "premises": [
+          "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+          "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "internal_T2_reviewed",
+      "status_ref": "lab/process/bet-cosmology-uniform-envelope.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/cosmology-uniform-envelope-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_uniform_envelope_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "No physical selection or source/pillar verdict; exact stated branch/domain only."
+    },
+    {
+      "id": "native-graph-preservation-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "tested_statement": "The zero graph is not invariant, but an exact compressed-principal polynomial gives a uniformly invertible free graph chart. Bounded actual John coefficients preserve a moving chart for a common short interval independent of base frequency.",
+      "signature": {
+        "object": "native-graph-preservation",
+        "carrier": "GUstar K95 completed complex E1920 base-space fermion member with prescribed finite John histories through quadratic connection order; L2 in three held base spatial variables, finite regular time interval. No ambient normal-jet lift or physical admission asserted.",
+        "convention": "K95 GUstar working member; physical source bridge conditional",
+        "class": "GUstar K95 completed complex E1920 base-space fermion member with prescribed finite John histories through quadratic connection order; L2 in three held base spatial variables, finite regular time interval. No ambient normal-jet lift or physical admission asserted.",
+        "premises": [
+          "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+          "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+          "explorations/conditional-build/fermion-instability-origin-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/native-graph-preservation.json",
+      "source_bridge_ref": "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/native-graph-preservation-certificates.json",
+        "Lean/GUFormalization/NativeGraphPreservation.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_graph_preservation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "No physical selection or source/pillar verdict; exact stated branch/domain only."
+    },
+    {
+      "id": "native-graph-current-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "tested_statement": "Primal injectivity removes the old state ambiguity, but the actual first John insertion fails dual-current descent on the natural cotangent quotient already at the initial graph. History-dependent positive norms have compatible subspace restrictions; they do not select a physical bar or repair that ambiguity.",
+      "signature": {
+        "object": "native-graph-current",
+        "carrier": "GUstar K95 transported imJ graph of native-graph-preservation, natural dual quotient by the graph annihilator, unchanged completed native John insertion. One existing seed graph, not every moving domain or physical bar law.",
+        "convention": "K95 GUstar working member; physical source bridge conditional",
+        "class": "GUstar K95 transported imJ graph of native-graph-preservation, natural dual quotient by the graph annihilator, unchanged completed native John insertion. One existing seed graph, not every moving domain or physical bar law.",
+        "premises": [
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+          "explorations/conditional-build/moving-view-current-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/native-graph-current.json",
+      "source_bridge_ref": "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/native-graph-current-certificates.json",
+        "Lean/GUFormalization/NativeGraphPreservation.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_graph_current_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "No physical selection or source/pillar verdict; exact stated branch/domain only."
     }
   ]
 }

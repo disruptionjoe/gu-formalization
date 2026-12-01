@@ -1,0 +1,72 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "d3980683dcd6286d783248690c6e8ff6be899524",
+  "report": "explorations/conditional-build/native-graph-current-2026-12-01.md",
+  "probes": [
+    "tests/program-focus/native_graph_current_probe.py"
+  ],
+  "certificates": [
+    "lab/process/native-graph-current-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Primal injectivity removes the old state ambiguity, but the actual first John insertion fails dual-current descent on the natural cotangent quotient already at the initial graph. History-dependent positive norms have compatible subspace restrictions; they do not select a physical bar or repair that ambiguity.",
+    "class_covered": "GUstar K95 transported imJ graph of native-graph-preservation, natural dual quotient by the graph annihilator, unchanged completed native John insertion. One existing seed graph, not every moving domain or physical bar law.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16-20 uses independent bars; identifying them with the dual of a restricted state domain or with a positive Riesz map is additional structure, not supplied by the source."
+    },
+    "next_condition": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "No positive global observer; same shared injective domain and independent barred restriction, with partial/moving alternatives retained.",
+    "property_layer": "Shared coefficient domain/current; auxiliary subspace positivity is not native quotient-view positivity.",
+    "close_match": "Graph transport, cotangent restriction and transported metric; explicit maps and missing source bridges.",
+    "linkage": "M/J/H/X and actual John vertices give information, uniform local evolution and a dual-current obstruction; no K1 commit, K3 scale or K4 physical norm.",
+    "steering_origin": "Joe Go: due LC, actual interaction preservation, current/positivity, combined compatibility; no new stationary seeds.",
+    "reuse_delta": "New uniform estimate / native graph identity / dual-current gate, respectively; prior spectrum and rank results reused.",
+    "cost_calibration": {
+      "predicted": "One bounded LC calculation followed by two linked native structural tests",
+      "actual": "Exact native certificates, finite Lean algebraic core, scoped analytic reviews; physical-object gate remains."
+    },
+    "outcomes": {
+      "dual_current": "RULED OUT unchanged insertion on natural cotangent quotient at the transported imJ seed",
+      "auxiliary_positivity": "ESTABLISHED unselected transported forms and compatible embedded-subspace restrictions",
+      "native_view_positivity": "NOT MODELED / UNDETERMINED for original quotient views and physical bar",
+      "combined": "No candidate in this same seed class meets unchanged dual current; other domains/extensions remain open"
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_native_exact_internal_review_Lean_finite_core",
+    "checks": 12,
+    "review": "lab/process/hostile-reviews/2026-12-01-native-preservation-review.md",
+    "ceiling": "Native identities exact-probe checked. Lean finite chart/current core only; analytic error/evolution estimates reviewed, not Lean PDE certification.",
+    "lean_finite_statements": 6,
+    "report_sha256": "c4ed70a32760a8f986bec2e9683d7f4dadc6e9501f7aa6e006a99182ae1fe242",
+    "probe_sha256": "f1de42f192c945683c031a7168dda485edcb31b4535739ce34a8cfc3739da020",
+    "certificate_sha256": "caa3a0c0190cecce0f0fc1b858f1406c1f5b7e604ec3af9fad0cd566cf2e7b07",
+    "lean_sha256": "7184c9e1c730f4c8cd2a0981828255d5c84625eb02f01e3b3dedf702e844d3aa",
+    "review_disposition": "ACCEPT at stated scope after corrections in review receipt",
+    "review_sha256": "c655c081aea6a4eb0f265e2aacf2ca6c3d74f72cc3eaca59312e8a82b52c31a7",
+    "review_corrections": [
+      "Fixed interval and fixed Q; no C1 envelope claim",
+      "L2(R3) no boundary and separate H1 core estimate",
+      "Pp is a chart, not a propagator",
+      "Native quotient-view positivity not inferred from embedded subspace restrictions",
+      "Actual insertion reconstruction and exact coefficient control",
+      "Normalized source insertion sign and explicit i-current convention"
+    ],
+    "lean_command": "lake env lean -j1 <isolated>/Lean/GUFormalization/NativeGraphPreservation.lean",
+    "axiom_receipt": "annihilator_current_obstruction and insertion_tangency_iff: [propext, Quot.sound]. Other finite statements compile in the same file; no sorry or custom axioms.",
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "same three prior defects, none new",
+        "reverse_scaffold_direction_audit": "pre-existing missing literal active-control sentence"
+      }
+    }
+  },
+  "lean": "Lean/GUFormalization/NativeGraphPreservation.lean"
+}

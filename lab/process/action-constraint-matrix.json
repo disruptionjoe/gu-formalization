@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 105,
+      "runs": 107,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 195,
+    "count": 198,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4523,6 +4523,33 @@
       "counter_after": 195,
       "lane": "LB-CLASS",
       "selection": "Authorized owned joint-view bridge discriminator, no stationary seed or physical rule."
+    },
+    {
+      "date": "2026-12-01",
+      "authority": "joe_direct_chat_go_native_preservation",
+      "item": "bet-cosmology-uniform-envelope",
+      "counter_before": 195,
+      "counter_after": 196,
+      "lane": "LC-BETS",
+      "selection": "Authorized scientific sequence; due LC then same-object preservation/current, no adopted physical rule."
+    },
+    {
+      "date": "2026-12-01",
+      "authority": "joe_direct_chat_go_native_preservation",
+      "item": "native-graph-preservation",
+      "counter_before": 196,
+      "counter_after": 197,
+      "lane": "LB-CLASS",
+      "selection": "Authorized scientific sequence; due LC then same-object preservation/current, no adopted physical rule."
+    },
+    {
+      "date": "2026-12-01",
+      "authority": "joe_direct_chat_go_native_preservation",
+      "item": "native-graph-current",
+      "counter_before": 197,
+      "counter_after": 198,
+      "lane": "LB-CLASS",
+      "selection": "Authorized scientific sequence; due LC then same-object preservation/current, no adopted physical rule."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -7919,6 +7946,15 @@
           "signature": "geometric countercontrol general, instantiated at9,5"
         }
       }
+    },
+    "native_preservation_2026_12_01": {
+      "status": "consumed_at_scoped_physical_object_gate",
+      "evidence": [
+        "lab/process/bet-cosmology-uniform-envelope.json",
+        "lab/process/native-graph-preservation.json",
+        "lab/process/native-graph-current.json"
+      ],
+      "remaining": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence."
     }
   },
   "priority_follow_through_2026_11_25": {
@@ -9051,6 +9087,48 @@
       "lab/process/joint-admission-defects.json"
     ],
     "next": "Counter195: due LC slot first. Then priority2: specify the existing common interaction/domain operator with required base-mode enlargement, and evaluate domain preservation; no new stationary seed. Task-dependent or moving graphs remain candidates. Priority3 current and compatible local/joint positivity; priority4 combined compatibility after objects are specified. Native common-background/ambient joint-CW bridge remains open.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "bet_cosmology_uniform_envelope_2026_12_01": {
+    "status": "internal_T2_reviewed",
+    "actual_delta": "A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source does not select this reduction, physical tensor state, reference, detector or shortwave validity. K95 remains GUstar; no K77 transfer."
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "lab/process/bet-cosmology-uniform-envelope.json"
+    ],
+    "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "native_graph_preservation_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The zero graph is not invariant, but an exact compressed-principal polynomial gives a uniformly invertible free graph chart. Bounded actual John coefficients preserve a moving chart for a common short interval independent of base frequency.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Owned adapted-frame vertex only; source p46 eq9.16-20 does not select the completed member, initial graph, bar, function space or physical reference. K77 not rerun."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "lab/process/native-graph-preservation.json"
+    ],
+    "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "native_graph_current_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "Primal injectivity removes the old state ambiguity, but the actual first John insertion fails dual-current descent on the natural cotangent quotient already at the initial graph. History-dependent positive norms have compatible subspace restrictions; they do not select a physical bar or repair that ambiguity.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16-20 uses independent bars; identifying them with the dual of a restricted state domain or with a positive Riesz map is additional structure, not supplied by the source."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "lab/process/native-graph-current.json"
+    ],
+    "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
     "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
   }
 }

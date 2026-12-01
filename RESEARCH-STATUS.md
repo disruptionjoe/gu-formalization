@@ -16,6 +16,16 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-01 — Uniform propagation, moving admission and dual-current limit
+
+[Result](explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md) · [Evidence](lab/process/bet-cosmology-uniform-envelope.json). A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.
+
+[Result](explorations/conditional-build/native-graph-preservation-2026-12-01.md) · [Evidence](lab/process/native-graph-preservation.json). The zero graph is not invariant, but an exact compressed-principal polynomial gives a uniformly invertible free graph chart. Bounded actual John coefficients preserve a moving chart for a common short interval independent of base frequency.
+
+[Result](explorations/conditional-build/native-graph-current-2026-12-01.md) · [Evidence](lab/process/native-graph-current.json). Primal injectivity removes the old state ambiguity, but the actual first John insertion fails dual-current descent on the natural cotangent quotient already at the initial graph. History-dependent positive norms have compatible subspace restrictions; they do not select a physical bar or repair that ambiguity.
+
+No source, ledger or pillar change. Native quotient-view positivity remains undetermined. Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.
+
 ## 2026-11-30 — Joint admission and the exact common-domain requirement
 
 [Result](explorations/conditional-build/joint-admission-defects-2026-11-30.md) · [Evidence](lab/process/joint-admission-defects.json). The conditional zero-fermion product tangent condition reduces to the fermion equation, whose completed finite-order Cauchy problem admits every initial coefficient. The three defects therefore persist in that class. Any restricted domain decoding all three from the unchanged augmented summary must make that summary injective on the admitted data; a linear domain retaining every summary value has codimension384 and is a graph. No source, ledger or pillar verdict change. Counter195: due LC slot first. Then priority2: specify the existing common interaction/domain operator with required base-mode enlargement, and evaluate domain preservation; no new stationary seed. Task-dependent or moving graphs remain candidates. Priority3 current and compatible local/joint positivity; priority4 combined compatibility after objects are specified. Native common-background/ambient joint-CW bridge remains open.
