@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "notice": "GENERATED READING AID — no authority or new acceptance. Query labels, grouping and suggested dependencies are editorial, not proved implications. OWNED means recorded at the source scope and grade, not SOURCE-selected physics. Mixed outcomes stay mixed. UNVERIFIED means this selector has no verified evidence, not that no candidate exists anywhere. Stored next tests are owner-local history, not current work selection.",
   "generator": "scripts/rule_layer_view.py",
-  "generator_sha256": "831e13ec571fcc4a0afb58360cf3874ea44e3dfe9cd71feec4285decbcbd2b6a",
+  "generator_sha256": "f8753d04054ef6f2b5d8e896060d954d6484c422ff77fe5b5a8630a4dd38f13b",
   "refresh": "python scripts/rule_layer_view.py --write; --check checks freshness. python scripts/research_context.py --rule-layers always reads live owners.",
   "coverage": "Curated seed queries plus cited successor results. Counts measure documentation coverage, not probability, completeness or scientific strength. No new ledger authority.",
   "layers": {
@@ -44,8 +44,8 @@
       "unverified_rows": 2
     },
     "L5": {
-      "rows": 14,
-      "cited_rows": 13,
+      "rows": 15,
+      "cited_rows": 14,
       "unverified_rows": 1
     },
     "L6": {
@@ -1185,7 +1185,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -3054,7 +3054,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -3267,7 +3267,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -3968,7 +3968,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -4346,7 +4346,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -4449,7 +4449,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -5025,7 +5025,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -5207,7 +5207,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -5430,7 +5430,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -5621,7 +5621,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -6572,7 +6572,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -7076,7 +7076,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -7254,7 +7254,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -7477,7 +7477,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -7706,7 +7706,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -7876,7 +7876,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -8058,7 +8058,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -8241,7 +8241,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -8405,7 +8405,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -8563,7 +8563,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -8718,7 +8718,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -8858,7 +8858,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -9026,7 +9026,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -9128,6 +9128,364 @@
       ]
     },
     {
+      "id": "L5.15",
+      "layer": "L5",
+      "query": "Gossip-about-gossip DAG + metastable finality (L5/L6; partial order only)",
+      "type": "comparator",
+      "depends_on": [
+        "L5.4",
+        "L5.6",
+        "L6.1",
+        "R.3"
+      ],
+      "query_note": "CANDIDATE comparator only; six tests gated on native causal record/history maps. T588 scope, task-specific information costs and physical/protocol finality remain distinct; no priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/dag_metastable_finality_comparator",
+          "line": null,
+          "statement": {
+            "status": "comparator_proposal",
+            "type": "comparator",
+            "track": "GU*",
+            "tier": "T3",
+            "scientific_credit": 0,
+            "basis_revision": "b34484660f95d8b0b7de3f2baff56421edbdbf97",
+            "layers_touched": [
+              "L5",
+              "L6"
+            ],
+            "steering_origin": "Joe direct chat 2026-11-30: add one comparator row now; six tests deferred until native causal record-update maps exist; do not reprioritize.",
+            "statement": "Gossip-about-gossip DAG for shared causal histories plus metastable amplification as a candidate commit mechanism. Partial physical order only; no observable global tick or adoption of either protocol as physics.",
+            "class_covered": "K95 (9,5) GU* working premise and the held coefficient record/intervention classes only. Protocol statements have no GU signature; no K77 transfer or source-selected events, messages, state domain, physical positivity or finality follows.",
+            "source_bridge": {
+              "status": "absent",
+              "reason": "Finite algebraic joint-record adapters exist; a native physical causal-history update/composition and persistent-commit law is not supplied. BFT honesty, authentication, randomness, sampling and decision thresholds have no identified GU counterparts."
+            },
+            "routing_notice": "GU-COMPARATOR-ROUTING — scope before inference. INTERNAL_STRUCTURAL_ONLY: protocol and sibling results bind their declared objects; no source-GU claim or rule is adopted without a typed bridge.",
+            "owned_references": [
+              {
+                "commit": "99ebe1ea46d416a21f749f652c907d8222e6cf62",
+                "path": "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+                "locus": "sections4-5: admission and native graph preservation",
+                "sha256": "21985b3e4a751cf0123533ba4fc8c9f694131f347688be573ac9d214ec11e2df"
+              },
+              {
+                "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+                "path": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+                "locus": "sections3-5: joint update, kernel preservation and single-response rank128",
+                "sha256": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203"
+              },
+              {
+                "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+                "path": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+                "locus": "three-response separation and fixed-refinement injectivity",
+                "sha256": "adaef05858ef350513426a96eb5bf12dd6469a3549c74cf221458c982b4371b9"
+              },
+              {
+                "commit": "8437fd0eaba55a435aae35cfe643ae1acd311905",
+                "path": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+                "locus": "held O8/F cluster and off-shell-control scope",
+                "sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268"
+              },
+              {
+                "commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
+                "path": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+                "locus": "principal versus lower-order growth",
+                "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c"
+              }
+            ],
+            "literature": [
+              {
+                "type": "LITERATURE",
+                "citation": "Leemon Baird, The Swirlds Hashgraph Consensus Algorithm: Fair, Fast, Byzantine Fault Tolerance, SWIRLDS-TR-2016-01 (May31 2016; hosted revision March18 2018), sections2,4-5, Figures2,7.",
+                "url": "https://www.hashgraph.com/wp-content/uploads/2024/09/SWIRLDS-TR-2016-01.pdf",
+                "verified_scope": "Events hash self/other parents; a shared authenticated history permits local virtual-vote computation. Asynchronous leaderless BFT assumes fewer than one-third Byzantine members, eventual delivery and cryptographic validity. The algorithm also orders consensus events using round received, median consensus timestamp and a tie-breaker. No instantaneous remote agreement: histories must arrive. Removing the total-order stage does not automatically inherit the original proof."
+              },
+              {
+                "type": "LITERATURE",
+                "citation": "Team Rocket, Snowflake to Avalanche: A Novel Metastable Consensus Protocol Family for Cryptocurrencies, revision05/16/2018, sections1-3 and Figures1-3.",
+                "url": "https://assets.ctfassets.net/xwo28v1qbyr0/CCMPhMqQM0kKMKyyiq0sE/d55ade6e3ea5294f3fdb913647630246/avalanche-consensus.pdf",
+                "verified_scope": "Random subsampling and thresholded support amplify preference; Snowflake/Snowball add persistence/confidence criteria. Safety is probabilistic under specified parameters and adversarial assumptions; the initial Slush illustration is not itself Byzantine tolerant. Protocol acceptance is not thermodynamic irreversibility or a native saturating GU field equation.",
+                "later_lineage": "https://arxiv.org/abs/1906.08936v2 (submitted2019, revised2020); not conflated with the2018 draft or current implementations."
+              }
+            ],
+            "frozen_sibling_reuse": {
+              "owner": "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations",
+              "items": [
+                "A4",
+                "A6",
+                "A7",
+                "A8",
+                "A9"
+              ],
+              "custody": "Reuse exact pinned revisions, source hashes, loci and original grades in those entries; no sibling status promotion.",
+              "T588_R1": "T588 excludes the readable universal commit-tick/proper-time contract, not every algorithmic total order. R1 remains open. Partial-order-only is the declared design restriction here; unobservable computational linear extensions require an observable-invariance proof.",
+              "T19_T60": "Restricted-access finite witnesses are comparators for shared-history computation, not a universal self-certification theorem.",
+              "T110_H7": "Finite permutation-orbit monotonicity is a narrow obstruction. Price the physical reverse operation, environment/resources, coarse-graining and admissibility; a continuum is neither proved universally necessary nor sufficient."
+            },
+            "mapping_hypotheses": [
+              "DAG ancestry -> recoverable causal dependencies of growing or moving records. Historical H-F4 remains a candidate; an idempotent retraction is not an involution.",
+              "Virtual voting -> target agreement computable from already delivered shared history. Count history transmission/storage, not only vote messages; shared history cannot manufacture missing independent intervention data.",
+              "Records of records -> redundant access, not yet quantum Darwinism or a physical decoherence channel. Need the record/observable map.",
+              "Metastability -> bounded amplification plus saturation and persistence, each independently checked. Protocol finality and physical irreversibility are different objects."
+            ],
+            "scope_corrections": [
+              "b9a0e526 owns kernel preservation for two noncommuting generators. Its128 complex linear coordinates are necessary/sufficient for one specified response. ffb3262e separates384 hidden coordinates with three targets and forces injectivity for that fixed-refinement family; neither result proves that records must grow or gives a universal128-per-interaction cost.",
+              "The approximately0.735 growth rate is the held8437fd0e O8/F cluster, in dimensionless units and a particular control class.8f618ab8 locates lower-order growth separately from unbounded principal growth; it does not establish that number as a uniform residual bound.",
+              "Connection CW admission does not automatically restrict fermions or tame their lower-order growth. A proved common admission/domain map is a prerequisite, not an assumed success."
+            ],
+            "pending_tests": [
+              {
+                "id": 1,
+                "name": "Causal DAG",
+                "status": "deferred",
+                "test": "Specify native record/history updates, admissible histories and recoverable dependence maps. Prove acyclicity and causal compatibility, without imposing DAG structure merely by naming it.",
+                "kill": "No recoverable causal-past structure in the declared update class closes that DAG realization."
+              },
+              {
+                "id": 2,
+                "name": "History-conditioned information",
+                "status": "deferred",
+                "test": "Hold task, interventions and domain fixed. In a finite linear history model W with known record/history S and target R, compare rank(R restricted to ker S) before/after augmentation; stack targets for a joint task. Price the information already communicated and retained in history.",
+                "survive": "Lower additional information or zero for a specified task, with an exact decoder and full cost accounting.",
+                "kill": "Unchanged cost closes the tested history-compression benefit, not every causal-history or commit model."
+              },
+              {
+                "id": 3,
+                "name": "Partial physical order",
+                "status": "deferred",
+                "test": "Leave spacelike-separated records physically unordered; compare shared observables under arbitrary admissible linear extensions.",
+                "kill": "Observable agreement requires a privileged total order. This excludes the declared partial-order comparator, not all GU."
+              },
+              {
+                "id": 4,
+                "name": "Bounded saturating amplification",
+                "status": "deferred",
+                "test": "First prove the fine-scale admission bridge for the same coupled sector. Then bound residual growth uniformly on a stated domain/interval and test owned nonlinear terms for saturation to discrete attracting outcomes versus a tuned stable manifold.",
+                "kill": "Unbounded growth or no saturation in the specified owned class. A finite sampled rate or a threshold chosen to decide is insufficient."
+              },
+              {
+                "id": 5,
+                "name": "Physical persistence",
+                "status": "deferred",
+                "test": "Check persistence under further admitted interactions and matched formation/reversal resources, stating noise, openness, environment and recurrence assumptions. Apply existing TaF reverse-edge/absorber screens.",
+                "kill": "A matched admitted reversal defeats the claimed persistence. Finite-time robustness must not be reported as absolute irreversible finality."
+              },
+              {
+                "id": 6,
+                "name": "CompletionClass absorption",
+                "status": "deferred",
+                "test": "Freeze observable/intervention/resource contract and audit all11 TI primitives with product/sequential composition. boundary_condition, stochastic_seed and observer_information_access are possible typings, not certificates.",
+                "outcome": "Verifier-backed absorption or SURVIVES_BOUNDED_COMPLETION_CLASS; unresolved primitives remain INCOMPLETE_NULL_CLASS. Neither non-absorption nor protocol analogy establishes physics."
+              }
+            ],
+            "three_state": {
+              "ESTABLISHED": "Only source attribution and existing scoped record/information results are reused; one comparator and six deferred tests are recorded.",
+              "RULED_OUT": "No new scientific exclusion. Physical total-order dependence is outside this declared comparator by design, not a newly proved TaF/GU theorem.",
+              "NOT_MODELED_UNDETERMINED": "Native causal record/history law, physical BFT counterparts, shared-history compression, common admission, saturating discrete commit, persistence and CompletionClass outcome."
+            },
+            "next_condition": "Activate tests only when a native causal record/history update map and its state/domain/intervention contract exist; ordinary scheduling/ranking then applies. Existing algebraic adapters alone do not meet the physical gate.",
+            "linkage": "One proposed history structure could serve L5 agreement and L6 commit; no shared physical object, co-delivered arrow/positivity/scale or out-of-sample consequence is established.",
+            "priority_effect": "None. Counter195 and due LC slot, then actual-interaction admission preservation, current/compatible positivity and combined classification remain unchanged.",
+            "validation": "T3 attribution, frozen-pointer and generated-view checks only. No scientific test, new physical rule or protocol implementation."
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "status": "comparator_proposal",
+          "type": "comparator",
+          "track": "GU*",
+          "tier": "T3",
+          "scientific_credit": 0,
+          "basis_revision": "b34484660f95d8b0b7de3f2baff56421edbdbf97",
+          "layers_touched": [
+            "L5",
+            "L6"
+          ],
+          "steering_origin": "Joe direct chat 2026-11-30: add one comparator row now; six tests deferred until native causal record-update maps exist; do not reprioritize.",
+          "statement": "Gossip-about-gossip DAG for shared causal histories plus metastable amplification as a candidate commit mechanism. Partial physical order only; no observable global tick or adoption of either protocol as physics.",
+          "class_covered": "K95 (9,5) GU* working premise and the held coefficient record/intervention classes only. Protocol statements have no GU signature; no K77 transfer or source-selected events, messages, state domain, physical positivity or finality follows.",
+          "source_bridge": {
+            "status": "absent",
+            "reason": "Finite algebraic joint-record adapters exist; a native physical causal-history update/composition and persistent-commit law is not supplied. BFT honesty, authentication, randomness, sampling and decision thresholds have no identified GU counterparts."
+          },
+          "routing_notice": "GU-COMPARATOR-ROUTING — scope before inference. INTERNAL_STRUCTURAL_ONLY: protocol and sibling results bind their declared objects; no source-GU claim or rule is adopted without a typed bridge.",
+          "owned_references": [
+            {
+              "commit": "99ebe1ea46d416a21f749f652c907d8222e6cf62",
+              "path": "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+              "locus": "sections4-5: admission and native graph preservation",
+              "sha256": "21985b3e4a751cf0123533ba4fc8c9f694131f347688be573ac9d214ec11e2df"
+            },
+            {
+              "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+              "path": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+              "locus": "sections3-5: joint update, kernel preservation and single-response rank128",
+              "sha256": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203"
+            },
+            {
+              "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+              "path": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+              "locus": "three-response separation and fixed-refinement injectivity",
+              "sha256": "adaef05858ef350513426a96eb5bf12dd6469a3549c74cf221458c982b4371b9"
+            },
+            {
+              "commit": "8437fd0eaba55a435aae35cfe643ae1acd311905",
+              "path": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+              "locus": "held O8/F cluster and off-shell-control scope",
+              "sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268"
+            },
+            {
+              "commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
+              "path": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+              "locus": "principal versus lower-order growth",
+              "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c"
+            }
+          ],
+          "literature": [
+            {
+              "type": "LITERATURE",
+              "citation": "Leemon Baird, The Swirlds Hashgraph Consensus Algorithm: Fair, Fast, Byzantine Fault Tolerance, SWIRLDS-TR-2016-01 (May31 2016; hosted revision March18 2018), sections2,4-5, Figures2,7.",
+              "url": "https://www.hashgraph.com/wp-content/uploads/2024/09/SWIRLDS-TR-2016-01.pdf",
+              "verified_scope": "Events hash self/other parents; a shared authenticated history permits local virtual-vote computation. Asynchronous leaderless BFT assumes fewer than one-third Byzantine members, eventual delivery and cryptographic validity. The algorithm also orders consensus events using round received, median consensus timestamp and a tie-breaker. No instantaneous remote agreement: histories must arrive. Removing the total-order stage does not automatically inherit the original proof."
+            },
+            {
+              "type": "LITERATURE",
+              "citation": "Team Rocket, Snowflake to Avalanche: A Novel Metastable Consensus Protocol Family for Cryptocurrencies, revision05/16/2018, sections1-3 and Figures1-3.",
+              "url": "https://assets.ctfassets.net/xwo28v1qbyr0/CCMPhMqQM0kKMKyyiq0sE/d55ade6e3ea5294f3fdb913647630246/avalanche-consensus.pdf",
+              "verified_scope": "Random subsampling and thresholded support amplify preference; Snowflake/Snowball add persistence/confidence criteria. Safety is probabilistic under specified parameters and adversarial assumptions; the initial Slush illustration is not itself Byzantine tolerant. Protocol acceptance is not thermodynamic irreversibility or a native saturating GU field equation.",
+              "later_lineage": "https://arxiv.org/abs/1906.08936v2 (submitted2019, revised2020); not conflated with the2018 draft or current implementations."
+            }
+          ],
+          "frozen_sibling_reuse": {
+            "owner": "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations",
+            "items": [
+              "A4",
+              "A6",
+              "A7",
+              "A8",
+              "A9"
+            ],
+            "custody": "Reuse exact pinned revisions, source hashes, loci and original grades in those entries; no sibling status promotion.",
+            "T588_R1": "T588 excludes the readable universal commit-tick/proper-time contract, not every algorithmic total order. R1 remains open. Partial-order-only is the declared design restriction here; unobservable computational linear extensions require an observable-invariance proof.",
+            "T19_T60": "Restricted-access finite witnesses are comparators for shared-history computation, not a universal self-certification theorem.",
+            "T110_H7": "Finite permutation-orbit monotonicity is a narrow obstruction. Price the physical reverse operation, environment/resources, coarse-graining and admissibility; a continuum is neither proved universally necessary nor sufficient."
+          },
+          "mapping_hypotheses": [
+            "DAG ancestry -> recoverable causal dependencies of growing or moving records. Historical H-F4 remains a candidate; an idempotent retraction is not an involution.",
+            "Virtual voting -> target agreement computable from already delivered shared history. Count history transmission/storage, not only vote messages; shared history cannot manufacture missing independent intervention data.",
+            "Records of records -> redundant access, not yet quantum Darwinism or a physical decoherence channel. Need the record/observable map.",
+            "Metastability -> bounded amplification plus saturation and persistence, each independently checked. Protocol finality and physical irreversibility are different objects."
+          ],
+          "scope_corrections": [
+            "b9a0e526 owns kernel preservation for two noncommuting generators. Its128 complex linear coordinates are necessary/sufficient for one specified response. ffb3262e separates384 hidden coordinates with three targets and forces injectivity for that fixed-refinement family; neither result proves that records must grow or gives a universal128-per-interaction cost.",
+            "The approximately0.735 growth rate is the held8437fd0e O8/F cluster, in dimensionless units and a particular control class.8f618ab8 locates lower-order growth separately from unbounded principal growth; it does not establish that number as a uniform residual bound.",
+            "Connection CW admission does not automatically restrict fermions or tame their lower-order growth. A proved common admission/domain map is a prerequisite, not an assumed success."
+          ],
+          "pending_tests": [
+            {
+              "id": 1,
+              "name": "Causal DAG",
+              "status": "deferred",
+              "test": "Specify native record/history updates, admissible histories and recoverable dependence maps. Prove acyclicity and causal compatibility, without imposing DAG structure merely by naming it.",
+              "kill": "No recoverable causal-past structure in the declared update class closes that DAG realization."
+            },
+            {
+              "id": 2,
+              "name": "History-conditioned information",
+              "status": "deferred",
+              "test": "Hold task, interventions and domain fixed. In a finite linear history model W with known record/history S and target R, compare rank(R restricted to ker S) before/after augmentation; stack targets for a joint task. Price the information already communicated and retained in history.",
+              "survive": "Lower additional information or zero for a specified task, with an exact decoder and full cost accounting.",
+              "kill": "Unchanged cost closes the tested history-compression benefit, not every causal-history or commit model."
+            },
+            {
+              "id": 3,
+              "name": "Partial physical order",
+              "status": "deferred",
+              "test": "Leave spacelike-separated records physically unordered; compare shared observables under arbitrary admissible linear extensions.",
+              "kill": "Observable agreement requires a privileged total order. This excludes the declared partial-order comparator, not all GU."
+            },
+            {
+              "id": 4,
+              "name": "Bounded saturating amplification",
+              "status": "deferred",
+              "test": "First prove the fine-scale admission bridge for the same coupled sector. Then bound residual growth uniformly on a stated domain/interval and test owned nonlinear terms for saturation to discrete attracting outcomes versus a tuned stable manifold.",
+              "kill": "Unbounded growth or no saturation in the specified owned class. A finite sampled rate or a threshold chosen to decide is insufficient."
+            },
+            {
+              "id": 5,
+              "name": "Physical persistence",
+              "status": "deferred",
+              "test": "Check persistence under further admitted interactions and matched formation/reversal resources, stating noise, openness, environment and recurrence assumptions. Apply existing TaF reverse-edge/absorber screens.",
+              "kill": "A matched admitted reversal defeats the claimed persistence. Finite-time robustness must not be reported as absolute irreversible finality."
+            },
+            {
+              "id": 6,
+              "name": "CompletionClass absorption",
+              "status": "deferred",
+              "test": "Freeze observable/intervention/resource contract and audit all11 TI primitives with product/sequential composition. boundary_condition, stochastic_seed and observer_information_access are possible typings, not certificates.",
+              "outcome": "Verifier-backed absorption or SURVIVES_BOUNDED_COMPLETION_CLASS; unresolved primitives remain INCOMPLETE_NULL_CLASS. Neither non-absorption nor protocol analogy establishes physics."
+            }
+          ],
+          "three_state": {
+            "ESTABLISHED": "Only source attribution and existing scoped record/information results are reused; one comparator and six deferred tests are recorded.",
+            "RULED_OUT": "No new scientific exclusion. Physical total-order dependence is outside this declared comparator by design, not a newly proved TaF/GU theorem.",
+            "NOT_MODELED_UNDETERMINED": "Native causal record/history law, physical BFT counterparts, shared-history compression, common admission, saturating discrete commit, persistence and CompletionClass outcome."
+          },
+          "next_condition": "Activate tests only when a native causal record/history update map and its state/domain/intervention contract exist; ordinary scheduling/ranking then applies. Existing algebraic adapters alone do not meet the physical gate.",
+          "linkage": "One proposed history structure could serve L5 agreement and L6 commit; no shared physical object, co-delivered arrow/positivity/scale or out-of-sample consequence is established.",
+          "priority_effect": "None. Counter195 and due LC slot, then actual-interaction admission preservation, current/compatible positivity and combined classification remain unchanged.",
+          "validation": "T3 attribution, frozen-pointer and generated-view checks only. No scientific test, new physical rule or protocol implementation."
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
       "id": "L7.10",
       "layer": "L7",
       "query": "Sibling B4: Influence-weighted count and Lambda",
@@ -9192,7 +9550,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -9343,7 +9701,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+          "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
         }
       ],
       "evidence_complete": true,
@@ -9720,7 +10078,7 @@
       "sha256": "9b3c2edb81f231f0d1d04fd8a70bbfdb26e9b7146cb193fa30eb496aab7d7945"
     },
     "lab/process/layer-aware-observer-synthesis.json": {
-      "sha256": "6a97ded22d956b0a141885f1c3174eee8d46d8c9d51e9e3f23c4a15004db19c4"
+      "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
     },
     "lab/process/moving-view-current.json": {
       "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437"
