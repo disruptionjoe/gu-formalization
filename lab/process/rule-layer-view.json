@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "notice": "GENERATED READING AID — no authority or new acceptance. Query labels, grouping and suggested dependencies are editorial, not proved implications. OWNED means recorded at the source scope and grade, not SOURCE-selected physics. Mixed outcomes stay mixed. UNVERIFIED means this selector has no verified evidence, not that no candidate exists anywhere. Stored next tests are owner-local history, not current work selection.",
   "generator": "scripts/rule_layer_view.py",
-  "generator_sha256": "ac6ea17117e9b680f69e308f05bbb706b760757d724b8fa4411c9caf8632715d",
+  "generator_sha256": "e05d32f349fd4aeddf646bfa506e493eb15dd02acf90c1766759199f0acf1a6b",
   "refresh": "python scripts/rule_layer_view.py --write; --check checks freshness. python scripts/research_context.py --rule-layers always reads live owners.",
   "coverage": "Curated seed queries plus cited successor results. Counts measure documentation coverage, not probability, completeness or scientific strength. No new ledger authority.",
   "layers": {
@@ -19,8 +19,8 @@
   },
   "layer_summary": {
     "L0": {
-      "rows": 5,
-      "cited_rows": 5,
+      "rows": 6,
+      "cited_rows": 6,
       "unverified_rows": 0
     },
     "L1": {
@@ -34,8 +34,8 @@
       "unverified_rows": 3
     },
     "L3": {
-      "rows": 4,
-      "cited_rows": 4,
+      "rows": 5,
+      "cited_rows": 5,
       "unverified_rows": 0
     },
     "L4": {
@@ -44,9 +44,9 @@
       "unverified_rows": 2
     },
     "L5": {
-      "rows": 9,
-      "cited_rows": 7,
-      "unverified_rows": 2
+      "rows": 10,
+      "cited_rows": 9,
+      "unverified_rows": 1
     },
     "L6": {
       "rows": 5,
@@ -54,8 +54,8 @@
       "unverified_rows": 1
     },
     "L7": {
-      "rows": 7,
-      "cited_rows": 3,
+      "rows": 8,
+      "cited_rows": 4,
       "unverified_rows": 4
     },
     "R": {
@@ -1096,6 +1096,181 @@
           "owner": "physics ledger",
           "path": "lab/process/conditional-physics-ledger-v0.264.json",
           "pointer": "/rows/89/evidence"
+        }
+      ]
+    },
+    {
+      "id": "L0.6",
+      "layer": "L0",
+      "query": "Historical H4: indefinite state versus positive views",
+      "type": "hypothesis",
+      "depends_on": [
+        "L0.1",
+        "L4.1",
+        "L4.8"
+      ],
+      "query_note": "Original grade preserved; additional conditional-build evidence does not validate all historical H4 claims.",
+      "track": "GU*",
+      "query_role": "hypothesis",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/historical_hypothesis_annotations/items/frontier_H4",
+          "line": null,
+          "statement": {
+            "type": "hypothesis",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "originals": [
+              {
+                "path": "docs/NEXT-FRONTIER-HYPOTHESES.md",
+                "heading": "## H4 -- Indefinite signature is the real setting; GUT deflates to a normal bundle",
+                "line": 104,
+                "grade_verbatim": "**Grade:** load-bearing-verifiable (cross-validated against an independent in-repo computation), with the \"the 3 hides in the non-compact directions\" overhang held at seductive-unverified until computed.",
+                "file_sha256": "b92bb641b7e6d28dcace5b24d5a5698e093d5cb1bbaf8755fc4285542f1f3b6f",
+                "section_sha256": "f2ba2e48d7dcb415c097270ebdbe33ba18522ad6b92ab200b79be7f3adeef86a",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              }
+            ],
+            "rule_rows": [
+              "L0.6"
+            ],
+            "statement": "Recent conditional-build results add support for treating indefinite ambient states and positive partial views as different objects. They do not validate every statement bundled in historical H4.",
+            "evidence": [
+              {
+                "commit": "b9bdf8152eef00bd07bb995a1cbd22a112149009",
+                "path": "lab/process/observer-polarization.json",
+                "sha256_at_commit": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": "explorations/conditional-build/observer-polarization-2026-11-29.md"
+              },
+              {
+                "commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79",
+                "path": "lab/process/source-layer-state-closure.json",
+                "sha256_at_commit": "c5b9618df5aa59139e355f9105b35c50fd06929018378d5f5ca353897171d5e3",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": null
+              },
+              {
+                "commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7",
+                "path": "lab/process/wedge-state-quotient.json",
+                "sha256_at_commit": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": null
+              }
+            ],
+            "scope_limits": [
+              "Working signature K95(9,5), GU*; source K77 and SIGNATURE-AMBIENT remain unresolved. No K77 transfer is asserted.",
+              "Native H/J construction has neutral128/128 inertia; moving auxiliary positive forms exist in their owned evolution class; the wedge passive-quotient/readout obstruction has its own premises.",
+              "This is added evidence for the indefinite-state/physical-positivity distinction, not promotion of H4 to physically correct signature, unitarity, a group-reduction result, or the normal-bundle particle interpretation. Original load-bearing-verifiable grade and seductive-unverified overhang retained."
+            ],
+            "next_test": "Use the existing actual-interaction domain-preservation and shared-current/compatible-positivity tests. No extra signature rerun or historical promotion is scheduled.",
+            "three_state": {
+              "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+              "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+              "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+            }
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "type": "hypothesis",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "originals": [
+            {
+              "path": "docs/NEXT-FRONTIER-HYPOTHESES.md",
+              "heading": "## H4 -- Indefinite signature is the real setting; GUT deflates to a normal bundle",
+              "line": 104,
+              "grade_verbatim": "**Grade:** load-bearing-verifiable (cross-validated against an independent in-repo computation), with the \"the 3 hides in the non-compact directions\" overhang held at seductive-unverified until computed.",
+              "file_sha256": "b92bb641b7e6d28dcace5b24d5a5698e093d5cb1bbaf8755fc4285542f1f3b6f",
+              "section_sha256": "f2ba2e48d7dcb415c097270ebdbe33ba18522ad6b92ab200b79be7f3adeef86a",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            }
+          ],
+          "rule_rows": [
+            "L0.6"
+          ],
+          "statement": "Recent conditional-build results add support for treating indefinite ambient states and positive partial views as different objects. They do not validate every statement bundled in historical H4.",
+          "evidence": [
+            {
+              "commit": "b9bdf8152eef00bd07bb995a1cbd22a112149009",
+              "path": "lab/process/observer-polarization.json",
+              "sha256_at_commit": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": "explorations/conditional-build/observer-polarization-2026-11-29.md"
+            },
+            {
+              "commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79",
+              "path": "lab/process/source-layer-state-closure.json",
+              "sha256_at_commit": "c5b9618df5aa59139e355f9105b35c50fd06929018378d5f5ca353897171d5e3",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": null
+            },
+            {
+              "commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7",
+              "path": "lab/process/wedge-state-quotient.json",
+              "sha256_at_commit": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": null
+            }
+          ],
+          "scope_limits": [
+            "Working signature K95(9,5), GU*; source K77 and SIGNATURE-AMBIENT remain unresolved. No K77 transfer is asserted.",
+            "Native H/J construction has neutral128/128 inertia; moving auxiliary positive forms exist in their owned evolution class; the wedge passive-quotient/readout obstruction has its own premises.",
+            "This is added evidence for the indefinite-state/physical-positivity distinction, not promotion of H4 to physically correct signature, unitarity, a group-reduction result, or the normal-bundle particle interpretation. Original load-bearing-verifiable grade and seductive-unverified overhang retained."
+          ],
+          "next_test": "Use the existing actual-interaction domain-preservation and shared-current/compatible-positivity tests. No extra signature rerun or historical promotion is scheduled.",
+          "three_state": {
+            "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+            "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+            "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+          }
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
         }
       ]
     },
@@ -2801,6 +2976,169 @@
       ]
     },
     {
+      "id": "L3.5",
+      "layer": "L3",
+      "query": "Historical H6: lower completion versus Lichnerowicz curvature",
+      "type": "hypothesis",
+      "depends_on": [
+        "L3.4"
+      ],
+      "query_note": "Type/feasibility audit only; native squared-operator/curvature identification remains unverified.",
+      "track": "GU*",
+      "query_role": "hypothesis",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/historical_hypothesis_annotations/items/frontier_H6",
+          "line": null,
+          "statement": {
+            "type": "hypothesis",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "originals": [
+              {
+                "path": "docs/NEXT-FRONTIER-HYPOTHESES.md",
+                "heading": "## H6 -- \"Square and square root\" = Dirac^2 = Lichnerowicz, NOT BCJ double copy",
+                "line": 149,
+                "grade_verbatim": "**Grade:** load-bearing-verifiable (the operator-square reading), with the amplitudes bridge at seductive-unverified.",
+                "file_sha256": "b92bb641b7e6d28dcace5b24d5a5698e093d5cb1bbaf8755fc4285542f1f3b6f",
+                "section_sha256": "1af6a8be3278b17913f18c42c71a2c274f0d55252ef48c9e6aa15b7a31e30ee7",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              }
+            ],
+            "rule_rows": [
+              "L3.5"
+            ],
+            "statement": "Candidate Layer-B explanation: a curvature endomorphism in a native squared Dirac operator could account for the completed lower-term growth. The current owned equations do not identify the two objects.",
+            "evidence": [
+              {
+                "commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
+                "path": "lab/process/fermion-instability-origin.json",
+                "sha256_at_commit": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
+                "owner_grade_at_commit": "accepted_internal_T1",
+                "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md"
+              }
+            ],
+            "scope_limits": [
+              "Type audit: the owned E1920 completion has a first-order evolution generator G=-iN(eta)+L. L is a zeroth-order term of that first-order generator; a Lichnerowicz curvature endomorphism is the zeroth-order remainder of a squared geometric Dirac operator after subtracting its covariant Laplacian.",
+              "8f618ab8 owns N_a N_b+N_b N_a=2 delta_ab/d_a and the frozen opposite-partner factorization (partial_t-N(partial))(partial_t+N(partial)); this is explicitly not the square of tau I+N(eta). It also warns that the southeast completed block differs from the printed source candidate. No silent transfer of the older M_KT=N D_Sigma^2 identity to this completion.",
+              "Lower-only clusters and a bound uniform in tangential frequency establish where growth occurs, not that curvature or indefinite signature causes its sign. Mixed first-order terms, connection derivatives, twisting curvature, density and potential terms must be separated before that identification.",
+              "This pass does not compute a native curvature endomorphism or assign a curvature instability. H6-to-L3 identification remains NOT MODELED / UNDETERMINED."
+            ],
+            "next_test": "On the same held K95 completion, specify the geometric Dirac operator before A0 normalization, Clifford-compatible connection (including twist/torsion/density), background metric/section and common domain. Compute the full square, subtract its covariant Laplacian, identify the curvature/potential remainder, and compare its invariant subspaces with the certified lower-only growth cluster. A mismatch rejects this explanation for that completion only.",
+            "three_state": {
+              "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+              "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+              "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+            },
+            "literature_comparator": {
+              "type": "LITERATURE",
+              "source": "https://arxiv.org/abs/2404.00703v3",
+              "authors": "Boris Botvinnik and Jonathan Rosenberg",
+              "locus": "abstract, twisted Lichnerowicz formula",
+              "statement": "For the declared Riemannian spin-c Dirac operator, the square is a connection Laplacian plus a scalar/twisting-curvature endomorphism. This clarifies operator types; its positivity theorem is not transferred to K95.",
+              "bridge_status": "Absent for completed GU E1920; pseudo-Riemannian signs, operator normalization and physical domain must be supplied."
+            }
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "type": "hypothesis",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "originals": [
+            {
+              "path": "docs/NEXT-FRONTIER-HYPOTHESES.md",
+              "heading": "## H6 -- \"Square and square root\" = Dirac^2 = Lichnerowicz, NOT BCJ double copy",
+              "line": 149,
+              "grade_verbatim": "**Grade:** load-bearing-verifiable (the operator-square reading), with the amplitudes bridge at seductive-unverified.",
+              "file_sha256": "b92bb641b7e6d28dcace5b24d5a5698e093d5cb1bbaf8755fc4285542f1f3b6f",
+              "section_sha256": "1af6a8be3278b17913f18c42c71a2c274f0d55252ef48c9e6aa15b7a31e30ee7",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            }
+          ],
+          "rule_rows": [
+            "L3.5"
+          ],
+          "statement": "Candidate Layer-B explanation: a curvature endomorphism in a native squared Dirac operator could account for the completed lower-term growth. The current owned equations do not identify the two objects.",
+          "evidence": [
+            {
+              "commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
+              "path": "lab/process/fermion-instability-origin.json",
+              "sha256_at_commit": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
+              "owner_grade_at_commit": "accepted_internal_T1",
+              "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md"
+            }
+          ],
+          "scope_limits": [
+            "Type audit: the owned E1920 completion has a first-order evolution generator G=-iN(eta)+L. L is a zeroth-order term of that first-order generator; a Lichnerowicz curvature endomorphism is the zeroth-order remainder of a squared geometric Dirac operator after subtracting its covariant Laplacian.",
+            "8f618ab8 owns N_a N_b+N_b N_a=2 delta_ab/d_a and the frozen opposite-partner factorization (partial_t-N(partial))(partial_t+N(partial)); this is explicitly not the square of tau I+N(eta). It also warns that the southeast completed block differs from the printed source candidate. No silent transfer of the older M_KT=N D_Sigma^2 identity to this completion.",
+            "Lower-only clusters and a bound uniform in tangential frequency establish where growth occurs, not that curvature or indefinite signature causes its sign. Mixed first-order terms, connection derivatives, twisting curvature, density and potential terms must be separated before that identification.",
+            "This pass does not compute a native curvature endomorphism or assign a curvature instability. H6-to-L3 identification remains NOT MODELED / UNDETERMINED."
+          ],
+          "next_test": "On the same held K95 completion, specify the geometric Dirac operator before A0 normalization, Clifford-compatible connection (including twist/torsion/density), background metric/section and common domain. Compute the full square, subtract its covariant Laplacian, identify the curvature/potential remainder, and compare its invariant subspaces with the certified lower-only growth cluster. A mismatch rejects this explanation for that completion only.",
+          "three_state": {
+            "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+            "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+            "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+          },
+          "literature_comparator": {
+            "type": "LITERATURE",
+            "source": "https://arxiv.org/abs/2404.00703v3",
+            "authors": "Boris Botvinnik and Jonathan Rosenberg",
+            "locus": "abstract, twisted Lichnerowicz formula",
+            "statement": "For the declared Riemannian spin-c Dirac operator, the square is a connection Laplacian plus a scalar/twisting-curvature endomorphism. This clarifies operator types; its positivity theorem is not transferred to K95.",
+            "bridge_status": "Absent for completed GU E1920; pseudo-Riemannian signs, operator normalization and physical domain must be supplied."
+          }
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
       "id": "L4.1",
       "layer": "L4",
       "query": "Partial and moving positive views",
@@ -3369,7 +3707,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "ac66eeeca94411913f8e18774354a626fc77c24a6c778d7c864fd33b93714144"
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
         }
       ],
       "evidence_complete": true,
@@ -3690,17 +4028,135 @@
       "query_note": "",
       "track": "GU*",
       "query_role": "hypothesis",
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/historical_hypothesis_annotations/items/H_D2",
+          "line": null,
+          "statement": {
+            "type": "hypothesis",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "originals": [
+              {
+                "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+                "heading": "### H-D2 — The external-datum (~8%) stratum coincides exactly with the causally-concurrent / non-orderable stratum",
+                "line": 269,
+                "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** DIRECTLY-FALSIFIABLE (via T-D3) + SCAFFOLD (ties to TaF T19). **Anchor.** EXTENDS.",
+                "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+                "section_sha256": "3c04437287067d3a4ce799cfdf638211e24325026d3529f98a4b5998f24dfb1c",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              }
+            ],
+            "rule_rows": [
+              "L5.2"
+            ],
+            "statement": "H-D2 links an external-datum stratum to causally concurrent cuts only as a scaffold; its original July follow-up already found T-D3 underdefined.",
+            "evidence": [],
+            "scope_limits": [
+              "The July follow-up reports D3-UNDERDEFINED: no independent GU concurrency predicate or causal-past retraction on the same end space and no common native measure. Defining concurrency as q<0 is the planted-positive failure, not evidence.",
+              "The approximately8% frequency is sampler-dependent, not a canonical invariant. Current consistent-cut/hidden-order interpretations do not supply the missing predicate or measure."
+            ],
+            "next_test": "Supply an independently defined concurrency predicate, causal-past map and shared measure on the same carrier; compare sets and measures without identifying them by definition.",
+            "three_state": {
+              "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+              "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+              "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+            },
+            "prior_followup": {
+              "path": "explorations/null-stratum-measure-invariance-2026-07-21.md",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "sha256": "432c61e9b4845afc6fcda61af1b550c4f756b51373c8bc852fbdcc30b5e234d8",
+              "section": "T-D3 audit",
+              "disposition": "D3-UNDERDEFINED; H-D2 remains scaffold-level analogy."
+            }
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+        }
+      ],
       "evidence_complete": true,
       "statement": [
-        "UNVERIFIED: no candidate or statement cited in this query; no repository-wide absence claim."
+        {
+          "type": "hypothesis",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "originals": [
+            {
+              "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+              "heading": "### H-D2 — The external-datum (~8%) stratum coincides exactly with the causally-concurrent / non-orderable stratum",
+              "line": 269,
+              "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** DIRECTLY-FALSIFIABLE (via T-D3) + SCAFFOLD (ties to TaF T19). **Anchor.** EXTENDS.",
+              "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+              "section_sha256": "3c04437287067d3a4ce799cfdf638211e24325026d3529f98a4b5998f24dfb1c",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            }
+          ],
+          "rule_rows": [
+            "L5.2"
+          ],
+          "statement": "H-D2 links an external-datum stratum to causally concurrent cuts only as a scaffold; its original July follow-up already found T-D3 underdefined.",
+          "evidence": [],
+          "scope_limits": [
+            "The July follow-up reports D3-UNDERDEFINED: no independent GU concurrency predicate or causal-past retraction on the same end space and no common native measure. Defining concurrency as q<0 is the planted-positive failure, not evidence.",
+            "The approximately8% frequency is sampler-dependent, not a canonical invariant. Current consistent-cut/hidden-order interpretations do not supply the missing predicate or measure."
+          ],
+          "next_test": "Supply an independently defined concurrency predicate, causal-past map and shared measure on the same carrier; compare sets and measures without identifying them by definition.",
+          "three_state": {
+            "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+            "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+            "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+          },
+          "prior_followup": {
+            "path": "explorations/null-stratum-measure-invariance-2026-07-21.md",
+            "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+            "sha256": "432c61e9b4845afc6fcda61af1b550c4f756b51373c8bc852fbdcc30b5e234d8",
+            "section": "T-D3 audit",
+            "disposition": "D3-UNDERDEFINED; H-D2 remains scaffold-level analogy."
+          }
+        }
       ],
-      "status": "OPEN",
+      "status": "CANDIDATE",
       "three_state": [
         "NOT MODELED / UNDETERMINED"
       ],
-      "evidence_flag": "UNVERIFIED",
-      "cross_references": []
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
     },
     {
       "id": "L5.3",
@@ -3732,7 +4188,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "ac66eeeca94411913f8e18774354a626fc77c24a6c778d7c864fd33b93714144"
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
         }
       ],
       "evidence_complete": true,
@@ -4308,7 +4764,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "ac66eeeca94411913f8e18774354a626fc77c24a6c778d7c864fd33b93714144"
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
         }
       ],
       "evidence_complete": true,
@@ -4334,6 +4790,261 @@
           "scientific_credit": 0,
           "new_physical_choices": 0,
           "verdict_changes": []
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L5.10",
+      "layer": "L5",
+      "query": "Historical H-C2 / T-C4: records gluing versus positive views",
+      "type": "hypothesis",
+      "depends_on": [
+        "L5.4",
+        "L5.5",
+        "L5.8"
+      ],
+      "query_note": "A record sheaf is not supplied by a scoped positive-view no-go. Original registry grade retained.",
+      "track": "GU*",
+      "query_role": "hypothesis",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/historical_hypothesis_annotations/items/H_C2",
+          "line": null,
+          "statement": {
+            "type": "hypothesis",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "originals": [
+              {
+                "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+                "heading": "### H-C2 — [structural] Triple correspondence: third-person well-definedness ⇔ causal invariance (confluence) ⇔ H¹(finality sheaf)=0",
+                "line": 201,
+                "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** STRUCTURAL-DERIVATION. **Anchor.** CONSISTENT.",
+                "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+                "section_sha256": "b393827eff51604f42ffd47c607d513b4e021e0f53cc6f3f0a8f16d8a45964db",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              },
+              {
+                "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+                "heading": "### T-C4 — A frame-dependent, non-glueable record (failure of causal-invariant record-gluing) falsifies H¹(𝓕)=0",
+                "line": 237,
+                "grade_verbatim": "- **Type.** TEST. **Tier.** DIRECTLY-FALSIFIABLE. **Anchor.** CONSISTENT.",
+                "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+                "section_sha256": "6f5e4e9d4fd7fc95d53a7fab425b550a11a0a7d911262bd50b855cd5c60cbd1e",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              }
+            ],
+            "rule_rows": [
+              "L5.10"
+            ],
+            "statement": "H-C2 is a historical record-descent hypothesis. It is not established by positivity/readout exclusions. A sheaf of records must be specified separately from positive view data.",
+            "evidence": [
+              {
+                "commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7",
+                "path": "lab/process/wedge-state-quotient.json",
+                "sha256_at_commit": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": null
+              },
+              {
+                "commit": "275ec983ea71a43c70132f455b119dadcbd9eebe",
+                "path": "lab/process/bet-2plus1-paired-current.json",
+                "sha256_at_commit": "0d1c74bef0ac830e7a648a0cbcb68e69f2075ecd28d5653b07a9bd839167285b",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": null
+              },
+              {
+                "commit": "f626e4813e4523624cfca8881b83ad90231c7f61",
+                "path": "lab/process/compact-invariant-state.json",
+                "sha256_at_commit": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": null
+              },
+              {
+                "commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
+                "path": "lab/process/joint-view-cover.json",
+                "sha256_at_commit": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": null
+              },
+              {
+                "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+                "path": "lab/process/joint-record-transfer.json",
+                "sha256_at_commit": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+              },
+              {
+                "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+                "path": "lab/process/john-view-transfer.json",
+                "sha256_at_commit": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
+                "owner_grade_at_commit": "accepted_internal_T1",
+                "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+              },
+              {
+                "commit": "99ebe1ea46d416a21f749f652c907d8222e6cf62",
+                "path": "lab/process/joint-admission-defects.json",
+                "sha256_at_commit": "e1a61e02a6b8713fff4cff356ff3508887a948037438d9b8277fbc96481637e5",
+                "owner_grade_at_commit": "accepted_internal_T1",
+                "report": "explorations/conditional-build/joint-admission-defects-2026-11-30.md"
+              }
+            ],
+            "scope_limits": [
+              "The first three owners exclude different stationary/full-retention/readout premises; none supplies a universal no-global-section theorem for all positive views. Partial/moving and changed-readout alternatives survive.",
+              "Joint covers own compatible tuple lifting and a target decoder; C4(T45), C5(T45) preserve the joint-record kernel despite noncommutation. C6(T45) needs one task-specific 128-complex-coordinate supplement. This is exact information supply, not a physical record sheaf.",
+              "ffb3262e: a fixed instantaneous linear refinement retaining M and decoding all three specified quadratic John responses must be injective (rank1920, 384 more coordinates than M). It does not require every physical record to grow at every interaction.",
+              "99ebe1ea4 retains those three witnesses on conditional local trajectories; no common native connection/fermion domain is identified. No new T-C4 physical frame-dependence test is claimed.",
+              "H^1(F)=0, vanishing of a particular gluing obstruction class, confluence, and existence of a global section are not interchangeable without hypotheses. Specify the base/cover, record object, restriction maps and cohomology coefficients first."
+            ],
+            "next_test": "T-C4 reuse: for each owned update R and cover summary O on a specified joint domain, check ker(O) subset ker(O R) and that overlap restriction maps commute with induced updates. Existing pair passes its kernel condition; the third interaction fails without the owned supplement. Then test cocycle compatibility on actual overlaps; no H^1 or discrete obstruction claimed until the record sheaf is defined.",
+            "three_state": {
+              "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+              "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+              "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+            }
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "type": "hypothesis",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "originals": [
+            {
+              "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+              "heading": "### H-C2 — [structural] Triple correspondence: third-person well-definedness ⇔ causal invariance (confluence) ⇔ H¹(finality sheaf)=0",
+              "line": 201,
+              "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** STRUCTURAL-DERIVATION. **Anchor.** CONSISTENT.",
+              "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+              "section_sha256": "b393827eff51604f42ffd47c607d513b4e021e0f53cc6f3f0a8f16d8a45964db",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            },
+            {
+              "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+              "heading": "### T-C4 — A frame-dependent, non-glueable record (failure of causal-invariant record-gluing) falsifies H¹(𝓕)=0",
+              "line": 237,
+              "grade_verbatim": "- **Type.** TEST. **Tier.** DIRECTLY-FALSIFIABLE. **Anchor.** CONSISTENT.",
+              "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+              "section_sha256": "6f5e4e9d4fd7fc95d53a7fab425b550a11a0a7d911262bd50b855cd5c60cbd1e",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            }
+          ],
+          "rule_rows": [
+            "L5.10"
+          ],
+          "statement": "H-C2 is a historical record-descent hypothesis. It is not established by positivity/readout exclusions. A sheaf of records must be specified separately from positive view data.",
+          "evidence": [
+            {
+              "commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7",
+              "path": "lab/process/wedge-state-quotient.json",
+              "sha256_at_commit": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": null
+            },
+            {
+              "commit": "275ec983ea71a43c70132f455b119dadcbd9eebe",
+              "path": "lab/process/bet-2plus1-paired-current.json",
+              "sha256_at_commit": "0d1c74bef0ac830e7a648a0cbcb68e69f2075ecd28d5653b07a9bd839167285b",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": null
+            },
+            {
+              "commit": "f626e4813e4523624cfca8881b83ad90231c7f61",
+              "path": "lab/process/compact-invariant-state.json",
+              "sha256_at_commit": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": null
+            },
+            {
+              "commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
+              "path": "lab/process/joint-view-cover.json",
+              "sha256_at_commit": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": null
+            },
+            {
+              "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+              "path": "lab/process/joint-record-transfer.json",
+              "sha256_at_commit": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+            },
+            {
+              "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+              "path": "lab/process/john-view-transfer.json",
+              "sha256_at_commit": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
+              "owner_grade_at_commit": "accepted_internal_T1",
+              "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+            },
+            {
+              "commit": "99ebe1ea46d416a21f749f652c907d8222e6cf62",
+              "path": "lab/process/joint-admission-defects.json",
+              "sha256_at_commit": "e1a61e02a6b8713fff4cff356ff3508887a948037438d9b8277fbc96481637e5",
+              "owner_grade_at_commit": "accepted_internal_T1",
+              "report": "explorations/conditional-build/joint-admission-defects-2026-11-30.md"
+            }
+          ],
+          "scope_limits": [
+            "The first three owners exclude different stationary/full-retention/readout premises; none supplies a universal no-global-section theorem for all positive views. Partial/moving and changed-readout alternatives survive.",
+            "Joint covers own compatible tuple lifting and a target decoder; C4(T45), C5(T45) preserve the joint-record kernel despite noncommutation. C6(T45) needs one task-specific 128-complex-coordinate supplement. This is exact information supply, not a physical record sheaf.",
+            "ffb3262e: a fixed instantaneous linear refinement retaining M and decoding all three specified quadratic John responses must be injective (rank1920, 384 more coordinates than M). It does not require every physical record to grow at every interaction.",
+            "99ebe1ea4 retains those three witnesses on conditional local trajectories; no common native connection/fermion domain is identified. No new T-C4 physical frame-dependence test is claimed.",
+            "H^1(F)=0, vanishing of a particular gluing obstruction class, confluence, and existence of a global section are not interchangeable without hypotheses. Specify the base/cover, record object, restriction maps and cohomology coefficients first."
+          ],
+          "next_test": "T-C4 reuse: for each owned update R and cover summary O on a specified joint domain, check ker(O) subset ker(O R) and that overlap restriction maps commute with induced updates. Existing pair passes its kernel condition; the third interaction fails without the owned supplement. Then test cocycle compatibility on actual overlaps; no H^1 or discrete obstruction claimed until the record sheaf is defined.",
+          "three_state": {
+            "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+            "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+            "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+          }
         }
       ],
       "status": "CANDIDATE",
@@ -4392,13 +5103,128 @@
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
           "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
+        },
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/historical_hypothesis_annotations/items/H_F4",
+          "line": null,
+          "statement": {
+            "type": "hypothesis",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "originals": [
+              {
+                "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+                "heading": "### H-F4 — [scaffold] The record arrow's general form is the causal-past retraction (an idempotent projection), of which σ's Z/2 involution is the special case",
+                "line": 400,
+                "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** SCAFFOLD (points to TaF T19). **Anchor.** EXTENDS (cross-program link).",
+                "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+                "section_sha256": "3a2828e35d3c8aa7f5b229c80d1e1f67638698033edff74408fdce67393d4c97",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              }
+            ],
+            "rule_rows": [
+              "L6.1"
+            ],
+            "statement": "The causal-past retraction is a candidate commit-rule shape; owned record updates have not been identified with such an idempotent projection.",
+            "evidence": [
+              {
+                "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+                "path": "lab/process/joint-record-transfer.json",
+                "sha256_at_commit": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+              },
+              {
+                "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+                "path": "lab/process/john-view-transfer.json",
+                "sha256_at_commit": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
+                "owner_grade_at_commit": "accepted_internal_T1",
+                "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+              }
+            ],
+            "scope_limits": [
+              "Projection P^2=P and involution sigma^2=I are distinct algebraic types. Over characteristic not2, P_plus/minus=(I plus/minus sigma)/2 are projectors, but that construction does not establish a native causal-past map. The old wording is preserved, with this type caution attached.",
+              "A chosen right inverse J of a summary O yields an algebraic compression JO. Its idempotence alone gives no causal past, persistence, native selection or compatibility with every interaction.",
+              "Known ordered updates and fixed-refinement information bounds do not by themselves provide an idempotent commit operation."
+            ],
+            "next_test": "Identify a native candidate P on a common admitted domain; test P^2=P, causal support and update descent (kernel preservation) for the actual interactions. State any chosen splitting or changed readout; a projection chosen solely to pass does not count as a prediction.",
+            "three_state": {
+              "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+              "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+              "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+            }
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
         }
       ],
       "evidence_complete": true,
       "statement": [
-        "UNDETERMINED; no PDE domain, current descent, physical record, CW, positivity or finality result"
+        "UNDETERMINED; no PDE domain, current descent, physical record, CW, positivity or finality result",
+        {
+          "type": "hypothesis",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "originals": [
+            {
+              "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+              "heading": "### H-F4 — [scaffold] The record arrow's general form is the causal-past retraction (an idempotent projection), of which σ's Z/2 involution is the special case",
+              "line": 400,
+              "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** SCAFFOLD (points to TaF T19). **Anchor.** EXTENDS (cross-program link).",
+              "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+              "section_sha256": "3a2828e35d3c8aa7f5b229c80d1e1f67638698033edff74408fdce67393d4c97",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            }
+          ],
+          "rule_rows": [
+            "L6.1"
+          ],
+          "statement": "The causal-past retraction is a candidate commit-rule shape; owned record updates have not been identified with such an idempotent projection.",
+          "evidence": [
+            {
+              "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+              "path": "lab/process/joint-record-transfer.json",
+              "sha256_at_commit": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+            },
+            {
+              "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+              "path": "lab/process/john-view-transfer.json",
+              "sha256_at_commit": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
+              "owner_grade_at_commit": "accepted_internal_T1",
+              "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+            }
+          ],
+          "scope_limits": [
+            "Projection P^2=P and involution sigma^2=I are distinct algebraic types. Over characteristic not2, P_plus/minus=(I plus/minus sigma)/2 are projectors, but that construction does not establish a native causal-past map. The old wording is preserved, with this type caution attached.",
+            "A chosen right inverse J of a summary O yields an algebraic compression JO. Its idempotence alone gives no causal past, persistence, native selection or compatibility with every interaction.",
+            "Known ordered updates and fixed-refinement information bounds do not by themselves provide an idempotent commit operation."
+          ],
+          "next_test": "Identify a native candidate P on a common admitted domain; test P^2=P, causal support and update descent (kernel preservation) for the actual interactions. State any chosen splitting or changed readout; a projection chosen solely to pass does not count as a prediction.",
+          "three_state": {
+            "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+            "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+            "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+          }
+        }
       ],
-      "status": "OPEN",
+      "status": "MIXED — read scope",
       "three_state": [
         "NOT MODELED / UNDETERMINED"
       ],
@@ -4412,12 +5238,32 @@
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
           "pointer": "/joint_record_transfer_2026_11_29/evidence/0"
         },
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/joint_record_transfer_2026_11_29/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
         }
       ]
     },
@@ -4449,13 +5295,126 @@
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
           "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
+        },
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/historical_hypothesis_annotations/items/H_F2",
+          "line": null,
+          "statement": {
+            "type": "hypothesis",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "originals": [
+              {
+                "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+                "heading": "### H-F2 — Subjective / intersubjective / objective = three strata of one hardening process, the \"hard-to-undo\" middle stratum being the intersubjective",
+                "line": 385,
+                "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** STRUCTURAL-DERIVATION / SCAFFOLD. **Anchor.** CONSISTENT.",
+                "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+                "section_sha256": "f028dbab6e28b9e5adf32e601378046ff3f496be846665d40041ef04c3b1ca68",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              }
+            ],
+            "rule_rows": [
+              "L6.2"
+            ],
+            "statement": "H-F2 is the historical three-stratum precursor for slice/shared/global finality, not a derived mechanism connecting those layers.",
+            "evidence": [
+              {
+                "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+                "path": "lab/process/joint-record-transfer.json",
+                "sha256_at_commit": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+              },
+              {
+                "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+                "path": "lab/process/john-view-transfer.json",
+                "sha256_at_commit": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
+                "owner_grade_at_commit": "accepted_internal_T1",
+                "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+              }
+            ],
+            "scope_limits": [
+              "Preserve STRUCTURAL-DERIVATION / SCAFFOLD as its original registry tier. Added evidence concerns task-conditioned information costs, not hardening, persistence, entropy or a global future boundary.",
+              "Fresh information is necessary for the named independent update under the held summary. Fixed-refinement injectivity does not prove an append-only history, an arrow, or a monotone count of physical commits."
+            ],
+            "next_test": "Specify a persistent causal record map and its overlap transfer; test whether the same map supplies slice, shared and global finality without adding one independent rule per layer.",
+            "three_state": {
+              "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+              "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+              "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+            }
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
         }
       ],
       "evidence_complete": true,
       "statement": [
-        "UNDETERMINED; no PDE domain, current descent, physical record, CW, positivity or finality result"
+        "UNDETERMINED; no PDE domain, current descent, physical record, CW, positivity or finality result",
+        {
+          "type": "hypothesis",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "originals": [
+            {
+              "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+              "heading": "### H-F2 — Subjective / intersubjective / objective = three strata of one hardening process, the \"hard-to-undo\" middle stratum being the intersubjective",
+              "line": 385,
+              "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** STRUCTURAL-DERIVATION / SCAFFOLD. **Anchor.** CONSISTENT.",
+              "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+              "section_sha256": "f028dbab6e28b9e5adf32e601378046ff3f496be846665d40041ef04c3b1ca68",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            }
+          ],
+          "rule_rows": [
+            "L6.2"
+          ],
+          "statement": "H-F2 is the historical three-stratum precursor for slice/shared/global finality, not a derived mechanism connecting those layers.",
+          "evidence": [
+            {
+              "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+              "path": "lab/process/joint-record-transfer.json",
+              "sha256_at_commit": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+            },
+            {
+              "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+              "path": "lab/process/john-view-transfer.json",
+              "sha256_at_commit": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
+              "owner_grade_at_commit": "accepted_internal_T1",
+              "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+            }
+          ],
+          "scope_limits": [
+            "Preserve STRUCTURAL-DERIVATION / SCAFFOLD as its original registry tier. Added evidence concerns task-conditioned information costs, not hardening, persistence, entropy or a global future boundary.",
+            "Fresh information is necessary for the named independent update under the held summary. Fixed-refinement injectivity does not prove an append-only history, an arrow, or a monotone count of physical commits."
+          ],
+          "next_test": "Specify a persistent causal record map and its overlap transfer; test whether the same map supplies slice, shared and global finality without adding one independent rule per layer.",
+          "three_state": {
+            "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+            "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+            "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+          }
+        }
       ],
-      "status": "OPEN",
+      "status": "MIXED — read scope",
       "three_state": [
         "NOT MODELED / UNDETERMINED"
       ],
@@ -4469,12 +5428,32 @@
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
           "pointer": "/joint_record_transfer_2026_11_29/evidence/0"
         },
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/joint_record_transfer_2026_11_29/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
         }
       ]
     },
@@ -5253,6 +6232,171 @@
       "cross_references": []
     },
     {
+      "id": "L7.8",
+      "layer": "L7",
+      "query": "Historical H-A1/A3: hosting a datum versus supplying scale",
+      "type": "hypothesis",
+      "depends_on": [
+        "L7.2"
+      ],
+      "query_note": "Form of a reference rule and what causes it remain separate; no sigma-to-scale map.",
+      "track": "GU*",
+      "query_role": "hypothesis",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/historical_hypothesis_annotations/items/H_A1_A3",
+          "line": null,
+          "statement": {
+            "type": "hypothesis",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "originals": [
+              {
+                "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+                "heading": "### H-A1 — σ is a genuine free Z/2 bit: hosted but not supplied (Q2-FREE)",
+                "line": 58,
+                "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** STRUCTURAL-DERIVATION (banked). **Anchor.** CONSISTENT (is Q2-FREE).",
+                "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+                "section_sha256": "ea1213073adb40e7c4e12da1b38c8e3bc1c738c5aa46ce728f0a13f5ad4e6f8f",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              },
+              {
+                "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+                "heading": "### H-A3 — Observer = host/locus of σ, not its source (host-vs-source)",
+                "line": 78,
+                "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** SCAFFOLD. **Anchor.** CONSISTENT.",
+                "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+                "section_sha256": "414c51db14d21b59500f5146bae1dbc79074d3afe87e175da0f47c67b77c44ef",
+                "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+                "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+              }
+            ],
+            "rule_rows": [
+              "L7.8"
+            ],
+            "statement": "The hosted-versus-supplied distinction is relevant to separating the form of a reference/observer rule from its cause. It does not identify the old sigma datum with the Einstein scale.",
+            "evidence": [
+              {
+                "commit": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8",
+                "path": "lab/process/wedge-reference-scaling.json",
+                "sha256_at_commit": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7",
+                "owner_grade_at_commit": "internal_T1_reviewed",
+                "report": null
+              }
+            ],
+            "scope_limits": [
+              "Keep H-A1 STRUCTURAL-DERIVATION (banked) and H-A3 SCAFFOLD at their historical scopes. No transfer of banked status to a new physical observer bit.",
+              "6a136b4e excludes a nonzero Einstein weight from finite linear fixed-dilation-invariant regularization in the held wedge class. A scale-breaking reference or anomalous/log-defect prescription remains additional data; observer dependence is a candidate, not required by that theorem.",
+              "No map from the old discrete orientation sigma to a dimensional scale, physical reference, or observer activation is owned. Form-versus-cause separation remains explicit."
+            ],
+            "next_test": "Name a scale-bearing reference law independently of its activation mechanism, then test whether it fixes another physical quantity using the same objects. Do not equate a sign bit with a dimensionful scale.",
+            "three_state": {
+              "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+              "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+              "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+            }
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "type": "hypothesis",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "originals": [
+            {
+              "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+              "heading": "### H-A1 — σ is a genuine free Z/2 bit: hosted but not supplied (Q2-FREE)",
+              "line": 58,
+              "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** STRUCTURAL-DERIVATION (banked). **Anchor.** CONSISTENT (is Q2-FREE).",
+              "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+              "section_sha256": "ea1213073adb40e7c4e12da1b38c8e3bc1c738c5aa46ce728f0a13f5ad4e6f8f",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            },
+            {
+              "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+              "heading": "### H-A3 — Observer = host/locus of σ, not its source (host-vs-source)",
+              "line": 78,
+              "grade_verbatim": "- **Type.** HYPOTHESIS. **Tier.** SCAFFOLD. **Anchor.** CONSISTENT.",
+              "file_sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17",
+              "section_sha256": "414c51db14d21b59500f5146bae1dbc79074d3afe87e175da0f47c67b77c44ef",
+              "custody_revision": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+              "custody_note": "Last file-changing revision, not a claim of original authorship/date or new acceptance."
+            }
+          ],
+          "rule_rows": [
+            "L7.8"
+          ],
+          "statement": "The hosted-versus-supplied distinction is relevant to separating the form of a reference/observer rule from its cause. It does not identify the old sigma datum with the Einstein scale.",
+          "evidence": [
+            {
+              "commit": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8",
+              "path": "lab/process/wedge-reference-scaling.json",
+              "sha256_at_commit": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7",
+              "owner_grade_at_commit": "internal_T1_reviewed",
+              "report": null
+            }
+          ],
+          "scope_limits": [
+            "Keep H-A1 STRUCTURAL-DERIVATION (banked) and H-A3 SCAFFOLD at their historical scopes. No transfer of banked status to a new physical observer bit.",
+            "6a136b4e excludes a nonzero Einstein weight from finite linear fixed-dilation-invariant regularization in the held wedge class. A scale-breaking reference or anomalous/log-defect prescription remains additional data; observer dependence is a candidate, not required by that theorem.",
+            "No map from the old discrete orientation sigma to a dimensional scale, physical reference, or observer activation is owned. Form-versus-cause separation remains explicit."
+          ],
+          "next_test": "Name a scale-bearing reference law independently of its activation mechanism, then test whether it fixes another physical quantity using the same objects. Do not equate a sign bit with a dimensionful scale.",
+          "three_state": {
+            "ESTABLISHED": "Historical attribution and the cited owner results at their recorded scopes only.",
+            "RULED_OUT": "No new exclusion or hypothesis kill in this annotation.",
+            "NOT_MODELED_UNDETERMINED": "The proposed identification/physical bridge remains unverified."
+          }
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
       "id": "FLAG.1",
       "layer": "FLAG",
       "query": "Off-shell C4(T45) lineage",
@@ -5861,7 +7005,7 @@
       "sha256": "9b3c2edb81f231f0d1d04fd8a70bbfdb26e9b7146cb193fa30eb496aab7d7945"
     },
     "lab/process/layer-aware-observer-synthesis.json": {
-      "sha256": "ac66eeeca94411913f8e18774354a626fc77c24a6c778d7c864fd33b93714144"
+      "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
     },
     "lab/process/moving-view-current.json": {
       "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437"
