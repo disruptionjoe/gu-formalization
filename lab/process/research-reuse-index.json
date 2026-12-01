@@ -6883,6 +6883,38 @@
       "reopen_condition_ref": "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
       "superseded_by": null,
       "scope_note": "Weighted localized particular response, not arbitrary-data bounded evolution, nonlinear closure or physical gluing."
+    },
+    {
+      "id": "john-view-transfer-2026-11-30",
+      "kind": "result",
+      "path": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+      "tested_statement": "The all-normal cover misses a rank128 scalar-correlated response already at leading John order. Retaining nu repairs that task with a proper rank1536 record. One quadratic interaction then needs128 further coordinates; three explicit interactions separate all384 remaining horizontal coordinates, so a fixed linear refinement retaining the augmented cover must be injective.",
+      "signature": {
+        "object": "Joint fermion summary under announced John connection response",
+        "carrier": "Completed E1920 fermions and separate printed kappa12 John connection via owned vertex adapter",
+        "convention": "K95 only; complex coefficient quadratures, no source real structure or joint state admission",
+        "class": "Selected K95 complex frozen John connection family at kappa12 composed through the owned adapted-frame vertex with the completed E1920 fermion coefficient member; full unconstrained fermion coefficient data, fixed instantaneous linear summary refinements and known announced interventions. First quadratic connection order only.",
+        "premises": [
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+          "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+          "explorations/conditional-build/john-packet-deformation-2026-11-30.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/john-view-transfer.json",
+      "source_bridge_ref": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+      "certificate_refs": [
+        "lab/process/john-view-transfer-certificates.json",
+        "Lean/GUFormalization/JohnViewTransfer.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/john_view_transfer_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+      "reopen_condition_ref": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+      "superseded_by": null,
+      "scope_note": "Fixed linear refinements retaining normal/scalar record; not arbitrary or moving partial observers. Coefficient response not full PDE/physical gluing."
     }
   ]
 }

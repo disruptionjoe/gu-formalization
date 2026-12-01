@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-30 — John interaction and joint-view information
+
+[Result](explorations/conditional-build/john-view-transfer-2026-11-30.md) · [Evidence](lab/process/john-view-transfer.json). The all-normal cover misses a rank128 scalar-correlated response already at leading John order. Retaining nu repairs that task with a proper rank1536 record. One quadratic interaction then needs128 further coordinates; three explicit interactions separate all384 remaining horizontal coordinates, so a fixed linear refinement retaining the augmented cover must be injective. No source, ledger or pillar verdict change. Next discriminator is an explicit joint admitted fermion domain or changed readout that removes the existing three task defects; kernel criterion is in the report. No native domain supplied means a bridge gap, not a new record-rank census. Rerank with another source-relevant bridge if this input remains absent. Counter194 ordinary B selection; no new stationary seed or physical rule.
+
 ## 2026-11-30 — Weighted packet response and interacting John family
 
 [bet-mass-gap-packet-response](explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md): Fixed-output phase derivative 4/9 gives a uniformly time-bounded first quadratic response for compact Fourier H8 inputs; both temporal limits differ by a fixed resonant jump and boundedness leaves homogeneous shell data free.

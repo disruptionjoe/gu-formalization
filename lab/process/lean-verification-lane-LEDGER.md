@@ -907,3 +907,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-30 — Packet response finite core
 
 `Lean/GUFormalization/PacketResponse.lean`: ten finite denominator, chart, boundary and linear-core statements. Native Clifford algebra, covariance, coarea and integral estimates are separately exact/reviewed; no analytic PDE theorem is claimed machine-checked. Evidence: `lab/process/john-packet-deformation.json`.
+
+## 2026-11-30 — John view transfer finite core
+
+`Lean/GUFormalization/JohnViewTransfer.lean`: nine finite information-factorization and arithmetic statements. Native Clifford blocks and12x12 determinant are separately exact-probe checked, not claimed Lean formalized. Evidence: `lab/process/john-view-transfer.json`.

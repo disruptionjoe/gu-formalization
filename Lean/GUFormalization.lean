@@ -272,3 +272,5 @@ import GUFormalization.FermionInstabilityOrigin
 import GUFormalization.StructuralWave
 
 import GUFormalization.PacketResponse
+
+import GUFormalization.JohnViewTransfer

@@ -204,6 +204,16 @@
         "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
         "lab/process/john-packet-deformation.json"
       ]
+    },
+    "john_view_transfer_2026_11_30": {
+      "scope": "Selected K95 complex frozen John connection family at kappa12 composed through the owned adapted-frame vertex with the completed E1920 fermion coefficient member; full unconstrained fermion coefficient data, fixed instantaneous linear summary refinements and known announced interventions. First quadratic connection order only.",
+      "ESTABLISHED": "Proper rank1536 leading decoder; single quadratic task needs128 extra coordinates; three fixed-refinement tasks separate all384 remaining coordinates.",
+      "RULED_OUT": "Unchanged normal/augmented snapshots for declared tasks. Not partial observers or all summaries.",
+      "NOT_MODELED_UNDETERMINED": "Joint physical state/readout/current and CW-to-view gluing.",
+      "evidence": [
+        "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+        "lab/process/john-view-transfer.json"
+      ]
     }
   },
   "dependencies": [
@@ -3283,5 +3293,19 @@
     ],
     "next": "Next structural discriminator: type an owned joint-cover summary/readout map on these John packets and test whether the quadratic correction respects its equivalence classes. No map means an explicit K2 bridge gap, not observer gluing. Full nonlinear weighted closure separate. Counter193 ordinary selection; no new stationary seed or physical rule.",
     "verdict_effect": "No source, scientific cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "john_view_transfer_2026_11_30": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The all-normal cover misses a rank128 scalar-correlated response already at leading John order. Retaining nu repairs that task with a proper rank1536 record. One quadratic interaction then needs128 further coordinates; three explicit interactions separate all384 remaining horizontal coordinates, so a fixed linear refinement retaining the augmented cover must be injective.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p45 eq9.8 and p46 eq9.16-20 supply connection and fermion grammar, not a jointly selected K95 background, domain, partial-view readout or physical state rule. The existing coefficient vertex supplies a typed operator bridge only; source K77 remains unresolved."
+    },
+    "evidence": [
+      "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+      "lab/process/john-view-transfer.json"
+    ],
+    "next": "Next discriminator is an explicit joint admitted fermion domain or changed readout that removes the existing three task defects; kernel criterion is in the report. No native domain supplied means a bridge gap, not a new record-rank census. Rerank with another source-relevant bridge if this input remains absent. Counter194 ordinary B selection; no new stationary seed or physical rule.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
   }
 }

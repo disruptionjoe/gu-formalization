@@ -1,0 +1,67 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "ecfd87d3b1161d0a33da63019686d42a08266478",
+  "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+  "probes": [
+    "tests/program-focus/john_view_transfer_probe.py"
+  ],
+  "certificates": [
+    "lab/process/john-view-transfer-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/JohnViewTransfer.lean",
+  "scientific_payload": {
+    "actual_delta": "The all-normal cover misses a rank128 scalar-correlated response already at leading John order. Retaining nu repairs that task with a proper rank1536 record. One quadratic interaction then needs128 further coordinates; three explicit interactions separate all384 remaining horizontal coordinates, so a fixed linear refinement retaining the augmented cover must be injective.",
+    "class_covered": "Selected K95 complex frozen John connection family at kappa12 composed through the owned adapted-frame vertex with the completed E1920 fermion coefficient member; full unconstrained fermion coefficient data, fixed instantaneous linear summary refinements and known announced interventions. First quadratic connection order only.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p45 eq9.8 and p46 eq9.16-20 supply connection and fermion grammar, not a jointly selected K95 background, domain, partial-view readout or physical state rule. The existing coefficient vertex supplies a typed operator bridge only; source K77 remains unresolved."
+    },
+    "next_condition": "Next discriminator is an explicit joint admitted fermion domain or changed readout that removes the existing three task defects; kernel criterion is in the report. No native domain supplied means a bridge gap, not a new record-rank census. Rerank with another source-relevant bridge if this input remains absent. Counter194 ordinary B selection; no new stationary seed or physical rule.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Global indefinite state, partial/moving views allowed; only a fixed collective summary retaining the declared normal/scalar outputs is tested. Same announced connection for equal-record states. No individual autonomy or positive global observer.",
+    "property_layer": "Instantaneous coefficient interaction response; physical probability/current/records unmodeled.",
+    "outcomes": {
+      "leading_all_normal": "RULED OUT by rank128 scalar-correlated witness",
+      "leading_augmented": "ESTABLISHED proper rank1536 decoder",
+      "one_quadratic_task": "RULED OUT unchanged augmented record; ESTABLISHED targeted128 extra-message repair",
+      "three_quadratic_tasks": "ESTABLISHED fixed linear refinement retaining augmented record must be injective, rank1920",
+      "physical_gluing": "NOT MODELED / UNDETERMINED"
+    },
+    "linkage": "John seed/Phi plus owned frame adapter and fermion F/normal summaries give a coefficient-level K2 bridge test. No K1 records, K3 scale or K4 positive physical norm. Joint admission/readout debt shared with CW-matter.",
+    "close_match": "Exact information-factorization/observability; no physical commit or quantum measurement identification.",
+    "reuse_delta": "Reuses complete native vertex and summary right inverses; new composition with John modes and first quadratic corrections. No whole-operator spectrum.",
+    "cost_calibration": {
+      "predicted": "One sparse native bridge wave",
+      "actual": "63 exact/control checks, a12x12 faithful horizontal Clifford determinant replaces dense1920 inversion; one leading survivor and staged information costs."
+    },
+    "steering_origin": "Joe Go after ecfd87d3b packet report; authorized test of owned joint-view summary on corrected interaction."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_native_exact_and_internal_review_Lean_finite_core",
+    "checks": 63,
+    "lean_finite_statements": 9,
+    "review": "lab/process/hostile-reviews/2026-11-30-john-view-transfer-review.md",
+    "ceiling": "Native Clifford blocks and determinant exact in probe; finite information lemmas in Lean. Packet/representation/state scope separately reviewed; no coupled physical PDE or observer theorem.",
+    "report_sha256": "adaef05858ef350513426a96eb5bf12dd6469a3549c74cf221458c982b4371b9",
+    "probe_sha256": "b58d741f43d0d810b598f4f3e9f27d7d99715614a2462261651c4197c495ee52",
+    "certificate_sha256": "837399f8b72c66fe793a6bebbfc03a09c39e56ee4213d0c03c04acd9364c0a29",
+    "lean_sha256": "3a4cd728bec8f133b2d967a157f8d05405889c8498f075f87be67622a970f086",
+    "process_gates": {
+      "passing": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "3 pre-existing defects, none in this wave",
+        "reverse_scaffold_direction_audit": "prior missing literal active-control sentence"
+      }
+    },
+    "review_corrections": [
+      "Fixed instantaneous-summary scope; history reconstruction remains untested",
+      "Direct symbol/CW dependency hashes and probe self hash",
+      "Independent Clifford-identity recovery in reviewed prose"
+    ],
+    "review_sha256": "19398324be50dc6af9ccfa97c830d8d2baa50aaac745d86d203b8978cd8a4926"
+  }
+}
