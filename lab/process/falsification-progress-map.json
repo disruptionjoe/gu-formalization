@@ -214,6 +214,16 @@
         "explorations/conditional-build/john-view-transfer-2026-11-30.md",
         "lab/process/john-view-transfer.json"
       ]
+    },
+    "joint_admission_defects_2026_11_30": {
+      "scope": "K95 complex completed E1920 coefficient member; declared zero-fermion product coefficient pairing and existing John connection histories through first quadratic connection order; finite Fourier support in held base variables at each retained perturbative order; local finite-time fermion tangent solutions. Fixed instantaneous linear summary M and three announced coefficient-response tasks. No full ambient physical state space asserted.",
+      "ESTABLISHED": "Common-domain injectivity criterion; at most1536 complex admitted coordinates when unchanged M decodes all three tasks. Conditional local equation admission leaves all1920 initial values.",
+      "RULED_OUT": "Conditional product coefficient equation admission alone as removal of the three defects; not native physical joint CW, task-dependent domains or history-dependent views.",
+      "NOT_MODELED_UNDETERMINED": "Native common background, ambient joint admission, invariant domain and physical current/positivity.",
+      "evidence": [
+        "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+        "lab/process/joint-admission-defects.json"
+      ]
     }
   },
   "dependencies": [
@@ -3306,6 +3316,20 @@
       "lab/process/john-view-transfer.json"
     ],
     "next": "Next discriminator is an explicit joint admitted fermion domain or changed readout that removes the existing three task defects; kernel criterion is in the report. No native domain supplied means a bridge gap, not a new record-rank census. Rerank with another source-relevant bridge if this input remains absent. Counter194 ordinary B selection; no new stationary seed or physical rule.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "joint_admission_defects_2026_11_30": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The conditional zero-fermion product tangent condition reduces to the fermion equation, whose completed finite-order Cauchy problem admits every initial coefficient. The three defects therefore persist in that class. Any restricted domain decoding all three from the unchanged augmented summary must make that summary injective on the admitted data; a linear domain retaining every summary value has codimension384 and is a graph.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p45 eq9.8 and p46 eq9.16-20 provide field grammar, not this completed coefficient member or its jointly selected physical domain. The owned vertex is an operator bridge; ambient normal-jet lift and physical bar/current remain open. K95 is GUstar; source K77 is not rerun."
+    },
+    "evidence": [
+      "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+      "lab/process/joint-admission-defects.json"
+    ],
+    "next": "Counter195: due LC slot first. Then priority2: specify the existing common interaction/domain operator with required base-mode enlargement, and evaluate domain preservation; no new stationary seed. Task-dependent or moving graphs remain candidates. Priority3 current and compatible local/joint positivity; priority4 combined compatibility after objects are specified. Native common-background/ambient joint-CW bridge remains open.",
     "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
   }
 }

@@ -14,7 +14,6 @@ import html
 import json
 from pathlib import Path
 import re
-import subprocess
 import sys
 import yaml
 
@@ -46,7 +45,7 @@ CATALOG = [
  query('L0.4','Section observation is contraction, not an arbitrary projection',[('GEOMETER-VS-PHYSICS-OBJECTS.md','section:T04')],kind='premise'),
  query('L0.5','What the source asserts about the metric bundle',[('lab/sources/source-claim-register.yaml','claim:SC-GEO-03')],kind='source assertion',track='SOURCE'),
  query('L1.1','Linear connection admission and global compatible-state lifting',[ref('cw-fullsystem-domain','/three_state/ESTABLISHED'),ref('cw-state-lifting','/results/lift')],depends=['L0.1']),
- query('L1.2','Connection admission reaching fermion data',[ref('dirac-threshold-memory','/scientific_payload/outcomes/CW_admitted'),ref('structural-wave','/scientific_payload/outcomes/3')],depends=['L1.1']),
+ query('L1.2','Connection admission reaching fermion data',[ref('dirac-threshold-memory','/scientific_payload/outcomes/CW_admitted'),ref('structural-wave','/scientific_payload/outcomes/3'),ref('joint-admission-defects','/scientific_payload/outcomes')],depends=['L1.1']),
  query('L1.3','Strict John closure versus weighted first-quadratic deformation',[ref('observer-polarization','/scientific_payload/outcomes/M06'),ref('john-packet-deformation','/scientific_payload/actual_delta')],depends=['L1.4'],note='Strict unchanged range and a deformed range are different targets; reuse ecfd87d3, not a pending closure probe.'),
  query('L1.4','Linear John lift and its state-space limits',[ref('k2-john-range','/scientific_payload/actual_delta')]),
  query('L1.5','Strict full-field nonlinear cutoff',[ref('cw-fullsystem-domain','/three_state/RULED_OUT')]),
@@ -162,9 +161,9 @@ class Sources:
         if p.suffix=='.json':data=json.loads(text)
         elif p.suffix in {'.yaml','.yml'}:data=yaml.safe_load(text)
         elif text.startswith('---\n'):data=yaml.safe_load(text.split('---',2)[1])
-        cp=subprocess.run(['git','log','-1','--format=%H','--',path],cwd=self.root,capture_output=True,text=True)
-        commit=cp.stdout.strip() if cp.returncode==0 else None
-        self.manifest[path]={'sha256':hashlib.sha256(raw).hexdigest(),'last_change_commit':commit or None}
+        # Content identity is stable when a snapshot and its owners share a commit.
+        # Embedding that not-yet-created commit would make every regeneration stale.
+        self.manifest[path]={'sha256':hashlib.sha256(raw).hexdigest()}
         self.cache[path]=(text,data or {});return self.cache[path]
     def excerpt(self,path,selector,kind):
         text,data=self.load(path);line=None
@@ -184,7 +183,7 @@ class Sources:
             if not scope:scope=inherited(self.cache[report][1],['class_covered','scope'])
         nxt=inherited(data,['next_condition']) or data.get('follow_through')
         return {'path':path,'selector':selector,'line':line,'statement':value,'status':status,
-                'three_state':three,'status_basis':basis,'recorded_acceptance':acceptance,
+                'three_state':three,'status_basis':basis,'recorded_acceptance':acceptance,'recorded_basis_revision':inherited(data,['basis_revision','revision_basis']),
                 'recorded_scope':scope,'source_bridge':inherited(data,['source_bridge']),
                 'report':report,'recorded_next_test_or_revival':nxt,
                 'recorded_kill':inherited(data,['kill_condition']),**self.manifest[path]}
@@ -263,7 +262,7 @@ def render(view):
         for e in r['evidence']:
             snippet=stringify(e['statement'])
             parts.append('<p>'+esc(snippet[:400])+('…' if len(snippet)>400 else '')+'</p>')
-            parts.append('<details><summary>'+esc(e['status']+' — '+e['path']+'#'+e['selector'])+'</summary><p>'+link(e['path'],e['line'])+'</p><pre>'+esc(e['statement'])+'</pre><p><b>Scope:</b> '+esc(e['recorded_scope']or 'Not separately normalized here; inspect source and report.')+'</p><p><b>Grade:</b> '+esc(e['recorded_acceptance'])+'; '+esc(e['status_basis'])+'</p><p><b>Source bridge:</b> '+esc(e['source_bridge'])+'</p><p><b>Owner next / revival:</b> '+esc(e['recorded_next_test_or_revival'])+'</p><p><b>Owner kill:</b> '+esc(e['recorded_kill'])+'</p><small>Commit '+esc(e['last_change_commit'])+' · SHA256 '+esc(e['sha256'])+'</small></details>')
+            parts.append('<details><summary>'+esc(e['status']+' — '+e['path']+'#'+e['selector'])+'</summary><p>'+link(e['path'],e['line'])+'</p><pre>'+esc(e['statement'])+'</pre><p><b>Scope:</b> '+esc(e['recorded_scope']or 'Not separately normalized here; inspect source and report.')+'</p><p><b>Grade:</b> '+esc(e['recorded_acceptance'])+'; '+esc(e['status_basis'])+'</p><p><b>Source bridge:</b> '+esc(e['source_bridge'])+'</p><p><b>Owner next / revival:</b> '+esc(e['recorded_next_test_or_revival'])+'</p><p><b>Owner kill:</b> '+esc(e['recorded_kill'])+'</p><small>Owner-recorded basis (not current file revision) '+esc(e['recorded_basis_revision'])+' · Content SHA256 '+esc(e['sha256'])+'</small></details>')
         parts.append('<p>Suggested query dependencies: '+(' · '.join('<a href="#'+esc(x)+'">'+esc(x)+'</a>'for x in r['depends_on'])or 'none declared')+'</p>')
         parts.append('<details><summary>Exact source backlinks ('+str(len(r['cross_references']))+')</summary><ul>')
         for x in r['cross_references']:parts.append('<li>'+esc(x['owner'])+' · '+link(x['path'])+' <code>'+esc(x['pointer'])+'</code></li>')

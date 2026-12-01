@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "notice": "GENERATED READING AID — no authority or new acceptance. Query labels, grouping and suggested dependencies are editorial, not proved implications. OWNED means recorded at the source scope and grade, not SOURCE-selected physics. Mixed outcomes stay mixed. UNVERIFIED means this selector has no verified evidence, not that no candidate exists anywhere. Stored next tests are owner-local history, not current work selection.",
   "generator": "scripts/rule_layer_view.py",
-  "generator_sha256": "e16d235218a7b48132cfab0eea2bd695fc5dcd1fefd652de78de044f43d4d42d",
+  "generator_sha256": "27868040255c39524bbbb2d0cbc5f2a1c4d8d2855e6fcf172fff07a5210afedc",
   "refresh": "python scripts/rule_layer_view.py --write; --check checks freshness. python scripts/research_context.py --rule-layers always reads live owners.",
   "coverage": "Curated seed queries plus cited successor results. Counts measure documentation coverage, not probability, completeness or scientific strength. No new ledger authority.",
   "layers": {
@@ -100,6 +100,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T3_exact_checked",
+          "recorded_basis_revision": "c39f7baa75a9c03fc5b56f1852fdc9f9573cb9c0",
           "recorded_scope": "Owned frozen K95 printed endpoint descriptor and its CW-compatible state space; flat vacuum ADM comparator at nonzero spatial momentum; K77 relative fibre sign only, no dynamics transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -108,8 +109,7 @@
           "report": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
           "recorded_next_test_or_revival": "Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186; no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit. Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.",
           "recorded_kill": null,
-          "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad",
-          "last_change_commit": "f2a15bf39826628f619f12b8213b47a264bd684a"
+          "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad"
         }
       ],
       "evidence_complete": true,
@@ -173,13 +173,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "active_research",
+          "recorded_basis_revision": null,
           "recorded_scope": null,
           "source_bridge": null,
           "report": null,
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69",
-          "last_change_commit": "2b881a6a633b350aa6f33db22283076c15ebc894"
+          "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69"
         }
       ],
       "evidence_complete": true,
@@ -341,6 +341,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T3_exact_checked",
+          "recorded_basis_revision": "c39f7baa75a9c03fc5b56f1852fdc9f9573cb9c0",
           "recorded_scope": "Owned frozen K95 printed endpoint descriptor and its CW-compatible state space; flat vacuum ADM comparator at nonzero spatial momentum; K77 relative fibre sign only, no dynamics transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -349,8 +350,7 @@
           "report": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
           "recorded_next_test_or_revival": "Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186; no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit. Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.",
           "recorded_kill": null,
-          "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad",
-          "last_change_commit": "f2a15bf39826628f619f12b8213b47a264bd684a"
+          "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad"
         }
       ],
       "evidence_complete": true,
@@ -414,13 +414,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "active_research",
+          "recorded_basis_revision": null,
           "recorded_scope": null,
           "source_bridge": null,
           "report": null,
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69",
-          "last_change_commit": "2b881a6a633b350aa6f33db22283076c15ebc894"
+          "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69"
         }
       ],
       "evidence_complete": true,
@@ -591,13 +591,13 @@
           "three_state": "ESTABLISHED attribution only",
           "status_basis": "source register polarity; not verified physics",
           "recorded_acceptance": null,
+          "recorded_basis_revision": null,
           "recorded_scope": null,
           "source_bridge": null,
           "report": null,
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6",
-          "last_change_commit": "39d8ca7279eb89ce2bed2d438ce21e1cf14fd34f"
+          "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
         }
       ],
       "evidence_complete": true,
@@ -1120,6 +1120,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "bad338f368cf780849c8fb2c24d85849a62f5579",
           "recorded_scope": "Whole defined support/regularity class of selected full printed system; no proof allC/sourceGU must choose it.",
           "source_bridge": {
             "status": "conditional",
@@ -1143,8 +1144,7 @@
             "next": "OrdinaryB: test the remaining nonlinear-domain repair at the weakest new link, not the already excluded strict cutoff or regular resonant slaving. A proposed enlarged domain must admit the actual off-support/resonant state, prove constraint preservation and controlled evolution, and name an observable consequence or reduced choice freedom before adoption. Compare cost with the actual physical-current/observation bridge. Keep source and GU* attribution separate; linear bulk wellposedness never implies finite-jet slice completeness. Counter113 ordinaryB; cadence unchanged."
           },
           "recorded_kill": null,
-          "sha256": "f057882459391ba616aa2f9a6bb22387d2b1e12b0e958b3d98bb59a0a792d69c",
-          "last_change_commit": "4186f265ceccdd02d11125ec6de2268580eedd65"
+          "sha256": "f057882459391ba616aa2f9a6bb22387d2b1e12b0e958b3d98bb59a0a792d69c"
         },
         {
           "path": "lab/process/cw-state-lifting.json",
@@ -1155,6 +1155,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "4519b82dfc01ac32b0ee16944beeea4d6bb26e0a",
           "recorded_scope": "Selected full frozen printed low-Phi K95 bosonic descriptor at fixed real nonzero kappa; all nineteen clusters, all real spatial frequencies, auxiliary coefficient Sobolev norms and suitably differentiable prescribed forcing.",
           "source_bridge": {
             "status": "conditional",
@@ -1170,8 +1171,7 @@
             "revival": "Explicit failure of native multiplicity/resolvent hypothesis; changed operator/convention; nonlinear forcing/variable coefficients require new delta."
           },
           "recorded_kill": "A finite-frequency rank loss or failure of the two-sided residue identity would invalidate this global lifting route; no all-GU verdict follows.",
-          "sha256": "ac34acfeecd3ac06c4a12235ab40a0a859752df38f5cdd31d3714a554f3280b3",
-          "last_change_commit": "5ffd7528dba5e35763424db425f32cebb11fa4e2"
+          "sha256": "ac34acfeecd3ac06c4a12235ab40a0a859752df38f5cdd31d3714a554f3280b3"
         }
       ],
       "evidence_complete": true,
@@ -1274,6 +1274,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "f2a15bf39826628f619f12b8213b47a264bd684a",
           "recorded_scope": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
           "source_bridge": {
             "status": "conditional",
@@ -1282,8 +1283,7 @@
           "report": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
           "recorded_next_test_or_revival": "Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent. Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.",
           "recorded_kill": null,
-          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988",
-          "last_change_commit": "8437fd0eaba55a435aae35cfe643ae1acd311905"
+          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
         },
         {
           "path": "lab/process/structural-wave.json",
@@ -1298,6 +1298,7 @@
           "three_state": "ESTABLISHED; NOT MODELED / UNDETERMINED",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
           "recorded_scope": "K95 completed fermion coefficient member and its held normal jets; fixed horizontal-compact quotient plus one off-shell normal vertex; separate kappa12 printed frozen connection equation on the two owned John modes and conjugates; section geometry with ADM as a typed comparator. No full coupled physical theory is claimed.",
           "source_bridge": {
             "status": "conditional",
@@ -1306,8 +1307,32 @@
           "report": "explorations/conditional-build/structural-wave-2026-11-30.md",
           "recorded_next_test_or_revival": "Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.",
           "recorded_kill": null,
-          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27",
-          "last_change_commit": "89e6f40871609bd9363cd5de4d63ccab52e30682"
+          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27"
+        },
+        {
+          "path": "lab/process/joint-admission-defects.json",
+          "selector": "/scientific_payload/outcomes",
+          "line": null,
+          "statement": {
+            "local_equation_admission": "RULED OUT as a defect-removal mechanism in the conditional zero-fermion product coefficient pairing; all initial coefficients lift locally.",
+            "common_domain": "ESTABLISHED: all three tasks factor iff M is injective on one common admitted set; linear dimension at most1536, codimension384 if all M values retained.",
+            "physical_joint_admission": "NOT MODELED / UNDETERMINED: no native common-background identification or ambient domain map.",
+            "preservation_current_positivity": "NOT MODELED / UNDETERMINED: no graph selected; tangency identity only."
+          },
+          "status": "MIXED — read scope",
+          "three_state": "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED",
+          "status_basis": "multiple explicit owner outcomes; not collapsed",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "2bd51b4b8f2070535cca60e8a43af2bb5f67ff1c",
+          "recorded_scope": "K95 complex completed E1920 coefficient member; declared zero-fermion product coefficient pairing and existing John connection histories through first quadratic connection order; finite Fourier support in held base variables at each retained perturbative order; local finite-time fermion tangent solutions. Fixed instantaneous linear summary M and three announced coefficient-response tasks. No full ambient physical state space asserted.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Source p45 eq9.8 and p46 eq9.16-20 provide field grammar, not this completed coefficient member or its jointly selected physical domain. The owned vertex is an operator bridge; ambient normal-jet lift and physical bar/current remain open. K95 is GUstar; source K77 is not rerun."
+          },
+          "report": "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+          "recorded_next_test_or_revival": "Counter195: due LC slot first. Then priority2: specify the existing common interaction/domain operator with required base-mode enlargement, and evaluate domain preservation; no new stationary seed. Task-dependent or moving graphs remain candidates. Priority3 current and compatible local/joint positivity; priority4 combined compatibility after objects are specified. Native common-background/ambient joint-CW bridge remains open.",
+          "recorded_kill": null,
+          "sha256": "e1a61e02a6b8713fff4cff356ff3508887a948037438d9b8277fbc96481637e5"
         }
       ],
       "evidence_complete": true,
@@ -1317,12 +1342,19 @@
           "status": "ESTABLISHED joint-image criterion; native evaluation NOT MODELED / UNDETERMINED",
           "disposition": "conditional connection-only cure fails; no all-rule kill",
           "signature": "native carrier K95; linear range general"
+        },
+        {
+          "local_equation_admission": "RULED OUT as a defect-removal mechanism in the conditional zero-fermion product coefficient pairing; all initial coefficients lift locally.",
+          "common_domain": "ESTABLISHED: all three tasks factor iff M is injective on one common admitted set; linear dimension at most1536, codimension384 if all M values retained.",
+          "physical_joint_admission": "NOT MODELED / UNDETERMINED: no native common-background identification or ambient domain map.",
+          "preservation_current_positivity": "NOT MODELED / UNDETERMINED: no graph selected; tangency identity only."
         }
       ],
       "status": "MIXED — read scope",
       "three_state": [
         "NOT MODELED / UNDETERMINED",
-        "ESTABLISHED; NOT MODELED / UNDETERMINED"
+        "ESTABLISHED; NOT MODELED / UNDETERMINED",
+        "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED"
       ],
       "evidence_flag": "CITED",
       "cross_references": [
@@ -1357,6 +1389,16 @@
           "pointer": "/structural_wave_2026_11_30/evidence/1"
         },
         {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/joint_admission_defects_2026_11_30/evidence/0"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/joint_admission_defects_2026_11_30/evidence/1"
+        },
+        {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/recurring_structural_findings/dirac_hidden_instability_exposure/evidence/0"
@@ -1379,6 +1421,16 @@
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/joint_admission_defects_2026_11_30/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/joint_admission_defects_2026_11_30/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
           "pointer": "/dirac_threshold_memory_2026_11_29/evidence/0"
         },
         {
@@ -1395,6 +1447,16 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/structural_wave_2026_11_30/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/joint_admission_defects_2026_11_30/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/joint_admission_defects_2026_11_30/evidence/1"
         }
       ]
     },
@@ -1419,13 +1481,13 @@
           "three_state": "ESTABLISHED; RULED OUT",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "Three separate conditional GU* carriers: regular finite residual squares, frozen low-Phi K95 John/A1 fields, and native S128 H/J. No action/quantization identification or K77 transfer.",
           "source_bridge": null,
           "report": "explorations/conditional-build/observer-polarization-2026-11-29.md",
           "recorded_next_test_or_revival": "M03/M06/PH05 bounded tests consumed. Next bridge: source fermionic canonical form with independent bars, then simultaneous partial-readout and current descent on a declared graded domain. Nonlinear John deformation needs an explicit physical-readout consuming map. Do not repeat isotropy, auxiliary norm or signature matches. Ordinary cadence unchanged.",
           "recorded_kill": null,
-          "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e",
-          "last_change_commit": "b9bdf8152eef00bd07bb995a1cbd22a112149009"
+          "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e"
         },
         {
           "path": "lab/process/john-packet-deformation.json",
@@ -1436,6 +1498,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "89e6f40871609bd9363cd5de4d63ccab52e30682",
           "recorded_scope": "Frozen selected complex K95 low-Phi printed equation at kappa12, fixed John seed, spectator momentum plus or minus6, compact source charts with nonzero active temporal frequency; first quadratic response only.",
           "source_bridge": {
             "status": "conditional",
@@ -1444,8 +1507,7 @@
           "report": "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
           "recorded_next_test_or_revival": "Next structural discriminator: type an owned joint-cover summary/readout map on these John packets and test whether the quadratic correction respects its equivalence classes. No map means an explicit K2 bridge gap, not observer gluing. Full nonlinear weighted closure separate. Counter193 ordinary selection; no new stationary seed or physical rule.",
           "recorded_kill": null,
-          "sha256": "3aa7e15f11fda08b2b340e877daf657166a241b6920830128b25cfd258894457",
-          "last_change_commit": "ecfd87d3b1161d0a33da63019686d42a08266478"
+          "sha256": "3aa7e15f11fda08b2b340e877daf657166a241b6920830128b25cfd258894457"
         }
       ],
       "evidence_complete": true,
@@ -1531,13 +1593,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* selected complex frozen low-Phi K95 operator, nonzero kappa; no K77 or full-source transfer",
           "source_bridge": null,
           "report": "explorations/conditional-build/k2-john-range-2026-11-29.md",
           "recorded_next_test_or_revival": "Bounded exact-John test consumed. Prioritize physical current/readout on admitted partial views. Promote K2 only with an explicit massive-range/spectral transform on the owned domain plus source-section/readout intertwiner; do not repeat signature or half-rank matches. Ordinary cadence unchanged.",
           "recorded_kill": null,
-          "sha256": "9b3c2edb81f231f0d1d04fd8a70bbfdb26e9b7146cb193fa30eb496aab7d7945",
-          "last_change_commit": "269065556152b1cc3a8803140b1a1a592cf4ea96"
+          "sha256": "9b3c2edb81f231f0d1d04fd8a70bbfdb26e9b7146cb193fa30eb496aab7d7945"
         }
       ],
       "evidence_complete": true,
@@ -1596,6 +1658,7 @@
           "three_state": "RULED OUT",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "bad338f368cf780849c8fb2c24d85849a62f5579",
           "recorded_scope": "Whole defined support/regularity class of selected full printed system; no proof allC/sourceGU must choose it.",
           "source_bridge": {
             "status": "conditional",
@@ -1619,8 +1682,7 @@
             "next": "OrdinaryB: test the remaining nonlinear-domain repair at the weakest new link, not the already excluded strict cutoff or regular resonant slaving. A proposed enlarged domain must admit the actual off-support/resonant state, prove constraint preservation and controlled evolution, and name an observable consequence or reduced choice freedom before adoption. Compare cost with the actual physical-current/observation bridge. Keep source and GU* attribution separate; linear bulk wellposedness never implies finite-jet slice completeness. Counter113 ordinaryB; cadence unchanged."
           },
           "recorded_kill": null,
-          "sha256": "f057882459391ba616aa2f9a6bb22387d2b1e12b0e958b3d98bb59a0a792d69c",
-          "last_change_commit": "4186f265ceccdd02d11125ec6de2268580eedd65"
+          "sha256": "f057882459391ba616aa2f9a6bb22387d2b1e12b0e958b3d98bb59a0a792d69c"
         }
       ],
       "evidence_complete": true,
@@ -1671,6 +1733,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "5ffd7528dba5e35763424db425f32cebb11fa4e2",
           "recorded_scope": "Two distinct classes: frozen selected printed low-Phi K95 with compact compatible three-packet data and retained pair states; ordinary-spin standard complex Dirac or stable tangent-twisted determinants with Spin(6,4) bundles whose compact representations extend to Spin(10).",
           "source_bridge": {
             "status": "conditional",
@@ -1687,8 +1750,7 @@
             "revival": "Changed group/global form, tangential structure, real symbol/Pfaffian or source quotient; uncovered cubic edge/nonlinear descriptor failure; no unchanged-premise rerun."
           },
           "recorded_kill": "A full reconstructed cubic receiver outside the admitted local L2 class would exclude that completion; a nontrivial ordinary-spin determinant anomaly would refute the declared global comparator theorem. Neither becomes a source-GU verdict without its bridge.",
-          "sha256": "9fb46ad811aec32997590f2665d9469488a5b887d797d410d9bce3a628b45cc8",
-          "last_change_commit": "af2e1b9594c5f287ad081115a9760741615c5134"
+          "sha256": "9fb46ad811aec32997590f2665d9469488a5b887d797d410d9bce3a628b45cc8"
         }
       ],
       "evidence_complete": true,
@@ -1782,6 +1844,7 @@
           "three_state": "RULED OUT",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "4186f265ceccdd02d11125ec6de2268580eedd65",
           "recorded_scope": "Whole specified graph class for selected P/Q; no allC or source-required-category claim.",
           "source_bridge": {
             "status": "conditional",
@@ -1803,8 +1866,7 @@
             "next": "Joe27r main sequence: wedge-Shiab own varied action and full moving/eddy identity first; then reuse completed full-system linear CW and finish only its uncovered burdens; classical antilinear comparison; trapped sections/leakage; unimodular Lambda; comparative kinematic fit. Further nonlinear-state construction follows this sequence. Count114 ordinaryB; cadence and review rules unchanged."
           },
           "recorded_kill": null,
-          "sha256": "02dbf6d0f1d923a2d77b69dc6cc2fff96704a9d18b915c69da3ff1f0bdf7a582",
-          "last_change_commit": "4910d449e277bc3f742911134c3beb4c5f8af143"
+          "sha256": "02dbf6d0f1d923a2d77b69dc6cc2fff96704a9d18b915c69da3ff1f0bdf7a582"
         }
       ],
       "evidence_complete": true,
@@ -1913,6 +1975,7 @@
           "three_state": "RULED OUT",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "993a7a678799c553cbde17bdc4f323c7dbe5f547",
           "recorded_scope": "Owned leading order-h K95 wedge connection-metric functional; algebraic curvature jets and finite positive scale-shape product references on the zero-shift rotational family; ordinary metric-only local Weyl variation at coefficient level and for nonzero positive conformal-reference reductions",
           "source_bridge": {
             "status": "conditional",
@@ -1931,8 +1994,7 @@
             "no_loop": "A new physical selection/current/constraint or full-operator discriminator is required before further moment controls."
           },
           "recorded_kill": "Close common-multiplier inference and unchanged temporal curvature-square ratio under the stated positive product-reference Einstein-moment condition; not general full-fibre hierarchy or GU",
-          "sha256": "ebfaa64ed1839266d209263ff4049c4618dc36eb3d1725dcbd0bc939dfc2d410",
-          "last_change_commit": "fee69383380588b03ba97a35a21d07f7e6df694f"
+          "sha256": "ebfaa64ed1839266d209263ff4049c4618dc36eb3d1725dcbd0bc939dfc2d410"
         }
       ],
       "evidence_complete": true,
@@ -2016,13 +2078,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "Fixed-linear full matrix coefficient class; written smooth, real-form and Spin application bridges only. Not all GU or all Shiab operators.",
           "source_bridge": null,
           "report": "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md",
           "recorded_next_test_or_revival": "Formalize source-shaped exterior, real-form and Spin adapters for a specified operator; do not repeat matrix classification.",
           "recorded_kill": null,
-          "sha256": "d610b3e8e157374afca8eb491946b5378f15ef5615db14876eefb9bf4944eaa3",
-          "last_change_commit": "d558c7821f3aa214e8a337e3f5a18103c9f7ba07"
+          "sha256": "d610b3e8e157374afca8eb491946b5378f15ef5615db14876eefb9bf4944eaa3"
         }
       ],
       "evidence_complete": true,
@@ -2079,6 +2141,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T3_exact_checked",
+          "recorded_basis_revision": "c39f7baa75a9c03fc5b56f1852fdc9f9573cb9c0",
           "recorded_scope": "Owned frozen K95 printed endpoint descriptor and its CW-compatible state space; flat vacuum ADM comparator at nonzero spatial momentum; K77 relative fibre sign only, no dynamics transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -2087,8 +2150,7 @@
           "report": "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md",
           "recorded_next_test_or_revival": "Ordered LC/dressed-quotient/PH04 sequence complete. Continue native run_selection at counter186; no standing priority or cadence override. PH04 revives with an action-derived coupled canonical map R to metric/momentum, then test C_ADM R Pi_CW; avoid redoing signature counts or choosing R to fit. Moving-readout route needs a native domain/current/norm bridge, not another stationary seed.",
           "recorded_kill": null,
-          "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad",
-          "last_change_commit": "f2a15bf39826628f619f12b8213b47a264bd684a"
+          "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad"
         },
         {
           "path": "lab/process/structural-wave.json",
@@ -2103,6 +2165,7 @@
           "three_state": "RULED OUT; NOT MODELED / UNDETERMINED",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
           "recorded_scope": "K95 completed fermion coefficient member and its held normal jets; fixed horizontal-compact quotient plus one off-shell normal vertex; separate kappa12 printed frozen connection equation on the two owned John modes and conjugates; section geometry with ADM as a typed comparator. No full coupled physical theory is claimed.",
           "source_bridge": {
             "status": "conditional",
@@ -2111,8 +2174,7 @@
           "report": "explorations/conditional-build/structural-wave-2026-11-30.md",
           "recorded_next_test_or_revival": "Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.",
           "recorded_kill": null,
-          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27",
-          "last_change_commit": "89e6f40871609bd9363cd5de4d63ccab52e30682"
+          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27"
         }
       ],
       "evidence_complete": true,
@@ -2222,6 +2284,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "f2a15bf39826628f619f12b8213b47a264bd684a",
           "recorded_scope": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
           "source_bridge": {
             "status": "conditional",
@@ -2230,8 +2293,7 @@
           "report": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
           "recorded_next_test_or_revival": "Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent. Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.",
           "recorded_kill": null,
-          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988",
-          "last_change_commit": "8437fd0eaba55a435aae35cfe643ae1acd311905"
+          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
         },
         {
           "path": "lab/process/fermion-instability-origin.json",
@@ -2242,6 +2304,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "cc23731b21d61b8104f7a536c4e02b84324e918d",
           "recorded_scope": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
           "source_bridge": {
             "status": "conditional",
@@ -2250,8 +2313,7 @@
           "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
           "recorded_next_test_or_revival": "Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal tangential cone filter and lower-only origin are settled for this completed member. No new stationary seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2 driven estimates and native physical-state/current transfer remain open.",
           "recorded_kill": null,
-          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
-          "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
         }
       ],
       "evidence_complete": true,
@@ -2352,6 +2414,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
           "recorded_scope": "K95 completed fermion coefficient member and its held normal jets; fixed horizontal-compact quotient plus one off-shell normal vertex; separate kappa12 printed frozen connection equation on the two owned John modes and conjugates; section geometry with ADM as a typed comparator. No full coupled physical theory is claimed.",
           "source_bridge": {
             "status": "conditional",
@@ -2360,8 +2423,7 @@
           "report": "explorations/conditional-build/structural-wave-2026-11-30.md",
           "recorded_next_test_or_revival": "Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.",
           "recorded_kill": null,
-          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27",
-          "last_change_commit": "89e6f40871609bd9363cd5de4d63ccab52e30682"
+          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27"
         },
         {
           "path": "lab/process/fermion-instability-origin.json",
@@ -2372,6 +2434,7 @@
           "three_state": "ESTABLISHED; NOT MODELED / UNDETERMINED",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "cc23731b21d61b8104f7a536c4e02b84324e918d",
           "recorded_scope": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
           "source_bridge": {
             "status": "conditional",
@@ -2380,8 +2443,7 @@
           "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
           "recorded_next_test_or_revival": "Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal tangential cone filter and lower-only origin are settled for this completed member. No new stationary seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2 driven estimates and native physical-state/current transfer remain open.",
           "recorded_kill": null,
-          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
-          "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
         }
       ],
       "evidence_complete": true,
@@ -2491,6 +2553,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T2",
+          "recorded_basis_revision": "33bf0e4504794df6c48ad2d9b539489aec53b0e6",
           "recorded_scope": "Owned selected frozen printed K95 descriptor, retained compact-patch packet spaces and declared reference variations; no all-C or full nonlinear transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -2514,8 +2577,7 @@
             "retrospective": "Do not count orientation symbols as physical bits; quotient a full tuple before calling a sign conventional. Finite-time injectivity, stable inversion and physical reversibility are different claims. Independent review caught the difference between a history restriction and H7 D1-monotone admissible record transformations; corrected before acceptance."
           },
           "recorded_kill": null,
-          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db",
-          "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
         },
         {
           "path": "lab/process/arrow-admissibility-observer-bit.json",
@@ -2526,6 +2588,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T2",
+          "recorded_basis_revision": "33bf0e4504794df6c48ad2d9b539489aec53b0e6",
           "recorded_scope": "Owned selected frozen printed K95 descriptor, retained compact-patch packet spaces and declared reference variations; no all-C or full nonlinear transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -2549,8 +2612,7 @@
             "retrospective": "Do not count orientation symbols as physical bits; quotient a full tuple before calling a sign conventional. Finite-time injectivity, stable inversion and physical reversibility are different claims. Independent review caught the difference between a history restriction and H7 D1-monotone admissible record transformations; corrected before acceptance."
           },
           "recorded_kill": null,
-          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db",
-          "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
         }
       ],
       "evidence_complete": true,
@@ -2641,6 +2703,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "cc23731b21d61b8104f7a536c4e02b84324e918d",
           "recorded_scope": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
           "source_bridge": {
             "status": "conditional",
@@ -2649,8 +2712,7 @@
           "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
           "recorded_next_test_or_revival": "Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal tangential cone filter and lower-only origin are settled for this completed member. No new stationary seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2 driven estimates and native physical-state/current transfer remain open.",
           "recorded_kill": null,
-          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
-          "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
         },
         {
           "path": "lab/process/fermion-instability-origin.json",
@@ -2661,6 +2723,7 @@
           "three_state": "RULED OUT; NOT MODELED / UNDETERMINED",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "cc23731b21d61b8104f7a536c4e02b84324e918d",
           "recorded_scope": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
           "source_bridge": {
             "status": "conditional",
@@ -2669,8 +2732,7 @@
           "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
           "recorded_next_test_or_revival": "Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal tangential cone filter and lower-only origin are settled for this completed member. No new stationary seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2 driven estimates and native physical-state/current transfer remain open.",
           "recorded_kill": null,
-          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
-          "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
         },
         {
           "path": "lab/process/fermion-instability-origin.json",
@@ -2681,6 +2743,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "cc23731b21d61b8104f7a536c4e02b84324e918d",
           "recorded_scope": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
           "source_bridge": {
             "status": "conditional",
@@ -2689,8 +2752,7 @@
           "report": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
           "recorded_next_test_or_revival": "Counter190 ordinary selection: test a source-faithful completion or joint normal-jet/fermion admission bridge using the paired-range criterion; compare the Gauss-Codazzi metric bridge. The formal tangential cone filter and lower-only origin are settled for this completed member. No new stationary seed, guessed condensate, bath or stable projection. At counter191 preserve LC cadence. Global spatial-L2 driven estimates and native physical-state/current transfer remain open.",
           "recorded_kill": null,
-          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
-          "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+          "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
         }
       ],
       "evidence_complete": true,
@@ -2757,6 +2819,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "f2e255721ae6a0b821085993694d262ae9d2f3a8",
           "recorded_scope": "Separate structural classes: completed frozen K95 fermion carrier with a stationary conserved Fourier-multiplier PSD form on a Fourier-local evolution/compact-vertex common form core; conserved positive forms on its Jordan chains; finite-order local bosonic residual-square actions at exact residual-zero backgrounds with no independent boundary canonical term.",
           "source_bridge": {
             "status": "conditional",
@@ -2774,8 +2837,7 @@
             "revival": "A physical rule changing the exact failed premise, with source custody, current/variation and shared reference checked. Source residual theorem requires exact zero, not null residual norm."
           },
           "recorded_kill": "Exclude the conjunction of resonant observed admission, evolution/compact-vertex closure, stationary conserved Fourier-multiplier PSD form and literal readout/same-pairing-current descent. Exclude uniform positive norm equivalence for the retained Jordan chain over the whole future. Exclude sole-I2 nondegenerate canonical structure on an unchanged first-shell space with nonzero readout.",
-          "sha256": "c5b9618df5aa59139e355f9105b35c50fd06929018378d5f5ca353897171d5e3",
-          "last_change_commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79"
+          "sha256": "c5b9618df5aa59139e355f9105b35c50fd06929018378d5f5ca353897171d5e3"
         },
         {
           "path": "lab/process/joint-view-cover.json",
@@ -2786,6 +2848,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "890c42115b7fb5dcc6496312b0c08e946a9abc39",
           "recorded_scope": "GU* linear partial summaries on the held completed K95 full-Dirac oneform/scalar coefficient carrier, fixed normal frame, independent bars and compact smooth eigenchain packet patches. Separate finite-dimensional positive-restriction/amalgamation controls. Global indefinite states are allowed; views need not be autonomous. No physical observer/norm or source-selected rule.",
           "source_bridge": {
             "status": "conditional",
@@ -2803,8 +2866,7 @@
             "revival": "A source-selected view/current tuple or a common coupled sector with observer transition/overlap maps. No generic positivity or sheaf label alone."
           },
           "recorded_kill": "A joint-kernel vector with nonzero output excludes that declared information cover. A forced negative Gram direction excludes a positive extension preserving those local restriction forms; neither excludes global indefinite states or all observer architectures.",
-          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b",
-          "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b"
         }
       ],
       "evidence_complete": true,
@@ -2947,6 +3009,7 @@
           "three_state": "RULED OUT",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "7eb04a557c6653c50e8579d13105b761fa5fb172",
           "recorded_scope": "Existing first own-wedge K95 real analytic large-positive-kappa branch, full primary-minus U carrier, zero matter and real fixed reference. Exact local dressed gauge-image result; frozen Noether-reduced independent system with full native lower matrix, actual flat-section contraction, and stationary PSD Fourier-multiplier storage admitting arbitrary localized unstable-cluster data.",
           "source_bridge": {
             "status": "conditional",
@@ -2965,8 +3028,7 @@
             "revival": "Changed admitted spectral domain/readout or actual physical current/quotient, different background/action, or a proved native propagation/interaction bridge."
           },
           "recorded_kill": "Exclude finite-order local arbitrary-function gauge removal of the odd dressed sector, and stationary PSD conserved or passive multiplier radical quotients faithful to the unchanged literal section readout while admitting the displayed unstable spectral packets. No exclusion of other state, norm, readout or physical constructions.",
-          "sha256": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a",
-          "last_change_commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7"
+          "sha256": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a"
         },
         {
           "path": "lab/process/compact-invariant-state.json",
@@ -2981,6 +3043,7 @@
           "three_state": "RULED OUT",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "211ee1129db1f3dcc8d0201e0de32020bb467a79",
           "recorded_scope": "Completed frozen K95 full-Dirac operator, nonzero constant chiral weights, held split/density/observation, actual four horizontal compact vertices; separate one normal-vertex admission. Stationary finite-fibre or homogeneous closed PSD forms with stated evolution/current domains. Native radial-derivative form is a separate nonhomogeneous free class.",
           "source_bridge": {
             "status": "conditional",
@@ -2998,8 +3061,7 @@
             "revival": "A source-grounded or independently predictive physical admission/readout/current rule that changes the exact failed premise; verify normal interactions and shared reference before cross-sector credit."
           },
           "recorded_kill": "On the tested nonzero resonant fibres (and transported patch under stated common-domain hypotheses): nonzero invariant finite fibres cannot carry stationary positive-definite conservation; full-carrier stationary PSD forms factor through F and become zero when the displayed normal vertex preserves their radical. No source-required domain is inferred.",
-          "sha256": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215",
-          "last_change_commit": "f626e4813e4523624cfca8881b83ad90231c7f61"
+          "sha256": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215"
         }
       ],
       "evidence_complete": true,
@@ -3159,6 +3221,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "890c42115b7fb5dcc6496312b0c08e946a9abc39",
           "recorded_scope": "GU* linear partial summaries on the held completed K95 full-Dirac oneform/scalar coefficient carrier, fixed normal frame, independent bars and compact smooth eigenchain packet patches. Separate finite-dimensional positive-restriction/amalgamation controls. Global indefinite states are allowed; views need not be autonomous. No physical observer/norm or source-selected rule.",
           "source_bridge": {
             "status": "conditional",
@@ -3176,8 +3239,7 @@
             "revival": "A source-selected view/current tuple or a common coupled sector with observer transition/overlap maps. No generic positivity or sheaf label alone."
           },
           "recorded_kill": "A joint-kernel vector with nonzero output excludes that declared information cover. A forced negative Gram direction excludes a positive extension preserving those local restriction forms; neither excludes global indefinite states or all observer architectures.",
-          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b",
-          "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b"
         },
         {
           "path": "lab/process/joint-record-transfer.json",
@@ -3188,13 +3250,13 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         }
       ],
       "evidence_complete": true,
@@ -3298,6 +3360,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "owner is a proposal",
           "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
           "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -3306,8 +3369,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "df4c0b17c4f09d2aaec64b80ce12128584b3b90a600d412d9442e01a725fde03",
-          "last_change_commit": "47a79116200d2b17dffdd04a4cb14abeac7d5a7e"
+          "sha256": "df4c0b17c4f09d2aaec64b80ce12128584b3b90a600d412d9442e01a725fde03"
         }
       ],
       "evidence_complete": true,
@@ -3414,6 +3476,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "f2a15bf39826628f619f12b8213b47a264bd684a",
           "recorded_scope": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
           "source_bridge": {
             "status": "conditional",
@@ -3422,8 +3485,7 @@
           "report": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
           "recorded_next_test_or_revival": "Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent. Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.",
           "recorded_kill": null,
-          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988",
-          "last_change_commit": "8437fd0eaba55a435aae35cfe643ae1acd311905"
+          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
         }
       ],
       "evidence_complete": true,
@@ -3487,13 +3549,13 @@
           "three_state": "ESTABLISHED; RULED OUT",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "Three separate conditional GU* carriers: regular finite residual squares, frozen low-Phi K95 John/A1 fields, and native S128 H/J. No action/quantization identification or K77 transfer.",
           "source_bridge": null,
           "report": "explorations/conditional-build/observer-polarization-2026-11-29.md",
           "recorded_next_test_or_revival": "M03/M06/PH05 bounded tests consumed. Next bridge: source fermionic canonical form with independent bars, then simultaneous partial-readout and current descent on a declared graded domain. Nonlinear John deformation needs an explicit physical-readout consuming map. Do not repeat isotropy, auxiliary norm or signature matches. Ordinary cadence unchanged.",
           "recorded_kill": null,
-          "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e",
-          "last_change_commit": "b9bdf8152eef00bd07bb995a1cbd22a112149009"
+          "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e"
         }
       ],
       "evidence_complete": true,
@@ -3549,13 +3611,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "Differentiable constant-rank linear readouts on the full held finite K95 E1920 coefficient carrier, fixed primitive insertion currents and common phase; finite positive quotient covers retaining O onto V384; separately C1 finite-jet conserved forms for arbitrary smooth real controls. No physical source domain or K77 transfer.",
           "source_bridge": null,
           "report": "explorations/conditional-build/moving-view-current-2026-11-29.md",
           "recorded_next_test_or_revival": "Test whether source-native simultaneous geometric/current variation supplies a cross-view indefinite current or a restricted physical state class. Do not retry moving positive covers retaining all O with unchanged local currents; no broader John deformation before a physical consuming map. Ordinary cadence unchanged.",
           "recorded_kill": null,
-          "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437",
-          "last_change_commit": "11d2fa883aaa861a7f78df4c54d1b26041139d2a"
+          "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437"
         }
       ],
       "evidence_complete": true,
@@ -3661,6 +3723,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "owner is a proposal",
           "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
           "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -3669,8 +3732,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "df4c0b17c4f09d2aaec64b80ce12128584b3b90a600d412d9442e01a725fde03",
-          "last_change_commit": "47a79116200d2b17dffdd04a4cb14abeac7d5a7e"
+          "sha256": "df4c0b17c4f09d2aaec64b80ce12128584b3b90a600d412d9442e01a725fde03"
         }
       ],
       "evidence_complete": true,
@@ -3724,6 +3786,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "890c42115b7fb5dcc6496312b0c08e946a9abc39",
           "recorded_scope": "GU* linear partial summaries on the held completed K95 full-Dirac oneform/scalar coefficient carrier, fixed normal frame, independent bars and compact smooth eigenchain packet patches. Separate finite-dimensional positive-restriction/amalgamation controls. Global indefinite states are allowed; views need not be autonomous. No physical observer/norm or source-selected rule.",
           "source_bridge": {
             "status": "conditional",
@@ -3741,8 +3804,7 @@
             "revival": "A source-selected view/current tuple or a common coupled sector with observer transition/overlap maps. No generic positivity or sheaf label alone."
           },
           "recorded_kill": "A joint-kernel vector with nonzero output excludes that declared information cover. A forced negative Gram direction excludes a positive extension preserving those local restriction forms; neither excludes global indefinite states or all observer architectures.",
-          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b",
-          "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b"
         },
         {
           "path": "lab/process/joint-record-transfer.json",
@@ -3753,13 +3815,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         }
       ],
       "evidence_complete": true,
@@ -3856,13 +3918,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         },
         {
           "path": "lab/process/joint-record-transfer.json",
@@ -3873,13 +3935,13 @@
           "three_state": "RULED OUT",
           "status_basis": "owner exclusion field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         },
         {
           "path": "lab/process/joint-record-transfer-certificates.json",
@@ -3890,13 +3952,13 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "no supported acceptance/three-state declaration",
           "recorded_acceptance": "PASS",
+          "recorded_basis_revision": null,
           "recorded_scope": null,
           "source_bridge": null,
           "report": null,
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0ceec45d53642f92ccf3a066b93df5590e7c72caf6f0a9ddaf01f623c550d2e4",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0ceec45d53642f92ccf3a066b93df5590e7c72caf6f0a9ddaf01f623c550d2e4"
         }
       ],
       "evidence_complete": true,
@@ -3951,13 +4013,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         },
         {
           "path": "lab/process/joint-record-transfer.json",
@@ -3968,13 +4030,13 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         }
       ],
       "evidence_complete": true,
@@ -4027,6 +4089,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "890c42115b7fb5dcc6496312b0c08e946a9abc39",
           "recorded_scope": "GU* linear partial summaries on the held completed K95 full-Dirac oneform/scalar coefficient carrier, fixed normal frame, independent bars and compact smooth eigenchain packet patches. Separate finite-dimensional positive-restriction/amalgamation controls. Global indefinite states are allowed; views need not be autonomous. No physical observer/norm or source-selected rule.",
           "source_bridge": {
             "status": "conditional",
@@ -4044,8 +4107,7 @@
             "revival": "A source-selected view/current tuple or a common coupled sector with observer transition/overlap maps. No generic positivity or sheaf label alone."
           },
           "recorded_kill": "A joint-kernel vector with nonzero output excludes that declared information cover. A forced negative Gram direction excludes a positive extension preserving those local restriction forms; neither excludes global indefinite states or all observer architectures.",
-          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b",
-          "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+          "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b"
         }
       ],
       "evidence_complete": true,
@@ -4133,6 +4195,7 @@
           "three_state": "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "ecfd87d3b1161d0a33da63019686d42a08266478",
           "recorded_scope": "Selected K95 complex frozen John connection family at kappa12 composed through the owned adapted-frame vertex with the completed E1920 fermion coefficient member; full unconstrained fermion coefficient data, fixed instantaneous linear summary refinements and known announced interventions. First quadratic connection order only.",
           "source_bridge": {
             "status": "conditional",
@@ -4141,8 +4204,7 @@
           "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
           "recorded_next_test_or_revival": "Next discriminator is an explicit joint admitted fermion domain or changed readout that removes the existing three task defects; kernel criterion is in the report. No native domain supplied means a bridge gap, not a new record-rank census. Rerank with another source-relevant bridge if this input remains absent. Counter194 ordinary B selection; no new stationary seed or physical rule.",
           "recorded_kill": null,
-          "sha256": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
-          "last_change_commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4"
+          "sha256": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35"
         }
       ],
       "evidence_complete": true,
@@ -4214,13 +4276,13 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         }
       ],
       "evidence_complete": true,
@@ -4271,13 +4333,13 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": null,
           "recorded_scope": "GU* held K95 completed full-Dirac coefficient algebra; fixed normal frame; independent bars; no source-selected observer",
           "source_bridge": null,
           "report": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
           "recorded_next_test_or_revival": null,
           "recorded_kill": null,
-          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-          "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+          "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
         }
       ],
       "evidence_complete": true,
@@ -4328,6 +4390,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T2",
+          "recorded_basis_revision": "33bf0e4504794df6c48ad2d9b539489aec53b0e6",
           "recorded_scope": "Owned selected frozen printed K95 descriptor, retained compact-patch packet spaces and declared reference variations; no all-C or full nonlinear transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -4351,8 +4414,7 @@
             "retrospective": "Do not count orientation symbols as physical bits; quotient a full tuple before calling a sign conventional. Finite-time injectivity, stable inversion and physical reversibility are different claims. Independent review caught the difference between a history restriction and H7 D1-monotone admissible record transformations; corrected before acceptance."
           },
           "recorded_kill": null,
-          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db",
-          "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
         }
       ],
       "evidence_complete": true,
@@ -4441,6 +4503,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "accepted_internal_T2",
+          "recorded_basis_revision": "33bf0e4504794df6c48ad2d9b539489aec53b0e6",
           "recorded_scope": "Owned selected frozen printed K95 descriptor, retained compact-patch packet spaces and declared reference variations; no all-C or full nonlinear transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -4464,8 +4527,7 @@
             "retrospective": "Do not count orientation symbols as physical bits; quotient a full tuple before calling a sign conventional. Finite-time injectivity, stable inversion and physical reversibility are different claims. Independent review caught the difference between a history restriction and H7 D1-monotone admissible record transformations; corrected before acceptance."
           },
           "recorded_kill": null,
-          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db",
-          "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
         },
         {
           "path": "lab/process/dirac-threshold-memory.json",
@@ -4476,6 +4538,7 @@
           "three_state": "ESTABLISHED",
           "status_basis": "explicit owner three-state wording",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "f2a15bf39826628f619f12b8213b47a264bd684a",
           "recorded_scope": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
           "source_bridge": {
             "status": "conditional",
@@ -4484,8 +4547,7 @@
           "report": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
           "recorded_next_test_or_revival": "Next ordinary slot is LC at counter187. On return, prioritize the native coupled CW/fermion admission bridge: common background, coefficient/state map, momentum domain, evolution and readout/current descent. Do not add a stationary seed or infer a new physical observer defect from unadmitted coefficients.",
           "recorded_kill": null,
-          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988",
-          "last_change_commit": "8437fd0eaba55a435aae35cfe643ae1acd311905"
+          "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
         }
       ],
       "evidence_complete": true,
@@ -4633,6 +4695,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "e8fb10bad8ac0b4e6506e292497fdcef16ad8595",
           "recorded_scope": "Existing leading four-dimensional K95 positive-reference wedge class on de Sitter; static spherical regular-center sources with stationary responses and no surface contacts; separately arbitrary conserved Einstein seed stresses on compatible domains",
           "source_bridge": {
             "status": "conditional",
@@ -4649,8 +4712,7 @@
             "retrospective": "Exact controls caught wrong generic B curvature coefficient (must6alpha+24beta) and Fourier spatial-trace sign before acceptance; report wedge B=66alpha was unchanged. Independent review narrowed stationary angular average, static compact seed and symmetric Schur realization. Wait for worktree creation completion before sync; abandoned unmodified failed-start trees were replaced."
           },
           "recorded_kill": "Nonzero scalar matching charge excludes an exact Einstein exterior for the stated regular finite-body source class, not approximate Newton correspondence or source GU",
-          "sha256": "be746640823b7aced6e2e2b3de688612e5dd409ac13dc6c921c9393fd7fa4eb0",
-          "last_change_commit": "d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315"
+          "sha256": "be746640823b7aced6e2e2b3de688612e5dd409ac13dc6c921c9393fd7fa4eb0"
         }
       ],
       "evidence_complete": true,
@@ -4740,6 +4802,7 @@
           "three_state": "RULED OUT",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "2b828f49bd1dae5823ef62f2418564883c9ccbf7",
           "recorded_scope": "Finite-valued linear extensions of native trace Haar integration on explicitly declared function domains, invariant under fixed active scale dilation; existing leading own-wedge K95 homogeneous coefficient functions. No measure, continuity, Fubini or full theory symmetry is inferred.",
           "source_bridge": {
             "status": "conditional",
@@ -4756,8 +4819,7 @@
             "revival": "Actual source/observer-backed reference transformation, anomaly/counterterm prescription, changed coefficient/domain or nonleading/quantum owner."
           },
           "recorded_kill": "Exclude a nonzero leading Einstein coefficient from this finite linear fixed-dilation-invariant regularization class. Do not exclude observer-dependent references, scale anomalies, quantum induction, nonleading resummation or other source constructions.",
-          "sha256": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7",
-          "last_change_commit": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8"
+          "sha256": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7"
         },
         {
           "path": "lab/process/wedge-reference-scaling.json",
@@ -4772,6 +4834,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "2b828f49bd1dae5823ef62f2418564883c9ccbf7",
           "recorded_scope": "Finite-valued linear extensions of native trace Haar integration on explicitly declared function domains, invariant under fixed active scale dilation; existing leading own-wedge K95 homogeneous coefficient functions. No measure, continuity, Fubini or full theory symmetry is inferred.",
           "source_bridge": {
             "status": "conditional",
@@ -4788,8 +4851,7 @@
             "revival": "Actual source/observer-backed reference transformation, anomaly/counterterm prescription, changed coefficient/domain or nonleading/quantum owner."
           },
           "recorded_kill": "Exclude a nonzero leading Einstein coefficient from this finite linear fixed-dilation-invariant regularization class. Do not exclude observer-dependent references, scale anomalies, quantum induction, nonleading resummation or other source constructions.",
-          "sha256": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7",
-          "last_change_commit": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8"
+          "sha256": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7"
         }
       ],
       "evidence_complete": true,
@@ -4888,6 +4950,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "explicit owner three-state field",
           "recorded_acceptance": "internal_T1_reviewed",
+          "recorded_basis_revision": "211ee1129db1f3dcc8d0201e0de32020bb467a79",
           "recorded_scope": "Completed frozen K95 full-Dirac operator, nonzero constant chiral weights, held split/density/observation, actual four horizontal compact vertices; separate one normal-vertex admission. Stationary finite-fibre or homogeneous closed PSD forms with stated evolution/current domains. Native radial-derivative form is a separate nonhomogeneous free class.",
           "source_bridge": {
             "status": "conditional",
@@ -4905,8 +4968,7 @@
             "revival": "A source-grounded or independently predictive physical admission/readout/current rule that changes the exact failed premise; verify normal interactions and shared reference before cross-sector credit."
           },
           "recorded_kill": "On the tested nonzero resonant fibres (and transported patch under stated common-domain hypotheses): nonzero invariant finite fibres cannot carry stationary positive-definite conservation; full-carrier stationary PSD forms factor through F and become zero when the displayed normal vertex preserves their radical. No source-required domain is inferred.",
-          "sha256": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215",
-          "last_change_commit": "f626e4813e4523624cfca8881b83ad90231c7f61"
+          "sha256": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215"
         }
       ],
       "evidence_complete": true,
@@ -5100,6 +5162,7 @@
           "three_state": "NOT MODELED / UNDETERMINED",
           "status_basis": "no supported acceptance/three-state declaration",
           "recorded_acceptance": "exploration",
+          "recorded_basis_revision": null,
           "recorded_scope": "K95 repository-completed wedge/SE fermion member on E1920 and its O8 record, actual lower L, fixed section normal-jet completion, tangential axis1 and held F. Full principal Clifford identity only; no full ambient lower PDE or source-selected physical state.",
           "source_bridge": {
             "status": "conditional",
@@ -5108,8 +5171,7 @@
           "report": null,
           "recorded_next_test_or_revival": null,
           "recorded_kill": "Bounded principal evolution with lower-only unstable modes excludes the claim that this completed tangential growth requires an unstable principal frequency. It does not exclude a different completion or joint state rule.",
-          "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c",
-          "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+          "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c"
         }
       ],
       "evidence_complete": true,
@@ -5167,6 +5229,7 @@
           "three_state": "ESTABLISHED; NOT MODELED / UNDETERMINED",
           "status_basis": "multiple explicit owner outcomes; not collapsed",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
           "recorded_scope": "K95 completed fermion coefficient member and its held normal jets; fixed horizontal-compact quotient plus one off-shell normal vertex; separate kappa12 printed frozen connection equation on the two owned John modes and conjugates; section geometry with ADM as a typed comparator. No full coupled physical theory is claimed.",
           "source_bridge": {
             "status": "conditional",
@@ -5175,8 +5238,7 @@
           "report": "explorations/conditional-build/structural-wave-2026-11-30.md",
           "recorded_next_test_or_revival": "Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.",
           "recorded_kill": null,
-          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27",
-          "last_change_commit": "89e6f40871609bd9363cd5de4d63ccab52e30682"
+          "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27"
         }
       ],
       "evidence_complete": true,
@@ -5254,6 +5316,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "accepted_internal_T2",
+          "recorded_basis_revision": "33bf0e4504794df6c48ad2d9b539489aec53b0e6",
           "recorded_scope": "Owned selected frozen printed K95 descriptor, retained compact-patch packet spaces and declared reference variations; no all-C or full nonlinear transfer.",
           "source_bridge": {
             "status": "conditional",
@@ -5277,8 +5340,7 @@
             "retrospective": "Do not count orientation symbols as physical bits; quotient a full tuple before calling a sign conventional. Finite-time injectivity, stable inversion and physical reversibility are different claims. Independent review caught the difference between a history restriction and H7 D1-monotone admissible record transformations; corrected before acceptance."
           },
           "recorded_kill": null,
-          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db",
-          "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+          "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
         },
         {
           "path": "lab/process/john-view-transfer.json",
@@ -5289,6 +5351,7 @@
           "three_state": "ESTABLISHED at recorded grade",
           "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
           "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "ecfd87d3b1161d0a33da63019686d42a08266478",
           "recorded_scope": "Selected K95 complex frozen John connection family at kappa12 composed through the owned adapted-frame vertex with the completed E1920 fermion coefficient member; full unconstrained fermion coefficient data, fixed instantaneous linear summary refinements and known announced interventions. First quadratic connection order only.",
           "source_bridge": {
             "status": "conditional",
@@ -5297,8 +5360,7 @@
           "report": "explorations/conditional-build/john-view-transfer-2026-11-30.md",
           "recorded_next_test_or_revival": "Next discriminator is an explicit joint admitted fermion domain or changed readout that removes the existing three task defects; kernel criterion is in the report. No native domain supplied means a bridge gap, not a new record-rank census. Rerank with another source-relevant bridge if this input remains absent. Counter194 ordinary B selection; no new stationary seed or physical rule.",
           "recorded_kill": null,
-          "sha256": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
-          "last_change_commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4"
+          "sha256": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35"
         }
       ],
       "evidence_complete": true,
@@ -5402,428 +5464,328 @@
   ],
   "input_manifest": {
     "GEOMETER-VS-PHYSICS-OBJECTS.md": {
-      "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69",
-      "last_change_commit": "2b881a6a633b350aa6f33db22283076c15ebc894"
+      "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69"
     },
     "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md": {
-      "sha256": "b7a848947b6a96ecaecbc5c6fe158d1161da27fc5ebc55c0128d908898f48c68",
-      "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+      "sha256": "b7a848947b6a96ecaecbc5c6fe158d1161da27fc5ebc55c0128d908898f48c68"
     },
     "explorations/conditional-build/compact-invariant-state-2026-11-29.md": {
-      "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966",
-      "last_change_commit": "f626e4813e4523624cfca8881b83ad90231c7f61"
+      "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966"
     },
     "explorations/conditional-build/cubic-global-check-2026-11-28.md": {
-      "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52",
-      "last_change_commit": "af2e1b9594c5f287ad081115a9760741615c5134"
+      "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52"
     },
     "explorations/conditional-build/cw-state-lifting-2026-11-28.md": {
-      "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690",
-      "last_change_commit": "5ffd7528dba5e35763424db425f32cebb11fa4e2"
+      "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
     },
     "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md": {
-      "sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268",
-      "last_change_commit": "8437fd0eaba55a435aae35cfe643ae1acd311905"
+      "sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268"
     },
     "explorations/conditional-build/fermion-instability-origin-2026-11-29.md": {
-      "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c",
-      "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+      "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c"
     },
     "explorations/conditional-build/john-packet-deformation-2026-11-30.md": {
-      "sha256": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4",
-      "last_change_commit": "ecfd87d3b1161d0a33da63019686d42a08266478"
+      "sha256": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4"
     },
     "explorations/conditional-build/john-view-transfer-2026-11-30.md": {
-      "sha256": "adaef05858ef350513426a96eb5bf12dd6469a3549c74cf221458c982b4371b9",
-      "last_change_commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4"
+      "sha256": "adaef05858ef350513426a96eb5bf12dd6469a3549c74cf221458c982b4371b9"
+    },
+    "explorations/conditional-build/joint-admission-defects-2026-11-30.md": {
+      "sha256": "21985b3e4a751cf0123533ba4fc8c9f694131f347688be573ac9d214ec11e2df"
     },
     "explorations/conditional-build/joint-record-transfer-2026-11-29.md": {
-      "sha256": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203",
-      "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+      "sha256": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203"
     },
     "explorations/conditional-build/joint-view-cover-2026-11-29.md": {
-      "sha256": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
-      "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+      "sha256": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f"
     },
     "explorations/conditional-build/k2-john-range-2026-11-29.md": {
-      "sha256": "0402bf74b5ca8a38d82c4160f06b052453bd9ee45a0226463be559f5fd002df6",
-      "last_change_commit": "269065556152b1cc3a8803140b1a1a592cf4ea96"
+      "sha256": "0402bf74b5ca8a38d82c4160f06b052453bd9ee45a0226463be559f5fd002df6"
     },
     "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md": {
-      "sha256": "00c37f16dfe8a7b9313a6de3a07a3047ebcb70900a60ba47e93e0212f8b8f9d0",
-      "last_change_commit": "47a79116200d2b17dffdd04a4cb14abeac7d5a7e"
+      "sha256": "00c37f16dfe8a7b9313a6de3a07a3047ebcb70900a60ba47e93e0212f8b8f9d0"
     },
     "explorations/conditional-build/moving-view-current-2026-11-29.md": {
-      "sha256": "d1f24bad638b5183b0108a9ec5bb7cde278bbcb3491ea8763b2ffe094d41ab55",
-      "last_change_commit": "11d2fa883aaa861a7f78df4c54d1b26041139d2a"
+      "sha256": "d1f24bad638b5183b0108a9ec5bb7cde278bbcb3491ea8763b2ffe094d41ab55"
     },
     "explorations/conditional-build/observer-polarization-2026-11-29.md": {
-      "sha256": "a483f851d62f6bbc914febccdf3e2552f34a6896d5847e7c65fcd53c3aeb157e",
-      "last_change_commit": "b9bdf8152eef00bd07bb995a1cbd22a112149009"
+      "sha256": "a483f851d62f6bbc914febccdf3e2552f34a6896d5847e7c65fcd53c3aeb157e"
     },
     "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md": {
-      "sha256": "2b0586dd4d4d90cf981dd8e057abf497acba86df59b05f64dcc802e3ee10461e",
-      "last_change_commit": "f2a15bf39826628f619f12b8213b47a264bd684a"
+      "sha256": "2b0586dd4d4d90cf981dd8e057abf497acba86df59b05f64dcc802e3ee10461e"
     },
     "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md": {
-      "sha256": "11af55f60103515379f33a6f46d3dd9b2234249ff0c43df11264846f70d657a2",
-      "last_change_commit": "d558c7821f3aa214e8a337e3f5a18103c9f7ba07"
+      "sha256": "11af55f60103515379f33a6f46d3dd9b2234249ff0c43df11264846f70d657a2"
     },
     "explorations/conditional-build/source-layer-state-closure-2026-11-28.md": {
-      "sha256": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1",
-      "last_change_commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79"
+      "sha256": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
     },
     "explorations/conditional-build/structural-wave-2026-11-30.md": {
-      "sha256": "bbeebaf85551c0926f38cd2b8e8a07ddfe98c776562b9d672a8e17ae38c41ded",
-      "last_change_commit": "89e6f40871609bd9363cd5de4d63ccab52e30682"
+      "sha256": "bbeebaf85551c0926f38cd2b8e8a07ddfe98c776562b9d672a8e17ae38c41ded"
     },
     "explorations/conditional-build/wedge-material-matching-2026-11-28.md": {
-      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a",
-      "last_change_commit": "d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315"
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a"
     },
     "explorations/conditional-build/wedge-reference-scaling-2026-11-28.md": {
-      "sha256": "5509270f8b1c37fc43e76a28c6c78ba9a4a075132073265f4e06ccf47e256f64",
-      "last_change_commit": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8"
+      "sha256": "5509270f8b1c37fc43e76a28c6c78ba9a4a075132073265f4e06ccf47e256f64"
     },
     "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md": {
-      "sha256": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7",
-      "last_change_commit": "fee69383380588b03ba97a35a21d07f7e6df694f"
+      "sha256": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7"
     },
     "explorations/conditional-build/wedge-state-quotient-2026-11-28.md": {
-      "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031",
-      "last_change_commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7"
+      "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031"
     },
     "lab/methods/research-evidence-contract-v1.0.json": {
-      "sha256": "97056c6c26e42b01695a41813f7c97539a4b7aa9c7f0f28ff84871282d785c89",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "97056c6c26e42b01695a41813f7c97539a4b7aa9c7f0f28ff84871282d785c89"
     },
     "lab/process/action-constraint-matrix.json": {
-      "sha256": "2782a44b293410bf9951e6a625b97ca80a3fcbe0e0a7a5ebbda099ec3a70949d",
-      "last_change_commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4"
+      "sha256": "9bd108715ac409f19cc3dffb2d91504c913e50f615926b2d3e46d1c3e1d7fece"
     },
     "lab/process/arrow-admissibility-observer-bit.json": {
-      "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db",
-      "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+      "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
     },
     "lab/process/compact-invariant-state.json": {
-      "sha256": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215",
-      "last_change_commit": "f626e4813e4523624cfca8881b83ad90231c7f61"
+      "sha256": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215"
     },
     "lab/process/conditional-evidence-deltas/gu-arrow-admissibility-2026-11-28.json": {
-      "sha256": "d88b153cd4b34c2db592c0cb983953d24e727d0326d46ff768ac33375bcc49e9",
-      "last_change_commit": "69fa3f3cba8369d79c54286aa9f617c83619981f"
+      "sha256": "d88b153cd4b34c2db592c0cb983953d24e727d0326d46ff768ac33375bcc49e9"
     },
     "lab/process/conditional-evidence-deltas/gu-closed-spin-normal-2026-11-27.json": {
-      "sha256": "ff08aa2554f98f43e17f92ebf5d98929390951fd047388e40c159f1d88e3dc90",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "ff08aa2554f98f43e17f92ebf5d98929390951fd047388e40c159f1d88e3dc90"
     },
     "lab/process/conditional-evidence-deltas/gu-compact-invariant-state-2026-11-29.json": {
-      "sha256": "1af85f9310809070916203f45313655aafd12265bd714e8ef172227216ec26f5",
-      "last_change_commit": "f626e4813e4523624cfca8881b83ad90231c7f61"
+      "sha256": "1af85f9310809070916203f45313655aafd12265bd714e8ef172227216ec26f5"
     },
     "lab/process/conditional-evidence-deltas/gu-cubic-global-check-2026-11-28.json": {
-      "sha256": "5fdd86746c954a78f8b20afda3af1917cc0224fbb022940ae88da011b6e23942",
-      "last_change_commit": "af2e1b9594c5f287ad081115a9760741615c5134"
+      "sha256": "5fdd86746c954a78f8b20afda3af1917cc0224fbb022940ae88da011b6e23942"
     },
     "lab/process/conditional-evidence-deltas/gu-cw-state-lifting-2026-11-28.json": {
-      "sha256": "d0d8de4dd2d280271adb7a48a14d618341e5b51151ec68410e3ba21112936f3a",
-      "last_change_commit": "5ffd7528dba5e35763424db425f32cebb11fa4e2"
+      "sha256": "d0d8de4dd2d280271adb7a48a14d618341e5b51151ec68410e3ba21112936f3a"
     },
     "lab/process/conditional-evidence-deltas/gu-ext-gr-bench-widening-2026-08-23.json": {
-      "sha256": "90796b12588ce560db3b4b40dbec406efc48f089823babf72355f4f050587438",
-      "last_change_commit": "274e529ff80070737ba7ca598e7d1497019053e5"
+      "sha256": "90796b12588ce560db3b4b40dbec406efc48f089823babf72355f4f050587438"
     },
     "lab/process/conditional-evidence-deltas/gu-ext-sm-cosmo-bench-linking-2026-08-23.json": {
-      "sha256": "bb04732decbee86626df9c6396f1c73fb998f371fd3a2b79562f5b9a90e7266b",
-      "last_change_commit": "274e529ff80070737ba7ca598e7d1497019053e5"
+      "sha256": "bb04732decbee86626df9c6396f1c73fb998f371fd3a2b79562f5b9a90e7266b"
     },
     "lab/process/conditional-evidence-deltas/gu-fermion-common-module-2026-11-29.json": {
-      "sha256": "df4bc9ab4e01b9cb93da9a675b6721ac0863f3db23e6a497944f4f64d1b95e37",
-      "last_change_commit": "23c0654e604f70d92966b8b06db3e22e1fcc2503"
+      "sha256": "df4bc9ab4e01b9cb93da9a675b6721ac0863f3db23e6a497944f4f64d1b95e37"
     },
     "lab/process/conditional-evidence-deltas/gu-fermion-phase-and-majorana-2026-11-28.json": {
-      "sha256": "04d0f65aec58847d299a49078f3e6d30d2a6561320194befb25e9a3062dc04f0",
-      "last_change_commit": "76ccfa8ec749a0e1407491c6b1d87be4d201a1d8"
+      "sha256": "04d0f65aec58847d299a49078f3e6d30d2a6561320194befb25e9a3062dc04f0"
     },
     "lab/process/conditional-evidence-deltas/gu-full-y-product-lift-2026-11-27.json": {
-      "sha256": "e39985c2a237c40fe41e555f6248d0f1b5e3bff761667bc38034894161a1041b",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "e39985c2a237c40fe41e555f6248d0f1b5e3bff761667bc38034894161a1041b"
     },
     "lab/process/conditional-evidence-deltas/gu-global-sm-quotient-2026-11-27.json": {
-      "sha256": "09411a7d3e38749022044106a625b3ddd73edc2a1c801d1ad63f72ae5a85934f",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "09411a7d3e38749022044106a625b3ddd73edc2a1c801d1ad63f72ae5a85934f"
     },
     "lab/process/conditional-evidence-deltas/gu-joint-view-cover-2026-11-29.json": {
-      "sha256": "ccfc917631db902cf4b0a122c8615edceb35c1ba6e9e9f14ad65128509776d25",
-      "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+      "sha256": "ccfc917631db902cf4b0a122c8615edceb35c1ba6e9e9f14ad65128509776d25"
     },
     "lab/process/conditional-evidence-deltas/gu-kinematic-comparison-2026-11-28.json": {
-      "sha256": "ec61f35c6bbc6bb2001b03b72f5d1f8d17d0f5a1c5a085794300009247a77243",
-      "last_change_commit": "33bf0e4504794df6c48ad2d9b539489aec53b0e6"
+      "sha256": "ec61f35c6bbc6bb2001b03b72f5d1f8d17d0f5a1c5a085794300009247a77243"
     },
     "lab/process/conditional-evidence-deltas/gu-ledger-kill-typing-2026-08-23.json": {
-      "sha256": "aa2c4e85f8f9f5ad4a8d0c814091496a89f96f1ed60697a0a113362d8db513d6",
-      "last_change_commit": "04bace3e386ce0376fd6f74af5ee91840534d479"
+      "sha256": "aa2c4e85f8f9f5ad4a8d0c814091496a89f96f1ed60697a0a113362d8db513d6"
     },
     "lab/process/conditional-evidence-deltas/gu-ledger-source-scope-reconciliation-2026-11-27.json": {
-      "sha256": "906da13527ead6c548f495d53c1c55610ee021500a41f40c282b2600ecee2a2a",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "906da13527ead6c548f495d53c1c55610ee021500a41f40c282b2600ecee2a2a"
     },
     "lab/process/conditional-evidence-deltas/gu-localized-gravity-response-2026-11-28.json": {
-      "sha256": "ff544ac9440f368797e262c4f5b05ddfa1cfcb25847a31520ad931994dea72ae",
-      "last_change_commit": "590213497b5d6ab64ea5095e27d87c67d58ef9af"
+      "sha256": "ff544ac9440f368797e262c4f5b05ddfa1cfcb25847a31520ad931994dea72ae"
     },
     "lab/process/conditional-evidence-deltas/gu-ltgr8-boundary-carrier-typing-2026-08-22.json": {
-      "sha256": "640abe35123a6a6584b8b3e66565e99c3c85a990010082152ea49e28a09f4b5f",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "640abe35123a6a6584b8b3e66565e99c3c85a990010082152ea49e28a09f4b5f"
     },
     "lab/process/conditional-evidence-deltas/gu-ltgr8-observed-stress-composition-typing-2026-08-23.json": {
-      "sha256": "dce156e3c717e4e8e335330f79f9aff329ec57e2e35fe28067dad381e015504b",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "dce156e3c717e4e8e335330f79f9aff329ec57e2e35fe28067dad381e015504b"
     },
     "lab/process/conditional-evidence-deltas/gu-mannheim-compatibility-desi-2026-10-27.json": {
-      "sha256": "88a512082bdd93fbedcdd7d544b248832eda02b9841b612bc3945a1375dd37c1",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "88a512082bdd93fbedcdd7d544b248832eda02b9841b612bc3945a1375dd37c1"
     },
     "lab/process/conditional-evidence-deltas/gu-native-matter-order-2026-11-28.json": {
-      "sha256": "fea6949aa9988a305568d3dd1eadeabf2c8f24b27e555de89e9be62a40070374",
-      "last_change_commit": "96785b5dbdbf077fd6f25502824435202a981e9c"
+      "sha256": "fea6949aa9988a305568d3dd1eadeabf2c8f24b27e555de89e9be62a40070374"
     },
     "lab/process/conditional-evidence-deltas/gu-native-onshell-current-2026-11-28.json": {
-      "sha256": "db86563b166c5d6d092730bc0627a0e6546e19596444b680ec1cd4fc56dd602a",
-      "last_change_commit": "8605e36a4f56acc2b4a8d721ce4cbb4aeceda237"
+      "sha256": "db86563b166c5d6d092730bc0627a0e6546e19596444b680ec1cd4fc56dd602a"
     },
     "lab/process/conditional-evidence-deltas/gu-normal-sm-characteristic-2026-11-27.json": {
-      "sha256": "b4bce8bbdb0612a4dff40e452b1eaf3d29739fd98e3cd25bc52a42e17f805de5",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "b4bce8bbdb0612a4dff40e452b1eaf3d29739fd98e3cd25bc52a42e17f805de5"
     },
     "lab/process/conditional-evidence-deltas/gu-observation-carrier-custody-2026-11-27.json": {
-      "sha256": "0fb0354f59f1afe0f742bd85dc62344ef003696e953f5922191531587a191cd0",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "0fb0354f59f1afe0f742bd85dc62344ef003696e953f5922191531587a191cd0"
     },
     "lab/process/conditional-evidence-deltas/gu-observer-rule-compatibility-2026-11-28.json": {
-      "sha256": "8b21bc6f7a347b2b1f21e843afbabdec0b5429927e52d3c291991bfd10bae6ed",
-      "last_change_commit": "4519b82dfc01ac32b0ee16944beeea4d6bb26e0a"
+      "sha256": "8b21bc6f7a347b2b1f21e843afbabdec0b5429927e52d3c291991bfd10bae6ed"
     },
     "lab/process/conditional-evidence-deltas/gu-partial-view-transfer-2026-11-29.json": {
-      "sha256": "0a0be809ce41988bc0485ea56b00dc99ca6454be51e1f9faee9b179a20036217",
-      "last_change_commit": "890c42115b7fb5dcc6496312b0c08e946a9abc39"
+      "sha256": "0a0be809ce41988bc0485ea56b00dc99ca6454be51e1f9faee9b179a20036217"
     },
     "lab/process/conditional-evidence-deltas/gu-prediction-kickoff-2026-10-27.json": {
-      "sha256": "29db2779a7ee4c008373ff14a05a966992ff4a28898f5b65e525aa5572c32e04",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "29db2779a7ee4c008373ff14a05a966992ff4a28898f5b65e525aa5572c32e04"
     },
     "lab/process/conditional-evidence-deltas/gu-printed-endpoint-branch-2026-11-27.json": {
-      "sha256": "08a253af5baf892d9ff4b398e595bef40afce64d0929744ecd03880340f3d73a",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "08a253af5baf892d9ff4b398e595bef40afce64d0929744ecd03880340f3d73a"
     },
     "lab/process/conditional-evidence-deltas/gu-printed-shiab-endpoint-2026-11-27.json": {
-      "sha256": "7cfca519b630700d3b96ab1b9c78594e613067560d02854291b08e2be43cee21",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "7cfca519b630700d3b96ab1b9c78594e613067560d02854291b08e2be43cee21"
     },
     "lab/process/conditional-evidence-deltas/gu-resonant-current-2026-11-28.json": {
-      "sha256": "4b1952f37d0d6e2d5872489cacf5d0fcbcb22593561ab3303aaa3fd477f3f077",
-      "last_change_commit": "74f09100e3861121cbcfda47b0dbed1cfa9e42d9"
+      "sha256": "4b1952f37d0d6e2d5872489cacf5d0fcbcb22593561ab3303aaa3fd477f3f077"
     },
     "lab/process/conditional-evidence-deltas/gu-shiab-companion-2026-11-27.json": {
-      "sha256": "8d955fe69fa86f8f8867f5ca90c402df744e4c2ed0ae32944bd804b3b87a9025",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "8d955fe69fa86f8f8867f5ca90c402df744e4c2ed0ae32944bd804b3b87a9025"
     },
     "lab/process/conditional-evidence-deltas/gu-slow-mode-current-2026-11-29.json": {
-      "sha256": "3a155b24eb46402830880976516b0d04c8722c5a2921c7bbdac8489c1373601f",
-      "last_change_commit": "2cbf6836be7357d67c46b81a05771ebf2055fe0f"
+      "sha256": "3a155b24eb46402830880976516b0d04c8722c5a2921c7bbdac8489c1373601f"
     },
     "lab/process/conditional-evidence-deltas/gu-source-applicability-reconciliation-2026-11-24.json": {
-      "sha256": "28c4d3c518debb069f0e694fed44c24c85a248408e7ade666db4e17760a4a0b5",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "28c4d3c518debb069f0e694fed44c24c85a248408e7ade666db4e17760a4a0b5"
     },
     "lab/process/conditional-evidence-deltas/gu-source-layer-state-closure-2026-11-28.json": {
-      "sha256": "00b640e83d92ee3ec10e8975587886595c8b59ed8556710d9318af45341d70a0",
-      "last_change_commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79"
+      "sha256": "00b640e83d92ee3ec10e8975587886595c8b59ed8556710d9318af45341d70a0"
     },
     "lab/process/conditional-evidence-deltas/gu-tw-coherence-27-lens-2026-08-14.json": {
-      "sha256": "3f2f0a1e7e3f24a75846c7047ae5872ca8bd3f96f418f4e47a54ab37ce3d08dd",
-      "last_change_commit": "dc35229bb3773b87b68b8a3615090c1e64b90359"
+      "sha256": "3f2f0a1e7e3f24a75846c7047ae5872ca8bd3f96f418f4e47a54ab37ce3d08dd"
     },
     "lab/process/conditional-evidence-deltas/gu-two-plus-one-current-2026-11-28.json": {
-      "sha256": "6ea533199998a4184842a756c4d082b7f3c0c1497c127248af3d0ee6395899a6",
-      "last_change_commit": "58b1c4a77ccb31e1f99b33ef1c6cac7a6686fc72"
+      "sha256": "6ea533199998a4184842a756c4d082b7f3c0c1497c127248af3d0ee6395899a6"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-causal-response-2026-11-28.json": {
-      "sha256": "7a53ed502489b733395d6c91b94c78032bcc501f163dbab2a2f5dc1bb22825ca",
-      "last_change_commit": "1254dcd1f9281ded7bfc81f4eadf45fafcf2eaa5"
+      "sha256": "7a53ed502489b733395d6c91b94c78032bcc501f163dbab2a2f5dc1bb22825ca"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-coupled-sector-2026-11-28.json": {
-      "sha256": "00bad73382ce6cc1a20c81783dc9b961bf6c0b762605a420e2b1e82385143f86",
-      "last_change_commit": "7eb04a557c6653c50e8579d13105b761fa5fb172"
+      "sha256": "00bad73382ce6cc1a20c81783dc9b961bf6c0b762605a420e2b1e82385143f86"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-eft-control-2026-11-28.json": {
-      "sha256": "bbc489b3b5710bd45cbb94f5a94eac62ee307cf22f2bb7deba3114eddc7a3c09",
-      "last_change_commit": "0bac757a5da054b2ae9a6150893146053451dfee"
+      "sha256": "bbc489b3b5710bd45cbb94f5a94eac62ee307cf22f2bb7deba3114eddc7a3c09"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-einstein-reduction-2026-11-27.json": {
-      "sha256": "6ef6ccd6b4862710fb26a157f8d8b4543118c6d9d2f440a7deac26b328b17c12",
-      "last_change_commit": "e10ee88b801ee1fc877936080c68ea84ca872f60"
+      "sha256": "6ef6ccd6b4862710fb26a157f8d8b4543118c6d9d2f440a7deac26b328b17c12"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-future-branch-2026-11-28.json": {
-      "sha256": "42610303bdfb18ed0a814f7cba5f9bf6ef08ef7fa82d938da688827463833b71",
-      "last_change_commit": "9a38c18d0d04190b1249a815acf8e4afbfd0b8c7"
+      "sha256": "42610303bdfb18ed0a814f7cba5f9bf6ef08ef7fa82d938da688827463833b71"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-kernel-constraint-2026-11-28.json": {
-      "sha256": "63b47d07da8d2ec042a38d51f565654ea654c6bf45f7832c6c0d3fea9bd023ed",
-      "last_change_commit": "24d1b75fc6a131d182fd463bb0b4d4a8ae6f96a5"
+      "sha256": "63b47d07da8d2ec042a38d51f565654ea654c6bf45f7832c6c0d3fea9bd023ed"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-material-matching-2026-11-28.json": {
-      "sha256": "6c019b30616929510c9846c0038e18277c8d6af2ca263c5106b5cc32ec303b5b",
-      "last_change_commit": "d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315"
+      "sha256": "6c019b30616929510c9846c0038e18277c8d6af2ca263c5106b5cc32ec303b5b"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-matter-duration-2026-11-28.json": {
-      "sha256": "abdf86fd3aef6de44c6bcb0557a26b139c60016c8c35f794a458777642735560",
-      "last_change_commit": "ecb0c78337e240a8b745556057aa35162ecf3839"
+      "sha256": "abdf86fd3aef6de44c6bcb0557a26b139c60016c8c35f794a458777642735560"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-mixed-symbol-2026-11-28.json": {
-      "sha256": "4a693f70129b731c3392d302cfb568cb223ef356f8b161f78c680593cf31e261",
-      "last_change_commit": "bac8358984721688efe2de256157c1b9e3ceac68"
+      "sha256": "4a693f70129b731c3392d302cfb568cb223ef356f8b161f78c680593cf31e261"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-native-contact-2026-11-28.json": {
-      "sha256": "2690652798e7510b5343b86297cec37a59b0ae61fccbfe0f10f01b8316b8577d",
-      "last_change_commit": "b1f674339489472ffed5a67e51fd30f4e1c00a07"
+      "sha256": "2690652798e7510b5343b86297cec37a59b0ae61fccbfe0f10f01b8316b8577d"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-observable-bridge-2026-11-28.json": {
-      "sha256": "667740982857f915a4d84264a9c850094e6ac73e143925131db27aada4b22531",
-      "last_change_commit": "875fffaf3cdd1c1e7be99e9d8e67112b55196f2f"
+      "sha256": "667740982857f915a4d84264a9c850094e6ac73e143925131db27aada4b22531"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-reference-scaling-2026-11-28.json": {
-      "sha256": "c0981cac5ccc42cf92148fe4eba72567a3f32197997720db797d5c810b5b0c12",
-      "last_change_commit": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8"
+      "sha256": "c0981cac5ccc42cf92148fe4eba72567a3f32197997720db797d5c810b5b0c12"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-retained-symbol-2026-11-28.json": {
-      "sha256": "25f50d057524ebb07210907a655a5747d6dbb8cc3457cc3601443c975912ea58",
-      "last_change_commit": "0ede7ccc372357cf33dccc3d3505c0a9f7548ddb"
+      "sha256": "25f50d057524ebb07210907a655a5747d6dbb8cc3457cc3601443c975912ea58"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-scalaron-tensor-coupling-2026-11-28.json": {
-      "sha256": "a5c8c313ced9f7100b4876605cf544b37a577f15b093c68b267be27b45b8172b",
-      "last_change_commit": "44301c23dee1536b63d6a99cddc18a5664ae93f7"
+      "sha256": "a5c8c313ced9f7100b4876605cf544b37a577f15b093c68b267be27b45b8172b"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-shape-factorization-2026-11-28.json": {
-      "sha256": "fc5d335eec71416b8abe86e6fd9ef0edd4744d7c8ee51d8fe975f52e5db5b006",
-      "last_change_commit": "fee69383380588b03ba97a35a21d07f7e6df694f"
+      "sha256": "fc5d335eec71416b8abe86e6fd9ef0edd4744d7c8ee51d8fe975f52e5db5b006"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-state-quotient-2026-11-28.json": {
-      "sha256": "4fa5d77a186bc6a67b0f82e6a1f737f03e61cd1779a05cc3ce1e32517fa8ef19",
-      "last_change_commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7"
+      "sha256": "4fa5d77a186bc6a67b0f82e6a1f737f03e61cd1779a05cc3ce1e32517fa8ef19"
     },
     "lab/process/conditional-evidence-deltas/gu-wedge-static-gravity-2026-11-28.json": {
-      "sha256": "c39db847f8acaeb3c184aaede083777070778ee1a28004b1eb5922164b53299f",
-      "last_change_commit": "834358df23e9a45f85ee5c20ec822a4f4d96b95e"
+      "sha256": "c39db847f8acaeb3c184aaede083777070778ee1a28004b1eb5922164b53299f"
     },
     "lab/process/conditional-evidence-deltas/index.json": {
-      "sha256": "f1f8b77c283760baf8c82d33af8fd26934c6782e3bf2b87f998b66d228a47daa",
-      "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+      "sha256": "f1f8b77c283760baf8c82d33af8fd26934c6782e3bf2b87f998b66d228a47daa"
     },
     "lab/process/conditional-physics-ledger-v0.264.json": {
-      "sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384",
-      "last_change_commit": "cc38ad2c1260d5a0a20379ca2462afe2bb23a52c"
+      "sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
     },
     "lab/process/cubic-global-check.json": {
-      "sha256": "9fb46ad811aec32997590f2665d9469488a5b887d797d410d9bce3a628b45cc8",
-      "last_change_commit": "af2e1b9594c5f287ad081115a9760741615c5134"
+      "sha256": "9fb46ad811aec32997590f2665d9469488a5b887d797d410d9bce3a628b45cc8"
     },
     "lab/process/cw-fullsystem-domain.json": {
-      "sha256": "f057882459391ba616aa2f9a6bb22387d2b1e12b0e958b3d98bb59a0a792d69c",
-      "last_change_commit": "4186f265ceccdd02d11125ec6de2268580eedd65"
+      "sha256": "f057882459391ba616aa2f9a6bb22387d2b1e12b0e958b3d98bb59a0a792d69c"
     },
     "lab/process/cw-nonlinear-completion.json": {
-      "sha256": "02dbf6d0f1d923a2d77b69dc6cc2fff96704a9d18b915c69da3ff1f0bdf7a582",
-      "last_change_commit": "4910d449e277bc3f742911134c3beb4c5f8af143"
+      "sha256": "02dbf6d0f1d923a2d77b69dc6cc2fff96704a9d18b915c69da3ff1f0bdf7a582"
     },
     "lab/process/cw-state-lifting.json": {
-      "sha256": "ac34acfeecd3ac06c4a12235ab40a0a859752df38f5cdd31d3714a554f3280b3",
-      "last_change_commit": "5ffd7528dba5e35763424db425f32cebb11fa4e2"
+      "sha256": "ac34acfeecd3ac06c4a12235ab40a0a859752df38f5cdd31d3714a554f3280b3"
     },
     "lab/process/dirac-threshold-memory.json": {
-      "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988",
-      "last_change_commit": "8437fd0eaba55a435aae35cfe643ae1acd311905"
+      "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
     },
     "lab/process/falsification-progress-map.json": {
-      "sha256": "b9b1fa2a1a9c247d6885bbef3cbf6b34ac8218d068e9b32ae50791478636694d",
-      "last_change_commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4"
+      "sha256": "c437379189f61d622d9b39ba7b9ccd4575101e921ceed27447d13a7a9c1d8dbe"
     },
     "lab/process/fermion-instability-origin.json": {
-      "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808",
-      "last_change_commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1"
+      "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
     },
     "lab/process/john-packet-deformation.json": {
-      "sha256": "3aa7e15f11fda08b2b340e877daf657166a241b6920830128b25cfd258894457",
-      "last_change_commit": "ecfd87d3b1161d0a33da63019686d42a08266478"
+      "sha256": "3aa7e15f11fda08b2b340e877daf657166a241b6920830128b25cfd258894457"
     },
     "lab/process/john-view-transfer.json": {
-      "sha256": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35",
-      "last_change_commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4"
+      "sha256": "bdb58aea1ed22eae758962ef16fdf1768ffcc28ad59d0c1c978ec89170bb9c35"
+    },
+    "lab/process/joint-admission-defects.json": {
+      "sha256": "e1a61e02a6b8713fff4cff356ff3508887a948037438d9b8277fbc96481637e5"
     },
     "lab/process/joint-record-transfer-certificates.json": {
-      "sha256": "0ceec45d53642f92ccf3a066b93df5590e7c72caf6f0a9ddaf01f623c550d2e4",
-      "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+      "sha256": "0ceec45d53642f92ccf3a066b93df5590e7c72caf6f0a9ddaf01f623c550d2e4"
     },
     "lab/process/joint-record-transfer.json": {
-      "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29",
-      "last_change_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+      "sha256": "0fc3cae15131796a4b471d5ff64f9ec37a1a357e845af58f0abb9a0a15ce7d29"
     },
     "lab/process/joint-view-cover.json": {
-      "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b",
-      "last_change_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+      "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b"
     },
     "lab/process/k2-john-range.json": {
-      "sha256": "9b3c2edb81f231f0d1d04fd8a70bbfdb26e9b7146cb193fa30eb496aab7d7945",
-      "last_change_commit": "269065556152b1cc3a8803140b1a1a592cf4ea96"
+      "sha256": "9b3c2edb81f231f0d1d04fd8a70bbfdb26e9b7146cb193fa30eb496aab7d7945"
     },
     "lab/process/layer-aware-observer-synthesis.json": {
-      "sha256": "df4c0b17c4f09d2aaec64b80ce12128584b3b90a600d412d9442e01a725fde03",
-      "last_change_commit": "47a79116200d2b17dffdd04a4cb14abeac7d5a7e"
+      "sha256": "df4c0b17c4f09d2aaec64b80ce12128584b3b90a600d412d9442e01a725fde03"
     },
     "lab/process/moving-view-current.json": {
-      "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437",
-      "last_change_commit": "11d2fa883aaa861a7f78df4c54d1b26041139d2a"
+      "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437"
     },
     "lab/process/observer-polarization.json": {
-      "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e",
-      "last_change_commit": "b9bdf8152eef00bd07bb995a1cbd22a112149009"
+      "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e"
     },
     "lab/process/ph04-constraint-map-feasibility.json": {
-      "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad",
-      "last_change_commit": "f2a15bf39826628f619f12b8213b47a264bd684a"
+      "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad"
     },
     "lab/process/shiab-classification-formalization.json": {
-      "sha256": "d610b3e8e157374afca8eb491946b5378f15ef5615db14876eefb9bf4944eaa3",
-      "last_change_commit": "d558c7821f3aa214e8a337e3f5a18103c9f7ba07"
+      "sha256": "d610b3e8e157374afca8eb491946b5378f15ef5615db14876eefb9bf4944eaa3"
     },
     "lab/process/source-layer-state-closure.json": {
-      "sha256": "c5b9618df5aa59139e355f9105b35c50fd06929018378d5f5ca353897171d5e3",
-      "last_change_commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79"
+      "sha256": "c5b9618df5aa59139e355f9105b35c50fd06929018378d5f5ca353897171d5e3"
     },
     "lab/process/structural-wave.json": {
-      "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27",
-      "last_change_commit": "89e6f40871609bd9363cd5de4d63ccab52e30682"
+      "sha256": "8ba828ea5e2086b152d874dd5988efbb2838db5ee4bbcb11e55a5235724c0a27"
     },
     "lab/process/wedge-material-matching.json": {
-      "sha256": "be746640823b7aced6e2e2b3de688612e5dd409ac13dc6c921c9393fd7fa4eb0",
-      "last_change_commit": "d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315"
+      "sha256": "be746640823b7aced6e2e2b3de688612e5dd409ac13dc6c921c9393fd7fa4eb0"
     },
     "lab/process/wedge-reference-scaling.json": {
-      "sha256": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7",
-      "last_change_commit": "6a136b4e848328c77562b2dd2a4e9eae3182a7f8"
+      "sha256": "fa101431ef799334cf903276ac500ea8ce9e6c562f031a0b554b750593ee31c7"
     },
     "lab/process/wedge-shape-factorization.json": {
-      "sha256": "ebfaa64ed1839266d209263ff4049c4618dc36eb3d1725dcbd0bc939dfc2d410",
-      "last_change_commit": "fee69383380588b03ba97a35a21d07f7e6df694f"
+      "sha256": "ebfaa64ed1839266d209263ff4049c4618dc36eb3d1725dcbd0bc939dfc2d410"
     },
     "lab/process/wedge-state-quotient.json": {
-      "sha256": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a",
-      "last_change_commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7"
+      "sha256": "3cd9991a9b7e8002d1c9aee68e50a4a3dc6ce8bf6d123cc3482de653f428910a"
     },
     "lab/sources/source-claim-register.yaml": {
-      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6",
-      "last_change_commit": "39d8ca7279eb89ce2bed2d438ce21e1cf14fd34f"
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
     }
   },
   "warnings": [],

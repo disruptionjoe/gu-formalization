@@ -565,3 +565,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-30 — John view transfer finite core
 
 `GUFormalization/JohnViewTransfer.lean`: nine finite information-factorization and arithmetic statements. Native Clifford blocks and12x12 determinant are separately exact-probe checked, not claimed Lean formalized. Evidence: `lab/process/john-view-transfer.json`.
+
+## 2026-11-30 — Joint admission finite core
+
+`GUFormalization/JointAdmissionDefects.lean`: seven finite image/domain/graph statements. Native Clifford blocks and12x12 determinant are separately exact-probe checked, not claimed Lean formalized. Evidence: `lab/process/joint-admission-defects.json`.

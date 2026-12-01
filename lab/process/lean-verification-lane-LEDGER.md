@@ -911,3 +911,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-11-30 — John view transfer finite core
 
 `Lean/GUFormalization/JohnViewTransfer.lean`: nine finite information-factorization and arithmetic statements. Native Clifford blocks and12x12 determinant are separately exact-probe checked, not claimed Lean formalized. Evidence: `lab/process/john-view-transfer.json`.
+
+## 2026-11-30 — Joint admission finite core
+
+`Lean/GUFormalization/JointAdmissionDefects.lean`: seven finite image/domain/graph statements. Native Clifford blocks and12x12 determinant are separately exact-probe checked, not claimed Lean formalized. Evidence: `lab/process/joint-admission-defects.json`.

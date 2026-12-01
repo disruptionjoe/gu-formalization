@@ -274,3 +274,5 @@ import GUFormalization.StructuralWave
 import GUFormalization.PacketResponse
 
 import GUFormalization.JohnViewTransfer
+
+import GUFormalization.JointAdmissionDefects

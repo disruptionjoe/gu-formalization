@@ -1,0 +1,71 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "2bd51b4b8f2070535cca60e8a43af2bb5f67ff1c",
+  "report": "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+  "probes": [
+    "tests/program-focus/joint_admission_defects_probe.py"
+  ],
+  "certificates": [
+    "lab/process/joint-admission-defects-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/JointAdmissionDefects.lean",
+  "scientific_payload": {
+    "actual_delta": "The conditional zero-fermion product tangent condition reduces to the fermion equation, whose completed finite-order Cauchy problem admits every initial coefficient. The three defects therefore persist in that class. Any restricted domain decoding all three from the unchanged augmented summary must make that summary injective on the admitted data; a linear domain retaining every summary value has codimension384 and is a graph.",
+    "class_covered": "K95 complex completed E1920 coefficient member; declared zero-fermion product coefficient pairing and existing John connection histories through first quadratic connection order; finite Fourier support in held base variables at each retained perturbative order; local finite-time fermion tangent solutions. Fixed instantaneous linear summary M and three announced coefficient-response tasks. No full ambient physical state space asserted.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p45 eq9.8 and p46 eq9.16-20 provide field grammar, not this completed coefficient member or its jointly selected physical domain. The owned vertex is an operator bridge; ambient normal-jet lift and physical bar/current remain open. K95 is GUstar; source K77 is not rerun."
+    },
+    "next_condition": "Counter195: due LC slot first. Then priority2: specify the existing common interaction/domain operator with required base-mode enlargement, and evaluate domain preservation; no new stationary seed. Task-dependent or moving graphs remain candidates. Priority3 current and compatible local/joint positivity; priority4 combined compatibility after objects are specified. Native common-background/ambient joint-CW bridge remains open.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Global indefinite state, partial/moving views allowed; only a fixed collective summary retaining the declared normal/scalar outputs is tested. Same announced connection for equal-record states. No individual autonomy or positive global observer.",
+    "property_layer": "Instantaneous coefficient interaction response; physical probability/current/records unmodeled.",
+    "outcomes": {
+      "local_equation_admission": "RULED OUT as a defect-removal mechanism in the conditional zero-fermion product coefficient pairing; all initial coefficients lift locally.",
+      "common_domain": "ESTABLISHED: all three tasks factor iff M is injective on one common admitted set; linear dimension at most1536, codimension384 if all M values retained.",
+      "physical_joint_admission": "NOT MODELED / UNDETERMINED: no native common-background identification or ambient domain map.",
+      "preservation_current_positivity": "NOT MODELED / UNDETERMINED: no graph selected; tangency identity only."
+    },
+    "linkage": "M,H and the three response maps constrain a shared-domain rule. No K1 commit, K3 scale or K4 physical norm delivered; native common-background bridge remains missing.",
+    "close_match": "Exact information-factorization/observability; no physical commit or quantum measurement identification.",
+    "reuse_delta": "Reuses exact three-response stack and completed temporal inverse. New admission/initial-data distinction and exact common-domain graph criterion; no spectrum or background rebuilt.",
+    "cost_calibration": {
+      "predicted": "One sparse native bridge wave",
+      "actual": "45 exact/control checks; finite7-theorem Lean core; reviewers narrowed conditional background and mode scope, and improved the independent polynomial residual control."
+    },
+    "steering_origin": "Joe explicit revised priority1: joint admission against three owned interaction defects on existing operators/domain, no new background.",
+    "postflight": "Expected admission rescue is excluded only in the declared coefficient pairing; native joint admission remains open. Common-domain theorem is the decision-relevant delta; no physical rule adopted. Counter194->195, due LC then preservation gate."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_native_exact_and_internal_review_Lean_finite_core",
+    "checks": 45,
+    "lean_finite_statements": 7,
+    "review": "lab/process/hostile-reviews/2026-11-30-joint-admission-defects-review.md",
+    "ceiling": "Finite image/domain/graph logic only in Lean; exact native A0 and inherited response stack separately checked. Local finite-dimensional existence argued, not Lean PDE-certified. Native common-background and ambient physical admission unbuilt.",
+    "report_sha256": "21985b3e4a751cf0123533ba4fc8c9f694131f347688be573ac9d214ec11e2df",
+    "probe_sha256": "9150add181a56023ae366596c9bf9980f0b854da268393a6b454325ad7795e46",
+    "certificate_sha256": "baa85893b079c0d774538a7fdfe29d53d8f1941d7541693148efb35dd42ef999",
+    "lean_sha256": "ed34f147d2e41825282642e63f8ee141d03e8bbd66170c21b903d91f048388b5",
+    "process_gates": {
+      "passing": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "3 pre-existing defects, none new",
+        "reverse_scaffold_direction_audit": "pre-existing missing literal active-control sentence"
+      }
+    },
+    "lean_command": "lake env lean -j1 <isolated>/Lean/GUFormalization/JointAdmissionDefects.lean",
+    "axiom_receipt": "'GUFormalization.JointAdmissionDefects.zero_coupling_image' depends on axioms: [propext, Quot.sound]\n'GUFormalization.JointAdmissionDefects.common_domain_injective' depends on axioms: [propext, Quot.sound]\n'GUFormalization.JointAdmissionDefects.injective_domain_decodes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GUFormalization.JointAdmissionDefects.graph_right_inverse' depends on axioms: [propext, Quot.sound]\n'GUFormalization.JointAdmissionDefects.graph_reconstruction' depends on axioms: [propext, Quot.sound]\n'GUFormalization.JointAdmissionDefects.surjective_evaluation_transfers_defect' does not depend on any axioms\n'GUFormalization.JointAdmissionDefects.coefficient_count' depends on axioms: [propext]\n",
+    "review_corrections": [
+      "Conditional common background, not native coupled linearization",
+      "Connection normal momenta do not define fermion ambient dispersion",
+      "Common D for all tasks; task-dependent domains remain open",
+      "Moving graph requires declared modewise domain and fixed coordinate maps",
+      "Explicit DAE countercontrol and independent polynomial residual with planted failure"
+    ],
+    "review_sha256": "8b45465379ec1766ed2520891b95b9977ad4a6f581e3b70ffd975166291d98f4"
+  }
+}
