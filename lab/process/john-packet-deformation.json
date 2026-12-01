@@ -1,0 +1,62 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "89e6f40871609bd9363cd5de4d63ccab52e30682",
+  "report": "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+  "probes": [
+    "tests/program-focus/john_packet_deformation_probe.py"
+  ],
+  "certificates": [
+    "lab/process/john-packet-deformation-certificates.json"
+  ],
+  "lean": "Lean/GUFormalization/PacketResponse.lean",
+  "scientific_payload": {
+    "actual_delta": "The polarized John force is exactly16Q times a fixed diagonal source. Its cyclic quintic has forced resonances Q3 and Qminus36 with nonzero projections. Transverse weighted packet charts admit a uniform first-quadratic correction through both, with unselected homogeneous shell data.",
+    "class_covered": "Frozen selected complex K95 low-Phi printed equation at kappa12, fixed John seed, spectator momentum plus or minus6, compact source charts with nonzero active temporal frequency; first quadratic response only.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-02 draft p45 eq9.8 supplies printed grammar, not this K95 member, source packet norm, transform readout or boundary prescription; source K77 remains unresolved."
+    },
+    "next_condition": "Next structural discriminator: type an owned joint-cover summary/readout map on these John packets and test whether the quadratic correction respects its equivalence classes. No map means an explicit K2 bridge gap, not observer gluing. Full nonlinear weighted closure separate. Counter193 ordinary selection; no new stationary seed or physical rule.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Full indefinite state permitted; no global positive observer, autonomous view or unchanged physical current required.",
+    "property_layer": "Auxiliary coefficient packet estimates; not physical probability, energy or records.",
+    "close_match": "Transverse time-resonance cancellation and deformed transform range; not a physical state/readout identification.",
+    "linkage": "Same held P/Phi and source packets deliver quadratic response and expose shell freedom; no records, Einstein scale or physical inner product supplied.",
+    "reuse_delta": "Reuses full native symbol and prior singular/finite-mode owners. New fixed-output charts, exact forced block and weighted packet estimates.",
+    "cost_calibration": {
+      "predicted": "Local phase and forced-block algebra; avoid full inverse",
+      "actual": "10 LC and23 John exact checks, with local analytic proofs; one invariant diagonal source replaces whole-carrier enumeration."
+    },
+    "steering_origin": "Joe Go after ordered structural-wave report; due LC first then authorized John packet continuation."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_native_exact_and_internal_review_Lean_finite_core",
+    "checks": 23,
+    "lean_finite_statements": 10,
+    "review": "lab/process/hostile-reviews/2026-11-30-packet-wave-review.md",
+    "ceiling": "Exact finite native algebra and Lean arithmetic; covariance and analytic estimates reviewed in prose. No nonlinear theorem, source applicability or physical state-selection proof.",
+    "report_sha256": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4",
+    "probe_sha256": "90cf15fa800234c8273e00a6c68dc8ea8398b864fe55c60456e6a0de15baa15b",
+    "certificate_sha256": "c4237f19fc0fbdd9fcda3a6de97e3e4871b11bed9c26b3be05ad1a1b9bbf0311",
+    "lean_sha256": "3ac11c635fc126970258a7e5fed6d5a628b865fe40785067024a58aab2d3dd18",
+    "process_gates": {
+      "passing": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "3 pre-existing defects, none in this wave",
+        "reverse_scaffold_direction_audit": "prior missing literal active-control sentence"
+      }
+    },
+    "review_corrections": [
+      "Fixed V dependence and admissible C range",
+      "Explicit realization of future/past cancellation shell kernels",
+      "Frozen Phi and Pi identity-tensor covariance scope",
+      "Compact smooth amplitudes distinguished from H3 completion",
+      "Particular response not arbitrary-data initial-value stability"
+    ],
+    "review_sha256": "e838fa09556f0783c2dd524a28fa0f543eca25833657702e8820242232184728"
+  }
+}

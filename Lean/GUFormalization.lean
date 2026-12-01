@@ -270,3 +270,5 @@ import GUFormalization.CWDrivenFermion
 import GUFormalization.FermionInstabilityOrigin
 
 import GUFormalization.StructuralWave
+
+import GUFormalization.PacketResponse

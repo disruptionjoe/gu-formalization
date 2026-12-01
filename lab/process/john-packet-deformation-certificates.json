@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "checks": 23,
+  "check_names": [
+    "polynomial Bezout identity",
+    "only forced denominators",
+    "diagonal-source quintic identity",
+    "arbitrary-grade-one extension fails",
+    "free symbolic John 6",
+    "all-symbol force16QPi (6, 6)",
+    "free symbolic John 6",
+    "all-symbol force16QPi (6, -6)",
+    "free symbolic John -6",
+    "all-symbol force16QPi (-6, 6)",
+    "free symbolic John -6",
+    "all-symbol force16QPi (-6, -6)",
+    "resonant Q 3",
+    "actual cyclic minimal degree5 3",
+    "nonzero forced eigenprojection 3",
+    "fixed-spatial-output transverse resonance 3",
+    "single John spatial chart 3",
+    "resonant Q -36",
+    "actual cyclic minimal degree5 -36",
+    "nonzero forced eigenprojection -36",
+    "fixed-spatial-output transverse resonance -36",
+    "single John spatial chart -36",
+    "source H3 supplies C1"
+  ],
+  "polarized_force": "16 Q Pi; actual quadratic diagonal is half",
+  "forced_polynomial": "x*(-48*Q + x**2)*(4*Q + x**2)",
+  "inverse_numerator": "-192*Q**2 - 6336*Q + x**4 - 12*x**3 + x**2*(144 - 44*Q) + x*(528*Q - 1728) + 20736",
+  "inverse_denominator": "2304*(Q - 3)*(Q + 36)",
+  "resonances": [
+    {
+      "Q": "3",
+      "second_r": "-141/4",
+      "output_time": "145/4",
+      "chart_minor_a_b_r_d": "-20445/2",
+      "cyclic_minimal_polynomial": "x*(x - 12)*(x + 12)*(x**2 + 12)",
+      "projection_first_row": [
+        [
+          2,
+          3
+        ],
+        "-1595*I/13"
+      ],
+      "projection_rows": 99,
+      "N00": "48"
+    },
+    {
+      "Q": "-36",
+      "second_r": "-45",
+      "output_time": "46",
+      "chart_minor_a_b_r_d": "-16560",
+      "cyclic_minimal_polynomial": "x*(x - 12)*(x + 12)*(x**2 + 1728)",
+      "projection_first_row": [
+        [
+          2,
+          3
+        ],
+        "4416*I/13"
+      ],
+      "projection_rows": 99,
+      "N00": "-576"
+    }
+  ],
+  "claim_ceiling": "Native first quadratic deformation on localized weighted John packet charts. Covariance and packet estimates reviewed in prose; no nonlinear closure or physical rule.",
+  "dependencies": {
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "lab/process/printed-equation-jets-symbol-certificates.json": "2196d41a6879e222f7f9757f8aa2feddedea0f8c724ebae25eaf44f3d258bb0a",
+    "lab/process/structural-wave-certificates.json": "c89320625689c7b9538c170a524a12a537bd970da227d22f92f091b0d626a7ef"
+  }
+}

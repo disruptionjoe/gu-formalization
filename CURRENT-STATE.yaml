@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 8f618ab87cc7cf7e902b176a856ea16d014c15f1
+revision_basis: 89e6f40871609bd9363cd5de4d63ccab52e30682
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,38 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+bet_mass_gap_packet_response_2026_11_30:
+  status: accepted_internal_T2
+  actual_delta: Fixed-output phase derivative 4/9 gives a uniformly time-bounded first quadratic response
+    for compact Fourier H8 inputs; both temporal limits differ by a fixed resonant jump and boundedness
+    leaves homogeneous shell data free.
+  source_bridge:
+    status: conditional
+    reason: SC-ACT-02 p45 eq9.8 supplies equation grammar, not this K95 realization, weighted state space
+      or shell prescription; source K77 remains open.
+  evidence:
+  - explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md
+  - lab/process/bet-mass-gap-packet-response.json
+  next: 'Next MASS-GAP: source-constrained shell prescription or genuinely nonlinear domain estimate;
+    do not repeat smooth deletion graphs or pointwise pole arithmetic. Nonabsorbed LC; ordinary cadence.'
+  verdict_effect: No source, scientific cell, canon, ledger, pillar or choice-budget verdict change.
+john_packet_deformation_2026_11_30:
+  status: accepted_internal_T1
+  actual_delta: The polarized John force is exactly16Q times a fixed diagonal source. Its cyclic quintic
+    has forced resonances Q3 and Qminus36 with nonzero projections. Transverse weighted packet charts
+    admit a uniform first-quadratic correction through both, with unselected homogeneous shell data.
+  source_bridge:
+    status: conditional
+    reason: SC-ACT-02 draft p45 eq9.8 supplies printed grammar, not this K95 member, source packet norm,
+      transform readout or boundary prescription; source K77 remains unresolved.
+  evidence:
+  - explorations/conditional-build/john-packet-deformation-2026-11-30.md
+  - lab/process/john-packet-deformation.json
+  next: 'Next structural discriminator: type an owned joint-cover summary/readout map on these John packets
+    and test whether the quadratic correction respects its equivalence classes. No map means an explicit
+    K2 bridge gap, not observer gluing. Full nonlinear weighted closure separate. Counter193 ordinary
+    selection; no new stationary seed or physical rule.'
+  verdict_effect: No source, scientific cell, canon, ledger, pillar or choice-budget verdict change.
 structural_wave_2026_11_30:
   status: accepted_internal_T1
   actual_delta: The two owned John modes and their coefficient conjugates admit an exact quadratic correction

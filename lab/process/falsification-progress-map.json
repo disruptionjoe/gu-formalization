@@ -194,6 +194,16 @@
         "explorations/conditional-build/structural-wave-2026-11-30.md",
         "lab/process/structural-wave.json"
       ]
+    },
+    "john_packet_deformation_2026_11_30": {
+      "scope": "Conditional K95 printed John packet branch only",
+      "ESTABLISHED": "Weighted first-interaction correction through actual Q3 and Qminus36 resonances; boundary data free.",
+      "RULED_OUT": "Regular pointwise inverse on these forced resonances.",
+      "NOT_MODELED_UNDETERMINED": "CW-to-view gluing, nonlinear closure and physical current/norm.",
+      "evidence": [
+        "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+        "lab/process/john-packet-deformation.json"
+      ]
     }
   },
   "dependencies": [
@@ -3259,5 +3269,19 @@
     ],
     "next": "Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.",
     "verdict_effect": "No source, scientific matrix, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "john_packet_deformation_2026_11_30": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The polarized John force is exactly16Q times a fixed diagonal source. Its cyclic quintic has forced resonances Q3 and Qminus36 with nonzero projections. Transverse weighted packet charts admit a uniform first-quadratic correction through both, with unselected homogeneous shell data.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-02 draft p45 eq9.8 supplies printed grammar, not this K95 member, source packet norm, transform readout or boundary prescription; source K77 remains unresolved."
+    },
+    "evidence": [
+      "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+      "lab/process/john-packet-deformation.json"
+    ],
+    "next": "Next structural discriminator: type an owned joint-cover summary/readout map on these John packets and test whether the quadratic correction respects its equivalence classes. No map means an explicit K2 bridge gap, not observer gluing. Full nonlinear weighted closure separate. Counter193 ordinary selection; no new stationary seed or physical rule.",
+    "verdict_effect": "No source, scientific cell, canon, ledger, pillar or choice-budget verdict change."
   }
 }

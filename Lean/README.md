@@ -557,3 +557,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-11-30 — Ordered structural wave finite core
 
 `GUFormalization/StructuralWave.lean`: nine finite quotient, correction and rational statements; native matrices, spectral/domain arguments and source applicability are separate. Evidence: `lab/process/structural-wave.json`.
+
+## 2026-11-30 — Packet response finite core
+
+`GUFormalization/PacketResponse.lean`: ten finite denominator, chart, boundary and linear-core statements. Native Clifford algebra, covariance, coarea and integral estimates are separately exact/reviewed; no analytic PDE theorem is claimed machine-checked. Evidence: `lab/process/john-packet-deformation.json`.

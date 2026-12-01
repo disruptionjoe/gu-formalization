@@ -1,0 +1,61 @@
+{
+  "status": "accepted_internal_T2",
+  "program_target": "BET-MASS-GAP",
+  "basis_revision": "89e6f40871609bd9363cd5de4d63ccab52e30682",
+  "report": "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
+  "probes": [
+    "tests/program-focus/packet_response_probe.py"
+  ],
+  "certificates": [
+    "lab/process/packet-response-certificates.json"
+  ],
+  "lean": null,
+  "scientific_payload": {
+    "actual_delta": "Fixed-output phase derivative 4/9 gives a uniformly time-bounded first quadratic response for compact Fourier H8 inputs; both temporal limits differ by a fixed resonant jump and boundedness leaves homogeneous shell data free.",
+    "class_covered": "Selected complex frozen K95 low-Phi printed equation at kappa12, local smooth polarization charts at the owned H1 plus H1 to A1 resonance, compact Fourier H8 input amplitudes and smooth bounded homogeneous shell kernels.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-02 p45 eq9.8 supplies equation grammar, not this K95 realization, weighted state space or shell prescription; source K77 remains open."
+    },
+    "next_condition": "Next MASS-GAP: source-constrained shell prescription or genuinely nonlinear domain estimate; do not repeat smooth deletion graphs or pointwise pole arithmetic. Nonabsorbed LC; ordinary cadence.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Full indefinite state permitted; no global positive observer, autonomous view or unchanged physical current required.",
+    "property_layer": "Auxiliary coefficient packet estimates; not physical probability, energy or records.",
+    "close_match": "Transverse time-resonance cancellation and deformed transform range; not a physical state/readout identification.",
+    "linkage": "Same held P/Phi and source packets deliver quadratic response and expose shell freedom; no records, Einstein scale or physical inner product supplied.",
+    "reuse_delta": "Reuses full native symbol and prior singular/finite-mode owners. New fixed-output charts, exact forced block and weighted packet estimates.",
+    "cost_calibration": {
+      "predicted": "Local phase and forced-block algebra; avoid full inverse",
+      "actual": "10 LC and23 John exact checks, with local analytic proofs; one invariant diagonal source replaces whole-carrier enumeration."
+    },
+    "steering_origin": "Joe Go after ordered structural-wave report; due LC first then authorized John packet continuation."
+  },
+  "verification": {
+    "tier": "T2",
+    "status": "PASS_scoped_native_exact_and_internal_review",
+    "checks": 10,
+    "lean_finite_statements": 0,
+    "review": "lab/process/hostile-reviews/2026-11-30-packet-wave-review.md",
+    "ceiling": "Exact finite native algebra and Lean arithmetic; covariance and analytic estimates reviewed in prose. No nonlinear theorem, source applicability or physical state-selection proof.",
+    "report_sha256": "bf40dba3f81125edcae90f5ff7b738057a418884426e3c316f2c6cc0fc66e071",
+    "probe_sha256": "f0ed3461864b4193f41b43d7367091cf961c7d0e8e1c2de2ec7fc27694c85140",
+    "certificate_sha256": "26136510ae165fb49a9076e302c51b45d5cf12b70af2145f0ad68f9216e77d4e",
+    "process_gates": {
+      "passing": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "3 pre-existing defects, none in this wave",
+        "reverse_scaffold_direction_audit": "prior missing literal active-control sentence"
+      }
+    },
+    "review_corrections": [
+      "Fixed V dependence and admissible C range",
+      "Explicit realization of future/past cancellation shell kernels",
+      "Frozen Phi and Pi identity-tensor covariance scope",
+      "Compact smooth amplitudes distinguished from H3 completion",
+      "Particular response not arbitrary-data initial-value stability"
+    ],
+    "review_sha256": "e838fa09556f0783c2dd524a28fa0f543eca25833657702e8820242232184728"
+  }
+}

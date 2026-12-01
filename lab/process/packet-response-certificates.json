@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checks": 10,
+  "check_names": [
+    "owned singular response accepted exact certificate",
+    "time resonance",
+    "fixed-l derivative",
+    "fixed-k derivative",
+    "fixed-output derivative",
+    "fixed output chart Jacobian nonzero",
+    "amplitude subtraction",
+    "two temporal limits cannot both vanish for nonzero residue",
+    "future cancellation leaves opposite past residue",
+    "Fourier H8 controls C1 in13 dimensions"
+  ],
+  "fixed_output_phase_derivative": "4/9",
+  "fixed_output_chart": "(k,l) -> (p=k+l, Delta, sigma)",
+  "packet_estimate": "sup_t ||W(t)||Hs <= C_s ||fhat||H8 ||ghat||H8 for fixed compact frequency charts and bounded smooth homogeneous kernel",
+  "claim_ceiling": "Local first quadratic response; weighted input norm, not an ordinary unweighted Sobolev graph or physical state rule.",
+  "dependencies": {
+    "lab/process/mass-gap-singular-response-certificates.json": "689295fb1c73061350190b587b9a2f26239c6f564bdfd0811495ad30fc5d1876",
+    "lab/process/massgap-resonant-return-certificates.json": "1ebfec18138e9857cc4d7604359a1ffdd6e50bf71fb6f1ec80316d8d183f92ae"
+  }
+}

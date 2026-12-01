@@ -17,6 +17,14 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-11-30 — Weighted packet response and interacting John family
+
+[bet-mass-gap-packet-response](explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md): Fixed-output phase derivative 4/9 gives a uniformly time-bounded first quadratic response for compact Fourier H8 inputs; both temporal limits differ by a fixed resonant jump and boundedness leaves homogeneous shell data free.
+
+[john-packet-deformation](explorations/conditional-build/john-packet-deformation-2026-11-30.md): The polarized John force is exactly16Q times a fixed diagonal source. Its cyclic quintic has forced resonances Q3 and Qminus36 with nonzero projections. Transverse weighted packet charts admit a uniform first-quadratic correction through both, with unselected homogeneous shell data.
+
+No source, ledger or pillar verdict change. LC remains nonabsorbed. Next structural discriminator: type an owned joint-cover summary/readout map on these John packets and test whether the quadratic correction respects its equivalence classes. No map means an explicit K2 bridge gap, not observer gluing. Full nonlinear weighted closure separate. Counter193 ordinary selection; no new stationary seed or physical rule.
+
 ## 2026-11-30 — Ordered structural wave
 
 [Result](explorations/conditional-build/structural-wave-2026-11-30.md) · [Evidence](lab/process/structural-wave.json). The two owned John modes and their coefficient conjugates admit an exact quadratic correction in the tempered finite-Fourier class, including a regular forcing block where the full-symbol scalarizer vanishes. The existing Dirac quotient fails the normal vertex by an invertible rank128 receiver. No common nonzero-bilinear coupled background or native CW-to-metric map is supplied by the audited owners. Joint equation-image admission is explicit but its native evaluation remains open. No source, ledger or pillar verdict change. Continuation: Directed structural wave complete; report to Joe. Ordinary cadence resumes at counter191 with the due LC slot. Next structural discriminator: bounded bilinear extension of the native John correction on a declared packet space through forced resonance surfaces. Steps1/3 require a common residual/background/domain tuple; step2 requires an interacting physical constraint/readout/current; step4b requires native metric rows and canonical map. No new stationary seed, K77 rerun or rule adoption.

@@ -6823,6 +6823,66 @@
       "reopen_condition_ref": "explorations/conditional-build/structural-wave-2026-11-30.md",
       "superseded_by": null,
       "scope_note": "Finite-mode quadratic deformation only; no source state rule, physical norm, common condensate or native ADM map."
+    },
+    {
+      "id": "bet-mass-gap-packet-response-2026-11-30",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
+      "tested_statement": "Fixed-output phase derivative 4/9 gives a uniformly time-bounded first quadratic response for compact Fourier H8 inputs; both temporal limits differ by a fixed resonant jump and boundedness leaves homogeneous shell data free.",
+      "signature": {
+        "object": "Local first quadratic packet response",
+        "carrier": "Selected frozen complex K95 low-Phi printed connection equation kappa12",
+        "convention": "Q=covector square, q=-Q; source K77 unclosed",
+        "class": "Selected complex frozen K95 low-Phi printed equation at kappa12, local smooth polarization charts at the owned H1 plus H1 to A1 resonance, compact Fourier H8 input amplitudes and smooth bounded homogeneous shell kernels.",
+        "premises": [
+          "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+          "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/bet-mass-gap-packet-response.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
+      "certificate_refs": [
+        "lab/process/packet-response-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/packet_response_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
+      "superseded_by": null,
+      "scope_note": "Weighted localized particular response, not arbitrary-data bounded evolution, nonlinear closure or physical gluing."
+    },
+    {
+      "id": "john-packet-deformation-2026-11-30",
+      "kind": "result",
+      "path": "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+      "tested_statement": "The polarized John force is exactly16Q times a fixed diagonal source. Its cyclic quintic has forced resonances Q3 and Qminus36 with nonzero projections. Transverse weighted packet charts admit a uniform first-quadratic correction through both, with unselected homogeneous shell data.",
+      "signature": {
+        "object": "Local first quadratic packet response",
+        "carrier": "Selected frozen complex K95 low-Phi printed connection equation kappa12",
+        "convention": "Q=covector square, q=-Q; source K77 unclosed",
+        "class": "Frozen selected complex K95 low-Phi printed equation at kappa12, fixed John seed, spectator momentum plus or minus6, compact source charts with nonzero active temporal frequency; first quadratic response only.",
+        "premises": [
+          "explorations/conditional-build/structural-wave-2026-11-30.md",
+          "explorations/conditional-build/observer-polarization-2026-11-29.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/john-packet-deformation.json",
+      "source_bridge_ref": "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+      "certificate_refs": [
+        "lab/process/john-packet-deformation-certificates.json",
+        "Lean/GUFormalization/PacketResponse.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/john_packet_deformation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+      "reopen_condition_ref": "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+      "superseded_by": null,
+      "scope_note": "Weighted localized particular response, not arbitrary-data bounded evolution, nonlinear closure or physical gluing."
     }
   ]
 }
