@@ -241,5 +241,29 @@
       "Reuse kind uses existing result enum with synthesis_proposal status, not a new enum.",
       "Added body preflight labels expected by legacy gate parser; YAML metadata already present."
     ]
+  },
+  "proposed_comparators": {
+    "bell_sheaf_agreement": {
+      "type": "comparator",
+      "status": "CANDIDATE",
+      "track": "GU*",
+      "layer": "L5 agreement",
+      "authority": "Joe direct chat, 2026-11-30: one comparator row only; test deferred; do not reprioritize",
+      "statement": "Bell nonlocality as a sheaf-type obstruction (Abramsky-Brandenburger): compatible local outcome distributions without a global positive distribution reproducing them. Hypothesis: GU nonlocal CW admission may play a role in a nonlocal consistency rule reproducing quantum correlations, with violation of Bell local causality while preserving operational no-signalling.",
+      "typing_limit": "The GU bridge is NOT MODELED / UNDETERMINED. Bell violations constrain local-causal models under the usual Bell assumptions, including measurement independence; Bell does not require a particular nonlocal PDE constraint. CW spatial/spectral nonlocality alone establishes neither Bell violation nor no-signalling. A positive empirical probability distribution is not the same object as a positive GU carrier form. Absence of a global deterministic support assignment is a stronger condition than absence of a global positive joint distribution; do not conflate them.",
+      "next_test": "When record-update work makes it relevant, type the owned joint-view cover as measurement contexts, outcomes and positive probability distributions. Check agreement of marginal distributions on overlaps, absence of a global positive distribution reproducing them, and whether any obstruction obtained is discrete. Only then test a CW-to-consistency map. No test now.",
+      "required_bridge": "Owned joint-view/readout/current -> empirical measurement-cover model with outcome probabilities and restriction maps; show operational no-signalling and separately whether CW supplies the required compatibility.",
+      "kill": "No typed empirical-model map, or an existing global positive distribution, defeats this proposed obstruction test at the declared scope; no global GU verdict. A generic missing positive form is not Bell evidence.",
+      "primary_sources": [
+        "https://arxiv.org/abs/1102.0264v7",
+        "https://arxiv.org/abs/0812.0210v3"
+      ],
+      "literature_scope": "Abramsky-Brandenburger identifies nonlocality/contextuality with global-section obstructions in empirical models. Craig-Weinstein proves constrained ultrahyperbolic well-posedness; it supplies no Bell identification.",
+      "routing_notice": "GU-COMPARATOR-ROUTING \u2014 scope before inference. Comparator only; no source-native inference without the typed bridge. Classification: CONVENTIONAL_COMPARATOR.",
+      "priority_effect": "none",
+      "scientific_credit": 0,
+      "new_physical_choices": 0,
+      "verdict_changes": []
+    }
   }
 }
