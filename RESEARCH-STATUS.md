@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-01 — Current balance, moving-domain covariance and section response
+
+[Result](explorations/conditional-build/native-joint-current-2026-12-01.md) · [Evidence](lab/process/native-joint-current.json). All45 normal tensor-frame generators preserve the base principal operator and initial shared graph, but none commutes with the held lower completion. The evolving graph loses24 directions at first order and its remaining21 at second order. Simultaneous coefficient conjugation restores covariance as a comparator; its native geometry realization and a physical bar, energy or section actuator remain unbuilt.
+
+No source, ledger or pillar change. Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.
+
 ## 2026-12-01 — Mixed-endpoint current and native future-tail response
 
 [Result](explorations/conditional-build/native-boundary-current-2026-12-01.md) · [Evidence](lab/process/native-boundary-current.json). A canonical mixed-endpoint functional yields an exact full response and a unique terminal-matched dual extension on the owned graph. The previous initial-dual extension cannot also satisfy arbitrary fixed literal terminal bars; the actual John upper off-diagonal block is nonzero. No endpoint law or physical reality is source-selected.

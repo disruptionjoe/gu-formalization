@@ -282,3 +282,5 @@ import GUFormalization.NativeGraphPreservation
 import GUFormalization.NativeGraphVariation
 
 import GUFormalization.NativeBoundaryCurrent
+
+import GUFormalization.NativeJointCurrent

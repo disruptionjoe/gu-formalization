@@ -581,3 +581,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-12-01 — Native boundary-current finite core
 
 `GUFormalization/NativeBoundaryCurrent.lean`: seven finite split/endpoint/current/symmetric-kernel and rational-witness statements. Native coefficients and analytic identities separately checked/reviewed; no full PDE, action or physical causality formalization. Evidence: `lab/process/native-boundary-current.json`, `lab/process/native-boundary-causality.json`.
+
+## 2026-12-01 — Native joint-current finite core
+
+`GUFormalization/NativeJointCurrent.lean`: eight finite balance, conjugation, graph, two-jet obstruction and rational-witness statements. Native ranks, domain transfer and physical interpretation are not formalized. Evidence: `lab/process/native-joint-current.json`.

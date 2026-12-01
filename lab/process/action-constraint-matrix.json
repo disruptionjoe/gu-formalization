@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 110,
+      "runs": 111,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 202,
+    "count": 203,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4586,6 +4586,15 @@
       "counter_after": 202,
       "lane": "LB-CLASS",
       "selection": "Mixed-endpoint response and separate native future-tail discriminator; no adopted physical law."
+    },
+    {
+      "date": "2026-12-01",
+      "authority": "joe_direct_chat_go_joint_current",
+      "item": "native-joint-current",
+      "counter_before": 202,
+      "counter_after": 203,
+      "lane": "LB-CLASS",
+      "selection": "One linked current/domain class result with section-response application; no extra credit for reused Noether facts or physical gap table."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -9238,5 +9247,19 @@
     ],
     "next": "Counter202 ordinary B; LC due203. Mixed endpoints give a coherent independent-bar response but do not select a physical adjoint and fail future-insensitivity in the unrestricted probe class. Park additional arbitrary endpoint/norm variants. Next compare a structural joint-Euler/current conservation and domain-compatibility discriminator against the ambient normal-jet/source-custody gate. Causal-record transfer specifically needs a physical current/state and allowed future-intervention map; do not invent a bath or interpret external probes as CW-admitted histories.",
     "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "native_joint_current_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "All45 normal tensor-frame generators preserve the base principal operator and initial shared graph, but none commutes with the held lower completion. The evolving graph loses24 directions at first order and its remaining21 at second order. Simultaneous coefficient conjugation restores covariance as a comparator; its native geometry realization and a physical bar, energy or section actuator remain unbuilt.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-OP-04/05 and source p46 eq9.16-20 support independent fields and a joint Euler grammar. They do not select this K95 completion, its physical bar, full geometry/gauge-domain map or a controllable section excitation. SOURCE K77 remains distinct."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "lab/process/native-joint-current.json"
+    ],
+    "next": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
+    "verdict_effect": "No source, cell, canon, ledger, pillar or choice-budget verdict change; source-required physical variation tuple remains unbuilt."
   }
 }

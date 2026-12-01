@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "notice": "GENERATED READING AID — no authority or new acceptance. Query labels, grouping and suggested dependencies are editorial, not proved implications. OWNED means recorded at the source scope and grade, not SOURCE-selected physics. Mixed outcomes stay mixed. UNVERIFIED means this selector has no verified evidence, not that no candidate exists anywhere. Stored next tests are owner-local history, not current work selection.",
   "generator": "scripts/rule_layer_view.py",
-  "generator_sha256": "c8f718a3d6b2312d12042255b937345a139e5b16a69d70fb2dcf83f7818c3f41",
+  "generator_sha256": "a1da3dc0b873decb9010de7de7b1a82e2108b4ed9d50fae2a2ea338f8703d597",
   "refresh": "python scripts/rule_layer_view.py --write; --check checks freshness. python scripts/research_context.py --rule-layers always reads live owners.",
   "coverage": "Curated seed queries plus cited successor results. Counts measure documentation coverage, not probability, completeness or scientific strength. No new ledger authority.",
   "layers": {
@@ -4375,6 +4375,32 @@
           "recorded_next_test_or_revival": "Counter202 ordinary B; LC due203. Mixed endpoints give a coherent independent-bar response but do not select a physical adjoint and fail future-insensitivity in the unrestricted probe class. Park additional arbitrary endpoint/norm variants. Next compare a structural joint-Euler/current conservation and domain-compatibility discriminator against the ambient normal-jet/source-custody gate. Causal-record transfer specifically needs a physical current/state and allowed future-intervention map; do not invent a bath or interpret external probes as CW-admitted histories.",
           "recorded_kill": null,
           "sha256": "93e426abc6ebe7dbea4587f7614542e347c1dab39395413c73ad8598cdbb13f9"
+        },
+        {
+          "path": "lab/process/native-joint-current.json",
+          "selector": "/scientific_payload/outcomes",
+          "line": null,
+          "statement": {
+            "principal_covariance": "ESTABLISHED all45 tensor-frame actions commute with base principals; spin-only action has rank45 defect.",
+            "held_lower_current": "RULED OUT nonzero constant normal-frame insertion conserved for every independent row/state with fixed lower geometry; rank45.",
+            "fixed_frame_graph": "RULED OUT invariance for all small times; first defect rank24 and second rank21 on the first kernel.",
+            "algebraic_covariant_survivor": "ESTABLISHED simultaneous matrix conjugation restores covariance; native geometry realization NOT MODELED / UNDETERMINED.",
+            "physical_section_pushability": "UNDETERMINED physical mode, dimensional stiffness, SM coupling and positive-energy drive; same joint physical tuple required."
+          },
+          "status": "MIXED — read scope",
+          "three_state": "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED",
+          "status_basis": "multiple explicit owner outcomes; not collapsed",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "2e0ecfd0c91ea7c50d55d29ef19b71ccbaf23ebf",
+          "recorded_scope": "K95 completed base-space member on the owned E1920 carrier and imJ graph; constant normal Spin(6,4) tensor-frame action, fixed lower geometry and zero interaction for the exclusion. Independent barred rows on a common smooth core. No full joint gauge-orbit, physical charge or source symmetry classification.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "SC-OP-04/05 and source p46 eq9.16-20 support independent fields and a joint Euler grammar. They do not select this K95 completion, its physical bar, full geometry/gauge-domain map or a controllable section excitation. SOURCE K77 remains distinct."
+          },
+          "report": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+          "recorded_next_test_or_revival": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
+          "recorded_kill": null,
+          "sha256": "b8f85a3fa92edb200d9350bdf62223a36a87d3bd929b62bef19e3c5cb8f69fb9"
         }
       ],
       "evidence_complete": true,
@@ -4404,6 +4430,13 @@
           "fixed_terminal_response": "ESTABLISHED M C_R C_R J has block0,1=114 gamma04",
           "causal_identification": "RULED OUT unconditional future-insensitive current for this unrestricted external-probe boundary comparator",
           "on_shell_transfer": "NOT MODELED / UNDETERMINED; actual source variation class is not a pair of on-shell histories agreeing in the past"
+        },
+        {
+          "principal_covariance": "ESTABLISHED all45 tensor-frame actions commute with base principals; spin-only action has rank45 defect.",
+          "held_lower_current": "RULED OUT nonzero constant normal-frame insertion conserved for every independent row/state with fixed lower geometry; rank45.",
+          "fixed_frame_graph": "RULED OUT invariance for all small times; first defect rank24 and second rank21 on the first kernel.",
+          "algebraic_covariant_survivor": "ESTABLISHED simultaneous matrix conjugation restores covariance; native geometry realization NOT MODELED / UNDETERMINED.",
+          "physical_section_pushability": "UNDETERMINED physical mode, dimensional stiffness, SM coupling and positive-energy drive; same joint physical tuple required."
         }
       ],
       "status": "MIXED — read scope",
@@ -4484,6 +4517,16 @@
           "pointer": "/native_boundary_causality_2026_12_01/evidence/1"
         },
         {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/1"
+        },
+        {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/recurring_structural_findings/moving_views_and_current/evidence/0"
@@ -4511,6 +4554,11 @@
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/native_joint_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
           "pointer": "/dependencies/113/ref"
         },
         {
@@ -4527,6 +4575,11 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/dependencies/119/ref"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/dependencies/121/ref"
         },
         {
           "owner": "progress",
@@ -4577,6 +4630,16 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/native_boundary_causality_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/1"
         }
       ]
     },
@@ -6642,6 +6705,26 @@
           },
           "recorded_kill": "On the tested nonzero resonant fibres (and transported patch under stated common-domain hypotheses): nonzero invariant finite fibres cannot carry stationary positive-definite conservation; full-carrier stationary PSD forms factor through F and become zero when the displayed normal vertex preserves their radical. No source-required domain is inferred.",
           "sha256": "72d7a414ac6266c658d72ef581da6854f4ab2e9fabc05b863e2f945a7dd48215"
+        },
+        {
+          "path": "lab/process/native-joint-current.json",
+          "selector": "/scientific_payload/outcomes/physical_section_pushability",
+          "line": null,
+          "statement": "UNDETERMINED physical mode, dimensional stiffness, SM coupling and positive-energy drive; same joint physical tuple required.",
+          "status": "OPEN",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "explicit owner three-state wording",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "2e0ecfd0c91ea7c50d55d29ef19b71ccbaf23ebf",
+          "recorded_scope": "K95 completed base-space member on the owned E1920 carrier and imJ graph; constant normal Spin(6,4) tensor-frame action, fixed lower geometry and zero interaction for the exclusion. Independent barred rows on a common smooth core. No full joint gauge-orbit, physical charge or source symmetry classification.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "SC-OP-04/05 and source p46 eq9.16-20 support independent fields and a joint Euler grammar. They do not select this K95 completion, its physical bar, full geometry/gauge-domain map or a controllable section excitation. SOURCE K77 remains distinct."
+          },
+          "report": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+          "recorded_next_test_or_revival": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
+          "recorded_kill": null,
+          "sha256": "b8f85a3fa92edb200d9350bdf62223a36a87d3bd929b62bef19e3c5cb8f69fb9"
         }
       ],
       "evidence_complete": true,
@@ -6651,7 +6734,8 @@
           "Full variable-geometry and nonlinear admissibility",
           "Joint wedge/fermion/CW rule satisfying R1-R8",
           "How an observer activates or selects a rule"
-        ]
+        ],
+        "UNDETERMINED physical mode, dimensional stiffness, SM coupling and positive-energy drive; same joint physical tuple required."
       ],
       "status": "OPEN",
       "three_state": [
@@ -6675,6 +6759,16 @@
           "pointer": "/compact_invariant_state_2026_11_29/evidence/1"
         },
         {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/1"
+        },
+        {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/recurring_structural_findings/readout_positivity_domain_compatibility/evidence/3"
@@ -6682,7 +6776,17 @@
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/native_joint_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
           "pointer": "/dependencies/102/ref"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/dependencies/121/ref"
         },
         {
           "owner": "progress",
@@ -6708,6 +6812,16 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/compact_invariant_state_2026_11_29/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_joint_current_2026_12_01/evidence/1"
         },
         {
           "owner": "versionless delta (pending)",
@@ -10170,6 +10284,9 @@
     "explorations/conditional-build/native-graph-variation-2026-12-01.md": {
       "sha256": "f70fb599a45aa24827e1e546517bc5c4619a0fe4b1f53316baee5b987a363347"
     },
+    "explorations/conditional-build/native-joint-current-2026-12-01.md": {
+      "sha256": "368d90e92df04d27121ef1b40b93fda4c1aa0e8fccbb3ac46494953485d6f113"
+    },
     "explorations/conditional-build/observer-polarization-2026-11-29.md": {
       "sha256": "a483f851d62f6bbc914febccdf3e2552f34a6896d5847e7c65fcd53c3aeb157e"
     },
@@ -10201,7 +10318,7 @@
       "sha256": "97056c6c26e42b01695a41813f7c97539a4b7aa9c7f0f28ff84871282d785c89"
     },
     "lab/process/action-constraint-matrix.json": {
-      "sha256": "bfbf09717e2ad3c3850904a3a8a72fbccc43caceb3316a5e2c20336da2c70d22"
+      "sha256": "26d791703843280e7fadd1fe657a20ca2dbe117e3fb6a7d0fa70f9e01369c1a0"
     },
     "lab/process/arrow-admissibility-observer-bit.json": {
       "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
@@ -10390,7 +10507,7 @@
       "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
     },
     "lab/process/falsification-progress-map.json": {
-      "sha256": "92de822ad82ef872c666df56aa5b7e9fb66c508cacbd9ccd94a4d81756c31079"
+      "sha256": "72104ad2a1f679076b973adc86d7db69d7e97a1e886708141b3d1f2a4fa36861"
     },
     "lab/process/fermion-instability-origin.json": {
       "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
@@ -10430,6 +10547,9 @@
     },
     "lab/process/native-graph-variation.json": {
       "sha256": "c35c9f944b457fe4dd4f301ecf12f34dd0d23e6fcf87d7b49ebdf4c372d181ed"
+    },
+    "lab/process/native-joint-current.json": {
+      "sha256": "b8f85a3fa92edb200d9350bdf62223a36a87d3bd929b62bef19e3c5cb8f69fb9"
     },
     "lab/process/observer-polarization.json": {
       "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e"

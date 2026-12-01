@@ -7186,6 +7186,40 @@
       "reopen_condition_ref": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
       "superseded_by": null,
       "scope_note": "Mixed-boundary comparator and external-probe future-tail only; no physical selection or source/pillar verdict."
+    },
+    {
+      "id": "native-joint-current-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "tested_statement": "All45 normal tensor-frame generators preserve the base principal operator and initial shared graph, but none commutes with the held lower completion. The evolving graph loses24 directions at first order and its remaining21 at second order. Simultaneous coefficient conjugation restores covariance as a comparator; its native geometry realization and a physical bar, energy or section actuator remain unbuilt.",
+      "signature": {
+        "object": "native-joint-current",
+        "carrier": "K95 completed base-space member on the owned E1920 carrier and imJ graph; constant normal Spin(6,4) tensor-frame action, fixed lower geometry and zero interaction for the exclusion. Independent barred rows on a common smooth core. No full joint gauge-orbit, physical charge or source symmetry classification.",
+        "convention": "K95 fixed normal tensor-frame action; no source-gauge identification",
+        "class": "K95 completed base-space member on the owned E1920 carrier and imJ graph; constant normal Spin(6,4) tensor-frame action, fixed lower geometry and zero interaction for the exclusion. Independent barred rows on a common smooth core. No full joint gauge-orbit, physical charge or source symmetry classification.",
+        "premises": [
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+          "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+          "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+          "explorations/k77-wave2-action-current-riesz-superig-ward-rendezvous-2026-08-04.md",
+          "explorations/conditional-build/k1092-k1091-ward-insufficiency-2026-10-04.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/native-joint-current.json",
+      "source_bridge_ref": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/native-joint-current-certificates.json",
+        "Lean/GUFormalization/NativeJointCurrent.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_joint_current_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "All-state independent-bar criterion at fixed lower geometry; moving conjugated coefficients survive as comparator. Section pushability not derived."
     }
   ]
 }

@@ -255,6 +255,15 @@
         "lab/process/native-boundary-current.json",
         "lab/process/native-boundary-causality.json"
       ]
+    },
+    "native_joint_current_2026_12_01": {
+      "scope": "K95 held completed lower geometry and constant normal tensor-frame action; not source gauge symmetry.",
+      "ESTABLISHED": "Correct principal covariance; exact current/domain defects; algebraic conjugation comparator.",
+      "RULED_OUT": "Nonzero constant normal-frame conserved insertion on all independent data with fixed lower completion; fixed-action invariance of evolving imJ graph for all small times.",
+      "NOT_MODELED_UNDETERMINED": "Native joint section/geometry response, source current/domain and physical bar; section stiffness, SM drive/residue, energy sign and units.",
+      "evidence": [
+        "lab/process/native-joint-current.json"
+      ]
     }
   },
   "dependencies": [
@@ -348,7 +357,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "bfbf09717e2ad3c3850904a3a8a72fbccc43caceb3316a5e2c20336da2c70d22"
+      "sha256": "26d791703843280e7fadd1fe657a20ca2dbe117e3fb6a7d0fa70f9e01369c1a0"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -741,6 +750,14 @@
     {
       "ref": "lab/process/native-boundary-causality-certificates.json",
       "sha256": "0cda121f5fa84c60f4601f1af4f810811676efed3e3067c6926ccba3cbf0ffd1"
+    },
+    {
+      "ref": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "sha256": "368d90e92df04d27121ef1b40b93fda4c1aa0e8fccbb3ac46494953485d6f113"
+    },
+    {
+      "ref": "lab/process/native-joint-current-certificates.json",
+      "sha256": "719e77d836ac005bdccfacbaf7ac62573871543a9c0e3e573fcd5e2afa0e70c0"
     }
   ],
   "pillars": [
@@ -3516,5 +3533,19 @@
     ],
     "next": "Counter202 ordinary B; LC due203. Mixed endpoints give a coherent independent-bar response but do not select a physical adjoint and fail future-insensitivity in the unrestricted probe class. Park additional arbitrary endpoint/norm variants. Next compare a structural joint-Euler/current conservation and domain-compatibility discriminator against the ambient normal-jet/source-custody gate. Causal-record transfer specifically needs a physical current/state and allowed future-intervention map; do not invent a bath or interpret external probes as CW-admitted histories.",
     "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "native_joint_current_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "All45 normal tensor-frame generators preserve the base principal operator and initial shared graph, but none commutes with the held lower completion. The evolving graph loses24 directions at first order and its remaining21 at second order. Simultaneous coefficient conjugation restores covariance as a comparator; its native geometry realization and a physical bar, energy or section actuator remain unbuilt.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-OP-04/05 and source p46 eq9.16-20 support independent fields and a joint Euler grammar. They do not select this K95 completion, its physical bar, full geometry/gauge-domain map or a controllable section excitation. SOURCE K77 remains distinct."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "lab/process/native-joint-current.json"
+    ],
+    "next": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
+    "verdict_effect": "No source, cell, canon, ledger, pillar or choice-budget verdict change; source-required physical variation tuple remains unbuilt."
   }
 }

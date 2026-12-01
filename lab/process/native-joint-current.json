@@ -1,0 +1,71 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "2e0ecfd0c91ea7c50d55d29ef19b71ccbaf23ebf",
+  "report": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+  "probes": [
+    "tests/program-focus/native_joint_current_probe.py"
+  ],
+  "certificates": [
+    "lab/process/native-joint-current-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "All45 normal tensor-frame generators preserve the base principal operator and initial shared graph, but none commutes with the held lower completion. The evolving graph loses24 directions at first order and its remaining21 at second order. Simultaneous coefficient conjugation restores covariance as a comparator; its native geometry realization and a physical bar, energy or section actuator remain unbuilt.",
+    "class_covered": "K95 completed base-space member on the owned E1920 carrier and imJ graph; constant normal Spin(6,4) tensor-frame action, fixed lower geometry and zero interaction for the exclusion. Independent barred rows on a common smooth core. No full joint gauge-orbit, physical charge or source symmetry classification.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-OP-04/05 and source p46 eq9.16-20 support independent fields and a joint Euler grammar. They do not select this K95 completion, its physical bar, full geometry/gauge-domain map or a controllable section excitation. SOURCE K77 remains distinct."
+    },
+    "next_condition": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Full independent-row coefficient balance, shared moving imJ graph, fixed normal-frame action; no positive global observer or individual view autonomy assumed. Coherently transformed partial/moving views survive.",
+    "property_layer": "Base coefficient current and shared moving domain; physical quotient, probability, energy and detector response remain unselected.",
+    "close_match": "Tensor-frame covariance versus frozen geometry; Noether balance versus physical current. Simultaneous coefficient conjugation is an algebraic comparator, not a native geometry deformation.",
+    "linkage": "Owned N,L,M,J,H,X link current exchange and shared-domain variation. Physical bar, K1/K3/K4 and section actuation remain UNDETERMINED.",
+    "steering_origin": "Joe Go continuing joint-Euler/current discriminator; section-pushability consideration applied as a physical export check.",
+    "reuse_delta": "K77 moving-compensator Ward and K1092 insufficiency reused; new K95 tensor-action ranks45/24/21 and first/second moving-domain defects.",
+    "outcomes": {
+      "principal_covariance": "ESTABLISHED all45 tensor-frame actions commute with base principals; spin-only action has rank45 defect.",
+      "held_lower_current": "RULED OUT nonzero constant normal-frame insertion conserved for every independent row/state with fixed lower geometry; rank45.",
+      "fixed_frame_graph": "RULED OUT invariance for all small times; first defect rank24 and second rank21 on the first kernel.",
+      "algebraic_covariant_survivor": "ESTABLISHED simultaneous matrix conjugation restores covariance; native geometry realization NOT MODELED / UNDETERMINED.",
+      "physical_section_pushability": "UNDETERMINED physical mode, dimensional stiffness, SM coupling and positive-energy drive; same joint physical tuple required."
+    },
+    "cost_calibration": {
+      "predicted": "Native current/domain discriminator and linked section-response classification",
+      "actual": "Sparse rational rank/minor certificates and finite algebra; no new physical parameter or source prediction."
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_exact_internal_review_Lean_finite_core",
+    "review": "lab/process/hostile-reviews/2026-12-01-joint-current-review.md",
+    "checks": 197,
+    "lean_finite_statements": 8,
+    "ceiling": "Finite Lean ring/additive obstruction and witnesses only. Native Clifford ranks, PDE low-frequency transfer and source/current claims separately checked/reviewed.",
+    "review_disposition": "ACCEPT",
+    "review_corrections": [
+      "Simultaneous coefficient conjugation is a comparator; native geometry realization open",
+      "One-form index transforms along with the spinor",
+      "Noether relation integrated/off-shell with admitted gauge parameters",
+      "Frame change versus active section excitation and independent dual versus physical bar separated"
+    ],
+    "axiom_receipt": "Ring identity propext; additive obstruction propext, Classical.choice, Quot.sound. No sorry/custom axioms.",
+    "lean_command": "lake env lean -j1 <isolated>/Lean/GUFormalization/NativeJointCurrent.lean",
+    "review_sha256": "7cef4da8fe6ace5e454b06f670987b5fee58d4802c65cd70ee00bc4c934536bb",
+    "report_sha256": "368d90e92df04d27121ef1b40b93fda4c1aa0e8fccbb3ac46494953485d6f113",
+    "probe_sha256": "543c4219b90910fe8172eef075365f36c24d66652781cc0cae3321e0b8dd6af9",
+    "certificate_sha256": "719e77d836ac005bdccfacbaf7ac62573871543a9c0e3e573fcd5e2afa0e70c0",
+    "lean_sha256": "a1a06caf50ef389cca3b144fc1f1ce49af0092c92025573a5e61877260873924",
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "Same three prior defects; no new affected path.",
+        "reverse_scaffold_direction_audit": "Pre-existing missing literal active-control sentence."
+      }
+    }
+  },
+  "lean": "Lean/GUFormalization/NativeJointCurrent.lean"
+}
