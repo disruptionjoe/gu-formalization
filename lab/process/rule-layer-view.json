@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "notice": "GENERATED READING AID — no authority or new acceptance. Query labels, grouping and suggested dependencies are editorial, not proved implications. OWNED means recorded at the source scope and grade, not SOURCE-selected physics. Mixed outcomes stay mixed. UNVERIFIED means this selector has no verified evidence, not that no candidate exists anywhere. Stored next tests are owner-local history, not current work selection.",
   "generator": "scripts/rule_layer_view.py",
-  "generator_sha256": "e05d32f349fd4aeddf646bfa506e493eb15dd02acf90c1766759199f0acf1a6b",
+  "generator_sha256": "da3c26fdc7e28ea81048df5f319e713c8b605674e3c69ce2e8eb55ad96440819",
   "refresh": "python scripts/rule_layer_view.py --write; --check checks freshness. python scripts/research_context.py --rule-layers always reads live owners.",
   "coverage": "Curated seed queries plus cited successor results. Counts measure documentation coverage, not probability, completeness or scientific strength. No new ledger authority.",
   "layers": {
@@ -39,28 +39,28 @@
       "unverified_rows": 0
     },
     "L4": {
-      "rows": 9,
-      "cited_rows": 7,
+      "rows": 10,
+      "cited_rows": 8,
       "unverified_rows": 2
     },
     "L5": {
-      "rows": 10,
-      "cited_rows": 9,
+      "rows": 14,
+      "cited_rows": 13,
       "unverified_rows": 1
     },
     "L6": {
-      "rows": 5,
-      "cited_rows": 4,
+      "rows": 11,
+      "cited_rows": 10,
       "unverified_rows": 1
     },
     "L7": {
-      "rows": 8,
-      "cited_rows": 4,
+      "rows": 10,
+      "cited_rows": 6,
       "unverified_rows": 4
     },
     "R": {
-      "rows": 2,
-      "cited_rows": 2,
+      "rows": 3,
+      "cited_rows": 3,
       "unverified_rows": 0
     },
     "FLAG": {
@@ -1185,7 +1185,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -3054,7 +3054,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -3707,7 +3707,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -4085,7 +4085,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -4188,7 +4188,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -4764,7 +4764,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -4946,7 +4946,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -5169,7 +5169,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -5360,7 +5360,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -6311,7 +6311,7 @@
           "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
-          "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
         }
       ],
       "evidence_complete": true,
@@ -6713,6 +6713,2460 @@
           "pointer": "/result_refs/1"
         }
       ]
+    },
+    {
+      "id": "L5.11",
+      "layer": "L5",
+      "query": "Sibling A1: Typed forgetting and record-kernel transport",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A1",
+          "line": null,
+          "statement": {
+            "title": "Typed forgetting and record-kernel transport",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L5.11",
+            "source_refs": [
+              "TaF:CLAIM-LEDGER.md",
+              "TaF:tests/T73-losskernel-composition.md",
+              "TaF:claims/TF1-typed-forgetting-attribution.md",
+              "TaF:claims/PO1-projection-obstruction-schema.md"
+            ],
+            "statement": "Use explicit source, target, preserved structure and lost witness obligations to describe GU record maps. T73 verifies finite powerset-union annotations and an empty/nonempty path distinction, not a universal linear-kernel composition theorem.",
+            "scope_limits": [
+              "For linear f:E->V and g:V->W the relevant kernel is f^{-1}(ker g); ker f and ker g live in different carriers. Do not substitute a literal union. The GU target defect R(ker O) is task-conditioned lost information, not automatically the TaF LossKernel label set.",
+              "Current TF1 is narrower than T73: canonical witness obligations factor through mature neighbor/provenance data; no world-novelty or GU theorem is imported.",
+              "ffb3262e combines three response tasks into fixed-refinement injectivity, not an inconsistent family: retaining the full coefficient state is still possible. HEF needs actual locally satisfiable/cross-level unsatisfiable constraints, not just growing information cost."
+            ],
+            "disposition": "transferred_as_reference",
+            "local_reuse": [
+              "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+              "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+              "explorations/conditional-build/joint-admission-defects-2026-11-30.md"
+            ],
+            "next_test_or_revival": "On the existing admitted domain specify O and each R_j, attach the witness space R_j(ker O), and check kernel preservation under actual interactions. For an HEF identification supply genuine cross-level constraints and prove inconsistency; otherwise retain standard information-factorization description.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "CLAIM-LEDGER.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/CLAIM-LEDGER.md",
+                "sha256": "61f06bb88d0cb18475915eb9382231dfb44a7415726434c7891472cb1657bd81",
+                "original_grade_fields": {},
+                "locus": "R1 row",
+                "attributed_grade": "R1 conjecture open"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T73-losskernel-composition.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T73-losskernel-composition.md",
+                "sha256": "2cc486354ef96a64678a23f360afa9469605e2d780614781bcde4e060206cfaf",
+                "original_grade_fields": {},
+                "locus": "Diligence Note, Formal Setup, H1-H4",
+                "attributed_grade": "implemented on finite fixtures; theorem-level novelty audit-blocked"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "claims/TF1-typed-forgetting-attribution.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/TF1-typed-forgetting-attribution.md",
+                "sha256": "4e79432936fc4bed0debecaf961ab901b49128970600f07fa1e9e1676354b5bb",
+                "original_grade_fields": {},
+                "locus": "Diligence Status / Current Strongest Form",
+                "attributed_grade": "Open formal target; T99 witness obligations, T108/T127 absorption, T220 structural factoring certificate"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "claims/PO1-projection-obstruction-schema.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/PO1-projection-obstruction-schema.md",
+                "sha256": "a8e3b2cbaf5ca2b250cce429fddda9126dc8e117c170094203acbdeef6587937",
+                "original_grade_fields": {},
+                "locus": "Claim and admissibility",
+                "attributed_grade": "partially_supported"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Typed forgetting and record-kernel transport",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L5.11",
+          "source_refs": [
+            "TaF:CLAIM-LEDGER.md",
+            "TaF:tests/T73-losskernel-composition.md",
+            "TaF:claims/TF1-typed-forgetting-attribution.md",
+            "TaF:claims/PO1-projection-obstruction-schema.md"
+          ],
+          "statement": "Use explicit source, target, preserved structure and lost witness obligations to describe GU record maps. T73 verifies finite powerset-union annotations and an empty/nonempty path distinction, not a universal linear-kernel composition theorem.",
+          "scope_limits": [
+            "For linear f:E->V and g:V->W the relevant kernel is f^{-1}(ker g); ker f and ker g live in different carriers. Do not substitute a literal union. The GU target defect R(ker O) is task-conditioned lost information, not automatically the TaF LossKernel label set.",
+            "Current TF1 is narrower than T73: canonical witness obligations factor through mature neighbor/provenance data; no world-novelty or GU theorem is imported.",
+            "ffb3262e combines three response tasks into fixed-refinement injectivity, not an inconsistent family: retaining the full coefficient state is still possible. HEF needs actual locally satisfiable/cross-level unsatisfiable constraints, not just growing information cost."
+          ],
+          "disposition": "transferred_as_reference",
+          "local_reuse": [
+            "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+            "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+            "explorations/conditional-build/joint-admission-defects-2026-11-30.md"
+          ],
+          "next_test_or_revival": "On the existing admitted domain specify O and each R_j, attach the witness space R_j(ker O), and check kernel preservation under actual interactions. For an HEF identification supply genuine cross-level constraints and prove inconsistency; otherwise retain standard information-factorization description.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "CLAIM-LEDGER.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/CLAIM-LEDGER.md",
+              "sha256": "61f06bb88d0cb18475915eb9382231dfb44a7415726434c7891472cb1657bd81",
+              "original_grade_fields": {},
+              "locus": "R1 row",
+              "attributed_grade": "R1 conjecture open"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T73-losskernel-composition.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T73-losskernel-composition.md",
+              "sha256": "2cc486354ef96a64678a23f360afa9469605e2d780614781bcde4e060206cfaf",
+              "original_grade_fields": {},
+              "locus": "Diligence Note, Formal Setup, H1-H4",
+              "attributed_grade": "implemented on finite fixtures; theorem-level novelty audit-blocked"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "claims/TF1-typed-forgetting-attribution.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/TF1-typed-forgetting-attribution.md",
+              "sha256": "4e79432936fc4bed0debecaf961ab901b49128970600f07fa1e9e1676354b5bb",
+              "original_grade_fields": {},
+              "locus": "Diligence Status / Current Strongest Form",
+              "attributed_grade": "Open formal target; T99 witness obligations, T108/T127 absorption, T220 structural factoring certificate"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "claims/PO1-projection-obstruction-schema.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/PO1-projection-obstruction-schema.md",
+              "sha256": "a8e3b2cbaf5ca2b250cce429fddda9126dc8e117c170094203acbdeef6587937",
+              "original_grade_fields": {},
+              "locus": "Claim and admissibility",
+              "attributed_grade": "partially_supported"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L4.10",
+      "layer": "L4",
+      "query": "Sibling A2: Bounded Fiber guardrail for physical positivity",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A2",
+          "line": null,
+          "statement": {
+            "title": "Bounded Fiber guardrail for physical positivity",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L4.10",
+            "source_refs": [
+              "P2C:synthesis/2026-07-16-bounded-fiber-theorem-v1.0.md"
+            ],
+            "statement": "Within P2C modeled value-blind/flip-equivariant vocabularies the sign is transported, not selected; the arrow and sign remain independent. A sector-asymmetric spectral ingredient is a named physical door.",
+            "scope_limits": [
+              "Toy/enriched/shipped-code and class-relative grades are distinct; no claim about arbitrary infinite-dimensional GU Krein operators.",
+              "P2C imports an older GU specimen: importing its conclusion back is not independent support for GU. No identification of that specimen sign with the present positive shared quotient.",
+              "A richer native primitive or changed physical domain is an explicitly retained escape. Agreement or arrow conditions cannot be assumed to select positivity without the joint calculation."
+            ],
+            "disposition": "transferred_as_reference",
+            "local_reuse": [
+              "lab/process/observer-polarization.json",
+              "lab/process/arrow-admissibility-observer-bit.json"
+            ],
+            "next_test_or_revival": "During the existing shared-quotient positivity work, identify the native involution, domain, generator and spectral condition, and test whether the proposed condition breaks or respects the sign symmetry without merely imposing the desired answer.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "possibility-to-capability",
+                "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+                "path": "synthesis/2026-07-16-bounded-fiber-theorem-v1.0.md",
+                "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/synthesis/2026-07-16-bounded-fiber-theorem-v1.0.md",
+                "sha256": "0d2bfb0085b4c503e7a1efbe814ee8aa5e68336bb82e2084a85b9d30d5aaf6b9",
+                "original_grade_fields": {
+                  "status": "provisional",
+                  "evidence_grade": "toy_family_exhaustive_plus_shipped_code_plus_class_relative_proof"
+                },
+                "locus": "sections0-4; modeled tiers and escape doors",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Bounded Fiber guardrail for physical positivity",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L4.10",
+          "source_refs": [
+            "P2C:synthesis/2026-07-16-bounded-fiber-theorem-v1.0.md"
+          ],
+          "statement": "Within P2C modeled value-blind/flip-equivariant vocabularies the sign is transported, not selected; the arrow and sign remain independent. A sector-asymmetric spectral ingredient is a named physical door.",
+          "scope_limits": [
+            "Toy/enriched/shipped-code and class-relative grades are distinct; no claim about arbitrary infinite-dimensional GU Krein operators.",
+            "P2C imports an older GU specimen: importing its conclusion back is not independent support for GU. No identification of that specimen sign with the present positive shared quotient.",
+            "A richer native primitive or changed physical domain is an explicitly retained escape. Agreement or arrow conditions cannot be assumed to select positivity without the joint calculation."
+          ],
+          "disposition": "transferred_as_reference",
+          "local_reuse": [
+            "lab/process/observer-polarization.json",
+            "lab/process/arrow-admissibility-observer-bit.json"
+          ],
+          "next_test_or_revival": "During the existing shared-quotient positivity work, identify the native involution, domain, generator and spectral condition, and test whether the proposed condition breaks or respects the sign symmetry without merely imposing the desired answer.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "possibility-to-capability",
+              "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+              "path": "synthesis/2026-07-16-bounded-fiber-theorem-v1.0.md",
+              "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/synthesis/2026-07-16-bounded-fiber-theorem-v1.0.md",
+              "sha256": "0d2bfb0085b4c503e7a1efbe814ee8aa5e68336bb82e2084a85b9d30d5aaf6b9",
+              "original_grade_fields": {
+                "status": "provisional",
+                "evidence_grade": "toy_family_exhaustive_plus_shipped_code_plus_class_relative_proof"
+              },
+              "locus": "sections0-4; modeled tiers and escape doors",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L5.12",
+      "layer": "L5",
+      "query": "Sibling A3: Coefficient-aware sheaf and contextuality controls",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A3",
+          "line": null,
+          "statement": {
+            "title": "Coefficient-aware sheaf and contextuality controls",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L5.12",
+            "source_refs": [
+              "TaF:tests/T13-finality-sheaf-cohomology.md",
+              "TaF:models/spacetime_aggregation.py",
+              "TaF:tests/test_t13_sheaf_cohomology.py",
+              "TaF:tests/T226-coefficient-aware-sheaf-h1-continuum.md",
+              "TaF:models/coefficient_sheaf_h1.py",
+              "TaF:tests/test_coefficient_sheaf_h1.py",
+              "TaF:tests/T21-bell-contextuality-finality.md",
+              "TaF:tests/T170-q1d-correlation-record-guardrail.md"
+            ],
+            "statement": "Reusable finite comparator: coefficient-aware transitions and explicit overlap data can distinguish trivial and obstructed Z2 classes. GU must independently supply the measurement/record cover and transition maps.",
+            "scope_limits": [
+              "Reproduction correction: T13 canonical scenario returns is_cocycle=True, is_coboundary=True, h1_is_nontrivial=False. compute_h1_obstruction begins by forming delta0 of supplied sections. Do not cite this scenario as reproduced nontrivial H1. No sibling file/grade changed.",
+              "T226 controls distinguish twisted Mobius/no global orientation from untwisted cylinder and reject bad triple data. Its Z2 coefficient choice does not derive a discrete GU obstruction.",
+              "Pairwise-compatible probability marginals, no global support assignment, no positive joint distribution, and a GU positive form are different objects. A family obtained from one GU coefficient state already has that state as a lift; it does not thereby exhibit contextuality.",
+              "T170 forbids premature joint correlation at separated local stages, remote-setting-dependent marginals and PR-box-as-quantum claims."
+            ],
+            "disposition": "transferred_as_reference",
+            "local_reuse": [
+              "lab/process/joint-view-cover.json",
+              "lab/process/joint-record-transfer.json",
+              "lab/process/layer-aware-observer-synthesis.json#/proposed_comparators/bell_sheaf_agreement"
+            ],
+            "next_test_or_revival": "Only after native record updates specify admissible local assignments, restrictions and coefficients: run trivial/twisted controls, then the GU cover; distinguish a compatibility failure from a nonzero obstruction class. No Bell/CW identity or discreteness claim before that adapter.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T13-finality-sheaf-cohomology.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T13-finality-sheaf-cohomology.md",
+                "sha256": "2056dfa128755c085a7eb468e92cd097099741a87cb8b293496cc548099869ac",
+                "original_grade_fields": {},
+                "locus": "finite-cover construction and claimed canonical scenario",
+                "attributed_grade": "implemented; H1-Sheaf partially_supported in ledger"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "models/spacetime_aggregation.py",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/models/spacetime_aggregation.py",
+                "sha256": "220a2828d4b7f9793c10d42ec8a5214ef4d79979c39ee23f4d5e459b4c15b867",
+                "original_grade_fields": {},
+                "locus": "compute_h1_obstruction and h1_obstruction_scenario",
+                "attributed_grade": "source code; no acceptance beyond fixture scope"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/test_t13_sheaf_cohomology.py",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/test_t13_sheaf_cohomology.py",
+                "sha256": "1bdf8f4fae95f6c7dafc179e12a77cd694185b605e29c9191fe54bccbce67367",
+                "original_grade_fields": {},
+                "locus": "H1ObstructionTests",
+                "attributed_grade": "finite test coverage; canonical test asserts cocycle, not nontrivial H1"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T226-coefficient-aware-sheaf-h1-continuum.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T226-coefficient-aware-sheaf-h1-continuum.md",
+                "sha256": "0c5016094f04f5037770ab8c30939032384f511ccdd5e61fc9c4f6cfd21a1b40",
+                "original_grade_fields": {},
+                "locus": "Verdict, coefficient object, positive/negative controls",
+                "attributed_grade": "conditional (finite_witness)"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "models/coefficient_sheaf_h1.py",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/models/coefficient_sheaf_h1.py",
+                "sha256": "0f078af37b8d44bc989680ac8be4abd147f271b3cb9daca8d242b82f2c07352f",
+                "original_grade_fields": {},
+                "locus": "Z2 cochain and transition-class solver",
+                "attributed_grade": "finite computable object"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/test_coefficient_sheaf_h1.py",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/test_coefficient_sheaf_h1.py",
+                "sha256": "5b1bb40578a65ae7feec5b6fc7b3cdc4bec86c6dc806d2ce2a0ee815a766915f",
+                "original_grade_fields": {},
+                "locus": "20 assertion functions",
+                "attributed_grade": "finite fixture controls reproduced"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T21-bell-contextuality-finality.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T21-bell-contextuality-finality.md",
+                "sha256": "683bc0d86a653d3695fe9e3a1794424686b877c1958f53e9787e50a24b1ad2b7",
+                "original_grade_fields": {},
+                "locus": "parity and probability extension",
+                "attributed_grade": "finite contextuality certificate; not a quantum-amplitude simulation"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T170-q1d-correlation-record-guardrail.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T170-q1d-correlation-record-guardrail.md",
+                "sha256": "f9d27eea92100ed0a369d3f948e508036bd8e9261ecb31b4e181788609ae955a",
+                "original_grade_fields": {},
+                "locus": "local records / later causal comparison / reconciled correlations",
+                "attributed_grade": "Q1D guardrail_only"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Coefficient-aware sheaf and contextuality controls",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L5.12",
+          "source_refs": [
+            "TaF:tests/T13-finality-sheaf-cohomology.md",
+            "TaF:models/spacetime_aggregation.py",
+            "TaF:tests/test_t13_sheaf_cohomology.py",
+            "TaF:tests/T226-coefficient-aware-sheaf-h1-continuum.md",
+            "TaF:models/coefficient_sheaf_h1.py",
+            "TaF:tests/test_coefficient_sheaf_h1.py",
+            "TaF:tests/T21-bell-contextuality-finality.md",
+            "TaF:tests/T170-q1d-correlation-record-guardrail.md"
+          ],
+          "statement": "Reusable finite comparator: coefficient-aware transitions and explicit overlap data can distinguish trivial and obstructed Z2 classes. GU must independently supply the measurement/record cover and transition maps.",
+          "scope_limits": [
+            "Reproduction correction: T13 canonical scenario returns is_cocycle=True, is_coboundary=True, h1_is_nontrivial=False. compute_h1_obstruction begins by forming delta0 of supplied sections. Do not cite this scenario as reproduced nontrivial H1. No sibling file/grade changed.",
+            "T226 controls distinguish twisted Mobius/no global orientation from untwisted cylinder and reject bad triple data. Its Z2 coefficient choice does not derive a discrete GU obstruction.",
+            "Pairwise-compatible probability marginals, no global support assignment, no positive joint distribution, and a GU positive form are different objects. A family obtained from one GU coefficient state already has that state as a lift; it does not thereby exhibit contextuality.",
+            "T170 forbids premature joint correlation at separated local stages, remote-setting-dependent marginals and PR-box-as-quantum claims."
+          ],
+          "disposition": "transferred_as_reference",
+          "local_reuse": [
+            "lab/process/joint-view-cover.json",
+            "lab/process/joint-record-transfer.json",
+            "lab/process/layer-aware-observer-synthesis.json#/proposed_comparators/bell_sheaf_agreement"
+          ],
+          "next_test_or_revival": "Only after native record updates specify admissible local assignments, restrictions and coefficients: run trivial/twisted controls, then the GU cover; distinguish a compatibility failure from a nonzero obstruction class. No Bell/CW identity or discreteness claim before that adapter.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T13-finality-sheaf-cohomology.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T13-finality-sheaf-cohomology.md",
+              "sha256": "2056dfa128755c085a7eb468e92cd097099741a87cb8b293496cc548099869ac",
+              "original_grade_fields": {},
+              "locus": "finite-cover construction and claimed canonical scenario",
+              "attributed_grade": "implemented; H1-Sheaf partially_supported in ledger"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "models/spacetime_aggregation.py",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/models/spacetime_aggregation.py",
+              "sha256": "220a2828d4b7f9793c10d42ec8a5214ef4d79979c39ee23f4d5e459b4c15b867",
+              "original_grade_fields": {},
+              "locus": "compute_h1_obstruction and h1_obstruction_scenario",
+              "attributed_grade": "source code; no acceptance beyond fixture scope"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/test_t13_sheaf_cohomology.py",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/test_t13_sheaf_cohomology.py",
+              "sha256": "1bdf8f4fae95f6c7dafc179e12a77cd694185b605e29c9191fe54bccbce67367",
+              "original_grade_fields": {},
+              "locus": "H1ObstructionTests",
+              "attributed_grade": "finite test coverage; canonical test asserts cocycle, not nontrivial H1"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T226-coefficient-aware-sheaf-h1-continuum.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T226-coefficient-aware-sheaf-h1-continuum.md",
+              "sha256": "0c5016094f04f5037770ab8c30939032384f511ccdd5e61fc9c4f6cfd21a1b40",
+              "original_grade_fields": {},
+              "locus": "Verdict, coefficient object, positive/negative controls",
+              "attributed_grade": "conditional (finite_witness)"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "models/coefficient_sheaf_h1.py",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/models/coefficient_sheaf_h1.py",
+              "sha256": "0f078af37b8d44bc989680ac8be4abd147f271b3cb9daca8d242b82f2c07352f",
+              "original_grade_fields": {},
+              "locus": "Z2 cochain and transition-class solver",
+              "attributed_grade": "finite computable object"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/test_coefficient_sheaf_h1.py",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/test_coefficient_sheaf_h1.py",
+              "sha256": "5b1bb40578a65ae7feec5b6fc7b3cdc4bec86c6dc806d2ce2a0ee815a766915f",
+              "original_grade_fields": {},
+              "locus": "20 assertion functions",
+              "attributed_grade": "finite fixture controls reproduced"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T21-bell-contextuality-finality.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T21-bell-contextuality-finality.md",
+              "sha256": "683bc0d86a653d3695fe9e3a1794424686b877c1958f53e9787e50a24b1ad2b7",
+              "original_grade_fields": {},
+              "locus": "parity and probability extension",
+              "attributed_grade": "finite contextuality certificate; not a quantum-amplitude simulation"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T170-q1d-correlation-record-guardrail.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T170-q1d-correlation-record-guardrail.md",
+              "sha256": "f9d27eea92100ed0a369d3f948e508036bd8e9261ecb31b4e181788609ae955a",
+              "original_grade_fields": {},
+              "locus": "local records / later causal comparison / reconciled correlations",
+              "attributed_grade": "Q1D guardrail_only"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L6.6",
+      "layer": "L6",
+      "query": "Sibling A4: Finite closed-reversible arrow obstruction",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A4",
+          "line": null,
+          "statement": {
+            "title": "Finite closed-reversible arrow obstruction",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L6.6",
+            "source_refs": [
+              "TaF:tests/T110-finite-permutation-monotone-obstruction.md",
+              "TaF:claims/H7-finality-induced-direction.md"
+            ],
+            "statement": "On a finite permutation orbit a nondecreasing scalar is constant. An arrow requires departure from those closed/reversible accounting assumptions or an added admissibility/resource condition.",
+            "scope_limits": [
+              "This does not prove that a continuum is necessary for every irreversible model, that openness is sufficient for a physical arrow, or that every finite linear system is a permutation system.",
+              "Reuse GU arrow audit; no duplicate physics theorem. Persistence, coarse-graining, admissibility and constructor restrictions retain their priced premises."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md"
+            ],
+            "next_test_or_revival": "Any proposed GU commit channel must state the state space, reversibility, environment/resources and reverse operation, then pass the already-owned reverse-edge screens.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T110-finite-permutation-monotone-obstruction.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T110-finite-permutation-monotone-obstruction.md",
+                "sha256": "232712bf571aae0e0c389d4ed0334680ace77a5da695bec78f48302c22b9f970",
+                "original_grade_fields": {},
+                "locus": "permutation-orbit obstruction",
+                "attributed_grade": "theorem_backed narrow finite negative result per ledger"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "claims/H7-finality-induced-direction.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/H7-finality-induced-direction.md",
+                "sha256": "d79e7b55921fd39e64e1a5d8da2a60b9b3760fb8f4edb7d6d3ea01d2990f2cf9",
+                "original_grade_fields": {},
+                "locus": "conditional arrow and absorber screens",
+                "attributed_grade": "weakened_conditional"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Finite closed-reversible arrow obstruction",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L6.6",
+          "source_refs": [
+            "TaF:tests/T110-finite-permutation-monotone-obstruction.md",
+            "TaF:claims/H7-finality-induced-direction.md"
+          ],
+          "statement": "On a finite permutation orbit a nondecreasing scalar is constant. An arrow requires departure from those closed/reversible accounting assumptions or an added admissibility/resource condition.",
+          "scope_limits": [
+            "This does not prove that a continuum is necessary for every irreversible model, that openness is sufficient for a physical arrow, or that every finite linear system is a permutation system.",
+            "Reuse GU arrow audit; no duplicate physics theorem. Persistence, coarse-graining, admissibility and constructor restrictions retain their priced premises."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md"
+          ],
+          "next_test_or_revival": "Any proposed GU commit channel must state the state space, reversibility, environment/resources and reverse operation, then pass the already-owned reverse-edge screens.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T110-finite-permutation-monotone-obstruction.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T110-finite-permutation-monotone-obstruction.md",
+              "sha256": "232712bf571aae0e0c389d4ed0334680ace77a5da695bec78f48302c22b9f970",
+              "original_grade_fields": {},
+              "locus": "permutation-orbit obstruction",
+              "attributed_grade": "theorem_backed narrow finite negative result per ledger"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "claims/H7-finality-induced-direction.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/H7-finality-induced-direction.md",
+              "sha256": "d79e7b55921fd39e64e1a5d8da2a60b9b3760fb8f4edb7d6d3ea01d2990f2cf9",
+              "original_grade_fields": {},
+              "locus": "conditional arrow and absorber screens",
+              "attributed_grade": "weakened_conditional"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L7.9",
+      "layer": "L7",
+      "query": "Sibling A5: Finite-colimit spacetime caution",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A5",
+          "line": null,
+          "statement": {
+            "title": "Finite-colimit spacetime caution",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L7.9",
+            "source_refs": [
+              "TaF:claims/S1-spacetime-consensus-envelope.md",
+              "TaF:tests/T16-spacetime-aggregation.md",
+              "TaF:tests/T223-t54-ordinal-scaling-decisive-verdict.md"
+            ],
+            "statement": "The held uniform finite finality-colimit route does not derive manifoldlike spacetime. W151 cannot use successful record agreement alone as a GR derivation.",
+            "scope_limits": [
+              "Finite ensemble/screen result, not a theorem excluding every continuum, nonuniform ensemble or different gluing construction. Later T524/T525 calibrations in the ledger must accompany any manifoldlikeness claim."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "explorations/W151-gr-and-c-emergence-from-records-2026-07-14.md",
+              "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+            ],
+            "next_test_or_revival": "Provide a distinct native measure/gluing construction and calibrated geometry target before revisiting W151; choosing a continuum alone is not a demonstrated repair.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "claims/S1-spacetime-consensus-envelope.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/S1-spacetime-consensus-envelope.md",
+                "sha256": "76262859985c28f817c994e85fb1bcb127da1eb860ee6da787f2d7bac5d869c2",
+                "original_grade_fields": {},
+                "locus": "finite-colimit route and later calibration",
+                "attributed_grade": "requires_added_assumption"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T16-spacetime-aggregation.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T16-spacetime-aggregation.md",
+                "sha256": "3826126762c616df94e20def93286bdf143e7be0857cd3a67fab0bc4d3ad22a3",
+                "original_grade_fields": {},
+                "locus": "finite gluing target",
+                "attributed_grade": "implemented finite target, not a spacetime derivation"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T223-t54-ordinal-scaling-decisive-verdict.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T223-t54-ordinal-scaling-decisive-verdict.md",
+                "sha256": "d6f064e8021814696843bb2f9a81ef08faabba1eedaf22de03ec380ed47c560c",
+                "original_grade_fields": {},
+                "locus": "n=6,7,8 uniform ordinal ensemble",
+                "attributed_grade": "finite no-go under declared screens"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Finite-colimit spacetime caution",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L7.9",
+          "source_refs": [
+            "TaF:claims/S1-spacetime-consensus-envelope.md",
+            "TaF:tests/T16-spacetime-aggregation.md",
+            "TaF:tests/T223-t54-ordinal-scaling-decisive-verdict.md"
+          ],
+          "statement": "The held uniform finite finality-colimit route does not derive manifoldlike spacetime. W151 cannot use successful record agreement alone as a GR derivation.",
+          "scope_limits": [
+            "Finite ensemble/screen result, not a theorem excluding every continuum, nonuniform ensemble or different gluing construction. Later T524/T525 calibrations in the ledger must accompany any manifoldlikeness claim."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "explorations/W151-gr-and-c-emergence-from-records-2026-07-14.md",
+            "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+          ],
+          "next_test_or_revival": "Provide a distinct native measure/gluing construction and calibrated geometry target before revisiting W151; choosing a continuum alone is not a demonstrated repair.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "claims/S1-spacetime-consensus-envelope.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/claims/S1-spacetime-consensus-envelope.md",
+              "sha256": "76262859985c28f817c994e85fb1bcb127da1eb860ee6da787f2d7bac5d869c2",
+              "original_grade_fields": {},
+              "locus": "finite-colimit route and later calibration",
+              "attributed_grade": "requires_added_assumption"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T16-spacetime-aggregation.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T16-spacetime-aggregation.md",
+              "sha256": "3826126762c616df94e20def93286bdf143e7be0857cd3a67fab0bc4d3ad22a3",
+              "original_grade_fields": {},
+              "locus": "finite gluing target",
+              "attributed_grade": "implemented finite target, not a spacetime derivation"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T223-t54-ordinal-scaling-decisive-verdict.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T223-t54-ordinal-scaling-decisive-verdict.md",
+              "sha256": "d6f064e8021814696843bb2f9a81ef08faabba1eedaf22de03ec380ed47c560c",
+              "original_grade_fields": {},
+              "locus": "n=6,7,8 uniform ordinal ensemble",
+              "attributed_grade": "finite no-go under declared screens"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L5.13",
+      "layer": "L5",
+      "query": "Sibling A6: Readable global tick and priced causal rival",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A6",
+          "line": null,
+          "statement": {
+            "title": "Readable global tick and priced causal rival",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L5.13",
+            "source_refs": [
+              "TaF:VERDICT.md",
+              "TaF:results/T588-record-issuance-contract-fork-gate-v0.1-results.md",
+              "TaF:CLAIM-LEDGER.md"
+            ],
+            "statement": "Readable universal commit ticks fail the differential-ageing contract; the comparison baseline is GR plus causal partial order plus thermodynamic commit, with named issuance/finality/Wigner-friend debts.",
+            "scope_limits": [
+              "Not a theorem excluding every hidden order or per-observer/causal-contact ledger. An empirically hidden ordering requires demonstrated order-independent observables, not merely low visibility.",
+              "R1 remains open in its owner ledger; a useful relativistic reading is not a new derived GU law."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+              "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+            ],
+            "next_test_or_revival": "For a GU hidden-order candidate demonstrate invariance of observables under unobservable reorderings and identify an advantage over the priced rival using the same observables.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "VERDICT.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/VERDICT.md",
+                "sha256": "cbbf362f4bd8240ae6eb009592c58fe831741cb94d0b4487f316b9fa20f11ca7",
+                "original_grade_fields": {},
+                "locus": "2026-07-28 verdict and rival",
+                "attributed_grade": "GRADED-CONFIRMED, scoped family"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "results/T588-record-issuance-contract-fork-gate-v0.1-results.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/results/T588-record-issuance-contract-fork-gate-v0.1-results.md",
+                "sha256": "3188c831ccd09eb433cfea28026882536371c8a53f2c44a2708875ec1a329546",
+                "original_grade_fields": {},
+                "locus": "differential ageing contract fork",
+                "attributed_grade": "scoped readable-global-count exclusion"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "CLAIM-LEDGER.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/CLAIM-LEDGER.md",
+                "sha256": "61f06bb88d0cb18475915eb9382231dfb44a7415726434c7891472cb1657bd81",
+                "original_grade_fields": {},
+                "locus": "R1 row",
+                "attributed_grade": "R1 conjecture open"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Readable global tick and priced causal rival",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L5.13",
+          "source_refs": [
+            "TaF:VERDICT.md",
+            "TaF:results/T588-record-issuance-contract-fork-gate-v0.1-results.md",
+            "TaF:CLAIM-LEDGER.md"
+          ],
+          "statement": "Readable universal commit ticks fail the differential-ageing contract; the comparison baseline is GR plus causal partial order plus thermodynamic commit, with named issuance/finality/Wigner-friend debts.",
+          "scope_limits": [
+            "Not a theorem excluding every hidden order or per-observer/causal-contact ledger. An empirically hidden ordering requires demonstrated order-independent observables, not merely low visibility.",
+            "R1 remains open in its owner ledger; a useful relativistic reading is not a new derived GU law."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+            "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+          ],
+          "next_test_or_revival": "For a GU hidden-order candidate demonstrate invariance of observables under unobservable reorderings and identify an advantage over the priced rival using the same observables.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "VERDICT.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/VERDICT.md",
+              "sha256": "cbbf362f4bd8240ae6eb009592c58fe831741cb94d0b4487f316b9fa20f11ca7",
+              "original_grade_fields": {},
+              "locus": "2026-07-28 verdict and rival",
+              "attributed_grade": "GRADED-CONFIRMED, scoped family"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "results/T588-record-issuance-contract-fork-gate-v0.1-results.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/results/T588-record-issuance-contract-fork-gate-v0.1-results.md",
+              "sha256": "3188c831ccd09eb433cfea28026882536371c8a53f2c44a2708875ec1a329546",
+              "original_grade_fields": {},
+              "locus": "differential ageing contract fork",
+              "attributed_grade": "scoped readable-global-count exclusion"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "CLAIM-LEDGER.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/CLAIM-LEDGER.md",
+              "sha256": "61f06bb88d0cb18475915eb9382231dfb44a7415726434c7891472cb1657bd81",
+              "original_grade_fields": {},
+              "locus": "R1 row",
+              "attributed_grade": "R1 conjecture open"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L6.7",
+      "layer": "L6",
+      "query": "Sibling A7: Self-certification and hosted datum caution",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A7",
+          "line": null,
+          "statement": {
+            "title": "Self-certification and hosted datum caution",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L6.7",
+            "source_refs": [
+              "TaF:tests/T19-phenomenal-bridge-complexity-separation.md",
+              "TaF:tests/T60-observer-closure-theorem.md",
+              "DU:explorations/record-immutability-forces-external-involution-2026-07-21.md"
+            ],
+            "statement": "Third-person closure and internal certification can differ under restricted access. DU refutes the literal immutability-to-no-internal-involution bridge; its surviving externality claim assumes first-person underivability.",
+            "scope_limits": [
+              "No universal proof that a GU observer cannot determine any datum. An append-only parity-of-flips is the owned countercontrol.",
+              "T60 is finite partial_success, not an unconditional general closure theorem. Keep H-A1/A3 at their historical grades and form-versus-cause separation; this reference does not retire native derivation routes."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+              "lab/process/layer-aware-observer-synthesis.json#/historical_hypothesis_annotations/items/H_A1_A3"
+            ],
+            "next_test_or_revival": "If a GU candidate claims internal self-certification, state its access class and derivability standard and challenge it with the parity/readout and hidden-access controls.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T19-phenomenal-bridge-complexity-separation.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T19-phenomenal-bridge-complexity-separation.md",
+                "sha256": "ab795a6d8281544c9c3287764006b5c4550e62d95de0dc4f28f932781dc16aed",
+                "original_grade_fields": {},
+                "locus": "bounded-access graph query",
+                "attributed_grade": "finite witness; general complexity separation remains conditional"
+              },
+              {
+                "repo": "time-as-finality",
+                "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+                "path": "tests/T60-observer-closure-theorem.md",
+                "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T60-observer-closure-theorem.md",
+                "sha256": "b325574ec86b551c40243d6f5d5a2669dd9fdedff1daf1d25bf7f453c370c739",
+                "original_grade_fields": {},
+                "locus": "Status and finite closure witness",
+                "attributed_grade": "partial_success; finite witness positive, general theorem pending"
+              },
+              {
+                "repo": "dynamic-unity",
+                "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+                "path": "explorations/record-immutability-forces-external-involution-2026-07-21.md",
+                "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/record-immutability-forces-external-involution-2026-07-21.md",
+                "sha256": "0d700c2720c073780412b9ffc48a54db98e340b65d2117ec9f71f71ef36bcd93",
+                "original_grade_fields": {},
+                "locus": "literal refutation and underivability condition",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Self-certification and hosted datum caution",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L6.7",
+          "source_refs": [
+            "TaF:tests/T19-phenomenal-bridge-complexity-separation.md",
+            "TaF:tests/T60-observer-closure-theorem.md",
+            "DU:explorations/record-immutability-forces-external-involution-2026-07-21.md"
+          ],
+          "statement": "Third-person closure and internal certification can differ under restricted access. DU refutes the literal immutability-to-no-internal-involution bridge; its surviving externality claim assumes first-person underivability.",
+          "scope_limits": [
+            "No universal proof that a GU observer cannot determine any datum. An append-only parity-of-flips is the owned countercontrol.",
+            "T60 is finite partial_success, not an unconditional general closure theorem. Keep H-A1/A3 at their historical grades and form-versus-cause separation; this reference does not retire native derivation routes."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+            "lab/process/layer-aware-observer-synthesis.json#/historical_hypothesis_annotations/items/H_A1_A3"
+          ],
+          "next_test_or_revival": "If a GU candidate claims internal self-certification, state its access class and derivability standard and challenge it with the parity/readout and hidden-access controls.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T19-phenomenal-bridge-complexity-separation.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T19-phenomenal-bridge-complexity-separation.md",
+              "sha256": "ab795a6d8281544c9c3287764006b5c4550e62d95de0dc4f28f932781dc16aed",
+              "original_grade_fields": {},
+              "locus": "bounded-access graph query",
+              "attributed_grade": "finite witness; general complexity separation remains conditional"
+            },
+            {
+              "repo": "time-as-finality",
+              "revision": "474b0e9d42b298fba300eebc4af1f8a1e485b315",
+              "path": "tests/T60-observer-closure-theorem.md",
+              "url": "https://github.com/disruptionjoe/time-as-finality/blob/474b0e9d42b298fba300eebc4af1f8a1e485b315/tests/T60-observer-closure-theorem.md",
+              "sha256": "b325574ec86b551c40243d6f5d5a2669dd9fdedff1daf1d25bf7f453c370c739",
+              "original_grade_fields": {},
+              "locus": "Status and finite closure witness",
+              "attributed_grade": "partial_success; finite witness positive, general theorem pending"
+            },
+            {
+              "repo": "dynamic-unity",
+              "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+              "path": "explorations/record-immutability-forces-external-involution-2026-07-21.md",
+              "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/record-immutability-forces-external-involution-2026-07-21.md",
+              "sha256": "0d700c2720c073780412b9ffc48a54db98e340b65d2117ec9f71f71ef36bcd93",
+              "original_grade_fields": {},
+              "locus": "literal refutation and underivability condition",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "R.3",
+      "layer": "R",
+      "query": "Sibling A8: CompletionClass v1 bounded absorption audit",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A8",
+          "line": null,
+          "statement": {
+            "title": "CompletionClass v1 bounded absorption audit",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "R.3",
+            "source_refs": [
+              "TI:COMPLETION-CLASS.md"
+            ],
+            "statement": "Reuse the eleven-primitive bounded null class, including product/sequential combinations and the distinction between physical, operational, representational and ontological absorption.",
+            "scope_limits": [
+              "GU already ran the CW/records/contour adapters: physical packets incomplete. A completed-history containment witness is not a causal physical explanation.",
+              "Future boundary condition, reference initial datum and observer information access are possible typings, not automatic absorption certificates. The frozen comparison contract decides applicability.",
+              "Strongest positive return SURVIVES_BOUNDED_COMPLETION_CLASS does not prove physical source issuance. No new standing governance adopted."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "lab/process/sibling-import-adjudication.json",
+              "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md"
+            ],
+            "next_test_or_revival": "For each actual joint-admission/readout candidate, freeze observable, interventions, resources and comparison domain, then produce verifier-backed completion witnesses or mark unresolved primitives INCOMPLETE_NULL_CLASS.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "temporal-issuance",
+                "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+                "path": "COMPLETION-CLASS.md",
+                "url": "https://github.com/disruptionjoe/temporal-issuance/blob/17d766382df4d607b161b75a5c81eca18f0a5e3f/COMPLETION-CLASS.md",
+                "sha256": "a013adca423e1df53f323949e3e46d582d7538fbc9704b9bfd1dfa7f5c43c0e5",
+                "original_grade_fields": {
+                  "status": "testable"
+                },
+                "locus": "11 primitives, composition rules, four conclusion strengths",
+                "attributed_grade": "testable formal_contract"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "CompletionClass v1 bounded absorption audit",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "R.3",
+          "source_refs": [
+            "TI:COMPLETION-CLASS.md"
+          ],
+          "statement": "Reuse the eleven-primitive bounded null class, including product/sequential combinations and the distinction between physical, operational, representational and ontological absorption.",
+          "scope_limits": [
+            "GU already ran the CW/records/contour adapters: physical packets incomplete. A completed-history containment witness is not a causal physical explanation.",
+            "Future boundary condition, reference initial datum and observer information access are possible typings, not automatic absorption certificates. The frozen comparison contract decides applicability.",
+            "Strongest positive return SURVIVES_BOUNDED_COMPLETION_CLASS does not prove physical source issuance. No new standing governance adopted."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "lab/process/sibling-import-adjudication.json",
+            "explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md"
+          ],
+          "next_test_or_revival": "For each actual joint-admission/readout candidate, freeze observable, interventions, resources and comparison domain, then produce verifier-backed completion witnesses or mark unresolved primitives INCOMPLETE_NULL_CLASS.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "temporal-issuance",
+              "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+              "path": "COMPLETION-CLASS.md",
+              "url": "https://github.com/disruptionjoe/temporal-issuance/blob/17d766382df4d607b161b75a5c81eca18f0a5e3f/COMPLETION-CLASS.md",
+              "sha256": "a013adca423e1df53f323949e3e46d582d7538fbc9704b9bfd1dfa7f5c43c0e5",
+              "original_grade_fields": {
+                "status": "testable"
+              },
+              "locus": "11 primitives, composition rules, four conclusion strengths",
+              "attributed_grade": "testable formal_contract"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L6.8",
+      "layer": "L6",
+      "query": "Sibling A9: Stratified and causal-future finality templates",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/A9",
+          "line": null,
+          "statement": {
+            "title": "Stratified and causal-future finality templates",
+            "tier": "A",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L6.8",
+            "source_refs": [
+              "DU:explorations/stratified-finality-levels-2026-07-21.md",
+              "DU:explorations/covariant-finality-collapse-synthesis-2026-07-21.md"
+            ],
+            "statement": "Layered finality is a candidate interpretation; J+-typed finality has finite-toy covariance checks at relocation grade, with no AQFT-net derivation or native GU record map.",
+            "scope_limits": [
+              "Objective-but-not-a-process is not a causal commit mechanism. Conditional deviation needs both a threshold and locality-of-update premise.",
+              "Causal-future record agreement and GU future-boundary state selection are different objects; no one-rule linkage inferred."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+            ],
+            "next_test_or_revival": "Supply a causal, future-insensitive record map and demonstrate local update/overlap compatibility before transporting the finality template.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "dynamic-unity",
+                "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+                "path": "explorations/stratified-finality-levels-2026-07-21.md",
+                "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/stratified-finality-levels-2026-07-21.md",
+                "sha256": "5d2751b1e79d153dff82013e1893b39f14c4af2281b5d76dc904bf5d9bd989b6",
+                "original_grade_fields": {
+                  "status": "active_research",
+                  "grade": "conceptual refinement at relocation/candidate grade; no claim banked; claim_status_change: none"
+                },
+                "locus": "mu-strata and tradeoff",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              },
+              {
+                "repo": "dynamic-unity",
+                "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+                "path": "explorations/covariant-finality-collapse-synthesis-2026-07-21.md",
+                "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/covariant-finality-collapse-synthesis-2026-07-21.md",
+                "sha256": "9401dbfd9860b2aae04881f0d2c58eed9e4c93ad14f4cb824ba57e0f4dcd472d",
+                "original_grade_fields": {
+                  "status": "active_research",
+                  "grade": "synthesis over an independent build + kill; no claim banked; claim_status_change: none"
+                },
+                "locus": "finite causal-order toy, 41 boosts, AQFT gap",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Stratified and causal-future finality templates",
+          "tier": "A",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L6.8",
+          "source_refs": [
+            "DU:explorations/stratified-finality-levels-2026-07-21.md",
+            "DU:explorations/covariant-finality-collapse-synthesis-2026-07-21.md"
+          ],
+          "statement": "Layered finality is a candidate interpretation; J+-typed finality has finite-toy covariance checks at relocation grade, with no AQFT-net derivation or native GU record map.",
+          "scope_limits": [
+            "Objective-but-not-a-process is not a causal commit mechanism. Conditional deviation needs both a threshold and locality-of-update premise.",
+            "Causal-future record agreement and GU future-boundary state selection are different objects; no one-rule linkage inferred."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+          ],
+          "next_test_or_revival": "Supply a causal, future-insensitive record map and demonstrate local update/overlap compatibility before transporting the finality template.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "dynamic-unity",
+              "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+              "path": "explorations/stratified-finality-levels-2026-07-21.md",
+              "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/stratified-finality-levels-2026-07-21.md",
+              "sha256": "5d2751b1e79d153dff82013e1893b39f14c4af2281b5d76dc904bf5d9bd989b6",
+              "original_grade_fields": {
+                "status": "active_research",
+                "grade": "conceptual refinement at relocation/candidate grade; no claim banked; claim_status_change: none"
+              },
+              "locus": "mu-strata and tradeoff",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            },
+            {
+              "repo": "dynamic-unity",
+              "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+              "path": "explorations/covariant-finality-collapse-synthesis-2026-07-21.md",
+              "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/covariant-finality-collapse-synthesis-2026-07-21.md",
+              "sha256": "9401dbfd9860b2aae04881f0d2c58eed9e4c93ad14f4cb824ba57e0f4dcd472d",
+              "original_grade_fields": {
+                "status": "active_research",
+                "grade": "synthesis over an independent build + kill; no claim banked; claim_status_change: none"
+              },
+              "locus": "finite causal-order toy, 41 boosts, AQFT gap",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L6.9",
+      "layer": "L6",
+      "query": "Sibling B1: Observer issuance as an interpretation",
+      "type": "interpretation",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "interpretation",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/B1",
+          "line": null,
+          "statement": {
+            "title": "Observer issuance as an interpretation",
+            "tier": "B",
+            "type": "interpretation",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L6.9",
+            "source_refs": [
+              "TI:DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md"
+            ],
+            "statement": "Per-observer binding/selecting over a fixed task space is an interpretation frame for local versus shared records.",
+            "scope_limits": [
+              "Projection is not finality. No GU observer mechanism, issuance primitive, H1 equivalence or activation law follows by identification of names. Preserve form/cause distinction."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+            ],
+            "next_test_or_revival": "Require a typed GU record/task/access map with an out-of-sample consequence before using the interpretation as physics.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "temporal-issuance",
+                "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+                "path": "DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+                "url": "https://github.com/disruptionjoe/temporal-issuance/blob/17d766382df4d607b161b75a5c81eca18f0a5e3f/DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+                "sha256": "2ee705bfae29f81a4291fe2332358febe1c9b372bc77db4441f524a48078be48",
+                "original_grade_fields": {
+                  "status": "active"
+                },
+                "locus": "H0; mu central missing object",
+                "attributed_grade": "active driving hypothesis"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Observer issuance as an interpretation",
+          "tier": "B",
+          "type": "interpretation",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L6.9",
+          "source_refs": [
+            "TI:DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md"
+          ],
+          "statement": "Per-observer binding/selecting over a fixed task space is an interpretation frame for local versus shared records.",
+          "scope_limits": [
+            "Projection is not finality. No GU observer mechanism, issuance primitive, H1 equivalence or activation law follows by identification of names. Preserve form/cause distinction."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+          ],
+          "next_test_or_revival": "Require a typed GU record/task/access map with an out-of-sample consequence before using the interpretation as physics.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "temporal-issuance",
+              "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+              "path": "DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+              "url": "https://github.com/disruptionjoe/temporal-issuance/blob/17d766382df4d607b161b75a5c81eca18f0a5e3f/DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+              "sha256": "2ee705bfae29f81a4291fe2332358febe1c9b372bc77db4441f524a48078be48",
+              "original_grade_fields": {
+                "status": "active"
+              },
+              "locus": "H0; mu central missing object",
+              "attributed_grade": "active driving hypothesis"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L6.10",
+      "layer": "L6",
+      "query": "Sibling B2: Two-source reversal-cost mu",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/B2",
+          "line": null,
+          "statement": {
+            "title": "Two-source reversal-cost mu",
+            "tier": "B",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L6.10",
+            "source_refs": [
+              "TI:DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md"
+            ],
+            "statement": "A reversal-cost measure with thermodynamic and computational components is a candidate shape for commit cost, not a GU quantity.",
+            "scope_limits": [
+              "Rank128 is exact complex linear information dimension; it is not entropy, bits, Landauer energy, reversal cost or a timescale without an encoding/resource model.",
+              "Independent cost components and observer thresholds need actual definitions and controls."
+            ],
+            "disposition": "already_owned_reference",
+            "local_reuse": [
+              "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+            ],
+            "next_test_or_revival": "Define reverse tasks, controls, reference state and units on the native record construction, then test nonredundancy of the proposed costs.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "temporal-issuance",
+                "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+                "path": "DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+                "url": "https://github.com/disruptionjoe/temporal-issuance/blob/17d766382df4d607b161b75a5c81eca18f0a5e3f/DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+                "sha256": "2ee705bfae29f81a4291fe2332358febe1c9b372bc77db4441f524a48078be48",
+                "original_grade_fields": {
+                  "status": "active"
+                },
+                "locus": "H0; mu central missing object",
+                "attributed_grade": "active driving hypothesis"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Two-source reversal-cost mu",
+          "tier": "B",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L6.10",
+          "source_refs": [
+            "TI:DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md"
+          ],
+          "statement": "A reversal-cost measure with thermodynamic and computational components is a candidate shape for commit cost, not a GU quantity.",
+          "scope_limits": [
+            "Rank128 is exact complex linear information dimension; it is not entropy, bits, Landauer energy, reversal cost or a timescale without an encoding/resource model.",
+            "Independent cost components and observer thresholds need actual definitions and controls."
+          ],
+          "disposition": "already_owned_reference",
+          "local_reuse": [
+            "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md"
+          ],
+          "next_test_or_revival": "Define reverse tasks, controls, reference state and units on the native record construction, then test nonredundancy of the proposed costs.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "temporal-issuance",
+              "revision": "17d766382df4d607b161b75a5c81eca18f0a5e3f",
+              "path": "DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+              "url": "https://github.com/disruptionjoe/temporal-issuance/blob/17d766382df4d607b161b75a5c81eca18f0a5e3f/DRIVING-HYPOTHESIS-OBSERVER-ISSUANCE.md",
+              "sha256": "2ee705bfae29f81a4291fe2332358febe1c9b372bc77db4441f524a48078be48",
+              "original_grade_fields": {
+                "status": "active"
+              },
+              "locus": "H0; mu central missing object",
+              "attributed_grade": "active driving hypothesis"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L5.14",
+      "layer": "L5",
+      "query": "Sibling B3: Typed transition diagnosis: records versus access",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/B3",
+          "line": null,
+          "statement": {
+            "title": "Typed transition diagnosis: records versus access",
+            "tier": "B",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L5.14",
+            "source_refs": [
+              "P2C:synthesis/2026-07-14-coherent-story-v0.1.md",
+              "P2C:synthesis/2026-07-16-hierarchy-v0.2-typed-definitions-draft.md",
+              "P2C:interfaces/transition-diagnosis-v0.1.md"
+            ],
+            "statement": "Distinguish dynamics, record change, access change and capability under a frozen task/resource/control frame; these are diagnostic types, not a chronology.",
+            "scope_limits": [
+              "GU record augmentation is a mathematical information-supply change until physical memory is specified; a moving readout is not automatically a new record or capability.",
+              "Finality candidate is not finality, and a changed normalization frame must be disclosed."
+            ],
+            "disposition": "transferred_as_reference",
+            "local_reuse": [
+              "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+              "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+            ],
+            "next_test_or_revival": "Type the same actual-interaction response before and after readout change with tasks/resources held fixed; report the specific changed object, not a new finality conclusion.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "possibility-to-capability",
+                "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+                "path": "synthesis/2026-07-14-coherent-story-v0.1.md",
+                "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/synthesis/2026-07-14-coherent-story-v0.1.md",
+                "sha256": "0c36812bd1f36776a6560c731622eeb7e1027932b941992cb2a62cccb6357b44",
+                "original_grade_fields": {
+                  "status": "provisional",
+                  "evidence_grade": "synthetic_plus_blocked_real_intake"
+                },
+                "locus": "Strong rival stories",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              },
+              {
+                "repo": "possibility-to-capability",
+                "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+                "path": "synthesis/2026-07-16-hierarchy-v0.2-typed-definitions-draft.md",
+                "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/synthesis/2026-07-16-hierarchy-v0.2-typed-definitions-draft.md",
+                "sha256": "e87db3147a8884aa0bf645b80a67e9c7b2b3e3216401d223b3018590669bcf17",
+                "original_grade_fields": {
+                  "status": "adopted_typed_hierarchy_draft_below_ratified_synthesis",
+                  "evidence_grade": "definitional_draft_plus_deterministic_toy_skeleton"
+                },
+                "locus": "diagnostic vocabulary and normalization",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              },
+              {
+                "repo": "possibility-to-capability",
+                "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+                "path": "interfaces/transition-diagnosis-v0.1.md",
+                "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/interfaces/transition-diagnosis-v0.1.md",
+                "sha256": "88e5868d0365ce76ac37cbc26c95e0a5349401983f49a242cc03094946237877",
+                "original_grade_fields": {},
+                "locus": "normalization frame and diagnoses",
+                "attributed_grade": "provisional repo-owned interface; not universal hierarchy"
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Typed transition diagnosis: records versus access",
+          "tier": "B",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L5.14",
+          "source_refs": [
+            "P2C:synthesis/2026-07-14-coherent-story-v0.1.md",
+            "P2C:synthesis/2026-07-16-hierarchy-v0.2-typed-definitions-draft.md",
+            "P2C:interfaces/transition-diagnosis-v0.1.md"
+          ],
+          "statement": "Distinguish dynamics, record change, access change and capability under a frozen task/resource/control frame; these are diagnostic types, not a chronology.",
+          "scope_limits": [
+            "GU record augmentation is a mathematical information-supply change until physical memory is specified; a moving readout is not automatically a new record or capability.",
+            "Finality candidate is not finality, and a changed normalization frame must be disclosed."
+          ],
+          "disposition": "transferred_as_reference",
+          "local_reuse": [
+            "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+            "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+          ],
+          "next_test_or_revival": "Type the same actual-interaction response before and after readout change with tasks/resources held fixed; report the specific changed object, not a new finality conclusion.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "possibility-to-capability",
+              "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+              "path": "synthesis/2026-07-14-coherent-story-v0.1.md",
+              "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/synthesis/2026-07-14-coherent-story-v0.1.md",
+              "sha256": "0c36812bd1f36776a6560c731622eeb7e1027932b941992cb2a62cccb6357b44",
+              "original_grade_fields": {
+                "status": "provisional",
+                "evidence_grade": "synthetic_plus_blocked_real_intake"
+              },
+              "locus": "Strong rival stories",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            },
+            {
+              "repo": "possibility-to-capability",
+              "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+              "path": "synthesis/2026-07-16-hierarchy-v0.2-typed-definitions-draft.md",
+              "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/synthesis/2026-07-16-hierarchy-v0.2-typed-definitions-draft.md",
+              "sha256": "e87db3147a8884aa0bf645b80a67e9c7b2b3e3216401d223b3018590669bcf17",
+              "original_grade_fields": {
+                "status": "adopted_typed_hierarchy_draft_below_ratified_synthesis",
+                "evidence_grade": "definitional_draft_plus_deterministic_toy_skeleton"
+              },
+              "locus": "diagnostic vocabulary and normalization",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            },
+            {
+              "repo": "possibility-to-capability",
+              "revision": "beee931c4d4245831ff5311a1341eaf1b3d4cbdc",
+              "path": "interfaces/transition-diagnosis-v0.1.md",
+              "url": "https://github.com/disruptionjoe/possibility-to-capability/blob/beee931c4d4245831ff5311a1341eaf1b3d4cbdc/interfaces/transition-diagnosis-v0.1.md",
+              "sha256": "88e5868d0365ce76ac37cbc26c95e0a5349401983f49a242cc03094946237877",
+              "original_grade_fields": {},
+              "locus": "normalization frame and diagnoses",
+              "attributed_grade": "provisional repo-owned interface; not universal hierarchy"
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L7.10",
+      "layer": "L7",
+      "query": "Sibling B4: Influence-weighted count and Lambda",
+      "type": "interpretation",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "interpretation",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/B4",
+          "line": null,
+          "statement": {
+            "title": "Influence-weighted count and Lambda",
+            "tier": "B",
+            "type": "interpretation",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L7.10",
+            "source_refs": [
+              "DU:explorations/lambda-as-influence-redistribution-Neff-2026-07-22.md"
+            ],
+            "statement": "Lambda proportional to inverse square root of an effective count is a candidate analogy; whether influence weights fix N_eff is the open crux.",
+            "scope_limits": [
+              "No native GU count, reference law, dimensional normalization or amplitude derived. This belongs beside L7.6/L7.7 counting, not L7.4 complete observables."
+            ],
+            "disposition": "transferred_as_reference",
+            "local_reuse": [],
+            "next_test_or_revival": "Revive only after a native count-to-reference/observable map fixes N_eff without fitting the amplitude; no cosmology fit now.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "dynamic-unity",
+                "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+                "path": "explorations/lambda-as-influence-redistribution-Neff-2026-07-22.md",
+                "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/lambda-as-influence-redistribution-Neff-2026-07-22.md",
+                "sha256": "23397598cb53ced6ee7c538a0271525cc6c47dd7ee979dc87757b40ed33cdb43",
+                "original_grade_fields": {
+                  "status": "active_research",
+                  "grade": "candidate / analogy-as-structure; no claim banked; claim_status_change: none"
+                },
+                "locus": "N_eff participation-ratio proposal",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Influence-weighted count and Lambda",
+          "tier": "B",
+          "type": "interpretation",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L7.10",
+          "source_refs": [
+            "DU:explorations/lambda-as-influence-redistribution-Neff-2026-07-22.md"
+          ],
+          "statement": "Lambda proportional to inverse square root of an effective count is a candidate analogy; whether influence weights fix N_eff is the open crux.",
+          "scope_limits": [
+            "No native GU count, reference law, dimensional normalization or amplitude derived. This belongs beside L7.6/L7.7 counting, not L7.4 complete observables."
+          ],
+          "disposition": "transferred_as_reference",
+          "local_reuse": [],
+          "next_test_or_revival": "Revive only after a native count-to-reference/observable map fixes N_eff without fitting the amplitude; no cosmology fit now.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "dynamic-unity",
+              "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+              "path": "explorations/lambda-as-influence-redistribution-Neff-2026-07-22.md",
+              "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/lambda-as-influence-redistribution-Neff-2026-07-22.md",
+              "sha256": "23397598cb53ced6ee7c538a0271525cc6c47dd7ee979dc87757b40ed33cdb43",
+              "original_grade_fields": {
+                "status": "active_research",
+                "grade": "candidate / analogy-as-structure; no claim banked; claim_status_change: none"
+              },
+              "locus": "N_eff participation-ratio proposal",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
+    },
+    {
+      "id": "L6.11",
+      "layer": "L6",
+      "query": "Sibling B5: Sharp finality-knee seam",
+      "type": "comparator",
+      "depends_on": [],
+      "query_note": "Pinned sibling reference only; original grades and import limits remain in the owner record. No GU status promotion or priority effect.",
+      "track": "GU*",
+      "query_role": "comparator",
+      "evidence": [
+        {
+          "path": "lab/process/layer-aware-observer-synthesis.json",
+          "selector": "/sibling_reference_annotations/items/B5",
+          "line": null,
+          "statement": {
+            "title": "Sharp finality-knee seam",
+            "tier": "B",
+            "type": "comparator",
+            "status": "CANDIDATE",
+            "track": "GU*",
+            "rule_row": "L6.11",
+            "source_refs": [
+              "DU:explorations/prediction-register.md",
+              "DU:explorations/measurement-and-double-slit-records-account-2026-07-21.md"
+            ],
+            "statement": "A recoverability threshold is an example of a falsifiable record-layer consequence. PRED-DU-002 is a covariance property of the same observable, not a second independent prediction.",
+            "scope_limits": [
+              "Mode-issuance and locality-of-update assumptions remain labeled. A finite GU information defect or leak is not a measured finality knee.",
+              "No GU physical timescale, threshold, Born weights or irreversible record inferred from these pointers."
+            ],
+            "disposition": "transferred_as_reference",
+            "local_reuse": [],
+            "next_test_or_revival": "Revive when a native record model predicts a recoverability curve and a departure from fixed-unitary controls with fixed resources; derive the threshold rather than choose it.",
+            "three_state": {
+              "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+              "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+              "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+            },
+            "source_custody": [
+              {
+                "repo": "dynamic-unity",
+                "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+                "path": "explorations/prediction-register.md",
+                "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/prediction-register.md",
+                "sha256": "3fd26cc10e3ece3d00e4268cb7100832e94439119a00faef3603b5b72b4c6d81",
+                "original_grade_fields": {
+                  "status": "active_research"
+                },
+                "locus": "PRED-DU-001 and PRED-DU-002; later conditional-prediction clarification",
+                "attributed_grade": "SEAMs; conditional predictions allowed under labeled premises, seed gates distinct"
+              },
+              {
+                "repo": "dynamic-unity",
+                "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+                "path": "explorations/measurement-and-double-slit-records-account-2026-07-21.md",
+                "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/measurement-and-double-slit-records-account-2026-07-21.md",
+                "sha256": "276bb9356ee6f2b445411acc600e58c093295ee5d72e5fc21ed2b361565751c8",
+                "original_grade_fields": {
+                  "status": "active_research",
+                  "grade": "conceptual findings at relocation grade (explanatory), + one conditional prediction seam; no claim banked; claim_status_change: none"
+                },
+                "locus": "record account and departure criterion",
+                "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+              }
+            ]
+          },
+          "status": "CANDIDATE",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "owner is a proposal",
+          "recorded_acceptance": "synthesis_proposal",
+          "recorded_basis_revision": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+          "recorded_scope": "Attributed November26–29 K95 conditional-build observer/current/positivity and wedge owners; no newly classified mathematical family, no K77 transfer.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "These owners do not select a physical GU state space, reality, current or record law. Established-physics comparators do not supply that bridge."
+          },
+          "report": "explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md",
+          "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
+          "recorded_kill": null,
+          "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
+        }
+      ],
+      "evidence_complete": true,
+      "statement": [
+        {
+          "title": "Sharp finality-knee seam",
+          "tier": "B",
+          "type": "comparator",
+          "status": "CANDIDATE",
+          "track": "GU*",
+          "rule_row": "L6.11",
+          "source_refs": [
+            "DU:explorations/prediction-register.md",
+            "DU:explorations/measurement-and-double-slit-records-account-2026-07-21.md"
+          ],
+          "statement": "A recoverability threshold is an example of a falsifiable record-layer consequence. PRED-DU-002 is a covariance property of the same observable, not a second independent prediction.",
+          "scope_limits": [
+            "Mode-issuance and locality-of-update assumptions remain labeled. A finite GU information defect or leak is not a measured finality knee.",
+            "No GU physical timescale, threshold, Born weights or irreversible record inferred from these pointers."
+          ],
+          "disposition": "transferred_as_reference",
+          "local_reuse": [],
+          "next_test_or_revival": "Revive when a native record model predicts a recoverability curve and a departure from fixed-unitary controls with fixed resources; derive the threshold rather than choose it.",
+          "three_state": {
+            "ESTABLISHED": "Attribution to the pinned sibling objects/grades and cited GU reuse only.",
+            "RULED_OUT": "No new GU or sibling claim excluded by inclusion. Source negatives retain their own scopes.",
+            "NOT_MODELED_UNDETERMINED": "A GU-native identity/physical bridge or consequence is not supplied by this reference."
+          },
+          "source_custody": [
+            {
+              "repo": "dynamic-unity",
+              "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+              "path": "explorations/prediction-register.md",
+              "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/prediction-register.md",
+              "sha256": "3fd26cc10e3ece3d00e4268cb7100832e94439119a00faef3603b5b72b4c6d81",
+              "original_grade_fields": {
+                "status": "active_research"
+              },
+              "locus": "PRED-DU-001 and PRED-DU-002; later conditional-prediction clarification",
+              "attributed_grade": "SEAMs; conditional predictions allowed under labeled premises, seed gates distinct"
+            },
+            {
+              "repo": "dynamic-unity",
+              "revision": "af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d",
+              "path": "explorations/measurement-and-double-slit-records-account-2026-07-21.md",
+              "url": "https://github.com/disruptionjoe/dynamic-unity/blob/af4b9d5cdec2fa398b1b8cc26f14d1f1b02b3c2d/explorations/measurement-and-double-slit-records-account-2026-07-21.md",
+              "sha256": "276bb9356ee6f2b445411acc600e58c093295ee5d72e5fc21ed2b361565751c8",
+              "original_grade_fields": {
+                "status": "active_research",
+                "grade": "conceptual findings at relocation grade (explanatory), + one conditional prediction seam; no claim banked; claim_status_change: none"
+              },
+              "locus": "record account and departure criterion",
+              "attributed_grade": "See exact source grade fields and locus; no GU acceptance."
+            }
+          ]
+        }
+      ],
+      "status": "CANDIDATE",
+      "three_state": [
+        "NOT MODELED / UNDETERMINED"
+      ],
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/property_layer_synthesis/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        }
+      ]
     }
   ],
   "input_manifest": {
@@ -7005,7 +9459,7 @@
       "sha256": "9b3c2edb81f231f0d1d04fd8a70bbfdb26e9b7146cb193fa30eb496aab7d7945"
     },
     "lab/process/layer-aware-observer-synthesis.json": {
-      "sha256": "5cb5e53f21b1292bc78af42021c07f3f9f634d64c4508f04c4551b38d391a9d2"
+      "sha256": "ae8ba7599d9dd836939ad8807e820026345fd249bc47b32810696d099b013266"
     },
     "lab/process/moving-view-current.json": {
       "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437"

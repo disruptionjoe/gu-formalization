@@ -6946,6 +6946,34 @@
       "reopen_condition_ref": "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
       "superseded_by": null,
       "scope_note": "One common admitted set for all three tasks; task-dependent domains, moving/history rules and native joint physical admission remain open."
+    },
+    {
+      "id": "sibling-reference-catalog-2026-11-30",
+      "kind": "result",
+      "owner_ref": "lab/process/layer-aware-observer-synthesis.json",
+      "tested_statement": "T3 attributed reference audit: all26 TaF/TI/P2C/DU items retained at frozen public heads;14 A/B comparator rows,12 C references with revival inputs. T73 fixture attribution narrowed by current TF1; T13 canonical H1 sample trivial, T226 coefficient-aware controls pass; physical GU maps remain absent.",
+      "signature": {
+        "object": "Typed sibling references for records, admission, positivity and finality",
+        "carrier": "Separate finite sibling fixtures and existing K95 GU conditional carriers",
+        "convention": "Sovereign original grades; no mutual support or native-object identity; ordinary information kernels distinct from LossKernel labels",
+        "class": "Read-mostly frozen-source audit and selected finite-fixture reproduction, not a new physical test",
+        "premises": [
+          "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
+          "explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md",
+          "lab/process/layer-aware-observer-synthesis.json"
+        ]
+      },
+      "attributed_status": "T3_synthesis_no_scientific_acceptance",
+      "status_ref": "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations/status",
+      "source_bridge_ref": "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations/custody",
+      "certificate_refs": [],
+      "control_refs": [
+        "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations/verification"
+      ],
+      "survivors_ref": "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations/items",
+      "reopen_condition_ref": "lab/process/layer-aware-observer-synthesis.json#/sibling_reference_annotations/items",
+      "superseded_by": null,
+      "scope_note": "Tier C reference-only; no scientific counter, grade, source/ledger/pillar or priority change. Each source URL, revision, hash and original grade is recorded; no sibling edits."
     }
   ]
 }
