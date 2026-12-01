@@ -7125,6 +7125,67 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
       "superseded_by": null,
       "scope_note": "Extension-specific curvature and common-phase coefficient-current obstruction only; no physical selection or source/pillar verdict."
+    },
+    {
+      "id": "native-boundary-current-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+      "tested_statement": "A canonical mixed-endpoint functional yields an exact full response and a unique terminal-matched dual extension on the owned graph. The previous initial-dual extension cannot also satisfy arbitrary fixed literal terminal bars; the actual John upper off-diagonal block is nonzero. No endpoint law or physical reality is source-selected.",
+      "signature": {
+        "object": "native-boundary-current",
+        "carrier": "GUstar K95 completed base-space member, existing imJ state graph, initial column u0=Ja and terminal row pT=bM; fixed density/time symbol, invertible P(t)=M U(t,0)J on a short interval. General identity for the first-order independent-bar structural class.",
+        "convention": "K95 GUstar working member; physical source bridge conditional",
+        "class": "GUstar K95 completed base-space member, existing imJ state graph, initial column u0=Ja and terminal row pT=bM; fixed density/time symbol, invertible P(t)=M U(t,0)J on a short interval. General identity for the first-order independent-bar structural class.",
+        "premises": [
+          "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/native-boundary-current.json",
+      "source_bridge_ref": "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/native-boundary-current-certificates.json",
+        "Lean/GUFormalization/NativeBoundaryCurrent.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_boundary_current_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "Mixed-boundary comparator and external-probe future-tail only; no physical selection or source/pillar verdict."
+    },
+    {
+      "id": "native-boundary-causality-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+      "tested_statement": "The terminal-matched bar extension responds to future coefficient changes even at fixed current state and barred record. The native upper-lower product has a nonzero -3 gamma04 block; the fixed-terminal full response also has a nonzero 114 gamma04 block. A causal current cannot be inferred from this one-history boundary functional. On-shell future-intervention transfer remains unbuilt.",
+      "signature": {
+        "object": "native-boundary-causality",
+        "carrier": "GUstar K95 same graph and mixed endpoint comparator; actual John coefficient directions at phase zero, arbitrary bounded smooth off-shell external control histories on the owned base-space interval. Not two on-shell connection histories with identical pasts.",
+        "convention": "K95 GUstar working member; physical source bridge conditional",
+        "class": "GUstar K95 same graph and mixed endpoint comparator; actual John coefficient directions at phase zero, arbitrary bounded smooth off-shell external control histories on the owned base-space interval. Not two on-shell connection histories with identical pasts.",
+        "premises": [
+          "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+          "explorations/conditional-build/native-graph-variation-2026-12-01.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/native-boundary-causality.json",
+      "source_bridge_ref": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/native-boundary-causality-certificates.json",
+        "Lean/GUFormalization/NativeBoundaryCurrent.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_boundary_causality_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "Mixed-boundary comparator and external-probe future-tail only; no physical selection or source/pillar verdict."
     }
   ]
 }

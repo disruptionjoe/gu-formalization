@@ -17,6 +17,14 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-01 — Mixed-endpoint current and native future-tail response
+
+[Result](explorations/conditional-build/native-boundary-current-2026-12-01.md) · [Evidence](lab/process/native-boundary-current.json). A canonical mixed-endpoint functional yields an exact full response and a unique terminal-matched dual extension on the owned graph. The previous initial-dual extension cannot also satisfy arbitrary fixed literal terminal bars; the actual John upper off-diagonal block is nonzero. No endpoint law or physical reality is source-selected.
+
+[Result](explorations/conditional-build/native-boundary-causality-2026-12-01.md) · [Evidence](lab/process/native-boundary-causality.json). The terminal-matched bar extension responds to future coefficient changes even at fixed current state and barred record. The native upper-lower product has a nonzero -3 gamma04 block; the fixed-terminal full response also has a nonzero 114 gamma04 block. A causal current cannot be inferred from this one-history boundary functional. On-shell future-intervention transfer remains unbuilt.
+
+No source, ledger or pillar change. Counter202 ordinary B; LC due203. Mixed endpoints give a coherent independent-bar response but do not select a physical adjoint and fail future-insensitivity in the unrestricted probe class. Park additional arbitrary endpoint/norm variants. Next compare a structural joint-Euler/current conservation and domain-compatibility discriminator against the ambient normal-jet/source-custody gate. Causal-record transfer specifically needs a physical current/state and allowed future-intervention map; do not invent a bath or interpret external probes as CW-admitted histories.
+
 ## 2026-12-01 — Simultaneous graph variation and actual-current reality
 
 [Result](explorations/conditional-build/native-graph-variation-2026-12-01.md) · [Evidence](lab/process/native-graph-variation.json). The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.

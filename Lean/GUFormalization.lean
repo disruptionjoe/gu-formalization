@@ -280,3 +280,5 @@ import GUFormalization.JointAdmissionDefects
 import GUFormalization.NativeGraphPreservation
 
 import GUFormalization.NativeGraphVariation
+
+import GUFormalization.NativeBoundaryCurrent

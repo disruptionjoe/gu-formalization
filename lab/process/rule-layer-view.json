@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "notice": "GENERATED READING AID — no authority or new acceptance. Query labels, grouping and suggested dependencies are editorial, not proved implications. OWNED means recorded at the source scope and grade, not SOURCE-selected physics. Mixed outcomes stay mixed. UNVERIFIED means this selector has no verified evidence, not that no candidate exists anywhere. Stored next tests are owner-local history, not current work selection.",
   "generator": "scripts/rule_layer_view.py",
-  "generator_sha256": "e9227b87b41d15b38806d8bbcf3c099392dd04c4ea9b4f3dc8b941732390095c",
+  "generator_sha256": "c8f718a3d6b2312d12042255b937345a139e5b16a69d70fb2dcf83f7818c3f41",
   "refresh": "python scripts/rule_layer_view.py --write; --check checks freshness. python scripts/research_context.py --rule-layers always reads live owners.",
   "coverage": "Curated seed queries plus cited successor results. Counts measure documentation coverage, not probability, completeness or scientific strength. No new ledger authority.",
   "layers": {
@@ -4325,6 +4325,56 @@
           "recorded_next_test_or_revival": "Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction; bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict or scheduled control change.",
           "recorded_kill": null,
           "sha256": "2b086af15f8959f5937cf5e6c1309bb762b6a4a16e3e79293cdc1521fa742389"
+        },
+        {
+          "path": "lab/process/native-boundary-current.json",
+          "selector": "/scientific_payload/outcomes",
+          "line": null,
+          "statement": {
+            "mixed_response": "ESTABLISHED exact -b P_T a with full Duhamel current and terminal-matched adjoint extension",
+            "simultaneous_endpoints": "RULED OUT old initial-dual law plus arbitrary fixed literal terminal bars for all histories; M C_R H nonzero",
+            "source_selection": "NOT MODELED / UNDETERMINED; inspected source loci select no endpoint/physical adjoint",
+            "physical_current": "NOT MODELED / UNDETERMINED; conditional response is not probability or causal record"
+          },
+          "status": "MIXED — read scope",
+          "three_state": "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED",
+          "status_basis": "multiple explicit owner outcomes; not collapsed",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "29dc9a072d1bc1d3bba66ec0aab1122fc2787450",
+          "recorded_scope": "GUstar K95 completed base-space member, existing imJ state graph, initial column u0=Ja and terminal row pT=bM; fixed density/time symbol, invertible P(t)=M U(t,0)J on a short interval. General identity for the first-order independent-bar structural class.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "SC-OP-04 and source p46 eq9.16-20 supply independent bars, not a physical adjoint or endpoint law. SC-META-52 leaves the ambient boundary problem open. This tests the owned K95 base-space member only."
+          },
+          "report": "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+          "recorded_next_test_or_revival": "Counter202 ordinary B; LC due203. Mixed endpoints give a coherent independent-bar response but do not select a physical adjoint and fail future-insensitivity in the unrestricted probe class. Park additional arbitrary endpoint/norm variants. Next compare a structural joint-Euler/current conservation and domain-compatibility discriminator against the ambient normal-jet/source-custody gate. Causal-record transfer specifically needs a physical current/state and allowed future-intervention map; do not invent a bath or interpret external probes as CW-admitted histories.",
+          "recorded_kill": null,
+          "sha256": "d8d7aca4a8d2912991b0b3e4184fa762df7016c5ac21f9e981ce9eee1aa62011"
+        },
+        {
+          "path": "lab/process/native-boundary-causality.json",
+          "selector": "/scientific_payload/outcomes",
+          "line": null,
+          "statement": {
+            "fixed_record_future_tail": "ESTABLISHED M C_R H X C_R J has block11,1=-3 gamma04",
+            "fixed_terminal_response": "ESTABLISHED M C_R C_R J has block0,1=114 gamma04",
+            "causal_identification": "RULED OUT unconditional future-insensitive current for this unrestricted external-probe boundary comparator",
+            "on_shell_transfer": "NOT MODELED / UNDETERMINED; actual source variation class is not a pair of on-shell histories agreeing in the past"
+          },
+          "status": "MIXED — read scope",
+          "three_state": "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED",
+          "status_basis": "multiple explicit owner outcomes; not collapsed",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "29dc9a072d1bc1d3bba66ec0aab1122fc2787450",
+          "recorded_scope": "GUstar K95 same graph and mixed endpoint comparator; actual John coefficient directions at phase zero, arbitrary bounded smooth off-shell external control histories on the owned base-space interval. Not two on-shell connection histories with identical pasts.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "SC-OP-04 and source p46 eq9.16-20 supply independent bars, not a physical adjoint or endpoint law. SC-META-52 leaves the ambient boundary problem open. This tests the owned K95 base-space member only."
+          },
+          "report": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+          "recorded_next_test_or_revival": "Counter202 ordinary B; LC due203. Mixed endpoints give a coherent independent-bar response but do not select a physical adjoint and fail future-insensitivity in the unrestricted probe class. Park additional arbitrary endpoint/norm variants. Next compare a structural joint-Euler/current conservation and domain-compatibility discriminator against the ambient normal-jet/source-custody gate. Causal-record transfer specifically needs a physical current/state and allowed future-intervention map; do not invent a bath or interpret external probes as CW-admitted histories.",
+          "recorded_kill": null,
+          "sha256": "93e426abc6ebe7dbea4587f7614542e347c1dab39395413c73ad8598cdbb13f9"
         }
       ],
       "evidence_complete": true,
@@ -4342,6 +4392,18 @@
           "positive_bare_current": "RULED OUT common nonzero phase and positive-definite coefficient pairing for both quadratures on all1536 shared coordinates",
           "corrected_response": "NOT MODELED / UNDETERMINED; full action correction is not the bare current",
           "source_generation_prediction": "NOT MODELED / UNDETERMINED; no family grading or data-facing coupling"
+        },
+        {
+          "mixed_response": "ESTABLISHED exact -b P_T a with full Duhamel current and terminal-matched adjoint extension",
+          "simultaneous_endpoints": "RULED OUT old initial-dual law plus arbitrary fixed literal terminal bars for all histories; M C_R H nonzero",
+          "source_selection": "NOT MODELED / UNDETERMINED; inspected source loci select no endpoint/physical adjoint",
+          "physical_current": "NOT MODELED / UNDETERMINED; conditional response is not probability or causal record"
+        },
+        {
+          "fixed_record_future_tail": "ESTABLISHED M C_R H X C_R J has block11,1=-3 gamma04",
+          "fixed_terminal_response": "ESTABLISHED M C_R C_R J has block0,1=114 gamma04",
+          "causal_identification": "RULED OUT unconditional future-insensitive current for this unrestricted external-probe boundary comparator",
+          "on_shell_transfer": "NOT MODELED / UNDETERMINED; actual source variation class is not a pair of on-shell histories agreeing in the past"
         }
       ],
       "status": "MIXED — read scope",
@@ -4364,6 +4426,16 @@
         {
           "owner": "matrix",
           "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/priority_direction_history/native_boundary_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/priority_direction_history/native_boundary_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
           "pointer": "/moving_view_current_2026_11_29/evidence/0"
         },
         {
@@ -4390,6 +4462,26 @@
           "owner": "matrix",
           "path": "lab/process/action-constraint-matrix.json",
           "pointer": "/bet_2plus1_graph_current_reality_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_boundary_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_boundary_current_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_boundary_causality_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_boundary_causality_2026_12_01/evidence/1"
         },
         {
           "owner": "progress",
@@ -4409,12 +4501,32 @@
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/native_boundary_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/recurring_structural_findings/native_boundary_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
           "pointer": "/dependencies/113/ref"
         },
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/dependencies/115/ref"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/dependencies/117/ref"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/dependencies/119/ref"
         },
         {
           "owner": "progress",
@@ -4445,6 +4557,26 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/bet_2plus1_graph_current_reality_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_boundary_current_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_boundary_current_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_boundary_causality_2026_12_01/evidence/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/native_boundary_causality_2026_12_01/evidence/1"
         }
       ]
     },
@@ -10029,6 +10161,12 @@
     "explorations/conditional-build/moving-view-current-2026-11-29.md": {
       "sha256": "d1f24bad638b5183b0108a9ec5bb7cde278bbcb3491ea8763b2ffe094d41ab55"
     },
+    "explorations/conditional-build/native-boundary-causality-2026-12-01.md": {
+      "sha256": "a1b294d7d7e2bfe067c5b06a5f86a6504652980d4aadee54ad16087a530eac36"
+    },
+    "explorations/conditional-build/native-boundary-current-2026-12-01.md": {
+      "sha256": "ea207066005ae820c2f43393dba523e4c97b40f66582b267082ce638fe068c55"
+    },
     "explorations/conditional-build/native-graph-variation-2026-12-01.md": {
       "sha256": "f70fb599a45aa24827e1e546517bc5c4619a0fe4b1f53316baee5b987a363347"
     },
@@ -10063,7 +10201,7 @@
       "sha256": "97056c6c26e42b01695a41813f7c97539a4b7aa9c7f0f28ff84871282d785c89"
     },
     "lab/process/action-constraint-matrix.json": {
-      "sha256": "1fcd28753d1d4a8e62c102791cd6fa4803bf2f315d3765ef4a276f18510234ee"
+      "sha256": "bfbf09717e2ad3c3850904a3a8a72fbccc43caceb3316a5e2c20336da2c70d22"
     },
     "lab/process/arrow-admissibility-observer-bit.json": {
       "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"
@@ -10252,7 +10390,7 @@
       "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
     },
     "lab/process/falsification-progress-map.json": {
-      "sha256": "cb0c2d1389badcf4ff2becae99e2cc871cb2880eec4727e7f60ab6b1909c3792"
+      "sha256": "92de822ad82ef872c666df56aa5b7e9fb66c508cacbd9ccd94a4d81756c31079"
     },
     "lab/process/fermion-instability-origin.json": {
       "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
@@ -10283,6 +10421,12 @@
     },
     "lab/process/moving-view-current.json": {
       "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437"
+    },
+    "lab/process/native-boundary-causality.json": {
+      "sha256": "93e426abc6ebe7dbea4587f7614542e347c1dab39395413c73ad8598cdbb13f9"
+    },
+    "lab/process/native-boundary-current.json": {
+      "sha256": "d8d7aca4a8d2912991b0b3e4184fa762df7016c5ac21f9e981ce9eee1aa62011"
     },
     "lab/process/native-graph-variation.json": {
       "sha256": "c35c9f944b457fe4dd4f301ecf12f34dd0d23e6fcf87d7b49ebdf4c372d181ed"

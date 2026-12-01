@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checks": 16,
+  "check_names": [
+    "first positive-frequency mode",
+    "first negative-frequency mode",
+    "conjugate reality",
+    "same-mode quadratic residual 0",
+    "same-mode quadratic residual 1",
+    "same-mode quadratic residual 2",
+    "mixed zero-frequency force vanishes",
+    "quadratic conjugate reality",
+    "native future-tail whole witness block",
+    "native full fixed-terminal response block",
+    "history control same current state",
+    "history control same current bar restriction",
+    "history control future-dependent insertion",
+    "history control corrected full response nonzero",
+    "compatible insertion control",
+    "mixed Hessian symmetry"
+  ],
+  "native_tail_witness": {
+    "block": [
+      11,
+      1
+    ],
+    "blade17": "-3"
+  },
+  "fixed_terminal_witness": {
+    "block": [
+      0,
+      1
+    ],
+    "blade17": "114"
+  },
+  "scope": "K95 actual John event insertion directions, arbitrary bounded off-shell external control variations. Does not assert two full on-shell connection histories agree in the past.",
+  "probe_sha256": "51d046e5cbd92798ab266cb0c374c0febb6dde2b9941e941ca276040aae71db3",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/native_graph_variation_probe.py": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352"
+  }
+}

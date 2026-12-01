@@ -1,0 +1,71 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "29dc9a072d1bc1d3bba66ec0aab1122fc2787450",
+  "report": "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+  "probes": [
+    "tests/program-focus/native_boundary_current_probe.py"
+  ],
+  "certificates": [
+    "lab/process/native-boundary-current-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "A canonical mixed-endpoint functional yields an exact full response and a unique terminal-matched dual extension on the owned graph. The previous initial-dual extension cannot also satisfy arbitrary fixed literal terminal bars; the actual John upper off-diagonal block is nonzero. No endpoint law or physical reality is source-selected.",
+    "class_covered": "GUstar K95 completed base-space member, existing imJ state graph, initial column u0=Ja and terminal row pT=bM; fixed density/time symbol, invertible P(t)=M U(t,0)J on a short interval. General identity for the first-order independent-bar structural class.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-OP-04 and source p46 eq9.16-20 supply independent bars, not a physical adjoint or endpoint law. SC-META-52 leaves the ambient boundary problem open. This tests the owned K95 base-space member only."
+    },
+    "next_condition": "Counter202 ordinary B; LC due203. Mixed endpoints give a coherent independent-bar response but do not select a physical adjoint and fail future-insensitivity in the unrestricted probe class. Park additional arbitrary endpoint/norm variants. Next compare a structural joint-Euler/current conservation and domain-compatibility discriminator against the ambient normal-jet/source-custody gate. Causal-record transfer specifically needs a physical current/state and allowed future-intervention map; do not invent a bath or interpret external probes as CW-admitted histories.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Global indefinite state, partial/moving views and same imJ shared graph. No individual autonomy; endpoint laws explicitly conditioned.",
+    "property_layer": "Shared coefficient action/current; physical positivity and causal record map unselected.",
+    "close_match": "Mixed endpoint generating function versus causal readout; source four independent fields do not choose either boundary or physical reality.",
+    "linkage": "Same U,M,J,H,X and John upper/lower blocks give full action response, endpoint mismatch and future-tail detection. No K1/K3/K4 physical closure.",
+    "steering_origin": "Joe Go continuing the source-supported bar/boundary gate after native-graph-variation.",
+    "reuse_delta": "New complete mixed-endpoint response and native future-tail products; old curvature/trace and generic history warning reused.",
+    "cost_calibration": {
+      "predicted": "Two substantive same-object discriminators and dependent physical-export classification",
+      "actual": "Exact native/control certificates, finite Lean core, two specialist and hostile reviews; source/physical intervention bridge remains."
+    },
+    "outcomes": {
+      "mixed_response": "ESTABLISHED exact -b P_T a with full Duhamel current and terminal-matched adjoint extension",
+      "simultaneous_endpoints": "RULED OUT old initial-dual law plus arbitrary fixed literal terminal bars for all histories; M C_R H nonzero",
+      "source_selection": "NOT MODELED / UNDETERMINED; inspected source loci select no endpoint/physical adjoint",
+      "physical_current": "NOT MODELED / UNDETERMINED; conditional response is not probability or causal record"
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_native_exact_internal_review_Lean_finite_core",
+    "checks": 23,
+    "review": "lab/process/hostile-reviews/2026-12-01-boundary-current-review.md",
+    "ceiling": "Native coefficients exact-probe checked; Lean finite endpoint/split/current/symmetric-kernel core only. No full propagator, action, PDE or physical causality formalization.",
+    "lean_finite_statements": 7,
+    "report_sha256": "ea207066005ae820c2f43393dba523e4c97b40f66582b267082ce638fe068c55",
+    "probe_sha256": "5249c0eabf11bc0c6d5c9ba7bab37376f936335071aac8be68a247c2245fbc76",
+    "certificate_sha256": "06ff539988a1d745aed023776da211b207c1a9a201f3aacbb99bb4291fcf17d9",
+    "lean_sha256": "a7e7031232b6c865f949acb2f67f0fbe91731d2f18c559d42b5a8b7af70b41f4",
+    "review_disposition": "ACCEPT after precision and reproducibility corrections",
+    "review_corrections": [
+      "Weak dual evolution and explicit shared smooth/H1 core",
+      "Prescribed coefficient histories distinguished from source-required histories",
+      "Terminal dual evolution distinguished from physical adjoint",
+      "Off-shell future probes separated from coupled CW-admitted histories",
+      "Fixed-current-row and fixed-terminal-row protocols kept distinct"
+    ],
+    "lean_command": "lake env lean -j1 <isolated>/Lean/GUFormalization/NativeBoundaryCurrent.lean",
+    "axiom_receipt": "Structural finite cores: propext, Quot.sound; symmetric-kernel lemma propext. No sorry/custom axioms.",
+    "review_sha256": "021e8d95edc19cb5cef09e8ecd329d2e675c19af9f60c925548061f7f82d41ff",
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "same three prior defects, none new",
+        "reverse_scaffold_direction_audit": "pre-existing missing literal active-control sentence"
+      }
+    }
+  },
+  "lean": "Lean/GUFormalization/NativeBoundaryCurrent.lean"
+}

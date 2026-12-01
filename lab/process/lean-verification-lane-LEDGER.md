@@ -923,3 +923,7 @@ bicategory, ambidexterity or Mackey 2-functor is inferred.
 ## 2026-12-01 — Native graph variation finite core
 
 `Lean/GUFormalization/NativeGraphVariation.lean`: six finite pullback/endpoint/conjugation/common-phase and rational-witness statements. Native traces/curvature and analytic differentiation are separately exact-checked/reviewed; no full Hermitian-similarity, PDE or physical action formalization. Evidence: `lab/process/native-graph-variation.json`, `lab/process/bet-2plus1-graph-current-reality.json`.
+
+## 2026-12-01 — Native boundary-current finite core
+
+`Lean/GUFormalization/NativeBoundaryCurrent.lean`: seven finite split/endpoint/current/symmetric-kernel and rational-witness statements. Native coefficients and analytic identities separately checked/reviewed; no full PDE, action or physical causality formalization. Evidence: `lab/process/native-boundary-current.json`, `lab/process/native-boundary-causality.json`.

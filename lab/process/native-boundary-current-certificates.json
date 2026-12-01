@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "checks": 23,
+  "check_names": [
+    "first positive-frequency mode",
+    "first negative-frequency mode",
+    "conjugate reality",
+    "same-mode quadratic residual 0",
+    "same-mode quadratic residual 1",
+    "same-mode quadratic residual 2",
+    "mixed zero-frequency force vanishes",
+    "quadratic conjugate reality",
+    "native terminal-bar mismatch block",
+    "initial barred restriction annihilates H",
+    "mixed dual left inverse",
+    "mixed final bar equals literal M",
+    "mixed dual adjoint transport",
+    "old extension differs at final endpoint",
+    "mixed initial extension depends on future endpoint",
+    "initial-column solution",
+    "final-row adjoint solution",
+    "restricted barred coordinate",
+    "mixed row reconstruction",
+    "on-shell generating function",
+    "full source response a",
+    "full source response b",
+    "full source response c"
+  ],
+  "bar_endpoint_witness": {
+    "block": [
+      11,
+      0
+    ],
+    "blade195": "12"
+  },
+  "scope": "K95 same moving graph; arbitrary independent initial column and terminal row data with the canonical mixed endpoint term. Comparator, not source-selected boundary.",
+  "probe_sha256": "5249c0eabf11bc0c6d5c9ba7bab37376f936335071aac8be68a247c2245fbc76",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/native_graph_variation_probe.py": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352",
+    "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+  }
+}
