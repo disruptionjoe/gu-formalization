@@ -271,3 +271,7 @@ consequences through ordinary gravity or other derived sectors.
   the first prerequisite of pushability; adding an actuator cannot substitute
   for it. A specified joint Euler map revives coupled admission. Absent that
   map, use the due discovery bet rather than assert missing means impossible.
+
+## Tilt-block clarification
+
+The [tilt-block annotation](tilt-block-annotation-2026-12-01.md) identifies the first kernel as so(6,1) fixing the three time-space metric directions, with exact equal-negative-weight controls checked against `50bc4e22a`. It does not select a trace-only physical mode or classify discrete stabilizers. The coupled-response hint is conditional future guidance, not a priority, gauge or physical-mode verdict.
