@@ -550,6 +550,7 @@ def main(argv=None):
     query.add_argument("--claim", help="Exact SC-ID; show its registered polarity and source custody")
     query.add_argument("--reuse", metavar="QUERY", help="Exact indexed report ID, otherwise literal case-insensitive text search")
     query.add_argument("--progress-map", action="store_true", help="Read the linked six-pillar/three-layer map and check its pinned dependency hashes")
+    query.add_argument("--rule-layers", action="store_true", help="Generate the live rule-layer reading view from source owners; read-only")
     parser.add_argument("--hypothesis", metavar="JSON_PATH", help="Compare explicit signature and optional verifier declarations; requires --reuse")
     parser.add_argument("--check-cache", action="store_true", help="Hash declared cache artifacts only; never execute the verifier; requires --reuse")
     parser.add_argument("--history", action="store_true", help="Also show full dated focus provenance and explicitly historical lead text")
@@ -557,6 +558,11 @@ def main(argv=None):
     if (args.hypothesis or args.check_cache) and args.reuse is None:
         parser.error("--hypothesis and --check-cache require --reuse")
     try:
+        if args.rule_layers:
+            from rule_layer_view import build
+            view = build(ROOT)
+            print(json.dumps(view, indent=2, ensure_ascii=False, default=str))
+            return 1 if view["warnings"] else 0
         if args.progress_map:
             data = json.loads(repository_ref(ROOT, PROGRESS_MAP).read_text(encoding="utf-8"))
             head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True, check=False)
