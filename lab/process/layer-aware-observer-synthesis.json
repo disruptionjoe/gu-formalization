@@ -2578,5 +2578,103 @@
       "ceiling": "Source fixture reproduction only; no GU cohomology/positivity/record theorem or physical mechanism tested."
     },
     "linkage": "Owned GU record maps/defects, arrow audit and current/positivity questions acquire comparator references, not new consequences. Physical map and shared-domain requirements remain NOT MODELED / UNDETERMINED. Tier C has revival inputs only."
+  },
+  "graph_preservation_comparator": {
+    "status": "comparator_proposal",
+    "type": "comparator",
+    "track": "GU*",
+    "tier": "T3",
+    "scientific_credit": 0,
+    "basis_revision": "87bdfddcad2113d0178477c2589121f0a56fdaf8",
+    "steering_origin": "Joe direct chat 2026-11-30: invariant-manifold spectral-gap/dichotomy comparator alongside99ebe1ea section5; no new scientific run requested here.",
+    "statement": "Compare native graph preservation with invariant-manifold criteria, separately from attraction, graph transversality, physical selection and positivity. The actual interaction/domain tangency test remains primary.",
+    "class_covered": "K95 completed complex E1920 coefficient member and its announced John histories at held perturbative orders, with the required base-mode enlargement. M has1536 coordinates and ker M has384 per coefficient. This annotation does not compute their generator blocks or spectra. Abstract graph algebra is signature-independent; native applicability remains K95-specific.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "No source-selected graph, joint physical state/domain or positive current. Literature criteria do not select a physical rule, fix the common-background bridge or transfer to K77."
+    },
+    "routing_notice": "GU-COMPARATOR-ROUTING — scope before inference. INTERNAL_STRUCTURAL_ONLY: invariant-manifold and spectral-gap comparators bind their explicit analytic hypotheses, not the printed source without a typed bridge.",
+    "owned_references": [
+      {
+        "commit": "99ebe1ea4",
+        "path": "explorations/conditional-build/joint-admission-defects-2026-11-30.md",
+        "locus": "sections4-5; graph criterion and native next gate",
+        "sha256": "21985b3e4a751cf0123533ba4fc8c9f694131f347688be573ac9d214ec11e2df"
+      },
+      {
+        "commit": "8437fd0e",
+        "path": "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+        "locus": "section3; certified O8/F clusters, not the M/kernel split",
+        "sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268"
+      },
+      {
+        "commit": "8f618ab8",
+        "path": "explorations/conditional-build/fermion-instability-origin-2026-11-29.md",
+        "locus": "completed principal versus lower-order growth and domain limits",
+        "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c"
+      }
+    ],
+    "rate_custody": {
+      "owned": "8437fd0e certifies four-dimensional growing/decaying invariant subspaces in O8 at k=+/-1 and |epsilon|<=1e-9, with real parts near +/-0.73493205418446 (disk radius<0.000613). At zero coupling F sees neither cluster and its reduced generator has imaginary spectrum. The paper already uses this spectral separation.",
+      "classification_at_owned_scope": "Separation of those clusters from the imaginary F spectrum is present; their positive-real branch has the wrong direction for forward attraction of a putative F-based graph that leaves it transverse. This does not classify the whole O8 spectrum, establish a normally hyperbolic graph, or exclude invariant saddle/repelling graphs.",
+      "no_transfer": "O8/F is not the shared M=(F,FN4,...,FN13,nu) decomposition. These invariant subspaces are certified in the O8 record, not as an invariant eigenvector lift to E1920. Do not insert0.735 as an eigenvalue of D_h or infer a spectral gap for the384-dimensional ker M. The old constant C4(T45) control is off-shell; use actual John histories for the native gate.",
+      "units": "Dimensionless held normalization; no physical time/expansion-rate comparison follows."
+    },
+    "literature": [
+      {
+        "type": "LITERATURE",
+        "citation": "Jaap Eldering, Persistence of noncompact normally hyperbolic invariant manifolds in bounded geometry (2012), Definition3.1, Theorem3.2 and Corollary3.3.",
+        "url": "https://arxiv.org/html/1205.2753v1",
+        "verified_scope": "Normal hyperbolicity needs invariant tangent/stable/unstable bundles, uniform exponential estimates and normal domination. Smoothness uses an r-dependent domination condition. Theorem3.2 specifically assumes an empty unstable bundle and bounded geometry/uniform regularity; do not apply that theorem to a saddle. Corollary3.3 handles time-dependent perturbations under the same assumptions.",
+        "application": "Fenichel/Hadamard-Perron comparator family, not a transferred GU theorem. No fast-slow parameter or compact NHIM has been supplied by the numerical rate alone."
+      },
+      {
+        "type": "LITERATURE",
+        "citation": "Sergey Zelik, Inertial manifolds and finite-dimensional reduction for dissipative PDEs, arXiv:1303.4457, sections2.1-2.4, Theorem2.1 and Remarks2.13-2.14.",
+        "url": "https://arxiv.org/html/1303.4457",
+        "verified_scope": "The standard semilinear parabolic theorem uses positive self-adjoint A with compact inverse, globally Lipschitz F of constant L, and lambda_(N+1)-lambda_N>2L. It supplies an invariant graph with exponential tracking. Generalizations require their own evolution estimates, not just separated eigenvalues.",
+        "application": "The standard parabolic theorem is not yet applicable. Remark2.14 allows other operator classes, including hyperbolic ones, only with their required dichotomy/resolvent bounds; lack of parabolicity alone is not a no-go. Growth along an inertial manifold is allowed (Remark2.13); attraction concerns transverse error. An auxiliary positive operator norm is not the GU physical pairing."
+      }
+    ],
+    "pending_diagnostic": {
+      "prerequisite": "Fix G(t), common invariant domain, finite perturbative/mode scope or function space, auxiliary norm, time interval and announced interaction. Extend M,J,H,E_H modewise; do not assume one Fourier mode closes. Keep A=M G J, B=M G H, C=E_H G J and D_h=E_H G H in the fixed coordinates u=Jv+Hz.",
+      "direct_gate": "For a candidate Q, compute R_Q=C+D_h Q-Q A-Q B Q-Qprime. Vanishing is the graph-tangency condition of99ebe1ea eq7. Moving coordinate maps require their extra derivative terms. Do not search another stationary seed family.",
+      "transverse_and_base": "If R_Q=0, eta=z-Qv satisfies etaprime=(D_h-QB)eta, while vprime=(A+BQ)v+B eta. Compare the transverse evolution D_h-QB with the tangent evolution A+BQ; D_h and A alone need not be the relevant rates once Q is nonzero.",
+      "graph_variation": "For perturbations of Q, the linearized Riccati operator is DeltaQprime=(D_h-QB)DeltaQ-DeltaQ(A+BQ). Assess resonances/Sylvester separation and nonnormal bounds on this operator where a frozen autonomous reduction is justified.",
+      "time_dependent_case": "For actual time-dependent John coefficients use evolution-family/exponential-dichotomy bounds; instantaneous eigenvalues are only diagnostics. Report uniformity over admitted modes/couplings and the exact interval. No all-time claim from finite-time existence, sampled spectra or one momentum.",
+      "graph_chart": "For transported initial graph Q0, W(t)=U(t,t0)(J+H Q0), Q(t)=E_H W(t)[M W(t)]^(-1) only while M W(t) is invertible. Bound that inverse and Q on the owned interval; a persisting invariant subspace need not remain a bounded graph over the prescribed record M.",
+      "theorem_gate": "Name the theorem and all supplied assumptions: invariant splitting, domination/dichotomy constants, smallness of interaction versus resolvent bounds, smoothness, compactness/uniformity or parabolic smoothing if needed. A center manifold is not automatically attracting; an inertial manifold requires tracking. Forward growth can support an unstable bundle rather than fast slaving."
+    },
+    "reporting_criterion": {
+      "gap_present": "Certified separation/dichotomy in the declared norm/domain; give constants and time direction, transversality and remaining theorem assumptions. Existence, robustness, smoothness and attraction are separate conclusions.",
+      "gap_absent": "A required separation/domination bound fails or a resonance is proved. This loses that sufficient theorem, not necessarily the graph; the direct tangency test may still pass.",
+      "wrong_direction": "A separated transverse growing bundle defeats forward attraction if retained transverse; invariant saddle or repelling graphs may still exist. This can coexist with gap_present.",
+      "undetermined_or_not_applicable": "Operator/domain, invariant splitting, rate bounds or theorem-specific hypotheses are missing. Never report absent merely because a certificate was not obtained.",
+      "record_fields": [
+        "generator/domain/interaction and coefficient order",
+        "tangency residual",
+        "gap or dichotomy constants and proof/control",
+        "direction: attracting/repelling/saddle/undetermined",
+        "M-chart transversality and bounded readout interval",
+        "criterion applicability and exact unmet hypothesis",
+        "K95 scope; source bridge; no physical positivity inference"
+      ]
+    },
+    "calibration_controls": [
+      "xprime=0, yprime=-y: invariant y=0 and forward-attracting transverse gap.",
+      "xprime=0, yprime=y: same absolute rate separation and invariant y=0, but forward-repelling.",
+      "xprime=0, yprime=0: y=0 invariant despite no hyperbolic gap.",
+      "xprime=0, yprime=x: Qprime=1 for linear y=Q(t)x; no stationary linear graph, but a locally finite moving graph Q=t exists. Missing stationary invariance is not missing finite-time transport."
+    ],
+    "three_state": {
+      "ESTABLISHED": "Attribution of99ebe1ea graph criterion and8437fd0e limited cluster separation, with exact comparator formulas/controls; no new GU spectral result.",
+      "RULED_OUT": "No new exclusion. The0.735 cluster cannot be identified with the pending M/kernel rate from the existing certificate alone.",
+      "NOT_MODELED_UNDETERMINED": "Native M-based gap/dichotomy classification, invariant physical graph, forward attraction, global bounded readout, current descent and physical positivity."
+    },
+    "next_condition": "Alongside priority2 native preservation after the due LC slot, report direct invariance and the applicable gap/direction/unknown classification on the same generator and domain. Current/compatible positivity then combined compatibility keep their order.",
+    "kill_condition": "Comparator applicability fails if its hypotheses cannot be supplied; a native graph exclusion needs its own direct witness/review, not failure of a sufficient criterion.",
+    "linkage": "Uses M,J,H,E_H and the actual interaction generator already needed by admission/preservation. Could explain bounded readout or instability at that scope; delivers no physical norm/current, commit, Einstein scale or selected domain.",
+    "priority_effect": "None: scientific counter195, due LC and existing priority2-4 unchanged.",
+    "validation": "T3 reference and exact algebra/control checks plus generated-reader/routing gates only. Native spectrum, new graph and PDE theorem not run or claimed."
   }
 }
