@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: d3980683dcd6286d783248690c6e8ff6be899524
+revision_basis: f2ef793840d072836d24136b6e6a4f2d8bddd4da
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -245,6 +245,45 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+native_graph_variation_2026_12_01:
+  status: accepted_internal_T1
+  actual_delta: "The simultaneous pullback is exact, but its chosen dual extension has nonzero native\
+    \ parameter curvature at order t\xB2. It cannot be flattened by record coordinates. Fixed original\
+    \ endpoints also constrain connection variations; a physical current requires the full varied domain/bar\
+    \ and boundary prescription."
+  source_bridge:
+    status: conditional
+    reason: Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator,
+      transported domain/dual extension and physical reality law are not source-selected.
+  evidence:
+  - explorations/conditional-build/native-graph-variation-2026-12-01.md
+  - lab/process/native-graph-variation.json
+  next: Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction;
+    bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only
+    or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including
+    the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific
+    action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict
+    or scheduled control change.
+  verdict_effect: No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.
+bet_2plus1_graph_current_reality_2026_12_01:
+  status: accepted_internal_T1
+  actual_delta: The two compressed actual John quadratures have trace squares 492032 and -7254784/9. No
+    positive definite pairing and common nonzero phase can make both bare currents real on all1536 shared
+    coordinates. The full action-corrected response remains open.
+  source_bridge:
+    status: conditional
+    reason: Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator,
+      transported domain/dual extension and physical reality law are not source-selected.
+  evidence:
+  - explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md
+  - lab/process/bet-2plus1-graph-current-reality.json
+  next: Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction;
+    bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only
+    or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including
+    the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific
+    action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict
+    or scheduled control change.
+  verdict_effect: No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.
 bet_cosmology_uniform_envelope_2026_12_01:
   status: internal_T2_reviewed
   actual_delta: A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave

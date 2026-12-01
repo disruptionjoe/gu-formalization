@@ -16,6 +16,14 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-01 — Simultaneous graph variation and actual-current reality
+
+[Result](explorations/conditional-build/native-graph-variation-2026-12-01.md) · [Evidence](lab/process/native-graph-variation.json). The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.
+
+[Result](explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md) · [Evidence](lab/process/bet-2plus1-graph-current-reality.json). The two compressed actual John quadratures have trace squares 492032 and -7254784/9. No positive definite pairing and common nonzero phase can make both bare currents real on all1536 shared coordinates. The full action-corrected response remains open.
+
+No source, ledger or pillar change. Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction; bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict or scheduled control change.
+
 ## 2026-12-01 — Uniform propagation, moving admission and dual-current limit
 
 [Result](explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md) · [Evidence](lab/process/bet-cosmology-uniform-envelope.json). A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.

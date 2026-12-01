@@ -573,3 +573,7 @@ replacement for `lake build` or targeted standalone Lean checks.
 ## 2026-12-01 — Native graph and dual-current finite core
 
 `GUFormalization/NativeGraphPreservation.lean`: six finite chart/reconstruction/tangency/annihilator and rational-witness statements. Native Clifford polynomial and analytic propagation estimates are separately checked/reviewed, not Lean PDE-certified. Evidence: `lab/process/native-graph-preservation.json`, `lab/process/native-graph-current.json`.
+
+## 2026-12-01 — Native graph variation finite core
+
+`GUFormalization/NativeGraphVariation.lean`: six finite pullback/endpoint/conjugation/common-phase and rational-witness statements. Native traces/curvature and analytic differentiation are separately exact-checked/reviewed; no full Hermitian-similarity, PDE or physical action formalization. Evidence: `lab/process/native-graph-variation.json`, `lab/process/bet-2plus1-graph-current-reality.json`.

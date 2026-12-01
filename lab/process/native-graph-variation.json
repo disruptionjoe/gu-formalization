@@ -1,0 +1,73 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "f2ef793840d072836d24136b6e6a4f2d8bddd4da",
+  "report": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+  "probes": [
+    "tests/program-focus/native_graph_variation_probe.py"
+  ],
+  "certificates": [
+    "lab/process/native-graph-variation-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+    "class_covered": "GUstar K95 completed base-space member, actual first John quadrature histories, the existing imJ seed and E=P M U^-1 dual extension; short uniform graph interval. Not all bar extensions or joint source actions.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator, transported domain/dual extension and physical reality law are not source-selected."
+    },
+    "next_condition": "Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction; bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict or scheduled control change.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Same moving imJ shared graph and one transported dual extension; partial/moving views and global indefinite states allowed. No autonomous individual or global positive observer.",
+    "property_layer": "Shared restricted action and coefficient current; physical norm/bar and native quotient-view agreement remain unselected.",
+    "close_match": "Canonical one-form pullback / parameter curvature; positive Hermitian similarity for the separate bare-current test.",
+    "linkage": "Same M/J/H/X,U,P and actual John histories serve local evolution, dual/current variation, endpoint compatibility and the common-phase trace test. No K1, K3 or K4 physical closure.",
+    "steering_origin": "Joe Go continuing the previously identified simultaneous state/bar/current gate, with native LC cadence.",
+    "reuse_delta": "Explicit native parameter curvature and endpoint consequence; actual John trace obstruction replaces off-shell proxy. Generic history-dependence warning reused without new credit.",
+    "cost_calibration": {
+      "predicted": "Two substantive same-object discriminators plus dependent compatibility synthesis",
+      "actual": "Exact native/finite controls, finite Lean core and three internal reviews; physical action/domain remains conditional."
+    },
+    "outcomes": {
+      "action_pullback": "ESTABLISHED exact for the held independent-bar first-order class",
+      "parameter_correction": "ESTABLISHED Gamma=E dL; actual John curvature nonzero at order t\u00b2",
+      "flattening": "RULED OUT by record coordinates in the transported extension; different extensions remain open",
+      "endpoints": "RULED OUT arbitrary fixed-original-endpoint variations within the graph on every admitted state",
+      "physical_current": "NOT MODELED / UNDETERMINED; source bar/domain/boundary and joint bosonic constraints unselected"
+    }
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_native_exact_internal_review_Lean_finite_core",
+    "checks": 25,
+    "review": "lab/process/hostile-reviews/2026-12-01-native-variation-review.md",
+    "ceiling": "Native coefficients exact-probe checked; Lean finite pullback/endpoint/conjugation/phase core only. No Lean PDE, full Hermitian-similarity or source action proof.",
+    "lean_finite_statements": 6,
+    "report_sha256": "f70fb599a45aa24827e1e546517bc5c4619a0fe4b1f53316baee5b987a363347",
+    "probe_sha256": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352",
+    "certificate_sha256": "a3518ab646567bb57a8e54f8f9f6ae40e02cd9fea0e705f91ce85e4e0d9addd1",
+    "lean_sha256": "18fad07be6203ad1127b72b2238e6a76f24be36544c32344f67db0f8646a72da",
+    "review_disposition": "ACCEPT after precision and reproducibility corrections",
+    "review_corrections": [
+      "Explicit \u00b1f real histories; same-mode quadratic corrections and conjugation directly checked",
+      "Full curvature witness block equality, corrected blade labels",
+      "Common spatial dual/H1 core and weak evolution convention",
+      "E is a left inverse of L; right inverse of dual restriction",
+      "Trace numbers localized to t=x=0",
+      "Extension-dependent curvature and all-state endpoint quantifier retained"
+    ],
+    "lean_command": "lake env lean -j1 <isolated>/Lean/GUFormalization/NativeGraphVariation.lean",
+    "axiom_receipt": "Structural finite cores: propext, Quot.sound. Scalar phase contradiction additionally Classical.choice; no sorry/custom axioms.",
+    "review_sha256": "88000ceb3cd12615f9585a01775846bf438125e06ed0927696f5b58344b956d5",
+    "process_gates": {
+      "passed": 8,
+      "unchanged_baseline_failures": {
+        "typed_carrier_declaration_audit": "same three prior defects, none new",
+        "reverse_scaffold_direction_audit": "pre-existing missing literal active-control sentence"
+      }
+    }
+  },
+  "lean": "Lean/GUFormalization/NativeGraphVariation.lean"
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "checks": 25,
+  "check_names": [
+    "first positive-frequency mode",
+    "first negative-frequency mode",
+    "conjugate reality",
+    "same-mode quadratic residual 0",
+    "same-mode quadratic residual 1",
+    "same-mode quadratic residual 2",
+    "mixed zero-frequency force vanishes",
+    "quadratic conjugate reality",
+    "both coefficient vertices nonzero",
+    "record graph split",
+    "native endpoint witness",
+    "native curvature witness gamma078",
+    "native curvature witness gamma178",
+    "full native curvature witness block",
+    "split-independent expression for curvature",
+    "control dual left inverse",
+    "control literal chart",
+    "primal tangency action identity",
+    "dual tangency action identity",
+    "control curved extension",
+    "reduced variation a",
+    "reduced variation b",
+    "reduced variation c",
+    "endpoint normal motion despite unchanged literal record",
+    "alternative extension flat control"
+  ],
+  "real_history_admission": {
+    "double_frequency_denominator": "58475520",
+    "positive_correction_terms": 59,
+    "mixed_correction_terms": 0
+  },
+  "native_curvature": {
+    "block": [
+      5,
+      4
+    ],
+    "blade385": "-11/2",
+    "blade386": "-11/6",
+    "nonzero_blocks": 99
+  },
+  "endpoint_witness": {
+    "block": [
+      0,
+      1
+    ],
+    "blade210": "1/48"
+  },
+  "scope": "K95 actual first John quadratures, fixed transported imJ seed and E=P M U^-1. Curvature is extension-dependent, not a source invariant.",
+  "probe_sha256": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/native_graph_current_probe.py": "f1de42f192c945683c031a7168dda485edcb31b4535739ce34a8cfc3739da020",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  }
+}

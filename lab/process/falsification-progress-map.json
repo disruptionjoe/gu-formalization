@@ -235,6 +235,16 @@
         "lab/process/native-graph-preservation.json",
         "lab/process/native-graph-current.json"
       ]
+    },
+    "native_variation_2026_12_01": {
+      "scope": "Conditional K95 same graph/transported dual and actual John quadratures",
+      "ESTABLISHED": "Exact action pullback and extension-dependent non-flat parameter correction.",
+      "RULED_OUT": "Coordinate flattening of this extension; common-positive-Riesz bare current on its full initial shared graph.",
+      "NOT_MODELED_UNDETERMINED": "Full physical corrected current, bar/domain/boundary and native joint bosonic constraint.",
+      "evidence": [
+        "lab/process/native-graph-variation.json",
+        "lab/process/bet-2plus1-graph-current-reality.json"
+      ]
     }
   },
   "dependencies": [
@@ -328,7 +338,7 @@
     },
     {
       "ref": "lab/process/action-constraint-matrix.json",
-      "sha256": "6a47dd43725dcdb1620b015919f951bbd107f59e79a0dfed8bce8db4badf76bc"
+      "sha256": "1fcd28753d1d4a8e62c102791cd6fa4803bf2f315d3765ef4a276f18510234ee"
     },
     {
       "ref": "lab/process/conditional-physics-ledger-v0.263.json",
@@ -689,6 +699,22 @@
     {
       "ref": "lab/process/native-graph-current-certificates.json",
       "sha256": "caa3a0c0190cecce0f0fc1b858f1406c1f5b7e604ec3af9fad0cd566cf2e7b07"
+    },
+    {
+      "ref": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "sha256": "f70fb599a45aa24827e1e546517bc5c4619a0fe4b1f53316baee5b987a363347"
+    },
+    {
+      "ref": "lab/process/native-graph-variation-certificates.json",
+      "sha256": "a3518ab646567bb57a8e54f8f9f6ae40e02cd9fea0e705f91ce85e4e0d9addd1"
+    },
+    {
+      "ref": "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "sha256": "5e7b28d443e64d272a6e2b4b3cc480bcf636d8e6102c914a8d5415396e9aeaa5"
+    },
+    {
+      "ref": "lab/process/bet-2plus1-graph-current-reality-certificates.json",
+      "sha256": "40c3872a1673faa2e679292d85236f17a5c0bc1002b7a5871c7fd63a10ba5ffb"
     }
   ],
   "pillars": [
@@ -3407,6 +3433,34 @@
       "lab/process/native-graph-current.json"
     ],
     "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "native_graph_variation_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator, transported domain/dual extension and physical reality law are not source-selected."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "lab/process/native-graph-variation.json"
+    ],
+    "next": "Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction; bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict or scheduled control change.",
+    "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
+  },
+  "bet_2plus1_graph_current_reality_2026_12_01": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "The two compressed actual John quadratures have trace squares 492032 and -7254784/9. No positive definite pairing and common nonzero phase can make both bare currents real on all1536 shared coordinates. The full action-corrected response remains open.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator, transported domain/dual extension and physical reality law are not source-selected."
+    },
+    "evidence": [
+      "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "lab/process/bet-2plus1-graph-current-reality.json"
+    ],
+    "next": "Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction; bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict or scheduled control change.",
     "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change."
   }
 }

@@ -7064,6 +7064,67 @@
       "reopen_condition_ref": "explorations/conditional-build/native-graph-current-2026-12-01.md",
       "superseded_by": null,
       "scope_note": "No physical selection or source/pillar verdict; exact stated branch/domain only."
+    },
+    {
+      "id": "native-graph-variation-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "tested_statement": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+      "signature": {
+        "object": "native-graph-variation",
+        "carrier": "GUstar K95 completed base-space member, actual first John quadrature histories, the existing imJ seed and E=P M U^-1 dual extension; short uniform graph interval. Not all bar extensions or joint source actions.",
+        "convention": "K95 GUstar working member; physical source bridge conditional",
+        "class": "GUstar K95 completed base-space member, actual first John quadrature histories, the existing imJ seed and E=P M U^-1 dual extension; short uniform graph interval. Not all bar extensions or joint source actions.",
+        "premises": [
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+          "explorations/conditional-build/native-graph-current-2026-12-01.md",
+          "explorations/conditional-build/moving-view-current-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/native-graph-variation.json",
+      "source_bridge_ref": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/native-graph-variation-certificates.json",
+        "Lean/GUFormalization/NativeGraphVariation.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_graph_variation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "Extension-specific curvature and common-phase coefficient-current obstruction only; no physical selection or source/pillar verdict."
+    },
+    {
+      "id": "bet-2plus1-graph-current-reality-2026-12-01",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "tested_statement": "The two compressed actual John quadratures have trace squares 492032 and -7254784/9. No positive definite pairing and common nonzero phase can make both bare currents real on all1536 shared coordinates. The full action-corrected response remains open.",
+      "signature": {
+        "object": "bet-2plus1-graph-current-reality",
+        "carrier": "GUstar K95 initial shared imJ graph, C_R=M V_first_real J and C_I=M V_first_imag J, common positive-definite coefficient Riesz form and common current phase. Not physical source reality or all corrected currents.",
+        "convention": "K95 GUstar working member; physical source bridge conditional",
+        "class": "GUstar K95 initial shared imJ graph, C_R=M V_first_real J and C_I=M V_first_imag J, common positive-definite coefficient Riesz form and common current phase. Not physical source reality or all corrected currents.",
+        "premises": [
+          "explorations/conditional-build/native-graph-current-2026-12-01.md",
+          "explorations/conditional-build/native-graph-variation-2026-12-01.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/bet-2plus1-graph-current-reality.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "certificate_refs": [
+        "lab/process/bet-2plus1-graph-current-reality-certificates.json",
+        "Lean/GUFormalization/NativeGraphVariation.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/bet_2plus1_graph_current_reality_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "superseded_by": null,
+      "scope_note": "Extension-specific curvature and common-phase coefficient-current obstruction only; no physical selection or source/pillar verdict."
     }
   ]
 }
