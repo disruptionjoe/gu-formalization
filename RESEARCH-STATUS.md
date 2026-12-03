@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Positivity gate: native image excluded, physical domain still missing
+
+[Report](explorations/conditional-build/positivity-gate-2026-12-03.md) · [Evidence](lab/process/positivity-gate.json). Bending is forced in the held same-metric class. An exact separating functional excludes every primary-minus unitary spinor-connection insertion as a repair at fixed bar/density/symbol. General lower symmetrization exists, but the canonical half-defect correction changes the owned graph. The negative-normal principal square separately excludes positive local conserved energy on the unrestricted full ambient core. Twistor-positive fermion correspondence remains INCOMPLETE; scalar frequency deletion retains the defect.
+
+37 exact checks, seven finite/separator Lean lemmas, specialist and hostile reviews. No SOURCE, cell, ledger, pillar or choice-budget change. One wave206->207; LC is due next under existing policy. Stop unselected ruler variants. Reopening needs an action-owned bar/current with a coupled admitted domain or a specified change beyond the excluded class; no L6 commit mechanism follows from these tests.
+
 ## 2026-12-03 — Ambient Green continuation
 
 [Report](explorations/conditional-build/native-ambient-green-2026-12-03.md) · [Evidence](lab/process/native-ambient-green.json). At the held K95 split reference, restoring all14 derivative directions gives exact cancellation of normal-frame divergence against the owned density jet. The torsion Green defect -gamma_(2,4,11)/4 remains. Ambient restoration alone is FALSIFIED as a repair of the direct tensor bar in this class; the coherent differential part SURVIVES at the section. Physical current/bar and the common admitted domain remain INCOMPLETE.

@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 206,
+    "count": 207,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9292,5 +9292,13 @@
     "survivors": "INCOMPLETE: equation-level multipliers, other bars/references and restricted admitted domains remain unclassified.",
     "source_bridge": "conditional K95 induced coherent extension and direct tensor bar; not source-selected",
     "counter_effect": "one scientific run; prior coefficient reuse no separate credit"
+  },
+  "positivity_gate_2026_12_03": {
+    "evidence": "lab/process/positivity-gate.json",
+    "tier": "T1",
+    "actual_delta": "FALSIFIED in class: no fixed-symbol spinor-connection insertion from full primary-minus u(H) cancels the defect at held B0 and df=H.",
+    "survivors": "SURVIVES algebraically: K=Delta/2+Hsharp-self, 3686400 real dimensions per point. Canonical half-repair fails initial graph tangency. Joint bar/geometry/multiplier admissible family INCOMPLETE, not classified. INCOMPLETE native twistor-to-fermion positive half. Scalar frozen frequency halves preserve but do not remove defect.",
+    "source_bridge": "conditional K95 reconstruction; no selected physical bar or positive domain",
+    "counter_effect": "one wave206 to207, LC due next; no credit for Step0 reuse"
   }
 }

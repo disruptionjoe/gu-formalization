@@ -1,0 +1,23 @@
+{
+  "basis_revision": "306982db537ffa3861e4ab42ad3bad66a64a4641",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "status": "INTERNAL_STRUCTURAL_ONLY",
+  "report": "explorations/conditional-build/positivity-gate-2026-12-03.md",
+  "step0": "SURVIVES / ESTABLISHED forced: S_g=-I/2 in held same-metric construction; reuse.",
+  "step1_native": "FALSIFIED in class: no fixed-symbol spinor-connection insertion from full primary-minus u(H) cancels the defect at held B0 and df=H.",
+  "step1_general": "SURVIVES algebraically: K=Delta/2+Hsharp-self, 3686400 real dimensions per point. Canonical half-repair fails initial graph tangency. Joint bar/geometry/multiplier admissible family INCOMPLETE, not classified.",
+  "step2": "SURVIVES as coefficient comparator: minimal nondegenerate n3/ambient9 metric-fibre toy, exact separator reproduced on K95.",
+  "principal": "FALSIFIED in class: positive local conserved full-ambient-core energy at held base time, N10 squared=-I/2. Restricted/nonlocal physical domains not covered.",
+  "step3": "INCOMPLETE native twistor-to-fermion positive half. Scalar frozen frequency halves preserve but do not remove defect.",
+  "step4": "INCOMPLETE physical positivity; stop unselected ruler variants. L7 bar/current/domain required; no L6 commit mechanism derived.",
+  "certificate": "lab/process/positivity-gate-certificates.json",
+  "verification": {
+    "exact_checks": 37,
+    "lean": "Seven finite/separator lemmas PASS, standard axioms; not full Clifford/PDE formalization.",
+    "review": "Algebra, geometry/source and twistor specialists plus hostile review; final artifact acceptance recorded separately."
+  },
+  "choice_budget": "zero adopted; symmetrized lower completion would be an added rule, general repairs are functional freedom not finite measured parameters",
+  "counter": "206 -> 207 once; Step0 reuse no separate credit; LC due next",
+  "verdict_effect": "No SOURCE, matrix-cell, ledger, pillar or priority change."
+}

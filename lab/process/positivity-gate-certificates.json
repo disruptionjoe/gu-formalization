@@ -1,0 +1,344 @@
+{
+  "status": "PASS",
+  "checks": 37,
+  "check_names": [
+    "full raw assembly matches owned",
+    "full inverse matches owned",
+    "canonical half-defect repair",
+    "repair not zero",
+    "all principal adjoints",
+    "full normalized principal square 1",
+    "full normalized principal square 2",
+    "full normalized principal square 3",
+    "full normalized principal square 4",
+    "full normalized principal square 5",
+    "full normalized principal square 6",
+    "full normalized principal square 7",
+    "full normalized principal square 8",
+    "full normalized principal square 9",
+    "full normalized principal square 10",
+    "full normalized principal square 11",
+    "full normalized principal square 12",
+    "full normalized principal square 13",
+    "half-defect repair changes graph velocity",
+    "two-dimensional trace degenerates",
+    "toy metric Gram",
+    "toy nonzero trace shape",
+    "toy trace divergence cancellation",
+    "toy inverse",
+    "toy principal adjoints",
+    "toy defect nonzero",
+    "toy half-defect repair",
+    "toy negative normal square 6",
+    "toy negative normal square 8",
+    "full mixed grade3 witness",
+    "full exact spin image inconsistent",
+    "full separating functional annihilates all real skew blades",
+    "full separating target nonzero",
+    "toy exact spin image inconsistent",
+    "toy separating functional annihilates all real skew blades",
+    "toy separating target nonzero",
+    "separator density boundary"
+  ],
+  "full_defect_grades": [
+    3
+  ],
+  "half_repair_graph_witness": [
+    [
+      0,
+      0,
+      21
+    ],
+    "-1/24"
+  ],
+  "toy": {
+    "base_dimension": 3,
+    "ambient_dimension": 9,
+    "signature": [
+      5,
+      4
+    ],
+    "trace_shape": "-I/2",
+    "defect_first": [
+      [
+        0,
+        1,
+        19
+      ],
+      "-1/6"
+    ]
+  },
+  "affine_raw_repair_dimension_real_per_point": 3686400,
+  "full_normal_squares": {
+    "10": "-1/2",
+    "13": "-1/4"
+  },
+  "scope": "Exact raw coefficient tests; fixed-pairing algebraic repairs and full ambient local-energy obstruction distinguished from physical admitted-domain positivity.",
+  "spin_image_full": {
+    "principal_separator_values": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/24"
+    ],
+    "dual_functional": [
+      [
+        [
+          0,
+          1,
+          8195
+        ],
+        "3/4"
+      ],
+      [
+        [
+          0,
+          2,
+          8197
+        ],
+        "3/4"
+      ],
+      [
+        [
+          0,
+          3,
+          8201
+        ],
+        "-1/6"
+      ],
+      [
+        [
+          0,
+          4,
+          8209
+        ],
+        "-1/3"
+      ],
+      [
+        [
+          0,
+          5,
+          8225
+        ],
+        "-1/3"
+      ],
+      [
+        [
+          0,
+          6,
+          8257
+        ],
+        "-1/3"
+      ],
+      [
+        [
+          0,
+          7,
+          8321
+        ],
+        "-1/3"
+      ],
+      [
+        [
+          0,
+          8,
+          8449
+        ],
+        "-1"
+      ],
+      [
+        [
+          0,
+          9,
+          8705
+        ],
+        "-2"
+      ],
+      [
+        [
+          0,
+          10,
+          9217
+        ],
+        "1/3"
+      ],
+      [
+        [
+          0,
+          11,
+          10241
+        ],
+        "1/3"
+      ],
+      [
+        [
+          0,
+          12,
+          12289
+        ],
+        "1/3"
+      ],
+      [
+        [
+          1,
+          2,
+          8198
+        ],
+        "-11/12"
+      ],
+      [
+        [
+          14,
+          14,
+          8192
+        ],
+        "1"
+      ]
+    ],
+    "full_real_skew_image_annihilated": true,
+    "nonzero_native_pairings": [],
+    "input_dimension": 1274,
+    "rank": 1274,
+    "homogeneous_dimension": 0,
+    "consistent": false,
+    "separator_target_value": "-1/12",
+    "residual_first": [
+      [
+        14,
+        14,
+        8192
+      ],
+      "-1/12"
+    ],
+    "pivot_digest": "dc48ea12649e037dd950b2aba9345b22876275fc3b1fcc0ccad347883cfb7e9f"
+  },
+  "spin_image_toy": {
+    "principal_separator_values": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-4/21"
+    ],
+    "dual_functional": [
+      [
+        [
+          0,
+          1,
+          259
+        ],
+        "4/7"
+      ],
+      [
+        [
+          0,
+          2,
+          261
+        ],
+        "4/7"
+      ],
+      [
+        [
+          0,
+          3,
+          265
+        ],
+        "-4/7"
+      ],
+      [
+        [
+          0,
+          4,
+          273
+        ],
+        "-12/7"
+      ],
+      [
+        [
+          0,
+          5,
+          289
+        ],
+        "-4/7"
+      ],
+      [
+        [
+          0,
+          6,
+          321
+        ],
+        "4/7"
+      ],
+      [
+        [
+          0,
+          7,
+          385
+        ],
+        "4/7"
+      ],
+      [
+        [
+          1,
+          2,
+          262
+        ],
+        "-6/7"
+      ],
+      [
+        [
+          9,
+          9,
+          256
+        ],
+        "1"
+      ]
+    ],
+    "full_real_skew_image_annihilated": true,
+    "nonzero_native_pairings": [],
+    "input_dimension": 324,
+    "rank": 324,
+    "homogeneous_dimension": 0,
+    "consistent": false,
+    "separator_target_value": "-2/7",
+    "residual_first": [
+      [
+        9,
+        9,
+        256
+      ],
+      "-2/7"
+    ],
+    "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+  },
+  "full_defect_horizontal_normal_grade_types": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "probe_sha256": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/native_ambient_green_probe.py": "e0352b2502ffe509634b9cf5fa0f08684a09e75863c9a8cfb4bd4edb9d459424",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  }
+}
