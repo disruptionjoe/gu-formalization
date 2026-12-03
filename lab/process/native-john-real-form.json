@@ -1,0 +1,34 @@
+{
+  "basis_revision": "d25422fb28e9aadeabe75f9827991f05de868c49",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "status": "INTERNAL_STRUCTURAL_ONLY",
+  "report": "explorations/conditional-build/native-john-real-form-2026-12-03.md",
+  "connection_reality": "SURVIVES: primary-minus, through checked same-mode quadratic order; reused ownership.",
+  "direct_bar": "FALSIFIED in class: constant diagonal spinor/form lift and arbitrary positive C1 scalar base density on the fixed full E1920 base operator.",
+  "witness": {
+    "forced_relative_scalar_weight": "-1",
+    "lower_defect_block": [
+      4,
+      0
+    ],
+    "blade": 2068,
+    "coefficient": "-1/4",
+    "base_principal_same_coefficients": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "physical_bar": "INCOMPLETE: full ambient normal flux/domain, cross-slot/moving or restricted bars and multiplier equivalence not classified.",
+  "verification": {
+    "exact_checks": 66,
+    "certificate": "lab/process/native-john-real-form-certificates.json",
+    "review": "Two specialists and hostile ACCEPT within scope; initial wrong-pairing inference corrected.",
+    "lean": "PASS: five finite arithmetic lemmas; standard axioms only, no sorry. Native matrix and differential proofs not Lean-certified."
+  },
+  "counter": "204 -> 205; no separate credit for reused real-form audit",
+  "verdict_effect": "No SOURCE, cell, ledger, pillar, choice-budget or policy change.",
+  "next": "Compare the actual ambient Green flux and normal-jet restriction with the missing lower coefficient, on a common domain; no arbitrary replacement norm."
+}

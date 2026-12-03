@@ -10282,7 +10282,7 @@
       "sha256": "ea207066005ae820c2f43393dba523e4c97b40f66582b267082ce638fe068c55"
     },
     "explorations/conditional-build/native-graph-variation-2026-12-01.md": {
-      "sha256": "f70fb599a45aa24827e1e546517bc5c4619a0fe4b1f53316baee5b987a363347"
+      "sha256": "4537a948c2aa9f4e30e0ca9c42c0573720ec4ccc404c72fe342ef4859a730298"
     },
     "explorations/conditional-build/native-joint-current-2026-12-01.md": {
       "sha256": "f5f8137bab736f8014185d15899ebc9c6ca11a55e46517706f6cb1b635fa4f60"
@@ -10318,7 +10318,7 @@
       "sha256": "97056c6c26e42b01695a41813f7c97539a4b7aa9c7f0f28ff84871282d785c89"
     },
     "lab/process/action-constraint-matrix.json": {
-      "sha256": "7064eec3cb1bbbf18af5577bf6ec6d6e1af2017269dfc9c05437ebc4360a73b1"
+      "sha256": "066d494defaf5e4c8b8009c1b85f1cf79db9db32e1d31fe09c7b3ed8dbb1a1ce"
     },
     "lab/process/arrow-admissibility-observer-bit.json": {
       "sha256": "fb9fd15133966869278255edab3d1f69cdd184aecead5ae97862b888b42290db"

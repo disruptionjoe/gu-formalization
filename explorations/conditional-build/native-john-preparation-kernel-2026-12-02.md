@@ -209,3 +209,7 @@ Physical current/adjoint, ambient admission and GR/SM correspondence remain
 **INCOMPLETE**. No physical choice added, no source/ledger/pillar verdict changed.
 
 [Internal T1 review](../../lab/process/hostile-reviews/2026-12-02-native-john-preparation-review.md): two specialists and hostile ACCEPT after correcting a vacuous finite chart control.30 exact checks and five finite Lean lemmas pass.
+
+## 2026-12-03 — Real-form and direct-bar follow-up
+
+The [real-form/Green audit](native-john-real-form-2026-12-03.md) confirms primary-minus skew reality of the John frequency pair and checked quadratic correction. It does not weaken this result. A separate exact lower-term witness excludes the direct diagonal spinor/form bar on the full completed base operator for every scalar base density; full ambient and restricted-domain bars remain open. No SOURCE or pillar change.

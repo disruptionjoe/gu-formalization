@@ -150,3 +150,7 @@ The companion [current-reality test](bet-2plus1-graph-current-reality-2026-12-01
 **Linkage:** the same M/J/H/X,U,P and actual John mode now determine evolution, dual descent, a non-flat variation correction and an endpoint obligation. No new choice is adopted, and no K1 record/commit, K3 scale, K4 physical norm or 2+1 observable follows. The10/4/net6/0 budget stays unchanged. Parameter-space curvature is a consequence of the chosen transported extension, not a physical prediction or a discrete observer bit.
 
 **Postflight:** action calculus advances beyond the generic history warning. The next decision-relevant test is whether the joint independent-bar variational system admits a source-supported restricted boundary/bar law whose full corrected response is real and representative-independent, rather than another arbitrary positive norm. It needs the connection-sector variational/constraint data and common domain; do not silently manufacture that data. An ambient normal-jet/source-custody discriminator remains an independent alternative. No source, ledger or pillar verdict changes.
+
+## 2026-12-03 — Real-form and direct-bar follow-up
+
+The [real-form/Green audit](native-john-real-form-2026-12-03.md) confirms primary-minus skew reality of the John frequency pair and checked quadratic correction. It does not weaken this result. A separate exact lower-term witness excludes the direct diagonal spinor/form bar on the full completed base operator for every scalar base density; full ambient and restricted-domain bars remain open. No SOURCE or pillar change.

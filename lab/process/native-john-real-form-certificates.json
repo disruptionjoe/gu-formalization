@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "checks": 66,
+  "check_names": [
+    "native R is nonzero grade one",
+    "native I is nonzero grade two",
+    "R primary-minus skew",
+    "I primary-minus skew",
+    "Fourier reality minus frequency equals negative sharp",
+    "positive frequency residual",
+    "negative frequency residual",
+    "plus pairing differs on R",
+    "plus pairing agrees on I",
+    "individual Fourier coefficient is not skew",
+    "full real history is primary-minus skew",
+    "wrong pairing full history fails",
+    "quadratic residual 0",
+    "quadratic residual 1",
+    "quadratic residual 2",
+    "quadratic conjugate sharp reality",
+    "quadratic zero-frequency skew",
+    "Phi commutes primary-minus sharp grade 0",
+    "Phi anticommutes plus control grade 0",
+    "Phi commutes primary-minus sharp grade 1",
+    "Phi anticommutes plus control grade 1",
+    "Phi commutes primary-minus sharp grade 2",
+    "Phi anticommutes plus control grade 2",
+    "Phi commutes primary-minus sharp grade 3",
+    "Phi anticommutes plus control grade 3",
+    "Phi commutes primary-minus sharp grade 4",
+    "Phi anticommutes plus control grade 4",
+    "Phi commutes primary-minus sharp grade 5",
+    "Phi anticommutes plus control grade 5",
+    "Phi commutes primary-minus sharp grade 6",
+    "Phi anticommutes plus control grade 6",
+    "Phi commutes primary-minus sharp grade 7",
+    "Phi anticommutes plus control grade 7",
+    "Phi commutes primary-minus sharp grade 8",
+    "Phi anticommutes plus control grade 8",
+    "Phi commutes primary-minus sharp grade 9",
+    "Phi anticommutes plus control grade 9",
+    "Phi commutes primary-minus sharp grade 10",
+    "Phi anticommutes plus control grade 10",
+    "Phi commutes primary-minus sharp grade 11",
+    "Phi anticommutes plus control grade 11",
+    "Phi commutes primary-minus sharp grade 12",
+    "Phi anticommutes plus control grade 12",
+    "Phi commutes primary-minus sharp grade 13",
+    "Phi anticommutes plus control grade 13",
+    "Phi commutes primary-minus sharp grade 14",
+    "Phi anticommutes plus control grade 14",
+    "principal relative weight forced 0",
+    "principal sharp skew all blocks 0",
+    "principal relative weight forced 1",
+    "principal sharp skew all blocks 1",
+    "principal relative weight forced 2",
+    "principal sharp skew all blocks 2",
+    "principal relative weight forced 3",
+    "principal sharp skew all blocks 3",
+    "held lower reconstruction",
+    "Green lower defect witness",
+    "witness blade is 2 4 11",
+    "base density cannot supply witness 0",
+    "base density cannot supply witness 1",
+    "base density cannot supply witness 2",
+    "base density cannot supply witness 3",
+    "formal adjoint compatible control",
+    "density correction sign control",
+    "indefinite bar control is real",
+    "real current control not positive"
+  ],
+  "quadrature_grades": {
+    "R": [
+      1
+    ],
+    "I": [
+      2
+    ]
+  },
+  "primary_minus_blade_sign": "(-1)^(r(r+1)/2)",
+  "quadratic_terms": [
+    59,
+    0,
+    59
+  ],
+  "green_test": {
+    "relative_scalar_weight": "-1",
+    "defect_block": [
+      4,
+      0
+    ],
+    "blade": 2068,
+    "coefficient": "-1/4",
+    "density_coefficients": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "scope": "K95 connection fidelity through same-mode quadratic order; fixed completed base operator, direct spinor/form pairing with constant real relative scalar weight, all positive C1 scalar base densities. No physical-bar selection or full ambient adjoint claim.",
+  "probe_sha256": "6cce0d014ec9125e13669b39e2b121edfdb8daf03cd2b7f3f861de139d6d1d3f",
+  "dependencies": {
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/native_graph_variation_probe.py": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352",
+    "tests/program-focus/native_john_preparation_kernel_probe.py": "f2289dfbc8c5b3025540abbf36ec8bf783342408b28f2d2469ac4053ab077b6c",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "explorations/conditional-build/printed-nonlinear-transfer-2026-11-27.md": "28bb64f53d40b4ca7434534f5104d018c273ca9d0e3561f7d3a8233ea91ca87b",
+    "explorations/conditional-build/riemann-realform-transfer-2026-11-27.md": "39f6ad6678ac9524f1ab68a24e65ab3a577003c6ef500344b5bf84445366b222",
+    "explorations/conditional-build/source-action-dynamics-and-continuation-2026-11-25.md": "8b284726e3b8138e1a30136bb9ae841ab76c128bc66bbd8b92ad76f13db4469c"
+  }
+}

@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 204,
+    "count": 205,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9276,5 +9276,13 @@
     "selection": "Joe explicitly selected the next native overlap test; one directed scientific run203->204, no LC bet credit or selection-policy change.",
     "next": "Require a source/action-owned physical bar or changed initial preparation functional plus common admitted domain; no arbitrary stationary norm or endpoint variants. Ordinary selection resumes at204.",
     "verdict_effect": "No SOURCE, matrix-cell, ledger, pillar or choice-budget verdict change."
+  },
+  "native_john_real_form_2026_12_03": {
+    "evidence": "lab/process/native-john-real-form.json",
+    "tier": "T1",
+    "actual_delta": "FALSIFIED in class: constant diagonal spinor/form lift and arbitrary positive C1 scalar base density on the fixed full E1920 base operator.",
+    "survivors": "INCOMPLETE: full ambient normal flux/domain, cross-slot/moving or restricted bars and multiplier equivalence not classified.",
+    "source_bridge": "conditional; direct inherited bar not source-selected",
+    "counter_effect": "one scientific run; real-form reuse no separate credit"
   }
 }

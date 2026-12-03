@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — John reality and direct-bar Green test
+
+[Report](explorations/conditional-build/native-john-real-form-2026-12-03.md) · [Evidence](lab/process/native-john-real-form.json). Primary-minus John connection reality survives through the checked quadratic order; using the earlier plus pairing would fabricate a failure. For the fixed completed base operator on all E1920 fields, principal formal selfadjointness forces scalar-slot weight -1. The lower defect coefficient -gamma_(2,4,11)/4 is absent from every base principal matrix, so no positive scalar integration density repairs this direct diagonal bar class. Full ambient normal flux, action multipliers, changed pairings and smaller admitted domains remain open.
+
+66 exact checks and five finite Lean arithmetic lemmas; two specialists plus hostile internal review. No SOURCE, matrix-cell, ledger, pillar or choice-budget change. One scientific counter204->205; no separate credit for the reused reality audit. Next-input criterion is a common-domain ambient Green/normal-jet comparison, not an arbitrary norm or endpoint choice. Scheduled policy unchanged.
+
 ## 2026-12-02 — Native John preparation-kernel test
 
 [Report](explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md) · [Evidence](lab/process/native-john-preparation-kernel.json). The full source-varied inverse doubled kernel has a smooth Gaussian packet first derivative with positive trace-square limit492032 exp(-1/2). Hermitian preparation overlaps would require skew-adjointness under a fixed positive constant coefficient-local pairing, so that exact comparator class is excluded for sufficiently small positive durations. Full graph/bar/endpoint variation is retained; no Fourier truncation. Nonlocal or restricted physical pairings, changed currents and coupled ambient admission remain open.30 exact checks, five finite Lean lemmas and two specialists plus hostile review ACCEPT; analytic domain/similarity argument reviewed, not Lean formalized.
