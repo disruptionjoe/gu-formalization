@@ -28,3 +28,9 @@ R1 client reconciliation, R2 time-dilation consistency, R3 transition validity a
 [Observer-agreement triage](../../../explorations/conditional-build/observer-agreement-triage-2026-12-03.md): deleting both tilt and trace derivatives admits a common frozen principal symmetrizer; deleting either alone does not. Literal slot deletion is neither an invariant kernel nor an invariant subspace, and the joint readouts see those slots. An owned John partner breaks the no-tilt-dependence domain. No derived proper cone or arrow is supplied. The defect scales with full bending and survives a mean-zero control; old zero-shape product alternatives are not native receiver-compatible replacements.
 
 **Priority unchanged:** Step1 full canonical analysis remains first, then Step2/R3 only on its derived quotient. No presumption that tilts are first-class; no BRST or zero-bending comparison inserted ahead of the gate. R2/R4 remain gated. This is a separate cheap triage wave, not a second completed Dirac wave; no new stationary seed, physical rule or choice budget. Due LC cadence remains prior.
+
+## EVE / causal-order triage and Step1 energy question
+
+Joe's 2026-12-03 directive adds **E inside Step1**, not a separate investigation: does the actual coupled constraint chain relate the trace variable/rate to a native action-derived energy or stress density? A coefficient norm is not that density; name the matter/current map if it is missing. Do not assume a Hamiltonian constraint from analogy.
+
+[A/B triage](../../../explorations/conditional-build/eve-causal-ab-2026-12-03.md) separates active geometric dilation, passive boosts and metric tilts. No common physical rate/EP result follows; no priority promotion. F/G and C/D follow in the directed order with due LC preserved; the full Dirac gate remains the primary standing work.

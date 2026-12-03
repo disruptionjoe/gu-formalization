@@ -16,6 +16,12 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — EVE causal triage AB
+
+[Report](explorations/conditional-build/eve-causal-ab-2026-12-03.md) · [Evidence](lab/process/eve-causal-ab.json). No common horizontal/vertical dilation weight; physical universality untyped. Conformal observed cone preserved; metric tilt is not a Lorentz boost. Fixed-time CW domain changes under owned boost.
+
+21 exact checks; T3. Counter214->215. Priority unchanged: full constraint analysis and native domain/current bridges remain first; E is a Step1 question. No physical rule, EP violation, superluminal signalling, source/cell/ledger/pillar verdict or choice-budget change.
+
 ## 2026-12-03 — Observer-agreement triage keeps the constraint gate first
 
 [Report](explorations/conditional-build/observer-agreement-triage-2026-12-03.md) · [Evidence](lab/process/observer-agreement-triage.json). Q1 passes for deleting both tilt and trace derivatives at the frozen principal level, with a common positive symmetrizer; it supplies no invariant slot quotient or physical energy. Q2 has no joint-readout invisibility match. Q3 remains INCOMPLETE without a derived proper cone; a positive form's nonnegative set is the whole carrier and selects no arrow. Q4 confirms linear bending dependence, but mean-zero bending still has a defect; existing zero-shape alternatives do not preserve the native receiver.
