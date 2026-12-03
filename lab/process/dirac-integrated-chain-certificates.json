@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "P skew",
+      "pass": true,
+      "scope": "canonical control"
+    },
+    {
+      "name": "source isotropy",
+      "pass": true,
+      "scope": "canonical control"
+    },
+    {
+      "name": "canonical shift with exact boundary derivative",
+      "pass": true,
+      "scope": "canonical control"
+    },
+    {
+      "name": "kernel equation reconstruction",
+      "pass": true,
+      "scope": "all-lower control"
+    },
+    {
+      "name": "full secondary Hessian formula",
+      "pass": true,
+      "scope": "all-lower control"
+    },
+    {
+      "name": "omitting kernel subtraction is detected",
+      "pass": true,
+      "scope": "planted omission control"
+    },
+    {
+      "name": "omitting mixed lower terms is detected",
+      "pass": true,
+      "scope": "planted omission control"
+    },
+    {
+      "name": "2 spatial native Gram",
+      "pass": true,
+      "scope": "native mixed-Ricci and retained-symbol identities"
+    },
+    {
+      "name": "2 spatial full rank",
+      "pass": true,
+      "scope": "native point witness"
+    },
+    {
+      "name": "2 spatial trace norm",
+      "pass": true,
+      "scope": "native point witness"
+    },
+    {
+      "name": "2 spatial conformal-support zero",
+      "pass": true,
+      "scope": "rank-loss control at y=g"
+    },
+    {
+      "name": "3 spatial native Gram",
+      "pass": true,
+      "scope": "native mixed-Ricci and retained-symbol identities"
+    },
+    {
+      "name": "3 spatial full rank",
+      "pass": true,
+      "scope": "native point witness"
+    },
+    {
+      "name": "3 spatial trace norm",
+      "pass": true,
+      "scope": "native point witness"
+    },
+    {
+      "name": "3 spatial conformal-support zero",
+      "pass": true,
+      "scope": "rank-loss control at y=g"
+    },
+    {
+      "name": "one shared integrated metric momentum",
+      "pass": true,
+      "scope": "integration control"
+    },
+    {
+      "name": "positive finite quadrature preserves spatial rank",
+      "pass": true,
+      "scope": "integration control"
+    },
+    {
+      "name": "signed cancellation can erase rank",
+      "pass": true,
+      "scope": "outside-positive-class control"
+    },
+    {
+      "name": "zero boundary must be transported",
+      "pass": true,
+      "scope": "boundary control"
+    },
+    {
+      "name": "second-class subblock inverse",
+      "pass": true,
+      "scope": "abstract block lemma"
+    },
+    {
+      "name": "four-row successor Schur pattern",
+      "pass": true,
+      "scope": "finite smaller residual control"
+    }
+  ],
+  "check_count": 21,
+  "native_point_results": [
+    {
+      "base_dimension": 3,
+      "spatial_rank": 3,
+      "Gram_diagonal": [
+        "1/64",
+        "1/32",
+        "1/64"
+      ],
+      "trace_value": "1/32"
+    },
+    {
+      "base_dimension": 4,
+      "spatial_rank": 6,
+      "Gram_diagonal": [
+        "1/64",
+        "1/32",
+        "1/32",
+        "1/64",
+        "1/32",
+        "1/64"
+      ],
+      "trace_value": "3/64"
+    }
+  ],
+  "ceiling": "Finite algebra and native point identities only; no boundary-value phase space, complete Dirac classification or positivity theorem.",
+  "dependency_sha256": {
+    "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md": "40f3b6b6d4d65d0deaf500f79e988199cb9349ddadf7e95c5f20bb1922f9ec78",
+    "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+    "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md": "8c9e4c7949ada22e55710d770f00228621a0452819ca87afd48659c6cf772428"
+  },
+  "probe_sha256": "53f7e90c2595d66622b7d9e61572b0a3f25a68513bc24d43022d2b68f89cfe5c"
+}

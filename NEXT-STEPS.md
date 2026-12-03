@@ -16,6 +16,12 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Integrated Dirac reduction, four rows remain
+
+[Report](explorations/conditional-build/dirac-integrated-chain-2026-12-03.md) · [Evidence](lab/process/dirac-integrated-chain.json). Exact canonical shift and full lower-block Schur formula retain fibre-integrated metric momentum; six spatial acceleration pairs form a regular formal bulk second-class subblock at large coupling. Four lapse/tilt rows and boundary completion remain.
+
+T1:21 exact checks, six finite Lean lemmas, two internal specialists and one hostile review. Native volume only: nonconstant weights can change the stationary equation. No full gauge classification, physical mode count, boundary realization or positive fermion quotient follows. Counter220->221; LB120->121; one shared physical-state wave remains. Next: evaluate the four-row remainder and its preservation. Priorities and scientific verdicts unchanged.
+
 ## 2026-12-03 — Controlled complete resonant lattice
 
 [Report](explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md) · [Evidence](lab/process/bet-mass-gap-resonant-lattice.json). All exact resonances in the owned two-frequency lattice form an infinite Fibonacci-indexed chain with three input pairs per output. Native frame covariance gives uniform bounds in a declared transported coefficient norm: the complete leading amplitude system has a locally unique flow and controlled finite truncations.

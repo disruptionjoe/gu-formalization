@@ -1,0 +1,51 @@
+{
+  "status": "accepted_internal_T1_formal_bulk",
+  "program_target": "LB-CLASS",
+  "basis_revision": "de793f7d4848021f395194d7b115ac163f373c30",
+  "report": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/dirac_integrated_chain_probe.py"
+  ],
+  "certificates": [
+    "lab/process/dirac-integrated-chain-certificates.json",
+    "Lean/GUFormalization/DiracIntegratedChain.lean"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Exact canonical shift and full lower-block Schur formula retain fibre-integrated metric momentum; six spatial acceleration pairs form a regular formal bulk second-class subblock at large coupling. Four lapse/tilt rows and boundary completion remain.",
+    "three_state": {
+      "ESTABLISHED": "Formal bulk canonical shift, exact lower-block secondary formula, integrated native six-pair regular subblock on native-volume compact patches, and four-row residual formula.",
+      "RULED_OUT": "No new physical exclusion; reused primary-nullity-is-gauge inference remains ruled out.",
+      "UNDETERMINED": "Remaining Dirac chain and boundary realization, physical tilt/trace status, fermion/current transfer and positive state space."
+    },
+    "class_covered": "GU* K95 own-wedge stationary large-absolute-kappa branch; native volume on small compact nonnull product patch; bounded base-spatial frequencies; formal interior variational jets only.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Own-wedge action is not the printed endpoint or completed fermion system; native volume regulator and boundary realization are not physical reference selection."
+    },
+    "next_condition": "One shared physical-state wave remains: evaluate Xi and preserve its null constraints with native lower coefficients and boundary traces; keep canonical-to-printed/fermion transfer separate. Do not repeat the mass-only or spatial Gram test.",
+    "signature_specific": "Native Gram/source realization is K95-specific; abstract canonical and Schur identities are signature-independent given their hypotheses.",
+    "observer_readout_premise": "No global positive observer or autonomous view; F/M/J not transported to bosonic canonical fields.",
+    "property_layer": "Formal bulk bosonic canonical system, not physical energy or a completed boundary phase space.",
+    "linkage": "Same native mixed source and stationary branch determine momentum, shift and secondary subblock; no physical quotient/current or commit gate closes.",
+    "close_match": "Presymplectic and Dirac reduction, with boundary realization unresolved; no ADM shift/BRST identification.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "220->221; LB120->121; physical-state wave2/3 used, one shared wave remains.",
+    "steering_origin": "Accepted regular-run priority01 after due LC lattice slot; Joe Go continuation."
+  },
+  "verification": {
+    "tier": "T1",
+    "checks": 21,
+    "lean_lemmas": 6,
+    "review": "lab/process/hostile-reviews/2026-12-03-dirac-integrated-chain-review.md",
+    "status": "PASS_exact_Lean_and_three_internal_reviews",
+    "ceiling": "Finite algebra and reviewed written native/asymptotic proof, not full functional-domain Lean certification.",
+    "sha256": {
+      "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94",
+      "tests/program-focus/dirac_integrated_chain_probe.py": "53f7e90c2595d66622b7d9e61572b0a3f25a68513bc24d43022d2b68f89cfe5c",
+      "lab/process/dirac-integrated-chain-certificates.json": "05684bc117d35fef90751dfbde85aebdb712392276515ed5826ce8ffeff37ecd",
+      "Lean/GUFormalization/DiracIntegratedChain.lean": "6a3f322437e489f6d689c9720493d6e0bd576cad3140a6c2c9aec46ab6ccf55d",
+      "lab/process/hostile-reviews/2026-12-03-dirac-integrated-chain-review.md": "42699cbfcdf4fd6cef4aeb764cdc4053bacff207f5d9db7939b6ca2e478e3cf3"
+    }
+  }
+}

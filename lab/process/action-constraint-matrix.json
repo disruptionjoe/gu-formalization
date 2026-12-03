@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 120,
+      "runs": 121,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 220,
+    "count": 221,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9405,5 +9405,12 @@
     "actual_delta": "Complete lattice resonances form a Fibonacci-indexed finite-degree chain; native two-step covariance yields uniform transported quadratic bounds, a locally unique amplitude flow and exponentially convergent Galerkin truncations.",
     "source_bridge": "conditional frozen low-Phi K95",
     "counter_effect": "219->220 LC only; MASS-GAP13->14, no scientific cell or ledger absorption"
+  },
+  "dirac_integrated_chain_2026_12_03": {
+    "evidence": "lab/process/dirac-integrated-chain.json",
+    "tier": "T1",
+    "actual_delta": "Exact canonical shift and full lower-block Schur formula retain fibre-integrated metric momentum; six spatial acceleration pairs form a regular formal bulk second-class subblock at large coupling. Four lapse/tilt rows and boundary completion remain.",
+    "counter_effect": "220->221; LB120->121; physical-state wave2/3 used, one shared wave remains.",
+    "scope": "Formal native-volume bulk subblock only; no scientific cell or source/ledger change"
   }
 }

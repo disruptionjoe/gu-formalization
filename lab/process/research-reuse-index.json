@@ -7250,6 +7250,37 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Locally controlled resonant ODE only; CW support is not spatial-L2 domain transfer. No physical norm, original-PDE approximation, global stability, irreversible record or quantum gap."
+    },
+    {
+      "id": "dirac-integrated-chain-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+      "tested_statement": "Exact canonical shift and full lower-block Schur formula retain fibre-integrated metric momentum; six spatial acceleration pairs form a regular formal bulk second-class subblock at large coupling. Four lapse/tilt rows and boundary completion remain.",
+      "signature": {
+        "object": "full-lower formal canonical reduction",
+        "carrier": "GU* K95 own-wedge stationary large-absolute-kappa branch; native volume on small compact nonnull product patch; bounded base-spatial frequencies; formal interior variational jets only.",
+        "convention": "Original real trace/form pairing and native volume; no physical positive norm.",
+        "class": "GU* K95 own-wedge stationary large-absolute-kappa branch; native volume on small compact nonnull product patch; bounded base-spatial frequencies; formal interior variational jets only.",
+        "premises": [
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "explorations/conditional-build/physical-state-constraints-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_formal_bulk",
+      "status_ref": "lab/process/dirac-integrated-chain.json",
+      "source_bridge_ref": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/dirac-integrated-chain-certificates.json",
+        "Lean/GUFormalization/DiracIntegratedChain.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/dirac_integrated_chain_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Formal interior subblock, not completed boundary phase space or physical gauge quotient. Variable fibre weights need rederived stationary branch."
     }
   ]
 }
