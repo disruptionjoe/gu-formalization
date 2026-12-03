@@ -611,3 +611,17 @@ clustered. No claim-status, canon-verdict, or public-posture change. This one fi
 (plus an optional completeness probe) written; no council artifact or any
 claim/canon/verdict/ledger/portfolio file edited; no commit, no push.*
 
+
+## H-OBS-SETTINGS — Joe's working hypothesis, recorded 2026-12-03
+
+This dated addition is outside the historical 51-entry council census. It does not promote or rewrite those entries. Authority: Joe's direct hypothesis and deep-priority directive. **Status: working hypothesis; mechanism UNDETERMINED. GU* K95 only.**
+
+**Proposed statement:** tilt components T=span(h01,h02,h03) are first-class settings; the trace is physical but constrained; a derived reduced/admitted history space has positivity preserved by native evolution. This is a hypothesis to test, not a target to make pass.
+
+**Owned context and limits:** [tilt annotation](conditional-build/tilt-block-annotation-2026-12-01.md) identifies T as the fixed space of ker A1, but neither selects the trace nor proves gauge. [EVE A/B and F/G](conditional-build/eve-causal-ab-2026-12-03.md) distinguish a metric tilt from a Lorentz boost; the original “non-compact boost directions” gloss is not an established identification. [Triage](conditional-build/observer-agreement-triage-2026-12-03.md) restores a principal symmetrizer by deleting both negative derivative classes, but no invariant readout-preserving slot quotient. [Dirac wave](conditional-build/physical-state-constraints-2026-12-03.md) leaves full classification unfinished; its mass-block control is second-class. These scope annotations are not a new hypothesis verdict.
+
+**Original kills retained:** positivity fails after legitimate removal of T and trace; full native Dirac analysis finds tilts dynamical; actual interactions remix the removed sector; or success needs a tuned rather than derived restriction. A failure in an auxiliary slot/derivative deletion is scoped to that construction, not automatically a verdict on every derived physical space.
+
+**Demotion condition retained:** an unavailable owned section kinetic structure would become a required GU input. Currently the full lower/fibre-integrated calculation is unfinished work, not proof that the action piece is absent. Tests: complete Dirac chain, then a derived quotient/domain and actual interaction/current tests. Q1–Q4 controls are consumed; no automatic repetition. GR/ADM, BRST, conformal-factor and systems-validity analogies remain comparators.
+
+Priority is owned by [the current regular-run packet](../lab/process/work-packets/regular-run-priorities-2026-12-03.md), not this registry. No choice or physical rule is adopted.

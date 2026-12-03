@@ -1,0 +1,221 @@
+{
+  "basis_revision": "c638ffc61d6695fd190424e62660631e4d11dc3f",
+  "read_before_round1": true,
+  "method": "Current headers, result/requirement and revival sections; structured full-file parsing of registers, all row status inventories and relevant owner evidence. Historical next-work text is not current authority. Hashes pin the ingested versions, not a fresh execution of old certificates.",
+  "sources": [
+    {
+      "path": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69"
+    },
+    {
+      "path": "CURRENT-STATE.yaml",
+      "sha256": "54802feba9eb6451c04aaeaa43c66d2981182b80bd5a1e583cee98bcb3e8a168"
+    },
+    {
+      "path": "NEXT-STEPS.md",
+      "sha256": "a0e8f6a828a593d52a8c19d917ec8f98481d8e329238994713df748a228436e9"
+    },
+    {
+      "path": "RESEARCH-STATUS.md",
+      "sha256": "e4648a77f140536d3048a52e31f51634069f481b45889e3b796e4bc580617542"
+    },
+    {
+      "path": "lab/sources/source-claim-register.yaml",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6"
+    },
+    {
+      "path": "lab/process/conditional-physics-ledger-v0.264.json",
+      "sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+    },
+    {
+      "path": "lab/process/action-constraint-matrix.json",
+      "sha256": "b2b9f187d55e16bfa99aef6a3cf599c93078194c2340c6ce0dd2301ae673f228"
+    },
+    {
+      "path": "lab/process/action-class.json",
+      "sha256": "9296ba96061d3ac0f45274a6e5916024886606a3300f510d0c6d387805facd20"
+    },
+    {
+      "path": "lab/process/falsification-progress-map.json",
+      "sha256": "72104ad2a1f679076b973adc86d7db69d7e97a1e886708141b3d1f2a4fa36861"
+    },
+    {
+      "path": "lab/process/discovery-bets.json",
+      "sha256": "60e695acb8cb155078f36e9f6ff9410455c1983bf1c572eb4eb8b96737758e40"
+    },
+    {
+      "path": "lab/process/research-reuse-index.json",
+      "sha256": "9e9bab5cf707f6df8a8977f13952dc364a80cb7499908f0dc296736b95abc311"
+    },
+    {
+      "path": "lab/process/rule-layer-view.json",
+      "sha256": "c6fe2048663c6e41734baeae712ec4a7e430a80ff14cbe1d409d4264f48edf8f"
+    },
+    {
+      "path": "lab/process/source-action-opportunity-register-2026-11-25.json",
+      "sha256": "fec83a88cf3572ff27f4fbb694f69a69f4cf71412b23db61719b715eeb7301a7"
+    },
+    {
+      "path": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+      "sha256": "d4a37a6b381d5d9cf9176fb0c9607ea10bea593408fe0abb8981555b1b4b2e17"
+    },
+    {
+      "path": "docs/NEXT-FRONTIER-HYPOTHESES.md",
+      "sha256": "b92bb641b7e6d28dcace5b24d5a5698e093d5cb1bbaf8755fc4285542f1f3b6f"
+    },
+    {
+      "path": "explorations/HYPOTHESIS-moduli-negative-not-time-negative-2026-08-09.md",
+      "sha256": "49205bd2a0e1e4818bf94f535f511013f436f1dbf1d08da87d0e57efe6f11525"
+    },
+    {
+      "path": "lab/process/work-packets/physical-state-constraints-2026-12-03.md",
+      "sha256": "c4dafdc50afe3caacee22ea0c7df16f045610e3bdf95b122abd065e554e85ecb"
+    },
+    {
+      "path": "lab/process/work-packets/observable-preserving-admission-2026-12-03.md",
+      "sha256": "8cec5616c5c3283580986e2ef537b8790e08c62a16950ac0558f06df583cb14c"
+    },
+    {
+      "path": "lab/process/work-packets/source-required-class-tests-2026-11-24.md",
+      "sha256": "aca589e713d62ba01c78b5f2ab9743d0d443bbe4d22dc61ff6f92ea02253a6a5"
+    },
+    {
+      "path": "lab/process/work-packets/source-action-response-discriminators-2026-11-25.md",
+      "sha256": "93c8669d9fe1264e15989189d97012bb43ea87d5e28d08f1cf765e2a6bc12324"
+    },
+    {
+      "path": "lab/process/work-packets/quick-win-sequence-2026-11-27.md",
+      "sha256": "593134289089a4a7b2c8a0540bb4f37397d57eee67c161b212677b97383ae483"
+    },
+    {
+      "path": "lab/process/layer-aware-observer-synthesis.json",
+      "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
+    },
+    {
+      "path": "explorations/conditional-build/positivity-gate-2026-12-03.md",
+      "sha256": "8cf5fbdc4eebf3bdbf6e7b5620e851aad6a40323d63454b2e83218f9cfa2af77"
+    },
+    {
+      "path": "explorations/conditional-build/native-repair-response-2026-12-03.md",
+      "sha256": "2a033a2b0185baa84f3f92472438cdb6859cbb87bd67a2e0006b01ec48247df2"
+    },
+    {
+      "path": "explorations/conditional-build/native-john-real-form-2026-12-03.md",
+      "sha256": "013e0e85b8cfd8fa9efa883669f20bf1dfc4ab47ed7019f137487d7f742dfbe3"
+    },
+    {
+      "path": "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+      "sha256": "5f3d3037c3ce5b471f434a78c957c02d90d463d626669ba208f7fd0d95b02018"
+    },
+    {
+      "path": "explorations/conditional-build/john-nonlinear-family-2026-12-03.md",
+      "sha256": "c856c6d1f832a21336e357a0ba10180f5ef5c1cb2b6f31f2b77004c06b77d338"
+    },
+    {
+      "path": "explorations/conditional-build/john-cubic-continuation-2026-12-03.md",
+      "sha256": "b12f35e83505afd70879f85901e8bebf26eef7b7ad32053d25386e675fba3a4d"
+    },
+    {
+      "path": "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+      "sha256": "d4dd87f15a720ac607cc04e62723b169178806c6cc5bd664498f6294dbf22096"
+    },
+    {
+      "path": "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
+      "sha256": "792498e438124514c08b3fa774384887e83ce6e52dadaba5e4fb6efec01c6d74"
+    },
+    {
+      "path": "explorations/conditional-build/admission-premise-audit-2026-12-03.md",
+      "sha256": "995a9487aa691558dc0d089c463dc9e3f338dfb1e028357d94bff56e23504527"
+    },
+    {
+      "path": "explorations/conditional-build/physical-state-constraints-2026-12-03.md",
+      "sha256": "c95fd417a62af216c4b074ff281140fe07ef572fc327a4f31776e0d6d51990b7"
+    },
+    {
+      "path": "explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+      "sha256": "91828992ffc7688e4b7d62405fdf8eeb96347c428f32d0d96b05489b666faa98"
+    },
+    {
+      "path": "explorations/conditional-build/eve-causal-ab-2026-12-03.md",
+      "sha256": "2b82cdd386ed9145adba7752ae4d4835c732dc9635f969ec899697bc1def5291"
+    },
+    {
+      "path": "explorations/conditional-build/eve-causal-fg-2026-12-03.md",
+      "sha256": "2294286ae6ea7cc7e2869aa7d93fa138c06c6e405ee62452cb6599b5f07a83f9"
+    },
+    {
+      "path": "explorations/conditional-build/eve-causal-cd-2026-12-03.md",
+      "sha256": "388ede917278f890988e48559849605e15b64a2f98411ea40e6581cf51661d90"
+    },
+    {
+      "path": "explorations/conditional-build/counterfactual-five-2026-12-03.md",
+      "sha256": "e5008417854503d8b896f9067ccce6f6afd3e187c0d342b8c0aa2a34b8cae636"
+    },
+    {
+      "path": "explorations/conditional-build/record-interference-2026-12-03.md",
+      "sha256": "054a6a05d0fc4d607db26e6d1969482f4fb5ea86d21dadcaf9b3db5c010d4fdb"
+    },
+    {
+      "path": "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+      "sha256": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa"
+    },
+    {
+      "path": "explorations/conditional-build/tilt-block-annotation-2026-12-01.md",
+      "sha256": "a41e120815e2b831cb0947e0f010e44fc9c92458fa648034e349f45708df434b"
+    },
+    {
+      "path": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "sha256": "f5f8137bab736f8014185d15899ebc9c6ca11a55e46517706f6cb1b635fa4f60"
+    },
+    {
+      "path": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+      "sha256": "3a4f78ad24cece2954e26ee167411f598f412d6902366b76b86e3d0a28bda650"
+    },
+    {
+      "path": "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "sha256": "7e1b1ed510d484238a5db645c629dee66a34ac818d98adbcf725397c26654c75"
+    },
+    {
+      "path": "explorations/conditional-build/null-cone-hypotheses-and-probes-2026-12-02.md",
+      "sha256": "2ce1735a1b82ea92274b1d8d2e1b88fb71152838262622b72522b51cf1c148aa"
+    },
+    {
+      "path": "explorations/conditional-build/source-action-dynamics-and-continuation-2026-11-25.md",
+      "sha256": "8b284726e3b8138e1a30136bb9ae841ab76c128bc66bbd8b92ad76f13db4469c"
+    },
+    {
+      "path": "explorations/conditional-build/source-action-kappa1-constraints-2026-11-25.md",
+      "sha256": "9099e1f6c0e4790dd82429e381a674db77044c2e62d17bd4999b232fc4f4ce1c"
+    }
+  ],
+  "chat_inputs": [
+    "physical-state directive and R1-R4 addendum",
+    "Q1-Q4 triage",
+    "H-OBS-SETTINGS",
+    "EVE A-G",
+    "record-interference R1-R4",
+    "section pushability",
+    "clock/future-rule/layered-record positivity combination",
+    "deep reprioritization directive"
+  ],
+  "custody_gaps": {
+    "Saunders_note": "No standalone current Saunders note located by targeted repository search; only Joe references to local/regional Everett records. Retained as comparator in item15; no specific Saunders theorem attributed.",
+    "positivity_combination": "Joe chat supplies the clock + past anchor + positive spectral condition + CTP proposal. Existing CTP/positivity/null-cone owners control its tested scope; no chosen clock imported."
+  },
+  "protected_at_ingest": {
+    "lab/sources/source-claim-register.yaml": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6",
+    "lab/process/conditional-physics-ledger-v0.264.json": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384",
+    "lab/process/action-constraint-matrix.json": "b2b9f187d55e16bfa99aef6a3cf599c93078194c2340c6ce0dd2301ae673f228",
+    "lab/process/falsification-progress-map.json": "72104ad2a1f679076b973adc86d7db69d7e97a1e886708141b3d1f2a4fa36861",
+    "lab/process/discovery-bets.json": "60e695acb8cb155078f36e9f6ff9410455c1983bf1c572eb4eb8b96737758e40",
+    "lab/process/action-class.json": "9296ba96061d3ac0f45274a6e5916024886606a3300f510d0c6d387805facd20",
+    "lab/process/research-reuse-index.json": "9e9bab5cf707f6df8a8977f13952dc364a80cb7499908f0dc296736b95abc311",
+    "lab/process/rule-layer-view.json": "c6fe2048663c6e41734baeae712ec4a7e430a80ff14cbe1d409d4264f48edf8f"
+  },
+  "counter": 219,
+  "bets_runs": {
+    "BET-2PLUS1": 14,
+    "BET-MASS-GAP": 13,
+    "BET-COSMOLOGY": 13
+  }
+}

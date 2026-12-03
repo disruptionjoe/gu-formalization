@@ -16,6 +16,12 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Three-round priority decision (process only)
+
+[Decision and bounded queue](lab/process/work-packets/regular-run-priorities-2026-12-03.md) · [150 complete ballots](lab/process/deep-priorities-ballots.json) · [Pairwise results](lab/process/deep-priorities-results.json). Fifty correlated simulated lenses, five categories, three sequential rounds. The final Condorcet winner is the unfinished native Dirac chain, 39–11 over action-to-held transfer. The top ten survive category omission and tie-order controls; tail cycles are resolved explicitly by ranked pairs. This is priority arithmetic, not scientific corroboration.
+
+The decision is installed through `CURRENT-STATE.yaml` only; this entry records it. The physical-state investigation retains its two remaining shared waves, and LC remains due at the ingested counter219. H-OBS-SETTINGS is recorded without promotion. No verdict, ledger, source, pillar, action-class, scientific/bet counter, physical rule or choice-budget change. T3 process verification and exact reproducible ballot checks; no new standing council.
+
 ## 2026-12-03 — Record information versus interference
 
 [Report](explorations/conditional-build/record-interference-2026-12-03.md) · [Evidence](lab/process/record-interference.json). Orthogonal quantum pointer records suppress cross terms, but record-summary distinction alone does not. Actual John coefficient histories retain a nonzero inverse-CTP kernel despite different records; adding the minimal 128 coordinates leaves the unchanged whole-carrier round-trip pairing equal to 1.

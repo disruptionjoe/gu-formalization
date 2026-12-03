@@ -6,6 +6,7 @@ program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
+  - lab/process/work-packets/regular-run-priorities-2026-12-03.md
   - lab/process/work-packets/physical-state-constraints-2026-12-03.md
   - lab/process/work-packets/observable-preserving-admission-2026-12-03.md
   - lab/process/work-packets/quick-win-sequence-2026-11-27.md
@@ -19,10 +20,14 @@ program_focus:
     Completed or blocked entries remain evidence, not renewed ready work.
   priority_packet_selection:
     slots: B-lane slots only; run_selection rules 1 and 2 remain prior.
-    order: Joe2026-12-03 physical-state directive and R1-R4 addendum place the earliest ready
-      physical-state-constraints-2026-12-03 step before nonscheduled side lines. Tier1 completion and
-      LC remain prior. Then resume observable-preserving-admission-2026-12-03 and the existing
-      alternation between prior packets; Item 1 goes first on ties.
+    order: Joe2026-12-03 deep reprioritization installs regular-run-priorities-2026-12-03 as
+      the ranked eligible B queue. Tier1 completion and LC remain prior. Continue the owned full
+      lower/fibre-integrated Dirac chain; reuse action custody inside its preflight, then test any
+      concrete canonical-to-held transfer and derived physical state/current tuple. Skip explicit
+      dependency gates; the one-wave lower-term decomposition is the ready fallback. Items01-03
+      share the existing physical-state budget (two waves remaining at this decision), not new
+      additive budgets. Re-read live packet state and cadence; consumed probes are evidence only.
+      Then use the ranked packet's remaining eligible items and existing run_selection rules.
     tie_first: lab/process/work-packets/observed-hidden-index-split-2026-11-20.md
     terminal_handling: Skip packets done or killed and steps blocked by explicit dependencies; record
       supporting evidence. Do not infer a packet kill from an unbuilt object or unresolved hypothesis.
