@@ -16,6 +16,12 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Genuine nonlinear John family, still transversely unstable
+
+[Report](explorations/conditional-build/john-nonlinear-family-2026-12-03.md) · [Evidence](lab/process/john-nonlinear-family.json). The existing seed generates an exact8D coefficient closure. Two regular algebraic constraints leave an analytic6D reversible ODE; analytic shooting proves a convergent small-amplitude periodic family with the owned cubic phase coefficient. A transverse Floquet pair near exp(±2pi) persists: bounded solutions exist, but this is no stability or positivity repair.
+
+102 exact checks, five finite Lean lemmas, two specialists and hostile review. One wave210->211; LC due next. No source/cell/ledger/pillar/physical-choice change. Do not repeat amplitude-order tests; any stronger claim needs the next native domain/interaction or physical-readout bridge.
+
 ## 2026-12-03 — Actual John histories acquire a cubic phase correction
 
 [Report](explorations/conditional-build/john-cubic-continuation-2026-12-03.md) · [Evidence](lab/process/john-cubic-continuation.json). The real John family used in graph/current tests has a nonzero cubic fundamental residue (109248/235)T. Fixed-frequency nonsecular continuation is excluded; an explicit secular correction and real radial phase shift9104/235 survive through cubic order. The third harmonic is solvable. This is not all-order convergence, preservation of the exact John range, or a physical frequency prediction.

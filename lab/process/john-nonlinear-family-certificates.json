@@ -1,0 +1,1079 @@
+{
+  "status": "PASS",
+  "checks": 102,
+  "check_names": [
+    "exact generated dimension8",
+    "full derivative image 0",
+    "full quadratic pair (0, 0)",
+    "quadratic reversal (0, 0)",
+    "full quadratic pair (0, 1)",
+    "quadratic reversal (0, 1)",
+    "full quadratic pair (0, 2)",
+    "quadratic reversal (0, 2)",
+    "full quadratic pair (0, 3)",
+    "quadratic reversal (0, 3)",
+    "full quadratic pair (0, 4)",
+    "quadratic reversal (0, 4)",
+    "full quadratic pair (0, 5)",
+    "quadratic reversal (0, 5)",
+    "full quadratic pair (0, 6)",
+    "quadratic reversal (0, 6)",
+    "full quadratic pair (0, 7)",
+    "quadratic reversal (0, 7)",
+    "full derivative image 1",
+    "full quadratic pair (1, 1)",
+    "quadratic reversal (1, 1)",
+    "full quadratic pair (1, 2)",
+    "quadratic reversal (1, 2)",
+    "full quadratic pair (1, 3)",
+    "quadratic reversal (1, 3)",
+    "full quadratic pair (1, 4)",
+    "quadratic reversal (1, 4)",
+    "full quadratic pair (1, 5)",
+    "quadratic reversal (1, 5)",
+    "full quadratic pair (1, 6)",
+    "quadratic reversal (1, 6)",
+    "full quadratic pair (1, 7)",
+    "quadratic reversal (1, 7)",
+    "full derivative image 2",
+    "full quadratic pair (2, 2)",
+    "quadratic reversal (2, 2)",
+    "full quadratic pair (2, 3)",
+    "quadratic reversal (2, 3)",
+    "full quadratic pair (2, 4)",
+    "quadratic reversal (2, 4)",
+    "full quadratic pair (2, 5)",
+    "quadratic reversal (2, 5)",
+    "full quadratic pair (2, 6)",
+    "quadratic reversal (2, 6)",
+    "full quadratic pair (2, 7)",
+    "quadratic reversal (2, 7)",
+    "full derivative image 3",
+    "full quadratic pair (3, 3)",
+    "quadratic reversal (3, 3)",
+    "full quadratic pair (3, 4)",
+    "quadratic reversal (3, 4)",
+    "full quadratic pair (3, 5)",
+    "quadratic reversal (3, 5)",
+    "full quadratic pair (3, 6)",
+    "quadratic reversal (3, 6)",
+    "full quadratic pair (3, 7)",
+    "quadratic reversal (3, 7)",
+    "full derivative image 4",
+    "full quadratic pair (4, 4)",
+    "quadratic reversal (4, 4)",
+    "full quadratic pair (4, 5)",
+    "quadratic reversal (4, 5)",
+    "full quadratic pair (4, 6)",
+    "quadratic reversal (4, 6)",
+    "full quadratic pair (4, 7)",
+    "quadratic reversal (4, 7)",
+    "full derivative image 5",
+    "full quadratic pair (5, 5)",
+    "quadratic reversal (5, 5)",
+    "full quadratic pair (5, 6)",
+    "quadratic reversal (5, 6)",
+    "full quadratic pair (5, 7)",
+    "quadratic reversal (5, 7)",
+    "full derivative image 6",
+    "full quadratic pair (6, 6)",
+    "quadratic reversal (6, 6)",
+    "full quadratic pair (6, 7)",
+    "quadratic reversal (6, 7)",
+    "full derivative image 7",
+    "full quadratic pair (7, 7)",
+    "quadratic reversal (7, 7)",
+    "derivative reversal",
+    "reversal involution",
+    "full closure characteristic polynomial",
+    "rank6",
+    "semisimple zero",
+    "image kernel direct sum",
+    "derivative split",
+    "reversal respects splitting",
+    "algebraic IFT jacobian12I",
+    "reduced fixed locus dimension3",
+    "algebraic reversal has one plus one minus",
+    "linear reduced reversal",
+    "reduced spectrum polynomial",
+    "target oscillation simple",
+    "hyperbolic plus and minus simple",
+    "original John eigenvector",
+    "original John reversal reality",
+    "original John in dynamical image",
+    "other frequency below1",
+    "cubic phase calibration",
+    "quadratic within exact closure"
+  ],
+  "basis": [
+    [
+      [
+        64,
+        128,
+        "1"
+      ],
+      [
+        128,
+        64,
+        "-1"
+      ]
+    ],
+    [
+      [
+        64,
+        129,
+        "1"
+      ],
+      [
+        64,
+        130,
+        "-1"
+      ],
+      [
+        64,
+        144,
+        "-6"
+      ],
+      [
+        128,
+        65,
+        "-1"
+      ],
+      [
+        128,
+        66,
+        "1"
+      ],
+      [
+        128,
+        80,
+        "6"
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        "1"
+      ],
+      [
+        2,
+        2,
+        "1"
+      ],
+      [
+        4,
+        4,
+        "1"
+      ],
+      [
+        8,
+        8,
+        "1"
+      ],
+      [
+        16,
+        16,
+        "1"
+      ],
+      [
+        32,
+        32,
+        "1"
+      ],
+      [
+        256,
+        256,
+        "1"
+      ],
+      [
+        512,
+        512,
+        "1"
+      ],
+      [
+        1024,
+        1024,
+        "1"
+      ],
+      [
+        2048,
+        2048,
+        "1"
+      ],
+      [
+        4096,
+        4096,
+        "1"
+      ],
+      [
+        8192,
+        8192,
+        "1"
+      ]
+    ],
+    [
+      [
+        1,
+        3,
+        "1"
+      ],
+      [
+        1,
+        17,
+        "6"
+      ],
+      [
+        2,
+        3,
+        "1"
+      ],
+      [
+        2,
+        18,
+        "6"
+      ],
+      [
+        4,
+        5,
+        "1"
+      ],
+      [
+        4,
+        6,
+        "-1"
+      ],
+      [
+        4,
+        20,
+        "6"
+      ],
+      [
+        8,
+        9,
+        "1"
+      ],
+      [
+        8,
+        10,
+        "-1"
+      ],
+      [
+        8,
+        24,
+        "6"
+      ],
+      [
+        16,
+        17,
+        "1"
+      ],
+      [
+        16,
+        18,
+        "-1"
+      ],
+      [
+        32,
+        33,
+        "1"
+      ],
+      [
+        32,
+        34,
+        "-1"
+      ],
+      [
+        32,
+        48,
+        "-6"
+      ],
+      [
+        256,
+        257,
+        "1"
+      ],
+      [
+        256,
+        258,
+        "-1"
+      ],
+      [
+        256,
+        272,
+        "-6"
+      ],
+      [
+        512,
+        513,
+        "1"
+      ],
+      [
+        512,
+        514,
+        "-1"
+      ],
+      [
+        512,
+        528,
+        "-6"
+      ],
+      [
+        1024,
+        1025,
+        "1"
+      ],
+      [
+        1024,
+        1026,
+        "-1"
+      ],
+      [
+        1024,
+        1040,
+        "-6"
+      ],
+      [
+        2048,
+        2049,
+        "1"
+      ],
+      [
+        2048,
+        2050,
+        "-1"
+      ],
+      [
+        2048,
+        2064,
+        "-6"
+      ],
+      [
+        4096,
+        4097,
+        "1"
+      ],
+      [
+        4096,
+        4098,
+        "-1"
+      ],
+      [
+        4096,
+        4112,
+        "-6"
+      ],
+      [
+        8192,
+        8193,
+        "1"
+      ],
+      [
+        8192,
+        8194,
+        "-1"
+      ],
+      [
+        8192,
+        8208,
+        "-6"
+      ]
+    ],
+    [
+      [
+        64,
+        64,
+        "1"
+      ],
+      [
+        128,
+        128,
+        "1"
+      ]
+    ],
+    [
+      [
+        1,
+        2,
+        "1"
+      ],
+      [
+        1,
+        16,
+        "6"
+      ],
+      [
+        2,
+        1,
+        "-1"
+      ],
+      [
+        2,
+        2,
+        "2"
+      ],
+      [
+        2,
+        16,
+        "6"
+      ],
+      [
+        4,
+        4,
+        "1"
+      ],
+      [
+        8,
+        8,
+        "1"
+      ],
+      [
+        16,
+        1,
+        "-6"
+      ],
+      [
+        16,
+        2,
+        "6"
+      ],
+      [
+        16,
+        16,
+        "37"
+      ],
+      [
+        32,
+        32,
+        "1"
+      ],
+      [
+        256,
+        256,
+        "1"
+      ],
+      [
+        512,
+        512,
+        "1"
+      ],
+      [
+        1024,
+        1024,
+        "1"
+      ],
+      [
+        2048,
+        2048,
+        "1"
+      ],
+      [
+        4096,
+        4096,
+        "1"
+      ],
+      [
+        8192,
+        8192,
+        "1"
+      ]
+    ],
+    [
+      [
+        64,
+        65,
+        "1"
+      ],
+      [
+        64,
+        66,
+        "-1"
+      ],
+      [
+        64,
+        80,
+        "-6"
+      ],
+      [
+        128,
+        129,
+        "1"
+      ],
+      [
+        128,
+        130,
+        "-1"
+      ],
+      [
+        128,
+        144,
+        "-6"
+      ]
+    ],
+    [
+      [
+        1,
+        192,
+        "1"
+      ],
+      [
+        2,
+        192,
+        "1"
+      ],
+      [
+        16,
+        192,
+        "6"
+      ]
+    ]
+  ],
+  "derivative_matrix": [
+    [
+      "0",
+      "72",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-740",
+      "0",
+      "0",
+      "-148",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-792",
+      "0",
+      "0",
+      "-72",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "20",
+      "0",
+      "0",
+      "4",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "nonzero_symmetric_products": {
+    "(0, 0)": [
+      "0",
+      "0",
+      "8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(0, 2)": [
+      "-48",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(0, 5)": [
+      "-192",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(0, 6)": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-8"
+    ],
+    "(0, 7)": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "4",
+      "0"
+    ],
+    "(1, 1)": [
+      "0",
+      "0",
+      "-288",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(1, 2)": [
+      "0",
+      "4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(1, 3)": [
+      "1584",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(1, 4)": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "8"
+    ],
+    "(1, 5)": [
+      "0",
+      "148",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(1, 7)": [
+      "0",
+      "0",
+      "-296",
+      "0",
+      "-144",
+      "8",
+      "0",
+      "0"
+    ],
+    "(2, 2)": [
+      "0",
+      "0",
+      "440",
+      "0",
+      "528",
+      "0",
+      "0",
+      "0"
+    ],
+    "(2, 3)": [
+      "0",
+      "0",
+      "0",
+      "-4",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(2, 4)": [
+      "0",
+      "0",
+      "88",
+      "0",
+      "48",
+      "0",
+      "0",
+      "0"
+    ],
+    "(2, 5)": [
+      "0",
+      "0",
+      "1920",
+      "0",
+      "2112",
+      "-40",
+      "0",
+      "0"
+    ],
+    "(2, 6)": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-4",
+      "0"
+    ],
+    "(3, 3)": [
+      "0",
+      "0",
+      "-12880",
+      "0",
+      "-15840",
+      "-80",
+      "0",
+      "0"
+    ],
+    "(3, 5)": [
+      "0",
+      "0",
+      "0",
+      "-148",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(3, 6)": [
+      "0",
+      "0",
+      "-2872",
+      "0",
+      "-1584",
+      "-8",
+      "0",
+      "0"
+    ],
+    "(4, 4)": [
+      "0",
+      "0",
+      "8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(4, 5)": [
+      "0",
+      "0",
+      "384",
+      "0",
+      "192",
+      "-8",
+      "0",
+      "0"
+    ],
+    "(4, 7)": [
+      "0",
+      "4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(5, 5)": [
+      "0",
+      "0",
+      "3400",
+      "0",
+      "3696",
+      "-80",
+      "0",
+      "0"
+    ],
+    "(5, 6)": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-148",
+      "0"
+    ],
+    "(6, 6)": [
+      "0",
+      "0",
+      "-288",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "(6, 7)": [
+      "-144",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "reversal_diagonal": [
+    "1",
+    "-1",
+    "1",
+    "-1",
+    "1",
+    "1",
+    "-1",
+    "-1"
+  ],
+  "split_matrix": [
+    [
+      "0",
+      "72",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-740",
+      "0",
+      "-148",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-792",
+      "0",
+      "-72",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "20",
+      "0",
+      "4",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "reduced_generator": [
+    [
+      "0",
+      "6",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-1/6",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-6",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1/72",
+      "0",
+      "1/36",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-6"
+    ],
+    [
+      "0",
+      "0",
+      "11/72",
+      "0",
+      "-5/36",
+      "0"
+    ]
+  ],
+  "reduced_reversal": [
+    [
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "characteristic_polynomial": "x**2*(x - 12)*(x + 12)*(x**2 + 144)*(x**2 + 1728)",
+  "reduced_characteristic_polynomial": "(x - 1)*(x + 1)*(x**2 + 1)*(12*x**2 + 1)/12",
+  "algebraic_jacobian_determinant": "144",
+  "cubic_phase_coefficient": "9104/235",
+  "scope": "Exact8D native polynomial-profile closure; analytic6D ODE and periodic-family proof in report. Not global PDE well-posedness, physical positivity, source selection or stability.",
+  "probe_sha256": "88e3b8a9504227068ab5837197a51393e000eaad0705d30ec32b9f8707e476f1",
+  "dependencies": {
+    "tests/program-focus/john_cubic_continuation_probe.py": "49c8c0c4d0f8b0d04b235e3c49f98f65987b4b12911a059f8a802b5675cd8389",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d"
+  }
+}
