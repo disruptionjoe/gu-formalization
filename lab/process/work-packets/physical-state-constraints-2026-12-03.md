@@ -58,3 +58,7 @@ Wave2/3 consumed; **one shared wave remains** across priority01–03. One shared
 ## Final-wave directive reconciled with its published result
 
 [Per-row disposition](../physical-state-wave3-disposition-2026-12-03.md) reuses724087fab; it does not consume another wave. Xi=0 is ESTABLISHED. Lapse and tilts are separately UNDETERMINED pending native Omega/chi, later preservation and boundary realization. The settled spatial subblock has rank12/six formal second-class pairs; full bracket rank is uncomputed. HKT comparison is gated. The conformal trace spans lapse plus spatial trace; it is not a separate leftover. Missing lower coefficients are uncomputed owned-action work, while the boundary realization is an unsupplied input. Packet remains3/3, counter223 unchanged, LC still due. No gauge kill, physical count or priority change.
+
+## Transfer / admission diagnostics attachment
+
+The [map-discipline attachment](../map-discipline-signal-diagnostics-2026-12-03.md) fixes priority02 preservation/round-trip checks and supplements the positivity requirements with D3 obstruction/correction accounting and D2 bandwidth custody. Lapse/tilt gauge audibility awaits derived generators. An admissible band limit is named as a candidate alternative, not a necessary physical law inferred from unbounded unrestricted growth; no cutoff or Delta/2 repair is adopted. Full classification and physical transfer remain UNDETERMINED. No packet renewal, counter credit or change to due LC.
