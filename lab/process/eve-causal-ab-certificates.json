@@ -46,7 +46,7 @@
     }
   },
   "scope": "Exact triage controls, not physical clock/quotient/EP or signalling claim",
-  "probe_sha256": "d2a1c508ba729708c470019cc6eb317cd0ff571fdfcdc15ad4a752feb7ba62e4",
+  "probe_sha256": "0cd0a7bd16c3d1143abefdc3b6ab9cfd2ebf937d405458d45c0864cf20b62e7b",
   "dependencies": {
     "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
     "tests/program-focus/physical_state_constraints_probe.py": "1e9af7782abf05f51756ecde0d3d61f0d1fdc37da28659d44ec48ae6533f22d7",

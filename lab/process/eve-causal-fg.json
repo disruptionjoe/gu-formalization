@@ -1,0 +1,32 @@
+{
+  "status": "accepted_internal_T2",
+  "program_target": "BET-2PLUS1",
+  "tier": "T2",
+  "report": "explorations/conditional-build/eve-causal-fg-2026-12-03.md",
+  "probe": "tests/program-focus/eve_causal_triage_probe.py",
+  "certificate": "lab/process/eve-causal-fg-certificates.json",
+  "basis_revision": "d9a19f49ee2647c0aa83b27d37dbd4abb1cf78bc",
+  "actual_delta": "Completed base-only toy has observed speed-one domain of dependence even with bounded local lower/John terms, without CW. Ambient stable projection is nonlocal; native coupled causal admission remains unbuilt. Metric tilts and normal boost generators are distinct.",
+  "class_covered": "Exact triage controls, not physical clock/quotient/EP or signalling claim",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Held GU* geometry/operators; no physical clock/admission/current law selected."
+  },
+  "priority_effect": "unchanged; full Dirac analysis first, E folded into Step1; no new physical rule",
+  "choice_budget_delta": 0,
+  "source_predictions": 0,
+  "verdict_changes": [],
+  "observer_readout_premise": "F/M coefficient readouts, J embedding; no global positive physical observer",
+  "property_layer": "geometric cone, coefficient domain and physical current remain distinct",
+  "linkage": "No common rate/admission/record object derived",
+  "close_match": "conformal/Lorentz geometry, symmetric-hyperbolic propagation and CTP covariance, not EVE mechanics",
+  "counter_effect": "215->216; BET-2PLUS1 13->14, nonabsorbed LC",
+  "verification": {
+    "checks": 72,
+    "scope": "Exact coefficient/algebra checks and written scoped arguments; no physical or full action verdict",
+    "review": "lab/process/hostile-reviews/2026-12-03-eve-causality-review.md",
+    "report_sha256": "2294286ae6ea7cc7e2869aa7d93fa138c06c6e405ee62452cb6599b5f07a83f9",
+    "probe_sha256": "0cd0a7bd16c3d1143abefdc3b6ab9cfd2ebf937d405458d45c0864cf20b62e7b",
+    "certificate_sha256": "c0fcbd18cfc5fc916c68dcc170f5225f61d491b02fad059a5b7623d6182528d9"
+  }
+}

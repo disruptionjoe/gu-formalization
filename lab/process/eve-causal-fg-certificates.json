@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "stage": "fg",
+  "checks": 72,
+  "check_names": [
+    "base square 1",
+    "base square 2",
+    "base anticommutator",
+    "base common symmetrizer 1",
+    "base common symmetrizer 2",
+    "lower local and nonzero",
+    "auxiliary energy not conserved",
+    "negative normal square remains",
+    "stable scalar group-speed excess",
+    "stable projection nonlocal kernel",
+    "boost preserves Lorentz form",
+    "rapidity speed identity",
+    "normal pair square 3:0,1",
+    "normal pair square 3:0,2",
+    "normal pair square 3:0,3",
+    "normal pair square 3:0,4",
+    "normal pair square 3:0,5",
+    "normal pair square 3:1,2",
+    "normal pair square 3:1,3",
+    "normal pair square 3:1,4",
+    "normal pair square 3:1,5",
+    "normal pair square 3:2,3",
+    "normal pair square 3:2,4",
+    "normal pair square 3:2,5",
+    "normal pair square 3:3,4",
+    "normal pair square 3:3,5",
+    "normal pair square 3:4,5",
+    "normal pair square 6:0,1",
+    "normal pair square 6:0,2",
+    "normal pair square 6:0,3",
+    "normal pair square 6:0,4",
+    "normal pair square 6:0,5",
+    "normal pair square 6:0,6",
+    "normal pair square 6:0,7",
+    "normal pair square 6:0,8",
+    "normal pair square 6:0,9",
+    "normal pair square 6:1,2",
+    "normal pair square 6:1,3",
+    "normal pair square 6:1,4",
+    "normal pair square 6:1,5",
+    "normal pair square 6:1,6",
+    "normal pair square 6:1,7",
+    "normal pair square 6:1,8",
+    "normal pair square 6:1,9",
+    "normal pair square 6:2,3",
+    "normal pair square 6:2,4",
+    "normal pair square 6:2,5",
+    "normal pair square 6:2,6",
+    "normal pair square 6:2,7",
+    "normal pair square 6:2,8",
+    "normal pair square 6:2,9",
+    "normal pair square 6:3,4",
+    "normal pair square 6:3,5",
+    "normal pair square 6:3,6",
+    "normal pair square 6:3,7",
+    "normal pair square 6:3,8",
+    "normal pair square 6:3,9",
+    "normal pair square 6:4,5",
+    "normal pair square 6:4,6",
+    "normal pair square 6:4,7",
+    "normal pair square 6:4,8",
+    "normal pair square 6:4,9",
+    "normal pair square 6:5,6",
+    "normal pair square 6:5,7",
+    "normal pair square 6:5,8",
+    "normal pair square 6:5,9",
+    "normal pair square 6:6,7",
+    "normal pair square 6:6,8",
+    "normal pair square 6:6,9",
+    "normal pair square 6:7,8",
+    "normal pair square 6:7,9",
+    "normal pair square 6:8,9"
+  ],
+  "results": {
+    "F": {
+      "toy_base_speed": "1",
+      "G_lower_bound": "1/4",
+      "domain": "base-only completed equation, local bounded lower/John multipliers",
+      "physical_energy": "not established",
+      "full_ambient_CW_fermion_transfer": "unbuilt"
+    },
+    "spectral_control": {
+      "stable_condition": "k\u00b2>b\u00b2",
+      "projector_kernel": "delta(x)-sin(bx)/(pi x)",
+      "group_speed_squared_minus_one": "b\u00b2/(k\u00b2-b\u00b2)",
+      "ceiling": "nonlocal admission, not superluminal signalling or a native joint state domain"
+    },
+    "normal_split_6": {
+      "A1_touching_T": {
+        "boost": 6,
+        "compact": 3
+      },
+      "kernel_without_T": {
+        "boost": 3,
+        "compact": 3
+      }
+    },
+    "normal_split_10": {
+      "A1_touching_T": {
+        "boost": 18,
+        "compact": 6
+      },
+      "kernel_without_T": {
+        "boost": 6,
+        "compact": 15
+      }
+    },
+    "G": {
+      "genuine_boost_speed": "tanh(rho), absolute value <1 for finite real rho",
+      "identification_with_metric_tilts": "RULED OUT; different objects",
+      "signature_scope": "K95 normal split, algebraic counts; not a gauge classification"
+    }
+  },
+  "scope": "Exact triage controls, not physical clock/quotient/EP or signalling claim",
+  "probe_sha256": "0cd0a7bd16c3d1143abefdc3b6ab9cfd2ebf937d405458d45c0864cf20b62e7b",
+  "dependencies": {
+    "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+    "tests/program-focus/physical_state_constraints_probe.py": "1e9af7782abf05f51756ecde0d3d61f0d1fdc37da28659d44ec48ae6533f22d7",
+    "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md": "d8f19854135ed4100e91bc4e07d2cba245a6509c1dc38febff432a8ca7e9d683",
+    "explorations/conditional-build/fermion-instability-origin-2026-11-29.md": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c",
+    "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa",
+    "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f"
+  }
+}

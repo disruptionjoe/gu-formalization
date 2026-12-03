@@ -24,216 +24,234 @@
       "routing_note": "Ordinary index and net-chirality calculations are controls only for this mechanism (GEOMETER-VS-PHYSICS-OBJECTS.md, generation/chirality row).",
       "kill_criterion": "Within the time box, no invariant separates the imposter sector from the true families, or the observation/quotient map from sectors to a realized count cannot be typed for any guessed action tried.",
       "status": "active",
-      "runs_used": 13,
+      "runs_used": 14,
       "zero_delta_streak": 0,
       "result": {
-        "status": "accepted_internal_T1",
-        "actual_delta": "The two compressed actual John quadratures have trace squares 492032 and -7254784/9. No positive definite pairing and common nonzero phase can make both bare currents real on all1536 shared coordinates. The full action-corrected response remains open.",
+        "status": "accepted_internal_T2",
+        "actual_delta": "Completed base-only toy has observed speed-one domain of dependence even with bounded local lower/John terms, without CW. Ambient stable projection is nonlocal; native coupled causal admission remains unbuilt. Metric tilts and normal boost generators are distinct.",
         "source_bridge": {
           "status": "conditional",
-          "reason": "Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator, transported domain/dual extension and physical reality law are not source-selected."
+          "reason": "Held GU* geometry/operators; no physical clock/admission/current law selected."
         },
+        "next": "Full native Dirac constraint and physical-domain/current bridge remain primary; no support/signalling or family-count claim from this base-only propagation result. No new stationary seed or ruler.",
         "evidence": [
-          "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
-          "lab/process/bet-2plus1-graph-current-reality.json"
+          "explorations/conditional-build/eve-causal-fg-2026-12-03.md",
+          "lab/process/eve-causal-fg.json"
         ],
-        "next": "Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction; bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict or scheduled control change.",
-        "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.",
-        "lane": "LC-BETS",
-        "remaining_runs": 11,
+        "remaining_runs": 10,
         "new_action_variants_this_run": 0,
-        "bet_wide_verdict": "none; no physical family grading or data-facing source coupling",
-        "last_run_date": "2026-12-01",
-        "prior_admission_result": {
-          "status": "internal_T1_reviewed",
-          "actual_delta": "A complete real A1 mode in the strict all19 CW core has a rank128 hidden-to-F vertex. The old constant C4(T45) control is off-shell. Under the explicitly stated product-domain/common-background hypothesis, a connection-only constraint leaves the zero-fermion tangent space unchanged because the source current is bilinear. Full coupled fermion admission remains open.",
+        "bet_wide_verdict": "none; no physical chiral count or bet-wide kill",
+        "last_run_date": "2026-12-03",
+        "scientific_matrix_or_ledger_effect": "none; nonabsorbed LC evidence",
+        "prior_result": {
+          "status": "accepted_internal_T1",
+          "actual_delta": "The two compressed actual John quadratures have trace squares 492032 and -7254784/9. No positive definite pairing and common nonzero phase can make both bare currents real on all1536 shared coordinates. The full action-corrected response remains open.",
           "source_bridge": {
             "status": "conditional",
-            "reason": "Source p46 eq9.16--20 supplies bilinear current and a connection vertex, but not a common selected background, physical fermion admission, reality/current quotient or shared nonlinear domain for the two reconstructions."
+            "reason": "Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator, transported domain/dual extension and physical reality law are not source-selected."
           },
           "evidence": [
-            "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
-            "lab/process/bet-2plus1-cw-admission.json"
+            "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+            "lab/process/bet-2plus1-graph-current-reality.json"
           ],
-          "next": "Counter188 returns to ordinary B selection. Compare the actual admitted periodic connection mode on the completed fermion system (first prove its interaction record, then test visible unstable response) against a specified joint state/domain map and the Gauss-Codazzi metric bridge. Reuse the tangent and coefficient exclusions; no new stationary seed or assumed continuum bath. Full CW fermion admission still requires common background, joint domain, reality/current quotient and readout. LC findings require B rederivation before scientific matrix/ledger absorption.",
-          "verdict_effect": "Nonabsorbed LC; no source, scientific-cell, canon, ledger, pillar or choice-budget change.",
+          "next": "Counter200 ordinary B. The transported imJ extension has a forced non-flat parameter correction; bare common-positive-Riesz currents are excluded on all its shared coordinates. Do not continue norm-only or stationary-seed searches. Compare a source-required common bar/domain/boundary restriction (including the full corrected response) with the ambient normal-jet/source-custody discriminator; a missing specific action must be restated structurally or rerouted, not guessed. LC next due203; no source/pillar verdict or scheduled control change.",
+          "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.",
           "lane": "LC-BETS",
-          "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-          "prior_common_module_result": {
+          "remaining_runs": 11,
+          "new_action_variants_this_run": 0,
+          "bet_wide_verdict": "none; no physical family grading or data-facing source coupling",
+          "last_run_date": "2026-12-01",
+          "prior_admission_result": {
             "status": "internal_T1_reviewed",
-            "actual_delta": "The actual secular solution annihilates both complete natural NW channels separately and has scalar field identically zero. It survives all constant combinations and every linear southeast-only modification on its domain. For the first-order time-nondegenerate family, the compact vertex remains literally visible after normalization, including the mixed zero-SE member and the scalar-detector exception.",
+            "actual_delta": "A complete real A1 mode in the strict all19 CW core has a rank128 hidden-to-F vertex. The old constant C4(T45) control is off-shell. Under the explicitly stated product-domain/common-background hypothesis, a connection-only constraint leaves the zero-fermion tangent space unchanged because the source current is bilinear. Full coupled fermion admission remains open.",
             "source_bridge": {
               "status": "conditional",
-              "reason": "Source p46 eq9.16 displays southeast zero and admits unspecified nonzero rivals; it does not select this K95 restriction, natural NW coefficients, density/normal jets, physical current, state admission or observed family map."
+              "reason": "Source p46 eq9.16--20 supplies bilinear current and a connection vertex, but not a common selected background, physical fermion admission, reality/current quotient or shared nonlinear domain for the two reconstructions."
             },
             "evidence": [
-              "explorations/conditional-build/fermion-common-module-2026-11-29.md",
-              "lab/process/fermion-common-module.json"
+              "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+              "lab/process/bet-2plus1-cw-admission.json"
             ],
-            "next": "Counter172 ordinary B: rank actual regular-CW/inner-center multiscale estimate against a source-grounded physical state/current bridge that changes admission of the now common fermion module. Do not repeat southeast or scalar natural-weight scans. Next eligible MASS-GAP: construct/test the singular quadratic packet normal form at the owned resonant triad (PV response and delta freedom), without a Sobolev or quantum-gap claim. All LC evidence needs B rederivation before scientific matrix/ledger absorption.",
-            "verdict_effect": "Nonabsorbed LC only; no source,scientific-cell,canon,ledger or pillar verdict change.",
+            "next": "Counter188 returns to ordinary B selection. Compare the actual admitted periodic connection mode on the completed fermion system (first prove its interaction record, then test visible unstable response) against a specified joint state/domain map and the Gauss-Codazzi metric bridge. Reuse the tangent and coefficient exclusions; no new stationary seed or assumed continuum bath. Full CW fermion admission still requires common background, joint domain, reality/current quotient and readout. LC findings require B rederivation before scientific matrix/ledger absorption.",
+            "verdict_effect": "Nonabsorbed LC; no source, scientific-cell, canon, ledger, pillar or choice-budget change.",
             "lane": "LC-BETS",
             "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-            "prior_paired_current_result": {
+            "prior_common_module_result": {
               "status": "internal_T1_reviewed",
-              "actual_delta": "The actual normalized compact vertex sends the forced radical packet to a literally observed scalar component. If that image is admitted, observation descent and a current built from the same conserved PSD form cannot coexist. With the stated additional vertex domain, the real diagonal response also depends on the radical representative.",
+              "actual_delta": "The actual secular solution annihilates both complete natural NW channels separately and has scalar field identically zero. It survives all constant combinations and every linear southeast-only modification on its domain. For the first-order time-nondegenerate family, the compact vertex remains literally visible after normalization, including the mixed zero-SE member and the scalar-detector exception.",
               "source_bridge": {
                 "status": "conditional",
-                "reason": "The source supplies independent fields and primitive connection variation, not the selected completed operator, stationary physical pairing, image-admitting state domain, same-pairing bar graph or physical current/family map."
+                "reason": "Source p46 eq9.16 displays southeast zero and admits unspecified nonzero rivals; it does not select this K95 restriction, natural NW coefficients, density/normal jets, physical current, state admission or observed family map."
               },
               "evidence": [
-                "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
-                "lab/process/bet-2plus1-paired-current.json"
+                "explorations/conditional-build/fermion-common-module-2026-11-29.md",
+                "lab/process/fermion-common-module.json"
               ],
-              "next": "Counter164 ordinary B under existing selection. Compare an actual observer-dependent common-reference composition test with a source-backed current/stress or state-rule discriminator; reuse completed invariant-reference and quotient results. Next2PLUS1 needs a stated physical domain/current law that changes admission or readout, not another positive-matrix ansatz or compact census. COSMOLOGY lower-H successor is already covered by the B matter-duration result; its physical stress/reference/clock bridge remains open.",
+              "next": "Counter172 ordinary B: rank actual regular-CW/inner-center multiscale estimate against a source-grounded physical state/current bridge that changes admission of the now common fermion module. Do not repeat southeast or scalar natural-weight scans. Next eligible MASS-GAP: construct/test the singular quadratic packet normal form at the owned resonant triad (PV response and delta freedom), without a Sobolev or quantum-gap claim. All LC evidence needs B rederivation before scientific matrix/ledger absorption.",
+              "verdict_effect": "Nonabsorbed LC only; no source,scientific-cell,canon,ledger or pillar verdict change.",
               "lane": "LC-BETS",
               "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-              "prior_compact_current_result": {
-                "status": "internal_T2_reviewed",
-                "actual_delta": "The actual observation-null fermion resonance has a nonzero complete current against horizontal compact normal-spin primitive variations and an independent horizontal dual. Both oriented compact su(2) ideals have injective fixed-packet defect maps. Simultaneous geometric form-index compensation cancels this horizontal detector; it is a different varied connection.",
+              "prior_paired_current_result": {
+                "status": "internal_T1_reviewed",
+                "actual_delta": "The actual normalized compact vertex sends the forced radical packet to a literally observed scalar component. If that image is admitted, observation descent and a current built from the same conserved PSD form cannot coexist. With the stated additional vertex domain, the real diagonal response also depends on the radical representative.",
+                "source_bridge": {
+                  "status": "conditional",
+                  "reason": "The source supplies independent fields and primitive connection variation, not the selected completed operator, stationary physical pairing, image-admitting state domain, same-pairing bar graph or physical current/family map."
+                },
                 "evidence": [
-                  "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
-                  "lab/process/bet-2plus1-compact-current.json",
-                  "tests/program-focus/compact_current_probe.py",
-                  "lab/process/compact-current-certificates.json",
-                  "lab/process/hostile-reviews/2026-11-28-compact-current-review.md"
+                  "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+                  "lab/process/bet-2plus1-paired-current.json"
                 ],
-                "prior_positive_current_result": {
-                  "status": "internal_T1_reviewed",
-                  "actual_delta": "The admitted actual fermion Jordan eigenpacket is radical for every finite stationary conserved PSD multiplier form in the declared class. Its unchanged right primitive current against retained independent scalar bars and normal central variations is nonzero (+4i/3 in native K95). Thus the current does not descend, although literal observation does. This is a reference quotient-class exclusion, not a source or physical-family verdict.",
+                "next": "Counter164 ordinary B under existing selection. Compare an actual observer-dependent common-reference composition test with a source-backed current/stress or state-rule discriminator; reuse completed invariant-reference and quotient results. Next2PLUS1 needs a stated physical domain/current law that changes admission or readout, not another positive-matrix ansatz or compact census. COSMOLOGY lower-H successor is already covered by the B matter-duration result; its physical stress/reference/clock bridge remains open.",
+                "lane": "LC-BETS",
+                "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
+                "prior_compact_current_result": {
+                  "status": "internal_T2_reviewed",
+                  "actual_delta": "The actual observation-null fermion resonance has a nonzero complete current against horizontal compact normal-spin primitive variations and an independent horizontal dual. Both oriented compact su(2) ideals have injective fixed-packet defect maps. Simultaneous geometric form-index compensation cancels this horizontal detector; it is a different varied connection.",
                   "evidence": [
-                    "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
-                    "lab/process/bet-2plus1-positive-current.json",
-                    "tests/program-focus/positive_current_probe.py",
-                    "lab/process/positive-current-certificates.json",
-                    "Lean/GUFormalization/FermionPositiveCurrent.lean",
-                    "lab/process/hostile-reviews/2026-11-28-positive-current-review.md"
+                    "explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md",
+                    "lab/process/bet-2plus1-compact-current.json",
+                    "tests/program-focus/compact_current_probe.py",
+                    "lab/process/compact-current-certificates.json",
+                    "lab/process/hostile-reviews/2026-11-28-compact-current-review.md"
                   ],
-                  "prior_resonant_response_result": {
-                    "status": "active_with_accepted_resonant_response",
-                    "actual_delta": "Internally accepted native K95 null-annihilator witness and annular-packet argument exclude stationary Fourier complements admitting the displayed packet family, including finite-a.e unbounded multipliers. Hidden response grows linearly while observed evolution remains autonomous. No source, scientific matrix or ledger verdict changed.",
+                  "prior_positive_current_result": {
+                    "status": "internal_T1_reviewed",
+                    "actual_delta": "The admitted actual fermion Jordan eigenpacket is radical for every finite stationary conserved PSD multiplier form in the declared class. Its unchanged right primitive current against retained independent scalar bars and normal central variations is nonzero (+4i/3 in native K95). Thus the current does not descend, although literal observation does. This is a reference quotient-class exclusion, not a source or physical-family verdict.",
                     "evidence": [
-                      "explorations/conditional-build/bet-2plus1-temporal-observation-2026-11-11.md",
-                      "explorations/conditional-build/bet-2plus1-polarized-observed-evolution-2026-11-11.md",
-                      "tests/program-focus/bet_2plus1_observation_jets_probe.py",
-                      "lab/process/bet-2plus1-observation-jets.json",
-                      "explorations/conditional-build/bet-2plus1-chiral-weight-transport-2026-11-25.md",
-                      "lab/process/bet-2plus1-chiral-weight-transport.json",
-                      "lab/process/hostile-reviews/2026-11-25-chiral-weight-transport-review.md",
-                      "tests/program-focus/chiral_weight_transport_probe.py",
-                      "Lean/GUFormalization/ChiralWeightTransport.lean",
-                      "explorations/conditional-build/bet-2plus1-unitary-dual-closure-2026-11-27.md",
-                      "lab/process/bet-2plus1-unitary-dual-closure.json",
-                      "Lean/GUFormalization/UnitaryDualClosure.lean",
-                      "tests/program-focus/unitary_dual_closure_probe.py",
-                      "lab/process/hostile-reviews/2026-11-27-unitary-dual-closure-review.md",
-                      "explorations/conditional-build/bet-2plus1-local-complement-2026-11-27.md",
-                      "lab/process/bet-2plus1-local-complement.json",
-                      "tests/program-focus/local_complement_probe.py",
-                      "lab/process/bet-2plus1-local-complement-certificates.json",
-                      "Lean/GUFormalization/LocalComplement.lean",
-                      "lab/process/hostile-reviews/2026-11-27-local-complement-review.md",
-                      "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
-                      "tests/program-focus/evolution_complement_probe.py",
-                      "lab/process/evolution-complement-certificates.json",
-                      "Lean/GUFormalization/EvolutionComplement.lean",
-                      "lab/process/bet-2plus1-evolution-complement.json",
-                      "lab/process/hostile-reviews/2026-11-27-evolution-complement-review.md",
-                      "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
-                      "tests/program-focus/fermion_response_probe.py",
-                      "lab/process/fermion-response-certificates.json",
-                      "lab/process/bet-2plus1-fermion-response.json",
-                      "lab/process/hostile-reviews/2026-11-28-fermion-response-review.md",
-                      "Lean/GUFormalization/FermionResponse.lean"
+                      "explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md",
+                      "lab/process/bet-2plus1-positive-current.json",
+                      "tests/program-focus/positive_current_probe.py",
+                      "lab/process/positive-current-certificates.json",
+                      "Lean/GUFormalization/FermionPositiveCurrent.lean",
+                      "lab/process/hostile-reviews/2026-11-28-positive-current-review.md"
                     ],
-                    "prior_evidence": [
-                      "explorations/conditional-build/bet-2plus1-provenance-observation-2026-11-11.md",
-                      "tests/program-focus/bet_2plus1_provenance_probe.py",
-                      "lab/process/bet-2plus1-provenance-observation.json",
-                      "Lean/GUFormalization/ProvenanceMixing.lean"
-                    ],
+                    "prior_resonant_response_result": {
+                      "status": "active_with_accepted_resonant_response",
+                      "actual_delta": "Internally accepted native K95 null-annihilator witness and annular-packet argument exclude stationary Fourier complements admitting the displayed packet family, including finite-a.e unbounded multipliers. Hidden response grows linearly while observed evolution remains autonomous. No source, scientific matrix or ledger verdict changed.",
+                      "evidence": [
+                        "explorations/conditional-build/bet-2plus1-temporal-observation-2026-11-11.md",
+                        "explorations/conditional-build/bet-2plus1-polarized-observed-evolution-2026-11-11.md",
+                        "tests/program-focus/bet_2plus1_observation_jets_probe.py",
+                        "lab/process/bet-2plus1-observation-jets.json",
+                        "explorations/conditional-build/bet-2plus1-chiral-weight-transport-2026-11-25.md",
+                        "lab/process/bet-2plus1-chiral-weight-transport.json",
+                        "lab/process/hostile-reviews/2026-11-25-chiral-weight-transport-review.md",
+                        "tests/program-focus/chiral_weight_transport_probe.py",
+                        "Lean/GUFormalization/ChiralWeightTransport.lean",
+                        "explorations/conditional-build/bet-2plus1-unitary-dual-closure-2026-11-27.md",
+                        "lab/process/bet-2plus1-unitary-dual-closure.json",
+                        "Lean/GUFormalization/UnitaryDualClosure.lean",
+                        "tests/program-focus/unitary_dual_closure_probe.py",
+                        "lab/process/hostile-reviews/2026-11-27-unitary-dual-closure-review.md",
+                        "explorations/conditional-build/bet-2plus1-local-complement-2026-11-27.md",
+                        "lab/process/bet-2plus1-local-complement.json",
+                        "tests/program-focus/local_complement_probe.py",
+                        "lab/process/bet-2plus1-local-complement-certificates.json",
+                        "Lean/GUFormalization/LocalComplement.lean",
+                        "lab/process/hostile-reviews/2026-11-27-local-complement-review.md",
+                        "explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md",
+                        "tests/program-focus/evolution_complement_probe.py",
+                        "lab/process/evolution-complement-certificates.json",
+                        "Lean/GUFormalization/EvolutionComplement.lean",
+                        "lab/process/bet-2plus1-evolution-complement.json",
+                        "lab/process/hostile-reviews/2026-11-27-evolution-complement-review.md",
+                        "explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md",
+                        "tests/program-focus/fermion_response_probe.py",
+                        "lab/process/fermion-response-certificates.json",
+                        "lab/process/bet-2plus1-fermion-response.json",
+                        "lab/process/hostile-reviews/2026-11-28-fermion-response-review.md",
+                        "Lean/GUFormalization/FermionResponse.lean"
+                      ],
+                      "prior_evidence": [
+                        "explorations/conditional-build/bet-2plus1-provenance-observation-2026-11-11.md",
+                        "tests/program-focus/bet_2plus1_provenance_probe.py",
+                        "lab/process/bet-2plus1-provenance-observation.json",
+                        "Lean/GUFormalization/ProvenanceMixing.lean"
+                      ],
+                      "guessed_action_variants": 0,
+                      "remaining_runs": 17,
+                      "physical_count": "not_supplied",
+                      "matrix_or_ledger_effect": "none",
+                      "next_condition": "Open T1 review closed. Existing ordinary-B quick-win6 comparative-fit remains next by rule3a. Joe28b/c arrow-orientation and absorber source checks remain ranked considerations. BET-2PLUS1 retains physical current/quotient, restricted-state and time/history-dependent survivors; no neighboring stationary graph or weight resweep.",
+                      "prior_actual_delta": "BET-2PLUS1 active: actual first-time-jet reconstruction recovers the hidden normal sum at nonzero momentum with exact infrared conditioning. The held polarization has an explicit bounded literal-observation lift and positive massless evolution; its maximal original-mass survivor omits the scalar sector, has positive norm but gapless longitudinal spectrum, and fails generic spatial-mass transfer. Massless autonomous trace/scalar readouts do not equal original pure provenance sectors; mass mixes trace with its partner. No physical family count, guessed action or matrix/ledger verdict.",
+                      "last_run_date": "2026-11-28",
+                      "prior_unitary_one_way_result": {
+                        "status": "active_with_conditional_structural_result",
+                        "actual_delta": "Across the entire owned independent-chiral wedge/southeast family and every compatible unitary spin connection, fixed-adjoint local observation transport requires H=0. The existing weighted-integration-density rival works exactly when its normal log-density gradient b=H; all normal and tangent compatible connections are classified. Actual principal q/time descent and ordered chirality-mixing equations are proved. This is a scoped realization exclusion and typed survivor, not a GU/source/classC/physical-family verdict.",
+                        "next_condition": "The independent-chiral coefficient and connection family is now classified at this fixed-observation transport gate; do not enumerate neighboring weights. The surviving weighted-adjoint class requires actual source selection of its density/paired arrows and current/readout, plus the admitted global domain and physical-count bridge. A complete source transformation law is not supplied by this local theorem. Compare that source/domain discriminator with another eligible target under existing selection, and continue executable work; no authorization checkpoint.",
+                        "last_run_date": "2026-11-25"
+                      },
+                      "new_action_variants_this_run": 0,
+                      "prior_orthogonal_unitary_result": {
+                        "status": "active_with_conditional_structural_result",
+                        "actual_delta": "Every homogeneous correction in the complete compatible unitary b=H connection family is insertion-valued on the whole observed complement. The opposite block remains Wsharp P_K A_II, with exact rank512 in the authenticated native port. Nonzero II therefore excludes exact two-sided local closure in the declared orthogonal paired realization, while one-way closure survives.",
+                        "next_condition": "Counter96 returns to ordinary B selection. This full unitary/chiral weighted family is consumed for exact orthogonal two-sided closure; do not enumerate F/U or weights again. Use the source-facing shared-prerequisite map and existing VOI rules to choose a distinct executable source/physical bridge or class discriminator. Source density/bar/current/domain selection and effective coupling remain open; no authorization checkpoint.",
+                        "last_run_date": "2026-11-27"
+                      },
+                      "prior_raw_local_complement_result": {
+                        "status": "active_with_conditional_structural_result",
+                        "actual_delta": "For the completed wedge/SE weighted b=H unitary native reconstruction, every smooth pointwise same-q invariant complement fails, including nonorthogonal and underlying real-linear maps. Principal Hom vanishes except at p=-23/12 in K77 or +23/12 in actual K95. At those loci every graph has one spinor receiver, so its full moving lower equation forces rankB<=256, contradicting native512. Complex metric-flip rank transfer is explicit.",
+                        "next_condition": "Counter104 returns to ordinary B selection: use the current source-facing shared-prerequisite map and VOI comparison. No repeat of same-q smooth local shears in this weighted completed family. Effective nonlocal elimination, independent input/output maps, normalized-time graphs and physical state/domain selection have different premises; no GU/count inference or lane-B absorption from this lane-C result.",
+                        "last_run_date": "2026-11-27"
+                      },
+                      "prior_evolution_complement_result": {
+                        "status": "active_with_conditional_evolution_complement_exclusion",
+                        "actual_delta": "Time normalization gives six observed principal Clifford channels equivalent to the hidden channel and a complete110592-complex-dimensional principal graph family for every nonzero constant chiral weight pair. On the native K95 flat-section F=U=0,b=H reference, the actual lower equations and their first time prolongation have nonzero193-minors modulo97 (87,37), excluding arbitrary C1 local evolution complements across all those weights.",
+                        "next_condition": "Normalized principal classification and flat-reference C1 graph prolongation are covered. A new local discriminator needs a changed source-admissible F/U connection or curved coefficient/domain premise, not another weight/constant-graph sweep. Nonlocal/effective reduction and actual physical current/count bridge remain open. The required discovery-bet slot is complete; counter112 returns to ordinary B. Joe27p: test a full-channel CW-type constrained bulk evolution, including growing modes and nonlinear closure, separately from codimension10 slice determination. State outcomes before testing. Reuse full printed symbol/scalarizer and actualQ; the prior trace pair is not automatically admitted by an all-channel stable domain. Characterize the actual polynomial-time response degree and rates and compare its resonant sector with equal-frequency Pais-Uhlenbeck/PT, without a physical-lifetime estimate until clock, amplitudes and coupling normalization are supplied.",
+                        "last_run_date": "2026-11-27"
+                      }
+                    },
+                    "remaining_runs": 16,
                     "guessed_action_variants": 0,
-                    "remaining_runs": 17,
-                    "physical_count": "not_supplied",
-                    "matrix_or_ledger_effect": "none",
-                    "next_condition": "Open T1 review closed. Existing ordinary-B quick-win6 comparative-fit remains next by rule3a. Joe28b/c arrow-orientation and absorber source checks remain ranked considerations. BET-2PLUS1 retains physical current/quotient, restricted-state and time/history-dependent survivors; no neighboring stationary graph or weight resweep.",
-                    "prior_actual_delta": "BET-2PLUS1 active: actual first-time-jet reconstruction recovers the hidden normal sum at nonzero momentum with exact infrared conditioning. The held polarization has an explicit bounded literal-observation lift and positive massless evolution; its maximal original-mass survivor omits the scalar sector, has positive norm but gapless longitudinal spectrum, and fails generic spatial-mass transfer. Massless autonomous trace/scalar readouts do not equal original pure provenance sectors; mass mixes trace with its partner. No physical family count, guessed action or matrix/ledger verdict.",
-                    "last_run_date": "2026-11-28",
-                    "prior_unitary_one_way_result": {
-                      "status": "active_with_conditional_structural_result",
-                      "actual_delta": "Across the entire owned independent-chiral wedge/southeast family and every compatible unitary spin connection, fixed-adjoint local observation transport requires H=0. The existing weighted-integration-density rival works exactly when its normal log-density gradient b=H; all normal and tangent compatible connections are classified. Actual principal q/time descent and ordered chirality-mixing equations are proved. This is a scoped realization exclusion and typed survivor, not a GU/source/classC/physical-family verdict.",
-                      "next_condition": "The independent-chiral coefficient and connection family is now classified at this fixed-observation transport gate; do not enumerate neighboring weights. The surviving weighted-adjoint class requires actual source selection of its density/paired arrows and current/readout, plus the admitted global domain and physical-count bridge. A complete source transformation law is not supplied by this local theorem. Compare that source/domain discriminator with another eligible target under existing selection, and continue executable work; no authorization checkpoint.",
-                      "last_run_date": "2026-11-25"
-                    },
                     "new_action_variants_this_run": 0,
-                    "prior_orthogonal_unitary_result": {
-                      "status": "active_with_conditional_structural_result",
-                      "actual_delta": "Every homogeneous correction in the complete compatible unitary b=H connection family is insertion-valued on the whole observed complement. The opposite block remains Wsharp P_K A_II, with exact rank512 in the authenticated native port. Nonzero II therefore excludes exact two-sided local closure in the declared orthogonal paired realization, while one-way closure survives.",
-                      "next_condition": "Counter96 returns to ordinary B selection. This full unitary/chiral weighted family is consumed for exact orthogonal two-sided closure; do not enumerate F/U or weights again. Use the source-facing shared-prerequisite map and existing VOI rules to choose a distinct executable source/physical bridge or class discriminator. Source density/bar/current/domain selection and effective coupling remain open; no authorization checkpoint.",
-                      "last_run_date": "2026-11-27"
+                    "physical_count": "not_supplied",
+                    "matrix_or_ledger_effect": "none; LC context only",
+                    "bet_wide_verdict": "none; physical realized-count criterion not decided",
+                    "next_condition": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information.",
+                    "last_run_date": "2026-11-28",
+                    "source_bridge": {
+                      "status": "conditional",
+                      "reason": "The source supplies independent fields and full-parent primitive variations but not this completed K95 reference, stationary PSD norm, physical domain, retained current/probes or family map."
                     },
-                    "prior_raw_local_complement_result": {
-                      "status": "active_with_conditional_structural_result",
-                      "actual_delta": "For the completed wedge/SE weighted b=H unitary native reconstruction, every smooth pointwise same-q invariant complement fails, including nonorthogonal and underlying real-linear maps. Principal Hom vanishes except at p=-23/12 in K77 or +23/12 in actual K95. At those loci every graph has one spinor receiver, so its full moving lower equation forces rankB<=256, contradicting native512. Complex metric-flip rank transfer is explicit.",
-                      "next_condition": "Counter104 returns to ordinary B selection: use the current source-facing shared-prerequisite map and VOI comparison. No repeat of same-q smooth local shears in this weighted completed family. Effective nonlocal elimination, independent input/output maps, normalized-time graphs and physical state/domain selection have different premises; no GU/count inference or lane-B absorption from this lane-C result.",
-                      "last_run_date": "2026-11-27"
-                    },
-                    "prior_evolution_complement_result": {
-                      "status": "active_with_conditional_evolution_complement_exclusion",
-                      "actual_delta": "Time normalization gives six observed principal Clifford channels equivalent to the hidden channel and a complete110592-complex-dimensional principal graph family for every nonzero constant chiral weight pair. On the native K95 flat-section F=U=0,b=H reference, the actual lower equations and their first time prolongation have nonzero193-minors modulo97 (87,37), excluding arbitrary C1 local evolution complements across all those weights.",
-                      "next_condition": "Normalized principal classification and flat-reference C1 graph prolongation are covered. A new local discriminator needs a changed source-admissible F/U connection or curved coefficient/domain premise, not another weight/constant-graph sweep. Nonlocal/effective reduction and actual physical current/count bridge remain open. The required discovery-bet slot is complete; counter112 returns to ordinary B. Joe27p: test a full-channel CW-type constrained bulk evolution, including growing modes and nonlinear closure, separately from codimension10 slice determination. State outcomes before testing. Reuse full printed symbol/scalarizer and actualQ; the prior trace pair is not automatically admitted by an all-channel stable domain. Characterize the actual polynomial-time response degree and rates and compare its resonant sector with equal-frequency Pais-Uhlenbeck/PT, without a physical-lifetime estimate until clock, amplitudes and coupling normalization are supplied.",
-                      "last_run_date": "2026-11-27"
+                    "consumed_direction": {
+                      "text": "Open T1 review closed. Existing ordinary-B quick-win6 comparative-fit remains next by rule3a. Joe28b/c arrow-orientation and absorber source checks remain ranked considerations. BET-2PLUS1 retains physical current/quotient, restricted-state and time/history-dependent survivors; no neighboring stationary graph or weight resweep.",
+                      "reason": "Comparative-fit quickwin is completed; previous current and present quotient tests supersede this dispatch, not its surviving physical-domain questions."
                     }
                   },
-                  "remaining_runs": 16,
+                  "remaining_runs": 15,
                   "guessed_action_variants": 0,
                   "new_action_variants_this_run": 0,
                   "physical_count": "not_supplied",
                   "matrix_or_ledger_effect": "none; LC context only",
                   "bet_wide_verdict": "none; physical realized-count criterion not decided",
-                  "next_condition": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information.",
+                  "next_condition": "Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge. Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current weight sweeps. No automatic LC absorption or source-selected family prediction.",
                   "last_run_date": "2026-11-28",
                   "source_bridge": {
                     "status": "conditional",
-                    "reason": "The source supplies independent fields and full-parent primitive variations but not this completed K95 reference, stationary PSD norm, physical domain, retained current/probes or family map."
+                    "reason": "The source authenticates fixed-field primitive variation and independent fields, not the completed reference NW/SE, retained physical dual/domain, compact gauge embedding or mass-family map."
                   },
                   "consumed_direction": {
-                    "text": "Open T1 review closed. Existing ordinary-B quick-win6 comparative-fit remains next by rule3a. Joe28b/c arrow-orientation and absorber source checks remain ranked considerations. BET-2PLUS1 retains physical current/quotient, restricted-state and time/history-dependent survivors; no neighboring stationary graph or weight resweep.",
-                    "reason": "Comparative-fit quickwin is completed; previous current and present quotient tests supersede this dispatch, not its surviving physical-domain questions."
+                    "text": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information.",
+                    "reason": "Darkenergy/phase tests subsequently completed. This wave advances the proposed physical-current restriction question only at the concrete compact-horizontal reference level; actual physical admission remains open."
                   }
                 },
-                "remaining_runs": 15,
-                "guessed_action_variants": 0,
+                "remaining_runs": 14,
                 "new_action_variants_this_run": 0,
-                "physical_count": "not_supplied",
-                "matrix_or_ledger_effect": "none; LC context only",
-                "bet_wide_verdict": "none; physical realized-count criterion not decided",
-                "next_condition": "Counter148 returns to B selection. Compare the same-owner physical-source/reduction-validity and controlled finite-body gravity tests with an actual correlated geometric-current/quotient bridge. Reuse the compact horizontal detector whenever a physical restriction is proposed; do not repeat central/current weight sweeps. No automatic LC absorption or source-selected family prediction.",
-                "last_run_date": "2026-11-28",
-                "source_bridge": {
-                  "status": "conditional",
-                  "reason": "The source authenticates fixed-field primitive variation and independent fields, not the completed reference NW/SE, retained physical dual/domain, compact gauge embedding or mass-family map."
-                },
-                "consumed_direction": {
-                  "text": "Counter140 returns to ordinary B. Compare source-linked observable bridges rather than another positive-metric ansatz. First candidate: LB-CLASS, conditional reconstruction of observed dark-energy w from the existing reduced expansion histories, keeping matter, clock, Newton normalization and reference moments explicit; w_kin is not automatically DESI w_DE. Reuse nonlinear-roll and joint scalar/tensor stability results, and test whether any direction is forced before fitting. Alternatives: native neutrino mass-permission/source-current audit and an authenticated physical restriction of the 2+1 current. Do not silently import this LC quotient result into matrix or ledger; no automatic B reproof is required unless selected by value of information.",
-                  "reason": "Darkenergy/phase tests subsequently completed. This wave advances the proposed physical-current restriction question only at the concrete compact-horizontal reference level; actual physical admission remains open."
-                }
+                "guessed_action_variants": 0,
+                "bet_wide_verdict": "none; source physical2plus1 count and bet criteria not decided",
+                "last_run_date": "2026-11-28"
               },
-              "remaining_runs": 14,
-              "new_action_variants_this_run": 0,
+              "remaining_runs": 13,
               "guessed_action_variants": 0,
-              "bet_wide_verdict": "none; source physical2plus1 count and bet criteria not decided",
-              "last_run_date": "2026-11-28"
-            },
-            "remaining_runs": 13,
-            "guessed_action_variants": 0,
-            "new_action_variants_this_run": 0,
-            "bet_wide_verdict": "none; physical realized-count criterion not decided",
-            "physical_count": "not supplied",
-            "last_run_date": "2026-11-29"
-          }
-        },
-        "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
+              "new_action_variants_this_run": 0,
+              "bet_wide_verdict": "none; physical realized-count criterion not decided",
+              "physical_count": "not supplied",
+              "last_run_date": "2026-11-29"
+            }
+          },
+          "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only"
+        }
       },
       "active_bet_note": {
         "packet": "lab/process/work-packets/observed-hidden-index-split-2026-11-20.md",

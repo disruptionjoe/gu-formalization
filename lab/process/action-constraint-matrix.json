@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 215,
+    "count": 216,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9369,6 +9369,13 @@
     "tier": "T3",
     "actual_delta": "No common horizontal/vertical dilation weight; physical universality untyped. Conformal observed cone preserved; metric tilt is not a Lorentz boost. Fixed-time CW domain changes under owned boost.",
     "counter_effect": "214->215; LB-CLASS +1",
+    "source_bridge": "conditional GU*; no scientific matrix/ledger absorption"
+  },
+  "eve_causal_fg_2026_12_03": {
+    "evidence": "lab/process/eve-causal-fg.json",
+    "tier": "T2",
+    "actual_delta": "Completed base-only toy has observed speed-one domain of dependence even with bounded local lower/John terms, without CW. Ambient stable projection is nonlocal; native coupled causal admission remains unbuilt. Metric tilts and normal boost generators are distinct.",
+    "counter_effect": "215->216; BET-2PLUS1 13->14, nonabsorbed LC",
     "source_bridge": "conditional GU*; no scientific matrix/ledger absorption"
   }
 }

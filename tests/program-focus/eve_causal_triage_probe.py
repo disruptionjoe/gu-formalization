@@ -57,7 +57,7 @@ def run(stage):
   ck('negative normal square remains',comp(N[6],N[6])==scale(I,F(-1,2)))
   result['F']={'toy_base_speed':'1','G_lower_bound':'1/4','domain':'base-only completed equation, local bounded lower/John multipliers','physical_energy':'not established','full_ambient_CW_fermion_transfer':'unbuilt'}
   k,b,t=s.symbols('k b t',positive=True);omega=s.sqrt(k*k-b*b)
-  ck('stable scalar group-speed excess',s.simplify(s.diff(omega,k)**2-1)==b*b/(k*k-b*b))
+  ck('stable scalar group-speed excess',s.simplify(s.diff(omega,k)**2-1-b*b/(k*k-b*b))==0)
   # Projector complement on interval [-b,b], evaluated at generic x!=0.
   z=s.symbols('z',real=True);xx=s.symbols('xx',positive=True)
   low=s.simplify(s.integrate(s.cos(z*xx),(z,-b,b))/(2*s.pi))
