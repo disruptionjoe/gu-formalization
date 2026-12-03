@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Observer-agreement triage keeps the constraint gate first
+
+[Report](explorations/conditional-build/observer-agreement-triage-2026-12-03.md) · [Evidence](lab/process/observer-agreement-triage.json). Q1 passes for deleting both tilt and trace derivatives at the frozen principal level, with a common positive symmetrizer; it supplies no invariant slot quotient or physical energy. Q2 has no joint-readout invisibility match. Q3 remains INCOMPLETE without a derived proper cone; a positive form's nonnegative set is the whole carrier and selects no arrow. Q4 confirms linear bending dependence, but mean-zero bending still has a defect; existing zero-shape alternatives do not preserve the native receiver.
+
+148 exact checks; toy then full coefficient confirmation. T3, one wave213->214, LB115->116. No physical rule adopted. Priority unchanged: complete Step1 before conditional Step2/R3; R2/R4 gated, LC cadence retained. Strong I3 wording is weakened, not the entire physical-state route. No source/cell/ledger/pillar verdict change.
+
 ## 2026-12-03 — Physical-state gate: observable does not mean gauge
 
 [Report](explorations/conditional-build/physical-state-constraints-2026-12-03.md) · [Evidence](lab/process/physical-state-constraints.json) · [Directed packet](lab/process/work-packets/physical-state-constraints-2026-12-03.md). Toy/full shared M has no invisible free base-space state once its first time derivative is included. The owned highest mixed temporal action block has primary degeneracy; the smallest mass-block secondary calculation is second-class. Full tilt/trace canonical classification remains INCOMPLETE: lower mixed terms and fibre-integrated metric momentum must still be included, then transferred to the held operator.

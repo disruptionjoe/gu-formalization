@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 115,
+      "runs": 116,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 213,
+    "count": 214,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9356,5 +9356,12 @@
     "source_bridge": "conditional K95; distinct action and coefficient owners",
     "counter_effect": "212->213; LB114->115; no scientific cell or ledger verdict",
     "directive_packet": "lab/process/work-packets/physical-state-constraints-2026-12-03.md"
+  },
+  "observer_agreement_triage_2026_12_03": {
+    "evidence": "lab/process/observer-agreement-triage.json",
+    "tier": "T3",
+    "actual_delta": "Common principal symmetrizer after both derivative deletions; no invariant slot quotient or readout match. Derived cone absent, shape defect not solely trace. Dirac priority retained.",
+    "source_bridge": "conditional K95; no physical admission rule",
+    "counter_effect": "213->214 once; LB115->116; four cheap checks, no scientific verdict changes"
   }
 }

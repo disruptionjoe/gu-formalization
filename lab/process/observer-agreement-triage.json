@@ -1,0 +1,52 @@
+{
+  "status": "accepted_T3_triage",
+  "program_target": "LB-CLASS",
+  "tier": "T3",
+  "basis_revision": "1e426a88d9c20c66fb0415ebbc723ca72f112a04",
+  "report": "explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+  "probe": "tests/program-focus/observer_agreement_triage_probe.py",
+  "certificate": "lab/process/observer-agreement-triage-certificates.json",
+  "class_covered": "Frozen K95/t9 principal and coefficient controls; actual owned John partner; no derived physical quotient.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "GU* completion and derivative deletion not source-selected."
+  },
+  "predeclared_classes": {
+    "Q1": "delete derivatives in T, trace, both; separately literal oneform-slot kernel/restriction",
+    "Q2": "reuse joint M all-base-k theorem; F distinct; J embedding",
+    "Q3": "P induced by derived constraints/quotient only; no optimized indefinite P",
+    "Q4": "real scalar shape ray at fixed principal/bar; existing lifts only"
+  },
+  "results": {
+    "Q1": "SURVIVES principal restriction only after removing both T and trace; no invariant slot quotient, no selected physical energy.",
+    "Q2": "RULED OUT coincidence with joint-history invisibility; negative normal slots seen immediately.",
+    "Q3": "UNDETERMINED nontrivial native cone; missing derived P. Positive G superlevel is all states, trivially invariant both directions. Actual John partner does not preserve Q1 ambient derivative domain.",
+    "Q4": "ESTABLISHED linear full-shape ray; zero mean alone leaves defect. No ready native zero-shape lift; generic product and K2519 have documented nonnative/receiver ceilings."
+  },
+  "priority_effect": "unchanged: full Dirac chain first, no first-class expectation or BRST promotion; Step2/R3 gated; R2/R4 deferred; LC cadence unchanged",
+  "insight_disposition": {
+    "I1": "undetermined, not rejected",
+    "I2": "held geometric linkage survives; observation-cost interpretation not established",
+    "I3": "principal-only localization survives; all-obstructions/settings reading weakened",
+    "I4": "no native forward-only result or new CTP/admission linkage"
+  },
+  "choice_budget_delta": 0,
+  "source_predictions": 0,
+  "verdict_changes": [],
+  "linkage": "Shape supplies visibility and formal defect; principal sign deletion supplies no preserved domain or physical cone.",
+  "close_match": "Finite Clifford-group average; quadratic-cone exact calibrations; no gauge/finality identification.",
+  "observer_readout_premise": "F/M unchanged, J embedding; derivative and state quotient distinct",
+  "property_layer": "principal restriction, base-history observability, constraint-derived cone missing",
+  "reuse": "physical-state observability and forced shape reused; product alternatives and their failed native graft reused",
+  "counter_effect": "213->214 once; LB115->116; one bounded triage wave with four checks",
+  "verification": {
+    "checks": 148,
+    "toy_first": true,
+    "full_confirmation": "principal symmetrizer/slot and cheap coefficient controls; no full action run",
+    "scope": "Exact coefficients and written finite-group/linearity arguments; T3, no new Lean or T1 physical verdict",
+    "new_gate_failures": 0,
+    "report_sha256": "91828992ffc7688e4b7d62405fdf8eeb96347c428f32d0d96b05489b666faa98",
+    "probe_sha256": "66a2576c91bbd0168895d52d67a464bb1f6f79070d70e85b40d4c8ff1b7ee905",
+    "certificate_sha256": "2496b6f0934db35bf6f544183f724965f6c9894d183524894c01c02508c1135f"
+  }
+}

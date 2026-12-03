@@ -1,0 +1,449 @@
+{
+  "status": "PASS",
+  "tier": "T3",
+  "checks": 148,
+  "check_names": [
+    "toy9 square 1",
+    "toy9 square 2",
+    "toy9 square 3",
+    "toy9 square 4",
+    "toy9 square 5",
+    "toy9 square 6",
+    "toy9 square 7",
+    "toy9 square 8",
+    "toy9 retained Clifford 1,2",
+    "toy9 retained Clifford 1,3",
+    "toy9 retained Clifford 1,4",
+    "toy9 retained Clifford 1,5",
+    "toy9 retained Clifford 2,3",
+    "toy9 retained Clifford 2,4",
+    "toy9 retained Clifford 2,5",
+    "toy9 retained Clifford 3,4",
+    "toy9 retained Clifford 3,5",
+    "toy9 retained Clifford 4,5",
+    "toy9 auxiliary G Hermitian",
+    "toy9 common symmetrizer 1",
+    "toy9 common symmetrizer 2",
+    "toy9 common symmetrizer 3",
+    "toy9 common symmetrizer 4",
+    "toy9 common symmetrizer 5",
+    "toy9 principal G not lower conserved",
+    "toy9 slot kernel not invariant tilt",
+    "toy9 retained slots not invariant tilt",
+    "toy9 M sees deleted slots tilt",
+    "toy9 slot kernel not invariant trace",
+    "toy9 retained slots not invariant trace",
+    "toy9 M sees deleted slots trace",
+    "toy9 slot kernel not invariant tilt_trace",
+    "toy9 retained slots not invariant tilt_trace",
+    "toy9 M sees deleted slots tilt_trace",
+    "toy9 M H zero",
+    "toy9 M J identity",
+    "toy9 M lower H nonzero",
+    "toy9 F discards normal slot 6",
+    "toy9 F discards normal slot 7",
+    "toy9 F discards normal slot 8",
+    "toy9 defect nonzero",
+    "toy9 defect outside negative slots and blades",
+    "toy9 C shape linear -2",
+    "toy9 delta shape linear -2",
+    "toy9 C shape linear 0",
+    "toy9 delta shape linear 0",
+    "toy9 C shape linear 1/3",
+    "toy9 delta shape linear 1/3",
+    "toy9 C shape linear 2",
+    "toy9 delta shape linear 2",
+    "toy9 trace-free shape mean zero",
+    "toy9 trace-free shape defect nonzero",
+    "K95 square 1",
+    "K95 square 2",
+    "K95 square 3",
+    "K95 square 4",
+    "K95 square 5",
+    "K95 square 6",
+    "K95 square 7",
+    "K95 square 8",
+    "K95 square 9",
+    "K95 square 10",
+    "K95 square 11",
+    "K95 square 12",
+    "K95 square 13",
+    "K95 retained Clifford 1,2",
+    "K95 retained Clifford 1,3",
+    "K95 retained Clifford 1,4",
+    "K95 retained Clifford 1,5",
+    "K95 retained Clifford 1,6",
+    "K95 retained Clifford 1,7",
+    "K95 retained Clifford 1,8",
+    "K95 retained Clifford 1,9",
+    "K95 retained Clifford 2,3",
+    "K95 retained Clifford 2,4",
+    "K95 retained Clifford 2,5",
+    "K95 retained Clifford 2,6",
+    "K95 retained Clifford 2,7",
+    "K95 retained Clifford 2,8",
+    "K95 retained Clifford 2,9",
+    "K95 retained Clifford 3,4",
+    "K95 retained Clifford 3,5",
+    "K95 retained Clifford 3,6",
+    "K95 retained Clifford 3,7",
+    "K95 retained Clifford 3,8",
+    "K95 retained Clifford 3,9",
+    "K95 retained Clifford 4,5",
+    "K95 retained Clifford 4,6",
+    "K95 retained Clifford 4,7",
+    "K95 retained Clifford 4,8",
+    "K95 retained Clifford 4,9",
+    "K95 retained Clifford 5,6",
+    "K95 retained Clifford 5,7",
+    "K95 retained Clifford 5,8",
+    "K95 retained Clifford 5,9",
+    "K95 retained Clifford 6,7",
+    "K95 retained Clifford 6,8",
+    "K95 retained Clifford 6,9",
+    "K95 retained Clifford 7,8",
+    "K95 retained Clifford 7,9",
+    "K95 retained Clifford 8,9",
+    "K95 auxiliary G Hermitian",
+    "K95 common symmetrizer 1",
+    "K95 common symmetrizer 2",
+    "K95 common symmetrizer 3",
+    "K95 common symmetrizer 4",
+    "K95 common symmetrizer 5",
+    "K95 common symmetrizer 6",
+    "K95 common symmetrizer 7",
+    "K95 common symmetrizer 8",
+    "K95 common symmetrizer 9",
+    "K95 principal G not lower conserved",
+    "K95 slot kernel not invariant tilt",
+    "K95 retained slots not invariant tilt",
+    "K95 M sees deleted slots tilt",
+    "K95 slot kernel not invariant trace",
+    "K95 retained slots not invariant trace",
+    "K95 M sees deleted slots trace",
+    "K95 slot kernel not invariant tilt_trace",
+    "K95 retained slots not invariant tilt_trace",
+    "K95 M sees deleted slots tilt_trace",
+    "K95 M H zero",
+    "K95 M J identity",
+    "K95 M lower H nonzero",
+    "K95 F discards normal slot 10",
+    "K95 F discards normal slot 11",
+    "K95 F discards normal slot 12",
+    "K95 F discards normal slot 13",
+    "K95 defect nonzero",
+    "K95 defect outside negative slots and blades",
+    "K95 C shape linear -2",
+    "K95 delta shape linear -2",
+    "K95 C shape linear 0",
+    "K95 delta shape linear 0",
+    "K95 C shape linear 1/3",
+    "K95 delta shape linear 1/3",
+    "K95 C shape linear 2",
+    "K95 delta shape linear 2",
+    "K95 trace-free shape mean zero",
+    "K95 trace-free shape defect nonzero",
+    "owned John partner on shell",
+    "John partner nonzero vertex",
+    "John partner exits deleted-coordinate domain",
+    "cone calibration forward LMI",
+    "cone calibration backward boundary fails",
+    "rotation forward boundary fails",
+    "rotation backward boundary fails",
+    "zero generator two-sided cone"
+  ],
+  "results": {
+    "toy9": {
+      "positive_derivative_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "negative_derivative_indices": [
+        6,
+        7,
+        8
+      ],
+      "reductions": {
+        "tilt": {
+          "deleted_coordinate_indices": [
+            6,
+            7
+          ],
+          "negative_squares_left": [
+            8
+          ],
+          "principal_symmetrizer_exists": false,
+          "slot_quotient_witness": [
+            0,
+            6,
+            66,
+            "3/7"
+          ],
+          "slot_restriction_witness": [
+            6,
+            2,
+            71,
+            "1/7"
+          ],
+          "readout_witness": [
+            1,
+            6,
+            73,
+            "1/2"
+          ]
+        },
+        "trace": {
+          "deleted_coordinate_indices": [
+            8
+          ],
+          "negative_squares_left": [
+            6,
+            7
+          ],
+          "principal_symmetrizer_exists": false,
+          "slot_quotient_witness": [
+            0,
+            8,
+            258,
+            "4/7"
+          ],
+          "slot_restriction_witness": [
+            8,
+            2,
+            263,
+            "1/7"
+          ],
+          "readout_witness": [
+            1,
+            8,
+            265,
+            "2/3"
+          ]
+        },
+        "tilt_trace": {
+          "deleted_coordinate_indices": [
+            6,
+            7,
+            8
+          ],
+          "negative_squares_left": [],
+          "principal_symmetrizer_exists": true,
+          "slot_quotient_witness": [
+            0,
+            6,
+            66,
+            "3/7"
+          ],
+          "slot_restriction_witness": [
+            6,
+            2,
+            71,
+            "1/7"
+          ],
+          "readout_witness": [
+            1,
+            6,
+            73,
+            "1/2"
+          ]
+        }
+      },
+      "G_lower_bound_relative_to_auxiliary_I": "1/32",
+      "G_blocks": 100,
+      "G_lower_nonconservation_witness": [
+        0,
+        0,
+        9,
+        "-3483/1568"
+      ],
+      "defect_ray_witness": [
+        0,
+        1,
+        19,
+        "-1/6"
+      ],
+      "defect_retained_witness": [
+        0,
+        1,
+        19,
+        "-1/6"
+      ],
+      "mean_zero_defect_witness": [
+        0,
+        1,
+        19,
+        "-1/6"
+      ],
+      "joint_unobservable": "zero by reused all-base-momentum theorem, not by MLH nonzero alone",
+      "physical_cone": "UNDETERMINED: no derived first-class quotient; positive G superlevel is whole E, both time directions tautologically invariant"
+    },
+    "K95": {
+      "positive_derivative_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "negative_derivative_indices": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "reductions": {
+        "tilt": {
+          "deleted_coordinate_indices": [
+            10,
+            11,
+            12
+          ],
+          "negative_squares_left": [
+            13
+          ],
+          "principal_symmetrizer_exists": false,
+          "slot_quotient_witness": [
+            0,
+            10,
+            1026,
+            "11/24"
+          ],
+          "slot_restriction_witness": [
+            10,
+            2,
+            1031,
+            "1/12"
+          ],
+          "readout_witness": [
+            1,
+            10,
+            1041,
+            "3/4"
+          ]
+        },
+        "trace": {
+          "deleted_coordinate_indices": [
+            13
+          ],
+          "negative_squares_left": [
+            10,
+            11,
+            12
+          ],
+          "principal_symmetrizer_exists": false,
+          "slot_quotient_witness": [
+            0,
+            13,
+            8194,
+            "11/48"
+          ],
+          "slot_restriction_witness": [
+            13,
+            2,
+            8199,
+            "1/12"
+          ],
+          "readout_witness": [
+            1,
+            13,
+            8209,
+            "3/8"
+          ]
+        },
+        "tilt_trace": {
+          "deleted_coordinate_indices": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "negative_squares_left": [],
+          "principal_symmetrizer_exists": true,
+          "slot_quotient_witness": [
+            0,
+            10,
+            1026,
+            "11/24"
+          ],
+          "slot_restriction_witness": [
+            10,
+            2,
+            1031,
+            "1/12"
+          ],
+          "readout_witness": [
+            1,
+            10,
+            1041,
+            "3/4"
+          ]
+        }
+      },
+      "G_lower_bound_relative_to_auxiliary_I": "1/512",
+      "G_blocks": 225,
+      "G_lower_nonconservation_witness": [
+        0,
+        0,
+        513,
+        "-1297/576"
+      ],
+      "defect_ray_witness": [
+        0,
+        1,
+        21,
+        "1/4"
+      ],
+      "defect_retained_witness": [
+        0,
+        1,
+        21,
+        "1/4"
+      ],
+      "mean_zero_defect_witness": [
+        0,
+        1,
+        21,
+        "1/4"
+      ],
+      "joint_unobservable": "zero by reused all-base-momentum theorem, not by MLH nonzero alone",
+      "physical_cone": "UNDETERMINED: no derived first-class quotient; positive G superlevel is whole E, both time directions tautologically invariant"
+    },
+    "native_domain": {
+      "owned_partner_frequency": {
+        "0": 1,
+        "1": -1,
+        "2": 1,
+        "10": 1,
+        "4": 6
+      },
+      "vertex_nonzero": true,
+      "consequence": "no-dependence-on-tilts domain not preserved for arbitrary states by this actual John coefficient; no physical cone tested"
+    },
+    "cone_calibration": {
+      "forward_only": "P=diag(1,-1), A=diag(1,-1), derivative=2I",
+      "both_fail": "rotation, null-boundary witnesses (1,1),(1,-1)",
+      "not_native": true
+    }
+  },
+  "full_principal_confirmation": true,
+  "scope": "Frozen principal restriction and algebraic shape controls, not native state quotient or physical energy.",
+  "probe_sha256": "66a2576c91bbd0168895d52d67a464bb1f6f79070d70e85b40d4c8ff1b7ee905",
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+    "tests/program-focus/physical_state_constraints_probe.py": "1e9af7782abf05f51756ecde0d3d61f0d1fdc37da28659d44ec48ae6533f22d7",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "lab/process/physical-state-constraints.json": "985fb36096f902df06f6f32743381abffa4e71bcc44a3a0a9846b778f1c6ccb7",
+    "explorations/conditional-build/structural-wave-2026-11-30.md": "bbeebaf85551c0926f38cd2b8e8a07ddfe98c776562b9d672a8e17ae38c41ded",
+    "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9"
+  }
+}
