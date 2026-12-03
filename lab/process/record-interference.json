@@ -1,0 +1,87 @@
+{
+  "status": "accepted_internal_T3",
+  "program_target": "LB-CLASS",
+  "tier": "T3",
+  "report": "explorations/conditional-build/record-interference-2026-12-03.md",
+  "probe": "tests/program-focus/record_interference_probe.py",
+  "certificate": "lab/process/record-interference-certificates.json",
+  "basis_revision": "36288804a69b4a034d947c212663153ab1c7e954",
+  "actual_delta": "Orthogonal quantum pointer records suppress cross terms, but record-summary distinction alone does not. Actual John coefficient histories retain a nonzero inverse-CTP kernel despite different records; adding the minimal 128 coordinates leaves the unchanged whole-carrier round-trip pairing equal to 1.",
+  "class_covered": "Finite unitary quantum calibration and held K95 sparse coefficient maps; independent-row inverse-CTP kernel, including an explicit whole-carrier extension for R3. No physical GU decoherence functional.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Record maps and inverse coefficient grammar are owned; physical adjoint, class operators, record instrument and joint admitted domain are not selected."
+  },
+  "priority_effect": "unchanged; full physical-state constraint analysis remains first; LC due next at counter 219",
+  "choice_budget_delta": 0,
+  "source_predictions": 0,
+  "verdict_changes": [],
+  "observer_readout_premise": "Partial coefficient summaries on an indefinite global carrier, not a positive global observer",
+  "property_layer": "Task information, branch orthogonality, physical records and inverse coefficient transport are different objects",
+  "linkage": "No automatic map from record information to orthogonality. An adjoint/pairing plus native history/record operation is needed before assigning an interference interpretation.",
+  "close_match": "Hartle strong quantum records imply orthogonal branches under additional Hilbert/projector assumptions; bare record kernels do not.",
+  "counter_effect": "218->219; LB119->120",
+  "outcomes": {
+    "R1": {
+      "textbook_control": "ESTABLISHED with Hilbert pairing and orthogonal record projectors",
+      "criterion_alone_equivalence": "RULED OUT",
+      "examples": {
+        "unrecorded": {
+          "D01": "1/4",
+          "reduced_system_offdiag": "1/2",
+          "coefficient_records_equal": true
+        },
+        "partial": {
+          "D01": "1/8",
+          "reduced_system_offdiag": "1/4",
+          "coefficient_records_equal": false
+        },
+        "orthogonal": {
+          "D01": "0",
+          "reduced_system_offdiag": "0",
+          "coefficient_records_equal": false
+        }
+      },
+      "interpretation_gate": "fails for the bare record-kernel criterion; later computations are raw kernel tests only"
+    },
+    "R2": {
+      "native_record_derivative_witness": [
+        0,
+        1,
+        208,
+        "3/2"
+      ],
+      "kernel": "b M U_beta^-1 U_alpha J a",
+      "diagonal": "b a; choose1",
+      "nearby_distinguished_histories": "kernel remains nonzero by continuity while record derivative differs",
+      "interpretation": "R2(i)/(ii) fail as universal raw support/suppression identities; physical D UNDETERMINED"
+    },
+    "R3": {
+      "record_ranks_complex": [
+        1536,
+        1664
+      ],
+      "minimal_fresh_coordinates": 128,
+      "pair": "x0=J a, x1=J a+W v with v!=0; b a=1",
+      "raw_common_history_pairing_before_after": [
+        "1",
+        "1"
+      ],
+      "original_graph_caveat": "x1 not in imJ; unrestricted initial-column extension explicitly required",
+      "three_task_refinement": "old injectivity theorem reused, no dephasing follows from injectivity",
+      "physical_decoherence": "UNDETERMINED; no physical adjoint/class operators/record instrument"
+    },
+    "R4": {
+      "status": "NOT RUN / UNDETERMINED",
+      "reason": "Optional and gated by failed criterion-only calibration; no quantum measurement cover supplied."
+    }
+  },
+  "verification": {
+    "checks": 35,
+    "scope": "Exact T3 probes and written continuity argument; no T1/Lean, independent review or physical-state certification claimed",
+    "execution_note": "System python lacked SymPy; used existing repository cas-venv. No dependencies installed.",
+    "report_sha256": "054a6a05d0fc4d607db26e6d1969482f4fb5ea86d21dadcaf9b3db5c010d4fdb",
+    "probe_sha256": "ee50a45b6ad0feb3f3af579df09204a0f91c11c27c5a31b6637bedd12000a0f5",
+    "certificate_sha256": "e8aa3229ce62c5597e3e7d24366ae63f9ec96a15487a0abd37cafab6eeb31b1f"
+  }
+}

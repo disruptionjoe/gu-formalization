@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Record information versus interference
+
+[Report](explorations/conditional-build/record-interference-2026-12-03.md) · [Evidence](lab/process/record-interference.json). Orthogonal quantum pointer records suppress cross terms, but record-summary distinction alone does not. Actual John coefficient histories retain a nonzero inverse-CTP kernel despite different records; adding the minimal 128 coordinates leaves the unchanged whole-carrier round-trip pairing equal to 1.
+
+R1 criterion-only equivalence fails; R2/R3 remain raw coefficient diagnostics, and optional R4 is deferred. 35 exact checks, T3. Counter 218->219; LB119->120. Full Dirac priority unchanged; LC is due next. No physical rule, source/cell/ledger/pillar or choice-budget change.
+
 ## 2026-12-03 — Five counterfactual controls
 
 [Report](explorations/conditional-build/counterfactual-five-2026-12-03.md) · [Evidence](lab/process/counterfactual-five.json). Zero-mass coefficient control creates a gauge chain; trace clock and plain Frobenius retain negative spatial directions; weak negative derivatives defeat finite damping without cutoff; future-selected initial data can alter an earlier CTP insertion.

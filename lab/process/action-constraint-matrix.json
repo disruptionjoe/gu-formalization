@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 119,
+      "runs": 120,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 218,
+    "count": 219,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9391,5 +9391,12 @@
     "actual_delta": "Zero-mass coefficient control creates a gauge chain; trace clock and plain Frobenius retain negative spatial directions; weak negative derivatives defeat finite damping without cutoff; future-selected initial data can alter an earlier CTP insertion.",
     "counter_effect": "217->218; LB118->119",
     "source_bridge": "conditional GU* controls, no scientific matrix/ledger absorption"
+  },
+  "record_interference_2026_12_03": {
+    "evidence": "lab/process/record-interference.json",
+    "tier": "T3",
+    "actual_delta": "Orthogonal quantum pointer records suppress cross terms, but record-summary distinction alone does not. Actual John coefficient histories retain a nonzero inverse-CTP kernel despite different records; adding the minimal 128 coordinates leaves the unchanged whole-carrier round-trip pairing equal to 1.",
+    "counter_effect": "218->219; LB119->120",
+    "source_bridge": "conditional GU* coefficient comparison; no scientific matrix/ledger absorption"
   }
 }

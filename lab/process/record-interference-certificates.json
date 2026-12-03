@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "checks": 35,
+  "check_names": [
+    "R1 finite record right inverse",
+    "R1 unitary premeasurement unrecorded",
+    "R1 branch functional unrecorded",
+    "R1 reduced-system offdiagonal unrecorded",
+    "R1 factorization target O unrecorded",
+    "R1 unitary premeasurement partial",
+    "R1 branch functional partial",
+    "R1 reduced-system offdiagonal partial",
+    "R1 factorization target O partial",
+    "R1 distinct coefficient records do not decohere",
+    "R1 unitary premeasurement orthogonal",
+    "R1 branch functional orthogonal",
+    "R1 reduced-system offdiagonal orthogonal",
+    "R1 factorization target O orthogonal",
+    "R1 orthogonal record projectors",
+    "R1 equal summaries orthogonal states",
+    "R1 fresh-information defect despite orthogonality",
+    "R2 distinct-record finite inverse kernel",
+    "R2 inverse kernel need not be Hermitian",
+    "native M J identity",
+    "owned quadratic source residuals",
+    "R2 actual leading John changes graph record",
+    "R2 explicit leading John block",
+    "R2 explicit leading block invertible",
+    "R3 owned first response block",
+    "R3 invertible response block square",
+    "R3 W lies in record kernel",
+    "R3 R W identity",
+    "R3 W outside imJ",
+    "R3 augmented record right inverse",
+    "R3 old row transports exactly",
+    "R3 old graph states reconstruct exactly",
+    "R3 hidden witness reconstructs exactly",
+    "R3 old amplitude identical on witness pair",
+    "R3 refined records separate witness"
+  ],
+  "results": {
+    "R1": {
+      "textbook_control": "ESTABLISHED with Hilbert pairing and orthogonal record projectors",
+      "criterion_alone_equivalence": "RULED OUT",
+      "examples": {
+        "unrecorded": {
+          "D01": "1/4",
+          "reduced_system_offdiag": "1/2",
+          "coefficient_records_equal": true
+        },
+        "partial": {
+          "D01": "1/8",
+          "reduced_system_offdiag": "1/4",
+          "coefficient_records_equal": false
+        },
+        "orthogonal": {
+          "D01": "0",
+          "reduced_system_offdiag": "0",
+          "coefficient_records_equal": false
+        }
+      },
+      "interpretation_gate": "fails for the bare record-kernel criterion; later computations are raw kernel tests only"
+    },
+    "R2": {
+      "native_record_derivative_witness": [
+        0,
+        1,
+        208,
+        "3/2"
+      ],
+      "kernel": "b M U_beta^-1 U_alpha J a",
+      "diagonal": "b a; choose1",
+      "nearby_distinguished_histories": "kernel remains nonzero by continuity while record derivative differs",
+      "interpretation": "R2(i)/(ii) fail as universal raw support/suppression identities; physical D UNDETERMINED"
+    },
+    "R3": {
+      "record_ranks_complex": [
+        1536,
+        1664
+      ],
+      "minimal_fresh_coordinates": 128,
+      "pair": "x0=J a, x1=J a+W v with v!=0; b a=1",
+      "raw_common_history_pairing_before_after": [
+        "1",
+        "1"
+      ],
+      "original_graph_caveat": "x1 not in imJ; unrestricted initial-column extension explicitly required",
+      "three_task_refinement": "old injectivity theorem reused, no dephasing follows from injectivity",
+      "physical_decoherence": "UNDETERMINED; no physical adjoint/class operators/record instrument"
+    },
+    "R4": {
+      "status": "NOT RUN / UNDETERMINED",
+      "reason": "Optional and gated by failed criterion-only calibration; no quantum measurement cover supplied."
+    }
+  },
+  "probe_sha256": "ee50a45b6ad0feb3f3af579df09204a0f91c11c27c5a31b6637bedd12000a0f5",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/joint_record_transfer_probe.py": "19bff814ee8a29681d8456866513397ac3903c5a253fb9612cee87ad69d10026",
+    "tests/program-focus/john_view_transfer_probe.py": "b58d741f43d0d810b598f4f3e9f27d7d99715614a2462261651c4197c495ee52",
+    "tests/program-focus/ctp_initial_dual_probe.py": "c88383cbad2d7a6777a35f6e4b6c5c329dd05031b585a5b3e4a7e761b10baf92",
+    "explorations/conditional-build/john-view-transfer-2026-11-30.md": "adaef05858ef350513426a96eb5bf12dd6469a3549c74cf221458c982b4371b9",
+    "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa"
+  }
+}
