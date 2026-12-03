@@ -1,0 +1,32 @@
+{
+  "status": "accepted_internal_T3",
+  "program_target": "LB-CLASS",
+  "tier": "T3",
+  "report": "explorations/conditional-build/counterfactual-five-2026-12-03.md",
+  "probe": "tests/program-focus/counterfactual_five_probe.py",
+  "certificate": "lab/process/counterfactual-five-certificates.json",
+  "basis_revision": "9e7b040c8c0c74ae3ff446ad9d6efb131a48de6b",
+  "actual_delta": "Zero-mass coefficient control creates a gauge chain; trace clock and plain Frobenius retain negative spatial directions; weak negative derivatives defeat finite damping without cutoff; future-selected initial data can alter an earlier CTP insertion.",
+  "class_covered": "Five explicit canonical/principal/coefficient counterfactuals, toy first; no full action or physical-domain classification",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Controls reuse held reconstruction; modified mass, clock, form, damping and state law are not source-selected."
+  },
+  "priority_effect": "unchanged; complete lower/fibre-integrated Dirac analysis, then derived domain/current",
+  "choice_budget_delta": 0,
+  "source_predictions": 0,
+  "verdict_changes": [],
+  "observer_readout_premise": "Auxiliary principal/canonical controls and explicit two-coordinate current; no physical positive observer assumed",
+  "property_layer": "canonical, principal and current/admission layers kept distinct",
+  "linkage": "Lower mass -> constraint type; principal signs -> clock and high-frequency problem; admission -> causal-current dependency. No common physical rule.",
+  "close_match": "Constraint bifurcation, singular weak-coupling limit, boundary-state dependence; comparisons only",
+  "counter_effect": "217->218; LB118->119",
+  "verification": {
+    "checks": 50,
+    "scope": "Exact T3 controls with written derivations; no T1/Lean or external review claimed",
+    "correction": "Massless tertiary sign corrected from draft -p0 to computed +p0; generator and direct boundary variation agree.",
+    "report_sha256": "e5008417854503d8b896f9067ccce6f6afd3e187c0d342b8c0aa2a34b8cae636",
+    "probe_sha256": "f0c633afb360848f1af4f4190143e718fd2b7e8ed3e1eec54ebcc9af8cb03372",
+    "certificate_sha256": "02a7ae6fa2fc377aa306ccd3eb8869dcfd3ca685e44b2396174cd91282b8c009"
+  }
+}

@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Five counterfactual controls
+
+[Report](explorations/conditional-build/counterfactual-five-2026-12-03.md) · [Evidence](lab/process/counterfactual-five.json). Zero-mass coefficient control creates a gauge chain; trace clock and plain Frobenius retain negative spatial directions; weak negative derivatives defeat finite damping without cutoff; future-selected initial data can alter an earlier CTP insertion.
+
+50 exact checks, T3. Counter217->218; LB118->119. Full lower/fibre-integrated Dirac analysis remains first. No gauge/clock/domain/record law adopted; no source/cell/ledger/pillar or choice-budget change.
+
 ## 2026-12-03 — EVE causal triage CD
 
 [Report](explorations/conditional-build/eve-causal-cd-2026-12-03.md) · [Evidence](lab/process/eve-causal-cd.json). CW support has no upper trace-frequency/gradient bound and no metric trace equation. CTP insertion is covariant under simultaneous similarity and reparametrizes as a density; no native active-zoom map or rate-independent physical record.

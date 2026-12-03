@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "checks": 50,
+  "check_names": [
+    "CF1 massive secondary",
+    "CF1 massive rank4 determinant",
+    "CF1 zero-mass secondary",
+    "CF1 zero-mass tertiary",
+    "CF1 chain terminates",
+    "CF1 zero-mass constraint rank2",
+    "CF1 first-class combination 0",
+    "CF1 first-class combination 1",
+    "CF1 first-class combination 2",
+    "CF1 second-class pair",
+    "CF1 all five independent",
+    "CF1 gauge-chain identity",
+    "CF1 massless variation boundary",
+    "CF1 mass breaks this gauge chain",
+    "CF2 original time normalization",
+    "CF2 trace inverse",
+    "CF2 trace-time square 0",
+    "CF2 trace-time square 1",
+    "CF2 trace-time square 2",
+    "CF2 trace-time square 3",
+    "CF2 trace-time square 4",
+    "CF2 trace-time square 5",
+    "CF2 trace-time square 6",
+    "CF2 trace-time square 7",
+    "CF2 negatives remain",
+    "CF2 K95 inertia control",
+    "CF3 trace norm 3",
+    "CF3 one trace sign change 3",
+    "CF3 degeneracy only trace 3",
+    "CF3 tilt remains negative 3,1",
+    "CF3 tilt remains negative 3,2",
+    "CF3 trace-traceless orthogonal 3",
+    "CF3 trace norm 4",
+    "CF3 one trace sign change 4",
+    "CF3 degeneracy only trace 4",
+    "CF3 tilt remains negative 4,1",
+    "CF3 tilt remains negative 4,2",
+    "CF3 tilt remains negative 4,3",
+    "CF3 trace-traceless orthogonal 4",
+    "CF4 calibration negative square",
+    "CF4 growth polynomial",
+    "CF4 arbitrary prescribed growth",
+    "CF4 exact zero decoupling",
+    "CF4 native negative square",
+    "CF5 future selected initial hidden component",
+    "CF5 terminal condition",
+    "CF5 initial insertion equals selected hidden data",
+    "CF5 fixed past is future insensitive",
+    "CF5 reselected data sensitivity",
+    "CF5 explicit nonzero earlier difference"
+  ],
+  "results": {
+    "CF1": {
+      "massive": {
+        "constraints": 4,
+        "second_class": 4,
+        "canonical_dof": 3
+      },
+      "zero_mass": {
+        "constraints": 5,
+        "first_class": 3,
+        "second_class": 2,
+        "canonical_dof": 1
+      },
+      "scope": "Highest-mixed plus mass coefficient action only; omitted lower/direct-metric terms not classified."
+    },
+    "CF2": {
+      "toy_trace_time_squares": {
+        "0": "-3/2",
+        "1": "3/2",
+        "2": "3/2",
+        "3": "3/4",
+        "4": "1/4",
+        "5": "3/4",
+        "6": "-3/4",
+        "7": "-3/4"
+      },
+      "toy_negative_remaining": 3,
+      "K95_negative_remaining": 4,
+      "scope": "Frozen principal time reselection; no lower/action/domain transport."
+    },
+    "CF3": {
+      "fiber_inertia": {
+        "3": {
+          "plain": [
+            4,
+            2,
+            0
+          ],
+          "held": [
+            3,
+            3,
+            0
+          ],
+          "degenerate": [
+            3,
+            2,
+            1
+          ]
+        },
+        "4": {
+          "plain": [
+            7,
+            3,
+            0
+          ],
+          "held": [
+            6,
+            4,
+            0
+          ],
+          "degenerate": [
+            6,
+            3,
+            1
+          ]
+        }
+      },
+      "scope": "Counterfactual trace coefficient only; not source-selected alternative."
+    },
+    "CF4": {
+      "max_real_part": "epsilon*abs(eta)/sqrt(2)-gamma for native toy tilt N6",
+      "fixed_bandwidth_condition": "gamma >= epsilon*Lambda/sqrt(2)",
+      "unbounded_frequency": "unbounded growth at every epsilon>0 and finite gamma",
+      "scope": "Frozen principal control plus scalar damping; not actual dissipation or a native bandlimit."
+    },
+    "CF5": {
+      "fixed_initial_data": "future insensitive",
+      "future_selected_hidden_initial_data": "earlier insertion changes by -exp(r*t)*f*(exp(-r*tm)-exp(-r*T))/r",
+      "native_status": "UNDETERMINED: actual coupled admitted intervention map absent",
+      "scope": "Two-coordinate coefficient comparator; changing future selection changes past initial data, not a signalling experiment."
+    }
+  },
+  "probe_sha256": "f0c633afb360848f1af4f4190143e718fd2b7e8ed3e1eec54ebcc9af8cb03372",
+  "dependencies": {
+    "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+    "tests/program-focus/physical_state_constraints_probe.py": "1e9af7782abf05f51756ecde0d3d61f0d1fdc37da28659d44ec48ae6533f22d7",
+    "explorations/conditional-build/physical-state-constraints-2026-12-03.md": "c95fd417a62af216c4b074ff281140fe07ef572fc327a4f31776e0d6d51990b7",
+    "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa",
+    "explorations/conditional-build/eve-causal-fg-2026-12-03.md": "2294286ae6ea7cc7e2869aa7d93fa138c06c6e405ee62452cb6599b5f07a83f9"
+  }
+}
