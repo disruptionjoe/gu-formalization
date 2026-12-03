@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "checks": 27,
+  "check_names": [
+    "transported positive metric leading minor",
+    "transported positive metric determinant",
+    "initial graph bar compatibility",
+    "moving norm conservation",
+    "initial dual equals moving Riesz row on graph",
+    "inverse is adjoint between two time metrics",
+    "inverse is not fixed Euclidean adjoint",
+    "branch response retained",
+    "cross-history diagonals normalized",
+    "cross-history inverse kernel not Hermitian control",
+    "moving metric reproduces each kernel row",
+    "common reference Gram Hermitian",
+    "common reference Gram eigenvalues nonnegative",
+    "common reference changes inverse kernel",
+    "coefficient cotangent lift symplectic",
+    "cotangent lift has two independent coordinates",
+    "single shear frozen-bar slice control",
+    "frozen and transported cotangent embeddings differ",
+    "native record annihilates discarded H",
+    "native discarded H injective",
+    "native record graph right inverse",
+    "native cotangent left inverse suffices",
+    "owned actual John reality reproduction",
+    "native positive trace-square retained",
+    "native negative trace-square retained",
+    "finite coupling control cutoff limit",
+    "first expansion coefficient diverges"
+  ],
+  "inverse_kernel": [
+    [
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "0",
+      "1"
+    ]
+  ],
+  "common_gram": [
+    [
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "2",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "1"
+    ]
+  ],
+  "native_reality": {
+    "status": "PASS",
+    "checks": 18,
+    "check_names": [
+      "first positive-frequency mode",
+      "first negative-frequency mode",
+      "conjugate reality",
+      "same-mode quadratic residual 0",
+      "same-mode quadratic residual 1",
+      "same-mode quadratic residual 2",
+      "mixed zero-frequency force vanishes",
+      "quadratic conjugate reality",
+      "real quadrature trace-square positive",
+      "imag quadrature trace-square negative",
+      "trace fourth real exact",
+      "trace fourth imag exact",
+      "both traceless",
+      "same literal initial chart",
+      "positive Dirac current control",
+      "wrong-phase current control",
+      "indefinite countercontrol",
+      "trace rule conjugation witnesses"
+    ],
+    "traces": {
+      "first_real": {
+        "trace": "0",
+        "trace_square": "492032",
+        "trace_fourth": "413861888"
+      },
+      "first_imag": {
+        "trace": "0",
+        "trace_square": "-7254784/9",
+        "trace_fourth": "43618769920/81"
+      }
+    },
+    "scope": "K95 M C J coefficient fibre, all1536 shared complex coordinates, common phase and positive-definite Riesz form. Bare insertion only; not the full source-varied action.",
+    "probe_sha256": "62b11c5d05789c6bc41b8f469c78246aff6b5e826bb8907c02ed1866fe26ade5",
+    "dependencies": {
+      "tests/program-focus/native_graph_variation_probe.py": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352",
+      "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+      "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+    }
+  },
+  "scope": "T3 controls plus reproduction; no physical adjoint, quantum state, clock, GR edge mode or continuum convergence certified.",
+  "probe_sha256": "8c74471a5ae9b2921c7b063b9be3e097c30f8b1b49d2f9040268829bc03f9d93",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/bet_2plus1_graph_current_reality_probe.py": "62b11c5d05789c6bc41b8f469c78246aff6b5e826bb8907c02ed1866fe26ade5"
+  }
+}

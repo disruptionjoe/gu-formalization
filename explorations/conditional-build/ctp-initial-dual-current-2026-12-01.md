@@ -163,3 +163,5 @@ records prior reasoning with T3 finite verification, not a new scientific run,
 SOURCE finding, ledger change or priority instruction.
 
 [Read-only specialist review](../../lab/process/hostile-reviews/2026-12-01-assessment-notes-review.md): ACCEPT at note/probe scope; no physical or SOURCE promotion.
+
+[Null-cone comparator follow-up (2026-12-02)](null-cone-hypotheses-and-probes-2026-12-02.md): conditional common-domain application and finite cross-history positivity controls. A transported norm for each history does not by itself define one positive preparation kernel; physical adjoint and current remain incomplete.
