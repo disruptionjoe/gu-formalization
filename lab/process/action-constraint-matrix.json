@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 117,
+      "runs": 118,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 216,
+    "count": 217,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9376,6 +9376,13 @@
     "tier": "T2",
     "actual_delta": "Completed base-only toy has observed speed-one domain of dependence even with bounded local lower/John terms, without CW. Ambient stable projection is nonlocal; native coupled causal admission remains unbuilt. Metric tilts and normal boost generators are distinct.",
     "counter_effect": "215->216; BET-2PLUS1 13->14, nonabsorbed LC",
+    "source_bridge": "conditional GU*; no scientific matrix/ledger absorption"
+  },
+  "eve_causal_cd_2026_12_03": {
+    "evidence": "lab/process/eve-causal-cd.json",
+    "tier": "T3",
+    "actual_delta": "CW support has no upper trace-frequency/gradient bound and no metric trace equation. CTP insertion is covariant under simultaneous similarity and reparametrizes as a density; no native active-zoom map or rate-independent physical record.",
+    "counter_effect": "216->217; LB-CLASS +1",
     "source_bridge": "conditional GU*; no scientific matrix/ledger absorption"
   }
 }

@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — EVE causal triage CD
+
+[Report](explorations/conditional-build/eve-causal-cd-2026-12-03.md) · [Evidence](lab/process/eve-causal-cd.json). CW support has no upper trace-frequency/gradient bound and no metric trace equation. CTP insertion is covariant under simultaneous similarity and reparametrizes as a density; no native active-zoom map or rate-independent physical record.
+
+6 exact checks; T3. Counter216->217. Priority unchanged: full constraint analysis and native domain/current bridges remain first; E is a Step1 question. No physical rule, EP violation, superluminal signalling, source/cell/ledger/pillar verdict or choice-budget change.
+
 ## 2026-12-03 — EVE causal triage FG
 
 [Report](explorations/conditional-build/eve-causal-fg-2026-12-03.md) · [Evidence](lab/process/eve-causal-fg.json). Completed base-only toy has observed speed-one domain of dependence even with bounded local lower/John terms, without CW. Ambient stable projection is nonlocal; native coupled causal admission remains unbuilt. Metric tilts and normal boost generators are distinct.

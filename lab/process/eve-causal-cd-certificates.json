@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "stage": "cd",
+  "checks": 6,
+  "check_names": [
+    "CW unbounded trace-frequency family",
+    "arbitrarily high strict core example",
+    "CTP rate countercontrol",
+    "diagonal normalization not current invariance",
+    "CTP simultaneous similarity covariance",
+    "CTP insertion density reparametrizes"
+  ],
+  "results": {
+    "C": {
+      "family": "orthonormal p=sqrt(2)R, trace-frequency=R, r\u00b2=R\u00b2, R>6",
+      "upper_gradient_bound": false,
+      "metric_trace_equation": "not supplied by connection-only CW",
+      "amplitude": "linear admission homogeneous; no fixed derivative norm bound"
+    },
+    "D": {
+      "similarity": "covariant with all maps transported",
+      "reparametrization": "jprime(tprime)dtprime=j(t)dt; density not a rate invariant",
+      "active_trace": "UNDETERMINED: no joint metric-dependent U,M,J,C,domain/boundary map",
+      "countercontrol": "-c*t"
+    }
+  },
+  "scope": "Exact triage controls, not physical clock/quotient/EP or signalling claim",
+  "probe_sha256": "0cd0a7bd16c3d1143abefdc3b6ab9cfd2ebf937d405458d45c0864cf20b62e7b",
+  "dependencies": {
+    "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+    "tests/program-focus/physical_state_constraints_probe.py": "1e9af7782abf05f51756ecde0d3d61f0d1fdc37da28659d44ec48ae6533f22d7",
+    "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md": "d8f19854135ed4100e91bc4e07d2cba245a6509c1dc38febff432a8ca7e9d683",
+    "explorations/conditional-build/fermion-instability-origin-2026-11-29.md": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c",
+    "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa",
+    "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f"
+  }
+}
