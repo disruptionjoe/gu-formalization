@@ -1,0 +1,51 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "BET-COSMOLOGY",
+  "basis_revision": "9e96777e9cfaa5ef58384caad11f6a98bda7d98a",
+  "report": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/cosmology_onshell_massive_probe.py"
+  ],
+  "certificates": [
+    "lab/process/cosmology-onshell-massive-certificates.json",
+    "Lean/GUFormalization/CosmologyOnshellMassive.lean"
+  ],
+  "scientific_payload": {
+    "actual_delta": "The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.",
+    "three_state": {
+      "ESTABLISHED": "Exact positive-moment gap and required additional constant vacuum stress checked in all owned FLRW rows.",
+      "RULED_OUT": "Only the supplied Q12 control in positive-F positive-reference vacuum/nonnegative dust-radiation flat FLRW.",
+      "UNDETERMINED": "Source-native stress, physical admission/norm/current/detector, other massive factors and empirical cosmology."
+    },
+    "class_covered": "Leading K95 wedge with finite positive reference moments; regular flat FLRW, F>0, vacuum or nonnegative dust/radiation, unchanged h. Extra vacuum fluid is a diagnostic countercontrol.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Neither reduction/reference nor source-native matter map is selected."
+    },
+    "next_condition": "Counter224 returns to regular queue dependency assessment. Physical-state packet remains3/3 used: no renewal or unsupported transfer. This cosmology control requires the derived source-compatible vacuum stress or changed reference/dynamics before revival; other massive factors and physical state/current/scale remain open.",
+    "signature_specific": "K95 coefficient application; abstract moment inequality signature-independent.",
+    "observer_readout_premise": "Same metric waveform h, no global positive observer or physical detector.",
+    "property_layer": "Reduced background/tensor coefficient compatibility.",
+    "linkage": "Reference moments, Einstein weight and tensor Q jointly test the formal factor survivor; no physical positivity, records or gluing supplied.",
+    "close_match": "On-shell compatibility of factorized higher-derivative equations; owned mathematical comparison.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "223->224; COSMOLOGY13->14,10 remaining; LB123 unchanged; physical-state packet3/3 unchanged.",
+    "steering_origin": "Joe Go after9e96777e9; due LC under native cadence."
+  },
+  "verification": {
+    "tier": "T1",
+    "checks": 24,
+    "lean_lemmas": 6,
+    "review": "lab/process/hostile-reviews/2026-12-03-cosmology-onshell-massive-review.md",
+    "status": "PASS_exact_Lean_and_three_internal_reviews",
+    "ceiling": "Finite moment and nonnegative-sum lemmas Lean-checked; exact background substitutions and frame identity in SymPy. General smooth-background implication reviewed prose, not full Lean physics formalization.",
+    "sha256": {
+      "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md": "eb0a5e7e4af6ced018ea85b4b6f4bbd6e7263b0349193c50484414ed7d737f6c",
+      "tests/program-focus/cosmology_onshell_massive_probe.py": "95f6bf6ddff28cbcc37148324b1db504953181c876b0ea4b503be013d624d35c",
+      "lab/process/cosmology-onshell-massive-certificates.json": "d7afd638f868999d53d6b2ce8de513b03f1cb834c8fdb91ecdb52510f8d4ac5a",
+      "Lean/GUFormalization/CosmologyOnshellMassive.lean": "7e5ec91690ca7d8987c379dd4788ed3a142baa835832dbdde46ea25db9bce815",
+      "lab/process/hostile-reviews/2026-12-03-cosmology-onshell-massive-review.md": "1f46be5f7de719a0103cb8d90218d94b1a678b0763f0a8aeeaf48d07298a7745"
+    }
+  }
+}

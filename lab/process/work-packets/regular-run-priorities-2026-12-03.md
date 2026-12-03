@@ -164,3 +164,9 @@ At counter223, [lower-term diagnostic](../../../explorations/conditional-build/f
 ## Map discipline and signal diagnostics attached (no reorder)
 
 [Fixed checks and diagnostic disposition](../map-discipline-signal-diagnostics-2026-12-03.md) attach to02: constraint brackets/classes, moving imJ, F/M/J, primary-minus reality, CTP initial-dual current and unchanged positivity status; forward/return residuals must be explicit. Missing maps/generators remain UNDETERMINED. D1 folds into02 only after those inputs. D3 classifies local obstructions versus genuine gluing and unadopted corrections; D2 reuses the owned no-cap evidence and lists an admissible band limit as one candidate, not a proved necessary cutoff. D4 enters BET-MASS-GAP only in its selected LC slot. D5 is a revival candidate for rank13/item12, requiring a new interaction/domain; no amplitude-series rerun. Counter223, due LC cosmology, packet3/3 and all ordering unchanged.
+
+## Due LC completion: on-shell massive control
+
+[Result](../../../explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md): The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.
+
+Counter224 returns to regular queue dependency assessment. Physical-state packet remains3/3 used: no renewal or unsupported transfer. This cosmology control requires the derived source-compatible vacuum stress or changed reference/dynamics before revival; other massive factors and physical state/current/scale remain open. No priority reranking or adopted rule.

@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Massive tensor control fails the vacuum moment test
+
+[Report](explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md) · [Evidence](lab/process/bet-cosmology-onshell-massive.json). The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.
+
+T1:24 exact checks, six finite Lean lemmas and three internal reviews. Counter223->224, COSMOLOGY13->14; no source/ledger/pillar or physical-choice change. Counter224 returns to regular queue dependency assessment. Physical-state packet remains3/3 used: no renewal or unsupported transfer. This cosmology control requires the derived source-compatible vacuum stress or changed reference/dynamics before revival; other massive factors and physical state/current/scale remain open.
+
 ## 2026-12-03 — Lower growth survives zero southeast coefficient
 
 [Report](explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md) · [Evidence](lab/process/fermion-lower-decomposition.json). Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c²/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.

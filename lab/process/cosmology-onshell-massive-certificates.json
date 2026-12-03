@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "checks": 24,
+  "check_names": [
+    "Einstein frame rigidity from full background rows",
+    "vacuum background row 0",
+    "vacuum background row 1",
+    "vacuum background row 2",
+    "vacuum background row 3",
+    "vacuum background row 4",
+    "native de Sitter tensor coefficient",
+    "moment ratio",
+    "lower bound identity",
+    "strict gap",
+    "forbidden target moment",
+    "target exceeds moment maximum",
+    "added vacuum stress background row 0",
+    "added vacuum stress background row 1",
+    "added vacuum stress background row 2",
+    "added vacuum stress background row 3",
+    "added vacuum stress background row 4",
+    "target tensor coefficient",
+    "vacuum stress moment expression",
+    "vacuum stress lower gap",
+    "free coefficient control",
+    "missing stress Hamiltonian witness",
+    "missing stress scalar witness",
+    "inverse square gives constant Einstein H"
+  ],
+  "q_min": "2912/235",
+  "q_target": "12",
+  "required_z": "3290/3267",
+  "required_kappa_rhoV": "c/2-3*a^2/(56*alpha)",
+  "scope": "Exact finite algebra. Positive-F NEC rigidity is reused from its owner; no full ODE or physics formalization.",
+  "probe_sha256": "95f6bf6ddff28cbcc37148324b1db504953181c876b0ea4b503be013d624d35c",
+  "dependencies": {
+    "bet-cosmology-canonical-rule-2026-11-28.md": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d",
+    "bet-cosmology-gr-sector-2026-12-03.md": "792498e438124514c08b3fa774384887e83ce6e52dadaba5e4fb6efec01c6d74",
+    "bet-cosmology-nonlinear-roll-2026-11-28.md": "56a78a3b1b4b6717306f0841ca91f6ae8e01ae179601bd452341ca8b395c3b57",
+    "wedge-matter-duration-2026-11-28.md": "04ed3c67b2c2c3c542d359b3f5d27d13a12cf67468448844585a2a0136ba92d0",
+    "wedge-static-gravity-2026-11-28.md": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276"
+  }
+}

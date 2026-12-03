@@ -7341,6 +7341,36 @@
       "reopen_condition_ref": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "All-real SE-only control fixes C; no covariant-completion, physical-domain or source kill. Full covariant square needs further jets/connection/domain. Existing priority11 consumed."
+    },
+    {
+      "id": "bet-cosmology-onshell-massive-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+      "tested_statement": "The Q=12/tau\u00b2 massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a\u00b2/(56alpha)>0 realizes it algebraically but is not source-supplied.",
+      "signature": {
+        "object": "on-shell realization of Q12 massive tensor control",
+        "carrier": "Leading K95 wedge with finite positive reference moments; regular flat FLRW, F>0, vacuum or nonnegative dust/radiation, unchanged h. Extra vacuum fluid is a diagnostic countercontrol.",
+        "convention": "Q=ell\u00b2F/alpha; positive moments; same metric h.",
+        "class": "Leading K95 wedge with finite positive reference moments; regular flat FLRW, F>0, vacuum or nonnegative dust/radiation, unchanged h. Extra vacuum fluid is a diagnostic countercontrol.",
+        "premises": [
+          "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/bet-cosmology-onshell-massive.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/cosmology-onshell-massive-certificates.json",
+        "Lean/GUFormalization/CosmologyOnshellMassive.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_onshell_massive_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Specific Q12 realization exclusion, not every massive sector or all NEC matter; diagnostic constant vacuum stress survives."
     }
   ]
 }
