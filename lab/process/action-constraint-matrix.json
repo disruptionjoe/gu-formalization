@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "artifact": "ACTION_CONSTRAINT_MATRIX",
   "version": "v1-seed",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-03",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "action_class_ref": "lab/process/action-class.json",
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 219,
+    "count": 220,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9398,5 +9398,12 @@
     "actual_delta": "Orthogonal quantum pointer records suppress cross terms, but record-summary distinction alone does not. Actual John coefficient histories retain a nonzero inverse-CTP kernel despite different records; adding the minimal 128 coordinates leaves the unchanged whole-carrier round-trip pairing equal to 1.",
     "counter_effect": "218->219; LB119->120",
     "source_bridge": "conditional GU* coefficient comparison; no scientific matrix/ledger absorption"
+  },
+  "bet_mass_gap_resonant_lattice_2026_12_03": {
+    "evidence": "lab/process/bet-mass-gap-resonant-lattice.json",
+    "tier": "T2",
+    "actual_delta": "Complete lattice resonances form a Fibonacci-indexed finite-degree chain; native two-step covariance yields uniform transported quadratic bounds, a locally unique amplitude flow and exponentially convergent Galerkin truncations.",
+    "source_bridge": "conditional frozen low-Phi K95",
+    "counter_effect": "219->220 LC only; MASS-GAP13->14, no scientific cell or ledger absorption"
   }
 }

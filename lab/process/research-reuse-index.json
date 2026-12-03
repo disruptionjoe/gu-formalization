@@ -7220,6 +7220,36 @@
       "reopen_condition_ref": "explorations/conditional-build/native-joint-current-2026-12-01.md",
       "superseded_by": null,
       "scope_note": "All-state independent-bar criterion at fixed lower geometry; moving conjugated coefficients survive as comparator. Section pushability not derived."
+    },
+    {
+      "id": "bet-mass-gap-resonant-lattice-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+      "tested_statement": "Complete lattice resonances form a Fibonacci-indexed finite-degree chain; native two-step covariance yields uniform transported quadratic bounds, a locally unique amplitude flow and exponentially convergent Galerkin truncations.",
+      "signature": {
+        "object": "complete two-phase leading resonant amplitude system",
+        "carrier": "Frozen complex K95 low-Phi printed equation, kappa12, complete two-frequency integer resonant lattice, full resonant polarizations; leading slow-time solvability in auxiliary transported weighted coefficient-l1 norms.",
+        "convention": "K95, kappa12, low-Phi printed endpoint, coefficient conjugation, auxiliary transported weighted l1",
+        "class": "Frozen complex K95 low-Phi printed equation, kappa12, complete two-frequency integer resonant lattice, full resonant polarizations; leading slow-time solvability in auxiliary transported weighted coefficient-l1 norms.",
+        "premises": [
+          "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/bet-mass-gap-resonant-lattice.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/mass-gap-resonant-lattice-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mass_gap_resonant_lattice_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Locally controlled resonant ODE only; CW support is not spatial-L2 domain transfer. No physical norm, original-PDE approximation, global stability, irreversible record or quantum gap."
     }
   ]
 }

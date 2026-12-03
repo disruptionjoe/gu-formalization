@@ -266,133 +266,141 @@
       "id": "BET-MASS-GAP",
       "question": "Does the curvature-square sector of the chimeric connection, after observation pullback, produce a gapped gauge sector (for example through the ad-valued one-form a) for some guessed action?",
       "target_row": "candidate new row: EXT-YM-MASS-GAP (lattice-observed gap; no proof exists)",
-      "external_context": "2026-11-25 evidence refresh: the Nov10 committee assessment and public Lean checks meet the tracking trigger for pure compact-simple four-dimensional Yang–Mills existence. No mass gap or unique infinite-volume limit is established; quark-coupled QCD is outside this assessment. No native GU or Sp(32,32) transfer. SC-META-53 compact shielding still needs a source-compatible positive physical reduction and identification with the Wilson-limit theory. Existing bet result and accounting unchanged.",
+      "external_context": "2026-11-25 evidence refresh: the Nov10 committee assessment and public Lean checks meet the tracking trigger for pure compact-simple four-dimensional Yang\u2013Mills existence. No mass gap or unique infinite-volume limit is established; quark-coupled QCD is outside this assessment. No native GU or Sp(32,32) transfer. SC-META-53 compact shielding still needs a source-compatible positive physical reduction and identification with the Wilson-limit theory. Existing bet result and accounting unchanged.",
       "kill_criterion": "Within the time box, the reduced quadratic operator has massless gauge modes for every guessed action tried, with the reduction typed (contraction, not projection).",
       "status": "active",
-      "runs_used": 13,
+      "runs_used": 14,
       "zero_delta_streak": 0,
       "result": {
-        "status": "accepted_internal_T1",
-        "actual_delta": "Both reverse vertices survive; the minus return forces an independent polarization. Two additional strict-CW A1 frequencies have nonzero resonant forcing, excluding the fixed three-frequency leading closure.",
+        "status": "accepted_internal_T2",
+        "actual_delta": "Complete lattice resonances form a Fibonacci-indexed finite-degree chain; native two-step covariance yields uniform transported quadratic bounds, a locally unique amplitude flow and exponentially convergent Galerkin truncations.",
         "source_bridge": {
           "status": "conditional",
-          "reason": "SC-ACT-02 equation grammar does not select this realization, physical domain/current or quantum spectrum; K77 remains separate."
+          "reason": "SC-ACT-02 equation grammar does not select the frozen low-Phi K95 realization, transported topology, physical current/domain or quantum spectrum; K77 remains separate."
         },
         "evidence": [
-          "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
-          "lab/process/bet-mass-gap-resonant-feedback.json"
+          "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+          "lab/process/bet-mass-gap-resonant-lattice.json"
         ],
-        "next": "Ordinary B resumes at212. Next MASS-GAP needs controlled larger resonant evolution or a source-constrained state/current prescription, not an unbounded frequency census. Physical-current packet stays gated; arbitrary bar search remains stopped.",
+        "next": "Ordinary B resumes at220 with the full lower/fibre-integrated Dirac chain; two shared waves remain. Next MASS-GAP needs sharper long-time resonant control or off-shell/original-PDE approximation in the declared state class, not another frequency census.",
         "verdict_effect": "No source, scientific cell, canon, ledger, pillar or choice-budget verdict change.",
         "lane": "LC-BETS",
-        "remaining_runs": 11,
+        "remaining_runs": 10,
         "new_action_variants_this_run": 0,
-        "bet_wide_verdict": "none; classical resonant closure is not a physical quantum mass gap",
+        "bet_wide_verdict": "none; classical resonant evolution is not a physical quantum mass gap",
         "last_run_date": "2026-12-03",
         "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-        "prior_packet_response_result": {
-          "status": "accepted_internal_T2",
-          "actual_delta": "Fixed-output phase derivative 4/9 gives a uniformly time-bounded first quadratic response for compact Fourier H8 inputs; both temporal limits differ by a fixed resonant jump and boundedness leaves homogeneous shell data free.",
+        "prior_resonant_feedback_result": {
+          "status": "accepted_internal_T1",
+          "actual_delta": "Both reverse vertices survive; the minus return forces an independent polarization. Two additional strict-CW A1 frequencies have nonzero resonant forcing, excluding the fixed three-frequency leading closure.",
           "source_bridge": {
             "status": "conditional",
-            "reason": "SC-ACT-02 p45 eq9.8 supplies equation grammar, not this K95 realization, weighted state space or shell prescription; source K77 remains open."
+            "reason": "SC-ACT-02 equation grammar does not select this realization, physical domain/current or quantum spectrum; K77 remains separate."
           },
           "evidence": [
-            "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
-            "lab/process/bet-mass-gap-packet-response.json"
+            "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+            "lab/process/bet-mass-gap-resonant-feedback.json"
           ],
-          "next": "Next MASS-GAP: source-constrained shell prescription or genuinely nonlinear domain estimate; do not repeat smooth deletion graphs or pointwise pole arithmetic. Nonabsorbed LC; ordinary cadence.",
+          "next": "Ordinary B resumes at212. Next MASS-GAP needs controlled larger resonant evolution or a source-constrained state/current prescription, not an unbounded frequency census. Physical-current packet stays gated; arbitrary bar search remains stopped.",
           "verdict_effect": "No source, scientific cell, canon, ledger, pillar or choice-budget verdict change.",
           "lane": "LC-BETS",
+          "remaining_runs": 11,
+          "new_action_variants_this_run": 0,
+          "bet_wide_verdict": "none; classical resonant closure is not a physical quantum mass gap",
+          "last_run_date": "2026-12-03",
           "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-          "prior_singular_response_result": {
-            "status": "internal_T2_reviewed",
-            "actual_delta": "The owned resonant triad has transverse phase derivative -8/9. Local full-carrier distributional response exists with arbitrary kernel-valued delta data; no Sobolev boundedness, nonlinear state rule or quantum gap is derived.",
+          "prior_packet_response_result": {
+            "status": "accepted_internal_T2",
+            "actual_delta": "Fixed-output phase derivative 4/9 gives a uniformly time-bounded first quadratic response for compact Fourier H8 inputs; both temporal limits differ by a fixed resonant jump and boundedness leaves homogeneous shell data free.",
             "source_bridge": {
               "status": "conditional",
-              "reason": "Selected frozen low-Phi K95 reconstruction; source does not select transform/domain, physical state/current or observation rule."
+              "reason": "SC-ACT-02 p45 eq9.8 supplies equation grammar, not this K95 realization, weighted state space or shell prescription; source K77 remains open."
             },
             "evidence": [
-              "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
-              "lab/process/bet-mass-gap-singular-response.json"
+              "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
+              "lab/process/bet-mass-gap-packet-response.json"
             ],
-            "next": "Next MASS-GAP needs a stated bilinear function-space estimate or source-constrained homogeneous-data prescription; do not repeat regular graph or triad census. Nonabsorbed LC evidence only.",
-            "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change.",
+            "next": "Next MASS-GAP: source-constrained shell prescription or genuinely nonlinear domain estimate; do not repeat smooth deletion graphs or pointwise pole arithmetic. Nonabsorbed LC; ordinary cadence.",
+            "verdict_effect": "No source, scientific cell, canon, ledger, pillar or choice-budget verdict change.",
             "lane": "LC-BETS",
             "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-            "prior_resonant_return_result": {
-              "status": "internal_T1_reviewed",
-              "actual_delta": "Two retained H1 modes have a nonzero full A1 left-null forcing; a regular stationary nonlinear graph deleting A1 cannot admit this pair, even with nonlinear reduced dynamics",
+            "prior_singular_response_result": {
+              "status": "internal_T2_reviewed",
+              "actual_delta": "The owned resonant triad has transverse phase derivative -8/9. Local full-carrier distributional response exists with arbitrary kernel-valued delta data; no Sobolev boundedness, nonlinear state rule or quantum gap is derived.",
               "source_bridge": {
                 "status": "conditional",
-                "reason": "The source does not select this low-Phi K95 realization, whole-branch deletion, character admission or a physical positive quotient; modal gap is not the quantum gap"
+                "reason": "Selected frozen low-Phi K95 reconstruction; source does not select transform/domain, physical state/current or observation rule."
               },
               "evidence": [
-                "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md",
-                "lab/process/bet-mass-gap-resonant-return.json"
+                "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+                "lab/process/bet-mass-gap-singular-response.json"
               ],
-              "next": "Counter160 ordinary B: test actual coupled primitive metric/state admissibility of retained-wedge negative-normal packets before any physical growth inference; compare source-native current/stress bridge. Next MASS-GAP requires a source-constrained physical state/quotient, different admission or explicitly nonregular/history-dependent rule, not another smooth whole-A1 deletion. Next BET-2PLUS1 can use the exact temporal-row shortcut to test same-pairing current descent; do not repeat compact census.",
+              "next": "Next MASS-GAP needs a stated bilinear function-space estimate or source-constrained homogeneous-data prescription; do not repeat regular graph or triad census. Nonabsorbed LC evidence only.",
+              "verdict_effect": "No source, scientific matrix-cell, canon, ledger or pillar verdict change.",
               "lane": "LC-BETS",
               "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-              "prior_analytic_shielding_result": {
+              "prior_resonant_return_result": {
                 "status": "internal_T1_reviewed",
-                "actual_delta": "Analytic packet-complete shielding is all-or-nothing on the A1 continuum; whole-branch deletion can give a linear modal gap, but an unchanged scalar selector retaining the owned trace pair fails quadratic closure",
+                "actual_delta": "Two retained H1 modes have a nonzero full A1 left-null forcing; a regular stationary nonlinear graph deleting A1 cannot admit this pair, even with nonlinear reduced dynamics",
                 "source_bridge": {
                   "status": "conditional",
-                  "reason": "The printed template does not select the low-Phi K95 realization, analytic physical constraints/readout, packet-complete state space or positive physical spectral measure"
+                  "reason": "The source does not select this low-Phi K95 realization, whole-branch deletion, character admission or a physical positive quotient; modal gap is not the quantum gap"
                 },
                 "evidence": [
-                  "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
-                  "lab/process/bet-mass-gap-analytic-shielding.json"
+                  "explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md",
+                  "lab/process/bet-mass-gap-resonant-return.json"
                 ],
-                "next": "Counter156 returns to ordinary B. Compare source-constrained full tensor coefficient/reference and actual constraint/gauge identity tests before hierarchy scans; reuse intrinsic-trace versus ambient correction and parked H57 audit. Mass-gap continuation requires a selected nonlinear state/quotient/current or changed spectral carrier, not another analytic partial A1 filter. No LC-to-matrix/ledger absorption.",
+                "next": "Counter160 ordinary B: test actual coupled primitive metric/state admissibility of retained-wedge negative-normal packets before any physical growth inference; compare source-native current/stress bridge. Next MASS-GAP requires a source-constrained physical state/quotient, different admission or explicitly nonregular/history-dependent rule, not another smooth whole-A1 deletion. Next BET-2PLUS1 can use the exact temporal-row shortcut to test same-pairing current descent; do not repeat compact census.",
                 "lane": "LC-BETS",
                 "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-                "prior_observed_threshold_result": {
-                  "status": "active_with_observed_threshold_result",
-                  "actual_delta": "Actual mixed A1 light modes have nonzero compact normal readout and linear curl; smooth packets retain arbitrarily low invariant-mass support, and the full row is detected by independent primitive fermion data",
+                "prior_analytic_shielding_result": {
+                  "status": "internal_T1_reviewed",
+                  "actual_delta": "Analytic packet-complete shielding is all-or-nothing on the A1 continuum; whole-branch deletion can give a linear modal gap, but an unchanged scalar selector retaining the owned trace pair fails quadratic closure",
+                  "source_bridge": {
+                    "status": "conditional",
+                    "reason": "The printed template does not select the low-Phi K95 realization, analytic physical constraints/readout, packet-complete state space or positive physical spectral measure"
+                  },
                   "evidence": [
-                    "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
-                    "lab/process/bet-mass-gap-observed-threshold.json",
-                    "tests/program-focus/observed_threshold_probe.py",
-                    "lab/process/observed-threshold-certificates.json"
+                    "explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md",
+                    "lab/process/bet-mass-gap-analytic-shielding.json"
                   ],
-                  "prior_evidence": [
-                    "explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md",
-                    "lab/process/bet-mass-gap-local-current.json",
-                    "tests/program-focus/local_current_probe.py",
-                    "lab/process/local-current-certificates.json",
-                    "Lean/GUFormalization/LocalCurrent.lean",
-                    "lab/process/hostile-reviews/2026-11-27-local-current-review.md",
-                    "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
-                    "lab/process/bet-mass-gap-cw-symmetry-domain.json",
-                    "tests/program-focus/cw_symmetry_domain_probe.py",
-                    "lab/process/cw-symmetry-domain-certificates.json",
-                    "lab/process/hostile-reviews/2026-11-27-cw-symmetry-domain-review.md"
-                  ],
-                  "prior_local_current_result": {
-                    "status": "active_with_conditional_local_current_result",
-                    "actual_delta": "Every positive-semidefinite zeroth-order local conserved density vanishes for the completed chiral wedge/SE and time-regular scalar natural two-channel ambient classes on unrestricted equation first jets. An actual rank128 horizontal gamma-traceless block is visible to literal observation and cannot retain positive local norm. Nonlocal or restricted physical domains remain open; no physical or quantum-gap verdict.",
+                  "next": "Counter156 returns to ordinary B. Compare source-constrained full tensor coefficient/reference and actual constraint/gauge identity tests before hierarchy scans; reuse intrinsic-trace versus ambient correction and parked H57 audit. Mass-gap continuation requires a selected nonlinear state/quotient/current or changed spectral carrier, not another analytic partial A1 filter. No LC-to-matrix/ledger absorption.",
+                  "lane": "LC-BETS",
+                  "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
+                  "prior_observed_threshold_result": {
+                    "status": "active_with_observed_threshold_result",
+                    "actual_delta": "Actual mixed A1 light modes have nonzero compact normal readout and linear curl; smooth packets retain arbitrarily low invariant-mass support, and the full row is detected by independent primitive fermion data",
                     "evidence": [
+                      "explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md",
+                      "lab/process/bet-mass-gap-observed-threshold.json",
+                      "tests/program-focus/observed_threshold_probe.py",
+                      "lab/process/observed-threshold-certificates.json"
+                    ],
+                    "prior_evidence": [
                       "explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md",
                       "lab/process/bet-mass-gap-local-current.json",
                       "tests/program-focus/local_current_probe.py",
                       "lab/process/local-current-certificates.json",
                       "Lean/GUFormalization/LocalCurrent.lean",
-                      "lab/process/hostile-reviews/2026-11-27-local-current-review.md"
+                      "lab/process/hostile-reviews/2026-11-27-local-current-review.md",
+                      "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+                      "lab/process/bet-mass-gap-cw-symmetry-domain.json",
+                      "tests/program-focus/cw_symmetry_domain_probe.py",
+                      "lab/process/cw-symmetry-domain-certificates.json",
+                      "lab/process/hostile-reviews/2026-11-27-cw-symmetry-domain-review.md"
                     ],
-                    "prior_evidence": [
-                      "explorations/conditional-build/bet-mass-gap-reference-holonomy-2026-11-27.md",
-                      "lab/process/bet-mass-gap-reference-holonomy.json",
-                      "tests/program-focus/bet_mass_gap_reference_holonomy_probe.py",
-                      "lab/process/bet-mass-gap-reference-holonomy-certificates.json",
-                      "Lean/GUFormalization/ReferenceHolonomy.lean",
-                      "lab/process/hostile-reviews/2026-11-27-reference-holonomy-review.md"
-                    ],
-                    "prior_reference_holonomy_result": {
-                      "status": "active_with_conditional_structural_result",
-                      "actual_delta": "The actual source-guided Lorentz-metric fibre LC has a nonzero real curvature eigenvalue, excluding every positive parallel finite-fibre form. The observed normal Sym2 LC admits one exactly for precompact base holonomy; on simply connected Ricci-flat Lorentz4 patches this is equivalent to flatness. The full-spinor obstruction persists for sufficiently small C1 displacements, including the actual printed small-h branch. No physical ghost or quantum-gap verdict follows.",
+                    "prior_local_current_result": {
+                      "status": "active_with_conditional_local_current_result",
+                      "actual_delta": "Every positive-semidefinite zeroth-order local conserved density vanishes for the completed chiral wedge/SE and time-regular scalar natural two-channel ambient classes on unrestricted equation first jets. An actual rank128 horizontal gamma-traceless block is visible to literal observation and cannot retain positive local norm. Nonlocal or restricted physical domains remain open; no physical or quantum-gap verdict.",
                       "evidence": [
+                        "explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md",
+                        "lab/process/bet-mass-gap-local-current.json",
+                        "tests/program-focus/local_current_probe.py",
+                        "lab/process/local-current-certificates.json",
+                        "Lean/GUFormalization/LocalCurrent.lean",
+                        "lab/process/hostile-reviews/2026-11-27-local-current-review.md"
+                      ],
+                      "prior_evidence": [
                         "explorations/conditional-build/bet-mass-gap-reference-holonomy-2026-11-27.md",
                         "lab/process/bet-mass-gap-reference-holonomy.json",
                         "tests/program-focus/bet_mass_gap_reference_holonomy_probe.py",
@@ -400,37 +408,24 @@
                         "Lean/GUFormalization/ReferenceHolonomy.lean",
                         "lab/process/hostile-reviews/2026-11-27-reference-holonomy-review.md"
                       ],
-                      "prior_evidence": [
-                        "explorations/conditional-build/bet-mass-gap-stationary-torus-2026-11-27.md",
-                        "lab/process/bet-mass-gap-stationary-torus.json",
-                        "tests/program-focus/bet_mass_gap_stationary_torus_probe.py",
-                        "lab/process/bet-mass-gap-stationary-torus-certificates.json",
-                        "Lean/GUFormalization/StationaryTorus.lean",
-                        "lab/process/hostile-reviews/2026-11-27-stationary-torus-review.md",
-                        "explorations/conditional-build/bet-mass-gap-pati-salam-holonomy-2026-11-25.md",
-                        "tests/program-focus/bet_mass_gap_pati_salam_probe.py",
-                        "lab/process/bet-mass-gap-pati-salam-holonomy.json",
-                        "lab/process/hostile-reviews/2026-11-25-pati-salam-gap-review.md",
-                        "explorations/conditional-build/bet-mass-gap-stability-topology-2026-11-24.md",
-                        "lab/process/bet-mass-gap-stability-topology.json",
-                        "tests/program-focus/bet_mass_gap_stability_topology_probe.py",
-                        "lab/process/hostile-reviews/2026-11-24-mass-gap-stability-topology-review.md",
-                        "explorations/conditional-build/bet-mass-gap-curvature-end-test-2026-11-11.md",
-                        "tests/program-focus/bet_mass_gap_curvature_end_probe.py",
-                        "lab/process/bet-mass-gap-curvature-end-test.json"
-                      ],
-                      "prior_stationary_torus_result": {
+                      "prior_reference_holonomy_result": {
                         "status": "active_with_conditional_structural_result",
-                        "actual_delta": "Every smooth stationary magnetic MG1 connection on every admitted compact PS product/diagonal-Z2 bundle over the same closed flat T3 has a nonzero full physical Hessian kernel: at least two independent translation Jacobi fields when nonflat, and the inherited flat-PS kernel otherwise. This closes the nonflat-endpoint escape for a strictly positive full quadratic gap in this comparator category, not GU or a quantum gap.",
+                        "actual_delta": "The actual source-guided Lorentz-metric fibre LC has a nonzero real curvature eigenvalue, excluding every positive parallel finite-fibre form. The observed normal Sym2 LC admits one exactly for precompact base holonomy; on simply connected Ricci-flat Lorentz4 patches this is equivalent to flatness. The full-spinor obstruction persists for sufficiently small C1 displacements, including the actual printed small-h branch. No physical ghost or quantum-gap verdict follows.",
                         "evidence": [
+                          "explorations/conditional-build/bet-mass-gap-reference-holonomy-2026-11-27.md",
+                          "lab/process/bet-mass-gap-reference-holonomy.json",
+                          "tests/program-focus/bet_mass_gap_reference_holonomy_probe.py",
+                          "lab/process/bet-mass-gap-reference-holonomy-certificates.json",
+                          "Lean/GUFormalization/ReferenceHolonomy.lean",
+                          "lab/process/hostile-reviews/2026-11-27-reference-holonomy-review.md"
+                        ],
+                        "prior_evidence": [
                           "explorations/conditional-build/bet-mass-gap-stationary-torus-2026-11-27.md",
                           "lab/process/bet-mass-gap-stationary-torus.json",
                           "tests/program-focus/bet_mass_gap_stationary_torus_probe.py",
                           "lab/process/bet-mass-gap-stationary-torus-certificates.json",
                           "Lean/GUFormalization/StationaryTorus.lean",
-                          "lab/process/hostile-reviews/2026-11-27-stationary-torus-review.md"
-                        ],
-                        "prior_evidence": [
+                          "lab/process/hostile-reviews/2026-11-27-stationary-torus-review.md",
                           "explorations/conditional-build/bet-mass-gap-pati-salam-holonomy-2026-11-25.md",
                           "tests/program-focus/bet_mass_gap_pati_salam_probe.py",
                           "lab/process/bet-mass-gap-pati-salam-holonomy.json",
@@ -443,22 +438,22 @@
                           "tests/program-focus/bet_mass_gap_curvature_end_probe.py",
                           "lab/process/bet-mass-gap-curvature-end-test.json"
                         ],
-                        "guessed_action_variants": 1,
-                        "new_action_variants_this_run": 0,
-                        "remaining_runs": 20,
-                        "physical_quantum_gap": "not_supplied",
-                        "matrix_or_ledger_effect": "none",
-                        "next_condition": "Same-flat-T3 stationary endpoint searches are covered by the all-stationary theorem, including nonconstant connections. A new gap test needs an actually supplied different source-admissible base/action/domain, a physically specified charged sector or the native/quantum reduction bridge. Removing collective zero modes changes the observable. Do not reopen identical premises; no candidate construction is selected here.",
-                        "prior_flat_PS_result": {
+                        "prior_stationary_torus_result": {
                           "status": "active_with_conditional_structural_result",
-                          "actual_delta": "For the full compact PS product/diagonalZ2 quotient with honest16 on flatT3, zero central flux has at least5 adjoint fixed directions; nonzero flux has exactly1 or3. The MG1 physical Hessian kernel has dimension3 times the fixed algebra, so the earlier isolated SO3 positive gap does not extend to the full carrier. This is a classical compact comparator, not a native/quantum-gap or bet-wide verdict.",
+                          "actual_delta": "Every smooth stationary magnetic MG1 connection on every admitted compact PS product/diagonal-Z2 bundle over the same closed flat T3 has a nonzero full physical Hessian kernel: at least two independent translation Jacobi fields when nonflat, and the inherited flat-PS kernel otherwise. This closes the nonflat-endpoint escape for a strictly positive full quadratic gap in this comparator category, not GU or a quantum gap.",
                           "evidence": [
+                            "explorations/conditional-build/bet-mass-gap-stationary-torus-2026-11-27.md",
+                            "lab/process/bet-mass-gap-stationary-torus.json",
+                            "tests/program-focus/bet_mass_gap_stationary_torus_probe.py",
+                            "lab/process/bet-mass-gap-stationary-torus-certificates.json",
+                            "Lean/GUFormalization/StationaryTorus.lean",
+                            "lab/process/hostile-reviews/2026-11-27-stationary-torus-review.md"
+                          ],
+                          "prior_evidence": [
                             "explorations/conditional-build/bet-mass-gap-pati-salam-holonomy-2026-11-25.md",
                             "tests/program-focus/bet_mass_gap_pati_salam_probe.py",
                             "lab/process/bet-mass-gap-pati-salam-holonomy.json",
-                            "lab/process/hostile-reviews/2026-11-25-pati-salam-gap-review.md"
-                          ],
-                          "prior_evidence": [
+                            "lab/process/hostile-reviews/2026-11-25-pati-salam-gap-review.md",
                             "explorations/conditional-build/bet-mass-gap-stability-topology-2026-11-24.md",
                             "lab/process/bet-mass-gap-stability-topology.json",
                             "tests/program-focus/bet_mass_gap_stability_topology_probe.py",
@@ -469,69 +464,94 @@
                           ],
                           "guessed_action_variants": 1,
                           "new_action_variants_this_run": 0,
-                          "remaining_runs": 21,
+                          "remaining_runs": 20,
                           "physical_quantum_gap": "not_supplied",
                           "matrix_or_ledger_effect": "none",
-                          "next_condition": "No further flatPS holonomy search can give a full positive MG1 quadratic gap in this category. Next useful input is a supplied nonconstant stationary endpoint with complete physical Hessian/domain or a physically specified charged sector. Full native indefinite/action/observation and quantum bridges remain open; no source operator is built."
+                          "next_condition": "Same-flat-T3 stationary endpoint searches are covered by the all-stationary theorem, including nonconstant connections. A new gap test needs an actually supplied different source-admissible base/action/domain, a physically specified charged sector or the native/quantum reduction bridge. Removing collective zero modes changes the observable. Do not reopen identical premises; no candidate construction is selected here.",
+                          "prior_flat_PS_result": {
+                            "status": "active_with_conditional_structural_result",
+                            "actual_delta": "For the full compact PS product/diagonalZ2 quotient with honest16 on flatT3, zero central flux has at least5 adjoint fixed directions; nonzero flux has exactly1 or3. The MG1 physical Hessian kernel has dimension3 times the fixed algebra, so the earlier isolated SO3 positive gap does not extend to the full carrier. This is a classical compact comparator, not a native/quantum-gap or bet-wide verdict.",
+                            "evidence": [
+                              "explorations/conditional-build/bet-mass-gap-pati-salam-holonomy-2026-11-25.md",
+                              "tests/program-focus/bet_mass_gap_pati_salam_probe.py",
+                              "lab/process/bet-mass-gap-pati-salam-holonomy.json",
+                              "lab/process/hostile-reviews/2026-11-25-pati-salam-gap-review.md"
+                            ],
+                            "prior_evidence": [
+                              "explorations/conditional-build/bet-mass-gap-stability-topology-2026-11-24.md",
+                              "lab/process/bet-mass-gap-stability-topology.json",
+                              "tests/program-focus/bet_mass_gap_stability_topology_probe.py",
+                              "lab/process/hostile-reviews/2026-11-24-mass-gap-stability-topology-review.md",
+                              "explorations/conditional-build/bet-mass-gap-curvature-end-test-2026-11-11.md",
+                              "tests/program-focus/bet_mass_gap_curvature_end_probe.py",
+                              "lab/process/bet-mass-gap-curvature-end-test.json"
+                            ],
+                            "guessed_action_variants": 1,
+                            "new_action_variants_this_run": 0,
+                            "remaining_runs": 21,
+                            "physical_quantum_gap": "not_supplied",
+                            "matrix_or_ledger_effect": "none",
+                            "next_condition": "No further flatPS holonomy search can give a full positive MG1 quadratic gap in this category. Next useful input is a supplied nonconstant stationary endpoint with complete physical Hessian/domain or a physically specified charged sector. Full native indefinite/action/observation and quantum bridges remain open; no source operator is built."
+                          },
+                          "last_run_date": "2026-11-27"
                         },
+                        "guessed_action_variants": 1,
+                        "new_action_variants_this_run": 0,
+                        "remaining_runs": 19,
+                        "physical_quantum_gap": "not_supplied",
+                        "matrix_or_ledger_effect": "none",
+                        "next_condition": "Do not repeat unchanged-reference positive-parallel searches, pure epsilon conjugations, small-C1 full-spinor displacement searches, or same-flat-T3 stationary gap searches. A new useful mass-gap test needs a supplied physical current/state quotient or a source-selected independent connection with its preservation, matter closure and domain. Positive Cauchy norms need not be parallel finite-fibre norms; this is the immediate transfer burden.",
                         "last_run_date": "2026-11-27"
                       },
                       "guessed_action_variants": 1,
                       "new_action_variants_this_run": 0,
-                      "remaining_runs": 19,
+                      "remaining_runs": 18,
                       "physical_quantum_gap": "not_supplied",
                       "matrix_or_ledger_effect": "none",
-                      "next_condition": "Do not repeat unchanged-reference positive-parallel searches, pure epsilon conjugations, small-C1 full-spinor displacement searches, or same-flat-T3 stationary gap searches. A new useful mass-gap test needs a supplied physical current/state quotient or a source-selected independent connection with its preservation, matter closure and domain. Positive Cauchy norms need not be parallel finite-fibre norms; this is the immediate transfer burden.",
+                      "next_condition": "Counter116 ordinary B: Joe27r step1b, wedge own temporal constraints/canonical current and native stationarity with metric rows retained; two step1 waves remain. No W2/printed-lowPhi dynamics transfer. Later shielding tests require an admitted restricted-domain/current bridge, not another local positive matrix under covered premises.",
                       "last_run_date": "2026-11-27"
                     },
                     "guessed_action_variants": 1,
                     "new_action_variants_this_run": 0,
-                    "remaining_runs": 18,
+                    "remaining_runs": 17,
+                    "matrix_or_ledger_effect": "none; LC context only",
                     "physical_quantum_gap": "not_supplied",
-                    "matrix_or_ledger_effect": "none",
-                    "next_condition": "Counter116 ordinary B: Joe27r step1b, wedge own temporal constraints/canonical current and native stationarity with metric rows retained; two step1 waves remain. No W2/printed-lowPhi dynamics transfer. Later shielding tests require an admitted restricted-domain/current bridge, not another local positive matrix under covered premises.",
-                    "last_run_date": "2026-11-27"
+                    "source_bridge": {
+                      "status": "conditional",
+                      "reason": "SC-ACT-02 supplies an endpoint template, SC-META-52/53 name ultrahyperbolic/shielding debt; none selects this physical norm, state domain, Theta invariance or all input packets."
+                    },
+                    "next_condition": "Counter144 ordinaryB: compare actual retained gauge/current lift, native physical neutral incidence and remaining source-qualified gravity/selection discriminators. Reuse this light branch when a physical quotient or shielding map is supplied; do not repeat shell or compact readout arithmetic.",
+                    "last_run_date": "2026-11-28",
+                    "prior_cw_domain_summary": {
+                      "status": "active_with_conditional_CW_domain_result",
+                      "actual_delta": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa\u00b2/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
+                      "evidence": [
+                        "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
+                        "lab/process/bet-mass-gap-cw-symmetry-domain.json",
+                        "tests/program-focus/cw_symmetry_domain_probe.py",
+                        "lab/process/cw-symmetry-domain-certificates.json",
+                        "lab/process/hostile-reviews/2026-11-27-cw-symmetry-domain-review.md"
+                      ]
+                    },
+                    "observed_threshold_2026_11_28": {
+                      "status": "internal_T2_reviewed",
+                      "physical_gap": "UNDETERMINED",
+                      "new_action_variants": 0,
+                      "scope": "Frozen printed component readout only; no physical quantum gap verdict."
+                    }
                   },
-                  "guessed_action_variants": 1,
+                  "remaining_runs": 15,
                   "new_action_variants_this_run": 0,
-                  "remaining_runs": 17,
-                  "matrix_or_ledger_effect": "none; LC context only",
-                  "physical_quantum_gap": "not_supplied",
-                  "source_bridge": {
-                    "status": "conditional",
-                    "reason": "SC-ACT-02 supplies an endpoint template, SC-META-52/53 name ultrahyperbolic/shielding debt; none selects this physical norm, state domain, Theta invariance or all input packets."
-                  },
-                  "next_condition": "Counter144 ordinaryB: compare actual retained gauge/current lift, native physical neutral incidence and remaining source-qualified gravity/selection discriminators. Reuse this light branch when a physical quotient or shielding map is supplied; do not repeat shell or compact readout arithmetic.",
-                  "last_run_date": "2026-11-28",
-                  "prior_cw_domain_summary": {
-                    "status": "active_with_conditional_CW_domain_result",
-                    "actual_delta": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa²/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
-                    "evidence": [
-                      "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
-                      "lab/process/bet-mass-gap-cw-symmetry-domain.json",
-                      "tests/program-focus/cw_symmetry_domain_probe.py",
-                      "lab/process/cw-symmetry-domain-certificates.json",
-                      "lab/process/hostile-reviews/2026-11-27-cw-symmetry-domain-review.md"
-                    ]
-                  },
-                  "observed_threshold_2026_11_28": {
-                    "status": "internal_T2_reviewed",
-                    "physical_gap": "UNDETERMINED",
-                    "new_action_variants": 0,
-                    "scope": "Frozen printed component readout only; no physical quantum gap verdict."
-                  }
+                  "guessed_action_variants": 1,
+                  "bet_wide_verdict": "none; physical quantum gap and source criteria not decided",
+                  "last_run_date": "2026-11-28"
                 },
-                "remaining_runs": 15,
+                "remaining_runs": 14,
                 "new_action_variants_this_run": 0,
                 "guessed_action_variants": 1,
                 "bet_wide_verdict": "none; physical quantum gap and source criteria not decided",
                 "last_run_date": "2026-11-28"
-              },
-              "remaining_runs": 14,
-              "new_action_variants_this_run": 0,
-              "guessed_action_variants": 1,
-              "bet_wide_verdict": "none; physical quantum gap and source criteria not decided",
-              "last_run_date": "2026-11-28"
+              }
             }
           }
         }
@@ -649,7 +669,7 @@
                   ],
                   "prior_wedge_growth_result": {
                     "status": "active_with_conditional_wedge_growth_result",
-                    "actual_delta": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s²|/H²=(13068/3995)m1²/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
+                    "actual_delta": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s\u00b2|/H\u00b2=(13068/3995)m1\u00b2/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
                     "evidence": [
                       "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
                       "lab/process/bet-cosmology-wedge-growth.json",
@@ -835,7 +855,7 @@
                   "bet_wide_verdict": "none; empirical CMB-calibrated success/kill criteria not met",
                   "prior_nonlinear_roll_result": {
                     "status": "active_with_conditional_nonlinear_roll_result",
-                    "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t→a/(36b), RJ/t²→a²/(108b²), and w_kin→−1 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
+                    "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t\u2192a/(36b), RJ/t\u00b2\u2192a\u00b2/(108b\u00b2), and w_kin\u2192\u22121 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
                     "evidence": [
                       "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
                       "lab/process/bet-cosmology-nonlinear-roll.json",

@@ -1,0 +1,49 @@
+{
+  "status": "accepted_internal_T2",
+  "program_target": "BET-MASS-GAP",
+  "basis_revision": "702203c11ba8b732e476aa1a72c72b3da73f8a72",
+  "report": "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/mass_gap_resonant_lattice_probe.py"
+  ],
+  "certificates": [
+    "lab/process/mass-gap-resonant-lattice-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Complete lattice resonances form a Fibonacci-indexed finite-degree chain; native two-step covariance yields uniform transported quadratic bounds, a locally unique amplitude flow and exponentially convergent Galerkin truncations.",
+    "class_covered": "Frozen complex K95 low-Phi printed equation, kappa12, complete two-frequency integer resonant lattice, full resonant polarizations; leading slow-time solvability in auxiliary transported weighted coefficient-l1 norms.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-02 equation grammar does not select the frozen low-Phi K95 realization, transported topology, physical current/domain or quantum spectrum; K77 remains separate."
+    },
+    "three_state": {
+      "ESTABLISHED": "Complete resonant lattice, local unique amplitude flow and uniform finite-truncation bound; all retained characters satisfy strict CW spectral-support inequalities.",
+      "RULED_OUT": "Reused fixed three-frequency leading closure only; no new exclusion in this run.",
+      "UNDETERMINED": "Original nonlinear PDE approximation, global-time control, physical norm/current/domain, irreversible records and quantum mass gap."
+    },
+    "next_condition": "Ordinary B resumes at220 with the full lower/fibre-integrated Dirac chain; two shared waves remain. Next MASS-GAP needs sharper long-time resonant control or off-shell/original-PDE approximation in the declared state class, not another frequency census.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "No global positive observer, physical quotient or autonomous view assumed.",
+    "property_layer": "Ambient geometer coefficient amplitudes; auxiliary analytical topology, not conserved energy.",
+    "linkage": "The same native symbol, quadratic vertex, full projection and CW support supply the previous feedback failure and this larger constructive system; no physical positivity or record gate closes.",
+    "close_match": "Symmetry-normalized resonant normal form and Banach/Galerkin control; no dissipative or quantum-gap identification.",
+    "steering_origin": "Joe Go after the published three-round priority decision; LC due at219.",
+    "reuse_delta": "Beyond the existing finite feedback census: complete shell and interaction classification plus uniform local evolution and approximation bounds.",
+    "counter_effect": "219->220 once; MASS-GAP13->14; no LB credit.",
+    "bet_wide_kill": false,
+    "signature_specific": "K95 frozen low-Phi shell and covariance realization; abstract Picard/Galerkin argument transfers only if its hypotheses are separately verified."
+  },
+  "verification": {
+    "tier": "T2",
+    "status": "PASS_exact_and_reviewed",
+    "checks": 186,
+    "review": "lab/process/hostile-reviews/2026-12-03-mass-gap-resonant-lattice-review.md",
+    "ceiling": "Finite exact checks and reviewed written all-integer/functional-analysis proof, not Lean or external certification.",
+    "report_sha256": "b327b1f95615242438960b78fec5f4330541c2d47ee6ed2137e23fbb97bea88d",
+    "probe_sha256": "7aa6bdcfbe63d4848347c277107b8c732790514fbf25deb385892a234efec43d",
+    "certificate_sha256": "7e1dfd00b807648f3f9a0a1e8f50641cda8d0577e89f6ac7a8905233397fb87c",
+    "review_sha256": "880a6203b37d9f196016871335e12347677962a77d792049773ca544f79022c7"
+  }
+}

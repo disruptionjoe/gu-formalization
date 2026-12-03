@@ -16,6 +16,12 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Controlled complete resonant lattice
+
+[Report](explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md) · [Evidence](lab/process/bet-mass-gap-resonant-lattice.json). All exact resonances in the owned two-frequency lattice form an infinite Fibonacci-indexed chain with three input pairs per output. Native frame covariance gives uniform bounds in a declared transported coefficient norm: the complete leading amplitude system has a locally unique flow and controlled finite truncations.
+
+186 exact checks and one internal specialist review, T2. This is not original-PDE control, physical energy or a quantum mass gap; CW spectral support is distinct from the spatial-L2 domain. Counter219->220, MASS-GAP13->14, no LB credit. Ordinary B resumes with the full Dirac chain and two shared waves remaining. No source, scientific-cell, ledger, pillar or choice-budget change.
+
 ## 2026-12-03 — Three-round priority decision (process only)
 
 [Decision and bounded queue](lab/process/work-packets/regular-run-priorities-2026-12-03.md) · [150 complete ballots](lab/process/deep-priorities-ballots.json) · [Pairwise results](lab/process/deep-priorities-results.json). Fifty correlated simulated lenses, five categories, three sequential rounds. The final Condorcet winner is the unfinished native Dirac chain, 39–11 over action-to-held transfer. The top ten survive category omission and tie-order controls; tail cycles are resolved explicitly by ranked pairs. This is priority arithmetic, not scientific corroboration.
