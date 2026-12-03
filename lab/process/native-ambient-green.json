@@ -1,0 +1,29 @@
+{
+  "basis_revision": "a41c6669a1558fd49c57ea5b14adee437e4aeccc",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "status": "INTERNAL_STRUCTURAL_ONLY",
+  "report": "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+  "coherent_part": "SURVIVES at the section: all14 principal coefficients sharp-skew; weighted torsion trace tau+df=0.",
+  "direct_bar": "FALSIFIED in class: restoring ambient normal Green terms does not repair the direct tensor bar at the owned split reference.",
+  "witness": {
+    "defect_block": [
+      4,
+      0
+    ],
+    "blade": 2068,
+    "coefficient": "-1/4",
+    "normal_divergence_13": "2",
+    "density_derivative_13": "-2"
+  },
+  "physical_bar": "INCOMPLETE: equation-level multipliers, other bars/references and restricted admitted domains remain unclassified.",
+  "verification": {
+    "exact_checks": 57,
+    "certificate": "lab/process/native-ambient-green-certificates.json",
+    "review": "Two specialists and hostile ACCEPT at the stated first-jet scope; vacuous zero-shape control replaced before acceptance.",
+    "lean": "PASS: five finite arithmetic lemmas; standard axioms only, no sorry. Native geometry/differential proof not Lean-formalized."
+  },
+  "counter": "205 -> 206; ambient derivative/divergence delta, no separate credit for reused base witness",
+  "verdict_effect": "No SOURCE, cell, ledger, pillar, choice-budget or policy change.",
+  "next": "Specified equation-level bar intertwiner D_formal R=Q D on the same operator/domain; avoid arbitrary norm or symmetrized replacement."
+}

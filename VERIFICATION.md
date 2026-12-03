@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Ambient Green continuation
+
+[Report](explorations/conditional-build/native-ambient-green-2026-12-03.md) · [Evidence](lab/process/native-ambient-green.json). At the held K95 split reference, restoring all14 derivative directions gives exact cancellation of normal-frame divergence against the owned density jet. The torsion Green defect -gamma_(2,4,11)/4 remains. Ambient restoration alone is FALSIFIED as a repair of the direct tensor bar in this class; the coherent differential part SURVIVES at the section. Physical current/bar and the common admitted domain remain INCOMPLETE.
+
+57 exact checks and five finite Lean arithmetic lemmas; internal T1 review recorded in the evidence. No SOURCE, matrix-cell, ledger, pillar or choice-budget change. Counter205->206. The remaining direct continuation is a specified equation-level bar intertwiner on the same operator/domain, not another arbitrary norm or a symmetrized replacement equation. Ordinary selection policy unchanged.
+
 ## 2026-12-03 — John reality and direct-bar Green test
 
 [Report](explorations/conditional-build/native-john-real-form-2026-12-03.md) · [Evidence](lab/process/native-john-real-form.json). Primary-minus John connection reality survives through the checked quadratic order; using the earlier plus pairing would fabricate a failure. For the fixed completed base operator on all E1920 fields, principal formal selfadjointness forces scalar-slot weight -1. The lower defect coefficient -gamma_(2,4,11)/4 is absent from every base principal matrix, so no positive scalar integration density repairs this direct diagonal bar class. Full ambient normal flux, action multipliers, changed pairings and smaller admitted domains remain open.

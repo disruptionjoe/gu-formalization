@@ -253,3 +253,7 @@ connection admission to the current/kernel tests. The reality bridge
 **SURVIVES** at its declared scope; K4 physical positivity and action-owned
 readout remain **INCOMPLETE**. No K1 record, K3 scale, SOURCE, ledger or pillar
 promotion. The connection audit earns no separate credit; the new full lower-term exclusion earns one scientific run. Five Lean lemmas in `Lean/GUFormalization/NativeJohnRealForm.lean` check only the scalar weight/sign contradiction and grade arithmetic; native matrix assembly and the formal-adjoint proof are exact CAS/reviewed mathematics, not Lean-certified.
+
+## Ambient continuation (2026-12-03)
+
+The [ambient Green test](native-ambient-green-2026-12-03.md) restores all14 derivatives before dualization at the owned split reference. The weighted normal divergence cancels, but the same -1/4 torsion witness remains. Thus normal restoration alone does not repair this direct bar. General ambient bars, multiplier equivalence and restricted physical domains remain INCOMPLETE; the original base result is unchanged.

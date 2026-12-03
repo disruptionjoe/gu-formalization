@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 205,
+    "count": 206,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9284,5 +9284,13 @@
     "survivors": "INCOMPLETE: full ambient normal flux/domain, cross-slot/moving or restricted bars and multiplier equivalence not classified.",
     "source_bridge": "conditional; direct inherited bar not source-selected",
     "counter_effect": "one scientific run; real-form reuse no separate credit"
+  },
+  "native_ambient_green_2026_12_03": {
+    "evidence": "lab/process/native-ambient-green.json",
+    "tier": "T1",
+    "actual_delta": "FALSIFIED in class: restoring ambient normal Green terms does not repair the direct tensor bar at the owned split reference.",
+    "survivors": "INCOMPLETE: equation-level multipliers, other bars/references and restricted admitted domains remain unclassified.",
+    "source_bridge": "conditional K95 induced coherent extension and direct tensor bar; not source-selected",
+    "counter_effect": "one scientific run; prior coefficient reuse no separate credit"
   }
 }
