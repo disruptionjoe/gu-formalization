@@ -16,6 +16,12 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Half-defect repair changes the observed response
+
+[Report](explorations/conditional-build/native-repair-response-2026-12-03.md) · [Evidence](lab/process/native-repair-response.json). The owned Delta/2 control changes F U J at its first time derivative (gamma09 coefficient−3/64), not just graph coordinates. Actual first John source responses also change under frozen and recomputed correction conventions. The existing mixed-endpoint independent-bar response consequently differs; no physical current or detector identification follows.
+
+25 exact checks and finite Lean/intertwiner algebra, two specialist and hostile reviews. One wave208->209; packetstep1 closed, remaining steps gated on the named physical tuple. No source/cell/ledger/pillar/choice-budget change or reopened ruler search.
+
 ## 2026-12-03 — Observable-preserving admission priorities
 
 [LC result](explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md) · [Premise audit](explorations/conditional-build/admission-premise-audit-2026-12-03.md) · [Next packet](lab/process/work-packets/observable-preserving-admission-2026-12-03.md). The old friction-only criterion was caught as duplicate and earns no credit. New broadband mass-term classification admits a nonconstant-Q coefficient control but does not restore ordinary GR friction on rolling H. Eighteen exact checks, four finite Lean coefficient lemmas, two specialists and hostile review.

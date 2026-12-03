@@ -1,0 +1,44 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "af83b81fc91ebc64ecf1219032a16b9f1072ec79",
+  "report": "explorations/conditional-build/native-repair-response-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/native_repair_response_probe.py"
+  ],
+  "certificates": [
+    "lab/process/native-repair-response-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "F deltaG J has coefficient -3/64 on gamma09, so the fixed observed response changes at first time derivative. Actual first John source responses differ under both frozen and recomputed correction conventions.",
+    "class_covered": "K95 completed base-space E1920 member at the held section geometry, primary-minus B0, density and principal symbols. Same F/M readouts, initial embedding J, actual first John quadrature labels; smooth common differentiation core. Delta/2 is the already-owned unselected control.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source does not select this completed K95 member, physical domain, bar or readout. No K77 or source-GU transfer."
+    },
+    "next_condition": "Delta/2 fixed-observable control closed. Remaining packet steps gated on a separately authenticated physical domain/dual/current/variation/endpoint tuple and physical family grading; do not reopen arbitrary bar variants. Resume ordinary supplied-input source-required selection; no LC due until count211.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Fixed F,M,J and actual John tangent labels; no ambient positivity imposed.",
+    "property_layer": "Shared coefficient output and independent-bar response.",
+    "linkage": "Same defect/control/readouts expose output and source-response cost; physical positivity/count/current remain open.",
+    "close_match": "Input/output equivalence and response jets, no physical identification.",
+    "counter_effect": "208->209 once; LB-CLASS111->112",
+    "steering_origin": "Joe Go on approved observable-preserving-admission packet.",
+    "reuse_delta": "New F output/source-response witnesses; prior X graph witness is control only."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_exact_internal_review",
+    "checks": 25,
+    "review": "lab/process/hostile-reviews/2026-12-03-native-repair-response-review.md",
+    "lean": "Lean/GUFormalization/NativeRepairResponse.lean",
+    "ceiling": "Finite coefficient/intertwiner lemmas; full Clifford/PDE not Lean-certified.",
+    "report_sha256": "2a033a2b0185baa84f3f92472438cdb6859cbb87bd67a2e0006b01ec48247df2",
+    "probe_sha256": "790a4029466d7fef491eabd215ccff77e522c37dac45a561f6cc5d25e4cac651",
+    "certificate_sha256": "183c97851f4cabd50a699ceb37998a8e94cba1829523d692620b6e8477106966",
+    "review_sha256": "09b19fd5e48e52ae6ca0a826e361ed575e128036341d5edd7ca2e55daea74540",
+    "lean_status": "PASS four finite algebra lemmas; unused-section-variable warning only"
+  }
+}

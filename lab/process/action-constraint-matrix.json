@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 111,
+      "runs": 112,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 208,
+    "count": 209,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -8019,13 +8019,14 @@
     },
     "admission_priorities_2026_12_03": {
       "authority": "joe_direct_chat_2026_12_03_go_with_recs",
-      "status": "due_LC_and_premise_audit_complete_next_packet_ready",
+      "status": "step1_complete_control_not_equivalent_steps2_3_gated",
       "evidence": [
         "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
-        "explorations/conditional-build/admission-premise-audit-2026-12-03.md"
+        "explorations/conditional-build/admission-premise-audit-2026-12-03.md",
+        "explorations/conditional-build/native-repair-response-2026-12-03.md"
       ],
       "packet": "lab/process/work-packets/observable-preserving-admission-2026-12-03.md",
-      "remaining": "Follow approved observable-preserving-admission packet: fixed named F/M outputs and interventions, existing Delta/2 control, then simultaneous dual/current/variation descent; no repeated graph/rank census. COSMOLOGY next needs a source/on-shell realization or distinct physical observable, not another factor scan.",
+      "remaining": "Delta/2 fixed-observable control closed. Remaining packet steps gated on a separately authenticated physical domain/dual/current/variation/endpoint tuple and physical family grading; do not reopen arbitrary bar variants. Resume ordinary supplied-input source-required selection; no LC due until count211.",
       "choice_budget_effect": "none; no physical rule adopted;10/4/net6/0 unchanged",
       "protected": "source/cells/ledger/pillars/actionC unchanged"
     }
@@ -9319,5 +9320,12 @@
     "actual_delta": "Exact necessary and sufficient broadband coefficient conditions admit a nonconstant-Q massive control; unmodified GR friction still requires constant cosmic H. No physical branch selected.",
     "source_bridge": "conditional K95 leading wedge; no on-shell new control",
     "counter_effect": "207->208 LC only; audit/priority reuse no scientific credit"
+  },
+  "native_repair_response_2026_12_03": {
+    "evidence": "lab/process/native-repair-response.json",
+    "tier": "T1",
+    "actual_delta": "F deltaG J has coefficient -3/64 on gamma09, so the fixed observed response changes at first time derivative. Actual first John source responses differ under both frozen and recomputed correction conventions.",
+    "source_bridge": "conditional K95 member, not physical detector/domain",
+    "counter_effect": "208->209 one wave; no other credit"
   }
 }

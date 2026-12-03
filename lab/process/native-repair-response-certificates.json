@@ -1,0 +1,467 @@
+{
+  "status": "PASS",
+  "checks": 25,
+  "check_names": [
+    "owned raw lower reconstruction",
+    "half repair cancels defect",
+    "correction normalization",
+    "fixed F response differs at first derivative",
+    "fixed M response differs at first derivative",
+    "three actual quadratic residuals",
+    "actual first real frozen-control source response differs",
+    "actual first imaginary frozen-control source response differs",
+    "varying repair identity first_real",
+    "varying repair identity first_imag",
+    "varying repair identity quadratic_0_real",
+    "varying repair identity quadratic_0_imag",
+    "varying repair identity quadratic_1_real",
+    "varying repair identity quadratic_1_imag",
+    "varying repair identity quadratic_2_real",
+    "varying repair identity quadratic_2_imag",
+    "published observed derivative witness",
+    "published graph witness retained",
+    "published frozen source witness first_real",
+    "published frozen source witness first_imag",
+    "published recomputed source witness first_real",
+    "published recomputed source witness first_imag",
+    "zero correction response control",
+    "zero correction source control",
+    "real coefficient sharp scope"
+  ],
+  "outputs": {
+    "F": {
+      "first_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 513,
+          "coefficient": "-3/64"
+        }
+      },
+      "frozen_second_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 0,
+          "coefficient": "-9/32"
+        }
+      }
+    },
+    "M": {
+      "first_derivative": {
+        "blocks": 143,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 513,
+          "coefficient": "-3/64"
+        }
+      },
+      "frozen_second_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 0,
+          "coefficient": "-9/32"
+        }
+      }
+    },
+    "X": {
+      "first_derivative": {
+        "blocks": 36,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 21,
+          "coefficient": "1/24"
+        }
+      },
+      "frozen_second_derivative": {
+        "blocks": 36,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 2,
+          "coefficient": "-11/768"
+        }
+      }
+    }
+  },
+  "frozen_correction_variations": {
+    "first_real": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 704,
+          "coefficient": "-3/8"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 704,
+          "coefficient": "-3/8"
+        }
+      }
+    },
+    "first_imag": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 705,
+          "coefficient": "-1/16"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 705,
+          "coefficient": "-1/16"
+        }
+      }
+    },
+    "quadratic_0_real": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 2,
+          "coefficient": "50575*sqrt(2)/54252"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 2,
+          "coefficient": "50575*sqrt(2)/54252"
+        }
+      }
+    },
+    "quadratic_0_imag": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "-1435*sqrt(2)/822"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "-1435*sqrt(2)/822"
+        }
+      }
+    },
+    "quadratic_1_real": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 1,
+          "coefficient": "-3293*sqrt(2)/6003"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 1,
+          "coefficient": "-3293*sqrt(2)/6003"
+        }
+      }
+    },
+    "quadratic_1_imag": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "-17501*sqrt(2)/10005"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "-17501*sqrt(2)/10005"
+        }
+      }
+    },
+    "quadratic_2_real": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 2,
+          "coefficient": "-50575*sqrt(2)/54252"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 2,
+          "coefficient": "-50575*sqrt(2)/54252"
+        }
+      }
+    },
+    "quadratic_2_imag": {
+      "F_mixed_second_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "1435*sqrt(2)/822"
+        }
+      },
+      "M_mixed_second_time_derivative": {
+        "blocks": 144,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "1435*sqrt(2)/822"
+        }
+      }
+    }
+  },
+  "recomputed_correction_variations": {
+    "first_real": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 4,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 193,
+          "coefficient": "3"
+        }
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 111,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 193,
+          "coefficient": "3"
+        }
+      },
+      "dV_nonzero": true
+    },
+    "first_imag": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 192,
+          "coefficient": "1/2"
+        }
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 143,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 192,
+          "coefficient": "1/2"
+        }
+      },
+      "dV_nonzero": true
+    },
+    "quadratic_0_real": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 0,
+        "witness": null
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 0,
+        "witness": null
+      },
+      "dV_nonzero": false
+    },
+    "quadratic_0_imag": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 5,
+          "coefficient": "-23135/4521"
+        }
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 143,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 5,
+          "coefficient": "-23135/4521"
+        }
+      },
+      "dV_nonzero": true
+    },
+    "quadratic_1_real": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 0,
+        "witness": null
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 0,
+        "witness": null
+      },
+      "dV_nonzero": false
+    },
+    "quadratic_1_imag": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "-101972/10005"
+        }
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 143,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 3,
+          "coefficient": "-101972/10005"
+        }
+      },
+      "dV_nonzero": true
+    },
+    "quadratic_2_real": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 0,
+        "witness": null
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 0,
+        "witness": null
+      },
+      "dV_nonzero": false
+    },
+    "quadratic_2_imag": {
+      "F_mixed_first_time_derivative": {
+        "blocks": 12,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 5,
+          "coefficient": "23135/4521"
+        }
+      },
+      "M_mixed_first_time_derivative": {
+        "blocks": 143,
+        "witness": {
+          "block": [
+            0,
+            0
+          ],
+          "blade": 5,
+          "coefficient": "23135/4521"
+        }
+      },
+      "dV_nonzero": true
+    }
+  },
+  "scope": "Exact event jets of fixed-observable base-space response; no physical current or source-selected repair.",
+  "probe_sha256": "790a4029466d7fef491eabd215ccff77e522c37dac45a561f6cc5d25e4cac651",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  }
+}
