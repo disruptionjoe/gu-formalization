@@ -629,3 +629,37 @@ Priority is owned by [the current regular-run packet](../lab/process/work-packet
 ### H-OBS-SETTINGS — final-wave scope annotation (2026-12-03)
 
 [Wave2](conditional-build/dirac-integrated-chain-2026-12-03.md) and [wave3](conditional-build/dirac-residual-boundary-2026-12-03.md), commits87f68ee9 and724087fab, establish six regular formal spatial acceleration pairs and exact zero lapse/tilt acceleration Schur block. They do not classify the full lapse/tilt constraint chain: native Omega/chi, subsequent preservation and boundary realization remain UNDETERMINED. The zoom/conformal variation diag(−phi,phi,phi,phi) spans the lapse and spatial-trace amplitudes; the spatial trace lies in the regular block. It is not an additional leftover direction or a proved physical scalar. [Per-row reconciliation](../lab/process/physical-state-wave3-disposition-2026-12-03.md) states the rank/count ceiling and boundary obligations. Hypothesis grade unchanged; the owned action has uncomputed lower terms, not a demonstrated missing kinetic piece. Existing packet3/3 exhausted; no renewal or new physical rule.
+
+## Music-geometry comparators — 2026-12-03
+
+Joe-directed preservation, GU* K95 working premise. Each entry has type **comparator hypothesis**, status **UNDETERMINED**, and zero adopted physical choices. [T3 probes and checked sources](conditional-build/music-geometry-probes-2026-12-03.md) record bounded controls, not upgrades. The registry does not rank the queue. Wave3/02/03 ordering and the existing packet's3/3 budget remain unchanged; first-class rows have NOT been supplied.
+
+### MG1 — Physics lives in the quotient
+
+**Statement:** test whether a physical space is derived by quotienting observer-setting identifications, with chord orbifolds as comparator. Link: H-OBS-SETTINGS (above), [wave3 classification](../lab/process/physical-state-wave3-disposition-2026-12-03.md), [tilt annotation](conditional-build/tilt-block-annotation-2026-12-01.md).
+
+**Revival/test:** wave3 or a justified continuation supplies first-class generators, then02/03 supply a derived reduced space. Determine the actual group action, stabilizers, fixed points and singular strata. An orbifold requires appropriate properness/local finite-isotropy conditions; non-free action alone does not imply an orbifold. The fixed vectors T of ker A1 are not already the isotropy strata of the physical quotient. **Kill at scope:** no derived setting quotient, or its local models fail the declared orbifold conditions. A more general stratified quotient may remain. **Now:** gated; no orbifold run.
+
+### MG2 — Tame non-compact scale by discrete identification
+
+**Statement:** a source-derived discrete equivalence might tame the trace/scale direction without deleting it. Comparator: octave equivalence; Efimov discrete scaling is a separate physical precedent, not a GU identification. Owned foothold: [resonant lattice](conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md).
+
+**Revival/test:** a discrete map of the actual trace coordinate, with equation, fixed physical parameters, domain, interactions and readouts intertwined, beyond arithmetic of a selected input lattice. **Kill:** no such discrete scale symmetry in the declared candidate class beyond that lattice's arithmetic. Do not infer a global kill from one census. **P1 annotation:** the owned phi² map is a native Lorentz boost and thus equation covariance, but its integer action is pair-dependent. Fixed-kappa uniform dilation controls fail; the full fixed-clock CW domain is not boost-invariant. No trace compactification is supplied or imposed; broad hypothesis remains UNDETERMINED.
+
+### MG3 — Gluing obstructions as holonomy ("commas")
+
+**Statement:** when an actual transport/gluing object exists, a local-to-global mismatch may be encoded by holonomy or a curvature-related obstruction; a distributed chosen correction may be compared to temperament. Link: [D3 classification](../lab/process/map-discipline-signal-diagnostics-2026-12-03.md#3-d3--obstructioncorrection-accounting-positivity-synthesis-addendum).
+
+**Revival/test:** classification only inside the existing positivity-requirements synthesis when a loop, connection/transport or gluing cocycle is specified. Identify its exact mismatch. **Kill at scope:** no such map, or the discrepancy is purely local algebra rather than local-to-global closure. Existing local positivity/Green failures are not automatically commas. Delta/2 remains an unadopted correction that changes graph/readouts; it would count against the choice budget only if adopted. **Now:** D3 reused, no separate test or holonomy claim.
+
+### MG4 — Resonance selected by lattice arithmetic
+
+**Statement:** for the two owned inputs, the unit condition Q(n,l)=n²-3nl+l²=±1 characterizes exact resonance, analogous to a lattice selection rule in music. The [owned theorem](conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md#1-complete-shell-arithmetic-not-a-finite-enumeration) keeps its original grade; the musical/physical interpretation does not inherit it.
+
+**Revival/test:** a different native pair/interaction supplies its own resonant lattice; compare Gram forms, complete shell conditions and coupling rules. **Kill of universality:** different selection arithmetic; do not invalidate the original two-input theorem. **P1 annotation:** the already-owned CW trace pair has Gram[[3,-35],[-35,3]], and the same Fibonacci integer map fails. This is a comparison control, not construction/classification of its complete resonance lattice. **Now:** no new lattice or amplitude evolution run.
+
+### MG5 — Observables are invariant magnitudes
+
+**Statement:** some physical readouts may be invariant under coordinated setting changes while representation-dependent phases change, compared with DFT magnitudes under pitch transposition. Link: [D1 and02 preservation checklist](../lab/process/map-discipline-signal-diagnostics-2026-12-03.md#1-priority02-preservation-checklist-fixed-before-testing).
+
+**Revival/test:** derived first-class transformations plus their map to F/M/J, CTP and moving graph on a common domain; independently justified invariant form/character decomposition. Determine which named responses, if any, are invariant; magnitude-only observables are not assumed exhaustive. **Kill at scope:** the proposed magnitude changes under the derived transformation or requires a tuned norm/readout. **P2 annotation:** gated UNDETERMINED: zero lapse/tilt acceleration Schur block is not a first-class generator, and native Omega/chi plus boundary realization remain unresolved. No F/M/J gauge invariance or failure has been computed. DFT calibration is literature mathematics only.

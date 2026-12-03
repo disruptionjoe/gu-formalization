@@ -7371,6 +7371,36 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Specific Q12 realization exclusion, not every massive sector or all NEC matter; diagnostic constant vacuum stress survives."
+    },
+    {
+      "id": "music-geometry-probes-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/music-geometry-probes-2026-12-03.md",
+      "tested_statement": "MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi\u00b2 is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.",
+      "signature": {
+        "object": "fixed-scale dilation, boost/lattice/domain distinction and first-class readout gate",
+        "carrier": "K95 frozen printed and completed operators kept separate; constant positive uniform dilation, base-only witness, owned two-step Lorentz map and two owned input pairs, fixed-clock all19 CW support.",
+        "convention": "Fixed kappa12, fixed lower geometry and CW clock; no octave equivalence.",
+        "class": "K95 frozen printed and completed operators kept separate; constant positive uniform dilation, base-only witness, owned two-step Lorentz map and two owned input pairs, fixed-clock all19 CW support.",
+        "premises": [
+          "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "lab/process/physical-state-wave3-disposition-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_T3_controls",
+      "status_ref": "lab/process/music-geometry-probes.json",
+      "source_bridge_ref": "explorations/conditional-build/music-geometry-probes-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/music-geometry-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/music_geometry_probe.py"
+      ],
+      "survivors_ref": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+      "reopen_condition_ref": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+      "superseded_by": null,
+      "scope_note": "Five comparator hypotheses retain UNDETERMINED status; no general discrete symmetry or physical gauge claim."
     }
   ]
 }

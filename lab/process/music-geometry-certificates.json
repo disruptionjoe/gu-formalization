@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "checks": 26,
+  "check_names": [
+    "owned Gram",
+    "integer two-step automorphism",
+    "proper Lorentz covariance",
+    "native two-step boost",
+    "boost eigenvalues, not uniform scaling",
+    "neither seed is a scale eigenvector",
+    "19 fixed nonzero massive shells",
+    "largest absolute shell sets fixed scale",
+    "uniform double-frequency control leaves full resonance set",
+    "phi2 scalar dilation is not a shell automorphism",
+    "same-shell uniform dilation residual",
+    "base-time-only dilation witness",
+    "rescaling kappa is a different-equation control",
+    "downscaled admitted ray fails support",
+    "upscaled support excludes part of original domain",
+    "boost test point on native shell",
+    "boost input strict CW",
+    "same-clock CW not invariant under ambient boost",
+    "second owned pair Gram",
+    "second pair admitted with trace shell",
+    "Fibonacci index map not second-pair automorphism",
+    "second-pair p+3m leaves native shell set",
+    "second-pair sum is nonresonant",
+    "completed lower moment nonzero",
+    "uniform time dilation similarity necessary residual",
+    "DFT translation phase identity"
+  ],
+  "S": [
+    [
+      "17/8",
+      "-15/8",
+      "0"
+    ],
+    [
+      "-9/8",
+      "51/40",
+      "4/5"
+    ],
+    [
+      "3/2",
+      "-17/10",
+      "3/5"
+    ]
+  ],
+  "second_pair_gram": [
+    [
+      "3",
+      "-35"
+    ],
+    [
+      "-35",
+      "3"
+    ]
+  ],
+  "boost_CW_countercontrol": [
+    "51/4",
+    "45/4",
+    "0"
+  ],
+  "scope": "T3 controls; owned full tensor covariance and completed trace moment reused, not independently rebuilt. Fixed-kappa uniform/base dilation and one second owned pair, not all discrete transformations. P2 is gated, no gauge/readout calculation.",
+  "probe_sha256": "1d4131623ae72a8ad5de6ea85bad9afc2299285966376e8bc2e2ebb51f37d024",
+  "dependencies": {
+    "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md": "b327b1f95615242438960b78fec5f4330541c2d47ee6ed2137e23fbb97bea88d",
+    "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md": "d8f19854135ed4100e91bc4e07d2cba245a6509c1dc38febff432a8ca7e9d683",
+    "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md": "2f3be43b24049f796f502f3252d74eb1bacc03f65d6ebad6083416075197746f",
+    "lab/process/physical-state-wave3-disposition-2026-12-03.md": "65e00033b115b190e0916e5aa1106cf9e187f32d34758d750163ad5f56dc0e2d",
+    "lab/process/map-discipline-signal-diagnostics-2026-12-03.md": "0083ff3620e947f33cc77051448a0dfb16b496eee482409de1c97d0471d9baac"
+  }
+}

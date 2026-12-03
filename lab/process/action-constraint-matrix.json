@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 123,
+      "runs": 124,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 224,
+    "count": 225,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9433,5 +9433,12 @@
     "actual_delta": "The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.",
     "counter_effect": "223->224; COSMOLOGY13->14,10 remaining; LB123 unchanged; physical-state packet3/3 unchanged.",
     "scope": "LC scoped realization exclusion, no scientific cell/source/ledger verdict"
+  },
+  "music_geometry_probes_2026_12_03": {
+    "evidence": "lab/process/music-geometry-probes.json",
+    "tier": "T3",
+    "actual_delta": "MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi² is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.",
+    "counter_effect": "224->225, LB123->124; no discovery-bet increment; priority packet unchanged.",
+    "scope": "Comparator controls; no scientific-cell/source/ledger verdict or priority change"
   }
 }

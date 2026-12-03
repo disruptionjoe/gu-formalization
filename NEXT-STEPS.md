@@ -16,6 +16,12 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Music-geometry comparator controls
+
+[Report](explorations/conditional-build/music-geometry-probes-2026-12-03.md) · [Registry](explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md) · [Evidence](lab/process/music-geometry-probes.json). MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi² is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.
+
+T3:26 exact controls; no new physical rule or priority change. Counter224->225, LB123->124, discovery budgets unchanged. Physical-state packet3/3 remains exhausted;02/03 and P2 keep their native dependency gates.
+
 ## 2026-12-03 — Massive tensor control fails the vacuum moment test
 
 [Report](explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md) · [Evidence](lab/process/bet-cosmology-onshell-massive.json). The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.

@@ -1,0 +1,47 @@
+{
+  "status": "accepted_T3_controls_and_gated_readout",
+  "program_target": "LB-CLASS",
+  "basis_revision": "8220a1b26e3da6a8994f1a4b208f4c02623afb92",
+  "report": "explorations/conditional-build/music-geometry-probes-2026-12-03.md",
+  "registry": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
+  "probes": [
+    "tests/program-focus/music_geometry_probe.py"
+  ],
+  "certificates": [
+    "lab/process/music-geometry-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi² is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.",
+    "three_state": {
+      "ESTABLISHED": "Exact 26 control checks and owned covariance/reuse typing; second pair differs; unchanged P2 gate.",
+      "RULED_OUT": "Only stated fixed-parameter elementary dilation controls and universal transfer of the same Fibonacci index map to the tested second pair. No source/physical route kill.",
+      "UNDETERMINED": "MG1-MG5 as physical hypotheses, general discrete symmetry/compactification, gauge/readout magnitude split."
+    },
+    "class_covered": "K95 frozen printed and completed operators kept separate; constant positive uniform dilation, base-only witness, owned two-step Lorentz map and two owned input pairs, fixed-clock all19 CW support.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Source does not select frozen K95 state, scale quotient or positive physical readout."
+    },
+    "next_condition": "Regular priority queue and cadence unchanged; physical-state3/3 remains exhausted. P2 revives only with boundary-compatible first-class generators and action-to-held readout/form map. No new bet or physical rule. MG1/3/4 retained with registry triggers.",
+    "observer_readout_premise": "F/M/J kept named, no global positive observer, autonomous view or selected magnitude norm.",
+    "property_layer": "Ambient equation, clock-specific support, arithmetic lattice and physical readout distinguished.",
+    "signature_specific": "K95 coefficients and chosen pairs; finite scaling/similarity logic abstract. No K77 rerun.",
+    "linkage": "Same massive shells/native boost distinguish equation and domain from lattice symmetry; no physical quotient, current, record or scale co-delivered.",
+    "close_match": "Lorentz covariance versus integer quadratic-form automorphism. Chord orbifold, comma and DFT analogies remain comparators.",
+    "new_physical_choices": 0,
+    "counter_effect": "224->225, LB123->124; no discovery-bet increment; priority packet unchanged.",
+    "steering_origin": "Joe music-geometry comparator directive; explicit T3 bounded probes."
+  },
+  "verification": {
+    "tier": "T3",
+    "checks": 26,
+    "status": "PASS_exact_controls",
+    "ceiling": "No new full-operator reconstruction or full symmetry classification. Covariance/trace moment reused from accepted owners; no first-class or physical-readout test performed.",
+    "sha256": {
+      "explorations/conditional-build/music-geometry-probes-2026-12-03.md": "6e479d744632c83fab084131ed5e6054c4b9e24760fe051901fd81c2c03d638d",
+      "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md": "48f6ba8113445786e73cd04f5d1c2e2bfef5d2bd3acf16736932b16a668443d4",
+      "tests/program-focus/music_geometry_probe.py": "1d4131623ae72a8ad5de6ea85bad9afc2299285966376e8bc2e2ebb51f37d024",
+      "lab/process/music-geometry-certificates.json": "e884ad703f1bba5e5e518550a06996c60083a23e5e8662bbdd7dfa1ce6a31f6f"
+    }
+  }
+}
