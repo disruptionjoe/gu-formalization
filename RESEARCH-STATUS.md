@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Native resonant feedback exceeds the three-mode closure
+
+[Report](explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md) · [Evidence](lab/process/bet-mass-gap-resonant-feedback.json). Both reverse vertices survive; one forces an independent polarization. Two further A1 frequencies are resonantly forced inside the strict CW core, including from initial data with zero A1 amplitude. The fixed three-frequency leading closure is FALSIFIED; larger resonant dynamics and the physical mass-gap bridge remain INCOMPLETE.
+
+76 exact checks, five finite Lean lemmas, two specialists and hostile review. One LC increment211->212; MASS-GAP12->13. No source/cell/ledger/pillar/choice change. No irreversible leak or infinite cascade is inferred. Ordinary B resumes; the stopped arbitrary-bar search remains stopped.
+
 ## 2026-12-03 — Genuine nonlinear John family, still transversely unstable
 
 [Report](explorations/conditional-build/john-nonlinear-family-2026-12-03.md) · [Evidence](lab/process/john-nonlinear-family.json). The existing seed generates an exact8D coefficient closure. Two regular algebraic constraints leave an analytic6D reversible ODE; analytic shooting proves a convergent small-amplitude periodic family with the owned cubic phase coefficient. A transverse Floquet pair near exp(±2pi) persists: bounded solutions exist, but this is no stability or positivity repair.

@@ -1,0 +1,45 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "BET-MASS-GAP",
+  "basis_revision": "32b9ed2156848e6ebd796e0db8d64a5bd4da179e",
+  "report": "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/mass_gap_resonant_feedback_probe.py"
+  ],
+  "certificates": [
+    "lab/process/mass-gap-resonant-feedback-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Both reverse vertices survive; the minus return forces an independent polarization. Two additional strict-CW A1 frequencies have nonzero resonant forcing, excluding the fixed three-frequency leading closure.",
+    "class_covered": "Frozen K95 low-Phi printed equation, kappa12, original H1/H1/A1 triad and conjugates; leading resonant slow-time solvability.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "SC-ACT-02 equation grammar does not select this realization, physical domain/current or quantum spectrum; K77 remains separate."
+    },
+    "next_condition": "Ordinary B resumes at212. Next MASS-GAP needs controlled larger resonant evolution or a source-constrained state/current prescription, not an unbounded frequency census. Physical-current packet stays gated; arbitrary bar search remains stopped.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "No positive observer or physical readout assumed.",
+    "property_layer": "Ambient resonant coefficient amplitudes.",
+    "linkage": "Same quadratic vertex and strict CW core force reverse and additional channels; physical current and record formation remain INCOMPLETE.",
+    "close_match": "Leading resonant multiple-scale solvability; not physical decay.",
+    "steering_origin": "Joe Go; scheduled LC slot selects active bet with most remaining budget.",
+    "reuse_delta": "Beyond bounded first quadratic packet response: actual reverse feedback and failure of fixed triad closure.",
+    "counter_effect": "211->212 once; MASS-GAP12->13; no LB credit.",
+    "bet_wide_kill": false
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_exact_and_reviewed",
+    "checks": 76,
+    "review": "lab/process/hostile-reviews/2026-12-03-mass-gap-resonant-feedback-review.md",
+    "lean": "Lean/GUFormalization/MassGapResonantFeedback.lean",
+    "lean_status": "PASS five finite algebraic lemmas, lake env lean -j1",
+    "ceiling": "Finite Lean algebra only; full Clifford and PDE arguments not formalized.",
+    "report_sha256": "d4dd87f15a720ac607cc04e62723b169178806c6cc5bd664498f6294dbf22096",
+    "probe_sha256": "37ece8616559fa480bb4b573386341451b3c0f1b7de1a10e217f9f8c090db3cd",
+    "certificate_sha256": "42bdc862af7497cf501ec98211921a0d4cd18ce61aef5c57cf3a6f366929bbe3",
+    "review_sha256": "7f56ed031903c725a64d02bc8ebecc5b62867e05405f35b7cc0375302d2ea1d4"
+  }
+}

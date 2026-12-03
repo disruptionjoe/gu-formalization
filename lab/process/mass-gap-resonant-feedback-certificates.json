@@ -1,0 +1,459 @@
+{
+  "status": "PASS",
+  "checks": 76,
+  "check_names": [
+    "old kernel plus",
+    "old kernel minus",
+    "minimal cyclic relation forward",
+    "simple minus12 root forward",
+    "projected kernel forward",
+    "forward normalization",
+    "minimal cyclic relation return_plus",
+    "simple minus12 root return_plus",
+    "projected kernel return_plus",
+    "minimal cyclic relation return_minus",
+    "simple minus12 root return_minus",
+    "projected kernel return_minus",
+    "minimal cyclic relation extra_left",
+    "simple minus12 root extra_left",
+    "projected kernel extra_left",
+    "minimal cyclic relation extra_right",
+    "simple minus12 root extra_right",
+    "projected kernel extra_right",
+    "plus return parallel",
+    "minus rank2",
+    "minus minor witness",
+    "new left residue witness",
+    "new right residue witness",
+    "nonnull square p",
+    "strict common CW p",
+    "nonzero temporal root p",
+    "minimal cyclic relation time_p",
+    "simple minus12 root time_p",
+    "projected kernel time_p",
+    "descriptor time normalization p",
+    "conjugate kernel p",
+    "nonnull square m",
+    "strict common CW m",
+    "nonzero temporal root m",
+    "minimal cyclic relation time_m",
+    "simple minus12 root time_m",
+    "projected kernel time_m",
+    "descriptor time normalization m",
+    "conjugate kernel m",
+    "nonnull square o",
+    "strict common CW o",
+    "nonzero temporal root o",
+    "minimal cyclic relation time_o",
+    "simple minus12 root time_o",
+    "projected kernel time_o",
+    "descriptor time normalization o",
+    "conjugate kernel o",
+    "nonnull square left",
+    "strict common CW left",
+    "nonzero temporal root left",
+    "minimal cyclic relation time_left",
+    "simple minus12 root time_left",
+    "projected kernel time_left",
+    "descriptor time normalization left",
+    "conjugate kernel left",
+    "nonnull square right",
+    "strict common CW right",
+    "nonzero temporal root right",
+    "minimal cyclic relation time_right",
+    "simple minus12 root time_right",
+    "projected kernel time_right",
+    "descriptor time normalization right",
+    "conjugate kernel right",
+    "unique resonant input pair p",
+    "unique resonant input pair m",
+    "unique resonant input pair o",
+    "unique resonant input pair left",
+    "unique resonant input pair right",
+    "general next shell identity",
+    "both extra shells forced by old triad",
+    "output slow coefficient",
+    "plus slow coefficient",
+    "minus slow coefficient",
+    "new left second slow derivative",
+    "new right second slow derivative",
+    "new minus second slow derivative"
+  ],
+  "covectors": {
+    "p": {
+      "0": "27/2",
+      "4": "21/2",
+      "5": "6"
+    },
+    "m": {
+      "0": "-9",
+      "4": "-3",
+      "5": "-6"
+    },
+    "o": {
+      "0": "9/2",
+      "4": "15/2"
+    },
+    "left": {
+      "0": "18",
+      "4": "18",
+      "5": "6"
+    },
+    "right": {
+      "0": "-9/2",
+      "4": "9/2",
+      "5": "-6"
+    }
+  },
+  "cyclic_polynomials": {
+    "forward": "x**2*(x - 12)*(x + 12)*(x**2 + 144)*(x**2 + 4320)",
+    "return_plus": "x*(x - 12)*(x + 12)*(x**2 - 4320)*(x**2 + 144)",
+    "return_minus": "x**2*(x - 12)*(x + 12)*(x**2 + 144)",
+    "extra_left": "x**2*(x - 12)*(x + 12)*(x**2 + 144)",
+    "extra_right": "x*(x - 12)*(x + 12)*(x**2 + 144)*(x**2 + 4320)",
+    "time_p": "x*(x + 12)",
+    "time_m": "x**2*(x + 12)",
+    "time_o": "x**2*(x + 12)*(x**2 + 4320)",
+    "time_left": "x**2*(x + 12)*(x**2 + 4320)",
+    "time_right": "x*(x + 12)*(x**2 + 4320)"
+  },
+  "output_normalization": "Rout=270 uo; uo[1,4]=1",
+  "projected_forces": {
+    "forward": [
+      [
+        1,
+        4,
+        "270"
+      ],
+      [
+        1,
+        5,
+        "405*I/2"
+      ],
+      [
+        1,
+        20,
+        "675*I/2"
+      ],
+      [
+        4,
+        1,
+        "270"
+      ],
+      [
+        4,
+        16,
+        "-162"
+      ],
+      [
+        4,
+        17,
+        "216*I"
+      ],
+      [
+        4,
+        32,
+        "-144"
+      ],
+      [
+        4,
+        33,
+        "-108*I"
+      ],
+      [
+        4,
+        48,
+        "180*I"
+      ],
+      [
+        16,
+        4,
+        "162"
+      ],
+      [
+        16,
+        5,
+        "243*I/2"
+      ],
+      [
+        16,
+        20,
+        "405*I/2"
+      ],
+      [
+        32,
+        4,
+        "144"
+      ],
+      [
+        32,
+        5,
+        "108*I"
+      ],
+      [
+        32,
+        20,
+        "180*I"
+      ]
+    ],
+    "return_plus": [
+      [
+        2,
+        4,
+        "8"
+      ],
+      [
+        2,
+        5,
+        "-18*I"
+      ],
+      [
+        2,
+        20,
+        "-14*I"
+      ],
+      [
+        2,
+        36,
+        "-8*I"
+      ],
+      [
+        4,
+        2,
+        "8"
+      ],
+      [
+        4,
+        3,
+        "-18*I"
+      ],
+      [
+        4,
+        18,
+        "-14*I"
+      ],
+      [
+        4,
+        34,
+        "-8*I"
+      ]
+    ],
+    "return_minus": [
+      [
+        2,
+        16,
+        "-16"
+      ],
+      [
+        2,
+        17,
+        "-24*I"
+      ],
+      [
+        2,
+        32,
+        "8"
+      ],
+      [
+        2,
+        33,
+        "12*I"
+      ],
+      [
+        2,
+        48,
+        "-20*I"
+      ],
+      [
+        16,
+        2,
+        "-16"
+      ],
+      [
+        16,
+        3,
+        "-24*I"
+      ],
+      [
+        16,
+        18,
+        "-8*I"
+      ],
+      [
+        16,
+        34,
+        "-16*I"
+      ],
+      [
+        32,
+        2,
+        "8"
+      ],
+      [
+        32,
+        3,
+        "12*I"
+      ],
+      [
+        32,
+        18,
+        "4*I"
+      ],
+      [
+        32,
+        34,
+        "8*I"
+      ]
+    ],
+    "extra_left": [
+      [
+        1,
+        2,
+        "96"
+      ],
+      [
+        1,
+        3,
+        "288*I"
+      ],
+      [
+        1,
+        18,
+        "288*I"
+      ],
+      [
+        1,
+        34,
+        "96*I"
+      ],
+      [
+        2,
+        1,
+        "96"
+      ],
+      [
+        2,
+        16,
+        "-416/5"
+      ],
+      [
+        2,
+        17,
+        "192*I/5"
+      ],
+      [
+        2,
+        32,
+        "-192/5"
+      ],
+      [
+        2,
+        33,
+        "-96*I/5"
+      ],
+      [
+        2,
+        48,
+        "32*I"
+      ],
+      [
+        16,
+        2,
+        "416/5"
+      ],
+      [
+        16,
+        3,
+        "1248*I/5"
+      ],
+      [
+        16,
+        18,
+        "1248*I/5"
+      ],
+      [
+        16,
+        34,
+        "416*I/5"
+      ],
+      [
+        32,
+        2,
+        "192/5"
+      ],
+      [
+        32,
+        3,
+        "576*I/5"
+      ],
+      [
+        32,
+        18,
+        "576*I/5"
+      ],
+      [
+        32,
+        34,
+        "192*I/5"
+      ]
+    ],
+    "extra_right": [
+      [
+        2,
+        4,
+        "-48/5"
+      ],
+      [
+        2,
+        5,
+        "36*I/5"
+      ],
+      [
+        2,
+        20,
+        "-36*I/5"
+      ],
+      [
+        2,
+        36,
+        "48*I/5"
+      ],
+      [
+        4,
+        2,
+        "48/5"
+      ],
+      [
+        4,
+        3,
+        "-36*I/5"
+      ],
+      [
+        4,
+        18,
+        "36*I/5"
+      ],
+      [
+        4,
+        34,
+        "-48*I/5"
+      ]
+    ]
+  },
+  "minus_minor": "-288",
+  "slow_time_second_derivatives": {
+    "minus_new_polarization": "-60 |a|^2 b Rm",
+    "extra_left": "-30 a^2 b Rl",
+    "extra_right": "120 a b^2 Rr"
+  },
+  "scope": "Leading resonant character/envelope algebra only; no full nonlinear packet estimate, conserved positive energy, irreversible leak or physical quantum gap.",
+  "probe_sha256": "37ece8616559fa480bb4b573386341451b3c0f1b7de1a10e217f9f8c090db3cd",
+  "dependencies": {
+    "tests/program-focus/massgap_resonant_return_probe.py": "147f4564f49a3892142b5cc9b224b29e767d373b335c577dcf11574b0f60e2d1",
+    "lab/process/massgap-resonant-return-certificates.json": "1ebfec18138e9857cc4d7604359a1ffdd6e50bf71fb6f1ec80316d8d183f92ae",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5"
+  }
+}
