@@ -1,0 +1,59 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "e625a365d4572d91fdbe32b1c4027d890e5af88a",
+  "report": "explorations/conditional-build/physical-state-constraints-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/physical_state_constraints_probe.py"
+  ],
+  "certificates": [
+    "lab/process/physical-state-constraints-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Zero joint unobservable space for the held free base generator. Actual highest mixed temporal Legendre block has a primary null; its mass-block secondary control is second-class. Full tilt/trace Dirac classification and physical quotient remain INCOMPLETE.",
+    "class_covered": "Completed K95 base-space coefficient evolution and adapted9D toy; owned highest mixed own-wedge temporal block and mass-only coefficient control; action custody; K77 principal control only.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Actual action, printed endpoint and completed fermion system not identified; no physical canonical reduction selected."
+    },
+    "next_condition": "Continue the directed constraint gate: complete lower mixed/direct-metric terms and fibre-integrated metric momentum in the owned actual action, then test its transfer to the held operator. No ruler, stationary seed or nonscheduled resonance/cosmology sideline. LC cadence retained.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "outcomes": {
+      "observability": "ESTABLISHED: kerM intersect kerMG(k)=0 at all base k; F-only kernel1792 in K95.",
+      "temporal_block": "ESTABLISHED: mixed source rank6, no primary rank gain by source isotropy; coefficient secondary chain determinant kappa\u00b2w\u2074/4.",
+      "tilt": "INCOMPLETE: full primary/secondary canonical action chain and transfer unfinished.",
+      "trace": "INCOMPLETE: nonzero highest mixed momentum does not classify full physical trace.",
+      "quotient": "INCOMPLETE: no derived first-class tilt/trace quotient supplied.",
+      "pullback": "Existing unrestricted normal-jet autonomous descent exclusion reused.",
+      "OS": "INCOMPLETE: Euclidean correlator/state, reflection, test algebra and continuation absent for held system.",
+      "K77": "ESTABLISHED principal control: negative normal squares move to4-9; not a lower/interacting rerun.",
+      "R1": "INCOMPLETE; no gauge identification.",
+      "R2": "INCOMPLETE; physical trace/CW map missing.",
+      "R3": "INCOMPLETE; no derived nonnegative quantity.",
+      "R4": "DEFERRED / INCOMPLETE; admission prerequisite absent."
+    },
+    "observer_readout_premise": "F/M coefficient outputs, J embedding. No globally positive physical observer.",
+    "property_layer": "Base coefficient observability; distinct canonical bosonic constraints; physical quotient remains unbuilt.",
+    "linkage": "Forced shape gives Green defect and joint-readout visibility, not a positive quotient. Primary nullity and secondary control reveal why gauge cannot be inferred.",
+    "close_match": "Dirac constraints and OS reconstruction comparators; systems R1-R4 are user hypotheses only.",
+    "steering_origin": "Joe direct physical-state constraint gate plus R1-R4 addendum.",
+    "reuse_delta": "New joint observability proof and executed leading mixed Legendre/secondary control; existing endpoint, W2 constraints and pullback results reused.",
+    "counter_effect": "212->213 once; LB114->115; one of three directed waves used.",
+    "completion": "First wave complete; full parent Dirac analysis unfinished, preserved as next priority."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_exact_and_reviewed",
+    "checks": 274,
+    "review": "lab/process/hostile-reviews/2026-12-03-physical-state-constraints-review.md",
+    "lean": "Lean/GUFormalization/PhysicalStateConstraints.lean",
+    "lean_status": "PASS seven finite algebraic lemmas via lake env lean -j1",
+    "ceiling": "No full action/PDE/Clifford formalization; source custody and full-observability argument internally reviewed.",
+    "report_sha256": "c95fd417a62af216c4b074ff281140fe07ef572fc327a4f31776e0d6d51990b7",
+    "probe_sha256": "1e9af7782abf05f51756ecde0d3d61f0d1fdc37da28659d44ec48ae6533f22d7",
+    "certificate_sha256": "ebc213d63565561f6d6ce21183fab4616508171403c9561ad3e72cfff6712830",
+    "review_sha256": "779623738ff3cda417c738019c7411ebdc7af750aaa5793a724dc18150beb97c"
+  }
+}

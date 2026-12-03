@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 114,
+      "runs": 115,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 212,
+    "count": 213,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9348,5 +9348,13 @@
     "actual_delta": "Both reverse vertices survive; the minus return forces an independent polarization. Two additional strict-CW A1 frequencies have nonzero resonant forcing, excluding the fixed three-frequency leading closure.",
     "source_bridge": "conditional frozen low-Phi K95",
     "counter_effect": "211->212 LC only; MASS-GAP12->13, no scientific cell or ledger absorption"
+  },
+  "physical_state_constraints_2026_12_03": {
+    "evidence": "lab/process/physical-state-constraints.json",
+    "tier": "T1",
+    "actual_delta": "Zero joint unobservable space for the held free base generator. Actual highest mixed temporal Legendre block has a primary null; its mass-block secondary control is second-class. Full tilt/trace Dirac classification and physical quotient remain INCOMPLETE.",
+    "source_bridge": "conditional K95; distinct action and coefficient owners",
+    "counter_effect": "212->213; LB114->115; no scientific cell or ledger verdict",
+    "directive_packet": "lab/process/work-packets/physical-state-constraints-2026-12-03.md"
   }
 }

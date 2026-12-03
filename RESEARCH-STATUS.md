@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Physical-state gate: observable does not mean gauge
+
+[Report](explorations/conditional-build/physical-state-constraints-2026-12-03.md) · [Evidence](lab/process/physical-state-constraints.json) · [Directed packet](lab/process/work-packets/physical-state-constraints-2026-12-03.md). Toy/full shared M has no invisible free base-space state once its first time derivative is included. The owned highest mixed temporal action block has primary degeneracy; the smallest mass-block secondary calculation is second-class. Full tilt/trace canonical classification remains INCOMPLETE: lower mixed terms and fibre-integrated metric momentum must still be included, then transferred to the held operator.
+
+274 exact checks, seven finite Lean lemmas, two specialists and hostile review. One wave212->213; LB114->115. No gauge quotient or physical norm adopted. Pullback alone does not erase normal jets; K77 moves the principal obstruction; OS and R1–R4 retain named gates. This updates the positivity-requirements synthesis, not the source/cell/ledger/pillar verdict. The directed packet owns continuation ahead of nonscheduled side lines; LC cadence unchanged.
+
 ## 2026-12-03 — Native resonant feedback exceeds the three-mode closure
 
 [Report](explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md) · [Evidence](lab/process/bet-mass-gap-resonant-feedback.json). Both reverse vertices survive; one forces an independent polarization. Two further A1 frequencies are resonantly forced inside the strict CW core, including from initial data with zero A1 amplitude. The fixed three-frequency leading closure is FALSIFIED; larger resonant dynamics and the physical mass-gap bridge remain INCOMPLETE.

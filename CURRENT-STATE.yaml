@@ -6,6 +6,7 @@ program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
+  - lab/process/work-packets/physical-state-constraints-2026-12-03.md
   - lab/process/work-packets/observable-preserving-admission-2026-12-03.md
   - lab/process/work-packets/quick-win-sequence-2026-11-27.md
   - lab/process/work-packets/source-required-class-tests-2026-11-24.md
@@ -18,9 +19,10 @@ program_focus:
     Completed or blocked entries remain evidence, not renewed ready work.
   priority_packet_selection:
     slots: B-lane slots only; run_selection rules 1 and 2 remain prior.
-    order: Joe2026-12-03 directs the earliest ready step of observable-preserving-admission-2026-12-03
-      first. After that bounded packet completes or has no ready step, retain the existing alternation
-      between the prior packets; Item 1 goes first on ties. Tier1 completion and LC remain prior.
+    order: Joe2026-12-03 physical-state directive and R1-R4 addendum place the earliest ready
+      physical-state-constraints-2026-12-03 step before nonscheduled side lines. Tier1 completion and
+      LC remain prior. Then resume observable-preserving-admission-2026-12-03 and the existing
+      alternation between prior packets; Item 1 goes first on ties.
     tie_first: lab/process/work-packets/observed-hidden-index-split-2026-11-20.md
     terminal_handling: Skip packets done or killed and steps blocked by explicit dependencies; record
       supporting evidence. Do not infer a packet kill from an unbuilt object or unresolved hypothesis.
