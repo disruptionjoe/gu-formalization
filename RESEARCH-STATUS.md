@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Four-row cancellation; constraint budget closes
+
+[Report](explorations/conditional-build/dirac-residual-boundary-2026-12-03.md) · [Evidence](lab/process/dirac-residual-boundary.json). Native temporal Ward identities force the four-row formal acceleration remainder Xi to vanish exactly; preservation reduces to chi+Omega theta=0. Natural lifts move generic fixed fibre boundaries, so this is not first-class closure.
+
+T1:50 exact checks, five finite Lean lemmas, two specialists and a hostile review. Native Omega/chi, boundary realization, gauge classification and physical positivity remain UNDETERMINED. Counter221->222; LB121->122; all three shared constraint waves consumed. Existing next eligible ordinary item11 is the completed lower-term decomposition; LC cadence and priority ranking unchanged. No scientific verdict or physical rule adopted.
+
 ## 2026-12-03 — Integrated Dirac reduction, four rows remain
 
 [Report](explorations/conditional-build/dirac-integrated-chain-2026-12-03.md) · [Evidence](lab/process/dirac-integrated-chain.json). Exact canonical shift and full lower-block Schur formula retain fibre-integrated metric momentum; six spatial acceleration pairs form a regular formal bulk second-class subblock at large coupling. Four lapse/tilt rows and boundary completion remain.

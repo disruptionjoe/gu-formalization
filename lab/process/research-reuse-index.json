@@ -7281,6 +7281,36 @@
       "reopen_condition_ref": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Formal interior subblock, not completed boundary phase space or physical gauge quotient. Variable fibre weights need rederived stationary branch."
+    },
+    {
+      "id": "dirac-residual-boundary-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+      "tested_statement": "Native temporal Ward identities force the four-row formal acceleration remainder Xi to vanish exactly; preservation reduces to chi+Omega theta=0. Natural lifts move generic fixed fibre boundaries, so this is not first-class closure.",
+      "signature": {
+        "object": "native temporal Ward cancellation and residual constraint preservation",
+        "carrier": "GU* K95 own-wedge stationary large-coupling branch, native-volume compact nonnull fixed product regulator; formal highest temporal coefficients and bounded base-spatial frequencies; no completed Hamiltonian boundary problem.",
+        "convention": "Original real trace/form pairing and native volume; no physical boundary/current choice.",
+        "class": "GU* K95 own-wedge stationary large-coupling branch, native-volume compact nonnull fixed product regulator; formal highest temporal coefficients and bounded base-spatial frequencies; no completed Hamiltonian boundary problem.",
+        "premises": [
+          "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_formal_bulk",
+      "status_ref": "lab/process/dirac-residual-boundary.json",
+      "source_bridge_ref": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/dirac-residual-boundary-certificates.json",
+        "Lean/GUFormalization/DiracResidualBoundary.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/dirac_residual_boundary_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Highest formal nullity survives low-order boundary failure; native Omega/chi uncomputed and physical gauge/positivity unresolved. Existing packet budget exhausted, no reset."
     }
   ]
 }

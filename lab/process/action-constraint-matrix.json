@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 121,
+      "runs": 122,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 221,
+    "count": 222,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9412,5 +9412,12 @@
     "actual_delta": "Exact canonical shift and full lower-block Schur formula retain fibre-integrated metric momentum; six spatial acceleration pairs form a regular formal bulk second-class subblock at large coupling. Four lapse/tilt rows and boundary completion remain.",
     "counter_effect": "220->221; LB120->121; physical-state wave2/3 used, one shared wave remains.",
     "scope": "Formal native-volume bulk subblock only; no scientific cell or source/ledger change"
+  },
+  "dirac_residual_boundary_2026_12_03": {
+    "evidence": "lab/process/dirac-residual-boundary.json",
+    "tier": "T1",
+    "actual_delta": "Native temporal Ward identities force the four-row formal acceleration remainder Xi to vanish exactly; preservation reduces to chi+Omega theta=0. Natural lifts move generic fixed fibre boundaries, so this is not first-class closure.",
+    "counter_effect": "221->222; LB121->122; physical-state wave3/3 consumed, no shared waves remain.",
+    "scope": "Formal temporal nullity and preservation only; no scientific cell or source/ledger verdict change"
   }
 }

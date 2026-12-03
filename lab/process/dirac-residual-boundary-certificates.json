@@ -1,0 +1,292 @@
+{
+  "status": "PASS",
+  "check_count": 50,
+  "checks": [
+    {
+      "name": "n3 temporal lift0 C0",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n3 temporal lift0 spatial C zero",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n3 temporal lift0 beta longitudinal",
+      "pass": true,
+      "scope": "native temporal spin connection"
+    },
+    {
+      "name": "n3 temporal lift0 boundary displacement",
+      "pass": true,
+      "scope": "fixed fibre boundary face witness"
+    },
+    {
+      "name": "n3 temporal lift1 C0",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n3 temporal lift1 spatial C zero",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n3 temporal lift1 beta longitudinal",
+      "pass": true,
+      "scope": "native temporal spin connection"
+    },
+    {
+      "name": "n3 temporal lift1 boundary displacement",
+      "pass": true,
+      "scope": "fixed fibre boundary face witness"
+    },
+    {
+      "name": "n3 temporal lift2 C0",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n3 temporal lift2 spatial C zero",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n3 temporal lift2 beta longitudinal",
+      "pass": true,
+      "scope": "native temporal spin connection"
+    },
+    {
+      "name": "n3 temporal lift2 boundary displacement",
+      "pass": true,
+      "scope": "fixed fibre boundary face witness"
+    },
+    {
+      "name": "n3 spatial control nonlongitudinal",
+      "pass": true,
+      "scope": "native off-conformal control"
+    },
+    {
+      "name": "n4 temporal lift0 C0",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift0 spatial C zero",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift0 beta longitudinal",
+      "pass": true,
+      "scope": "native temporal spin connection"
+    },
+    {
+      "name": "n4 temporal lift0 boundary displacement",
+      "pass": true,
+      "scope": "fixed fibre boundary face witness"
+    },
+    {
+      "name": "n4 temporal lift1 C0",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift1 spatial C zero",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift1 beta longitudinal",
+      "pass": true,
+      "scope": "native temporal spin connection"
+    },
+    {
+      "name": "n4 temporal lift1 boundary displacement",
+      "pass": true,
+      "scope": "fixed fibre boundary face witness"
+    },
+    {
+      "name": "n4 temporal lift2 C0",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift2 spatial C zero",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift2 beta longitudinal",
+      "pass": true,
+      "scope": "native temporal spin connection"
+    },
+    {
+      "name": "n4 temporal lift2 boundary displacement",
+      "pass": true,
+      "scope": "fixed fibre boundary face witness"
+    },
+    {
+      "name": "n4 temporal lift3 C0",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift3 spatial C zero",
+      "pass": true,
+      "scope": "native Christoffel/congruence"
+    },
+    {
+      "name": "n4 temporal lift3 beta longitudinal",
+      "pass": true,
+      "scope": "native temporal spin connection"
+    },
+    {
+      "name": "n4 temporal lift3 boundary displacement",
+      "pass": true,
+      "scope": "fixed fibre boundary face witness"
+    },
+    {
+      "name": "n4 spatial control nonlongitudinal",
+      "pass": true,
+      "scope": "native off-conformal control"
+    },
+    {
+      "name": "connection Ward highest",
+      "pass": true,
+      "scope": "finite Ward control"
+    },
+    {
+      "name": "connection Ward next",
+      "pass": true,
+      "scope": "finite Ward control"
+    },
+    {
+      "name": "metric Ward highest",
+      "pass": true,
+      "scope": "finite Ward control"
+    },
+    {
+      "name": "kernel forcing zero",
+      "pass": true,
+      "scope": "finite Ward control"
+    },
+    {
+      "name": "all-lower D temporal zero",
+      "pass": true,
+      "scope": "finite Ward control"
+    },
+    {
+      "name": "regular spatial block",
+      "pass": true,
+      "scope": "finite Ward control"
+    },
+    {
+      "name": "residual Xi exactly zero",
+      "pass": true,
+      "scope": "finite Ward control"
+    },
+    {
+      "name": "metric Ward mutation rejects cancellation",
+      "pass": true,
+      "scope": "planted missing-metric-identity control"
+    },
+    {
+      "name": "zero preservation identity",
+      "pass": true,
+      "scope": "constraint-chain control"
+    },
+    {
+      "name": "zero Omega formula",
+      "pass": true,
+      "scope": "constraint-chain control"
+    },
+    {
+      "name": "zero constraint bracket rank",
+      "pass": true,
+      "scope": "same Xi different chain control"
+    },
+    {
+      "name": "antisymmetric preservation identity",
+      "pass": true,
+      "scope": "constraint-chain control"
+    },
+    {
+      "name": "antisymmetric Omega formula",
+      "pass": true,
+      "scope": "constraint-chain control"
+    },
+    {
+      "name": "antisymmetric constraint bracket rank",
+      "pass": true,
+      "scope": "same Xi different chain control"
+    },
+    {
+      "name": "null compatibility can be identity",
+      "pass": true,
+      "scope": "no automatic new constraint control"
+    },
+    {
+      "name": "transport metric variation degree bound",
+      "pass": true,
+      "scope": "written-proof degree arithmetic only"
+    },
+    {
+      "name": "beta gauge times deltaTheta degree bound",
+      "pass": true,
+      "scope": "written-proof degree arithmetic only"
+    },
+    {
+      "name": "beta metric times gauge displacement degree bound",
+      "pass": true,
+      "scope": "written-proof degree arithmetic only"
+    },
+    {
+      "name": "metric beta variation degree bound",
+      "pass": true,
+      "scope": "written-proof degree arithmetic only"
+    },
+    {
+      "name": "displacement cross degree bound",
+      "pass": true,
+      "scope": "written-proof degree arithmetic only"
+    }
+  ],
+  "native_lift_results": [
+    {
+      "base_dimension": 3,
+      "ambient_dimension": 9,
+      "temporal_metric_columns": 3,
+      "beta_temporal_columns": "longitudinal nonzero",
+      "spatial_control": "nonlongitudinal"
+    },
+    {
+      "base_dimension": 4,
+      "ambient_dimension": 14,
+      "temporal_metric_columns": 4,
+      "beta_temporal_columns": "longitudinal nonzero",
+      "spatial_control": "nonlongitudinal"
+    }
+  ],
+  "constraint_controls": [
+    {
+      "control": "zero",
+      "Xi_rank": 0,
+      "Omega_rank": 0,
+      "combined_constraint_rank": 0
+    },
+    {
+      "control": "antisymmetric",
+      "Xi_rank": 0,
+      "Omega_rank": 2,
+      "combined_constraint_rank": 6
+    }
+  ],
+  "ceiling": "Finite native lift/jet controls and algebra only; naturality and complete boundary degree audit are reviewed written proofs. Native Omega/chi and physical domain not evaluated.",
+  "dependency_sha256": {
+    "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200"
+  },
+  "probe_sha256": "b1404958999b0b32d9ed861422ed76fbf43b582e6f70785da930103c738a3874"
+}

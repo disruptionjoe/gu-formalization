@@ -148,3 +148,9 @@ Run `python3 scripts/deep_priority_vote.py --verify`. It validates all 150 full 
 
 
 Closeout checks: all 150 ballots and four aggregation controls pass; an independent ordered-combination tally agrees on all 1,386 directed comparisons. Program-focus, frontmatter population, six comparator-routing tests, the unchanged 75-row generated view, evidence/report links, protected hashes and diff checks pass. Eight protected scientific artifacts are byte-unchanged; only `priority_packets` and `priority_packet_selection.order` changed within program_focus. The typed audit still reports the same three inherited November 29 defects (fermion-canonical-view and its review: coisotropic map type; joint-record-transfer review: missing typed block). Routing retains its five baseline unclassified historical files. No new defect or scientific acceptance claim is introduced.
+
+## Live disposition after the three shared constraint waves
+
+At counter222, [wave3](../../../explorations/conditional-build/dirac-residual-boundary-2026-12-03.md) establishes exact formal Xi=0 and the lower preservation equation but leaves native Omega/chi and the boundary phase space uncomputed. The shared01–03 budget is now **3/3 used**; no extension is granted by recording this result.01 stops at budget;02 has no completed physical constraint object to transfer, and03 no derived admitted/positive state tuple. Revival is the exact lower bracket/boundary task under a reasoned bounded extension or newly authenticated state/transfer input. No full gate or H-OBS-SETTINGS verdict follows.
+
+Next eligible ordinary item: **11**, one exact completed lower-term/Lichnerowicz decomposition after reuse preflight. This follows the existing ranking and dependency gates, not a new prioritization. Counter222 is ordinary B; counter223 is LC under the unchanged formula. No scientific/source/ledger/pillar/choice-budget promotion.

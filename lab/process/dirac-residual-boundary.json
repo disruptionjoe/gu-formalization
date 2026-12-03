@@ -1,0 +1,52 @@
+{
+  "status": "accepted_internal_T1_formal_bulk",
+  "program_target": "LB-CLASS",
+  "basis_revision": "87f68ee9a2970196ac1ac77c7de0f76f79c7442c",
+  "report": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/dirac_residual_boundary_probe.py"
+  ],
+  "certificates": [
+    "lab/process/dirac-residual-boundary-certificates.json",
+    "Lean/GUFormalization/DiracResidualBoundary.lean"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Native temporal Ward identities force the four-row formal acceleration remainder Xi to vanish exactly; preservation reduces to chi+Omega theta=0. Natural lifts move generic fixed fibre boundaries, so this is not first-class closure.",
+    "three_state": {
+      "ESTABLISHED": "Formal exact Xi=0 under native naturality/order hypotheses; exact preservation equations; generic fixed-regulator non-preservation.",
+      "RULED_OUT": "Null acceleration rows as a sufficient first-class/gauge proof; unrestricted natural lift as a boundary-preserving action on the stated fixed generic regulator.",
+      "UNDETERMINED": "Native Omega/chi and full boundary constraint chain, physical tilt/trace classification, positivity and printed/fermion transfer."
+    },
+    "class_covered": "GU* K95 own-wedge stationary large-coupling branch, native-volume compact nonnull fixed product regulator; formal highest temporal coefficients and bounded base-spatial frequencies; no completed Hamiltonian boundary problem.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Own-wedge natural geometry and action are not a selected physical boundary/current or a transfer to the printed/completed-fermion operator."
+    },
+    "next_condition": "Physical-state wave3/3 exhausted, full derivation unfinished. Existing next eligible ordinary priority11 is one lower-term/Lichnerowicz decomposition on the held completed K95 operator. Revive01–03 only with a bounded extension naming native Omega/chi and boundary realization, or a supplied derived state/transfer tuple. No repeated nullity, ruler or stationary-seed search.",
+    "signature_specific": "Native six-row regular block and carrier are K95-specific. Natural lift, derivative-degree Ward and abstract Schur algebra transfer only with their same hypotheses; no K77 run.",
+    "observer_readout_premise": "No global positive observer, autonomous view or F/M/J transfer.",
+    "property_layer": "Formal canonical bulk system and fixed boundary, not physical energy or admitted fermion histories.",
+    "linkage": "Same native action/natural lift determines both exact acceleration nullity and boundary failure of unrestricted gauge transport; no physical positivity or record mechanism co-delivered.",
+    "close_match": "Generally covariant higher-derivative bulk theory with boundary-sensitive constraints; no ADM or BRST identity adopted.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "221->222; LB121->122; physical-state wave3/3 consumed, no shared waves remain.",
+    "steering_origin": "Joe Go on the four-row remainder after87f68ee9a; existing priority01, no new priority decision.",
+    "budget_disposition": "Stopped at bounded packet budget with nonzero mathematical delta and unresolved full physical gate; not falsified or completed."
+  },
+  "verification": {
+    "tier": "T1",
+    "checks": 50,
+    "lean_lemmas": 5,
+    "review": "lab/process/hostile-reviews/2026-12-03-dirac-residual-boundary-review.md",
+    "status": "PASS_exact_Lean_and_three_internal_reviews",
+    "ceiling": "Finite native lift/jet and algebra checks; native functional boundary-degree argument is a reviewed written proof, not full-action Lean verification.",
+    "sha256": {
+      "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md": "aaefbff77056f4358742e751456cbfa761c12d5f1767bb81407380a369b06be3",
+      "tests/program-focus/dirac_residual_boundary_probe.py": "b1404958999b0b32d9ed861422ed76fbf43b582e6f70785da930103c738a3874",
+      "lab/process/dirac-residual-boundary-certificates.json": "b107543a5aefc8e868e5e7946d03386c62f0dea1cbdc2672211b6f7d9d32220d",
+      "Lean/GUFormalization/DiracResidualBoundary.lean": "136849246fbc55a7477d7bf15889332eea00e4b9ba5d49c357088b2f7a21b843",
+      "lab/process/hostile-reviews/2026-12-03-dirac-residual-boundary-review.md": "16cc98273f4cbe052e44304bd941bc3644efe2ca9d94ae62c8be215b949e042f"
+    }
+  }
+}
