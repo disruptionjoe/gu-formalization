@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "269065556152b1cc3a8803140b1a1a592cf4ea96",
+  "basis_revision": "d8c278f1554571bc2996ccc4de47e0e8a1d0b85d",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "recurring_structural_findings": {
@@ -3547,5 +3547,63 @@
     ],
     "next": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
     "verdict_effect": "No source, cell, canon, ledger, pillar or choice-budget verdict change; source-required physical variation tuple remains unbuilt."
+  },
+  "ledger_currency_2026_12_03": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.265.json",
+    "audit_ref": "lab/process/ledger-currency-audit-2026-12-03.json",
+    "updated_rows": [
+      "LT-GR1",
+      "LT-GR5",
+      "LT-GR6b",
+      "LT-SM3",
+      "LT-SM8"
+    ],
+    "scope": "Evidence-only projection of accepted owners, not new pillar acceptance.",
+    "result_refs": [
+      "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
+      "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+      "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+      "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+      "explorations/conditional-build/counterfactual-five-2026-12-03.md",
+      "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+      "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+      "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+      "explorations/conditional-build/eve-causal-ab-2026-12-03.md",
+      "explorations/conditional-build/eve-causal-cd-2026-12-03.md",
+      "explorations/conditional-build/eve-causal-fg-2026-12-03.md",
+      "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+      "explorations/conditional-build/john-cubic-continuation-2026-12-03.md",
+      "explorations/conditional-build/john-nonlinear-family-2026-12-03.md",
+      "explorations/conditional-build/music-geometry-probes-2026-12-03.md",
+      "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+      "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+      "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+      "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md",
+      "explorations/conditional-build/native-john-real-form-2026-12-03.md",
+      "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "explorations/conditional-build/native-repair-response-2026-12-03.md",
+      "explorations/conditional-build/null-cone-hypotheses-and-probes-2026-12-02.md",
+      "explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+      "explorations/conditional-build/physical-state-constraints-2026-12-03.md",
+      "explorations/conditional-build/positivity-gate-2026-12-03.md",
+      "explorations/conditional-build/record-interference-2026-12-03.md",
+      "explorations/conditional-build/tilt-block-annotation-2026-12-01.md"
+    ],
+    "LC_nonabsorption": [
+      "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
+      "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+      "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+      "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+      "explorations/conditional-build/eve-causal-fg-2026-12-03.md"
+    ],
+    "status": "Headlines/pillar grades unchanged; scoped established and ruled-out results do not settle the physical targets.",
+    "remaining": "Full Omega/chi/boundary chain, physical state/current/adjoint, source bridge and LC B-rederivation remain UNDETERMINED."
   }
 }

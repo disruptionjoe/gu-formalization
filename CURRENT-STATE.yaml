@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 2e0ecfd0c91ea7c50d55d29ef19b71ccbaf23ebf
+revision_basis: d8c278f1554571bc2996ccc4de47e0e8a1d0b85d
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -39780,3 +39780,23 @@ stationary_torus_2026_11_27:
   source_bridge: conditional comparator only
   choice_budget_effect: none
   matrix_or_ledger_verdict_effect: none
+
+physics_ledger_currency_2026_12_03:
+  basis_revision: d8c278f1554571bc2996ccc4de47e0e8a1d0b85d
+  ledger_ref: lab/process/conditional-physics-ledger-v0.265.json
+  audit_ref: lab/process/ledger-currency-audit-2026-12-03.json
+  human_ref: explorations/conditional-build/conditional-physics-ledger-v0.265.md
+  updated_rows:
+  - LT-GR1
+  - LT-GR5
+  - LT-GR6b
+  - LT-SM3
+  - LT-SM8
+  actual_delta: Five documentary evidence appends; all 88 active targets, 91 records
+    and headline verdicts/grades unchanged. Seven LC owners remain nonabsorbed. Forty-two
+    result/process owners mapped.
+  three_state: 'ESTABLISHED: evidence currency gap and permitted scoped annotations.
+    UNDETERMINED: physical state/current/positivity and source bridges remain open;
+    all cited RULED OUT statements retain their original classes.'
+  effect: No source/pillar/choice/priority/cadence/scientific counter change; earlier
+    dated snapshots remain history.

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-LEDGER-CURRENCY-20261203",
+  "status": "integrated",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+    "ledger_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR5",
+    "LT-GR6b",
+    "LT-SM3",
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/counterfactual-five-2026-12-03.md",
+    "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+    "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+    "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+    "explorations/conditional-build/eve-causal-ab-2026-12-03.md",
+    "explorations/conditional-build/eve-causal-cd-2026-12-03.md",
+    "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+    "explorations/conditional-build/john-cubic-continuation-2026-12-03.md",
+    "explorations/conditional-build/john-nonlinear-family-2026-12-03.md",
+    "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+    "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+    "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+    "explorations/conditional-build/native-graph-current-2026-12-01.md",
+    "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+    "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+    "explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md",
+    "explorations/conditional-build/native-john-real-form-2026-12-03.md",
+    "explorations/conditional-build/native-joint-current-2026-12-01.md",
+    "explorations/conditional-build/native-repair-response-2026-12-03.md",
+    "explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+    "explorations/conditional-build/physical-state-constraints-2026-12-03.md",
+    "explorations/conditional-build/positivity-gate-2026-12-03.md",
+    "explorations/conditional-build/record-interference-2026-12-03.md",
+    "explorations/conditional-build/tilt-block-annotation-2026-12-01.md",
+    "lab/process/ledger-currency-audit-2026-12-03.json"
+  ],
+  "source_disposition": "All new scientific citations retain their original GUstar K95 class and conditional source bridge. No SOURCE polarity/adherence or source-required premise is established by this documentary integration. LC-only and process candidates are inventory-only.",
+  "claim_ceiling": "Documentary evidence currency only; no new theorem, ledger verdict/reason/grade/target/trigger, physical quotient, observed GR, probability, source falsification or choice.",
+  "proposed_effect": {
+    "summary": "Five accepted evidence-only appends with immutable predecessor, protected row fields and exact old/new audit.",
+    "requested_row_changes": [
+      "Append scoped evidence to LT-GR1; retain every scientific headline field.",
+      "Append scoped evidence to LT-GR5; retain every scientific headline field.",
+      "Append scoped evidence to LT-GR6b; retain every scientific headline field.",
+      "Append scoped evidence to LT-SM3; retain every scientific headline field.",
+      "Append scoped evidence to LT-SM8; retain every scientific headline field."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:evidence-currency",
+    "LT-GR5:evidence-currency",
+    "LT-GR6b:evidence-currency",
+    "LT-SM3:evidence-currency",
+    "LT-SM8:evidence-currency"
+  ],
+  "integration": {
+    "disposition": "incorporated",
+    "canonical_ledger_ref": "lab/process/conditional-physics-ledger-v0.265.json",
+    "reason": "Exact documentary proposals reviewed and accounted; no old pending delta silently integrated. Prior integration cursor retained because its earlier pending backlog remains."
+  }
+}

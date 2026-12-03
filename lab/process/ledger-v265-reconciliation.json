@@ -1,0 +1,155 @@
+{
+  "artifact": "LEDGER_V265_RECONCILIATION",
+  "status": "reviewed_documentary_release",
+  "date": "2026-12-03",
+  "basis_revision": "d8c278f1554571bc2996ccc4de47e0e8a1d0b85d",
+  "authority": "joe-direct-chat#2026-12-03-physics-ledger-currency-audit",
+  "ledger_ref": "lab/process/conditional-physics-ledger-v0.265.json",
+  "base_ref": "lab/process/conditional-physics-ledger-v0.264.json",
+  "base_sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384",
+  "proposal_ref": "lab/process/ledger-v265-row-proposals.json",
+  "proposal_sha256": "46ee2c0cda1a58362af7caa67053e261018ace7b2d43732c253725a6f06d876d",
+  "audit_ref": "lab/process/ledger-currency-audit-2026-12-03.json",
+  "review_ref": "lab/process/hostile-reviews/2026-12-03-ledger-currency-documentary-reviews.md",
+  "changes": [
+    {
+      "row_id": "LT-GR1",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Evidence annotation / required scope typing only; no headline or verdict change"
+    },
+    {
+      "row_id": "LT-GR5",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Evidence annotation / required scope typing only; no headline or verdict change"
+    },
+    {
+      "row_id": "LT-GR6b",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Evidence annotation / required scope typing only; no headline or verdict change"
+    },
+    {
+      "row_id": "LT-SM3",
+      "fields": [
+        "evidence",
+        "context",
+        "target_claim",
+        "target_claim_note"
+      ],
+      "effect": "Evidence annotation / required scope typing only; no headline or verdict change"
+    },
+    {
+      "row_id": "LT-SM8",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Evidence annotation / required scope typing only; no headline or verdict change"
+    }
+  ],
+  "inventory_count": 42,
+  "LC_nonupdates": 7,
+  "active_targets": 88,
+  "row_count": 91,
+  "verdict_counts": {
+    "SAME": 33,
+    "DIFFERS": 22,
+    "NEEDS": 31,
+    "OVER_DETERMINED": 2
+  },
+  "gates": [
+    {
+      "command": "process_gates/program_focus_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/conditional_evidence_delta_gate.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/mint_context_projection_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/kill_target_claim_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/current_state_absolute_currency_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/canonical_currency_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/source_native_comparator_routing_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/probe_authorship_lint.py",
+      "returncode": 1,
+      "disposition": "PRE_EXISTING_FAILURE_NO_NEW_FINDINGS"
+    },
+    {
+      "command": "process_gates/frontmatter_status_schema_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "process_gates/typed_carrier_declaration_audit.py",
+      "returncode": 1,
+      "disposition": "PRE_EXISTING_FAILURE_NO_NEW_FINDINGS"
+    },
+    {
+      "command": "scripts/rule_layer_view.py --check",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "tests/program-focus/ledger_v265_reconciliation_probe.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    }
+  ],
+  "additional_validation": [
+    "Ledger and delta JSON schemas PASS",
+    "New probe direct authorship lint PASS after replacing two next() calls",
+    "Exact committed-owner paths/hashes, coverage, protected fields and three planted mutations PASS",
+    "New Markdown local links PASS; git diff --check PASS",
+    "75 generated rule rows, zero warnings; --check PASS"
+  ],
+  "inherited_findings": {
+    "probe_authorship_lint": {
+      "count": 210,
+      "baseline_comparison": "Exact finding set unchanged at basis; global scanner scopes channel-swings, new program-focus probe linted directly."
+    },
+    "typed_carrier_declaration": {
+      "count": 3,
+      "baseline_comparison": "Exact finding set unchanged at basis (three November 29 files)."
+    },
+    "source_native_routing": {
+      "unclassified_historical_files": 5,
+      "gate": "PASS; no new routing findings"
+    }
+  },
+  "non_effects": [
+    "SOURCE verdicts and source-register bytes unchanged",
+    "Pillar grades, choice budget, priorities, cadence and counters unchanged",
+    "All original row evidence prefixes and scientific fields unchanged",
+    "Action matrix, discovery bets, reuse index and regular queue bytes unchanged",
+    "34 older pending evidence deltas remain pending; integration cursor unchanged"
+  ],
+  "limits": "T3 documentary reconciliation. Reuses owned verification; no new Lean theorem or physical/source promotion. Full constraint, boundary, quotient, physical current and adjoint remain UNDETERMINED."
+}

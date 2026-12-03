@@ -261,6 +261,11 @@
       "delta_id": "GU-JOINT-VIEW-COVER-20261129",
       "path": "lab/process/conditional-evidence-deltas/gu-joint-view-cover-2026-11-29.json",
       "status": "pending"
+    },
+    {
+      "delta_id": "GU-LEDGER-CURRENCY-20261203",
+      "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+      "status": "integrated"
     }
   ]
 }

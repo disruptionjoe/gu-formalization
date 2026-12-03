@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "notice": "GENERATED READING AID — no authority or new acceptance. Query labels, grouping and suggested dependencies are editorial, not proved implications. OWNED means recorded at the source scope and grade, not SOURCE-selected physics. Mixed outcomes stay mixed. UNVERIFIED means this selector has no verified evidence, not that no candidate exists anywhere. Stored next tests are owner-local history, not current work selection.",
   "generator": "scripts/rule_layer_view.py",
-  "generator_sha256": "a1da3dc0b873decb9010de7de7b1a82e2108b4ed9d50fae2a2ea338f8703d597",
+  "generator_sha256": "25bcc344c744176b5cdba5209d60ca1bb4605150b987867c2e083fe598ddb735",
   "refresh": "python scripts/rule_layer_view.py --write; --check checks freshness. python scripts/research_context.py --rule-layers always reads live owners.",
   "coverage": "Curated seed queries plus cited successor results. Counts measure documentation coverage, not probability, completeness or scientific strength. No new ledger authority.",
   "layers": {
@@ -30,8 +30,8 @@
     },
     "L2": {
       "rows": 6,
-      "cited_rows": 3,
-      "unverified_rows": 3
+      "cited_rows": 5,
+      "unverified_rows": 1
     },
     "L3": {
       "rows": 6,
@@ -204,112 +204,112 @@
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/external_benchmarks/3/recorded_state"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/3/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/4/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/5/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/13/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/18/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/21/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/22/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/23/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/24/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/25/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/29/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/31/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/32/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/33/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/34/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/52/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/59/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/61/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/68/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/89/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/migration_history/245/evidence"
         },
         {
@@ -445,112 +445,112 @@
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/external_benchmarks/3/recorded_state"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/3/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/4/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/5/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/13/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/18/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/21/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/22/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/23/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/24/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/25/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/29/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/31/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/32/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/33/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/34/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/52/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/59/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/61/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/68/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/89/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/migration_history/245/evidence"
         },
         {
@@ -1004,97 +1004,97 @@
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/3/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/4/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/5/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/13/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/18/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/21/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/22/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/23/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/24/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/25/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/29/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/31/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/32/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/33/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/34/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/59/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/61/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/68/evidence"
         },
         {
           "owner": "physics ledger",
-          "path": "lab/process/conditional-physics-ledger-v0.264.json",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
           "pointer": "/rows/89/evidence"
         }
       ]
@@ -1643,7 +1643,7 @@
       "depends_on": [
         "L1.4"
       ],
-      "query_note": "Strict unchanged range and a deformed range are different targets; reuse ecfd87d3, not a pending closure probe.",
+      "query_note": "Strict unchanged John range, weighted first-quadratic deformation, and the later phase-corrected single-phase analytic family are different targets. Transverse instability persists; no general interacting CW product closure or physical stability follows.",
       "track": "GU*",
       "query_role": "owned result",
       "evidence": [
@@ -1683,12 +1683,54 @@
           "recorded_next_test_or_revival": "Next structural discriminator: type an owned joint-cover summary/readout map on these John packets and test whether the quadratic correction respects its equivalence classes. No map means an explicit K2 bridge gap, not observer gluing. Full nonlinear weighted closure separate. Counter193 ordinary selection; no new stationary seed or physical rule.",
           "recorded_kill": null,
           "sha256": "3aa7e15f11fda08b2b340e877daf657166a241b6920830128b25cfd258894457"
+        },
+        {
+          "path": "lab/process/john-cubic-continuation.json",
+          "selector": "/scientific_payload/actual_delta",
+          "line": null,
+          "statement": "Nonzero cubic fundamental projection rho T, rho109248/235, excludes nonsecular fixed-frequency continuation. Explicit secular and radial phase correction mu9104/235 solve through cubic order; third harmonic solvable.",
+          "status": "OWNED (at scope)",
+          "three_state": "ESTABLISHED at recorded grade",
+          "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "ddc0c80f2ba0036045d4dbf8ddd28dd147581be9",
+          "recorded_scope": "K95 selected frozen printed low-Phi kappa12, actual real single-frequency John seed, ordinary finite harmonic coefficient ansatz; separate formal tempered secular survivor.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "No source-selected low-Phi member, nonlinear completion or physical frequency/current."
+          },
+          "report": "explorations/conditional-build/john-cubic-continuation-2026-12-03.md",
+          "recorded_next_test_or_revival": "A specified nonlinear completion and convergence/uniform remainder estimate before stronger existence or boundedness claims. No arbitrary bar search; ordinary source-required selection and LC cadence preserved.",
+          "recorded_kill": null,
+          "sha256": "7f7c2279d46230d34cf68bd2ed27cb650c606f8b058d4a64341b6c2f16dbec36"
+        },
+        {
+          "path": "lab/process/john-nonlinear-family.json",
+          "selector": "/scientific_payload/actual_delta",
+          "line": null,
+          "statement": "Exact8D native profile closure has2 regular algebraic constraints and analytic6D reversible evolution. Analytic shooting proves a genuine periodic family tangent to the old John seed. Hyperbolic Floquet pair near exp(plus/minus2pi) persists.",
+          "status": "OWNED (at scope)",
+          "three_state": "ESTABLISHED at recorded grade",
+          "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "52584eb8e245e9004718b945834a3de429c30c0f",
+          "recorded_scope": "Frozen selected low-Phi K95 kappa12 connection equation, arbitrary single-phase profiles in the minimal real A/B-closed space generated by the existing seed.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "No source selection of member, profile domain, physical current or positivity."
+          },
+          "report": "explorations/conditional-build/john-nonlinear-family-2026-12-03.md",
+          "recorded_next_test_or_revival": "Cubic continuation answered at frozen single-phase scope. Stronger claims require a specified interaction/domain outside the closure or physical readout. No amplitude-series treadmill. Next scheduledLC at211.",
+          "recorded_kill": null,
+          "sha256": "f8cce03f41b0d9eb23fa98d26ee8f16b20031dcccf83c724c36b0813540f489d"
         }
       ],
       "evidence_complete": true,
       "statement": [
         "ESTABLISHED injective source-L2 to tempered-distribution completion and unitary translation; RULED OUT unchanged exact-range quadratic closure retaining tested packets.",
-        "The polarized John force is exactly16Q times a fixed diagonal source. Its cyclic quintic has forced resonances Q3 and Qminus36 with nonzero projections. Transverse weighted packet charts admit a uniform first-quadratic correction through both, with unselected homogeneous shell data."
+        "The polarized John force is exactly16Q times a fixed diagonal source. Its cyclic quintic has forced resonances Q3 and Qminus36 with nonzero projections. Transverse weighted packet charts admit a uniform first-quadratic correction through both, with unselected homogeneous shell data.",
+        "Nonzero cubic fundamental projection rho T, rho109248/235, excludes nonsecular fixed-frequency continuation. Explicit secular and radial phase correction mu9104/235 solve through cubic order; third harmonic solvable.",
+        "Exact8D native profile closure has2 regular algebraic constraints and analytic6D reversible evolution. Analytic shooting proves a genuine periodic family tangent to the old John seed. Hyperbolic Floquet pair near exp(plus/minus2pi) persists."
       ],
       "status": "MIXED — read scope",
       "three_state": [
@@ -1716,6 +1758,16 @@
           "owner": "matrix",
           "path": "lab/process/action-constraint-matrix.json",
           "pointer": "/john_packet_deformation_2026_11_30/evidence/1"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/john_cubic_continuation_2026_12_03/evidence"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/john_nonlinear_family_2026_12_03/evidence"
         },
         {
           "owner": "progress",
@@ -1746,6 +1798,31 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/john_packet_deformation_2026_11_30/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/14"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/15"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/63/evidence"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/7"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/8"
         }
       ]
     },
@@ -2069,43 +2146,259 @@
       "depends_on": [
         "L0.3"
       ],
-      "query_note": "No candidate cited in these selected records. Need a native phase space/bracket, constraints and common domain; signature does not supply them.",
+      "query_note": "Formal own-wedge Xi=0 is not first-class closure. Native Omega/chi, boundary chain and transfer to the printed/fermion system remain uncomputed; no gauge generator selected.",
       "track": "GU*",
       "query_role": "hypothesis",
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "lab/process/dirac-residual-boundary.json",
+          "selector": "/scientific_payload/three_state/UNDETERMINED",
+          "line": null,
+          "statement": "Native Omega/chi and full boundary constraint chain, physical tilt/trace classification, positivity and printed/fermion transfer.",
+          "status": "OPEN",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "explicit owner three-state wording",
+          "recorded_acceptance": "accepted_internal_T1_formal_bulk",
+          "recorded_basis_revision": "87f68ee9a2970196ac1ac77c7de0f76f79c7442c",
+          "recorded_scope": "GU* K95 own-wedge stationary large-coupling branch, native-volume compact nonnull fixed product regulator; formal highest temporal coefficients and bounded base-spatial frequencies; no completed Hamiltonian boundary problem.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Own-wedge natural geometry and action are not a selected physical boundary/current or a transfer to the printed/completed-fermion operator."
+          },
+          "report": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+          "recorded_next_test_or_revival": "Physical-state wave3/3 exhausted, full derivation unfinished. Existing next eligible ordinary priority11 is one lower-term/Lichnerowicz decomposition on the held completed K95 operator. Revive01–03 only with a bounded extension naming native Omega/chi and boundary realization, or a supplied derived state/transfer tuple. No repeated nullity, ruler or stationary-seed search.",
+          "recorded_kill": null,
+          "sha256": "71d1dda448a866de233d556d7c4be0e4029e0d99d98ae5b2575c3a4daf43ff14"
+        }
+      ],
       "evidence_complete": true,
       "statement": [
-        "UNVERIFIED: no candidate or statement cited in this query; no repository-wide absence claim."
+        "Native Omega/chi and full boundary constraint chain, physical tilt/trace classification, positivity and printed/fermion transfer."
       ],
       "status": "OPEN",
       "three_state": [
         "NOT MODELED / UNDETERMINED"
       ],
-      "evidence_flag": "UNVERIFIED",
-      "cross_references": []
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/dirac_residual_boundary_2026_12_03/evidence"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/9"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/35/evidence"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/47/evidence"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/3"
+        }
+      ]
     },
     {
       "id": "L2.2",
       "layer": "L2",
-      "query": "Second-class constraints for the same coupled system",
+      "query": "Own-wedge spatial second-class subblock; coupled physical transfer open",
       "type": "hypothesis",
       "depends_on": [
         "L2.1"
       ],
-      "query_note": "No candidate cited; no constraint count inferred.",
+      "query_note": "Six formal bulk acceleration pairs at large absolute kappa on the compact nonnull native-volume class. Rank12 is not full rank; no physical degree count or same-phase-space fermion transfer.",
       "track": "GU*",
       "query_role": "hypothesis",
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "lab/process/dirac-integrated-chain.json",
+          "selector": "/scientific_payload/three_state/ESTABLISHED",
+          "line": null,
+          "statement": "Formal bulk canonical shift, exact lower-block secondary formula, integrated native six-pair regular subblock on native-volume compact patches, and four-row residual formula.",
+          "status": "OWNED (at scope)",
+          "three_state": "ESTABLISHED",
+          "status_basis": "explicit owner three-state field",
+          "recorded_acceptance": "accepted_internal_T1_formal_bulk",
+          "recorded_basis_revision": "de793f7d4848021f395194d7b115ac163f373c30",
+          "recorded_scope": "GU* K95 own-wedge stationary large-absolute-kappa branch; native volume on small compact nonnull product patch; bounded base-spatial frequencies; formal interior variational jets only.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Own-wedge action is not the printed endpoint or completed fermion system; native volume regulator and boundary realization are not physical reference selection."
+          },
+          "report": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+          "recorded_next_test_or_revival": "One shared physical-state wave remains: evaluate Xi and preserve its null constraints with native lower coefficients and boundary traces; keep canonical-to-printed/fermion transfer separate. Do not repeat the mass-only or spatial Gram test.",
+          "recorded_kill": null,
+          "sha256": "905742ce74f93a163a7e35a19a540d2a8df49336d75ee9573adf2a20af434035"
+        },
+        {
+          "path": "lab/process/dirac-integrated-chain.json",
+          "selector": "/scientific_payload/three_state/RULED_OUT",
+          "line": null,
+          "statement": "No new physical exclusion; reused primary-nullity-is-gauge inference remains ruled out.",
+          "status": "RULED OUT (class)",
+          "three_state": "RULED OUT",
+          "status_basis": "explicit owner three-state field",
+          "recorded_acceptance": "accepted_internal_T1_formal_bulk",
+          "recorded_basis_revision": "de793f7d4848021f395194d7b115ac163f373c30",
+          "recorded_scope": "GU* K95 own-wedge stationary large-absolute-kappa branch; native volume on small compact nonnull product patch; bounded base-spatial frequencies; formal interior variational jets only.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Own-wedge action is not the printed endpoint or completed fermion system; native volume regulator and boundary realization are not physical reference selection."
+          },
+          "report": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+          "recorded_next_test_or_revival": "One shared physical-state wave remains: evaluate Xi and preserve its null constraints with native lower coefficients and boundary traces; keep canonical-to-printed/fermion transfer separate. Do not repeat the mass-only or spatial Gram test.",
+          "recorded_kill": null,
+          "sha256": "905742ce74f93a163a7e35a19a540d2a8df49336d75ee9573adf2a20af434035"
+        },
+        {
+          "path": "lab/process/dirac-integrated-chain.json",
+          "selector": "/scientific_payload/three_state/UNDETERMINED",
+          "line": null,
+          "statement": "Remaining Dirac chain and boundary realization, physical tilt/trace status, fermion/current transfer and positive state space.",
+          "status": "OPEN",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "explicit owner three-state wording",
+          "recorded_acceptance": "accepted_internal_T1_formal_bulk",
+          "recorded_basis_revision": "de793f7d4848021f395194d7b115ac163f373c30",
+          "recorded_scope": "GU* K95 own-wedge stationary large-absolute-kappa branch; native volume on small compact nonnull product patch; bounded base-spatial frequencies; formal interior variational jets only.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Own-wedge action is not the printed endpoint or completed fermion system; native volume regulator and boundary realization are not physical reference selection."
+          },
+          "report": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+          "recorded_next_test_or_revival": "One shared physical-state wave remains: evaluate Xi and preserve its null constraints with native lower coefficients and boundary traces; keep canonical-to-printed/fermion transfer separate. Do not repeat the mass-only or spatial Gram test.",
+          "recorded_kill": null,
+          "sha256": "905742ce74f93a163a7e35a19a540d2a8df49336d75ee9573adf2a20af434035"
+        },
+        {
+          "path": "lab/process/dirac-residual-boundary.json",
+          "selector": "/scientific_payload/three_state/ESTABLISHED",
+          "line": null,
+          "statement": "Formal exact Xi=0 under native naturality/order hypotheses; exact preservation equations; generic fixed-regulator non-preservation.",
+          "status": "OWNED (at scope)",
+          "three_state": "ESTABLISHED",
+          "status_basis": "explicit owner three-state field",
+          "recorded_acceptance": "accepted_internal_T1_formal_bulk",
+          "recorded_basis_revision": "87f68ee9a2970196ac1ac77c7de0f76f79c7442c",
+          "recorded_scope": "GU* K95 own-wedge stationary large-coupling branch, native-volume compact nonnull fixed product regulator; formal highest temporal coefficients and bounded base-spatial frequencies; no completed Hamiltonian boundary problem.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Own-wedge natural geometry and action are not a selected physical boundary/current or a transfer to the printed/completed-fermion operator."
+          },
+          "report": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+          "recorded_next_test_or_revival": "Physical-state wave3/3 exhausted, full derivation unfinished. Existing next eligible ordinary priority11 is one lower-term/Lichnerowicz decomposition on the held completed K95 operator. Revive01–03 only with a bounded extension naming native Omega/chi and boundary realization, or a supplied derived state/transfer tuple. No repeated nullity, ruler or stationary-seed search.",
+          "recorded_kill": null,
+          "sha256": "71d1dda448a866de233d556d7c4be0e4029e0d99d98ae5b2575c3a4daf43ff14"
+        },
+        {
+          "path": "lab/process/dirac-residual-boundary.json",
+          "selector": "/scientific_payload/three_state/RULED_OUT",
+          "line": null,
+          "statement": "Null acceleration rows as a sufficient first-class/gauge proof; unrestricted natural lift as a boundary-preserving action on the stated fixed generic regulator.",
+          "status": "RULED OUT (class)",
+          "three_state": "RULED OUT",
+          "status_basis": "explicit owner three-state field",
+          "recorded_acceptance": "accepted_internal_T1_formal_bulk",
+          "recorded_basis_revision": "87f68ee9a2970196ac1ac77c7de0f76f79c7442c",
+          "recorded_scope": "GU* K95 own-wedge stationary large-coupling branch, native-volume compact nonnull fixed product regulator; formal highest temporal coefficients and bounded base-spatial frequencies; no completed Hamiltonian boundary problem.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Own-wedge natural geometry and action are not a selected physical boundary/current or a transfer to the printed/completed-fermion operator."
+          },
+          "report": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+          "recorded_next_test_or_revival": "Physical-state wave3/3 exhausted, full derivation unfinished. Existing next eligible ordinary priority11 is one lower-term/Lichnerowicz decomposition on the held completed K95 operator. Revive01–03 only with a bounded extension naming native Omega/chi and boundary realization, or a supplied derived state/transfer tuple. No repeated nullity, ruler or stationary-seed search.",
+          "recorded_kill": null,
+          "sha256": "71d1dda448a866de233d556d7c4be0e4029e0d99d98ae5b2575c3a4daf43ff14"
+        },
+        {
+          "path": "lab/process/dirac-residual-boundary.json",
+          "selector": "/scientific_payload/three_state/UNDETERMINED",
+          "line": null,
+          "statement": "Native Omega/chi and full boundary constraint chain, physical tilt/trace classification, positivity and printed/fermion transfer.",
+          "status": "OPEN",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "explicit owner three-state wording",
+          "recorded_acceptance": "accepted_internal_T1_formal_bulk",
+          "recorded_basis_revision": "87f68ee9a2970196ac1ac77c7de0f76f79c7442c",
+          "recorded_scope": "GU* K95 own-wedge stationary large-coupling branch, native-volume compact nonnull fixed product regulator; formal highest temporal coefficients and bounded base-spatial frequencies; no completed Hamiltonian boundary problem.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Own-wedge natural geometry and action are not a selected physical boundary/current or a transfer to the printed/completed-fermion operator."
+          },
+          "report": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+          "recorded_next_test_or_revival": "Physical-state wave3/3 exhausted, full derivation unfinished. Existing next eligible ordinary priority11 is one lower-term/Lichnerowicz decomposition on the held completed K95 operator. Revive01–03 only with a bounded extension naming native Omega/chi and boundary realization, or a supplied derived state/transfer tuple. No repeated nullity, ruler or stationary-seed search.",
+          "recorded_kill": null,
+          "sha256": "71d1dda448a866de233d556d7c4be0e4029e0d99d98ae5b2575c3a4daf43ff14"
+        }
+      ],
       "evidence_complete": true,
       "statement": [
-        "UNVERIFIED: no candidate or statement cited in this query; no repository-wide absence claim."
+        "Formal bulk canonical shift, exact lower-block secondary formula, integrated native six-pair regular subblock on native-volume compact patches, and four-row residual formula.",
+        "No new physical exclusion; reused primary-nullity-is-gauge inference remains ruled out.",
+        "Remaining Dirac chain and boundary realization, physical tilt/trace status, fermion/current transfer and positive state space.",
+        "Formal exact Xi=0 under native naturality/order hypotheses; exact preservation equations; generic fixed-regulator non-preservation.",
+        "Null acceleration rows as a sufficient first-class/gauge proof; unrestricted natural lift as a boundary-preserving action on the stated fixed generic regulator.",
+        "Native Omega/chi and full boundary constraint chain, physical tilt/trace classification, positivity and printed/fermion transfer."
       ],
-      "status": "OPEN",
+      "status": "MIXED — read scope",
       "three_state": [
+        "ESTABLISHED",
+        "RULED OUT",
         "NOT MODELED / UNDETERMINED"
       ],
-      "evidence_flag": "UNVERIFIED",
-      "cross_references": []
+      "evidence_flag": "CITED",
+      "cross_references": [
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/dirac_integrated_chain_2026_12_03/evidence"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/dirac_residual_boundary_2026_12_03/evidence"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/8"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/9"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/35/evidence"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/47/evidence"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/2"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/3"
+        }
+      ]
     },
     {
       "id": "L2.3",
@@ -2983,7 +3276,7 @@
       "depends_on": [
         "L3.4"
       ],
-      "query_note": "Type/feasibility audit only; native squared-operator/curvature identification remains unverified.",
+      "query_note": "The exact shape/frozen SE-family diagnostic is now owned. Full covariant Lichnerowicz identification and physical admitted stability remain open; frozen nonscalar remainder is not scalar R/4.",
       "track": "GU*",
       "query_role": "hypothesis",
       "evidence": [
@@ -3055,6 +3348,66 @@
           "recorded_next_test_or_revival": "Rank first-order interacting Dirac quotient deformation against native current/real-graph extraction and existing nonlinear CW/gravity alternatives; no new norm ansatz under already-excluded premises.",
           "recorded_kill": null,
           "sha256": "b1b8e0ee14baf401ae119be5dfd79aed68d04445524066888253794c3d48793a"
+        },
+        {
+          "path": "lab/process/fermion-lower-decomposition.json",
+          "selector": "/scientific_payload/three_state/ESTABLISHED",
+          "line": null,
+          "statement": "Exact native shape split, positive SE-family second moment and opposite-partner frozen square; both real-part signs on unrestricted homogeneous frozen coefficients.",
+          "status": "OWNED (at scope)",
+          "three_state": "ESTABLISHED",
+          "status_basis": "explicit owner three-state field",
+          "recorded_acceptance": "accepted_internal_T1_coefficient_family",
+          "recorded_basis_revision": "724087fab200182a2803202268978e4b38c53c22",
+          "recorded_scope": "GU* K95 E1920 completed coefficient member; same-metric split/density fixed; only real SE coefficient varies, unrestricted homogeneous frozen complex coefficient space. Shape deletions are algebraic controls, not admitted backgrounds.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "The held completed arrow family and frozen coefficient spectrum do not select a physical action, state domain or bar; a covariant change can alter C."
+          },
+          "report": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+          "recorded_next_test_or_revival": "Priority11 single wave consumed. Counter223 is LC; active BET-COSMOLOGY has11 runs left versus10 each for the other bets, so advance it under existing native admission-premise gates. Shared physical-state packet remains3/3 used; no extension. Full covariant explanation needs specified differentiated coefficients, connection extension/frame commutators and domain.",
+          "recorded_kill": null,
+          "sha256": "180ffd84e648787d683bafdc63727488e01ca37486474def5215235cf03650bf"
+        },
+        {
+          "path": "lab/process/fermion-lower-decomposition.json",
+          "selector": "/scientific_payload/three_state/RULED_OUT",
+          "line": null,
+          "statement": "SE-coefficient-only stabilization with C and other arrows fixed; scalar R/4 identity for the frozen nonscalar remainder. Neither is a source or physical-domain kill.",
+          "status": "RULED OUT (class)",
+          "three_state": "RULED OUT",
+          "status_basis": "explicit owner three-state field",
+          "recorded_acceptance": "accepted_internal_T1_coefficient_family",
+          "recorded_basis_revision": "724087fab200182a2803202268978e4b38c53c22",
+          "recorded_scope": "GU* K95 E1920 completed coefficient member; same-metric split/density fixed; only real SE coefficient varies, unrestricted homogeneous frozen complex coefficient space. Shape deletions are algebraic controls, not admitted backgrounds.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "The held completed arrow family and frozen coefficient spectrum do not select a physical action, state domain or bar; a covariant change can alter C."
+          },
+          "report": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+          "recorded_next_test_or_revival": "Priority11 single wave consumed. Counter223 is LC; active BET-COSMOLOGY has11 runs left versus10 each for the other bets, so advance it under existing native admission-premise gates. Shared physical-state packet remains3/3 used; no extension. Full covariant explanation needs specified differentiated coefficients, connection extension/frame commutators and domain.",
+          "recorded_kill": null,
+          "sha256": "180ffd84e648787d683bafdc63727488e01ca37486474def5215235cf03650bf"
+        },
+        {
+          "path": "lab/process/fermion-lower-decomposition.json",
+          "selector": "/scientific_payload/three_state/UNDETERMINED",
+          "line": null,
+          "statement": "Full covariant Lichnerowicz explanation, physical admitted-domain stability, positive current/norm and lower-term growth in physical units.",
+          "status": "OPEN",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "explicit owner three-state wording",
+          "recorded_acceptance": "accepted_internal_T1_coefficient_family",
+          "recorded_basis_revision": "724087fab200182a2803202268978e4b38c53c22",
+          "recorded_scope": "GU* K95 E1920 completed coefficient member; same-metric split/density fixed; only real SE coefficient varies, unrestricted homogeneous frozen complex coefficient space. Shape deletions are algebraic controls, not admitted backgrounds.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "The held completed arrow family and frozen coefficient spectrum do not select a physical action, state domain or bar; a covariant change can alter C."
+          },
+          "report": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+          "recorded_next_test_or_revival": "Priority11 single wave consumed. Counter223 is LC; active BET-COSMOLOGY has11 runs left versus10 each for the other bets, so advance it under existing native admission-premise gates. Shared physical-state packet remains3/3 used; no extension. Full covariant explanation needs specified differentiated coefficients, connection extension/frame commutators and domain.",
+          "recorded_kill": null,
+          "sha256": "180ffd84e648787d683bafdc63727488e01ca37486474def5215235cf03650bf"
         }
       ],
       "evidence_complete": true,
@@ -3108,14 +3461,24 @@
             "statement": "For the declared Riemannian spin-c Dirac operator, the square is a connection Laplacian plus a scalar/twisting-curvature endomorphism. This clarifies operator types; its positivity theorem is not transferred to K95.",
             "bridge_status": "Absent for completed GU E1920; pseudo-Riemannian signs, operator normalization and physical domain must be supplied."
           }
-        }
+        },
+        "Exact native shape split, positive SE-family second moment and opposite-partner frozen square; both real-part signs on unrestricted homogeneous frozen coefficients.",
+        "SE-coefficient-only stabilization with C and other arrows fixed; scalar R/4 identity for the frozen nonscalar remainder. Neither is a source or physical-domain kill.",
+        "Full covariant Lichnerowicz explanation, physical admitted-domain stability, positive current/norm and lower-term growth in physical units."
       ],
-      "status": "CANDIDATE",
+      "status": "MIXED — read scope",
       "three_state": [
-        "NOT MODELED / UNDETERMINED"
+        "NOT MODELED / UNDETERMINED",
+        "ESTABLISHED",
+        "RULED OUT"
       ],
       "evidence_flag": "CITED",
       "cross_references": [
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/fermion_lower_decomposition_2026_12_03/evidence"
+        },
         {
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
@@ -3135,6 +3498,21 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/layer_aware_observer_synthesis_2026_11_29/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/13"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/63/evidence"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/6"
         }
       ]
     },
@@ -3807,7 +4185,7 @@
         "L4.1",
         "L5.4"
       ],
-      "query_note": "Local and joint positivity are compatible requirements, not exclusive layers. L2.1 is needed only for a proposed BRST implementation, not every positive-state route.",
+      "query_note": "Local and joint positivity are compatible requirements, not exclusive layers. The held unrestricted pointwise energy exclusion does not exclude all restricted/quotient/nonlocal norms. LC graph-current comparison remains unabsorbed ledger evidence. L2.1 is needed only for a proposed BRST implementation, not every positive-state route.",
       "track": "GU*",
       "query_role": "hypothesis",
       "evidence": [
@@ -3839,6 +4217,23 @@
           },
           "recorded_kill": "A joint-kernel vector with nonzero output excludes that declared information cover. A forced negative Gram direction excludes a positive extension preserving those local restriction forms; neither excludes global indefinite states or all observer architectures.",
           "sha256": "c237c77a1d75fe9b31e5635ccc4dd07d4f95f7baf40b7e5fc6e7e1ca99c0e50b"
+        },
+        {
+          "path": "lab/process/positivity-gate.json",
+          "selector": "/principal",
+          "line": null,
+          "statement": "FALSIFIED in class: positive local conserved full-ambient-core energy at held base time, N10 squared=-I/2. Restricted/nonlocal physical domains not covered.",
+          "status": "UNVERIFIED",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "no supported acceptance/three-state declaration",
+          "recorded_acceptance": "INTERNAL_STRUCTURAL_ONLY",
+          "recorded_basis_revision": "306982db537ffa3861e4ab42ad3bad66a64a4641",
+          "recorded_scope": "GU* K95 primary-minus; held same-metric connection geometry and unit-channel-weight completed E1920 operator. Exploratory classes and decisive ceilings are stated separately below.",
+          "source_bridge": null,
+          "report": "explorations/conditional-build/positivity-gate-2026-12-03.md",
+          "recorded_next_test_or_revival": null,
+          "recorded_kill": null,
+          "sha256": "6d69492a58ba1164be9b5a61193889b71dc318665e59bd2225a4bb4f5a923567"
         },
         {
           "path": "lab/process/joint-record-transfer.json",
@@ -3881,6 +4276,7 @@
       "evidence_complete": true,
       "statement": [
         "Auxiliary moving Jordan-positive planes with common spectator overlap have no positive extension preserving all local restriction forms; global indefinite state exists. Separate continuous rho Gram control; no native discrete/cohomological class.",
+        "FALSIFIED in class: positive local conserved full-ambient-core energy at held base time, N10 squared=-I/2. Restricted/nonlocal physical domains not covered.",
         "UNDETERMINED; no PDE domain, current descent, physical record, CW, positivity or finality result",
         "RULED OUT common nonzero phase and positive-definite coefficient pairing for both quadratures on all1536 shared coordinates"
       ],
@@ -3916,6 +4312,11 @@
           "owner": "matrix",
           "path": "lab/process/action-constraint-matrix.json",
           "pointer": "/bet_2plus1_graph_current_reality_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/positivity_gate_2026_12_03/evidence"
         },
         {
           "owner": "progress",
@@ -3978,6 +4379,31 @@
           "pointer": "/bet_2plus1_graph_current_reality_2026_12_01/evidence/1"
         },
         {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/30"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/LC_nonabsorption/0"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/45/evidence"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/63/evidence"
+        },
+        {
           "owner": "versionless delta (pending)",
           "path": "lab/process/conditional-evidence-deltas/gu-joint-view-cover-2026-11-29.json",
           "pointer": "/result_refs/0"
@@ -3986,6 +4412,11 @@
           "owner": "versionless delta (pending)",
           "path": "lab/process/conditional-evidence-deltas/gu-joint-view-cover-2026-11-29.json",
           "pointer": "/result_refs/1"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/21"
         }
       ]
     },
@@ -4254,7 +4685,7 @@
       "depends_on": [
         "L4.1"
       ],
-      "query_note": "",
+      "query_note": "Coefficient CTP survives fixed initial data and terminal gluing, with inverse-versus-adjoint gap. Green/repair results retain fixed bar, density, geometry and readouts; physical current/positivity remains open.",
       "track": "GU*",
       "query_role": "owned result",
       "evidence": [
@@ -4401,6 +4832,63 @@
           "recorded_next_test_or_revival": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
           "recorded_kill": null,
           "sha256": "b8f85a3fa92edb200d9350bdf62223a36a87d3bd929b62bef19e3c5cb8f69fb9"
+        },
+        {
+          "path": "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+          "selector": "/actual_delta",
+          "line": null,
+          "statement": "A plus-branch variation reproduces the initial-dual insertion current; coefficient-level causality and formal variational origin survive, while physical reality and positivity remain incomplete.",
+          "status": "UNVERIFIED",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "no supported acceptance/three-state declaration",
+          "recorded_acceptance": "exploration",
+          "recorded_basis_revision": "50bc4e22a3be24bb5caf3fc4b9831e9eb55a44e2",
+          "recorded_scope": "Invertible coefficient propagators with a common composition domain, fixed initial row and column, and the owned MJ=I graph chart where P_t is invertible. No constructed ambient or coupled CW domain, physical adjoint or quantum state.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "The independent-bar source grammar permits separate row and column variables, but does not select doubled histories, their gluing, a physical bar or the required domain."
+          },
+          "report": null,
+          "recorded_next_test_or_revival": null,
+          "recorded_kill": "Failure of the branch variation, common-domain composition or causal insertion identity closes this comparator at that scope; no SOURCE verdict follows.",
+          "sha256": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa"
+        },
+        {
+          "path": "lab/process/native-ambient-green.json",
+          "selector": "/physical_bar",
+          "line": null,
+          "statement": "INCOMPLETE: equation-level multipliers, other bars/references and restricted admitted domains remain unclassified.",
+          "status": "UNVERIFIED",
+          "three_state": "NOT MODELED / UNDETERMINED",
+          "status_basis": "no supported acceptance/three-state declaration",
+          "recorded_acceptance": "INTERNAL_STRUCTURAL_ONLY",
+          "recorded_basis_revision": "a41c6669a1558fd49c57ea5b14adee437e4aeccc",
+          "recorded_scope": "K95 primary-minus full E1920 completed operator, unit channel weights, metric-spin split reference F=U=0 with B_n=0 and density first jet df=H, constant direct scalar relative weight; local ambient compact-support formal identity. Not a global closed-domain or physical-current classification.",
+          "source_bridge": null,
+          "report": "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+          "recorded_next_test_or_revival": null,
+          "recorded_kill": null,
+          "sha256": "55041fdde4d371f10bd09f656a52ac2220eecacaa46fb401137c32ef322a1824"
+        },
+        {
+          "path": "lab/process/native-repair-response.json",
+          "selector": "/scientific_payload/actual_delta",
+          "line": null,
+          "statement": "F deltaG J has coefficient -3/64 on gamma09, so the fixed observed response changes at first time derivative. Actual first John source responses differ under both frozen and recomputed correction conventions.",
+          "status": "OWNED (at scope)",
+          "three_state": "ESTABLISHED at recorded grade",
+          "status_basis": "accepted owner, exact quoted field; no stronger interpretation",
+          "recorded_acceptance": "accepted_internal_T1",
+          "recorded_basis_revision": "af83b81fc91ebc64ecf1219032a16b9f1072ec79",
+          "recorded_scope": "K95 completed base-space E1920 member at the held section geometry, primary-minus B0, density and principal symbols. Same F/M readouts, initial embedding J, actual first John quadrature labels; smooth common differentiation core. Delta/2 is the already-owned unselected control.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Source does not select this completed K95 member, physical domain, bar or readout. No K77 or source-GU transfer."
+          },
+          "report": "explorations/conditional-build/native-repair-response-2026-12-03.md",
+          "recorded_next_test_or_revival": "Delta/2 fixed-observable control closed. Remaining packet steps gated on a separately authenticated physical domain/dual/current/variation/endpoint tuple and physical family grading; do not reopen arbitrary bar variants. Resume ordinary supplied-input source-required selection; no LC due until count211.",
+          "recorded_kill": null,
+          "sha256": "92f87e6e4de9ba507f9fb9d04b7d1da9d2ddd9638d366f13187929b0996e2a07"
         }
       ],
       "evidence_complete": true,
@@ -4437,12 +4925,16 @@
           "fixed_frame_graph": "RULED OUT invariance for all small times; first defect rank24 and second rank21 on the first kernel.",
           "algebraic_covariant_survivor": "ESTABLISHED simultaneous matrix conjugation restores covariance; native geometry realization NOT MODELED / UNDETERMINED.",
           "physical_section_pushability": "UNDETERMINED physical mode, dimensional stiffness, SM coupling and positive-energy drive; same joint physical tuple required."
-        }
+        },
+        "A plus-branch variation reproduces the initial-dual insertion current; coefficient-level causality and formal variational origin survive, while physical reality and positivity remain incomplete.",
+        "INCOMPLETE: equation-level multipliers, other bars/references and restricted admitted domains remain unclassified.",
+        "F deltaG J has coefficient -3/64 on gamma09, so the fixed observed response changes at first time derivative. Actual first John source responses differ under both frozen and recomputed correction conventions."
       ],
       "status": "MIXED — read scope",
       "three_state": [
         "ESTABLISHED at recorded grade",
-        "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED"
+        "ESTABLISHED; RULED OUT; NOT MODELED / UNDETERMINED",
+        "NOT MODELED / UNDETERMINED"
       ],
       "evidence_flag": "CITED",
       "cross_references": [
@@ -4465,6 +4957,11 @@
           "owner": "matrix",
           "path": "lab/process/action-constraint-matrix.json",
           "pointer": "/priority_direction_history/native_boundary_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/priority_direction_history/admission_priorities_2026_12_03/evidence/2"
         },
         {
           "owner": "matrix",
@@ -4525,6 +5022,16 @@
           "owner": "matrix",
           "path": "lab/process/action-constraint-matrix.json",
           "pointer": "/native_joint_current_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_ambient_green_2026_12_03/evidence"
+        },
+        {
+          "owner": "matrix",
+          "path": "lab/process/action-constraint-matrix.json",
+          "pointer": "/native_repair_response_2026_12_03/evidence"
         },
         {
           "owner": "progress",
@@ -4640,6 +5147,101 @@
           "owner": "progress",
           "path": "lab/process/falsification-progress-map.json",
           "pointer": "/native_joint_current_2026_12_01/evidence/1"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/0"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/7"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/17"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/18"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/19"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/22"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/25"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/26"
+        },
+        {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/LC_nonabsorption/0"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/45/evidence"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/57/evidence"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/63/evidence"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/1"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/9"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/10"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/11"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/14"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/17"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/18"
         }
       ]
     },
@@ -6824,6 +7426,16 @@
           "pointer": "/native_joint_current_2026_12_01/evidence/1"
         },
         {
+          "owner": "progress",
+          "path": "lab/process/falsification-progress-map.json",
+          "pointer": "/ledger_currency_2026_12_03/result_refs/25"
+        },
+        {
+          "owner": "physics ledger",
+          "path": "lab/process/conditional-physics-ledger-v0.265.json",
+          "pointer": "/rows/63/evidence"
+        },
+        {
           "owner": "versionless delta (pending)",
           "path": "lab/process/conditional-evidence-deltas/gu-compact-invariant-state-2026-11-29.json",
           "pointer": "/result_refs/0"
@@ -6832,6 +7444,11 @@
           "owner": "versionless delta (pending)",
           "path": "lab/process/conditional-evidence-deltas/gu-compact-invariant-state-2026-11-29.json",
           "pointer": "/result_refs/1"
+        },
+        {
+          "owner": "versionless delta (integrated)",
+          "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
+          "pointer": "/result_refs/17"
         }
       ]
     },
@@ -10239,17 +10856,35 @@
     "explorations/conditional-build/compact-invariant-state-2026-11-29.md": {
       "sha256": "57676fde56e56447a6cf5c0ef90788ad756045c40189a6167e590fb63d686966"
     },
+    "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md": {
+      "sha256": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa"
+    },
     "explorations/conditional-build/cubic-global-check-2026-11-28.md": {
       "sha256": "3870193fc37f4f94080b7f40b1db83298578ccd6c418934e9b3814fca5a94d52"
     },
     "explorations/conditional-build/cw-state-lifting-2026-11-28.md": {
       "sha256": "6f9962ff7647be6c0dfc1b6ee0ec0f4502992529d4843ccfb0d2096e1bff3690"
     },
+    "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": {
+      "sha256": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94"
+    },
+    "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md": {
+      "sha256": "aaefbff77056f4358742e751456cbfa761c12d5f1767bb81407380a369b06be3"
+    },
     "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md": {
       "sha256": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268"
     },
     "explorations/conditional-build/fermion-instability-origin-2026-11-29.md": {
       "sha256": "4fd442f20c9a23885c367753330d4d81b6e707d338b2f5efb8bf4a30df81d55c"
+    },
+    "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md": {
+      "sha256": "2f3be43b24049f796f502f3252d74eb1bacc03f65d6ebad6083416075197746f"
+    },
+    "explorations/conditional-build/john-cubic-continuation-2026-12-03.md": {
+      "sha256": "b12f35e83505afd70879f85901e8bebf26eef7b7ad32053d25386e675fba3a4d"
+    },
+    "explorations/conditional-build/john-nonlinear-family-2026-12-03.md": {
+      "sha256": "c856c6d1f832a21336e357a0ba10180f5ef5c1cb2b6f31f2b77004c06b77d338"
     },
     "explorations/conditional-build/john-packet-deformation-2026-11-30.md": {
       "sha256": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4"
@@ -10275,6 +10910,9 @@
     "explorations/conditional-build/moving-view-current-2026-11-29.md": {
       "sha256": "d1f24bad638b5183b0108a9ec5bb7cde278bbcb3491ea8763b2ffe094d41ab55"
     },
+    "explorations/conditional-build/native-ambient-green-2026-12-03.md": {
+      "sha256": "5f3d3037c3ce5b471f434a78c957c02d90d463d626669ba208f7fd0d95b02018"
+    },
     "explorations/conditional-build/native-boundary-causality-2026-12-01.md": {
       "sha256": "3a4f78ad24cece2954e26ee167411f598f412d6902366b76b86e3d0a28bda650"
     },
@@ -10287,11 +10925,17 @@
     "explorations/conditional-build/native-joint-current-2026-12-01.md": {
       "sha256": "f5f8137bab736f8014185d15899ebc9c6ca11a55e46517706f6cb1b635fa4f60"
     },
+    "explorations/conditional-build/native-repair-response-2026-12-03.md": {
+      "sha256": "2a033a2b0185baa84f3f92472438cdb6859cbb87bd67a2e0006b01ec48247df2"
+    },
     "explorations/conditional-build/observer-polarization-2026-11-29.md": {
       "sha256": "a483f851d62f6bbc914febccdf3e2552f34a6896d5847e7c65fcd53c3aeb157e"
     },
     "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md": {
       "sha256": "2b0586dd4d4d90cf981dd8e057abf497acba86df59b05f64dcc802e3ee10461e"
+    },
+    "explorations/conditional-build/positivity-gate-2026-12-03.md": {
+      "sha256": "8cf5fbdc4eebf3bdbf6e7b5620e851aad6a40323d63454b2e83218f9cfa2af77"
     },
     "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md": {
       "sha256": "11af55f60103515379f33a6f46d3dd9b2234249ff0c43df11264846f70d657a2"
@@ -10315,7 +10959,7 @@
       "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031"
     },
     "lab/methods/research-evidence-contract-v1.0.json": {
-      "sha256": "97056c6c26e42b01695a41813f7c97539a4b7aa9c7f0f28ff84871282d785c89"
+      "sha256": "0e9c60ac1223e1666bd767fed02ab0b8e08ccdafd552ed05984b34b87fd8b1ec"
     },
     "lab/process/action-constraint-matrix.json": {
       "sha256": "8e310ef6a08681cb69d1bcfbd780d50c61126f202b9e2fc504bdf91f01f5f907"
@@ -10367,6 +11011,9 @@
     },
     "lab/process/conditional-evidence-deltas/gu-kinematic-comparison-2026-11-28.json": {
       "sha256": "ec61f35c6bbc6bb2001b03b72f5d1f8d17d0f5a1c5a085794300009247a77243"
+    },
+    "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json": {
+      "sha256": "b31929f88370d58b1583e627ea01a9e77208c13ec781e4cffb8d267522a00bae"
     },
     "lab/process/conditional-evidence-deltas/gu-ledger-kill-typing-2026-08-23.json": {
       "sha256": "aa2c4e85f8f9f5ad4a8d0c814091496a89f96f1ed60697a0a113362d8db513d6"
@@ -10486,10 +11133,10 @@
       "sha256": "c39db847f8acaeb3c184aaede083777070778ee1a28004b1eb5922164b53299f"
     },
     "lab/process/conditional-evidence-deltas/index.json": {
-      "sha256": "f1f8b77c283760baf8c82d33af8fd26934c6782e3bf2b87f998b66d228a47daa"
+      "sha256": "ec71a7a3492bfd575b0b9733720114261a352ab9e9ae69bf8961b139ff706085"
     },
-    "lab/process/conditional-physics-ledger-v0.264.json": {
-      "sha256": "be6090be51573044976129e49317a5cd6f726a05c4d583c36420095046093384"
+    "lab/process/conditional-physics-ledger-v0.265.json": {
+      "sha256": "514bd13e5da4950fd769c719c6828c0d0b9bf93d951d2525b7d8dcfa30b1fd2a"
     },
     "lab/process/cubic-global-check.json": {
       "sha256": "9fb46ad811aec32997590f2665d9469488a5b887d797d410d9bce3a628b45cc8"
@@ -10503,14 +11150,29 @@
     "lab/process/cw-state-lifting.json": {
       "sha256": "ac34acfeecd3ac06c4a12235ab40a0a859752df38f5cdd31d3714a554f3280b3"
     },
+    "lab/process/dirac-integrated-chain.json": {
+      "sha256": "905742ce74f93a163a7e35a19a540d2a8df49336d75ee9573adf2a20af434035"
+    },
+    "lab/process/dirac-residual-boundary.json": {
+      "sha256": "71d1dda448a866de233d556d7c4be0e4029e0d99d98ae5b2575c3a4daf43ff14"
+    },
     "lab/process/dirac-threshold-memory.json": {
       "sha256": "e82ba1156c1977bcbaceb4c733f5ba108d14fe994f0e7d8800511650f36b3988"
     },
     "lab/process/falsification-progress-map.json": {
-      "sha256": "72104ad2a1f679076b973adc86d7db69d7e97a1e886708141b3d1f2a4fa36861"
+      "sha256": "e0d03a1823383b148cc1bdfcf3f0ece5e059a3f248aa7a18152988f3c507b22d"
     },
     "lab/process/fermion-instability-origin.json": {
       "sha256": "7ec419ccf691b52bd9643681c355180d7d17aee17da568204db9cefbfad9a808"
+    },
+    "lab/process/fermion-lower-decomposition.json": {
+      "sha256": "180ffd84e648787d683bafdc63727488e01ca37486474def5215235cf03650bf"
+    },
+    "lab/process/john-cubic-continuation.json": {
+      "sha256": "7f7c2279d46230d34cf68bd2ed27cb650c606f8b058d4a64341b6c2f16dbec36"
+    },
+    "lab/process/john-nonlinear-family.json": {
+      "sha256": "f8cce03f41b0d9eb23fa98d26ee8f16b20031dcccf83c724c36b0813540f489d"
     },
     "lab/process/john-packet-deformation.json": {
       "sha256": "3aa7e15f11fda08b2b340e877daf657166a241b6920830128b25cfd258894457"
@@ -10539,6 +11201,9 @@
     "lab/process/moving-view-current.json": {
       "sha256": "03695ac34ca83c0832d48b9652524d0c3fbe09c5124e05ebd5805916bd74c437"
     },
+    "lab/process/native-ambient-green.json": {
+      "sha256": "55041fdde4d371f10bd09f656a52ac2220eecacaa46fb401137c32ef322a1824"
+    },
     "lab/process/native-boundary-causality.json": {
       "sha256": "93e426abc6ebe7dbea4587f7614542e347c1dab39395413c73ad8598cdbb13f9"
     },
@@ -10551,11 +11216,17 @@
     "lab/process/native-joint-current.json": {
       "sha256": "b8f85a3fa92edb200d9350bdf62223a36a87d3bd929b62bef19e3c5cb8f69fb9"
     },
+    "lab/process/native-repair-response.json": {
+      "sha256": "92f87e6e4de9ba507f9fb9d04b7d1da9d2ddd9638d366f13187929b0996e2a07"
+    },
     "lab/process/observer-polarization.json": {
       "sha256": "6d30148457050ec700a789abc9a14ea008251b11878272322c604a9fb4de3f1e"
     },
     "lab/process/ph04-constraint-map-feasibility.json": {
       "sha256": "82ad199177c96a6bebd1d9b90e248e908f73d8ff13e8806399c30b5532875dad"
+    },
+    "lab/process/positivity-gate.json": {
+      "sha256": "6d69492a58ba1164be9b5a61193889b71dc318665e59bd2225a4bb4f5a923567"
     },
     "lab/process/shiab-classification-formalization.json": {
       "sha256": "d610b3e8e157374afca8eb491946b5378f15ef5615db14876eefb9bf4944eaa3"

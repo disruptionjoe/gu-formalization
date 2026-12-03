@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Physics ledger currency, evidence only
+
+[Ledger v0.265](lab/process/conditional-physics-ledger-v0.265.json) · [Audit and non-updates](explorations/conditional-build/conditional-physics-ledger-v0.265.md). Mapped 34 dated result owners and eight process/registry surfaces. Five rows gain scoped evidence: LT-GR1, LT-GR5, LT-GR6b, LT-SM3, LT-SM8. All 88 active targets / 91 records and 33 SAME / 22 DIFFERS / 31 NEEDS / 2 OVER_DETERMINED remain unchanged. Seven LC owners are inventory-only pending the prescribed B rederivation.
+
+Full physical state/current/positivity, boundary constraint classification and SOURCE bridges remain UNDETERMINED. Existing local exclusions and geometric/analytic survivors retain their exact owner scopes. Six stale rule-layer queries now cite later owners, without new acceptance. Documentary reviews and reconciliation/currency checks apply; no new physics theorem or scientific credit. SOURCE verdicts, pillar grades, choice budget, counters, priorities and cadence are unchanged; the exhausted physical-state packet is not reopened.
+
 ## 2026-12-03 — Protocol-layer hypotheses preserved (process only)
 
 [Registry](explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md) · [Criteria and read-only dispositions](lab/process/protocol-layer-mechanisms-2026-12-03.md). All 17 PL/NI labels remain UNDETERMINED comparator hypotheses. PL2 aliases D2, NI7 aliases PL7, and W3-d/NI10 aliases task E. Binding-selection criteria attach to 04; derived positivity and separate native record-merge checks attach to 03. Other ideas have explicit revival triggers.
