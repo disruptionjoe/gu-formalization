@@ -1,0 +1,45 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "LB-CLASS",
+  "basis_revision": "ddc0c80f2ba0036045d4dbf8ddd28dd147581be9",
+  "report": "explorations/conditional-build/john-cubic-continuation-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/john_cubic_continuation_probe.py"
+  ],
+  "certificates": [
+    "lab/process/john-cubic-continuation-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Nonzero cubic fundamental projection rho T, rho109248/235, excludes nonsecular fixed-frequency continuation. Explicit secular and radial phase correction mu9104/235 solve through cubic order; third harmonic solvable.",
+    "class_covered": "K95 selected frozen printed low-Phi kappa12, actual real single-frequency John seed, ordinary finite harmonic coefficient ansatz; separate formal tempered secular survivor.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "No source-selected low-Phi member, nonlinear completion or physical frequency/current."
+    },
+    "next_condition": "A specified nonlinear completion and convergence/uniform remainder estimate before stronger existence or boundedness claims. No arbitrary bar search; ordinary source-required selection and LC cadence preserved.",
+    "observer_readout_premise": "No readout/positive global view imposed. Ambient connection coefficient test.",
+    "property_layer": "Ambient nonlinear admission.",
+    "linkage": "Same actual John histories from graph/current tests; adds cubic phase cost, no physical positivity or record closure.",
+    "close_match": "Secular phase correction as algebraic diagnostic only.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "counter_effect": "209->210 once; LB-CLASS112->113",
+    "steering_origin": "Joe Go; internally selected next-order actual source-history test.",
+    "reuse_delta": "Repeated single-frequency fundamental resonance, distinct from older compact three-packet cubic boundary bound."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_exact_internal_review",
+    "checks": 30,
+    "review": "lab/process/hostile-reviews/2026-12-03-john-cubic-continuation-review.md",
+    "lean": "Lean/GUFormalization/JohnCubicContinuation.lean",
+    "lean_status": "PASS five finite lemmas",
+    "ceiling": "Finite projection/scalar lemmas; full-carrier application relies on owned symbol decomposition; no full PDE Lean claim.",
+    "report_sha256": "b12f35e83505afd70879f85901e8bebf26eef7b7ad32053d25386e675fba3a4d",
+    "probe_sha256": "49c8c0c4d0f8b0d04b235e3c49f98f65987b4b12911a059f8a802b5675cd8389",
+    "certificate_sha256": "be8959dbf68761879fa26be2e36eb5ddb0736aec633a3968c5848b99ddae82e5",
+    "review_sha256": "40dd6546924c02b2b139f5f71aec59d943d81a9692df2640c2b1eceb95e14241",
+    "lean_sha256": "718cc8090eb28c59fe811162f67fa761059b2a22b3e83906ef77087ebd4b0d4b"
+  }
+}

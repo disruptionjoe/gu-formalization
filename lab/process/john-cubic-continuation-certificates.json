@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "checks": 30,
+  "check_names": [
+    "actual first mode",
+    "actual conjugate first mode",
+    "K95 nonnull square36",
+    "mixed quadratic zero",
+    "owned quadratic denominator",
+    "owned quadratic size59",
+    "owned exact quadratic residual",
+    "quadratic conjugate residual",
+    "no full-carrier second harmonic kernel",
+    "zero-frequency operator12I",
+    "actual cubic cyclic identity 1",
+    "cyclic degree exactly3 1",
+    "actual cubic cyclic identity 3",
+    "cyclic degree exactly3 3",
+    "nonzero resonant projection proportional to T",
+    "projected vector eigenvalue minus12",
+    "residue coefficient witness",
+    "spectral projection polynomial",
+    "fundamental regular complement solved",
+    "third harmonic solved",
+    "third harmonic inverse denominator",
+    "secular derivative is12iT",
+    "secular coefficient cancels residue",
+    "regular plus secular fundamental residual",
+    "uniform phase shift real and forced in this ansatz",
+    "shifted-frequency fundamental residual",
+    "negative fundamental cubic reality",
+    "negative third harmonic cubic reality",
+    "conjugate secular residual",
+    "cyclic polynomial not claimed universal"
+  ],
+  "frequency": {
+    "0": "1",
+    "1": "1",
+    "4": "6"
+  },
+  "terms": {
+    "T": 8,
+    "U": 59,
+    "F1": 11,
+    "F3": 11,
+    "R": 8,
+    "V1": 11,
+    "V3": 11
+  },
+  "cyclic_polynomials": {
+    "1": "x*(x**2 - 144)",
+    "3": "x*(x**2 - 1296)"
+  },
+  "rho": "109248/235",
+  "uniform_phase_shift": "9104/235",
+  "residue_witness": {
+    "form_mask": 64,
+    "clifford_blade": 128,
+    "value": "1310976/235"
+  },
+  "scope": "K95 selected frozen printed low-Phi operator kappa12, same real single-frequency John seed. Through cubic only. Full-carrier no regular fixed-frequency continuation uses owned semisimplicity at nonzero eigenvalue. No claim of physical dispersion, global L2, convergence or long-time boundedness.",
+  "probe_sha256": "49c8c0c4d0f8b0d04b235e3c49f98f65987b4b12911a059f8a802b5675cd8389",
+  "dependencies": {
+    "tests/program-focus/native_graph_variation_probe.py": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5"
+  }
+}

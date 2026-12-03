@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Actual John histories acquire a cubic phase correction
+
+[Report](explorations/conditional-build/john-cubic-continuation-2026-12-03.md) · [Evidence](lab/process/john-cubic-continuation.json). The real John family used in graph/current tests has a nonzero cubic fundamental residue (109248/235)T. Fixed-frequency nonsecular continuation is excluded; an explicit secular correction and real radial phase shift9104/235 survive through cubic order. The third harmonic is solvable. This is not all-order convergence, preservation of the exact John range, or a physical frequency prediction.
+
+30 exact checks, five finite Lean lemmas, two specialists and hostile review. One wave209->210; LB-CLASS112->113. Earlier quadratic results remain valid. No source/cell/ledger/pillar/choice-budget change; physical-current gate and bar-search stop remain in force.
+
 ## 2026-12-03 — Half-defect repair changes the observed response
 
 [Report](explorations/conditional-build/native-repair-response-2026-12-03.md) · [Evidence](lab/process/native-repair-response.json). The owned Delta/2 control changes F U J at its first time derivative (gamma09 coefficient−3/64), not just graph coordinates. Actual first John source responses also change under frozen and recomputed correction conventions. The existing mixed-endpoint independent-bar response consequently differs; no physical current or detector identification follows.

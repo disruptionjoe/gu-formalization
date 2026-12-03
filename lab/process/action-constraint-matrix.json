@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 112,
+      "runs": 113,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 209,
+    "count": 210,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9327,5 +9327,12 @@
     "actual_delta": "F deltaG J has coefficient -3/64 on gamma09, so the fixed observed response changes at first time derivative. Actual first John source responses differ under both frozen and recomputed correction conventions.",
     "source_bridge": "conditional K95 member, not physical detector/domain",
     "counter_effect": "208->209 one wave; no other credit"
+  },
+  "john_cubic_continuation_2026_12_03": {
+    "evidence": "lab/process/john-cubic-continuation.json",
+    "tier": "T1",
+    "actual_delta": "Nonzero cubic fundamental projection rho T, rho109248/235, excludes nonsecular fixed-frequency continuation. Explicit secular and radial phase correction mu9104/235 solve through cubic order; third harmonic solvable.",
+    "source_bridge": "Conditional K95 coefficient family, no physical frequency selection",
+    "counter_effect": "209->210 one wave; no other credit"
   }
 }
