@@ -16,6 +16,12 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Protocol-layer hypotheses preserved (process only)
+
+[Registry](explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md) · [Criteria and read-only dispositions](lab/process/protocol-layer-mechanisms-2026-12-03.md). All 17 PL/NI labels remain UNDETERMINED comparator hypotheses. PL2 aliases D2, NI7 aliases PL7, and W3-d/NI10 aliases task E. Binding-selection criteria attach to 04; derived positivity and separate native record-merge checks attach to 03. Other ideas have explicit revival triggers.
+
+Reused findings: the massless/massive gauge change is a finite control, not full lapse/tilt classification; held H13=1/2 does not establish an evolving clock; reviewed CW forms retain a time covector. History monotonicity, boundary edge modes and the lapse–energy map remain UNDETERMINED. T3 documentation/read-only run: no new science credit, counter increment, packet extension, priority change or adopted physical rule. Counter 225 and physical-state budget 3/3 remain unchanged.
+
 ## 2026-12-03 — Music-geometry comparator controls
 
 [Report](explorations/conditional-build/music-geometry-probes-2026-12-03.md) · [Registry](explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md) · [Evidence](lab/process/music-geometry-probes.json). MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi² is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.

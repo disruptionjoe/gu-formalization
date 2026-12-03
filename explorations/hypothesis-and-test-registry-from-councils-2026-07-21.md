@@ -663,3 +663,75 @@ Joe-directed preservation, GU* K95 working premise. Each entry has type **compar
 **Statement:** some physical readouts may be invariant under coordinated setting changes while representation-dependent phases change, compared with DFT magnitudes under pitch transposition. Link: [D1 and02 preservation checklist](../lab/process/map-discipline-signal-diagnostics-2026-12-03.md#1-priority02-preservation-checklist-fixed-before-testing).
 
 **Revival/test:** derived first-class transformations plus their map to F/M/J, CTP and moving graph on a common domain; independently justified invariant form/character decomposition. Determine which named responses, if any, are invariant; magnitude-only observables are not assumed exhaustive. **Kill at scope:** the proposed magnitude changes under the derived transformation or requires a tuned norm/readout. **P2 annotation:** gated UNDETERMINED: zero lapse/tilt acceleration Schur block is not a first-class generator, and native Omega/chi plus boundary realization remain unresolved. No F/M/J gauge invariance or failure has been computed. DFT calibration is literature mathematics only.
+
+## Protocol-layer mechanisms and new-idea register — 2026-12-03
+
+Joe-directed preservation. Track: **GU***; **K95 (9,5)** working premise, source signature unresolved. **Every PL/NI entry is a comparator hypothesis, status UNDETERMINED; zero physical choices adopted.** All 17 labels are retained; PL2 aliases existing D2, NI7 aliases PL7, and W3-d/NI10 aliases task E. No new priority or packet. [Criteria and read-only dispositions](../lab/process/protocol-layer-mechanisms-2026-12-03.md) pin the reviewed owners and primary comparator references. Wave 3 → 02 → 03 ordering is unchanged; the physical-state packet remains 3/3 used with native classification unresolved. Revival means eligibility under the existing queue, not automatic authority to create the missing structure.
+
+### PL1 — Binding state selection
+
+Initial/state selection should not change earlier named responses under allowed future interventions at fixed past. Commitment-scheme binding is the comparator. [CF5](conditional-build/counterfactual-five-2026-12-03.md) demonstrates future-reselected hidden initial data changing an earlier CTP insertion; it does not show signalling with the full past fixed. **Trigger:** priority 04 receives the joint admission/selection map. **Test:** state whether binding is derived, added or unresolved; test the entire selection-plus-response prescription. Equivalent readouts or future restrictions preserving the past are explicit alternatives. **Kill:** a declared same-past admitted intervention changes the earlier response. Missing map is a required GU input, not a chosen binding law.
+
+### PL2 — Finite capacity / upper band limit (alias D2)
+
+**Same hypothesis/test as [D2](../lab/process/map-discipline-signal-diagnostics-2026-12-03.md), not a second requirement.** Candidate finite capacity or upper spectral control, with Shannon/Bekenstein comparators. The indefinite bound r²>kappa²/4 is neither a per-component lower frequency bound nor a capacity. **Trigger/test/kill:** retain D2's source-/action-justified domain, units, amplitude and interaction-preservation criteria. No owned universal upper cap found; this does not make a hard cutoff necessary. Nonlocal/stable-cone alternatives survive; no bound imposed.
+
+### PL3 — Positivity as an inductive invariant with monotone record merge
+
+A derived nonnegative quantity may remain valid under every admitted transition; separately native record merges may form a join-semilattice. **Trigger:** priority 03 supplies a derived constraint/quotient quantity and actual transitions; record subtest waits for native instrument/merge at 15 if needed. **Test:** forward invariance, plus independent merge commutativity/associativity/idempotence, least-upper-bound order and inflationary monotone updates. **Kill:** an admitted transition violates positivity, or a proposed merge violates its fixed order laws. Neither record order nor positivity proves the other; no tuned norm, merge or physical probability is introduced.
+
+### PL4 — Frame-independent admission as a consistent cut
+
+Hypothesis: a native causal-cut formulation could replace time-slice-dependent admission; Chandy–Lamport/Lamport order methods are comparators. **Owned trigger:** [EVE A/B](conditional-build/eve-causal-ab-2026-12-03.md) changes all19 admission under a base boost at fixed clock. **Light disposition:** reviewed fullsystem CW and global lifting retain tau; no causal-order-only reformulation found in those owners. Covariantly transporting tau is not eliminating it. **Revival/test:** a typed cut/order predicate with domain equivalence or stated changed scope, overlap and interaction preservation. **Kill:** same causal data with different slice admission under the proposed equivalence. General hypothesis remains UNDETERMINED.
+
+### PL5 — One-way, redundancy-based record step
+
+Hypothesis: native record formation adds persistent one-way information through redundancy or append-only structure. CTP's U^-1 supplies an invertible coefficient comparison, not a physical record arrow; invertibility alone also does not prove unitarity, time-reversal symmetry or that records are the only possible arrow source. **Trigger:** priority 15/native instrument and physical adjoint. **Test:** causal record formation, stable redundant readouts, quantified information loss/persistence and any openness/continuum/boundary input. **Kill:** record can be altered by allowed future interventions or has no persistence in the declared regime. No finite reversible-to-irreversible inference or erasure count imported.
+
+### PL6 — Native sequential clock (VDF analogue; preserve only)
+
+Hypothesis: a native process has an unavoidable sequential ordering with cheaply verifiable results. **Trigger:** a directly relevant native clock/process and explicit physical resource model, compatible with relativistic access and no readable preferred global ledger. **Test:** derive the sequential obstruction and operational verification map; distinguish computational work from elapsed proper time. **Kill:** dependence on a chosen scheduler/hardware/resource convention rather than native dynamics. No run or clock adoption now.
+
+### PL7 — Randomness as agreement enabler (also NI7; preserve only)
+
+Hypothesis: native stochasticity may enable agreement under a specified asynchronous/partial-view model. FLP is a comparator with deterministic termination/fault assumptions, not a theorem that GU must be random. **Trigger:** native measure/positivity result AND a mapped event, scheduler, fault and agreement problem. **Test:** compare deterministic and randomized admission/termination under the same declared task. **Kill:** no native probability/assumption map or no change in the claimed obstruction. No probabilistic rule adopted.
+
+### NI1 — Bending as clock (York-time analogue)
+
+Hypothesis: a native scalar extracted from section mean curvature provides an intrinsic time. Owned held H_mean=g/2, H13=1/2 is a normal vector/component, not GR slice York time. **Trigger/test:** W3-b when admitted evolving geometry and a covariant scalar identification exist; test monotonicity on the entire declared class. **Kill:** sign reversal or degeneracy defeats the stated clock; constant normalization alone cannot order events. **Now:** history monotonicity UNDETERMINED, no clock claim.
+
+### NI2 — Mass as committed frame
+
+Hypothesis: mass changes the setting/gauge freedom and might supply a native rest-frame datum. **Trigger/test:** W3-a on the same complete action and boundary domain in massless/massive regimes. CF1 already owns a gauge-chain change in its finite control; full lapse/tilt classification is UNDETERMINED, and kappa = 0 is outside the proved large-coupling branch. **Kill:** no corresponding full gauge change or no selected native timelike datum. A massive state can have a rest frame without selecting a preferred spacetime frame; neither follows from the finite constraint count alone.
+
+### NI3 — Entropy as unreconciled boundary settings
+
+Hypothesis: lapse/tilt boundary modes carry relevant information; Donnelly–Freidel edge structures are a comparator. **Trigger:** W3-c boundary completion supplies differentiable generators and boundary symplectic/charge algebra. **Test:** count/type proper-gauge versus charged edge variables; only later add physical state/measure for entropy. **Kill:** proposed edge variables are pure redundancy or absent in the completed declared boundary class. **Now:** edge count UNDETERMINED, not zero; no entropy calculation.
+
+### NI4 — Particles as stable consensus states
+
+Hypothesis: robust redundant gauge-invariant record fixed points could map to particle observables. **Trigger:** priority 15/native record instrument plus a physical state/dynamics dictionary. **Test:** stability, gauge-invariant readout and independent spectral/particle map with actual couplings. **Kill:** fixed record has no stable physical excitation correspondence or only a chosen encoding. No identification of a classical fixed point with a particle now.
+
+### NI5 — Fermions from a twist in the quotient
+
+Hypothesis: the derived observer quotient supports spinorial/twisted data. **Trigger:** MG1 derived reduced space, its actual topology and group action. **Test:** spin/Pin or orbifold-spin lift obstructions and holonomy, then map to the owned fermion representation and statistics. **Kill:** no appropriate lift or representation map in class. Non-simple-connectedness alone neither supplies a spin structure nor derives fermions. No new quotient assumed.
+
+### NI6 — Dark energy as cosmic comma
+
+Hypothesis: native regional-clock transport has a holonomy related to a dark-energy observable. Link MG3; timescape is external comparison only. **Trigger:** native clock/transport loop and physical stress/decoder map. **Test:** compute gauge-invariant holonomy and its independently constrained contribution; distinguish source one-form from metric reduction. **Kill:** mismatch is only clock convention, or no stress/observable consequence follows. No new Lambda law or fit.
+
+### NI7 — Randomness as agreement enabler (alias PL7)
+
+Same hypothesis, status, native-measure trigger and test as PL7. No separate rule, vote, run or requirement count.
+
+### NI8 — Scale hierarchy from number-field units
+
+Hypothesis: arithmetic units from a native resonance construction might constrain a physical scale ratio. Link MG4; retained at lowest priority as requested. **Trigger:** directly relevant new native lattice AND a physical mass/scale/units map. **Test:** derive input-independent ratio predictions across admitted channels. **Kill:** units only relabel a chosen input lattice or cannot fix physical normalization. The phi² boost result is not already a hierarchy mechanism; no run now.
+
+### NI9 — Four dimensions as minimal consistent gluing (preserve only)
+
+Hypothesis: a specified native gluing problem singles out four observed dimensions. **Trigger:** directly relevant dimension-parametrized native family with common consistency and nontriviality criteria. **Test:** compare existence/minimality without assuming four dimensions in the construction. **Kill:** the proposed derivation merely reuses the input X4 or other dimensions also satisfy its criterion. No dimensional scan or new family now.
+
+### NI10 — Rate–load feedback law (W3-d = task E)
+
+Hypothesis: a native lapse/trace constraint ties rate to action-derived local energy/stress, with congestion control as comparator. **Trigger:** evaluated lapse/mixed Omega/chi and boundary-compatible physical density dictionary. **Test:** report the actual relation or gauge freedom; retain trace's split between lapse and spatial blocks. **Kill:** no such relation in the declared completed class or only an imposed controller. **Now:** UNDETERMINED; merged with task E, no separate run or feedback law.
