@@ -7311,6 +7311,36 @@
       "reopen_condition_ref": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Highest formal nullity survives low-order boundary failure; native Omega/chi uncomputed and physical gauge/positivity unresolved. Existing packet budget exhausted, no reset."
+    },
+    {
+      "id": "fermion-lower-decomposition-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+      "tested_statement": "Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c\u00b2/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.",
+      "signature": {
+        "object": "native split-torsion lower operator and real SE coefficient family",
+        "carrier": "GU* K95 E1920 completed coefficient member; same-metric split/density fixed; only real SE coefficient varies, unrestricted homogeneous frozen complex coefficient space. Shape deletions are algebraic controls, not admitted backgrounds.",
+        "convention": "Ordinary complex matrix trace normalized by128; native primary-minus structure; no physical positive pairing.",
+        "class": "GU* K95 E1920 completed coefficient member; same-metric split/density fixed; only real SE coefficient varies, unrestricted homogeneous frozen complex coefficient space. Shape deletions are algebraic controls, not admitted backgrounds.",
+        "premises": [
+          "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+          "explorations/conditional-build/fermion-instability-origin-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_coefficient_family",
+      "status_ref": "lab/process/fermion-lower-decomposition.json",
+      "source_bridge_ref": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/fermion-lower-decomposition-certificates.json",
+        "Lean/GUFormalization/FermionLowerDecomposition.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/fermion_lower_decomposition_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "All-real SE-only control fixes C; no covariant-completion, physical-domain or source kill. Full covariant square needs further jets/connection/domain. Existing priority11 consumed."
     }
   ]
 }

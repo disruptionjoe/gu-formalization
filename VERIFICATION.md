@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Lower growth survives zero southeast coefficient
+
+[Report](explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md) · [Evidence](lab/process/fermion-lower-decomposition.json). Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c²/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.
+
+T1:50 exact checks, five finite Lean lemmas, two specialists and a hostile review. No physical-domain/source-GU kill. Counter222->223, LB122->123; priority11 consumed; physical-state budget stays3/3. LC BET-COSMOLOGY is next by remaining time box. Full covariant square and physical positivity remain UNDETERMINED. No new priority ranking or physical rule.
+
 ## 2026-12-03 — Four-row cancellation; constraint budget closes
 
 [Report](explorations/conditional-build/dirac-residual-boundary-2026-12-03.md) · [Evidence](lab/process/dirac-residual-boundary.json). Native temporal Ward identities force the four-row formal acceleration remainder Xi to vanish exactly; preservation reduces to chi+Omega theta=0. Natural lifts move generic fixed fibre boundaries, so this is not first-class closure.

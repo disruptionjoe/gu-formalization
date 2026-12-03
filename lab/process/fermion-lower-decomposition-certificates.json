@@ -1,0 +1,236 @@
+{
+  "status": "PASS",
+  "checks": 50,
+  "check_names": [
+    "actual native lower reconstruction",
+    "exact three-part sum",
+    "trace shape only mean",
+    "lower square nonscalar",
+    "lower trace zero",
+    "nonempty shape component positive_traceless",
+    "zero trace component positive_traceless",
+    "nonempty shape component tilt",
+    "zero trace component tilt",
+    "nonempty shape component trace",
+    "zero trace component trace",
+    "cross terms cannot be discarded",
+    "time inverse at SE -11/12",
+    "SE lower affine identity -11/12",
+    "time inverse at SE 0",
+    "SE lower affine identity 0",
+    "time inverse at SE 1",
+    "SE lower affine identity 1",
+    "SE does affect lower generator",
+    "exact SE polynomial coefficients",
+    "SE trace affine coefficients zero",
+    "inverse constant polynomial coefficient",
+    "inverse linear polynomial coefficient",
+    "inverse quadratic polynomial coefficient",
+    "exact shape second moment positive_traceless",
+    "exact shape second moment tilt",
+    "exact shape second moment trace",
+    "all cross traces vanish with nonzero cross operators",
+    "first coefficient Bochner identity 1",
+    "first coefficient Bochner identity 2",
+    "first coefficient Bochner identity 3",
+    "first coefficient Bochner identity 4",
+    "first coefficient Bochner identity 5",
+    "first coefficient Bochner identity 6",
+    "first coefficient Bochner identity 7",
+    "first coefficient Bochner identity 8",
+    "first coefficient Bochner identity 9",
+    "first coefficient Bochner identity 10",
+    "first coefficient Bochner identity 11",
+    "first coefficient Bochner identity 12",
+    "first coefficient Bochner identity 13",
+    "full frozen completed-square potential",
+    "full frozen E nonscalar",
+    "tangential frozen potential identity",
+    "tangential first-order mixed term nonzero",
+    "full versus tangential frozen potential differ",
+    "same point C different square control",
+    "shape scaling square 0",
+    "shape scaling square 1/2",
+    "shape scaling square -1"
+  ],
+  "parts": {
+    "positive_traceless": {
+      "Tr_over_128": "0",
+      "Tr_square_over_128": "841/768",
+      "square_scalar": false,
+      "square_witness": {
+        "block": [
+          0,
+          1
+        ],
+        "blade": 3,
+        "coefficient": "913/2304"
+      },
+      "blocks": 46,
+      "grades": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    "tilt": {
+      "Tr_over_128": "0",
+      "Tr_square_over_128": "121/384",
+      "square_scalar": false,
+      "square_witness": {
+        "block": [
+          0,
+          0
+        ],
+        "blade": 0,
+        "coefficient": "121/384"
+      },
+      "blocks": 18,
+      "grades": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    "trace": {
+      "Tr_over_128": "0",
+      "Tr_square_over_128": "-41/256",
+      "square_scalar": false,
+      "square_witness": {
+        "block": [
+          0,
+          1
+        ],
+        "blade": 3,
+        "coefficient": "-11/256"
+      },
+      "blocks": 46,
+      "grades": [
+        0,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "SE_controls": [
+    {
+      "SE": "-11/12",
+      "Tr_L_over_128": "0",
+      "Tr_L2_over_128": "5/4"
+    },
+    {
+      "SE": "0",
+      "Tr_L_over_128": "0",
+      "Tr_L2_over_128": "359/384"
+    },
+    {
+      "SE": "1",
+      "Tr_L_over_128": "0",
+      "Tr_L2_over_128": "503/384"
+    }
+  ],
+  "SE_trace_square_polynomial_c_ascending": [
+    "359/384",
+    "0",
+    "3/8"
+  ],
+  "cross_terms": {
+    "positive_traceless__tilt": {
+      "anticommutator_nonzero": true,
+      "commutator_nonzero": true,
+      "trace_cross_over_128": "0",
+      "anticommutator_witness": {
+        "block": [
+          0,
+          0
+        ],
+        "blade": 1045,
+        "coefficient": "11/192"
+      }
+    },
+    "positive_traceless__trace": {
+      "anticommutator_nonzero": true,
+      "commutator_nonzero": true,
+      "trace_cross_over_128": "0",
+      "anticommutator_witness": {
+        "block": [
+          0,
+          1
+        ],
+        "blade": 8213,
+        "coefficient": "-11/1536"
+      }
+    },
+    "tilt__trace": {
+      "anticommutator_nonzero": true,
+      "commutator_nonzero": true,
+      "trace_cross_over_128": "0",
+      "anticommutator_witness": {
+        "block": [
+          0,
+          0
+        ],
+        "blade": 9219,
+        "coefficient": "11/512"
+      }
+    }
+  },
+  "full_L": {
+    "trace_over_128": "0",
+    "trace_square_over_128": "5/4",
+    "square_witness": {
+      "block": [
+        0,
+        0
+      ],
+      "blade": 0,
+      "coefficient": "89/384"
+    }
+  },
+  "frozen_square": {
+    "formula": "(dt-N.d+L)(dt+N.d-L)=dt^2-sum(da^2/s_a)+sum({N_a,L}da)-L^2",
+    "Bochner_connection": "W_a=-(s_a/2){N_a,L}",
+    "potential": "E=-L^2+sum(W_a^2/s_a)",
+    "L2_sha256": "16b0e398a8a3c1bffcdcd35393451b7913fd430dc024d84be78593e6ad6cbf2e",
+    "E_sha256": "fe30314bb6b1809375274456307ee319f722ddcdc25980cb62480e2eb0da9dae",
+    "tangent_E_sha256": "741aa4139bbd346e24d1fb700c87a4791fa91f5f0a4ae06b911526b2b898c16f",
+    "E_witness": {
+      "block": [
+        0,
+        0
+      ],
+      "blade": 0,
+      "coefficient": "-457/1920"
+    },
+    "first_order_witness": {
+      "block": [
+        0,
+        0
+      ],
+      "blade": 20,
+      "coefficient": "11/48"
+    },
+    "curvature_commutator_12_witness": {
+      "block": [
+        0,
+        0
+      ],
+      "blade": 6,
+      "coefficient": "-385/768"
+    }
+  },
+  "scope": "Exact full E1920 frozen completed member and linear shape-component controls. No full covariant square, physical norm, changed-background stability or new numerical/interval eigenspectrum certificate.",
+  "dependencies": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/native_ambient_green_probe.py": "e0352b2502ffe509634b9cf5fa0f08684a09e75863c9a8cfb4bd4edb9d459424",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "lab/process/fermion-instability-origin-certificates.json": "312a6c6a5c18e06d2a8b4ac1990e7ba23213a3c26cb6117fa7638e75549032d2"
+  },
+  "probe_sha256": "d4ed5b62b1378b2de45173b56db69864bd1f06d764d9a032df13f7cd786e596a"
+}

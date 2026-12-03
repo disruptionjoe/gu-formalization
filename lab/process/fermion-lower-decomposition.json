@@ -1,0 +1,53 @@
+{
+  "status": "accepted_internal_T1_coefficient_family",
+  "program_target": "LB-CLASS",
+  "basis_revision": "724087fab200182a2803202268978e4b38c53c22",
+  "report": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/fermion_lower_decomposition_probe.py"
+  ],
+  "certificates": [
+    "lab/process/fermion-lower-decomposition-certificates.json",
+    "Lean/GUFormalization/FermionLowerDecomposition.lean"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c²/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.",
+    "three_state": {
+      "ESTABLISHED": "Exact native shape split, positive SE-family second moment and opposite-partner frozen square; both real-part signs on unrestricted homogeneous frozen coefficients.",
+      "RULED_OUT": "SE-coefficient-only stabilization with C and other arrows fixed; scalar R/4 identity for the frozen nonscalar remainder. Neither is a source or physical-domain kill.",
+      "UNDETERMINED": "Full covariant Lichnerowicz explanation, physical admitted-domain stability, positive current/norm and lower-term growth in physical units."
+    },
+    "class_covered": "GU* K95 E1920 completed coefficient member; same-metric split/density fixed; only real SE coefficient varies, unrestricted homogeneous frozen complex coefficient space. Shape deletions are algebraic controls, not admitted backgrounds.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The held completed arrow family and frozen coefficient spectrum do not select a physical action, state domain or bar; a covariant change can alter C."
+    },
+    "next_condition": "Priority11 single wave consumed. Counter223 is LC; active BET-COSMOLOGY has11 runs left versus10 each for the other bets, so advance it under existing native admission-premise gates. Shared physical-state packet remains3/3 used; no extension. Full covariant explanation needs specified differentiated coefficients, connection extension/frame commutators and domain.",
+    "signature_specific": "K95-specific native coefficients and shape split. Abstract finite trace/sign reasoning is signature-independent; no K77 rerun.",
+    "observer_readout_premise": "Full indefinite frozen coefficient carrier, no global positive observer, autonomous view or physical quotient.",
+    "property_layer": "Ambient coefficient algebra, not physical energy or admitted history.",
+    "linkage": "Same C links native Green torsion defect, shape contributions and SE-independent positive trace-square; no positive state/current, record or gluing mechanism co-delivered.",
+    "close_match": "Torsionful/twisted Dirac square comparator; frozen algebra established, full covariant map uncomputed.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "222->223; LB122->123; one priority11 diagnostic consumed; physical-state budget remains3/3.",
+    "steering_origin": "Joe Go after724087fab; existing priority11 after shared constraint packet budget.",
+    "budget_disposition": "One diagnostic completed; T1 verification added for exact coefficient-family exclusion, no extra science scan."
+  },
+  "verification": {
+    "tier": "T1",
+    "checks": 50,
+    "lean_lemmas": 5,
+    "review": "lab/process/hostile-reviews/2026-12-03-fermion-lower-decomposition-review.md",
+    "status": "PASS_exact_Lean_and_three_internal_reviews",
+    "ceiling": "Finite polynomial and spectral-sign lemmas are Lean-checked. Native E1920 reconstruction and ordinary matrix trace/spectral identification are exact sparse computation plus reviewed written argument, not a full Lean formalization.",
+    "sha256": {
+      "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md": "2f3be43b24049f796f502f3252d74eb1bacc03f65d6ebad6083416075197746f",
+      "tests/program-focus/fermion_lower_decomposition_probe.py": "d4ed5b62b1378b2de45173b56db69864bd1f06d764d9a032df13f7cd786e596a",
+      "lab/process/fermion-lower-decomposition-certificates.json": "9d8d47c9fca7d505d81578f87b549a092feb80f8cecb8deb1bae83757c8b8449",
+      "Lean/GUFormalization/FermionLowerDecomposition.lean": "6c1eeb9e842eed14c51b18a3c24612591aaa0f7eabbbcba00118c98525fca006",
+      "lab/process/hostile-reviews/2026-12-03-fermion-lower-decomposition-review.md": "7c50ca3ec6c0e1f8b08b1e1f15af5679f88e1ee476df7e729e8d396ed951d99f"
+    },
+    "gates": "Program focus, six routing tests, frontmatter, generated view, hashes, links, diff PASS; typed audit retains3 inherited errors, routing retains5 baseline unclassified. Lean compiles with2 deprecated push_neg warnings."
+  }
+}
