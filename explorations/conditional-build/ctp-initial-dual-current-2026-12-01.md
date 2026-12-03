@@ -165,3 +165,5 @@ SOURCE finding, ledger change or priority instruction.
 [Read-only specialist review](../../lab/process/hostile-reviews/2026-12-01-assessment-notes-review.md): ACCEPT at note/probe scope; no physical or SOURCE promotion.
 
 [Null-cone comparator follow-up (2026-12-02)](null-cone-hypotheses-and-probes-2026-12-02.md): conditional common-domain application and finite cross-history positivity controls. A transported norm for each history does not by itself define one positive preparation kernel; physical adjoint and current remain incomplete.
+
+[Native John-kernel follow-up](native-john-preparation-kernel-2026-12-02.md): full source variation with smooth packets excludes a fixed positive constant coefficient-local preparation pairing for the unchanged inverse kernel. Causal coefficient response remains conditional; a physical adjoint or changed functional remains open.

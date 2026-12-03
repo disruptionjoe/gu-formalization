@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 203,
+    "count": 204,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9261,5 +9261,20 @@
     ],
     "next": "Counter203: LC due, choose the active bet with most remaining time box under rule2. At the next B gate compare the existing dependent lower-geometry/section variation with the full ambient normal-jet bridge; do not mistake algebraic conjugation for a built source map. No more arbitrary endpoint/norm variants or fixed-frame censuses. A physical section drive needs one coupled gauge-reduced Hessian, physical bar/energy and SM input-output maps with units; no numerical engineering bound is owned.",
     "verdict_effect": "No source, cell, canon, ledger, pillar or choice-budget verdict change; source-required physical variation tuple remains unbuilt."
+  },
+  "native_john_preparation_kernel_2026_12_02": {
+    "status": "accepted_internal_T1",
+    "actual_delta": "Actual John-history Gaussian packet derivative of the full inverse preparation kernel has positive trace-square limit492032 exp(-1/2), excluding Hermitian overlaps for any fixed positive constant coefficient-local pairing on all shared initial data.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "K95 auxiliary completion and prescribed coefficient-real John variation; source physical adjoint, boundary and ambient admission unselected."
+    },
+    "evidence": [
+      "explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md",
+      "lab/process/native-john-preparation-kernel.json"
+    ],
+    "selection": "Joe explicitly selected the next native overlap test; one directed scientific run203->204, no LC bet credit or selection-policy change.",
+    "next": "Require a source/action-owned physical bar or changed initial preparation functional plus common admitted domain; no arbitrary stationary norm or endpoint variants. Ordinary selection resumes at204.",
+    "verdict_effect": "No SOURCE, matrix-cell, ledger, pillar or choice-budget verdict change."
   }
 }

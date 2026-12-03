@@ -223,3 +223,7 @@ This T3 report records preliminary diagnostics and named revival inputs;
 scientific acceptance, source/ledger verdicts and scheduled priorities are unchanged.
 
 [Independent read-only review](../../lab/process/hostile-reviews/2026-12-02-null-cone-probes-review.md): ACCEPT at T3 hypothesis/control scope; analytic differentiability assumptions clarified, no physical promotion.
+
+## Native H2 follow-up
+
+[Native John preparation-kernel test](native-john-preparation-kernel-2026-12-02.md) upgrades the finite toy diagnostic to an internally reviewed T1 exclusion for the unchanged inverse kernel with a fixed positive constant coefficient-local pairing. Gaussian packets retain actual spatial John histories and full source variation. H2 physical transfer remains INCOMPLETE; no other hypothesis is promoted.

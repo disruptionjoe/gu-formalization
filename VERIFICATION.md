@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-02 — Native John preparation-kernel test
+
+[Report](explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md) · [Evidence](lab/process/native-john-preparation-kernel.json). The full source-varied inverse doubled kernel has a smooth Gaussian packet first derivative with positive trace-square limit492032 exp(-1/2). Hermitian preparation overlaps would require skew-adjointness under a fixed positive constant coefficient-local pairing, so that exact comparator class is excluded for sufficiently small positive durations. Full graph/bar/endpoint variation is retained; no Fourier truncation. Nonlocal or restricted physical pairings, changed currents and coupled ambient admission remain open.30 exact checks, five finite Lean lemmas and two specialists plus hostile review ACCEPT; analytic domain/similarity argument reviewed, not Lean formalized.
+
+No SOURCE, matrix-cell, ledger, pillar or choice-budget change. Joe-directed scientific counter203->204; no LC bet credit or policy change. Ordinary selection resumes at204. The continuation requires an action-owned physical bar/preparation law and common admitted domain; do not repeat arbitrary stationary norm/endpoint searches. The causal coefficient insertion survives conditionally, while physical CTP remains INCOMPLETE.
+
 ## 2026-12-01 — Current balance, moving-domain covariance and section response
 
 [Result](explorations/conditional-build/native-joint-current-2026-12-01.md) · [Evidence](lab/process/native-joint-current.json). All45 normal tensor-frame generators preserve the base principal operator and initial shared graph, but none commutes with the held lower completion. The evolving graph loses24 directions at first order and its remaining21 at second order. Simultaneous coefficient conjugation restores covariance as a comparator; its native geometry realization and a physical bar, energy or section actuator remain unbuilt.

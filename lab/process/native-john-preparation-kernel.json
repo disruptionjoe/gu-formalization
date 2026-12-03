@@ -1,0 +1,28 @@
+{
+  "status": "accepted_internal_T1",
+  "target": "LB-CLASS",
+  "tier": "T1",
+  "basis_revision": "0e8d73dfaaf8d78453e4bb8ac0b0bbb648ff0db3",
+  "report": "explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md",
+  "certificate": "lab/process/native-john-preparation-kernel-certificates.json",
+  "actual_delta": "Full source variation of the unchanged inverse preparation kernel has a Gaussian packet first derivative with positive trace-square limit 492032 exp(-1/2). Hermitian preparation overlaps require this derivative to be skew for a common positive local input pairing, contradicting the limit for all sufficiently small positive durations.",
+  "class_covered": "K95 completed base-space auxiliary fermion equation; actual coefficient-real John source amplitude, all shared initial coordinates, constant positive local coefficient h, unchanged inverse kernel and initial imJ; no Fourier truncation.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "The source does not select this K95 completion, physical real history, pairing or endpoint law. Independent-bar grammar alone supplies no quantum preparation kernel."
+  },
+  "survivors": [
+    "Nonlocal or x-dependent pairings not classified",
+    "Source-selected smaller state/variation class",
+    "Changed physical adjoint/current or initial-state functional",
+    "Actual coupled ambient domain with source physical reality"
+  ],
+  "verification": {
+    "exact_checks": 30,
+    "lean_scope": "Scalar sign and branch-derivative cores only; not PDE, Clifford trace, Gaussian integration or positive similarity theorem.",
+    "review": "Two specialists and one hostile reviewer ACCEPT after chart-control correction.",
+    "lean": "PASS: five finite scalar/sign lemmas; standard axioms only."
+  },
+  "verdict_effect": "No SOURCE, matrix-cell, ledger, pillar or choice-budget change.",
+  "next": "Require action-owned physical bar/preparation law and common admitted domain; test its full variation. No arbitrary stationary norm/endpoint search."
+}

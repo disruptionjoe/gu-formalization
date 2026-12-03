@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "checks": 30,
+  "check_names": [
+    "native admission first positive-frequency mode",
+    "native admission first negative-frequency mode",
+    "native admission conjugate reality",
+    "native admission same-mode quadratic residual 0",
+    "native admission same-mode quadratic residual 1",
+    "native admission same-mode quadratic residual 2",
+    "native admission mixed zero-frequency force vanishes",
+    "native admission quadratic conjugate reality",
+    "other owned quadratic control 0",
+    "other owned quadratic control 1",
+    "other owned quadratic control 2",
+    "native real John trace square",
+    "native record right inverse",
+    "packet probability normalized",
+    "actual spatial cosine average",
+    "actual spatial sine average",
+    "packet trace-square limit positive",
+    "full plus derivative",
+    "full minus inverse derivative",
+    "diagonal normalization",
+    "varying both branches cancels only diagonal derivative",
+    "nonconstant chart derivative",
+    "nonconstant graph derivative",
+    "nonconstant bar extension derivative",
+    "nonzero full plus response control",
+    "full graph and bar source reconstruction",
+    "plus graph and endpoint derivatives retained",
+    "minus graph and endpoint derivatives retained",
+    "skew control trace square nonpositive",
+    "real symmetric insertion countercontrol"
+  ],
+  "native_trace_square": "492032",
+  "gaussian_cosine": "exp(-1/4)",
+  "packet_trace_square_limit": "492032*exp(-1/2)",
+  "real_history_admission": {
+    "double_frequency_denominator": "58475520",
+    "positive_correction_terms": 59,
+    "mixed_correction_terms": 0
+  },
+  "scope": "K95 actual coefficient-real John first-amplitude variation; Gaussian packet compression, not a Fourier truncation or invariant finite mode sector. Full inverse-kernel branch variation; physical bar and ambient coupled domain unselected.",
+  "probe_sha256": "f2289dfbc8c5b3025540abbf36ec8bf783342408b28f2d2469ac4053ab077b6c",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/native_graph_variation_probe.py": "b8f9773bf354d4658b0e58907a375ecf14e7828ecca103994a00ef2a670af352",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27"
+  }
+}
