@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Observable-preserving admission priorities
+
+[LC result](explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md) · [Premise audit](explorations/conditional-build/admission-premise-audit-2026-12-03.md) · [Next packet](lab/process/work-packets/observable-preserving-admission-2026-12-03.md). The old friction-only criterion was caught as duplicate and earns no credit. New broadband mass-term classification admits a nonconstant-Q coefficient control but does not restore ordinary GR friction on rolling H. Eighteen exact checks, four finite Lean coefficient lemmas, two specialists and hostile review.
+
+Due LC completed207->208; COSMOLOGY12->13. The approved priority is simultaneous observable/current/domain equivalence, not another graph-preservation or norm census. Source2+1 physical grading and action-C width remain explicit gaps. No source/cell/ledger/pillar or choice-budget change; stopped arbitrary bar variants remain stopped.
+
 ## 2026-12-03 — Positivity gate: native image excluded, physical domain still missing
 
 [Report](explorations/conditional-build/positivity-gate-2026-12-03.md) · [Evidence](lab/process/positivity-gate.json). Bending is forced in the held same-metric class. An exact separating functional excludes every primary-minus unitary spinor-connection insertion as a repair at fixed bar/density/symbol. General lower symmetrization exists, but the canonical half-defect correction changes the owned graph. The negative-normal principal square separately excludes positive local conserved energy on the unrestricted full ambient core. Twistor-positive fermion correspondence remains INCOMPLETE; scalar frequency deletion retains the defect.

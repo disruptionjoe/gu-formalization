@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": 18,
+  "check_names": [
+    "exact monic right division",
+    "F reduces to Qprime minus pQ under E=0",
+    "graph tangency defect exact",
+    "metric waveform retained",
+    "constant p=0 constant Q admitted",
+    "de Sitter family admitted",
+    "ordinary matter scale a proportional t squared not automatically admitted",
+    "rolling Q with p=0 defect exposed",
+    "constant Q and p nonzero not sufficient",
+    "k zero exception retained",
+    "missing Qprime countercontrol",
+    "massive right division",
+    "massive remainder under E zero",
+    "combined potential transport",
+    "nonconstant Q massive coefficient survivor",
+    "same Q fails old massless class",
+    "constant friction zero reduced potential equation",
+    "two distinct squared frequencies isolate E"
+  ],
+  "criterion": "Broadband B=D2+pD+k2+r: 2pprime=p2; 2(rprime-pr)=pQ-Qprime; rsecond-prprime-(Q+r)r=0. Old r0 criterion is reuse.",
+  "scope": "Exact coefficient identities. Smooth-ODE kernel equivalence separately reviewed; no physical reduction or branch selection.",
+  "probe_sha256": "ec76efaf90094238eb6dc89831866b9a6cab891a10e69e67a38f7099935dd540",
+  "dependencies": {
+    "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md": "c7d8760b5ea668f0f9cae2b49ab3c84bbffb29f9dfcb9b802fdf26963e739a9d",
+    "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md": "764cf5e86e3e5ff3c1a9d1ae0875575488c16a9c9290e48615e27c577074685a",
+    "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md": "fc54b952ada5fe4b27162d1e99fdcb3a39ae6c32423b9801b632e80bab89e609"
+  }
+}

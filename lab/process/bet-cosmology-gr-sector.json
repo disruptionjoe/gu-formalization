@@ -1,0 +1,44 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "BET-COSMOLOGY",
+  "basis_revision": "bd06e55bcdf466d04c2edc94fc53fb328a68bef8",
+  "report": "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
+  "probes": [
+    "tests/program-focus/cosmology_gr_sector_probe.py"
+  ],
+  "certificates": [
+    "lab/process/cosmology-gr-sector-certificates.json"
+  ],
+  "scientific_payload": {
+    "actual_delta": "Exact necessary and sufficient broadband coefficient conditions admit a nonconstant-Q massive control; unmodified GR friction still requires constant cosmic H. No physical branch selected.",
+    "class_covered": "Smooth real p,r,Q on a regular conformal interval, k in an open positive band with common mode-independent coefficients; owned leading K95 wedge tensor row, unchanged waveform h.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "K95 repository reconstruction and conditional reductions are not source-selected physical dynamics. Source K77 remains separate."
+    },
+    "next_condition": "Follow approved observable-preserving-admission packet: fixed named F/M outputs and interventions, existing Delta/2 control, then simultaneous dual/current/variation descent; no repeated graph/rank census. COSMOLOGY next needs a source/on-shell realization or distinct physical observable, not another factor scan.",
+    "new_physical_choices": 0,
+    "source_selected_predictions": 0,
+    "verdict_changes": [],
+    "observer_readout_premise": "Same h waveform; no positive full-carrier observer.",
+    "property_layer": "Reduced metric solution inclusion.",
+    "linkage": "Same Q and h test admission; physical fermion/current/count bridge remains open.",
+    "close_match": "ODE factorization, comparator only.",
+    "steering_origin": "Joe Go with recs after50-lens review.",
+    "reuse_delta": "Massless criterion caught as duplicate; new broadband mass term only.",
+    "counter_effect": "207->208 once; COSMOLOGY12->13; premise audit zero credit."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_exact_and_reviewed",
+    "checks": 18,
+    "review": "lab/process/hostile-reviews/2026-12-03-admission-priorities-review.md",
+    "lean": "Lean/GUFormalization/CosmologyGRSector.lean",
+    "ceiling": "Finite coefficient lemmas only; smooth ODE implication reviewed, GU reduction/physics not certified.",
+    "report_sha256": "792498e438124514c08b3fa774384887e83ce6e52dadaba5e4fb6efec01c6d74",
+    "probe_sha256": "ec76efaf90094238eb6dc89831866b9a6cab891a10e69e67a38f7099935dd540",
+    "certificate_sha256": "20f140e408588d1dee9898c9bdb1079d63dfd4d41acdb29067ce1f3c3684521b",
+    "review_sha256": "1e1c2df5b1392c9f53e6a4a90ec1e892c47c064e0b89990b0267ec6244701957",
+    "lean_status": "PASS four finite coefficient lemmas, lake env lean -j1"
+  }
+}
