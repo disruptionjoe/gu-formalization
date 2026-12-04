@@ -1,5 +1,5 @@
 {
-  "status": "active_bounded_packet",
+  "status": "budget_exhausted_inconclusive",
   "basis_revision": "92972b88706b5be88c77edd8f991354e6f276ded",
   "preregistration_commit": "df3ced98e",
   "max_waves": 3,
@@ -31,6 +31,20 @@
       },
       "counter_effect": "245->246",
       "scope": "Controls and displayed formal components only; not complete native classification."
+    },
+    {
+      "stage": "T3",
+      "report": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "status": "accepted_internal_partial_at_scope",
+      "three_state": "UNDETERMINED",
+      "actual_delta": "Known second-class determinant cancels its elimination Jacobian; equal orbit-slice measures do not imply gauge. Native full reduced measure and dilation status remain UNDETERMINED.",
+      "class_covered": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Own-wedge is a repository construction, not an identified printed/fermion action; SC-META-52 supplies no boundary realization."
+      },
+      "counter_effect": "246->247",
+      "scope": "Controls and displayed formal components only; not complete native classification."
     }
   ],
   "scheduled_control": {
@@ -48,7 +62,7 @@
     "scope": "Controls and displayed formal components only; not complete native classification."
   },
   "scientific_payload": {
-    "actual_delta": "Connection surface form extracted with its bulk remainder; full coupled integrable conserved charge remains UNDETERMINED.",
+    "actual_delta": "Known second-class determinant cancels its elimination Jacobian; equal orbit-slice measures do not imply gauge. Native full reduced measure and dilation status remain UNDETERMINED.",
     "class_covered": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
     "source_bridge": {
       "status": "conditional",
@@ -68,5 +82,30 @@
     "lean": "Lean/GUFormalization/DilationStatus.lean",
     "review": "lab/process/hostile-reviews/2026-12-03-dilation-status-review.md",
     "ceiling": "Finite exact controls and reviewed formulas; not full phase-space/functional measure proof."
+  },
+  "waves_consumed": 3,
+  "leading_hypothesis": "None evidence-selected; H-B has largest user prior only.",
+  "next_test": "Native primitive metric contribution and Noether remainder on an explicitly admitted transported fibre-domain tangent class; no packet extension.",
+  "requirements_placement": "Directly(iii); conditionally(i) if a derived null quotient follows.",
+  "source_ledger_pillar_choice_effect": "none",
+  "hypothesis_test_table": {
+    "H-G": {
+      "T1": "UNDETERMINED",
+      "T2": "UNDETERMINED",
+      "T3": "UNDETERMINED",
+      "T4": "consistent, non-discriminating"
+    },
+    "H-P": {
+      "T1": "UNDETERMINED",
+      "T2": "UNDETERMINED",
+      "T3": "UNDETERMINED",
+      "T4": "consistent, non-discriminating"
+    },
+    "H-B": {
+      "T1": "UNDETERMINED",
+      "T2": "UNDETERMINED",
+      "T3": "UNDETERMINED",
+      "T4": "consistent, non-discriminating"
+    }
   }
 }

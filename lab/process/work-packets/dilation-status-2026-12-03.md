@@ -16,4 +16,4 @@ Frozen success criteria: H-G needs a null vector on a specified admitted phase s
 
 Native stationary branch satisfies the permitted primitive integrated bulk equations; perturbations and boundary realization remain separate. At fixed geometry, isotropic traces are only connection tests and do not automatically admit a metric-changing dilation. Three-state results per trace domain; all corner ambiguities stated. T1 required reviews and limited Lean for decisive scoped claims, not full action verification.
 
-Status initially registered. Evidence and final disposition: [packet result](../dilation-status.json). All scientific assertions retain their owners; no SOURCE/ledger/pillar/physical-choice changes.
+**Stopped3/3: native classification UNDETERMINED.** Due LC completed before packet; counter247, next LC due. Four-way operational forecast outcome inconclusive, Brier1.10; physical truth unscored and posterior unset. Evidence and final disposition: [packet result](../dilation-status.json). All scientific assertions retain their owners; no SOURCE/ledger/pillar/physical-choice changes.

@@ -8045,6 +8045,36 @@
       "reopen_condition_ref": "explorations/conditional-build/dilation-charge-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Native full charge, measure and classification UNDETERMINED."
+    },
+    {
+      "id": "dilation-measure-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "tested_statement": "Known second-class determinant cancels its elimination Jacobian; equal orbit-slice measures do not imply gauge. Native full reduced measure and dilation status remain UNDETERMINED.",
+      "signature": {
+        "object": "Action measure test: second-class cancellation and the limits of slice agreement",
+        "carrier": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
+        "convention": "GU* K95, action and printed control distinct; no native physical inference from comparator.",
+        "class": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
+        "premises": [
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+          "explorations/conditional-build/requirements-native-chain-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_partial_at_scope",
+      "status_ref": "lab/process/dilation-status.json",
+      "source_bridge_ref": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/dilation-status-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/dilation_status_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Native full charge, measure and classification UNDETERMINED."
     }
   ]
 }

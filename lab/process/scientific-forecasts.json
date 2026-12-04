@@ -1184,11 +1184,13 @@
         "timing": "pre-execution",
         "odds_scope": "Neutral planning factors: these operational tests have no calibrated likelihood map to H-G/P/B. Do not infer Bayesian evidence from missing realization."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.059999999999999984,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 8
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 8,
+      "result_ref": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "score_note": "Operational result only; no physical hypothesis likelihood or grade effect."
     },
     {
       "id": "dilation-T4",
@@ -1252,12 +1254,31 @@
         "INCONCLUSIVE": 0.1
       },
       "scope": "Joe supplied hypotheses; operational packet-resolution scoring distinguished from physical-truth scoring. Not exhaustive ontologies; non-symmetry/nonintegrable cases are recorded explicitly under inconclusive.",
-      "actual_packet_outcome": null,
-      "operational_brier_score": null,
+      "actual_packet_outcome": "INCONCLUSIVE",
+      "operational_brier_score": 1.1,
       "physical_truth_score": null,
       "posterior_probabilities": null,
-      "posterior_note": "No likelihood model supplied; no automated Bayesian update.",
-      "test_evidence": {}
+      "posterior_note": "All native decisive tests U. No justified numerical likelihood update; H-B largest prior only, not established leader.",
+      "test_evidence": {
+        "H-G": {
+          "T1": "UNDETERMINED",
+          "T2": "UNDETERMINED",
+          "T3": "UNDETERMINED",
+          "T4": "consistent, non-discriminating"
+        },
+        "H-P": {
+          "T1": "UNDETERMINED",
+          "T2": "UNDETERMINED",
+          "T3": "UNDETERMINED",
+          "T4": "consistent, non-discriminating"
+        },
+        "H-B": {
+          "T1": "UNDETERMINED",
+          "T2": "UNDETERMINED",
+          "T3": "UNDETERMINED",
+          "T4": "consistent, non-discriminating"
+        }
+      }
     }
   ]
 }

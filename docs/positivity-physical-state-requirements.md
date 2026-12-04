@@ -95,3 +95,9 @@ Fibre signature is established prior art (Schmidt; Gil-Medrano–Michor–Neuwir
 ## Dilation-status wave 2
 
 [Result](../explorations/conditional-build/dilation-charge-2026-12-03.md): Connection surface form extracted with its bulk remainder; full coupled integrable conserved charge remains UNDETERMINED. Native classification remains **UNDETERMINED**. Direct requirement(iii): differentiable boundary/measure realization; requirement(i) only if a derived null quotient follows. No physical norm/current or boundary law adopted.
+
+## Dilation-status wave 3
+
+[Result](../explorations/conditional-build/dilation-measure-2026-12-03.md): Known second-class determinant cancels its elimination Jacobian; equal orbit-slice measures do not imply gauge. Native full reduced measure and dilation status remain UNDETERMINED. Native classification remains **UNDETERMINED**. Direct requirement(iii): differentiable boundary/measure realization; requirement(i) only if a derived null quotient follows. No physical norm/current or boundary law adopted.
+
+Packet stops3/3, independently of earlier consumed budgets. Equal contracted Liouville measures do not identify gauge, and an infinite orbit volume does not either. Known formal finite second-class determinant cancellation supplies no surviving factor from that elimination; the full field-theoretic reduced measure remains unbuilt. Temporal dilation is a relative-lapse/trace combination, not pure zoom. Three original requirements remain unclosed; no evidence-selected H-G/H-P/H-B winner. Counter247/LB141; scheduled LC next.

@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Dilation status T3
+
+[Result](explorations/conditional-build/dilation-measure-2026-12-03.md): Known second-class determinant cancels its elimination Jacobian; equal orbit-slice measures do not imply gauge. Native full reduced measure and dilation status remain UNDETERMINED. [Packet](lab/process/dilation-status.json). Exact controls, limited Lean coefficient lemmas and scoped internal review; no complete native phase-space certificate. Counter247; Wave3/3, LB141. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — Dilation status T2
 
 [Result](explorations/conditional-build/dilation-charge-2026-12-03.md): Connection surface form extracted with its bulk remainder; full coupled integrable conserved charge remains UNDETERMINED. [Packet](lab/process/dilation-status.json). Exact controls, limited Lean coefficient lemmas and scoped internal review; no complete native phase-space certificate. Counter246; Wave2/3, LB140. No SOURCE/ledger/pillar/physical-choice change.
