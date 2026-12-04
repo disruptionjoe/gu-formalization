@@ -4101,7 +4101,7 @@ K2195 excludes EVERY anticommuting fixed normalized adapter, including nonscalar
 - [K2195](explorations/conditional-build/k2195-anticommuting-spectral-reduction-2026-10-28.md).
 - [K2196](explorations/conditional-build/k2196-detector-primal-dual-certificates-2026-10-28.md).
 
-Two read-only field specialists and a distinct actual-artifact acceptance reviewer checked the final arguments and instruments. K2195 has304 exact controls, the exhaustive6545-composition trace census, complete one/two/three/four-root exclusions, exact Bezout and exceptional-rank certificates and5 genuine fault detections. K2196 has36 exact controls and6 faults, plus a rational re-verification of the inherited61-rectangle bracket. Universal pairing/trace and infinite-tail/error proofs, finite controls and inherited certificate reuse remain distinct evidence kinds. No heavy build, proof-assistant, external-expert, novelty or remote-CI certification.
+Two read-only field specialists and a distinct actual-artifact acceptance reviewer checked the final arguments and instruments. K2195 has304 exact controls, the exhaustive6545-composition trace census, complete one/two/three/four-root exclusions, exact Bezout and exceptional-rank certificates and5 genuine fault detections. K2196 has35 exact controls and6 faults, plus a rational re-verification of the inherited61-rectangle bracket. Universal pairing/trace and infinite-tail/error proofs, finite controls and inherited certificate reuse remain distinct evidence kinds. No heavy build, proof-assistant, external-expert, novelty or remote-CI certification.
 
 | Claim | Prior | Current | Weakest dependency and scope |
 |---|---|---|---|
@@ -5467,7 +5467,7 @@ Conditional one-particle mathematics only; no source, physics-ledger or canon pr
 - [K2061](explorations/conditional-build/k2061-common-asymptotic-sector-2026-10-25.md).
 - [K2062](explorations/conditional-build/k2062-bounded-local-multiplier-rigidity-2026-10-25.md).
 
-K2061 producer83 exact controls and separate Pauli probe41 controls pass; five faults rejected. K2062 producer36 exact controls, separate full finite-jet nullities1/2/3 for massive/massless/one-direction cases,15 projection/kernel controls and six fault discriminators pass. Written proofs supply measure-zero, smooth-pulse analyticity, dense/nonclosed range, H1 modulation, measurable convolution, universal region unsharpness and spatial decay statements. The actual1408 graph is hash-pinned reuse. Same-author separate implementations and hostile proof review only; no independent specialist, external, proof-assistant or novelty certification.
+K2061 producer83 exact controls and separate Pauli probe41 controls pass; five faults rejected. K2062 producer35 exact controls, separate full finite-jet nullities1/2/3 for massive/massless/one-direction cases,15 projection/kernel controls and six fault discriminators pass. Written proofs supply measure-zero, smooth-pulse analyticity, dense/nonclosed range, H1 modulation, measurable convolution, universal region unsharpness and spatial decay statements. The actual1408 graph is hash-pinned reuse. Same-author separate implementations and hostile proof review only; no independent specialist, external, proof-assistant or novelty certification.
 
 
 ## 2026-10-25: Energy-aware thermal bounds and positive-energy sectors
