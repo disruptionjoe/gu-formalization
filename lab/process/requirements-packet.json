@@ -23,11 +23,32 @@
       },
       "counter_effect": "238->239",
       "physical_choices": 0
+    },
+    {
+      "wave": 2,
+      "target": "BET-2PLUS1",
+      "report": "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+      "tier": "T1",
+      "status": "accepted_internal_partial_at_scope",
+      "actual_delta": "RULED OUT conservation for the fixed principal-derived G, including initial imJ; full derived physical norm/current merge UNDETERMINED.",
+      "class_covered": "Completed K95 E1920 coefficient carrier, fixed auxiliary principal-derived G at xi=e1, actual lower generator, imJ injection and actual John quadratures.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Declared GU* K95 constructions; no source-selected state, bar or boundary."
+      },
+      "verification": {
+        "exact": "tests/program-focus/requirements_packet_probe.py",
+        "certificate": "lab/process/requirements-packet-certificates.json",
+        "lean": "Lean/GUFormalization/RequirementsPacket.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-requirements-packet-review.md"
+      },
+      "counter_effect": "239->240",
+      "physical_choices": 0
     }
   ],
   "scientific_payload": {
-    "actual_delta": "ESTABLISHED full formal chi assembly with spatial feedback; native Omega/chi evaluation, further chain and rank remain UNDETERMINED.",
-    "class_covered": "Formal bulk quadratic action, complete lower coefficients retained symbolically, six-spatial invertible block, K95 closed base and fixed fibre reference.",
+    "actual_delta": "RULED OUT conservation for the fixed principal-derived G, including initial imJ; full derived physical norm/current merge UNDETERMINED.",
+    "class_covered": "Completed K95 E1920 coefficient carrier, fixed auxiliary principal-derived G at xi=e1, actual lower generator, imJ injection and actual John quadratures.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Declared GU* K95 constructions; no source-selected state, bar or boundary."

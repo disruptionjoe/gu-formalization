@@ -7834,6 +7834,37 @@
       "reopen_condition_ref": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No physical state, current, boundary or SOURCE selection."
+    },
+    {
+      "id": "requirements-inner-product-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+      "tested_statement": "RULED OUT conservation for the fixed principal-derived G, including initial imJ; full derived physical norm/current merge UNDETERMINED.",
+      "signature": {
+        "object": "Principal positive form does not supply the native conserved current",
+        "carrier": "Completed K95 E1920 coefficient carrier, fixed auxiliary principal-derived G at xi=e1, actual lower generator, imJ injection and actual John quadratures.",
+        "convention": "GU* K95; formal native gaps versus evaluated controls distinguished.",
+        "class": "Completed K95 E1920 coefficient carrier, fixed auxiliary principal-derived G at xi=e1, actual lower generator, imJ injection and actual John quadratures.",
+        "premises": [
+          "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+          "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+          "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_partial_T1_at_scope",
+      "status_ref": "lab/process/requirements-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/requirements-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/requirements_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No physical state, current, boundary or SOURCE selection."
     }
   ]
 }

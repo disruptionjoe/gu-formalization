@@ -60,3 +60,7 @@ Three-test big wave complete; no old packet reset. Counter238/LB134, next regula
 ## Requirements packet wave 1
 
 [Result](../explorations/conditional-build/requirements-native-chain-2026-12-03.md): Full formal chi now includes the six-spatial feedback term. Its native coefficients remain uncomputed; the complete chain/rank and lapse/tilt classification are UNDETERMINED. This is partial execution, not a missing-source formula. No reduced class emerged.
+
+## Requirements packet wave 2
+
+[Result](../explorations/conditional-build/requirements-inner-product-2026-12-03.md): The fixed auxiliary principal-derived G at e1 fails full lower conservation: gamma09 witness -11/48, initial imJ witness11/432. Constant-G John quadratures also fail; this is not the frequency-shifted G(k) test. Principal positivity alone does not supply a conserved action current. A fully physical inner-product/current merger is UNDETERMINED. Delta/2 changed coefficient F/M maps, not established physical observables; physical-readout equivalence remains open.
