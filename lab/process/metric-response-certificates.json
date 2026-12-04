@@ -255,6 +255,34 @@
         "cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
         "printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8"
       }
+    },
+    "metric": {
+      "status": "PASS",
+      "checks": 14,
+      "check_names": [
+        "independent dual transport",
+        "dual insertion derivative",
+        "commuting insertion constant",
+        "off diagonal growth difference",
+        "off diagonal decay difference",
+        "eigenpair matched dual bilinear constant",
+        "literal adjoint differs",
+        "positive fixed pairing cannot implement this dual on growing line",
+        "bilinear metric source starts quadratic",
+        "source second order coefficient",
+        "fixed background equation not metric derivative",
+        "mixed metric datum survives at quadratic order",
+        "coupled Schur response",
+        "matched phase cancellation"
+      ],
+      "native_metric_map": "UNDETERMINED: common metric vertex, barred-state selection and coupled domain not supplied",
+      "source_order": "quadratic at a common zero-fermion background; first-order response has no forced fermion source",
+      "spectrum": "dual insertion rates lambda_j-lambda_i, not automatically 2 Re(lambda_j)",
+      "scope": "General independent-bar identities and finite diagnostic controls; V is not assigned as GU stress.",
+      "dependency_sha256": {
+        "cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+        "printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8"
+      }
     }
   },
   "probe_sha256": "f31e20dc72d4db121c2ab7241409b39d3dc0d27562b08e8a96d080a01ebad023"

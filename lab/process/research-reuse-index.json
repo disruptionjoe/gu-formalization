@@ -8819,6 +8819,38 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No empirical/SOURCE identification; algebra controls are not physical maps."
+    },
+    {
+      "id": "metric-response-bilinear-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "tested_statement": "ESTABLISHED at algebraic scope: zero-background fermion-induced metric response starts at quadratic order, and independent-dual sources evolve by conjugation, with difference rather than automatic doubled growth rates. Native D1 proper-time visibility remains UNDETERMINED without a common metric vertex, bar/state prescription and coupled domain.",
+      "signature": {
+        "object": "Metric response requires the dual bilinear vertex, not a fermion growth exponent",
+        "carrier": "GU* K95 owned completed fermion generator and independent-bar grammar at zero fermions; conditional common-action variation; finite two-mode exact diagnostic, not an adopted stress tensor.",
+        "convention": "Fixed preregistered coefficient topology and independent dual grammar; no physical structure selected.",
+        "class": "GU* K95 owned completed fermion generator and independent-bar grammar at zero fermions; conditional common-action variation; finite two-mode exact diagnostic, not an adopted stress tensor.",
+        "premises": [
+          "docs/gu-action-reconstruction-2026-12-03.md",
+          "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+          "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+          "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+          "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/metric-response-continuation.json",
+      "source_bridge_ref": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/metric-response-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/metric_response_continuation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No empirical/SOURCE identification; algebra controls are not physical maps."
     }
   ]
 }

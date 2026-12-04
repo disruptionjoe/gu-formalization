@@ -22,3 +22,7 @@ Forecasts committed before computation: LC E/R/U=.75/.05/.20; physical metric ma
 ## complement: completed
 
 [Resonant complementary correction and the full quadratic residual](../../../explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md): ESTABLISHED: a full-carrier reduced resolvent with loss at most39 completes the quadratic correction on the owned two-phase lattice; the slow-time derivative complement is nonzero and required. Full residual is O(epsilon^3), not a solution-error theorem. Counter272. No packet reset, no choice or priority change.
+
+## metric: completed
+
+[Metric response requires the dual bilinear vertex, not a fermion growth exponent](../../../explorations/conditional-build/metric-response-bilinear-2026-12-04.md): ESTABLISHED at algebraic scope: zero-background fermion-induced metric response starts at quadratic order, and independent-dual sources evolve by conjugation, with difference rather than automatic doubled growth rates. Native D1 proper-time visibility remains UNDETERMINED without a common metric vertex, bar/state prescription and coupled domain. Counter273. No packet reset, no choice or priority change.
