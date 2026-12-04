@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Boundary phase-space requirements from the own-wedge first variation
+
+[boundary-phase-space](explorations/conditional-build/boundary-phase-space-2026-12-03.md): Native connection boundary potential and metric chain-rule concomitant are identified; unrestricted traces have nonzero symplectic curl, so a boundary functional alone cannot cancel them. Full physical phase space remains undetermined. 228->229; LB126->127; boundary wave3/3. Verification: exact controls, internal review and limited Lean algebra. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.
+
 ## 2026-12-03 — Two-phase lattice covariance and an auxiliary-norm growth diagnostic
 
 [bet-mass-gap-phase-covariance](explorations/conditional-build/bet-mass-gap-phase-covariance-2026-12-03.md): Complete resonant flow is equivariant under two lattice-character phases; its existing transported l1 norm grows to first order from the owned two-seed data. 227->228; LC slot only. Verification: exact controls, internal review. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.

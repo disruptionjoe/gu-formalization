@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 126,
+      "runs": 127,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 228,
+    "count": 229,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9460,6 +9460,13 @@
     "tier": "T2",
     "actual_delta": "Complete resonant flow is equivariant under two lattice-character phases; its existing transported l1 norm grows to first order from the owned two-seed data.",
     "counter_effect": "227->228; LC slot only",
+    "scope": "No scientific cell, source, ledger or pillar change; branch-scoped only."
+  },
+  "boundary_phase_space_2026_12_03": {
+    "evidence": "lab/process/boundary-phase-space.json",
+    "tier": "T1",
+    "actual_delta": "Native connection boundary potential and metric chain-rule concomitant are identified; unrestricted traces have nonzero symplectic curl, so a boundary functional alone cannot cancel them. Full physical phase space remains undetermined.",
+    "counter_effect": "228->229; LB126->127; boundary wave3/3",
     "scope": "No scientific cell, source, ledger or pillar change; branch-scoped only."
   }
 }

@@ -1,0 +1,34 @@
+{
+  "status": "accepted_internal_T1_scoped_boundary",
+  "program_target": "LB-CLASS",
+  "basis_revision": "c3e82dd5e91f2c77d781508ecded1b3f34879132",
+  "report": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+  "scientific_payload": {
+    "actual_delta": "Native connection boundary potential and metric chain-rule concomitant are identified; unrestricted traces have nonzero symplectic curl, so a boundary functional alone cannot cancel them. Full physical phase space remains undetermined.",
+    "class_covered": "GU* K95 own-wedge action on the held epsilon=1, eta=0 representative, fixed compact fibre regulator or declared round control, base R times T3; local free connection traces on a nonnull-conormal fibre-face patch with nonzero Green form; no boundary state law. Fermion Witten check is a separately typed principal feasibility comparator.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Own-wedge construction is not the printed/completed-fermion system; SC-META-52 does not supply a boundary prescription."
+    },
+    "observer_readout_premise": "No global positive observer or autonomous physical view; no chosen readout.",
+    "property_layer": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "228->229; LB126->127; boundary wave3/3",
+    "next_condition": "Boundary packet3/3 exhausted; exact requirements in report. No renewed boundary/ruler search without named input.",
+    "signature_specific": "K95 carrier/branch retained; natural-lift algebra transfers only with its own hypotheses.",
+    "linkage": "Native volume, regulator tangency, action boundary potential and physical-state requirements kept distinct."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_exact_controls_and_internal_review_Lean_algebra",
+    "ceiling": "Finite coefficient/control verification and reviewed written proof; no functional-domain or physical theorem machine-certified.",
+    "sha256": {
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+      "tests/program-focus/boundary_phase_space_probe.py": "d7780d5b551e016f6ae8862fa93f7abc3e638fd0cad30d1e0894a270e4ef94ac",
+      "lab/process/boundary-phase-space-certificates.json": "127fef999d22a518fea28b19d840868cdcdee999d0e394ecf18c6ae20cc384ce",
+      "lab/process/hostile-reviews/2026-12-03-boundary-phase-space-review.md": "baf2bf6ddfb9f8b984c0d46bd90a0ea51d6ac41196fe0f429f91e3d2374c1be2",
+      "Lean/GUFormalization/BoundaryPhaseSpace.lean": "74c7e9d63a625df4f2fa6cb9383fbc03358a25647dbd8826c188efe1e83bb168"
+    }
+  }
+}

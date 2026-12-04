@@ -7491,6 +7491,38 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-phase-covariance-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Auxiliary resonant coefficient amplitudes; no physical norm."
+    },
+    {
+      "id": "boundary-phase-space-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+      "tested_statement": "Native connection boundary potential and metric chain-rule concomitant are identified; unrestricted traces have nonzero symplectic curl, so a boundary functional alone cannot cancel them. Full physical phase space remains undetermined.",
+      "signature": {
+        "object": "Boundary phase-space requirements from the own-wedge first variation",
+        "carrier": "GU* K95 own-wedge action on the held epsilon=1, eta=0 representative, fixed compact fibre regulator or declared round control, base R times T3; local free connection traces on a nonnull-conormal fibre-face patch with nonzero Green form; no boundary state law. Fermion Witten check is a separately typed principal feasibility comparator.",
+        "convention": "Native branch and stated reference; no chosen physical boundary rule.",
+        "class": "GU* K95 own-wedge action on the held epsilon=1, eta=0 representative, fixed compact fibre regulator or declared round control, base R times T3; local free connection traces on a nonnull-conormal fibre-face patch with nonzero Green form; no boundary state law. Fermion Witten check is a separately typed principal feasibility comparator.",
+        "premises": [
+          "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+          "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_scoped_boundary",
+      "status_ref": "lab/process/boundary-phase-space.json",
+      "source_bridge_ref": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/boundary-phase-space-certificates.json",
+        "Lean/GUFormalization/BoundaryPhaseSpace.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/boundary_phase_space_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer."
     }
   ]
 }

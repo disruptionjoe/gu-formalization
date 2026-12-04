@@ -1,11 +1,12 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: d8c278f1554571bc2996ccc4de47e0e8a1d0b85d
+revision_basis: c3e82dd5e91f2c77d781508ecded1b3f34879132
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
+  - lab/process/work-packets/boundary-program-2026-12-03.md
   - lab/process/work-packets/regular-run-priorities-2026-12-03.md
   - lab/process/work-packets/physical-state-constraints-2026-12-03.md
   - lab/process/work-packets/observable-preserving-admission-2026-12-03.md
@@ -39800,3 +39801,13 @@ physics_ledger_currency_2026_12_03:
     all cited RULED OUT statements retain their original classes.'
   effect: No source/pillar/choice/priority/cadence/scientific counter change; earlier
     dated snapshots remain history.
+
+boundary_program_2026_12_03:
+  status: bounded_packet_exhausted_requirements_recorded
+  authority: joe_direct_boundary_program
+  waves_used: 3
+  waves_budget: 3
+  report: explorations/conditional-build/boundary-phase-space-2026-12-03.md
+  result: Native boundary potential and free-trace counterterm obstruction established at held representative; finite native-volume complete-dilation regulator class ruled out. Native lower brackets, boundary traces and physical positivity remain UNDETERMINED.
+  continuation: Priorities02/03 remain dependency-gated. Resume existing regular selection and LC cadence; no automatic boundary or ruler extension. Revival requires actual native coefficient/trace realization or an explicitly authorized bounded input.
+  source_ledger_pillar_choice_effect: none

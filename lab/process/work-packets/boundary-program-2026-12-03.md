@@ -13,7 +13,7 @@ GU* K95 own-wedge; no new boundary rule adopted. Source SC-META-52 remains open.
 2. B2 native-volume symmetry-compatible regulators. Preserve branch/witness, finite reference, Ward proof and a stated subgroup; no weighted reuse or silent noncompact extension.
 3. B3 action-derived boundary potential, metric chain-rule terms, corner ambiguities and trace-domain integrability; B4 Witten-pattern feasibility. If unresolved, exact requirements distinguish uncomputed owned coefficients from missing boundary data.
 
-Status: wave1 in progress; waves2–3 not yet run. At counter227 execute due LC first; no budget reset. Null boundaries deferred unless B1–B3 exclude compatible timelike/spacelike realizations, not merely a coordinate box. No physical choice-budget change unless a rule is adopted. Stop after3; no renewed bar, ruler or seed search.
+Status: complete as a bounded packet,3/3 waves used; scientific boundary/constraint classification remains UNDETERMINED. Due LC executed at227 (phase covariance); final counter229, LB127. No budget reset. Null boundaries deferred unless B1–B3 exclude compatible timelike/spacelike realizations, not merely a coordinate box. No physical choice-budget change unless a rule is adopted. Stop after3; no renewed bar, ruler or seed search.
 
 ## Wave1 result
 
@@ -22,3 +22,11 @@ Status: wave1 in progress; waves2–3 not yet run. At counter227 execute due LC 
 ## Wave2 result
 
 [boundary-regulator](../../../explorations/conditional-build/boundary-regulator-2026-12-03.md): No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations. 226->227; LB125->126; boundary wave2/3. No physical adoption.
+
+## Wave3 result
+
+[boundary-phase-space](../../../explorations/conditional-build/boundary-phase-space-2026-12-03.md): Native connection boundary potential and metric chain-rule concomitant are identified; unrestricted traces have nonzero symplectic curl, so a boundary functional alone cannot cancel them. Full physical phase space remains undetermined. 228->229; LB126->127; boundary wave3/3. No physical adoption.
+
+## Final disposition and continuation
+
+All B0–B4 tasks have scoped outcomes in [boundary requirements](../../../explorations/conditional-build/boundary-phase-space-2026-12-03.md). The native action determines a boundary potential, not a unique trace law. Full Omega/chi coefficients and boundary Euler contractions are owned but uncomputed; trace/corner/flux data are separately unspecified. No first-class classification, HKT match, physical degree count or positive boundary charge is inferred. Priorities02/03 remain gated. Resume existing regular queue/cadence; no fourth boundary wave or renewed ruler search. Revival needs a concrete native coefficient/trace realization or a newly authorized bounded extension. Null boundaries remain deferred under the original stronger trigger, not the coordinate-box failure alone. Physical choices adopted:0.

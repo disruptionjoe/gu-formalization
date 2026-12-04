@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "count": 20,
+  "checks": [
+    "d9 derivative cyclic identity",
+    "d9 signature length",
+    "d9 actual Clifford free-trace curl",
+    "d9 antisymmetry",
+    "d9 spatial signature mixed",
+    "d9 spatial characteristic null covector",
+    "d14 derivative cyclic identity",
+    "d14 signature length",
+    "d14 actual Clifford free-trace curl",
+    "d14 antisymmetry",
+    "d14 spatial signature mixed",
+    "d14 spatial characteristic null covector",
+    "n3 dy00 inverse norm",
+    "n4 dy00 inverse norm",
+    "second-jet concomitant",
+    "omitting derivative f fails",
+    "boundary 1form nonzero curl",
+    "exact counterterm curl zero",
+    "opposite displacement cancels domain flux",
+    "free trace curl remains"
+  ],
+  "ceiling": "Exact graded, Clifford, jet and finite curl controls; no physical domain, functional charge or positivity theorem. Toy has odd-dimensional potential parity; full14D tested separately.",
+  "probe_sha256": "d7780d5b551e016f6ae8862fa93f7abc3e638fd0cad30d1e0894a270e4ef94ac",
+  "dependency_sha256": {
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md": "2f3be43b24049f796f502f3252d74eb1bacc03f65d6ebad6083416075197746f"
+  }
+}

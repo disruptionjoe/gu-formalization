@@ -180,3 +180,7 @@ W3-a–d are conditional annotations for a justified existing-packet revival, no
 ## Joe boundary extension, 2026-12-03
 
 Joe opens [boundary-program](boundary-program-2026-12-03.md), a distinct bounded3-wave extension addressing the explicit boundary and native Omega/chi obligations. Old physical-state3/3 stays consumed. Due LC/T1 remain prior; priority02/03 still require their authenticated domain/bracket/transfer objects. No other queue order changes.
+
+## Boundary-packet disposition (Joe-directed extension,2026-12-03)
+
+The separately authorized [boundary packet](boundary-program-2026-12-03.md) has used3/3 waves, with the due LC slot preserved. [Requirements](../../../explorations/conditional-build/boundary-phase-space-2026-12-03.md) distinguish native coefficient calculations still undone from an unsupplied boundary trace/flux realization. Lapse/tilts and HKT remain UNDETERMINED;02/03 remain gated. This is not renewed ready work or a new budget. Existing ranked eligible queue and cadence resume. No source, ledger, pillar or physical-choice change.
