@@ -985,6 +985,31 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "New same-history second-order attempt; no GU posterior."
+    },
+    "selection-joint": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Named scoped attempt; no global GU posterior."
+    },
+    "selection-external": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Named scoped attempt; no global GU posterior."
+    },
+    "selection-kernel": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Named scoped attempt; no global GU posterior."
+    },
+    "selection-feedback": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Named scoped attempt; no global GU posterior."
+    },
+    "selection-music": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Named scoped attempt; no global GU posterior."
     }
   },
   "entries": [
@@ -2857,6 +2882,186 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational target; no GU posterior."
+      }
+    },
+    {
+      "id": "selection-joint-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "selection-joint",
+      "attempt_id": "selection-joint-1",
+      "source": "joe-direct-chat#derive-or-bound-selection-rule",
+      "recorded_at": "2026-12-04T21:24:03.796431+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "An owned R-A/R-B joint rule meets all four selection criteria.",
+      "condition": "Fixed K95 owned objects; criteria and computational limit in packet.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.7
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "An owned R-A/R-B joint rule meets all four selection criteria.",
+        "provenance": {
+          "type": "Joe joint andexternalE; lead remainder anddiagnostic vectors, beforecomputation.",
+          "ref": "lab/process/work-packets/selection-rule-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "selection-external-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "selection-external",
+      "attempt_id": "selection-external-1",
+      "source": "joe-direct-chat#derive-or-bound-selection-rule",
+      "recorded_at": "2026-12-04T21:24:03.796503+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "A minimal external joint datum and its size are proved necessary in the held class.",
+      "condition": "Fixed K95 owned objects; criteria and computational limit in packet.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.35,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.55
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A minimal external joint datum and its size are proved necessary in the held class.",
+        "provenance": {
+          "type": "Joe joint andexternalE; lead remainder anddiagnostic vectors, beforecomputation.",
+          "ref": "lab/process/work-packets/selection-rule-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "selection-kernel-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "selection-kernel",
+      "attempt_id": "selection-kernel-1",
+      "source": "joe-direct-chat#derive-or-bound-selection-rule",
+      "recorded_at": "2026-12-04T21:24:03.796517+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The full exact John input kernel and growth-to-graph visibility are determined.",
+      "condition": "Fixed K95 owned objects; criteria and computational limit in packet.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The full exact John input kernel and growth-to-graph visibility are determined.",
+        "provenance": {
+          "type": "Joe joint andexternalE; lead remainder anddiagnostic vectors, beforecomputation.",
+          "ref": "lab/process/work-packets/selection-rule-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "selection-feedback-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "selection-feedback",
+      "attempt_id": "selection-feedback-1",
+      "source": "joe-direct-chat#derive-or-bound-selection-rule",
+      "recorded_at": "2026-12-04T21:24:03.796527+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "G2 on the growing input sector is evaluated with a certified spectral-change conclusion.",
+      "condition": "Fixed K95 owned objects; criteria and computational limit in packet.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.3,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.55
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "G2 on the growing input sector is evaluated with a certified spectral-change conclusion.",
+        "provenance": {
+          "type": "Joe joint andexternalE; lead remainder anddiagnostic vectors, beforecomputation.",
+          "ref": "lab/process/work-packets/selection-rule-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "selection-music-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "selection-music",
+      "attempt_id": "selection-music-1",
+      "source": "joe-direct-chat#derive-or-bound-selection-rule",
+      "recorded_at": "2026-12-04T21:24:03.796536+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The same Fibonacci index map preserves the new actual John phase pair.",
+      "condition": "Fixed K95 owned objects; criteria and computational limit in packet.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.7,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The same Fibonacci index map preserves the new actual John phase pair.",
+        "provenance": {
+          "type": "Joe joint andexternalE; lead remainder anddiagnostic vectors, beforecomputation.",
+          "ref": "lab/process/work-packets/selection-rule-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
       }
     }
   ],
