@@ -7,7 +7,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 | Requirement | Historical report attempts | New registered attempts | Total including undocumented/older attempts |
 |---|---:|---:|---|
 |positivity|7|0|UNDETERMINED|
-|adjoint-current|12|0|UNDETERMINED|
+|adjoint-current|12|1|UNDETERMINED|
 |constraints-boundary|10|0|UNDETERMINED|
 |observer-settings|5|0|UNDETERMINED|
 |john-admission|6|0|UNDETERMINED|
@@ -18,6 +18,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |comparator-triage|2|0|UNDETERMINED|
 |certificate-reliability|0|1|UNDETERMINED|
 |dilation-status|5|6|UNDETERMINED|
+|action-reconstruction|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -38,6 +39,8 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |local-W1|prospective_exploratory|UNDETERMINED / 0.65|UNDETERMINED|0.195000|
 |local-W2|prospective_exploratory|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
 |local-W3|prospective_exploratory|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
+|action-LC|prospective_exploratory|ESTABLISHED / 0.8|pending|unscored|
+|action-CS|prospective_exploratory|ESTABLISHED / 0.85|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

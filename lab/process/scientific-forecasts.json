@@ -889,6 +889,12 @@
       "historical_total": null,
       "count_ceiling": "five explicitly linked predecessor reports plus new packet attempts; older/undocumented total unknown",
       "missingness": "No claim every prior dilation-related subtest was reconstructed."
+    },
+    "action-reconstruction": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "count_ceiling": "New focused identity attempt; related source/action studies not exhaustively inventoried.",
+      "missingness": "No complete historic action-transgression attempt census."
     }
   },
   "entries": [
@@ -1386,6 +1392,74 @@
         "corrected_count": 11,
         "reason": "Prior T4 shares T1 attempt_id and is not a separate attempt. Probability and preregistration unchanged."
       }
+    },
+    {
+      "id": "action-LC",
+      "kind": "prospective_exploratory",
+      "requirement": "adjoint-current",
+      "attempt_id": "action-LC",
+      "statement": "In a declared finite regular first-order residual-square coefficient control, fixed initial state plus natural free-final residual boundary selects the first-order solution; fixed endpoints alone need not.",
+      "source": "joe-direct-chat#action-reconstruction",
+      "recorded_at": "2026-12-04T04:40:08.949217+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "In a declared finite regular first-order residual-square coefficient control, fixed initial state plus natural free-final residual boundary selects the first-order solution; fixed endpoints alone need not.",
+        "provenance": {
+          "type": "lead-agent operational preregistration",
+          "ref": "joe-direct-chat#action-reconstruction"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors; no calibrated physical likelihood."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 13
+    },
+    {
+      "id": "action-CS",
+      "kind": "prospective_exploratory",
+      "requirement": "action-reconstruction",
+      "attempt_id": "action-CS",
+      "statement": "tr(T C) is exactly half the quadratic Chern-Weil transgression; odd matrix Theta insertion has a DBTheta term and generally a path commutator term even at DBTheta=0.",
+      "source": "joe-direct-chat#action-reconstruction",
+      "recorded_at": "2026-12-04T04:40:08.949271+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "tr(T C) is exactly half the quadratic Chern-Weil transgression; odd matrix Theta insertion has a DBTheta term and generally a path commutator term even at DBTheta=0.",
+        "provenance": {
+          "type": "lead-agent operational preregistration",
+          "ref": "joe-direct-chat#action-reconstruction"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors; no calibrated physical likelihood."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1
     }
   ],
   "abandoned_attempts": [],
