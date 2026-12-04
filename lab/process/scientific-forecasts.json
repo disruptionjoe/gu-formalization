@@ -1464,6 +1464,40 @@
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/action-transgression-2026-12-03.md",
       "score_note": "Scoped operational statement only; not physical probability or calibrated GU likelihood."
+    },
+    {
+      "id": "metric-tangent-locality",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "metric-tangent-locality",
+      "statement": "In the fixed-moment leading curvature-linear sector, an exact integrated linearized solution can have nonzero unintegrated metric Euler density; integrated tangent stationarity does not imply pointwise stationarity in this class.",
+      "source": "joe-direct-chat#go-after-action-reconstruction",
+      "recorded_at": "2026-12-04T04:58:58.542709+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "leading tangent stationary-ideal bridge",
+        "provenance": {
+          "type": "lead-agent operational preregistration",
+          "ref": "joe-direct-chat#go-after-action-reconstruction"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test only; no calibrated GU likelihood."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 12
     }
   ],
   "abandoned_attempts": [],
