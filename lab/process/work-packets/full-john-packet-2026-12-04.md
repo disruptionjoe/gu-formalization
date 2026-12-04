@@ -24,3 +24,7 @@ Only if an algebraic construction survives. Derive the next forcing from the own
 ## Cadence and acceptance
 
 At count279 run the due eligible most-remaining bet, currently COSMOLOGY/MASS-GAP18/24 tied; cosmology finite-time validity has the approved tie preference. Register that test separately before computing. This scheduled scientific run does not consume a packet wave. No priority change, guessed action, background, physical norm, boundary law or SOURCE transfer. Owned F is a coefficient task readout; no single view autonomy assumed. Numerical decompositions only choose computational coordinates; exact/interval residuals must certify results. T2 specialist review, T1 only if a general kill is claimed. Requirements remain GU* conditional.
+
+## closure return
+
+ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED. [Report](../../../explorations/conditional-build/full-john-closure-2026-12-04.md). Counter278/LB164. No SOURCE/ledger/priority/choice effect.

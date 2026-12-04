@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 163,
+      "runs": 164,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 277,
+    "count": 278,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9608,5 +9608,10 @@
     "evidence": "lab/process/boundary-admission-wave.json",
     "result": "ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED.",
     "effect": "LB-CLASS constructive width/requirements result only; no matrix-cell, SOURCE, ledger, pillar, physical choice or priority change."
+  },
+  "full_john_closure_2026_12_04": {
+    "evidence": "lab/process/full-john-packet.json",
+    "result": "ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED.",
+    "effect": "LB-CLASS conditional coefficient construction only; no scientific matrix-cell, SOURCE, ledger, pillar, choice or priority effect."
   }
 }

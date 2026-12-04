@@ -8974,6 +8974,35 @@
       "reopen_condition_ref": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No physical boundary law, positive current, unique admission, general causal no-go or common coupled source solution."
+    },
+    {
+      "id": "full-john-closure-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/full-john-closure-2026-12-04.md",
+      "tested_statement": "ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED.",
+      "signature": {
+        "object": "Full-lower John graph: exact existence and uniqueness",
+        "carrier": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+        "convention": "Full frozen K95 lower completion; fixed actual John harmonics; complex coefficient representation.",
+        "class": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+        "premises": [
+          "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+          "lab/process/work-packets/full-john-packet-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/full-john-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/full-john-closure-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/full-john-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/full_john_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/full-john-closure-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/full-john-closure-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No common coupled source solution, physical norm, detector, positive current or state selection."
     }
   ]
 }

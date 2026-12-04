@@ -45,6 +45,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/metric-vertex-2026-12-04.md): ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained. [Evidence](lab/process/metric-vertex.json). T2,46 exact controls; counter274/LB161. Bounded derivative audit stops on the named common-family input. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Full-lower John graph: exact existence and uniqueness
+
+[closure result](explorations/conditional-build/full-john-closure-2026-12-04.md): ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED. Counter278, LB164; no priority, SOURCE, ledger, pillar or physical choice change. Exact probe and T2 specialist review; [packet](lab/process/full-john-packet.json).
+
 ## 2026-12-04 — Boundary rank and actual John graph
 
 [Big-wave result](explorations/conditional-build/boundary-admission-wave-2026-12-04.md): ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED. Native rank122850/radical90142; branch-containing trace-family dimension1886484600 per point. Natural odd-plus-radical branch membership holds through h² on the trace-normal face, not the other nine tested normals. Actual A1 first-order principal graphs exist; full-lower residual gamma06=33/2504 in the plus channel. 178 exact checks and two read-only specialists. Counter277, LB163, bets unchanged; no priority, SOURCE, scientific-ledger, pillar or physical choice change. [Evidence](lab/process/boundary-admission-wave.json).
