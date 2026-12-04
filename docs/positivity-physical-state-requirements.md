@@ -68,3 +68,9 @@ Three-test big wave complete; no old packet reset. Counter238/LB134, next regula
 ## Requirements packet wave 3
 
 [Result](../explorations/conditional-build/requirements-john-range-2026-12-03.md): The owned John source H3 norm grows at least cubically under base-time translation for nonzero compact smooth input. Linear source L2 conservation survives, but the owned quadratic estimate is H3. Smooth shell kernel V is unselected and C is bilinear in source data at fixed V; no native independent-C radical is asserted. Conserved interacting energy and fermion adjoint descent remain UNDETERMINED.
+
+## Requirements packet wave 4
+
+[Result](../explorations/conditional-build/requirements-boundary-traces-2026-12-03.md): At fixed geometry/metric boundary jets, theta_T(T;u)=omega_T(T,u)/2. Radial branch traces are isotropic and extend locally to maximal-isotropic laws; extension-family dimension r(r-1)/2 on rank2r trace charts. Native numerical r, selection, evolution preservation, metric/corners, full differentiability and charges remain UNDETERMINED. No law adopted.
+
+**Packet stopped at four waves, with partial results. Three separately unclosed proof obligations remain; reduction to two is UNDETERMINED, not disproved for a fully conserved action-compatible physical structure.** No leading admitted physical class emerged. The strongest constructive return is local branch-containing isotropic boundary feasibility. Full native Omega/chi, a physical norm/current, John interacting energy and RT charges were not completed. Next informative task: evaluate actual native contractions and chain on a differentiable realization. Learning wave4 remains unused/gated; earlier budgets unchanged; counter242/LB137/BET16. No SOURCE/ledger/pillar/physical-choice changes.

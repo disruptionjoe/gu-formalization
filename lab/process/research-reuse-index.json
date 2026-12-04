@@ -7896,6 +7896,37 @@
       "reopen_condition_ref": "explorations/conditional-build/requirements-john-range-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No physical state, current, boundary or SOURCE selection."
+    },
+    {
+      "id": "requirements-boundary-traces-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md",
+      "tested_statement": "ESTABLISHED local isotropic/Lagrangian trace feasibility containing the native branch trace; complete Hamiltonian realization and charges UNDETERMINED.",
+      "signature": {
+        "object": "Branch-containing isotropic boundary traces exist locally but are not selected",
+        "carrier": "Native14D connection boundary potential at fixed geometry and fixed metric boundary jets, constant-rank real trace charts, no boundary law adopted.",
+        "convention": "GU* K95; formal native gaps versus evaluated controls distinguished.",
+        "class": "Native14D connection boundary potential at fixed geometry and fixed metric boundary jets, constant-rank real trace charts, no boundary law adopted.",
+        "premises": [
+          "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+          "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+          "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_partial_T1_at_scope",
+      "status_ref": "lab/process/requirements-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/requirements-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/requirements_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No physical state, current, boundary or SOURCE selection."
     }
   ]
 }
