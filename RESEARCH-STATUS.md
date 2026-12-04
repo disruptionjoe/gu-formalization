@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Temporal-dilation quotient test
+
+[Result](explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md): smooth temporal orbit quotient, but native FP slice densities differ. Full14D determinant-weight residual excludes unchanged branch reuse; fixed-clock Gram ranks survive without identical coefficients.49 exact checks, five limited Lean lemmas and three internal reviews. 229->230;LB127->128; additionalB2prime1/1, originalboundary3/3 unchanged. Native Omega/chi, full natural-lift gauge status and positivity remain UNDETERMINED. No SOURCE/ledger/pillar/choice change; no further quotient allowance.
+
 ## 2026-12-03 — Boundary phase-space requirements from the own-wedge first variation
 
 [boundary-phase-space](explorations/conditional-build/boundary-phase-space-2026-12-03.md): Native connection boundary potential and metric chain-rule concomitant are identified; unrestricted traces have nonzero symplectic curl, so a boundary functional alone cannot cancel them. Full physical phase space remains undetermined. 228->229; LB126->127; boundary wave3/3. Verification: exact controls, internal review and limited Lean algebra. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.

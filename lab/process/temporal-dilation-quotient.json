@@ -1,0 +1,34 @@
+{
+  "status": "accepted_internal_T1_scoped_quotient",
+  "program_target": "LB-CLASS",
+  "basis_revision": "1d10e9f74b2eabfe1582a25d4428e77d401072d4",
+  "report": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+  "scientific_payload": {
+    "actual_delta": "Temporal congruence has a smooth free proper quotient, but native fibre-weighted volume does not factor through Haar measure; two FP slices disagree. The invariant vertical-density replacement changes the native stationary equation at leading order.",
+    "class_covered": "GUstar K95 flat-base own-wedge geometry, nondegenerate Lorentz forms and compact clock-admissible witness neighborhoods; fixed-base temporal congruence. Original base clock and g0 held for Gram comparison. Separate full14D native connection weight-residual test at large absolute kappa.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Native metric-bundle geometry and own-wedge branch do not select a physical quotient, trace law or source boundary prescription; SC-META-52 stays open."
+    },
+    "observer_readout_premise": "No global positive observer or autonomous partial view. No bosonic F/M/J map invented.",
+    "property_layer": "Fixed-base geometric quotient measure and native own-wedge branch; full joint natural-lift gauge/physical transfer open.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "229->230;LB127->128; additionalB2prime1/1, originalboundary3/3 unchanged",
+    "next_condition": "Stop extra allowance;02/03 gated. Resume existing eligible queue/cadence. New quotient work needs concrete joint action/field/clock/trace map, not another normalization variant.",
+    "signature_specific": "Orbit/Jacobian arguments general at stated inertia; K95 native branch, Gram and full14D residual not K77 transfer.",
+    "linkage": "Horizontal-volume character links Haar descent, slice discrepancy and the connection product-rule correction; none supplies a physical quotient."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS49_exact_checks_five_Lean_algebra_lemmas_three_internal_reviews",
+    "ceiling": "No machine-certified global phase-space or physical gauge theorem; exact native symbol and reviewed written scope only.",
+    "sha256": {
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "tests/program-focus/temporal_dilation_quotient_probe.py": "3a6ba275530d9201a45294cb782b7ed5ef7841815bf76118a792c39c36ab6f59",
+      "lab/process/temporal-dilation-quotient-certificates.json": "2b5aa9ba84aeb74d4c976e64d3639f636f28d89be513c1091dc0c80fd5820419",
+      "lab/process/hostile-reviews/2026-12-03-temporal-dilation-quotient-review.md": "9b54bbd75dbb0b149e38607dd237da5b7c2f82374a7fd2d69b45e18a9ed1240b",
+      "Lean/GUFormalization/TemporalDilationQuotient.lean": "d60349675b5032a9c2df92ec39f080c575847ab2f0ec0ed1689c09a73dae983d"
+    }
+  }
+}

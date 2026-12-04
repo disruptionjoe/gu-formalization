@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "c3e82dd5e91f2c77d781508ecded1b3f34879132",
+  "basis_revision": "1d10e9f74b2eabfe1582a25d4428e77d401072d4",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "recurring_structural_findings": {
@@ -273,9 +273,16 @@
       "evidence": [
         "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
         "explorations/conditional-build/boundary-regulator-2026-12-03.md",
-        "explorations/conditional-build/boundary-phase-space-2026-12-03.md"
+        "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+        "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md"
       ],
-      "packet_status": "3/3 exhausted; no new physical choices or pillar/ledger change"
+      "packet_status": "3/3 exhausted; no new physical choices or pillar/ledger change",
+      "quotient_followup": {
+        "ESTABLISHED": "Free/proper temporal orbit quotient and finite local slice measures; fixed-clock leading spatial Gram rank6 survives.",
+        "RULED_OUT": "Ordinary Haar descent of fixed-base native volume; unchanged native stationary branch under action factor |det y|^-1/2 (actual nonzero full14D leading residual).",
+        "NOT_MODELED_UNDETERMINED": "Full simultaneous natural-lift physical quotient, reduced Omega/chi/charges and positivity; changed weighted branch not attempted.",
+        "budget": "Original3/3 plus explicitly authorized additional1/1, both consumed; no adoption."
+      }
     }
   },
   "dependencies": [

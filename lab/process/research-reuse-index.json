@@ -7523,6 +7523,39 @@
       "reopen_condition_ref": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer."
+    },
+    {
+      "id": "temporal-dilation-quotient-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "tested_statement": "Temporal congruence has a smooth free proper quotient, but native fibre-weighted volume does not factor through Haar measure; two FP slices disagree. The invariant vertical-density replacement changes the native stationary equation at leading order.",
+      "signature": {
+        "object": "Temporal-dilation quotient geometry and the native-measure descent obstruction",
+        "carrier": "GUstar K95 flat-base own-wedge geometry, nondegenerate Lorentz forms and compact clock-admissible witness neighborhoods; fixed-base temporal congruence. Original base clock and g0 held for Gram comparison. Separate full14D native connection weight-residual test at large absolute kappa.",
+        "convention": "Fixed-base native volume versus purevertical measure; full natural-base covariance separate.",
+        "class": "GUstar K95 flat-base own-wedge geometry, nondegenerate Lorentz forms and compact clock-admissible witness neighborhoods; fixed-base temporal congruence. Original base clock and g0 held for Gram comparison. Separate full14D native connection weight-residual test at large absolute kappa.",
+        "premises": [
+          "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+          "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_scoped_quotient",
+      "status_ref": "lab/process/temporal-dilation-quotient.json",
+      "source_bridge_ref": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/temporal-dilation-quotient-certificates.json",
+        "Lean/GUFormalization/TemporalDilationQuotient.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/temporal_dilation_quotient_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Fixed-base geometric quotient measure and native own-wedge branch; full joint natural-lift gauge/physical transfer open."
     }
   ]
 }

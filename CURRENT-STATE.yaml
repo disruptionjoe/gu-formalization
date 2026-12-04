@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: c3e82dd5e91f2c77d781508ecded1b3f34879132
+revision_basis: 1d10e9f74b2eabfe1582a25d4428e77d401072d4
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -39810,4 +39810,16 @@ boundary_program_2026_12_03:
   report: explorations/conditional-build/boundary-phase-space-2026-12-03.md
   result: Native boundary potential and free-trace counterterm obstruction established at held representative; finite native-volume complete-dilation regulator class ruled out. Native lower brackets, boundary traces and physical positivity remain UNDETERMINED.
   continuation: Priorities02/03 remain dependency-gated. Resume existing regular selection and LC cadence; no automatic boundary or ruler extension. Revival requires actual native coefficient/trace realization or an explicitly authorized bounded input.
+  source_ledger_pillar_choice_effect: none
+
+temporal_dilation_quotient_2026_12_03:
+  authority: joe_confirmed_one_additional_B2prime_run
+  status: bounded_test_complete
+  additional_runs_used: 1
+  additional_runs_budget: 1
+  original_boundary_waves_used: 3
+  original_boundary_waves_budget: 3
+  report: explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md
+  result: Smooth orbit quotient established; fixed-base native Haar descent and unchanged branch reuse after vertical-density weighting ruled out in class. Full natural-lift gauge and physical-state classification remain UNDETERMINED.
+  continuation: Resume existing eligible queue and cadence;02/03 gated; no automatic extra quotient or weighted-background run.
   source_ledger_pillar_choice_effect: none
