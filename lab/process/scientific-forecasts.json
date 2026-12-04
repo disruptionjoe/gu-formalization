@@ -1076,11 +1076,13 @@
         "timing": "pre-execution",
         "odds_scope": "Neutral planning factors: these operational tests have no calibrated likelihood map to H-G/P/B. Do not infer Bayesian evidence from missing realization."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.03500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 4
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 4,
+      "result_ref": "explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md",
+      "score_note": "Operational result only; no physical hypothesis likelihood or grade effect."
     },
     {
       "id": "dilation-T1",

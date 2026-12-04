@@ -29,7 +29,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |quotient-haar|historical_backfill|not documented / unavailable|RULED OUT|unscored|
 |quotient-full-gauge|historical_backfill|not documented / unavailable|UNDETERMINED|unscored|
 |publication-independent-exact-A4|prospective_replication|ESTABLISHED / 0.95|ESTABLISHED|0.003800|
-|dilation-LC|prospective_exploratory|RULED OUT / 0.85|pending|unscored|
+|dilation-LC|prospective_exploratory|RULED OUT / 0.85|RULED OUT|0.035000|
 |dilation-T1|prospective_exploratory|UNDETERMINED / 0.85|pending|unscored|
 |dilation-T2|prospective_exploratory|UNDETERMINED / 0.9|pending|unscored|
 |dilation-T3|prospective_exploratory|UNDETERMINED / 0.8|pending|unscored|

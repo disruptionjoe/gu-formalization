@@ -1,0 +1,43 @@
+{
+  "status": "active_bounded_packet",
+  "basis_revision": "92972b88706b5be88c77edd8f991354e6f276ded",
+  "preregistration_commit": "df3ced98e",
+  "max_waves": 3,
+  "waves": [],
+  "scheduled_control": {
+    "stage": "lc",
+    "report": "explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md",
+    "status": "accepted_internal_T2",
+    "three_state": "RULED OUT",
+    "actual_delta": "Only unit positive time-frequency scaling preserves both owned input shells, even allowing every owned nonzero spectral branch.",
+    "class_covered": "Frozen K95 low-Phi printed connection operator at kappa12; exact19 nonzero squared-symbol branches and zero Jordan sector; two selected lattice inputs, fixed spatial covectors and metric.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Frozen printed leading coefficient diagnostic; no own-wedge phase-space or physical mass/energy transfer."
+    },
+    "counter_effect": "243->244",
+    "scope": "Controls and displayed formal components only; not complete native classification."
+  },
+  "scientific_payload": {
+    "actual_delta": "Only unit positive time-frequency scaling preserves both owned input shells, even allowing every owned nonzero spectral branch.",
+    "class_covered": "Frozen K95 low-Phi printed connection operator at kappa12; exact19 nonzero squared-symbol branches and zero Jordan sector; two selected lattice inputs, fixed spatial covectors and metric.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Frozen printed leading coefficient diagnostic; no own-wedge phase-space or physical mass/energy transfer."
+    },
+    "linkage": "Fixed-box tangency, primitive potential, finite reduction and fibre measure are distinct objects. No common physical quotient supplied.",
+    "outcomes": {
+      "ESTABLISHED": "Native finite lift/trace-relative-lapse mixture; connection surface component; formal finite second-class Jacobian cancellation; equal-slice nongauge counterexample.",
+      "RULED_OUT": "Only active two-seed time-frequency scaling in separate LC; slice equality as a sufficient gauge inference.",
+      "UNDETERMINED": "Native full presymplectic contraction, bulk constraint current, integrable conserved charge and reduced measure."
+    },
+    "requirements": "docs/positivity-physical-state-requirements.md"
+  },
+  "verification": {
+    "probe": "tests/program-focus/dilation_status_probe.py",
+    "certificate": "lab/process/dilation-status-certificates.json",
+    "lean": "Lean/GUFormalization/DilationStatus.lean",
+    "review": "lab/process/hostile-reviews/2026-12-03-dilation-status-review.md",
+    "ceiling": "Finite exact controls and reviewed formulas; not full phase-space/functional measure proof."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "lc": {
+    "checks": [
+      "only common positive temporal scale",
+      "two inputs lie on original H1 shell",
+      "zero Jordan block plus mass inverse",
+      "on-shell derivative not zero"
+    ],
+    "squared_time_scales": [
+      [
+        1,
+        1,
+        "1"
+      ]
+    ],
+    "scope": "Active omega scaling only, spatial covectors/metric/kappa12 fixed; not a full natural lift or a mass gap.",
+    "status": "PASS",
+    "count": 4,
+    "probe_sha256": "41b827407eefaf7af6b505e8a1166d7be4c3e6bd76bdcb5f157977f16106927f",
+    "dependencies": {
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94",
+      "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md": "b327b1f95615242438960b78fec5f4330541c2d47ee6ed2137e23fbb97bea88d"
+    }
+  },
+  "presymplectic": {
+    "checks": [
+      "dilation trace-relative-lapse mixture",
+      "dilation vertical norm positive",
+      "fixed lapse face displaced",
+      "proper-time squared invariant",
+      "ratio of two clock intervals invariant",
+      "primitive metric concomitant identity",
+      "nonintegrable boundary oneform control"
+    ],
+    "native_status": "UNDETERMINED: fixed-box generator not tangent; total metric/corner realization and arbitrary admitted solution variations not supplied.",
+    "scope": "Native finite lift and typed formal concomitant; no full Omega evaluation.",
+    "status": "PASS",
+    "count": 7,
+    "probe_sha256": "41b827407eefaf7af6b505e8a1166d7be4c3e6bd76bdcb5f157977f16106927f",
+    "dependencies": {
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94",
+      "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md": "b327b1f95615242438960b78fec5f4330541c2d47ee6ed2137e23fbb97bea88d"
+    }
+  },
+  "charge": {
+    "checks": [
+      "connection surface decomposition",
+      "surface form degree",
+      "metric concomitant can survive independently",
+      "nonzero current may be exact"
+    ],
+    "surface_component": "Q_conn=tr[(i_Z B + i_Z T/2)(Theta T-T Theta)]",
+    "native_status": "UNDETERMINED full native charge; connection component only; no numerical on-shell integrable charge evaluated.",
+    "status": "PASS",
+    "count": 4,
+    "probe_sha256": "41b827407eefaf7af6b505e8a1166d7be4c3e6bd76bdcb5f157977f16106927f",
+    "dependencies": {
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94",
+      "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md": "b327b1f95615242438960b78fec5f4330541c2d47ee6ed2137e23fbb97bea88d"
+    }
+  },
+  "measure": {
+    "checks": [
+      "second-class determinant 1",
+      "delta Jacobian cancellation 1",
+      "second-class determinant 2",
+      "delta Jacobian cancellation 2",
+      "second-class determinant 3",
+      "delta Jacobian cancellation 3",
+      "second-class determinant 6",
+      "delta Jacobian cancellation 6",
+      "dilation contraction nonzero Hamiltonian",
+      "log coordinates preserve symplectic form",
+      "arbitrary orbit slice contracted volume",
+      "invariant charge despite nongauge",
+      "curve pullback not full quotient symplectic form",
+      "canonical pair measure invariant",
+      "Joe prior simplex"
+    ],
+    "native_status": "UNDETERMINED native reduced measure. Known six-pair determinant cancels; no residual pointwise fibre correction from this reduction.",
+    "operational_inconclusive_brier": 1.1,
+    "status": "PASS",
+    "count": 15,
+    "probe_sha256": "41b827407eefaf7af6b505e8a1166d7be4c3e6bd76bdcb5f157977f16106927f",
+    "dependencies": {
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94",
+      "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md": "b327b1f95615242438960b78fec5f4330541c2d47ee6ed2137e23fbb97bea88d"
+    }
+  }
+}

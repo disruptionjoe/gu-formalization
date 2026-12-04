@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Dilation status lc
+
+[Result](explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md): Only unit positive time-frequency scaling preserves both owned input shells, even allowing every owned nonzero spectral branch. [Packet](lab/process/dilation-status.json). Exact controls, limited Lean coefficient lemmas and scoped internal review; no complete native phase-space certificate. Counter244; LC MASS-GAP16/24. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — General metric-bundle statement and prior art
 
 [Result](explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md): ESTABLISHED all-n nondegenerate-family bending, density character and signature table; negative-square energy obstruction conditional on symbol. Gauge interpretation remains UNDETERMINED. [Prior art](explorations/conditional-build/metric-bundle-prior-art-2026-12-03.md) finds an exact earlier signature-family theorem; generic novelty is not claimed. 428 exact controls, limited Lean and scoped internal T1 review. Counter243/LB138; scheduled LC next. No learning wave consumed or SOURCE/ledger/pillar/choice/priority change.

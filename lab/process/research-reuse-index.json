@@ -7956,6 +7956,35 @@
       "reopen_condition_ref": "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No generic novelty or all-observer/gauge/physical positivity theorem."
+    },
+    {
+      "id": "bet-mass-gap-temporal-dilation-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md",
+      "tested_statement": "Only unit positive time-frequency scaling preserves both owned input shells, even allowing every owned nonzero spectral branch.",
+      "signature": {
+        "object": "Temporal-frequency dilation of the owned two-input lattice",
+        "carrier": "Frozen K95 low-Phi printed connection operator at kappa12; exact19 nonzero squared-symbol branches and zero Jordan sector; two selected lattice inputs, fixed spatial covectors and metric.",
+        "convention": "GU* K95, action and printed control distinct; no native physical inference from comparator.",
+        "class": "Frozen K95 low-Phi printed connection operator at kappa12; exact19 nonzero squared-symbol branches and zero Jordan sector; two selected lattice inputs, fixed spatial covectors and metric.",
+        "premises": [
+          "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+          "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/dilation-status.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/dilation-status-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/dilation_status_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Native full charge, measure and classification UNDETERMINED."
     }
   ]
 }
