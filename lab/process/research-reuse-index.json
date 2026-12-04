@@ -8291,6 +8291,36 @@
       "reopen_condition_ref": "explorations/conditional-build/metric-tangent-locality-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No full native coupled tangent, no local-current cohomology or physical charge verdict."
+    },
+    {
+      "id": "metric-quadratic-completion-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
+      "tested_statement": "ESTABLISHED complete degree2/4/6 quadratic expansion at formal orderh and conditional real low-frequency tensor branch with a surviving pointwise metric Euler mismatch. Full coupled finite-kappa and physical dilation remain UNDETERMINED.",
+      "signature": {
+        "object": "All-derivative quadratic completion of the leading metric tangent test",
+        "carrier": "K95 flat-base formal leading inverse-kappa effective metric action; fixed finite compact uniformly nonnull reference containing an open witness neighborhood, invariant under independent transverse reflections, additionally diagonal first inverse-metric moment with A/B>0; local continuous frequencies, not a specified torus spectrum.",
+        "convention": "K95 baseline, fixed reference, native BH1-BH3, all base-derivative orders at quadratic amplitude/formal orderh only.",
+        "class": "K95 flat-base formal leading inverse-kappa effective metric action; fixed finite compact uniformly nonnull reference containing an open witness neighborhood, invariant under independent transverse reflections, additionally diagonal first inverse-metric moment with A/B>0; local continuous frequencies, not a specified torus spectrum.",
+        "premises": [
+          "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/metric-tangent-locality-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/metric-completion.json",
+      "source_bridge_ref": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/metric-completion-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/metric_completion_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Finite-kappa coupled transfer, actual reference membership, compact-base spectrum and improved local current remain UNDETERMINED."
     }
   ]
 }

@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — All-derivative quadratic metric completion
+
+[Result](explorations/conditional-build/metric-quadratic-completion-2026-12-03.md): ESTABLISHED complete degree2/4/6 quadratic expansion at formal orderh and conditional real low-frequency tensor branch with a surviving pointwise metric Euler mismatch. Full coupled finite-kappa and physical dilation remain UNDETERMINED. [Evidence](lab/process/metric-completion.json).34 exact checks, six limited Lean lemmas and independent reviews. Counter255/LB147, LC next. No packet reset, SOURCE/ledger/pillar/choice/priority change.
+
 ## 2026-12-03 — Leading metric tangent locality
 
 [Result](explorations/conditional-build/metric-tangent-locality-2026-12-03.md): ESTABLISHED full ten-row integrated tensor-wave solutions with nonzero pointwise metric Euler density in the declared leading sector; pointwise tangent lifting is RULED OUT there. Full native current exactness remains UNDETERMINED. [Evidence](lab/process/metric-tangent.json).49 exact checks, five limited Lean lemmas and independent internal reviews. Counter254/LB146; no LC due for this run, no packet reset, SOURCE/ledger/pillar/choice/priority change. Full native and current-improvement gates retained.

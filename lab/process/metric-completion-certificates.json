@@ -1,0 +1,87 @@
+{
+  "status": "ESTABLISHED full derivative-order quadratic expansion at formal orderh and conditional small-frequency persistence",
+  "count": 34,
+  "checks": [
+    "[-1, 1, 1, 1] HH trace",
+    "[-1, 1, 1, 1] VV trace",
+    "[-1, 1, 1, 1] scalar correction",
+    "[-1, 1, 1, 1] full baseline cross",
+    "[-1, 1, 1, 1] trace-direction VV norm",
+    "[-1, 1, 1, 1] mixed normalization",
+    "[-1, 1, 1, 1] homogeneous4",
+    "[-1, 1, 1, 1] homogeneous6",
+    "conformal fourth",
+    "conformal sixth",
+    "[-2, 1, 1, 1] HH trace",
+    "[-2, 1, 1, 1] VV trace",
+    "[-2, 1, 1, 1] scalar correction",
+    "[-2, 1, 1, 1] full baseline cross",
+    "[-2, 1, 1, 1] trace-direction VV norm",
+    "[-2, 1, 1, 1] mixed normalization",
+    "[-2, 1, 1, 1] homogeneous4",
+    "[-2, 1, 1, 1] homogeneous6",
+    "nonconformal fourth",
+    "nonconformal sixth",
+    "[-1, 2, 3, 4] HH trace",
+    "[-1, 2, 3, 4] VV trace",
+    "[-1, 2, 3, 4] scalar correction",
+    "[-1, 2, 3, 4] full baseline cross",
+    "[-1, 2, 3, 4] trace-direction VV norm",
+    "[-1, 2, 3, 4] mixed normalization",
+    "[-1, 2, 3, 4] homogeneous4",
+    "[-1, 2, 3, 4] homogeneous6",
+    "simple derivative",
+    "frequency correction order0",
+    "frequency correction order1",
+    "frequency correction order2",
+    "native cross arithmetic",
+    "dropping VV cross rejected"
+  ],
+  "fixtures": [
+    {
+      "covariant_fibre_metric": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "S": "0",
+      "F4_density": "(-k + w)**2*(k + w)**2/2",
+      "F6_density": "0"
+    },
+    {
+      "covariant_fibre_metric": [
+        -2,
+        1,
+        1,
+        1
+      ],
+      "S": "w**2*(-2*k**2 + w**2)/2",
+      "F4_density": "(8*k**4 - 202*k**2*w**2 + 101*w**4)/16",
+      "F6_density": "-w**2*(-2*k**2 + w**2)**2/16"
+    },
+    {
+      "covariant_fibre_metric": [
+        -1,
+        2,
+        3,
+        4
+      ],
+      "S": "(-5*k**2 + 26*w**2)*(-k**2 + 2*w**2)/48",
+      "F4_density": "(481*k**4 - 3380*k**2*w**2 + 4852*w**4)/384",
+      "F6_density": "-(-5*k**2 + 26*w**2)*(-k**2 + 2*w**2)**2/384"
+    }
+  ],
+  "IFT": {
+    "f": "-99/2(A-Bc^2)+s p4(c)+s^2 p6(c)",
+    "derivative": "99 B c0",
+    "c_prime": "-p4(c0)/(99 B c0)"
+  },
+  "scope": "K95 formal orderh, fixed finite compact uniformly nonnull reflection-invariant reference and diagonal moment; continuous/local frequency only. Full native coupled finite-kappa and fixed torus modes UNDETERMINED.",
+  "probe_sha256": "cb4ca3e939b712980e0099c68d06bde225ce96b723f119118d9cf7151bb108c5",
+  "owners": {
+    "explorations/conditional-build/ricci-flat-ambient-source-jets-2026-11-27.md": "7037bb9d31e05d9966ec05e9d4ca124d0772e5dd3a51295c2904a956b75478bc",
+    "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a",
+    "explorations/conditional-build/metric-tangent-locality-2026-12-03.md": "b6717e5784f16048efd2b33c3da6bdfd894b848e6ae23096cef2e7613363d526"
+  }
+}

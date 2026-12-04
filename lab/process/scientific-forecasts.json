@@ -1529,11 +1529,13 @@
         "timing": "pre-execution",
         "odds_scope": "Operational statement only; no physical GU likelihood."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.14000000000000004,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 13
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 13,
+      "result_ref": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
+      "score_note": "Operational formal-orderh persistence only; full native dilation remains UNDETERMINED, no physical posterior."
     }
   ],
   "abandoned_attempts": [],

@@ -1,0 +1,31 @@
+{
+  "status": "accepted_internal_T1_at_scope",
+  "basis_revision": "f7db08e9028413459b7c536b887db9f5ef5807e8",
+  "preregistration_commit": "2b4a3b121",
+  "report": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
+  "actual_delta": "ESTABLISHED complete degree2/4/6 quadratic expansion at formal orderh and conditional real low-frequency tensor branch with a surviving pointwise metric Euler mismatch. Full coupled finite-kappa and physical dilation remain UNDETERMINED.",
+  "class_covered": "K95 flat-base formal leading inverse-kappa effective metric action; fixed finite compact uniformly nonnull reference containing an open witness neighborhood, invariant under independent transverse reflections, additionally diagonal first inverse-metric moment with A/B>0; local continuous frequencies, not a specified torus spectrum.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Own-wedge formal metric effective action and declared reference class; no convergent curved finite-coupling elimination or SOURCE-selected physical domain."
+  },
+  "bounded_continuation": "One regular all-derivative quadratic completion at formal orderh, no consumed packet reset.",
+  "counter_effect": "254->255;LB146->147;nextLC",
+  "outcomes": {
+    "ESTABLISHED": "Complete quadratic BH degree2/4/6 expansion, coefficient93/8, conditional low-frequency branch and pointwise mismatch.",
+    "RULED OUT": "Higher-base-derivative omission as the sole explanation of prior mismatch in this formal class.",
+    "UNDETERMINED": "Held regulator membership, fixed-torus admitted mode, convergent finite-kappa coupled transfer, higherh and local-current cohomology/physical dilation."
+  },
+  "verification": {
+    "probe": "tests/program-focus/metric_completion_probe.py",
+    "certificate": "lab/process/metric-completion-certificates.json",
+    "lean": "Lean/GUFormalization/MetricCompletion.lean",
+    "review": "lab/process/hostile-reviews/2026-12-03-metric-completion-review.md",
+    "checks": 34,
+    "limited_lean_lemmas": 6,
+    "ceiling": "Written BH/IFT proof independently reviewed; finite controls and limited arithmetic formalized, not full geometry/PDE."
+  },
+  "linkage": "Same native BH blocks determine higher metric derivatives and pointwise Euler mismatch; no positive norm/current/boundary object selected.",
+  "next": "Due LC at255; coupled finite-kappa tangent transfer at actual reference remains the later physics gate.",
+  "source_ledger_pillar_choice_priority_effect": "none"
+}
