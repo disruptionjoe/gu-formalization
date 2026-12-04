@@ -8106,6 +8106,37 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Full native finite-jet current, coupled tangent exactness and physical classification UNDETERMINED."
+    },
+    {
+      "id": "dilation-local-identity-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+      "tested_statement": "Arbitrary base-function naturality and branchwise metric-density cancellation identified; full native finite-jet Noether and symplectic exactness remain UNDETERMINED in the actual basic-field category.",
+      "signature": {
+        "object": "Local natural symmetry versus the native stationary ideal",
+        "carrier": "Full lower own-wedge bosonic action, primitive g(x), epsilon and T(x,y); formal local densities onY, zero matter background; no replacement of fibre-integrated metric equations by pointwise ambient equations.",
+        "convention": "GU* K95; fixed-reference and moving-reference actions distinct; leading identities not full native verdict.",
+        "class": "Full lower own-wedge bosonic action, primitive g(x), epsilon and T(x,y); formal local densities onY, zero matter background; no replacement of fibre-integrated metric equations by pointwise ambient equations.",
+        "premises": [
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_partial_at_scope",
+      "status_ref": "lab/process/dilation-local.json",
+      "source_bridge_ref": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/dilation-local-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/dilation_local_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Full native finite-jet current, coupled tangent exactness and physical classification UNDETERMINED."
     }
   ]
 }

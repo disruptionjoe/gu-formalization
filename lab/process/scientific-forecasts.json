@@ -1292,11 +1292,13 @@
         "timing": "pre-execution",
         "odds_scope": "Neutral planning factors; no calibrated HG/HP/HB likelihoods."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.19499999999999998,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 10
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 10,
+      "result_ref": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update."
     },
     {
       "id": "local-W2",
@@ -1427,14 +1429,16 @@
       "forecasts": {
         "clear_wave1_bulk_verdict": {
           "probability": 0.65,
-          "actual": null,
-          "binary_brier": null
+          "actual": false,
+          "binary_brier": 0.4225,
+          "scope": "Operational clarity, not physical truth."
         },
         "H-P_given_clear_wave1": {
           "probability": 0.25,
           "condition": "clear_wave1_bulk_verdict=true",
           "actual": null,
-          "binary_brier": null
+          "binary_brier": null,
+          "score_exclusion": "Condition false: no clear W1 verdict."
         },
         "4D_control_proves_integration_artifact": {
           "probability": 0.4,

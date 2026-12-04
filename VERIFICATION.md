@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Dilation local W1
+
+[Result](explorations/conditional-build/dilation-local-identity-2026-12-03.md): Arbitrary base-function naturality and branchwise metric-density cancellation identified; full native finite-jet Noether and symplectic exactness remain UNDETERMINED in the actual basic-field category. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter249; Wave1/3, LB142. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — Dilation local lc
 
 [Result](explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md): Derived homogeneous lapse constraint and expanding-clock Hamiltonian; the positive background square root has an indefinite perturbation Hessian and retains the scalaron growth. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter248; LC COSMOLOGY16/24. No SOURCE/ledger/pillar/physical-choice change.
