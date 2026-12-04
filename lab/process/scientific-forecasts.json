@@ -1569,12 +1569,13 @@
         "timing": "pre-execution",
         "odds_scope": "Operational result only; no physical GU odds update."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.14000000000000004,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_at_scope",
       "attempt_count_at_registration": 1,
-      "result_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md"
+      "result_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
+      "score_note": "Finite-loss correction at coefficient scope only; no physical or nonlinear-PDE posterior. One scientific attempt; two probe implementation repairs do not change class or forecast."
     }
   ],
   "abandoned_attempts": [],

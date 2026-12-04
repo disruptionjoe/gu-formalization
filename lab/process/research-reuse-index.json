@@ -8321,6 +8321,37 @@
       "reopen_condition_ref": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Finite-kappa coupled transfer, actual reference membership, compact-base spectrum and improved local current remain UNDETERMINED."
+    },
+    {
+      "id": "mass-gap-corrector-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
+      "tested_statement": "Full-carrier nonresonant inverse has a uniform polynomial bound of order39 on the owned integer lattice; the unique off-shell quadratic correction is controlled in weighted coefficient spaces. Actual conjugate inputs force a nonzero zero mode; no nonlinear CW domain or full PDE approximation follows.",
+      "signature": {
+        "object": "Nonresonant quadratic correction on the owned two-phase lattice",
+        "carrier": "Frozen complex K95 low-Phi printed connection equation kappa12; entire rank-two integer frequency lattice from owned p,m; nonresonant coefficients Q not equal to plus or minus1; fixed coefficient l1 polynomially weighted topology, no physical norm.",
+        "convention": "K95 frozen low-Phi printed equation kappa12, owned two-phase lattice, polynomial coefficient l1 spaces.",
+        "class": "Frozen complex K95 low-Phi printed connection equation kappa12; entire rank-two integer frequency lattice from owned p,m; nonresonant coefficients Q not equal to plus or minus1; fixed coefficient l1 polynomially weighted topology, no physical norm.",
+        "premises": [
+          "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2_at_scope",
+      "status_ref": "lab/process/mass-gap-corrector.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/mass-gap-corrector-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mass_gap_corrector_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Full nonlinear PDE approximation and physical admission remain UNDETERMINED; no gap/energy/SOURCE claim."
     }
   ]
 }

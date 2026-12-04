@@ -1,0 +1,28 @@
+{
+  "status": "accepted_internal_T2_at_scope",
+  "basis_revision": "2bda55d9edde3264000449a930948e43f8f6a55f",
+  "preregistration_commit": "d822ea631",
+  "report": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
+  "actual_delta": "Full-carrier nonresonant inverse has a uniform polynomial bound of order39 on the owned integer lattice; the unique off-shell quadratic correction is controlled in weighted coefficient spaces. Actual conjugate inputs force a nonzero zero mode; no nonlinear CW domain or full PDE approximation follows.",
+  "class_covered": "Frozen complex K95 low-Phi printed connection equation kappa12; entire rank-two integer frequency lattice from owned p,m; nonresonant coefficients Q not equal to plus or minus1; fixed coefficient l1 polynomially weighted topology, no physical norm.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "SC-ACT-02 supplies equation grammar, not this frozen K95 realization, physical state/current, transported norm or a quantum mass-gap observable."
+  },
+  "counter_effect": "255->256; LB147 unchanged; MASS-GAP16->17",
+  "outcomes": {
+    "ESTABLISHED": "Uniform full-carrier off-shell inverse with polynomial loss39 and unique quadratic correction on the owned two-phase integer lattice.",
+    "RULED OUT": "No new physical or bet-wide exclusion.",
+    "UNDETERMINED": "Resonant complementary correction, full nonlinear approximation/error bound, interaction-stable admission, physical norm and quantum mass gap."
+  },
+  "verification": {
+    "probe": "tests/program-focus/mass_gap_corrector_probe.py",
+    "certificate": "lab/process/mass-gap-corrector-certificates.json",
+    "review": "lab/process/hostile-reviews/2026-12-03-mass-gap-corrector-review.md",
+    "checks": 36,
+    "ceiling": "Finite exact controls; all-lattice proof written and independently reviewed, no Lean/PDE certification."
+  },
+  "next": "Full resonant-frequency complementary correction and residual/error estimates; no repeated denominator census.",
+  "linkage": "Owned annihilator, vertex and resonant flow share a bounded off-shell correction; no physical object selected.",
+  "scope_effect": "No SOURCE/ledger/pillar/choice/priority changes; no packet reset."
+}

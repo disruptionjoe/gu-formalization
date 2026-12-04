@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Controlled nonresonant lattice correction
+
+[Result](explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md): Full-carrier nonresonant inverse has a uniform polynomial bound of order39 on the owned integer lattice; the unique off-shell quadratic correction is controlled in weighted coefficient spaces. Actual conjugate inputs force a nonzero zero mode; no nonlinear CW domain or full PDE approximation follows. [Evidence](lab/process/mass-gap-corrector.json).36 exact controls and specialist review. Due LC255 completed; counter256, MASS-GAP17/24, LB147 unchanged. Ordinary cadence resumes; no priority, SOURCE, ledger, pillar or choice-budget change.
+
 ## 2026-12-03 — All-derivative quadratic metric completion
 
 [Result](explorations/conditional-build/metric-quadratic-completion-2026-12-03.md): ESTABLISHED complete degree2/4/6 quadratic expansion at formal orderh and conditional real low-frequency tensor branch with a surviving pointwise metric Euler mismatch. Full coupled finite-kappa and physical dilation remain UNDETERMINED. [Evidence](lab/process/metric-completion.json).34 exact checks, six limited Lean lemmas and independent reviews. Counter255/LB147, LC next. No packet reset, SOURCE/ledger/pillar/choice/priority change.

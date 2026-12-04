@@ -1,0 +1,390 @@
+{
+  "status": "PASS",
+  "checks": 36,
+  "check_names": [
+    "annihilator degree40",
+    "exact Bezout division",
+    "inverse numerator degree39",
+    "integer denominator formula",
+    "only integral poles",
+    "weighted numerator degree at most39",
+    "explicit inverse constant positive",
+    "integer nonresonant denominator -12",
+    "integer nonresonant denominator -5",
+    "integer nonresonant denominator -2",
+    "integer nonresonant denominator 0",
+    "integer nonresonant denominator 2",
+    "integer nonresonant denominator 4",
+    "integer nonresonant denominator 5",
+    "integer nonresonant denominator 12",
+    "both resonances are true denominator poles",
+    "owned plane norm",
+    "Q irrational discriminant",
+    "frequency norm constant",
+    "nilpotent inverse control",
+    "spectral gap does not give uniform inverse",
+    "owned plus mode",
+    "owned minus mode",
+    "actual difference force nonzero",
+    "actual difference offshell Q5",
+    "native cyclic annihilator",
+    "cyclic divides full annihilator",
+    "actual force no resonance",
+    "native corrector residual",
+    "generic inverse agrees with independent cyclic inverse",
+    "native zero force nonzero",
+    "zero frequency inverse including native forcing",
+    "coefficient conjugation covariance",
+    "coefficient phi bound",
+    "transported reference exponent is finite",
+    "quadratic residual expansion"
+  ],
+  "basis_revision": "2bda55d9edde3264000449a930948e43f8f6a55f",
+  "regularity_loss_upper_bound": 39,
+  "inverse_constant_C": "11735381531659722432863179485039394365641042299947941308041441640414044947364741399249087262927994667049048112542631549700395968590406157963898036461/4",
+  "annihilator": "z^2 product_a(z^2-144 a Q)",
+  "inverse": "-[m(z,Q)-m(-12,Q)]/[(z+12)m(-12,Q)]",
+  "actual_difference_frequency": {
+    "0": "45/2",
+    "4": "27/2",
+    "5": "12"
+  },
+  "actual_difference_cyclic_polynomial": "z**2*(z**2 - 21600)*(z**2 - 720)*(z**2 + 720)",
+  "actual_difference_force": [
+    [
+      1,
+      4,
+      "-432"
+    ],
+    [
+      1,
+      5,
+      "-648*I"
+    ],
+    [
+      1,
+      20,
+      "-216*I"
+    ],
+    [
+      1,
+      36,
+      "-864*I"
+    ],
+    [
+      2,
+      6,
+      "288*I"
+    ],
+    [
+      2,
+      55,
+      "-864"
+    ],
+    [
+      4,
+      1,
+      "432"
+    ],
+    [
+      4,
+      16,
+      "-144"
+    ],
+    [
+      4,
+      32,
+      "-576"
+    ],
+    [
+      8,
+      61,
+      "864"
+    ],
+    [
+      16,
+      4,
+      "-144"
+    ],
+    [
+      16,
+      5,
+      "-1080*I"
+    ],
+    [
+      16,
+      20,
+      "-360*I"
+    ],
+    [
+      16,
+      36,
+      "-1440*I"
+    ],
+    [
+      32,
+      4,
+      "-576"
+    ],
+    [
+      64,
+      117,
+      "864"
+    ],
+    [
+      128,
+      181,
+      "864"
+    ],
+    [
+      256,
+      309,
+      "864"
+    ],
+    [
+      512,
+      565,
+      "864"
+    ],
+    [
+      1024,
+      1077,
+      "864"
+    ],
+    [
+      2048,
+      2101,
+      "864"
+    ],
+    [
+      4096,
+      4149,
+      "864"
+    ],
+    [
+      8192,
+      8245,
+      "864"
+    ]
+  ],
+  "actual_difference_inverse_response": [
+    [
+      1,
+      4,
+      "-3"
+    ],
+    [
+      1,
+      5,
+      "-63*I/2"
+    ],
+    [
+      1,
+      20,
+      "-9981*I/298"
+    ],
+    [
+      1,
+      36,
+      "-4080*I/149"
+    ],
+    [
+      2,
+      6,
+      "24*I"
+    ],
+    [
+      2,
+      55,
+      "216/149"
+    ],
+    [
+      4,
+      1,
+      "6"
+    ],
+    [
+      4,
+      16,
+      "-10"
+    ],
+    [
+      4,
+      17,
+      "-2532*I/149"
+    ],
+    [
+      4,
+      32,
+      "6"
+    ],
+    [
+      4,
+      33,
+      "1227*I/298"
+    ],
+    [
+      4,
+      48,
+      "-9197*I/298"
+    ],
+    [
+      8,
+      61,
+      "-216/149"
+    ],
+    [
+      16,
+      4,
+      "-5"
+    ],
+    [
+      16,
+      5,
+      "-7005*I/298"
+    ],
+    [
+      16,
+      20,
+      "-15*I/2"
+    ],
+    [
+      16,
+      36,
+      "-6800*I/149"
+    ],
+    [
+      32,
+      4,
+      "6"
+    ],
+    [
+      32,
+      5,
+      "-16425*I/298"
+    ],
+    [
+      32,
+      20,
+      "-20223*I/298"
+    ],
+    [
+      32,
+      36,
+      "-12*I"
+    ],
+    [
+      64,
+      117,
+      "-216/149"
+    ],
+    [
+      128,
+      181,
+      "-216/149"
+    ],
+    [
+      256,
+      309,
+      "-216/149"
+    ],
+    [
+      512,
+      565,
+      "-216/149"
+    ],
+    [
+      1024,
+      1077,
+      "-216/149"
+    ],
+    [
+      2048,
+      2101,
+      "-216/149"
+    ],
+    [
+      4096,
+      4149,
+      "-216/149"
+    ],
+    [
+      8192,
+      8245,
+      "-216/149"
+    ]
+  ],
+  "zero_frequency_force_nonzero": true,
+  "zero_frequency_force": [
+    [
+      1,
+      1,
+      "-2304"
+    ],
+    [
+      8,
+      8,
+      "-2304"
+    ],
+    [
+      16,
+      16,
+      "-2304"
+    ],
+    [
+      32,
+      32,
+      "-2304"
+    ],
+    [
+      64,
+      64,
+      "-2304"
+    ],
+    [
+      128,
+      128,
+      "-2304"
+    ],
+    [
+      256,
+      256,
+      "-2304"
+    ],
+    [
+      512,
+      512,
+      "-2304"
+    ],
+    [
+      1024,
+      1024,
+      "-2304"
+    ],
+    [
+      2048,
+      2048,
+      "-2304"
+    ],
+    [
+      4096,
+      4096,
+      "-2304"
+    ],
+    [
+      8192,
+      8192,
+      "-2304"
+    ]
+  ],
+  "scope": "Finite exact controls of written all-lattice polynomial inverse and quadratic correction bound; no full nonlinear PDE approximation, physical norm or quantum mass gap.",
+  "probe_sha256": "26da2bfbd6f3bf6a52da4d384aee020e01e504f51582372320916194bd229326",
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5",
+    "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md": "b327b1f95615242438960b78fec5f4330541c2d47ee6ed2137e23fbb97bea88d",
+    "tests/program-focus/mass_gap_resonant_lattice_probe.py": "7aa6bdcfbe63d4848347c277107b8c732790514fbf25deb385892a234efec43d"
+  }
+}
