@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Physical descent test 2
+
+[Result](explorations/conditional-build/local-positive-descent-2026-12-03.md): An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not. [Wave](lab/process/physical-descent.json), [requirements](docs/positivity-physical-state-requirements.md). Exact finite tests, limited5-lemma Lean and scoped T1 reviews; no formal PDE certification. Counter237; LB133; independent B derivation. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.
+
 ## 2026-12-03 — Physical descent test 1
 
 [Result](explorations/conditional-build/local-readout-order-2026-12-03.md): Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy. [Wave](lab/process/physical-descent.json), [requirements](docs/positivity-physical-state-requirements.md). Exact finite tests, limited5-lemma Lean and scoped T1 reviews; no formal PDE certification. Counter236; BET-2PLUS1 15/24, nonabsorbed LC. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.

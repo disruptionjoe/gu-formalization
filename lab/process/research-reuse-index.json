@@ -7744,6 +7744,35 @@
       "reopen_condition_ref": "explorations/conditional-build/local-readout-order-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No physical state, current, boundary or SOURCE selection."
+    },
+    {
+      "id": "local-positive-descent-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+      "tested_statement": "An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not.",
+      "signature": {
+        "object": "No finite differential descent to real-speed evolution on the unrestricted ambient domain",
+        "carrier": "Analytic first-order source with unrestricted initial jets on an ambient open set; [N(x,xi)-c_x(xi)I]^2=q_x(xi)I with real linear c_x and q_x<0 on an open cone; finite differential readout; first-order target with real principal spectrum for every real covector.",
+        "convention": "GU* K95; unrestricted vs restricted domains explicitly separated.",
+        "class": "Analytic first-order source with unrestricted initial jets on an ambient open set; [N(x,xi)-c_x(xi)I]^2=q_x(xi)I with real linear c_x and q_x<0 on an open cone; finite differential readout; first-order target with real principal spectrum for every real covector.",
+        "premises": [
+          "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+          "explorations/conditional-build/source-action-slice-completion-2026-11-25.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/physical-descent.json",
+      "source_bridge_ref": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/physical-descent-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/physical_descent_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No physical state, current, boundary or SOURCE selection."
     }
   ]
 }

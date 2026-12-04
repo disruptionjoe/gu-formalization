@@ -23,11 +23,32 @@
       },
       "counter_effect": "235->236",
       "physical_choices": 0
+    },
+    {
+      "wave": 2,
+      "target": "LB-CLASS",
+      "report": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+      "tier": "T1",
+      "status": "accepted_internal_at_scope",
+      "actual_delta": "An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not.",
+      "class_covered": "Analytic first-order source with unrestricted initial jets on an ambient open set; [N(x,xi)-c_x(xi)I]^2=q_x(xi)I with real linear c_x and q_x<0 on an open cone; finite differential readout; first-order target with real principal spectrum for every real covector.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Held completed K95 equation and selected printed John coefficient are repo constructions. Source supplies no common physical state, adjoint, boundary or norm selection."
+      },
+      "verification": {
+        "exact": "tests/program-focus/physical_descent_probe.py",
+        "certificate": "lab/process/physical-descent-certificates.json",
+        "lean": "Lean/GUFormalization/PhysicalDescent.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-physical-descent-review.md"
+      },
+      "counter_effect": "236->237",
+      "physical_choices": 0
     }
   ],
   "scientific_payload": {
-    "actual_delta": "Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy.",
-    "class_covered": "Fixed observed section; analytic first-order system solved for base time; arbitrary initial normal/tangential jets; finite differential readout; finite first-order-in-time base evolution; noncharacteristic normal symbol on an open cone. Native K95 and toy9 premises checked.",
+    "actual_delta": "An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not.",
+    "class_covered": "Analytic first-order source with unrestricted initial jets on an ambient open set; [N(x,xi)-c_x(xi)I]^2=q_x(xi)I with real linear c_x and q_x<0 on an open cone; finite differential readout; first-order target with real principal spectrum for every real covector.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Held completed K95 equation and selected printed John coefficient are repo constructions. Source supplies no common physical state, adjoint, boundary or norm selection."

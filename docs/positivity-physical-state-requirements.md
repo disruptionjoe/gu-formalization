@@ -46,3 +46,7 @@ Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning3/4, with w
 ## Physical-descent test 1
 
 [local-readout-order](../explorations/conditional-build/local-readout-order-2026-12-03.md): Finite normal-jet section readouts cannot autonomously close over unrestricted analytic histories, even with moving readout matrices. This does not require negative signature and does not forbid continuing information exchange among partial views. Restricted domains, nonlocal/history or infinite jets remain open.
+
+## Physical-descent test 2
+
+[local-positive-descent](../explorations/conditional-build/local-positive-descent-2026-12-03.md): The open negative principal cone excludes every nonzero finite differential readout into a finite real-speed first-order target on unrestricted ambient histories. This includes local positive quotients, but not constraint-selected solution ideals. This is an independently derived B result, not scientific absorption of the LC bet.

@@ -318,9 +318,10 @@
     "physical_descent_requirements": {
       "scope": "Conditional finite differential unrestricted-data theorems and frozen principal product-domain interaction test. LC readout result stays nonabsorbed.",
       "evidence": [
-        "explorations/conditional-build/local-readout-order-2026-12-03.md"
+        "explorations/conditional-build/local-readout-order-2026-12-03.md",
+        "explorations/conditional-build/local-positive-descent-2026-12-03.md"
       ],
-      "ESTABLISHED": "Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy.",
+      "ESTABLISHED": "An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not.",
       "UNDETERMINED": "Physical joint state/current/measure/boundary selection; native Omega/chi remains uncomputed.",
       "continuation": "Three bounded tests, no old-budget reset or physical rule adoption."
     }
