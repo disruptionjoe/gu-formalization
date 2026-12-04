@@ -7865,6 +7865,37 @@
       "reopen_condition_ref": "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No physical state, current, boundary or SOURCE selection."
+    },
+    {
+      "id": "requirements-john-range-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/requirements-john-range-2026-12-03.md",
+      "tested_statement": "ESTABLISHED H3 time-translation growth; shell-prescription selection and physical conserved energy and fermion adjoint descent UNDETERMINED.",
+      "signature": {
+        "object": "Weighted John boundedness is not yet a conserved energy",
+        "carrier": "Owned compact-chart H3 John input packets, weighted first-quadratic tempered response with unselected smooth shell kernel V and its induced C; no strict product closure.",
+        "convention": "GU* K95; formal native gaps versus evaluated controls distinguished.",
+        "class": "Owned compact-chart H3 John input packets, weighted first-quadratic tempered response with unselected smooth shell kernel V and its induced C; no strict product closure.",
+        "premises": [
+          "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+          "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+          "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_partial_T1_at_scope",
+      "status_ref": "lab/process/requirements-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/requirements-john-range-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/requirements-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/requirements_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/requirements-john-range-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/requirements-john-range-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No physical state, current, boundary or SOURCE selection."
     }
   ]
 }

@@ -64,3 +64,7 @@ Three-test big wave complete; no old packet reset. Counter238/LB134, next regula
 ## Requirements packet wave 2
 
 [Result](../explorations/conditional-build/requirements-inner-product-2026-12-03.md): The fixed auxiliary principal-derived G at e1 fails full lower conservation: gamma09 witness -11/48, initial imJ witness11/432. Constant-G John quadratures also fail; this is not the frequency-shifted G(k) test. Principal positivity alone does not supply a conserved action current. A fully physical inner-product/current merger is UNDETERMINED. Delta/2 changed coefficient F/M maps, not established physical observables; physical-readout equivalence remains open.
+
+## Requirements packet wave 3
+
+[Result](../explorations/conditional-build/requirements-john-range-2026-12-03.md): The owned John source H3 norm grows at least cubically under base-time translation for nonzero compact smooth input. Linear source L2 conservation survives, but the owned quadratic estimate is H3. Smooth shell kernel V is unselected and C is bilinear in source data at fixed V; no native independent-C radical is asserted. Conserved interacting energy and fermion adjoint descent remain UNDETERMINED.

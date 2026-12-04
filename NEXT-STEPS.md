@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Requirements packet wave 3
+
+[Result](explorations/conditional-build/requirements-john-range-2026-12-03.md): ESTABLISHED H3 time-translation growth; shell-prescription selection and physical conserved energy and fermion adjoint descent UNDETERMINED. [Packet](lab/process/requirements-packet.json), [requirements](docs/positivity-physical-state-requirements.md). Exact checks, limited5-lemma Lean and scoped T1 reviews; no formal functional-analysis certification. Counter241; LB-CLASS, independently scoped evidence. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.
+
 ## 2026-12-03 — Requirements packet wave 2
 
 [Result](explorations/conditional-build/requirements-inner-product-2026-12-03.md): RULED OUT conservation for the fixed principal-derived G, including initial imJ; full derived physical norm/current merge UNDETERMINED. [Packet](lab/process/requirements-packet.json), [requirements](docs/positivity-physical-state-requirements.md). Exact checks, limited5-lemma Lean and scoped T1 reviews; no formal functional-analysis certification. Counter240; due BET-2PLUS1 16/24, nonabsorbed LC. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.

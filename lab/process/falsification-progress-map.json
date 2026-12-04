@@ -330,9 +330,10 @@
       "scope": "Conditional-build partial formal chain, fixed-G native coefficient check, John norm test and fixed-geometry local trace feasibility.",
       "evidence": [
         "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
-        "explorations/conditional-build/requirements-inner-product-2026-12-03.md"
+        "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+        "explorations/conditional-build/requirements-john-range-2026-12-03.md"
       ],
-      "ESTABLISHED": "RULED OUT conservation for the fixed principal-derived G, including initial imJ; full derived physical norm/current merge UNDETERMINED.",
+      "ESTABLISHED": "ESTABLISHED H3 time-translation growth; shell-prescription selection and physical conserved energy and fermion adjoint descent UNDETERMINED.",
       "UNDETERMINED": "Full native chain/rank; physical class/current/energy and boundary charges.",
       "continuation": "Four-wave limit; no old budget reset or adopted rule."
     }

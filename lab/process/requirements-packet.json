@@ -44,11 +44,32 @@
       },
       "counter_effect": "239->240",
       "physical_choices": 0
+    },
+    {
+      "wave": 3,
+      "target": "LB-CLASS",
+      "report": "explorations/conditional-build/requirements-john-range-2026-12-03.md",
+      "tier": "T1",
+      "status": "accepted_internal_partial_at_scope",
+      "actual_delta": "ESTABLISHED H3 time-translation growth; shell-prescription selection and physical conserved energy and fermion adjoint descent UNDETERMINED.",
+      "class_covered": "Owned compact-chart H3 John input packets, weighted first-quadratic tempered response with unselected smooth shell kernel V and its induced C; no strict product closure.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Declared GU* K95 constructions; no source-selected state, bar or boundary."
+      },
+      "verification": {
+        "exact": "tests/program-focus/requirements_packet_probe.py",
+        "certificate": "lab/process/requirements-packet-certificates.json",
+        "lean": "Lean/GUFormalization/RequirementsPacket.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-requirements-packet-review.md"
+      },
+      "counter_effect": "240->241",
+      "physical_choices": 0
     }
   ],
   "scientific_payload": {
-    "actual_delta": "RULED OUT conservation for the fixed principal-derived G, including initial imJ; full derived physical norm/current merge UNDETERMINED.",
-    "class_covered": "Completed K95 E1920 coefficient carrier, fixed auxiliary principal-derived G at xi=e1, actual lower generator, imJ injection and actual John quadratures.",
+    "actual_delta": "ESTABLISHED H3 time-translation growth; shell-prescription selection and physical conserved energy and fermion adjoint descent UNDETERMINED.",
+    "class_covered": "Owned compact-chart H3 John input packets, weighted first-quadratic tempered response with unselected smooth shell kernel V and its induced C; no strict product closure.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Declared GU* K95 constructions; no source-selected state, bar or boundary."
