@@ -44,6 +44,10 @@ below are dated results, newest first, and are not steering.
 
 [Result](explorations/conditional-build/metric-vertex-2026-12-04.md): ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained. [Evidence](lab/process/metric-vertex.json). T2,46 exact controls; counter274/LB161. Bounded derivative audit stops on the named common-family input. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Quantitative finite-time readout
+
+[Result](explorations/conditional-build/finite-readout-2026-12-04.md): ESTABLISHED: on the owned four-dimensional growing clusters, finite-time F readout has two-sided bounds proportional to epsilon squared. Exact weak-coupling visibility has no coupling-uniform absolute finite-time lower bound; physical/on-shell detection remains UNDETERMINED. [Evidence](lab/process/finite-readout.json). T2;63 checks, owned matrix bounds reused and one specialist review. Counter276, BET-2PLUS1 19/24, LB162 unchanged. Exact visibility is not a coupling-uniform signal guarantee. Existing queue unchanged; physical interaction/readout transfer still required. No SOURCE, scientific-ledger, pillar or choice change.
+
 ## 2026-12-04 — Factorial operator controls
 
 [Result](explorations/conditional-build/factorial-2026-12-04.md): ESTABLISHED in 16 declared 9D controls: the negative principal witness persists; the shape Green defect persists when the southeast arrow is deleted, but then has an exact bivector connection repair. The completed arrow retains the repair separator. Physical repair, independent lower-completion factor and F4 action transfer remain UNDETERMINED. [Evidence](lab/process/factorial.json). T2,70 exact checks including four repair substitutions. Counter275/LB162; LC due next. B2 controls complete; original distinct lower-completion factor and F4 action cells U. No SOURCE/ledger/pillar/choice or priority change.

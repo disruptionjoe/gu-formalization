@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "scope": "Frozen K95 off-shell C4(T45), four-dimensional certified cluster per k/side, real |epsilon|<=1e-9; auxiliary coefficient norms only.",
+  "owner_certificate": "lab/process/dirac-threshold-memory-certificates.json",
+  "owner_matrix_bounds": "reused, not recomputed",
+  "common_constants": {
+    "alpha": "733/1000",
+    "beta": "737/1000",
+    "left_inverse_infinity": 18,
+    "Z_infinity": "1/3",
+    "output_euclidean_upper_coefficient": 4,
+    "output_euclidean_lower_coefficient": "1/36"
+  },
+  "cluster_checks": [
+    {
+      "k": 1,
+      "side": 1,
+      "reduced_infinity_perturbation_bound": "5631366147353045/9223372036854775808",
+      "euclidean_rate_lower": "103260635761390251199767504047/140737488355328000000000000000",
+      "euclidean_rate_upper": "103604347074095186300232495953/140737488355328000000000000000",
+      "common_lower": "733/1000",
+      "common_upper": "737/1000"
+    },
+    {
+      "k": 1,
+      "side": -1,
+      "reduced_infinity_perturbation_bound": "5575892339685117/9223372036854775808",
+      "euclidean_rate_lower": "103262328687649648416564379047/140737488355328000000000000000",
+      "euclidean_rate_upper": "103602654147835789083435620953/140737488355328000000000000000",
+      "common_lower": "733/1000",
+      "common_upper": "737/1000"
+    },
+    {
+      "k": -1,
+      "side": 1,
+      "reduced_infinity_perturbation_bound": "5545673744914573/9223372036854775808",
+      "euclidean_rate_lower": "103263250885976386209533129047/140737488355328000000000000000",
+      "euclidean_rate_upper": "103601731949509051290466870953/140737488355328000000000000000",
+      "common_lower": "733/1000",
+      "common_upper": "737/1000"
+    },
+    {
+      "k": -1,
+      "side": -1,
+      "reduced_infinity_perturbation_bound": "5652950733820449/9223372036854775808",
+      "euclidean_rate_lower": "103259977052086436380431566547/140737488355328000000000000000",
+      "euclidean_rate_upper": "103605005783399001119568433453/140737488355328000000000000000",
+      "common_lower": "733/1000",
+      "common_upper": "737/1000"
+    }
+  ],
+  "gramian_bound": "epsilon\u00b2 (exp(2 alpha T)-1)/(1296*2 alpha) I <= W_T <= 16 epsilon\u00b2 (exp(2 beta T)-1)/(2 beta) I; growing side only",
+  "decaying_bound": "epsilon\u00b2 (1-exp(-2 beta T))/(1296*2 beta) I <= W_T <= 16 epsilon\u00b2 (1-exp(-2 alpha T))/(2 alpha) I",
+  "integrated_samples": [
+    {
+      "T": 1,
+      "lower_over_epsilon_squared": 0.0017536764122760618,
+      "upper_over_epsilon_squared": 36.54455274840044,
+      "rigorous_rational_bounds": [
+        "1665936474017065847445910255186389290374741420324800767647481/949968000000000000000000000000000000000000000000000000000000000",
+        "105208341310824714327282594049980084188109132922718026690827/2878906250000000000000000000000000000000000000000000000000"
+      ],
+      "at_epsilon_1e_minus9": [
+        1.753676412276062e-21,
+        3.6544552748400446e-17
+      ]
+    },
+    {
+      "T": 10,
+      "lower_over_epsilon_squared": 1224.6668047350292,
+      "upper_over_epsilon_squared": 27360434.508157704,
+      "rigorous_rational_bounds": [
+        "2326788550321052532767881777095213477599553579752621874549022300949/1899936000000000000000000000000000000000000000000000000000000000",
+        "504116005812805683587299931267979214730946168906067413818077296031/18425000000000000000000000000000000000000000000000000000000"
+      ],
+      "at_epsilon_1e_minus9": [
+        1.2246668047350293e-15,
+        2.7360434508157702e-11
+      ]
+    },
+    {
+      "T": 30,
+      "lower_over_epsilon_squared": 6630287221234788.0,
+      "upper_over_epsilon_squared": 1.7382990342813847e+20,
+      "rigorous_rational_bounds": [
+        "1574640172745492336655941526782145335569584520045485517589526110076436548055487/237492000000000000000000000000000000000000000000000000000000000",
+        "16014079853317256307701489289135476070517600787240885009748246856225456319199243/92125000000000000000000000000000000000000000000000000000000"
+      ],
+      "at_epsilon_1e_minus9": [
+        0.006630287221234789,
+        173.82990342813846
+      ]
+    },
+    {
+      "T": 50,
+      "lower_over_epsilon_squared": 3.589604092542641e+28,
+      "upper_over_epsilon_squared": 1.1043985185536059e+33,
+      "rigorous_rational_bounds": [
+        "11366696735281825837098656536387300047606042550490392733514862529488657565355028779819633443/316656000000000000000000000000000000000000000000000000000000000",
+        "101742713521750945602536217309003657204528125920955347397019627625185293774415310935768029213/92125000000000000000000000000000000000000000000000000000000"
+      ],
+      "at_epsilon_1e_minus9": [
+        35896040925.426414,
+        1104398518553605.9
+      ]
+    }
+  ],
+  "horizons": [
+    {
+      "epsilon_absolute": "1/1000000000",
+      "threshold": 1,
+      "unit_initial_cluster_norm": true,
+      "first_crossing_outward_decimal": [
+        26.23741,
+        33.160689
+      ],
+      "first_crossing_exact_rational_outer": [
+        "9668485737913260268663729424621462366129456564469223138029249/368500000000000000000000000000000000000000000000000000000000",
+        "24306784775402521157786877808920682413855894782024966196010701/733000000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "epsilon_absolute": "1/1000000000000",
+      "threshold": 1,
+      "unit_initial_cluster_norm": true,
+      "first_crossing_outward_decimal": [
+        35.610212,
+        42.584639
+      ],
+      "first_crossing_exact_rational_outer": [
+        "26244726754808657589381433213296017355062217594824765204158447/737000000000000000000000000000000000000000000000000000000000",
+        "7803635013596164552460213043243443759164799811977821281027671/183250000000000000000000000000000000000000000000000000000000"
+      ]
+    },
+    {
+      "epsilon_absolute": "1/1000000000000000",
+      "threshold": 1,
+      "unit_initial_cluster_norm": true,
+      "first_crossing_outward_decimal": [
+        44.983014,
+        52.008589
+      ],
+      "first_crossing_exact_rational_outer": [
+        "8288120508447698660358851894337277494466380515177771033064599/184250000000000000000000000000000000000000000000000000000000",
+        "9530573833341698815473706634256716914865625928449401013052667/183250000000000000000000000000000000000000000000000000000000"
+      ]
+    }
+  ],
+  "checks": [
+    "owned certificate digest",
+    "source digest tests/program-focus/dirac_threshold_memory_probe.py",
+    "source digest tests/program-focus/dirac_dressed_quotient_probe.py",
+    "source digest tests/program-focus/compact_invariant_state_probe.py",
+    "source digest tests/program-focus/joint_view_cover_probe.py",
+    "source digest tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+    "k1/side1 shape",
+    "k1/side1 fixed interval",
+    "k1/side1 graph contraction",
+    "k1/side1 left inverse",
+    "k1/side1 output bound",
+    "k1/side1 lower exponent",
+    "k1/side1 upper exponent",
+    "k1/side-1 shape",
+    "k1/side-1 fixed interval",
+    "k1/side-1 graph contraction",
+    "k1/side-1 left inverse",
+    "k1/side-1 output bound",
+    "k1/side-1 lower exponent",
+    "k1/side-1 upper exponent",
+    "k-1/side1 shape",
+    "k-1/side1 fixed interval",
+    "k-1/side1 graph contraction",
+    "k-1/side1 left inverse",
+    "k-1/side1 output bound",
+    "k-1/side1 lower exponent",
+    "k-1/side1 upper exponent",
+    "k-1/side-1 shape",
+    "k-1/side-1 fixed interval",
+    "k-1/side-1 graph contraction",
+    "k-1/side-1 left inverse",
+    "k-1/side-1 output bound",
+    "k-1/side-1 lower exponent",
+    "k-1/side-1 upper exponent",
+    "all four declared clusters",
+    "output rational ceiling",
+    "left inverse dimension conversion",
+    "exp independent T1 rate733/1000",
+    "exp independent T1 rate737/1000",
+    "ordered positive Gramian envelopes T1",
+    "exp independent T10 rate733/1000",
+    "exp independent T10 rate737/1000",
+    "ordered positive Gramian envelopes T10",
+    "exp independent T30 rate733/1000",
+    "exp independent T30 rate737/1000",
+    "ordered positive Gramian envelopes T30",
+    "exp independent T50 rate733/1000",
+    "exp independent T50 rate737/1000",
+    "ordered positive Gramian envelopes T50",
+    "log independent epsilon9 x250000000",
+    "log independent epsilon9 x36000000000",
+    "crossing ordered epsilon9",
+    "log independent epsilon12 x250000000000",
+    "log independent epsilon12 x36000000000000",
+    "crossing ordered epsilon12",
+    "log independent epsilon15 x250000000000000",
+    "log independent epsilon15 x36000000000000000",
+    "crossing ordered epsilon15",
+    "scalar Gramian derivative",
+    "scalar Gramian zero endpoint",
+    "nonnormal control satisfies Hermitian envelope",
+    "zero coupling exact invisible control",
+    "decaying integral saturation"
+  ],
+  "check_count": 63,
+  "provenance": {
+    "lab/process/dirac-threshold-memory-certificates.json": "95a8761c0def6b5bab54fb151c40d727fdd24d14f3e62ff15fb95380906d73aa",
+    "tests/program-focus/finite_readout_probe.py": "9c2c7466aa7627dc17ab26331577d891df8c3cd8baa33064e732a340dc1a8e79",
+    "tests/program-focus/dirac_threshold_memory_probe.py": "b6497a9ee7b9c4282619250f2ebcd3e27c4db0370091249cd3384ccf96b69deb",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+  }
+}

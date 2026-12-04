@@ -8913,6 +8913,36 @@
       "reopen_condition_ref": "explorations/conditional-build/factorial-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No physical repair, energy, measure or varied-action constraint result. Independent lower-completion factor still unprovided."
+    },
+    {
+      "id": "finite-readout-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/finite-readout-2026-12-04.md",
+      "tested_statement": "ESTABLISHED: on the owned four-dimensional growing clusters, finite-time F readout has two-sided bounds proportional to epsilon squared. Exact weak-coupling visibility has no coupling-uniform absolute finite-time lower bound; physical/on-shell detection remains UNDETERMINED.",
+      "signature": {
+        "object": "Finite-time readout bounds for weakly exposed growing clusters",
+        "carrier": "Frozen K95 O8, spinor-only off-shell C4(T45), axis1 k=+1/-1, one four-dimensional complex cluster in a512 auxiliary block per sign. Real coupling |epsilon|<=1e-9; auxiliary Euclidean cluster-coordinate and128-output norms.",
+        "convention": "Existing graph coordinates and auxiliary Euclidean norms; off-shell C4 control; exact rational conversion of owned interval bounds.",
+        "class": "Frozen K95 O8, spinor-only off-shell C4(T45), axis1 k=+1/-1, one four-dimensional complex cluster in a512 auxiliary block per sign. Real coupling |epsilon|<=1e-9; auxiliary Euclidean cluster-coordinate and128-output norms.",
+        "premises": [
+          "lab/process/dirac-threshold-memory-certificates.json",
+          "tests/program-focus/dirac_threshold_memory_probe.py",
+          "lab/process/work-packets/finite-readout-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/finite-readout.json",
+      "source_bridge_ref": "explorations/conditional-build/finite-readout-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/finite-readout-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/finite_readout_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/finite-readout-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/finite-readout-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No physical detector, on-shell John transfer, positivity or generation-count result. Native large matrix bounds reused."
     }
   ]
 }

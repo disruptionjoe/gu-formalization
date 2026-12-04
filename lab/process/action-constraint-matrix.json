@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 275,
+    "count": 276,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9586,5 +9586,10 @@
     "evidence": "lab/process/factorial.json",
     "result": "ESTABLISHED in 16 declared 9D controls: the negative principal witness persists; the shape Green defect persists when the southeast arrow is deleted, but then has an exact bivector connection repair. The completed arrow retains the repair separator. Physical repair, independent lower-completion factor and F4 action transfer remain UNDETERMINED.",
     "effect": "B2 declared operator controls complete; F4 action and distinct lower-completion slots U. No SOURCE/ledger/pillar/choice/priority change."
+  },
+  "finite_readout_2026_12_04": {
+    "evidence": "lab/process/finite-readout.json",
+    "result": "ESTABLISHED: on the owned four-dimensional growing clusters, finite-time F readout has two-sided bounds proportional to epsilon squared. Exact weak-coupling visibility has no coupling-uniform absolute finite-time lower bound; physical/on-shell detection remains UNDETERMINED.",
+    "effect": "LC diagnostic only; no matrix cell, SOURCE, scientific ledger, pillar, physical choice or priority change."
   }
 }

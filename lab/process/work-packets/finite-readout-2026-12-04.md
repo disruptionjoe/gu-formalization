@@ -18,3 +18,7 @@ Threshold demonstration: unit initial cluster-coordinate norm, auxiliary readout
 Pass: owned constants support a uniform finite-time bound with epsilon² deterioration. RULED OUT if the proposed bound has a counterexample. UNDETERMINED if required operator/coordinate premise missing. Check all owner provenance hashes, general norm proof, scalar controls and an independently written elementary exponential/log interval implementation. Existing large matrix bounds reused, not independently recomputed here.
 
 Forecast E/R/U=.85/.05/.10, operational target only. New quantitative-readout requirement attempt1; prior qualitative visibility, random-data and physical-readout attempts are predecessors, not independent evidence. Historical total unknown. Odds multipliers1 because no GU likelihood model. Fixed criteria, no retrospective probabilities.
+
+## Result
+
+ESTABLISHED: on the owned four-dimensional growing clusters, finite-time F readout has two-sided bounds proportional to epsilon squared. Exact weak-coupling visibility has no coupling-uniform absolute finite-time lower bound; physical/on-shell detection remains UNDETERMINED. [Report](../../../explorations/conditional-build/finite-readout-2026-12-04.md).63 checks; new exact/rational consequences of reused native interval bounds. T2 specialist review. Forecast ESTABLISHED, raw multiclass Brier .035, named attempt1. Counter276, BET-2PLUS1 19/24; no other bet or LB count changed, no packet reset.

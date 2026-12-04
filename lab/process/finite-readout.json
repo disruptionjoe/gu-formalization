@@ -1,10 +1,24 @@
 {
-  "status": "preregistered",
+  "status": "accepted_internal_T2",
   "basis_revision": "a40e3046586f437ef2f44c7ef044318b6a79b86e",
   "criteria_ref": "lab/process/work-packets/finite-readout-2026-12-04.md",
   "program_target": "LC-BETS",
   "bet_id": "BET-2PLUS1",
   "tier": "T2",
   "counter_before": 275,
-  "scope": "Coefficient-level frozen K95 off-shell control. No SOURCE, ledger, pillar, choice or priority change."
+  "scope": "Coefficient-level frozen K95 off-shell control. No SOURCE, ledger, pillar, choice or priority change.",
+  "report": "explorations/conditional-build/finite-readout-2026-12-04.md",
+  "outcome": "ESTABLISHED",
+  "actual_delta": "ESTABLISHED: on the owned four-dimensional growing clusters, finite-time F readout has two-sided bounds proportional to epsilon squared. Exact weak-coupling visibility has no coupling-uniform absolute finite-time lower bound; physical/on-shell detection remains UNDETERMINED.",
+  "counter_after": 276,
+  "checks": 63,
+  "attempt_count": 1,
+  "revival_input": "Owned on-shell interaction and physical readout/current/domain map for transfer. No new norm or boundary variant search.",
+  "verification": {
+    "probe": "tests/program-focus/finite_readout_probe.py",
+    "certificate": "lab/process/finite-readout-certificates.json",
+    "review": "lab/process/hostile-reviews/finite-readout-2026-12-04.md",
+    "owner_bounds": "reused with hashes; not independently recomputed",
+    "new_physical_choices": 0
+  }
 }
