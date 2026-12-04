@@ -8943,6 +8943,37 @@
       "reopen_condition_ref": "explorations/conditional-build/finite-readout-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No physical detector, on-shell John transfer, positivity or generation-count result. Native large matrix bounds reused."
+    },
+    {
+      "id": "boundary-admission-wave-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "tested_statement": "ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED.",
+      "signature": {
+        "object": "Native boundary rank and interaction-dressed spectral admission",
+        "carrier": "Fixed-geometry nonnull K95 connection boundary traces and a prescribed actual John A1 harmonic on the completed E1920 coefficient system; first interaction order.",
+        "convention": "Complete real u(H) complexification; Clifford-parity boundary traces; fixed actual linearized A1 plus/minus harmonics; full lower residual retained.",
+        "class": "Fixed-geometry nonnull K95 connection boundary traces and a prescribed actual John A1 harmonic on the completed E1920 coefficient system; first interaction order.",
+        "premises": [
+          "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md",
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+          "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/boundary-admission-wave.json",
+      "source_bridge_ref": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/boundary-admission-wave-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/boundary_admission_wave_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No physical boundary law, positive current, unique admission, general causal no-go or common coupled source solution."
     }
   ]
 }

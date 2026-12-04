@@ -20,3 +20,7 @@ Use actual A1 p0=p1=1,p4=6 at kappa12; beta=theta6 gamma7-theta7 gamma6. Input k
 ## Forecasts and acceptance
 
 Boundary rank/decomposition target E/R/U .85/.05/.10. Principal forced-graph target .75/.10/.15. Unchanged full-lower transfer target .15/.65/.20. Separate operational targets, not independent evidence about GU; unit odds multipliers. New named attempts1; historical total unknown, predecessor boundary-trace and interaction-admission results reused. T2 read-only specialist review for each substantive arc. No physical current, norm, gauge, boundary condition, SOURCE, ledger, pillar, choice or priority change.
+
+## Result
+
+ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED. [Report](../../../explorations/conditional-build/boundary-admission-wave-2026-12-04.md). 178 checks and two T2 specialists. E/E/R on the three operational forecasts, Brier .035/.095/.185; attempt1 each. The full-lower control uses every L term. Native branch parity checked through h² in a separately identified rational Nomizu frame. No new physical rule or packet reset. Counter277/LB163, bets unchanged.

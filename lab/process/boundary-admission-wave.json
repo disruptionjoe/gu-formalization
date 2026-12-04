@@ -1,9 +1,56 @@
 {
-  "status": "preregistered",
+  "status": "accepted_internal_T2",
   "basis_revision": "92a2b95d556bb3a909a00a43c738fa4ffa03a706",
   "criteria_ref": "lab/process/work-packets/boundary-admission-wave-2026-12-04.md",
   "program_target": "LB-CLASS",
   "tier": "T2",
   "counter_before": 276,
-  "scope": "GU* K95 boundary fixed geometry and prescribed John principal/full-lower diagnostic; no physical adoption."
+  "scope": "GU* K95 boundary fixed geometry and prescribed John principal/full-lower diagnostic; no physical adoption.",
+  "report": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+  "outcome": "ESTABLISHED",
+  "actual_delta": "ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED.",
+  "counter_after": 277,
+  "checks": 178,
+  "attempt_count": {
+    "boundary-rank": 1,
+    "principal-graph": 1,
+    "lower-transfer": 1
+  },
+  "cost": {
+    "scientific_runs": 1,
+    "arcs": 2,
+    "heavy_jobs": "serialized",
+    "new_packet_waves": 0,
+    "old_packet_resets": 0
+  },
+  "covered_successors": [
+    "Native nonnull pointwise boundary rank no longer uncomputed.",
+    "Actual A1 fixed-harmonic principal graph and full-lower residual now explicit.",
+    "Leading parity law checked against next native branch coefficient."
+  ],
+  "survivors": [
+    "Full-lower dressed graph uncomputed; no general graph exclusion.",
+    "All-order trace-face parity membership untested.",
+    "Coupled metric/corner/domain, physical pairing/current and selection still UNDETERMINED."
+  ],
+  "linkage": {
+    "own_wedge_boundary": "ESTABLISHED rank/family and h2 branch membership; physical boundary realization UNDETERMINED.",
+    "John_vertex": "ESTABLISHED principal graph; unchanged lower transfer RULED OUT at fixed graph only.",
+    "cross_system_map": "UNDETERMINED; no common action/current/readout transfer or physical adoption.",
+    "conflicts": "none"
+  },
+  "revival_input": "Full lower reachable Sylvester closure for the actual A1 vertex; for boundary selection, additional native constraints or all-order trace-face compatibility. No repeat audit or chosen trace law.",
+  "verification": {
+    "probe": "tests/program-focus/boundary_admission_wave_probe.py",
+    "certificate": "lab/process/boundary-admission-wave-certificates.json",
+    "review": "lab/process/hostile-reviews/boundary-admission-wave-2026-12-04.md",
+    "new_physical_choices": 0,
+    "independent_paths": [
+      "analytic clique/bipartite block proof",
+      "Fraction elimination vs SymPy",
+      "existing Hodge formula",
+      "independent selected bit-parity Clifford contractions",
+      "scalar Sylvester inverse controls"
+    ]
+  }
 }

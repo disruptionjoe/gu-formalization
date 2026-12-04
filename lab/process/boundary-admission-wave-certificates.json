@@ -1,0 +1,513 @@
+{
+  "boundary": {
+    "4": {
+      "trace_dimension": 48,
+      "rank": 30,
+      "radical": 18,
+      "half_rank": 15,
+      "branch_containing_lagrangian_dimension_per_point": 105,
+      "blocks": [
+        {
+          "transverse_grade": 0,
+          "block_rank": 6,
+          "multiplicity": 1
+        },
+        {
+          "transverse_grade": 1,
+          "block_rank": 4,
+          "multiplicity": 3
+        },
+        {
+          "transverse_grade": 2,
+          "block_rank": 4,
+          "multiplicity": 3
+        },
+        {
+          "transverse_grade": 3,
+          "block_rank": 0,
+          "multiplicity": 1
+        }
+      ]
+    },
+    "6": {
+      "trace_dimension": 320,
+      "rank": 210,
+      "radical": 110,
+      "half_rank": 105,
+      "branch_containing_lagrangian_dimension_per_point": 5460,
+      "blocks": [
+        {
+          "transverse_grade": 0,
+          "block_rank": 10,
+          "multiplicity": 1
+        },
+        {
+          "transverse_grade": 1,
+          "block_rank": 4,
+          "multiplicity": 5
+        },
+        {
+          "transverse_grade": 2,
+          "block_rank": 10,
+          "multiplicity": 10
+        },
+        {
+          "transverse_grade": 3,
+          "block_rank": 4,
+          "multiplicity": 10
+        },
+        {
+          "transverse_grade": 4,
+          "block_rank": 8,
+          "multiplicity": 5
+        },
+        {
+          "transverse_grade": 5,
+          "block_rank": 0,
+          "multiplicity": 1
+        }
+      ]
+    },
+    "14": {
+      "trace_dimension": 212992,
+      "rank": 122850,
+      "radical": 90142,
+      "half_rank": 61425,
+      "branch_containing_lagrangian_dimension_per_point": 1886484600,
+      "blocks": [
+        {
+          "transverse_grade": 0,
+          "block_rank": 26,
+          "multiplicity": 1
+        },
+        {
+          "transverse_grade": 1,
+          "block_rank": 4,
+          "multiplicity": 13
+        },
+        {
+          "transverse_grade": 2,
+          "block_rank": 26,
+          "multiplicity": 78
+        },
+        {
+          "transverse_grade": 3,
+          "block_rank": 4,
+          "multiplicity": 286
+        },
+        {
+          "transverse_grade": 4,
+          "block_rank": 26,
+          "multiplicity": 715
+        },
+        {
+          "transverse_grade": 5,
+          "block_rank": 4,
+          "multiplicity": 1287
+        },
+        {
+          "transverse_grade": 6,
+          "block_rank": 26,
+          "multiplicity": 1716
+        },
+        {
+          "transverse_grade": 7,
+          "block_rank": 4,
+          "multiplicity": 1716
+        },
+        {
+          "transverse_grade": 8,
+          "block_rank": 26,
+          "multiplicity": 1287
+        },
+        {
+          "transverse_grade": 9,
+          "block_rank": 4,
+          "multiplicity": 715
+        },
+        {
+          "transverse_grade": 10,
+          "block_rank": 26,
+          "multiplicity": 286
+        },
+        {
+          "transverse_grade": 11,
+          "block_rank": 4,
+          "multiplicity": 78
+        },
+        {
+          "transverse_grade": 12,
+          "block_rank": 24,
+          "multiplicity": 13
+        },
+        {
+          "transverse_grade": 13,
+          "block_rank": 0,
+          "multiplicity": 1
+        }
+      ]
+    },
+    "stationary_parity": {
+      "frame": "owned rational Nomizu: time3, trace4; tilt10,12,13",
+      "T2_coefficients": {
+        "(1, 33)": "3/8",
+        "(1, 65)": "1/8",
+        "(1, 129)": "1/16",
+        "(1, 258)": "3/8",
+        "(1, 516)": "3/8",
+        "(1, 1032)": "3/8",
+        "(2, 34)": "-3/8",
+        "(2, 66)": "1/8",
+        "(2, 130)": "1/16",
+        "(2, 257)": "3/8",
+        "(2, 2052)": "3/8",
+        "(2, 4104)": "3/8",
+        "(4, 68)": "-1/4",
+        "(4, 132)": "1/16",
+        "(4, 513)": "3/8",
+        "(4, 2050)": "3/8",
+        "(4, 8200)": "3/8",
+        "(8, 136)": "-3/16",
+        "(8, 1025)": "-3/8",
+        "(8, 4098)": "-3/8",
+        "(8, 8196)": "-3/8"
+      },
+      "normal_faces": {
+        "4": {
+          "radical": true,
+          "coefficients": 0,
+          "witness": null
+        },
+        "5": {
+          "radical": false,
+          "coefficients": 2,
+          "witness": {
+            "exterior": 1,
+            "blade": 1,
+            "coefficient": "3/4"
+          }
+        },
+        "6": {
+          "radical": false,
+          "coefficients": 3,
+          "witness": {
+            "exterior": 1,
+            "blade": 1,
+            "coefficient": "1/4"
+          }
+        },
+        "7": {
+          "radical": false,
+          "coefficients": 4,
+          "witness": {
+            "exterior": 1,
+            "blade": 1,
+            "coefficient": "1/8"
+          }
+        },
+        "8": {
+          "radical": false,
+          "coefficients": 2,
+          "witness": {
+            "exterior": 1,
+            "blade": 2,
+            "coefficient": "3/4"
+          }
+        },
+        "9": {
+          "radical": false,
+          "coefficients": 2,
+          "witness": {
+            "exterior": 1,
+            "blade": 4,
+            "coefficient": "3/4"
+          }
+        },
+        "10": {
+          "radical": false,
+          "coefficients": 2,
+          "witness": {
+            "exterior": 1,
+            "blade": 8,
+            "coefficient": "3/4"
+          }
+        },
+        "11": {
+          "radical": false,
+          "coefficients": 2,
+          "witness": {
+            "exterior": 2,
+            "blade": 4,
+            "coefficient": "3/4"
+          }
+        },
+        "12": {
+          "radical": false,
+          "coefficients": 2,
+          "witness": {
+            "exterior": 2,
+            "blade": 8,
+            "coefficient": "3/4"
+          }
+        },
+        "13": {
+          "radical": false,
+          "coefficients": 2,
+          "witness": {
+            "exterior": 4,
+            "blade": 8,
+            "coefficient": "3/4"
+          }
+        }
+      },
+      "scope": "T2=-P D_B T1 in own-wedge recursion; exact asymptotic coefficient. Odd+radical matches through h2 on trace face, fails through h2 on nine tested other normal faces; no global boundary law."
+    },
+    "scope": "Nonnull normal; fixed geometry; real u(H) via faithful complexification. Pointwise rank, not physical DOF or a global boundary law."
+  },
+  "graph": {
+    "plus": {
+      "q_output": -24,
+      "frequency": 1,
+      "denominator": "1252",
+      "H_blocks": 225,
+      "H_coefficients": 3139,
+      "H_nonzero": true,
+      "full_lower_residual_zero": false,
+      "full_lower_witness": {
+        "slot": [
+          0,
+          0
+        ],
+        "blade": 65,
+        "coefficient": "33/2504"
+      },
+      "growing_projection_nonzero": true,
+      "growing_witness": {
+        "slot": [
+          0,
+          0
+        ],
+        "blade": 192,
+        "coefficient": "1155/2504 + 9581*sqrt(6)*I/180288"
+      },
+      "F_growing_nonzero": true,
+      "F_growing_witness": {
+        "slot": [
+          0,
+          0
+        ],
+        "blade": 193,
+        "coefficient": "459/313 + 54*sqrt(6)*I/313"
+      }
+    },
+    "minus": {
+      "q_output": 120,
+      "frequency": -1,
+      "denominator": "11620",
+      "H_blocks": 225,
+      "H_coefficients": 3139,
+      "H_nonzero": true,
+      "full_lower_residual_zero": false,
+      "full_lower_witness": {
+        "slot": [
+          0,
+          0
+        ],
+        "blade": 65,
+        "coefficient": "-99/23240"
+      }
+    }
+  },
+  "status": "PASS",
+  "checks": 178,
+  "check_names": [
+    "n4/p0 independent rational rank",
+    "n4/p0 even rank",
+    "n4/p0 analytic clique-bipartite rank",
+    "n4/subset0 covariance",
+    "n4/p1 independent rational rank",
+    "n4/p1 even rank",
+    "n4/p1 analytic clique-bipartite rank",
+    "n4/subset1 covariance",
+    "n4/subset2 covariance",
+    "n4/subset4 covariance",
+    "n4/p2 independent rational rank",
+    "n4/p2 even rank",
+    "n4/p2 analytic clique-bipartite rank",
+    "n4/subset3 covariance",
+    "n4/subset5 covariance",
+    "n4/subset6 covariance",
+    "n4/p3 independent rational rank",
+    "n4/p3 even rank",
+    "n4/p3 analytic clique-bipartite rank",
+    "n4/subset7 covariance",
+    "n6/p0 independent rational rank",
+    "n6/p0 even rank",
+    "n6/p0 analytic clique-bipartite rank",
+    "n6/subset0 covariance",
+    "n6/p1 independent rational rank",
+    "n6/p1 even rank",
+    "n6/p1 analytic clique-bipartite rank",
+    "n6/subset1 covariance",
+    "n6/subset2 covariance",
+    "n6/subset4 covariance",
+    "n6/subset8 covariance",
+    "n6/subset16 covariance",
+    "n6/p2 independent rational rank",
+    "n6/p2 even rank",
+    "n6/p2 analytic clique-bipartite rank",
+    "n6/subset3 covariance",
+    "n6/subset5 covariance",
+    "n6/subset6 covariance",
+    "n6/subset9 covariance",
+    "n6/subset10 covariance",
+    "n6/subset12 covariance",
+    "n6/subset17 covariance",
+    "n6/subset18 covariance",
+    "n6/subset20 covariance",
+    "n6/subset24 covariance",
+    "n6/p3 independent rational rank",
+    "n6/p3 even rank",
+    "n6/p3 analytic clique-bipartite rank",
+    "n6/subset7 covariance",
+    "n6/subset11 covariance",
+    "n6/subset13 covariance",
+    "n6/subset14 covariance",
+    "n6/subset19 covariance",
+    "n6/subset21 covariance",
+    "n6/subset22 covariance",
+    "n6/subset25 covariance",
+    "n6/subset26 covariance",
+    "n6/subset28 covariance",
+    "n6/p4 independent rational rank",
+    "n6/p4 even rank",
+    "n6/p4 analytic clique-bipartite rank",
+    "n6/subset15 covariance",
+    "n6/subset23 covariance",
+    "n6/subset27 covariance",
+    "n6/subset29 covariance",
+    "n6/subset30 covariance",
+    "n6/p5 independent rational rank",
+    "n6/p5 even rank",
+    "n6/p5 analytic clique-bipartite rank",
+    "n6/subset31 covariance",
+    "n14/p0 independent rational rank",
+    "n14/p0 even rank",
+    "n14/p0 analytic clique-bipartite rank",
+    "K95/p0 same rank",
+    "n14/p1 independent rational rank",
+    "n14/p1 even rank",
+    "n14/p1 analytic clique-bipartite rank",
+    "K95/p1 same rank",
+    "n14/p2 independent rational rank",
+    "n14/p2 even rank",
+    "n14/p2 analytic clique-bipartite rank",
+    "K95/p2 same rank",
+    "n14/p3 independent rational rank",
+    "n14/p3 even rank",
+    "n14/p3 analytic clique-bipartite rank",
+    "K95/p3 same rank",
+    "n14/p4 independent rational rank",
+    "n14/p4 even rank",
+    "n14/p4 analytic clique-bipartite rank",
+    "K95/p4 same rank",
+    "n14/p5 independent rational rank",
+    "n14/p5 even rank",
+    "n14/p5 analytic clique-bipartite rank",
+    "K95/p5 same rank",
+    "n14/p6 independent rational rank",
+    "n14/p6 even rank",
+    "n14/p6 analytic clique-bipartite rank",
+    "K95/p6 same rank",
+    "n14/p7 independent rational rank",
+    "n14/p7 even rank",
+    "n14/p7 analytic clique-bipartite rank",
+    "K95/p7 same rank",
+    "n14/p8 independent rational rank",
+    "n14/p8 even rank",
+    "n14/p8 analytic clique-bipartite rank",
+    "K95/p8 same rank",
+    "n14/p9 independent rational rank",
+    "n14/p9 even rank",
+    "n14/p9 analytic clique-bipartite rank",
+    "K95/p9 same rank",
+    "n14/p10 independent rational rank",
+    "n14/p10 even rank",
+    "n14/p10 analytic clique-bipartite rank",
+    "K95/p10 same rank",
+    "n14/p11 independent rational rank",
+    "n14/p11 even rank",
+    "n14/p11 analytic clique-bipartite rank",
+    "K95/p11 same rank",
+    "n14/p12 independent rational rank",
+    "n14/p12 even rank",
+    "n14/p12 analytic clique-bipartite rank",
+    "K95/p12 same rank",
+    "n14/p13 independent rational rank",
+    "n14/p13 even rank",
+    "n14/p13 analytic clique-bipartite rank",
+    "K95/p13 same rank",
+    "Hodge/native formula grade0",
+    "Hodge/native formula grade1",
+    "Hodge/native formula grade2",
+    "Hodge/native formula grade3",
+    "Hodge/native formula grade4",
+    "Hodge/native formula grade5",
+    "Hodge/native formula grade6",
+    "Hodge/native formula grade7",
+    "Hodge/native formula grade8",
+    "Hodge/native formula grade9",
+    "Hodge/native formula grade10",
+    "Hodge/native formula grade11",
+    "Hodge/native formula grade12",
+    "Hodge/native formula grade13",
+    "Hodge/native formula grade14",
+    "Nomizu own-wedge source matches transported T1",
+    "stationary T2 nonzero pure Clifford grade2",
+    "stationary T2 primary-minus reality",
+    "T2 radical face4",
+    "T2 radical face5",
+    "T2 radical face6",
+    "T2 radical face7",
+    "T2 radical face8",
+    "T2 radical face9",
+    "T2 radical face10",
+    "T2 radical face11",
+    "T2 radical face12",
+    "T2 radical face13",
+    "input principal square11",
+    "owned quadratic fixture controls",
+    "output square-24",
+    "Sylvester polynomial q-24",
+    "forced principal graph q-24",
+    "fixed harmonic denominator -24",
+    "full lower residual nonzero -24",
+    "full lower residual witness -24",
+    "independent lower coefficient -24",
+    "growing graph component nonzero",
+    "F sees growing first-order response",
+    "F growing witness",
+    "independent F growing coefficient",
+    "scalar inverse (2*sqrt(6)*I, sqrt(11))",
+    "scalar inverse (2*sqrt(6)*I, -sqrt(11))",
+    "scalar inverse (-2*sqrt(6)*I, sqrt(11))",
+    "scalar inverse (-2*sqrt(6)*I, -sqrt(11))",
+    "output square120",
+    "Sylvester polynomial q120",
+    "forced principal graph q120",
+    "fixed harmonic denominator 120",
+    "full lower residual nonzero 120",
+    "full lower residual witness 120",
+    "independent lower coefficient 120"
+  ],
+  "dependencies": {
+    "native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "shiab_bianchi_companion_probe.py": "ec24e1a970c99b3c9665495e9cadce996563a4a2d3e1b25621bfdc31ac2f9933",
+    "wedge_retained_symbol_probe.py": "fdefc69d7686026646c9ab474502278682b0b4ef94c33646948de8ecd8abc5fe",
+    "source_action_deep_geometry.py": "7cdfe5f7609300c1ab4fb482f309cfafa52d0aa66cf353ef8b1f9c8be07e52df",
+    "source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598"
+  },
+  "probe_sha256": "8a9df1fe639fc493076d59ee7e4d89d349d80f905e568bce6e271ffc59020e52"
+}
