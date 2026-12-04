@@ -133,3 +133,7 @@ A0/A1 registered at `e61630358`; A2 at `c0a0f3b1b`, each before its calculation.
 | A2 broad derived physical pairing | .05 / .10 / .85 | UNDETERMINED | .0350 |
 
 No physical posterior or hypothesis promotion follows. A3–A5 and GB/SC/BF were not assigned fabricated retrospective scores. The set-theoretic identity is elementary; the contribution is its application to this fixed OA proposal and the exact GU record/principal distinction, not novelty of the general lemma. The native audits pass apart from the same three pre-existing typed-carrier errors and five old routing coverage gaps; this run adds none.
+
+## Directed disposition after this result, 2026-12-04
+
+Joe closes fixed OA at A2 as a selection failure: the common-state gluing predicate is vacuous. This replaces the earlier gated continuation with closure (2/5 used;3unused closed). It does not turn the broad pairing UNDETERMINED into a general norm no-go. The requested forecast miss is1.535 against the A2 vector when scored by the packet selection disposition; the original broader pairing forecast and Uscore .035 remain preserved and are not conflated. OA2 is a new declared attempt, not a revision of the tested predicate.

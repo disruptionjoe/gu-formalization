@@ -1,0 +1,18 @@
+---
+title: OA2 independent-record reconciliation packet
+status: process
+doc_type: bounded-work-packet
+created: '2026-12-04'
+---
+
+# Fixed candidate and budget
+Joe direct: newattempt2, max4waves; no OA1 reset. LC cadence unchanged. Physical histories have records updated independently from only their own causal past/local interactions, and reconcile conflict-free at overlaps in every causally allowed arrival order. U_i and merge must be explicit in owned objects; no memory/input/selection structure may be invented. Missing U_i means UNDETERMINED.
+
+|Wave|Test|State|
+|---|---|---|
+|1|D1 all named readout visibility/detectability|Registered|
+|2|Explicit U_i, merge, smallness and nontrivial selection|Registered, afterD1|
+|3|Derived Lyapunov if visible; quotient if allinvisible; missingvisibility otherwise|Conditional registered|
+|4|D4 overlap/boundary relation|Gated until OA2welltyped|
+
+D1 probabilities invisible/somevisible/U=.30/.50/.20. OA2positive .30 and D4positive .30 fromJoe; residual three-state splits and D3vector supplied bylead, explicit in forecastledger. Gated tests remain unscored. New physical-state attempt count2; original OA1 selection failure and broadpairing question retained separately. No axiom adopted, actual choicebudget0.

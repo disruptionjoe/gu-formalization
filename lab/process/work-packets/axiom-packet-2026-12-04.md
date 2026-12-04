@@ -22,3 +22,7 @@ Fixed definitions/criteria and result: [OA report](../../../explorations/conditi
 Wave1 complete, counter258/LB149. Two scoped forecasts scored; one OA attempt.
 
 Wave2 complete: counter259/LB150; LC is due next, unchanged. Packet2/5 used; A2 U is not a failed-stage kill. No automatic continuation through missing physical inputs. Revival requires owned physical record category/compatibility and a derived pairing; changing fixed OA requires a new candidate/attempt.
+
+## Joe-directed closure, 2026-12-04
+
+Supersedes the prior unused/gated continuation: fixed OA attempt ends at A2 as a **selection failure** because literal gluing is vacuous. The three unused waves are closed, not transferred/reset. Broad pairing nonexistence was not proved and remains UNDETERMINED. Requested forecast miss is recorded in the forecast entry as a packet-disposition rescore1.535; the original broad-pairing U question/score .035 is retained with an explicit changed-target warning. OA2 is a separately authorized attempt2.

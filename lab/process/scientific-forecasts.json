@@ -1761,7 +1761,16 @@
         "timing": "pre-execution",
         "odds_scope": "No physical probability update; local symmetrizer exclusion is known-answer control."
       },
-      "score_note": "Broad pairing question U; local obstruction does not count as a broad kill. One fixed OA attempt, two scientific waves plus light A0."
+      "score_note": "Broad pairing question U; local obstruction does not count as a broad kill. One fixed OA attempt, two scientific waves plus light A0.",
+      "packet_disposition_rescore": {
+        "authority": "Joe direct OA2 directive,2026-12-04",
+        "outcome": "RULED OUT",
+        "target": "OA as a nontrivial physical-state selection rule on owned common-state records",
+        "brier_against_original_vector": 1.535,
+        "classification": "requested forecast miss against packet selection disposition; changed-target diagnostic, not comparable same-question calibration",
+        "original_question_and_score_retained": true,
+        "scope_note": "Broad nonlocal/history-dependent pairing remains UNDETERMINED; no nonexistence theorem is substituted."
+      }
     },
     {
       "id": "cosmology-retarded-transfer",
@@ -1798,6 +1807,150 @@
         "odds_scope": "Exact reduced coefficient response only; no physical GU probability."
       },
       "score_note": "Sixth counted cosmology attempt in current incomplete inventory; no GU physical posterior."
+    },
+    {
+      "id": "oa2-D1",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA2-fixed",
+      "source": "joe-direct-chat#OA2-detectability-first",
+      "recorded_at": "2026-12-04T13:27:13.277867+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "statement": "At least one owned coefficient readout sees the declared growing sectors; distinguish all-mode detectability from existence of a witness.",
+      "condition": "unconditional",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.5,
+          "RULED OUT": 0.3,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "At least one owned coefficient readout sees the declared growing sectors; distinguish all-mode detectability from existence of a witness.",
+        "provenance": {
+          "type": "Joe D1 categorical and OA2/D4 .30 positive priors; lead supplies residual splits and D3 vector",
+          "ref": "joe-direct-chat#OA2-detectability-first"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test only. D1 E=visible-to-some,R=invisible-to-all,U=undetermined; no physical GU posterior."
+      }
+    },
+    {
+      "id": "oa2-OA2-selection",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA2-fixed",
+      "source": "joe-direct-chat#OA2-detectability-first",
+      "recorded_at": "2026-12-04T13:27:13.277929+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered_conditional",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "statement": "The fixed OA2 condition is typed from owned causal updates and selects nontrivially, excluding the principal growing control.",
+      "condition": "after D1; no update invented",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.3,
+          "RULED OUT": 0.2,
+          "UNDETERMINED": 0.5
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The fixed OA2 condition is typed from owned causal updates and selects nontrivially, excluding the principal growing control.",
+        "provenance": {
+          "type": "Joe D1 categorical and OA2/D4 .30 positive priors; lead supplies residual splits and D3 vector",
+          "ref": "joe-direct-chat#OA2-detectability-first"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test only. D1 E=visible-to-some,R=invisible-to-all,U=undetermined; no physical GU posterior."
+      }
+    },
+    {
+      "id": "oa2-D3-bound",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA2-fixed",
+      "source": "joe-direct-chat#OA2-detectability-first",
+      "recorded_at": "2026-12-04T13:27:13.277932+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered_conditional",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "statement": "An owned-derived Lyapunov quantity on the OA2 or coupled-CW admitted class bounds the visible growth.",
+      "condition": "only if D1 visible",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.75
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "An owned-derived Lyapunov quantity on the OA2 or coupled-CW admitted class bounds the visible growth.",
+        "provenance": {
+          "type": "Joe D1 categorical and OA2/D4 .30 positive priors; lead supplies residual splits and D3 vector",
+          "ref": "joe-direct-chat#OA2-detectability-first"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test only. D1 E=visible-to-some,R=invisible-to-all,U=undetermined; no physical GU posterior."
+      }
+    },
+    {
+      "id": "oa2-D4-boundary",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA2-fixed",
+      "source": "joe-direct-chat#OA2-detectability-first",
+      "recorded_at": "2026-12-04T13:27:13.277933+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered_conditional",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "statement": "The well-typed OA2 merge constraint acts only through boundary/overlap data with an owned relation to requirementiii.",
+      "condition": "only if OA2 welltyped",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.3,
+          "RULED OUT": 0.2,
+          "UNDETERMINED": 0.5
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The well-typed OA2 merge constraint acts only through boundary/overlap data with an owned relation to requirementiii.",
+        "provenance": {
+          "type": "Joe D1 categorical and OA2/D4 .30 positive priors; lead supplies residual splits and D3 vector",
+          "ref": "joe-direct-chat#OA2-detectability-first"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test only. D1 E=visible-to-some,R=invisible-to-all,U=undetermined; no physical GU posterior."
+      }
     }
   ],
   "abandoned_attempts": [],

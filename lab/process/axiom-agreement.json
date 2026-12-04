@@ -57,5 +57,13 @@
     "Derived physical pairing/admissible class with selection/naturality criterion; constraints-to-held transfer for GB, selfadjoint energy domain for SC, branch-compatible falloff/flux for BF.",
     "Changed OA requires a separately declared candidate; no substitution in this attempt."
   ],
-  "scope_effect": "No SOURCE/ledger/pillar/priority-policy or physical choice change."
+  "scope_effect": "No SOURCE/ledger/pillar/priority-policy or physical choice change.",
+  "packet_disposition": {
+    "status": "closed_A2_selection_failure",
+    "authority": "Joe direct OA2 directive2026-12-04",
+    "waves_used": 2,
+    "unused_waves_closed": 3,
+    "physical_pairing_question": "UNDETERMINED, unchanged",
+    "forecast_miss": "1.535 requested packet-disposition rescore; original differently scoped question retained"
+  }
 }
