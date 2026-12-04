@@ -34,7 +34,81 @@
       "representation_only_claim": "RULED OUT",
       "universal_valuation_claim": "Standard diagonal exclusion; does not imply state-record collision.",
       "scope": "Finite exact controls and arbitrary 2x2 linear dynamics; no physical observer, universal valuation closure or capacity restriction."
+    },
+    "coarse": {
+      "status": "PASS",
+      "checks": 22,
+      "check_names": [
+        "fixed first-block coarse map PM=F",
+        "fine map onto",
+        "fine kernel H",
+        "coarse free lower autonomous",
+        "coarse base principal autonomous 1",
+        "coarse base principal autonomous 2",
+        "fine free lower not autonomous",
+        "normal witness Fzero 3",
+        "normal witness response 3",
+        "normal witness Fzero 4",
+        "normal witness response 4",
+        "normal witness Fzero 5",
+        "normal witness response 5",
+        "normal witness Fzero 6",
+        "normal witness response 6",
+        "normal witness Fzero 7",
+        "normal witness response 7",
+        "normal witness Fzero 8",
+        "normal witness response 8",
+        "trace response nonzero",
+        "gamma0 invertible",
+        "fine normal trace not autonomous"
+      ],
+      "signs": [
+        "-1",
+        "1",
+        "1",
+        "2",
+        "6",
+        "2",
+        "-2",
+        "-2",
+        "-3/2"
+      ],
+      "coarse_map": "first block P of M, PM=F",
+      "base_only": "ESTABLISHED F autonomous for free lower and base spatial principal operators",
+      "all_principal": "RULED OUT F autonomous on unrestricted owned toy carrier",
+      "fine_M": "Already not autonomous under free lower: MLH nonzero",
+      "witnesses": {
+        "3": {
+          "FZ": 0,
+          "FNZ_gamma0": "1"
+        },
+        "4": {
+          "FZ": 0,
+          "FNZ_gamma0": "1/3"
+        },
+        "5": {
+          "FZ": 0,
+          "FNZ_gamma0": "1"
+        },
+        "6": {
+          "FZ": 0,
+          "FNZ_gamma0": "-1"
+        },
+        "7": {
+          "FZ": 0,
+          "FNZ_gamma0": "-1"
+        },
+        "8": {
+          "FZ": 0,
+          "FNZ_gamma0": "-4/3"
+        }
+      },
+      "admitted_physical_domain": "UNDETERMINED: no common coupled admission or physical scale map",
+      "dependencies": {
+        "tests/program-focus/physical_state_constraints_probe.py": "1e9af7782abf05f51756ecde0d3d61f0d1fdc37da28659d44ec48ae6533f22d7",
+        "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93"
+      }
     }
   },
-  "probe_sha256": "e3297d0e4fd6961dd944e7a6c946b14f6ffd0965162364ab30b776f4fb70152e"
+  "probe_sha256": "e9eab0f9bc00411cffccb1ec1b19c2354eeaf08048ed7f51a3b1b9dc37fa9ab4"
 }

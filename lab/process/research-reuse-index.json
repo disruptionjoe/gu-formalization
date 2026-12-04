@@ -8633,6 +8633,37 @@
       "reopen_condition_ref": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
+    },
+    {
+      "id": "record-coarse-graining-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
+      "tested_statement": "ESTABLISHED autonomous F evolution for free base propagation; RULED OUT extension to all native toy principal directions by an exact normal-slot witness. Physical scale interpretation UNDETERMINED.",
+      "signature": {
+        "object": "One-step record coarse-graining: base closure and normal defect",
+        "carrier": "Frozen 9D (5,4) completed coefficient toy, existing M and F, fixed first-block projection P; free lower L and all principal Nj. Unrestricted carrier, not a new physical admitted domain.",
+        "convention": "Declared finite controls, owned maps; no causal instrument or physical state invented.",
+        "class": "Frozen 9D (5,4) completed coefficient toy, existing M and F, fixed first-block projection P; free lower L and all principal Nj. Unrestricted carrier, not a new physical admitted domain.",
+        "premises": [
+          "explorations/conditional-build/physical-state-constraints-2026-12-03.md",
+          "tests/program-focus/physical_state_constraints_probe.py",
+          "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+          "lab/process/recursion-tests.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T3",
+      "status_ref": "lab/process/recursion-tests.json",
+      "source_bridge_ref": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/recursion-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/recursion_tests_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
     }
   ]
 }

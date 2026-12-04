@@ -45,8 +45,33 @@ def selfrecord():
  ck('task blindspot witness',lost*z==s.zeros(1,1)and target*z==s.ones(1,1))
  ck('refinement removes this blindspot',lost.col_join(target)==s.eye(2))
  return {'status':'PASS','checks':len(checks),'check_names':checks,'representation_only_claim':'RULED OUT','universal_valuation_claim':'Standard diagonal exclusion; does not imply state-record collision.','scope':'Finite exact controls and arbitrary 2x2 linear dynamics; no physical observer, universal valuation closure or capacity restriction.'}
+def coarse():
+ from fractions import Fraction as Q
+ from physical_state_constraints_probe import toy_data,maps
+ from positivity_defect_harness import algebra,shape_lower
+ checks=[]
+ def ck(n,b):assert b,n;checks.append(n)
+ eta,ds,vs=toy_data();a=algebra(eta+ds);h=len(eta);d=a['d'];I=a['I'];g=a['g'];cp=a['comp']
+ F,M,J,H,X,N=maps(a,h);C,_=shape_lower(a,eta,vs);L=a['opscale'](a['inv'](C),-1)
+ P={(0,0):I};ck('fixed first-block coarse map PM=F',cp(P,M)==F)
+ ck('fine map onto',cp(M,J)=={(j,j):I for j in range(d-h+2)})
+ ck('fine kernel H',not cp(M,H))
+ ck('coarse free lower autonomous',not cp(F,L))
+ for j in range(1,h):ck('coarse base principal autonomous '+str(j),cp(F,N[j])==cp({(0,0):a['mul'](g[0],g[j])},F))
+ ck('fine free lower not autonomous',bool(cp(cp(M,L),H)))
+ # Pure normal-slot perturbation has zero coarse record, but its first normal jet does not.
+ witnesses={}
+ for j in range(h,d):
+  Z={(j,0):I};ck('normal witness Fzero '+str(j),not cp(F,Z));v=cp(cp(F,N[j]),Z)
+  ck('normal witness response '+str(j),v=={(0,0):a['scale'](g[0],Q(h-1,a['signs'][j]))})
+  witnesses[str(j)]={'FZ':0,'FNZ_gamma0':str(Q(h-1,a['signs'][j]))}
+ ck('trace response nonzero',witnesses[str(d-1)]['FNZ_gamma0']=='-4/3')
+ ck('gamma0 invertible',a['mul'](g[0],g[0])==a['scale'](I,-1))
+ ck('fine normal trace not autonomous',bool(cp(cp(M,N[d-1]),H)))
+ deps=['tests/program-focus/physical_state_constraints_probe.py','tests/program-focus/positivity_defect_harness.py']
+ return {'status':'PASS','checks':len(checks),'check_names':checks,'signs':[str(v)for v in a['signs']],'coarse_map':'first block P of M, PM=F','base_only':'ESTABLISHED F autonomous for free lower and base spatial principal operators','all_principal':'RULED OUT F autonomous on unrestricted owned toy carrier','fine_M':'Already not autonomous under free lower: MLH nonzero','witnesses':witnesses,'admitted_physical_domain':'UNDETERMINED: no common coupled admission or physical scale map','dependencies':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest()for p in deps}}
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('stage',choices=['nested','selfrecord']);ap.add_argument('--verify',action='store_true');a=ap.parse_args();r=globals()[a.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'status':'PASS','stages':{}};old=d['stages'].get(a.stage);old_hash=d.get('probe_sha256');d['stages'][a.stage]=r;d['probe_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+ ap=argparse.ArgumentParser();ap.add_argument('stage',choices=['nested','selfrecord','coarse']);ap.add_argument('--verify',action='store_true');a=ap.parse_args();r=globals()[a.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'status':'PASS','stages':{}};old=d['stages'].get(a.stage);old_hash=d.get('probe_sha256');d['stages'][a.stage]=r;d['probe_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
  if a.verify:assert old==r and old_hash==d['probe_sha256']
  else:OUT.write_text(json.dumps(d,indent=2)+'\n')
  print(a.stage,'PASS',r['checks'])

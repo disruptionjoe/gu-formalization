@@ -165,3 +165,7 @@ H-INTERFACE is preserved, not tested to a physical verdict. D4/single-rule compa
 ## Self-record countermodel (2026-12-04)
 
 [Self-code test](../explorations/conditional-build/self-record-blindspot-2026-12-04.md): RULED OUT the claim that merely representing one's own record map forces a nontrivial irreducible kernel. A left-invertible self-coded record is an exact countermodel; the standard OVST diagonal exclusion concerns universal valuation enumeration, not state-record injectivity. Physical self-access restrictions remain UNDETERMINED. No positivity, boundary or causal-write input is supplied by self-reference alone. No positive theorem is submitted to Drafting Factory.
+
+## One-step coarse record (2026-12-04)
+
+[Fixed 9D toy probe](../explorations/conditional-build/record-coarse-graining-2026-12-04.md): F=PM is autonomous for the free lower/base-spatial dynamics, but retaining native normal principal propagation exposes discarded information (trace witness FN8Z8=−4gamma0/3). Instantaneous M itself has a free-lower kernel defect. This does not select a physical domain or a trace/zoom scale. The causal-write, positive-state/current and boundary requirements remain UNDETERMINED. H-RECURSIVE-COMMIT is preserved with its actual D4 trigger, not tested. No requirements merger or new physical rule.

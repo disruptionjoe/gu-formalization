@@ -1,5 +1,5 @@
 {
-  "status": "in_progress",
+  "status": "completed",
   "basis_revision": "837b7ab19256693e7f6e1fa898949e245aaff137",
   "program_target": "LB-CLASS with due BET-2PLUS1 first",
   "fixed_tests": {
@@ -51,6 +51,13 @@
       "outcome": "RULED OUT",
       "actual_delta": "RULED OUT the representation-only universal blind-kernel claim: a complete injective record can contain a code for its own map. OVST excludes universal valuation enumeration, not injective state records.",
       "counter_after": 266
+    },
+    "C": {
+      "report": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
+      "tier": "T3",
+      "outcome": "RULED OUT",
+      "actual_delta": "ESTABLISHED autonomous F evolution for free base propagation; RULED OUT extension to all native toy principal directions by an exact normal-slot witness. Physical scale interpretation UNDETERMINED.",
+      "counter_after": 267
     }
   },
   "scope": "No physical adoption, SOURCE/ledger/pillar/priority change"
