@@ -7803,6 +7803,37 @@
       "reopen_condition_ref": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No physical state, current, boundary or SOURCE selection."
+    },
+    {
+      "id": "requirements-native-chain-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "tested_statement": "ESTABLISHED full formal chi assembly with spatial feedback; native Omega/chi evaluation, further chain and rank remain UNDETERMINED.",
+      "signature": {
+        "object": "Full formal chi with spatial feedback; native contractions unfinished",
+        "carrier": "Formal bulk quadratic action, complete lower coefficients retained symbolically, six-spatial invertible block, K95 closed base and fixed fibre reference.",
+        "convention": "GU* K95; formal native gaps versus evaluated controls distinguished.",
+        "class": "Formal bulk quadratic action, complete lower coefficients retained symbolically, six-spatial invertible block, K95 closed base and fixed fibre reference.",
+        "premises": [
+          "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+          "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+          "explorations/conditional-build/john-packet-deformation-2026-11-30.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_partial_T1_at_scope",
+      "status_ref": "lab/process/requirements-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/requirements-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/requirements_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No physical state, current, boundary or SOURCE selection."
     }
   ]
 }

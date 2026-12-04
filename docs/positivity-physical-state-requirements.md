@@ -56,3 +56,7 @@ Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning3/4, with w
 [matter-admission-interaction](../explorations/conditional-build/matter-admission-interaction-2026-12-03.md): On the frozen q>0 principal sector G=I+N†N/q is a positive auxiliary symmetrizer; it is nonlocal and loses uniform conditioning at nonzero null directions. An actual all19-admitted John mode sends q=11 matter data to q=-24 with a nonzero F-visible coefficient. Separate field-by-field principal admission is therefore not enough: joint interaction/domain compatibility must be supplied. Full lower completion, current, measure and physical selection remain UNDETERMINED.
 
 Three-test big wave complete; no old packet reset. Counter238/LB134, next regular B then LC at239. Boundary brackets and learning wave4 remain unfinished/gated; the present principal/product-domain test did not satisfy that gate. No physical choices adopted.
+
+## Requirements packet wave 1
+
+[Result](../explorations/conditional-build/requirements-native-chain-2026-12-03.md): Full formal chi now includes the six-spatial feedback term. Its native coefficients remain uncomputed; the complete chain/rank and lapse/tilt classification are UNDETERMINED. This is partial execution, not a missing-source formula. No reduced class emerged.

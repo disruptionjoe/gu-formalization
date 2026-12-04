@@ -1,0 +1,158 @@
+{
+  "chain": {
+    "checks": [
+      "Omega all lower bracket control",
+      "full chi including spatial feedback 1",
+      "chi p0 coefficient 1",
+      "full chi including spatial feedback 2",
+      "chi p0 coefficient 2",
+      "Omega may have full rank",
+      "Omega may vanish when lower coefficients vanish"
+    ],
+    "native_status": "UNDETERMINED: native A21/B2/B1/B0 contractions and subsequent bracket rank NOT evaluated by this generic control",
+    "control_Omega": "Matrix([[0, -6], [6, 0]])",
+    "status": "PASS",
+    "count": 7,
+    "probe_sha256": "b4443a3b29e6195a7c9739f427e6d82365d44f1b8136ba2d4f4ec65e2fdf296e",
+    "dependencies": {
+      "native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+      "dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "joint_admission_defects_probe.py": "9150add181a56023ae366596c9bf9980f0b854da268393a6b454325ad7795e46",
+      "joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+      "cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+      "explorations/conditional-build/john-packet-deformation-2026-11-30.md": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4",
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3"
+    }
+  },
+  "norm": {
+    "checks": [
+      "derived G Hermitian",
+      "G symmetrizes native e1 principal",
+      "dagger anti-homomorphism control",
+      "actual quadratic John residuals",
+      "lower full defect nonzero",
+      "lower imJ initial energy derivative nonzero",
+      "john_real full defect nonzero",
+      "john_real imJ initial energy derivative nonzero",
+      "john_imag full defect nonzero",
+      "john_imag imJ initial energy derivative nonzero"
+    ],
+    "defects": {
+      "lower": {
+        "full_witness": [
+          0,
+          0,
+          513,
+          "-11/48"
+        ],
+        "imJ_witness": [
+          0,
+          0,
+          513,
+          "11/432"
+        ]
+      },
+      "john_real": {
+        "full_witness": [
+          0,
+          0,
+          193,
+          "22"
+        ],
+        "imJ_witness": [
+          0,
+          0,
+          193,
+          "22/9"
+        ]
+      },
+      "john_imag": {
+        "full_witness": [
+          0,
+          1,
+          192,
+          "-11/3"
+        ],
+        "imJ_witness": [
+          0,
+          1,
+          192,
+          "323*sqrt(2)/216"
+        ]
+      }
+    },
+    "scope": "Fixed principal-derived auxiliary G at xi=e1, actual completed lower operator and John quadratures. Not a search over all norms or a physical current proof.",
+    "status": "PASS",
+    "count": 10,
+    "probe_sha256": "b4443a3b29e6195a7c9739f427e6d82365d44f1b8136ba2d4f4ec65e2fdf296e",
+    "dependencies": {
+      "native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+      "dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "joint_admission_defects_probe.py": "9150add181a56023ae366596c9bf9980f0b854da268393a6b454325ad7795e46",
+      "joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+      "cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+      "explorations/conditional-build/john-packet-deformation-2026-11-30.md": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4",
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3"
+    }
+  },
+  "john": {
+    "checks": [
+      "H3 translation highest term",
+      "H3 derivative full expansion",
+      "linear L2 phase invariant",
+      "source-only form has shell radical",
+      "all shell offsets force zero response velocity",
+      "PV response changes at zero"
+    ],
+    "scope": "H3 nonconservation proved for compact smooth packets; L2 conservation only linear; Independent-shell control has a source-only radical; native fixed-V shell coordinates are bilinear, not free. No no-go for a joint nonlinear energy.",
+    "status": "PASS",
+    "count": 6,
+    "probe_sha256": "b4443a3b29e6195a7c9739f427e6d82365d44f1b8136ba2d4f4ec65e2fdf296e",
+    "dependencies": {
+      "native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+      "dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "joint_admission_defects_probe.py": "9150add181a56023ae366596c9bf9980f0b854da268393a6b454325ad7795e46",
+      "joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+      "cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+      "explorations/conditional-build/john-packet-deformation-2026-11-30.md": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4",
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3"
+    }
+  },
+  "boundary": {
+    "checks": [
+      "theta is half omega radial contraction",
+      "native radial trace zero",
+      "Lagrangian extension 1",
+      "family dimension containing line 1",
+      "Lagrangian extension 2",
+      "family dimension containing line 2",
+      "Lagrangian extension 3",
+      "family dimension containing line 3"
+    ],
+    "scope": "Fixed geometry/metric boundary jets and constant-rank trace charts. Lagrangian family exists locally in presymplectic quotient; no preferred member, global corner completion, branch PDE solvability or integrable charges derived.",
+    "status": "PASS",
+    "count": 8,
+    "probe_sha256": "b4443a3b29e6195a7c9739f427e6d82365d44f1b8136ba2d4f4ec65e2fdf296e",
+    "dependencies": {
+      "native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+      "dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "joint_admission_defects_probe.py": "9150add181a56023ae366596c9bf9980f0b854da268393a6b454325ad7795e46",
+      "joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+      "cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+      "explorations/conditional-build/john-packet-deformation-2026-11-30.md": "78b06456459f384aad3e378a25a9f2319b496c80192e8b02a2a7ed3f736200c4",
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "active_bounded_packet",
+  "basis_revision": "b2e553f9b27d260548da3faac3303e905e3c6e64",
+  "max_waves": 4,
+  "waves": [
+    {
+      "wave": 1,
+      "target": "LB-CLASS",
+      "report": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "tier": "T1",
+      "status": "accepted_internal_partial_at_scope",
+      "actual_delta": "ESTABLISHED full formal chi assembly with spatial feedback; native Omega/chi evaluation, further chain and rank remain UNDETERMINED.",
+      "class_covered": "Formal bulk quadratic action, complete lower coefficients retained symbolically, six-spatial invertible block, K95 closed base and fixed fibre reference.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Declared GU* K95 constructions; no source-selected state, bar or boundary."
+      },
+      "verification": {
+        "exact": "tests/program-focus/requirements_packet_probe.py",
+        "certificate": "lab/process/requirements-packet-certificates.json",
+        "lean": "Lean/GUFormalization/RequirementsPacket.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-requirements-packet-review.md"
+      },
+      "counter_effect": "238->239",
+      "physical_choices": 0
+    }
+  ],
+  "scientific_payload": {
+    "actual_delta": "ESTABLISHED full formal chi assembly with spatial feedback; native Omega/chi evaluation, further chain and rank remain UNDETERMINED.",
+    "class_covered": "Formal bulk quadratic action, complete lower coefficients retained symbolically, six-spatial invertible block, K95 closed base and fixed fibre reference.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Declared GU* K95 constructions; no source-selected state, bar or boundary."
+    },
+    "linkage": "No owned map combines John connection source norms, completed fermion bar/current and own-wedge boundary phase space. Shared coefficient tests do not close that bridge.",
+    "outcomes": {
+      "ESTABLISHED": "Formal chi assembly; fixed-G defects; H3 nonconservation; local isotropic trace feasibility, per wave.",
+      "RULED_OUT": "Only fixed principal-derived form conservation and fixed H3 control norm conservation.",
+      "UNDETERMINED": "Full native contractions/chain/rank; physical class, conserved energy/current, full boundary realization and charges."
+    },
+    "requirements": "docs/positivity-physical-state-requirements.md"
+  }
+}

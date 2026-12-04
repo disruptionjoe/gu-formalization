@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Requirements packet wave 1
+
+[Result](explorations/conditional-build/requirements-native-chain-2026-12-03.md): ESTABLISHED full formal chi assembly with spatial feedback; native Omega/chi evaluation, further chain and rank remain UNDETERMINED. [Packet](lab/process/requirements-packet.json), [requirements](docs/positivity-physical-state-requirements.md). Exact checks, limited5-lemma Lean and scoped T1 reviews; no formal functional-analysis certification. Counter239; LB-CLASS, independently scoped evidence. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.
+
 ## 2026-12-03 — Physical descent test 3
 
 [Result](explorations/conditional-build/matter-admission-interaction-2026-12-03.md): On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order. [Wave](lab/process/physical-descent.json), [requirements](docs/positivity-physical-state-requirements.md). Exact finite tests, limited5-lemma Lean and scoped T1 reviews; no formal PDE certification. Counter238; LB134; independent B derivation. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.
