@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "count": 30,
+  "checks": [
+    "n3 congruence Jacobian",
+    "n3 vertical volume square ratio",
+    "n3 ambient fibre-weighted measure square ratio",
+    "n3 fixed clock inverse tends toward zero",
+    "n3 round control stabilizer dimension",
+    "n3 rotation form Matrix([[0], [0], [0], [0], [0], [-1], [0], [1], [0]])",
+    "n3 temporal dilation fails compact center",
+    "n4 congruence Jacobian",
+    "n4 vertical volume square ratio",
+    "n4 ambient fibre-weighted measure square ratio",
+    "n4 fixed clock inverse tends toward zero",
+    "n4 round control stabilizer dimension",
+    "n4 rotation form Matrix([[0], [0], [0], [0], [0], [0], [-1], [0], [0], [1], [0], [0], [0], [0], [0], [0]])",
+    "n4 rotation form Matrix([[0], [0], [0], [0], [0], [0], [0], [-1], [0], [0], [0], [0], [0], [1], [0], [0]])",
+    "n4 rotation form Matrix([[0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [-1], [0], [0], [1], [0]])",
+    "n4 temporal dilation fails compact center",
+    "shell separation 0",
+    "shell volume grows 0",
+    "shell separation 1",
+    "shell volume grows 1",
+    "shell separation 2",
+    "shell volume grows 2",
+    "shell separation 3",
+    "shell volume grows 3",
+    "shell separation 4",
+    "shell volume grows 4",
+    "shell separation 5",
+    "shell volume grows 5",
+    "constant-volume mutation is detected",
+    "clipped temporal interval is not invariant"
+  ],
+  "local_rotation_dimensions": {
+    "n3": 1,
+    "n4": 3
+  },
+  "ceiling": "Finite native metric/congruence identities; global divergent-shell and topology arguments are written proofs, not finite census claims.",
+  "probe_sha256": "40350101f0ce7551ddb850b8933c8c178f25c6bbee3699c284adfbb4b9acd018",
+  "dependency_sha256": {
+    "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94",
+    "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9"
+  }
+}

@@ -18,3 +18,7 @@ Status: wave1 in progress; waves2–3 not yet run. At counter227 execute due LC 
 ## Wave1 result
 
 [Closed base](../../../explorations/conditional-build/boundary-closed-base-2026-12-03.md): fibre obstruction persists; exact connected box-lift group is translations. Full lower bracket formula sharpened, native ranks uncomputed.225->226; boundary1/3 used.
+
+## Wave2 result
+
+[boundary-regulator](../../../explorations/conditional-build/boundary-regulator-2026-12-03.md): No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations. 226->227; LB125->126; boundary wave2/3. No physical adoption.

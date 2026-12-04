@@ -1,0 +1,34 @@
+{
+  "status": "accepted_internal_T1_scoped_boundary",
+  "program_target": "LB-CLASS",
+  "basis_revision": "23c0b83dad2489934ff7dc95e7e9888157a24cbd",
+  "report": "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+  "scientific_payload": {
+    "actual_delta": "No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations.",
+    "class_covered": "GU* K95 constant-base native metric bundle, complete temporal congruence or full congruence-invariant fibre sets containing an open witness neighborhood; unweighted native volume. Compact rotational ball is a local control, not adopted.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Own-wedge construction is not the printed/completed-fermion system; SC-META-52 does not supply a boundary prescription."
+    },
+    "observer_readout_premise": "No global positive observer or autonomous physical view; no chosen readout.",
+    "property_layer": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "226->227; LB125->126; boundary wave2/3",
+    "next_condition": "Continue bounded boundary packet with due LC prior; no extra wave or adopted rule.",
+    "signature_specific": "K95 carrier/branch retained; natural-lift algebra transfers only with its own hypotheses.",
+    "linkage": "Native volume, regulator tangency, action boundary potential and physical-state requirements kept distinct."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_exact_controls_and_internal_review_Lean_algebra",
+    "ceiling": "Finite coefficient/control verification and reviewed written proof; no functional-domain or physical theorem machine-certified.",
+    "sha256": {
+      "explorations/conditional-build/boundary-regulator-2026-12-03.md": "4fb45818154e968630be7773788dfbc6dab70c3b0c7015ef85324433c213b2f7",
+      "tests/program-focus/boundary_regulator_probe.py": "40350101f0ce7551ddb850b8933c8c178f25c6bbee3699c284adfbb4b9acd018",
+      "lab/process/boundary-regulator-certificates.json": "2e1d11621f10d650ad2a0b109853d600dda8d3e7c8a11a7b1ea9d434381a3304",
+      "lab/process/hostile-reviews/2026-12-03-boundary-regulator-review.md": "9a161763f7a1aca0bec6414e5390d8bf130ea4b07908ba27771f9f2e7c714fcc",
+      "Lean/GUFormalization/BoundaryRegulator.lean": "8bb6e8255af0d57862993f46b2a6a4dbb58076cbca896bac43698880c4d8f79c"
+    }
+  }
+}

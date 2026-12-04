@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Native-volume regulators: dilation exclusion and a compact rotational control
+
+[boundary-regulator](explorations/conditional-build/boundary-regulator-2026-12-03.md): No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations. 226->227; LB125->126; boundary wave2/3. Verification: exact controls, internal review and limited Lean algebra. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.
+
 ## 2026-12-03 — Closed spatial base leaves the fibre regulator gate
 
 [boundary-closed-base](explorations/conditional-build/boundary-closed-base-2026-12-03.md): Periodic-base lower constraint formula and exact connected fibre-box natural-lift stabilizer; full classification remains open. 225->226; LB124->125; boundary wave1/3. Verification: exact controls, internal review and limited Lean algebra. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.

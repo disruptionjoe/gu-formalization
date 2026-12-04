@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 125,
+      "runs": 126,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 226,
+    "count": 227,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9446,6 +9446,13 @@
     "tier": "T1",
     "actual_delta": "Periodic-base lower constraint formula and exact connected fibre-box natural-lift stabilizer; full classification remains open.",
     "counter_effect": "225->226; LB124->125; boundary wave1/3",
+    "scope": "No scientific cell, source, ledger or pillar change; branch-scoped only."
+  },
+  "boundary_regulator_2026_12_03": {
+    "evidence": "lab/process/boundary-regulator.json",
+    "tier": "T1",
+    "actual_delta": "No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations.",
+    "counter_effect": "226->227; LB125->126; boundary wave2/3",
     "scope": "No scientific cell, source, ledger or pillar change; branch-scoped only."
   }
 }

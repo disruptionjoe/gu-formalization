@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Native-volume regulators: dilation exclusion and a compact rotational control
+
+[boundary-regulator](explorations/conditional-build/boundary-regulator-2026-12-03.md): No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations. 226->227; LB125->126; boundary wave2/3. Verification: exact controls, internal review and limited Lean algebra. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.
+
 ## 2026-12-03 — Boundary closed-base control
 
 [Report](explorations/conditional-build/boundary-closed-base-2026-12-03.md):16 exact native lift/canonical controls and three Lean coefficient lemmas PASS; two specialists and hostile review accept formal scope. Actual Omega/chi values and boundary realization remain UNDETERMINED. No physical gauge/HKT/positivity claim. Counter225->226.

@@ -7431,6 +7431,37 @@
       "reopen_condition_ref": "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer."
+    },
+    {
+      "id": "boundary-regulator-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+      "tested_statement": "No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations.",
+      "signature": {
+        "object": "Native-volume regulators: dilation exclusion and a compact rotational control",
+        "carrier": "GU* K95 constant-base native metric bundle, complete temporal congruence or full congruence-invariant fibre sets containing an open witness neighborhood; unweighted native volume. Compact rotational ball is a local control, not adopted.",
+        "convention": "Native branch and stated reference; no chosen physical boundary rule.",
+        "class": "GU* K95 constant-base native metric bundle, complete temporal congruence or full congruence-invariant fibre sets containing an open witness neighborhood; unweighted native volume. Compact rotational ball is a local control, not adopted.",
+        "premises": [
+          "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+          "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+          "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_scoped_boundary",
+      "status_ref": "lab/process/boundary-regulator.json",
+      "source_bridge_ref": "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/boundary-regulator-certificates.json",
+        "Lean/GUFormalization/BoundaryRegulator.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/boundary_regulator_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer."
     }
   ]
 }
