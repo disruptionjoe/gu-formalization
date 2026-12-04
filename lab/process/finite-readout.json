@@ -1,0 +1,10 @@
+{
+  "status": "preregistered",
+  "basis_revision": "a40e3046586f437ef2f44c7ef044318b6a79b86e",
+  "criteria_ref": "lab/process/work-packets/finite-readout-2026-12-04.md",
+  "program_target": "LC-BETS",
+  "bet_id": "BET-2PLUS1",
+  "tier": "T2",
+  "counter_before": 275,
+  "scope": "Coefficient-level frozen K95 off-shell control. No SOURCE, ledger, pillar, choice or priority change."
+}

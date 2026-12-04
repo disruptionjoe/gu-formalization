@@ -945,6 +945,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Blind-spot packet named requirement; bounded prior-owner inventory, no exhaustive abandoned-attempt count."
+    },
+    "quantitative-coefficient-readout": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Prospective finite-time quantitative coefficient diagnostic; prior threshold-memory and OA2 visibility reused, not independent trials."
     }
   },
   "entries": [
@@ -2529,6 +2534,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational resolution only; multipliers1 without likelihood model; no GU posterior. Prospective geometry-universality count1; historical correlated geometry reports separately inventoried, total older attempts unknown."
+      }
+    },
+    {
+      "id": "finite-readout-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "quantitative-coefficient-readout",
+      "attempt_id": "finite-readout-fixed-cluster",
+      "source": "joe-direct-chat#go-quantitative-readout",
+      "recorded_at": "2026-12-04T16:17:06.673925+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The owned weak-coupling cluster bounds imply quantitative finite-time F observability with epsilon-squared deterioration at fixed time.",
+      "condition": "Frozen off-shell C4(T45), k+-1, four-dimensional clusters; coefficient norms only.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The owned weak-coupling cluster bounds imply quantitative finite-time F observability with epsilon-squared deterioration at fixed time.",
+        "provenance": {
+          "type": "Lead operational forecast before computation; no GU evidence.",
+          "ref": "lab/process/work-packets/finite-readout-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only, unit odds multipliers; no GU posterior."
       }
     }
   ],
