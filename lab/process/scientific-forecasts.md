@@ -54,7 +54,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |axiom-OA-A2|prospective_exploratory|UNDETERMINED / 0.85|UNDETERMINED|0.035000|
 |cosmology-retarded-transfer|prospective_exploratory|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
 |oa2-D1|prospective_exploratory|ESTABLISHED / 0.5|ESTABLISHED|0.380000|
-|oa2-OA2-selection|prospective_exploratory|UNDETERMINED / 0.5|pending|unscored|
+|oa2-OA2-selection|prospective_exploratory|UNDETERMINED / 0.5|UNDETERMINED|0.380000|
 |oa2-D3-bound|prospective_exploratory|UNDETERMINED / 0.75|pending|unscored|
 |oa2-D4-boundary|prospective_exploratory|UNDETERMINED / 0.5|pending|unscored|
 |oa2-interface-readout|prospective_exploratory|ESTABLISHED / 0.5|RULED OUT|0.620000|

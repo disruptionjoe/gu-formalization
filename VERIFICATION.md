@@ -21,6 +21,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/oa2-detectability-2026-12-04.md): ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory. [Packet evidence](lab/process/oa2-detectability.json). 36 exact checks and internal T2 specialist review. Counter261/LB151; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.
 
+## 2026-12-04 — OA2 wave 2
+
+[Result](explorations/conditional-build/oa2-record-update-2026-12-04.md): UNDETERMINED: no owned causal local-input/update/overlap instrument supplies U_i or the arrival-order merge. Existing fixed-record task obstructions and positive co-transport controls do not select OA2 histories. [Packet evidence](lab/process/oa2-detectability.json). T3 owner-definition audit; no new no-go or physical interpretation. Counter262/LB152; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.
+
 ## 2026-12-04 — Retarded cosmological tensor transfer
 
 [Result](explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md): ESTABLISHED exact nonzero retarded transfer from the decaying homogeneous tensor seed to the extra growing tensor mode under scalaron backreaction, with a regular g=1/2 limit and protected constant-waveform control. [Evidence](lab/process/cosmology-retarded-transfer.json).43 exact checks and accepted internal T2 specialist review. Coefficient asymptotics only, no uniform nonlinear prediction. Due LC259 completed; counter260, COSMOLOGY17/24, others unchanged; no SOURCE/ledger/pillar/choice/priority or axiom-budget change.
