@@ -1,0 +1,1023 @@
+{
+  "schema_version": 1,
+  "status": "process_only",
+  "basis_revision": "7dfd60b98f95008d22ebd8f13bb558a60a03c5f1",
+  "backfill_since": "2026-12-01",
+  "recorded_at": "2026-12-04T03:15:58.214980+00:00",
+  "outcomes": [
+    "ESTABLISHED",
+    "RULED OUT",
+    "UNDETERMINED"
+  ],
+  "scoring": {
+    "rule": "sum over three outcomes (p_i - indicator(actual=i))^2",
+    "range": [
+      0,
+      2
+    ],
+    "strata_separate": [
+      "prospective_exploratory",
+      "prospective_replication",
+      "historical_backfill"
+    ],
+    "interpretation": "Operational ability to resolve a scoped test, not probability GU is true. No grade effect."
+  },
+  "attempt_inventory": [
+    {
+      "id": "bet-2plus1-graph-current-reality",
+      "source": "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+      "source_commit": "29dc9a072d1bc1d3bba66ec0aab1122fc2787450",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Test actual on-shell John coefficient currents on the existing shared graph for positive Riesz reality; no off-shell control substitute.",
+      "recorded_actual_delta": "The two compressed actual John quadratures have trace squares 492032 and -7254784/9. No positive definite pairing and common nonzero phase can make both bare currents real on all1536 shared coordinates. The full action-corrected response remains open.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "bet-cosmology-admission-roll",
+      "source": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+      "source_commit": "efe46d644bdc290cc67fc46bbb3715e94890461f",
+      "requirements": [
+        "cosmology"
+      ],
+      "recorded_expected_delta": "Test the remaining altered-mass admission route against a same-action growing homogeneous scalaron, without choosing a new stress or reference.",
+      "recorded_actual_delta": "Exact perturbative calculation gives a nonzero second-order factor compatibility coefficient for both de Sitter seeds, uniformly over the native positive-moment cone.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "bet-cosmology-gr-sector",
+      "source": "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
+      "source_commit": "af83b81fc91ebc64ecf1219032a16b9f1072ec79",
+      "requirements": [
+        "cosmology"
+      ],
+      "recorded_expected_delta": "Test a local altered-mass sector beyond the already-owned friction-only criterion.",
+      "recorded_actual_delta": "Exact necessary and sufficient broadband coefficient conditions admit a nonconstant-Q massive control; unmodified GR friction still requires constant cosmic H. No physical branch selected.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "bet-cosmology-onshell-massive",
+      "source": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+      "source_commit": "8220a1b26e3da6a8994f1a4b208f4c02623afb92",
+      "requirements": [
+        "cosmology"
+      ],
+      "recorded_expected_delta": "Decide on-shell realization of the existing Q12 coefficient control.",
+      "recorded_actual_delta": "Positive-reference vacuum and nonnegative dust/radiation cannot realize Q12; a specific additional vacuum stress can.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "bet-cosmology-uniform-envelope",
+      "source": "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+      "source_commit": "f2ef793840d072836d24136b6e6a4f2d8bddd4da",
+      "requirements": [
+        "cosmology"
+      ],
+      "recorded_expected_delta": "Replace the formal high-frequency envelope comparison by a controlled finite-interval estimate on a rolling background.",
+      "recorded_actual_delta": "A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "bet-mass-gap-phase-covariance",
+      "source": "explorations/conditional-build/bet-mass-gap-phase-covariance-2026-12-03.md",
+      "source_commit": "c3e82dd5e91f2c77d781508ecded1b3f34879132",
+      "requirements": [
+        "resonance"
+      ],
+      "recorded_expected_delta": "Distinguish exact lattice phase covariance from conserved auxiliary amplitude size.",
+      "recorded_actual_delta": "Complete resonant flow is equivariant under two lattice-character phases; its existing transported l1 norm grows to first order from the owned two-seed data.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "bet-mass-gap-resonant-feedback",
+      "source": "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+      "source_commit": "e625a365d4572d91fdbe32b1c4027d890e5af88a",
+      "requirements": [
+        "resonance"
+      ],
+      "recorded_expected_delta": "Determine the actual reverse resonant feedback and whether the owned H1/H1/A1 polarizations close as a three-wave amplitude system.",
+      "recorded_actual_delta": "Both reverse vertices survive; the minus return has an independent polarization. Two additional A1 frequencies have nonzero native resonant forcing inside the strict CW core, excluding the fixed three-frequency leading closure.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "bet-mass-gap-resonant-lattice",
+      "source": "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+      "source_commit": "de793f7d4848021f395194d7b115ac163f373c30",
+      "requirements": [
+        "resonance"
+      ],
+      "recorded_expected_delta": "Construct a controlled larger resonant evolution from the owned triad instead of extending a mode census.",
+      "recorded_actual_delta": "All exact lattice resonances form a Fibonacci-indexed chain; native two-step covariance gives a uniform quadratic bound, local unique amplitude evolution and exponentially convergent finite truncations in a declared auxiliary norm.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "boundary-closed-base",
+      "source": "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+      "source_commit": "23c0b83dad2489934ff7dc95e7e9888157a24cbd",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Separate base-boundary effects from the native lower constraint and fibre-boundary obligations.",
+      "recorded_actual_delta": "Periodic-base lower constraint formula and exact connected fibre-box natural-lift stabilizer; full classification remains open.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "boundary-phase-space",
+      "source": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+      "source_commit": "1d10e9f74b2eabfe1582a25d4428e77d401072d4",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Derive boundary potential, test free-trace integrability and state exactly what completes constraints and positivity.",
+      "recorded_actual_delta": "Native connection boundary potential and metric chain-rule concomitant are identified; unrestricted traces have nonzero symplectic curl, so a boundary functional alone cannot cancel them. Full physical phase space remains undetermined.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "boundary-regulator",
+      "source": "explorations/conditional-build/boundary-regulator-2026-12-03.md",
+      "source_commit": "389bcaef1e668e6d5971fc3b189af6ea6443cc75",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Classify symmetry-compatible regulator families without changing native density or the stationary branch.",
+      "recorded_actual_delta": "No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "causal-admission-interventions",
+      "source": "explorations/conditional-build/causal-admission-interventions-2026-12-03.md",
+      "source_commit": "09b7bab9bdc66fb745b1b6dad94adb3a7a5214cc",
+      "requirements": [
+        "john-admission"
+      ],
+      "recorded_expected_delta": "Make priority04 intervention and state-selection requirements explicit using the actual John cutoff residual and the owned CF5 control.",
+      "recorded_actual_delta": "The two native John quadratures have independent time-symbol images; varying their amplitudes requires forcing. In CF5 the exact fixed-past and fixed-terminal future-forcing space is a nontrivial codimension-one weighted-moment kernel.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "counterfactual-five",
+      "source": "explorations/conditional-build/counterfactual-five-2026-12-03.md",
+      "source_commit": "36288804a69b4a034d947c212663153ab1c7e954",
+      "requirements": [
+        "observer-settings"
+      ],
+      "recorded_expected_delta": "Discriminate whether a dropped lower term, clock choice, trace reversal, weak coupling or future state selection is carrying a proposed resolution.",
+      "recorded_actual_delta": "The massless canonical control acquires a gauge chain absent at nonzero mass; trace time and plain Frobenius leave negative directions; arbitrarily weak negative derivatives defeat finite scalar damping without a cutoff; future-selected initial data can change an earlier CTP insertion.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "ctp-initial-dual-current",
+      "source": "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+      "source_commit": "d25422fb28e9aadeabe75f9827991f05de868c49",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Preserve the read-only doubled-history assessment with finite verification and a named follow-up.",
+      "recorded_actual_delta": "A plus-branch variation reproduces the initial-dual insertion current; coefficient-level causality and formal variational origin survive, while physical reality and positivity remain incomplete.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "dirac-integrated-chain",
+      "source": "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+      "source_commit": "87f68ee9a2970196ac1ac77c7de0f76f79c7442c",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Retain lower terms and the integrated metric momentum in the native constraint calculation, without replacing them by the mass-only control.",
+      "recorded_actual_delta": "Exact bulk canonical shift and kernel elimination retain the lower operators. The six spatial highest-jet rows form a regular second-class block at large coupling on a stated compact reference class; lapse/tilt chain and physical transfer remain unfinished.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "dirac-residual-boundary",
+      "source": "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+      "source_commit": "724087fab200182a2803202268978e4b38c53c22",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Evaluate the four-row acceleration remainder and its preservation without selecting a boundary rule or quotient.",
+      "recorded_actual_delta": "Exact formal native temporal Ward cancellation; preservation reduces to a lower constraint bracket and a fixed-boundary realization, not a gauge verdict.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "eve-causal-ab",
+      "source": "explorations/conditional-build/eve-causal-ab-2026-12-03.md",
+      "source_commit": "d9a19f49ee2647c0aa83b27d37dbd4abb1cf78bc",
+      "requirements": [
+        "observer-settings"
+      ],
+      "recorded_expected_delta": "Test the common-scale and tilt-as-boost premises before promoting a physical rate rule.",
+      "recorded_actual_delta": "Active fibre dilation is not a common horizontal/vertical homothety. Positive conformal variation preserves the fixed observed cone; metric tilts do not. Fixed-time all19 CW admission is not invariant under a base boost; transported-time covariance is a different statement.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "eve-causal-cd",
+      "source": "explorations/conditional-build/eve-causal-cd-2026-12-03.md",
+      "source_commit": "9e7b040c8c0c74ae3ff446ad9d6efb131a48de6b",
+      "requirements": [
+        "observer-settings"
+      ],
+      "recorded_expected_delta": "Test whether owned connection admission caps trace frequencies and whether round-trip current algebra supplies rate-independent records.",
+      "recorded_actual_delta": "The CW core has no upper trace-frequency or gradient bound. CTP similarity covariance and time-density reparametrization hold, but no native active-zoom current transformation or rate-independent record follows.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "eve-causal-fg",
+      "source": "explorations/conditional-build/eve-causal-fg-2026-12-03.md",
+      "source_commit": "d17237b71ed0f4275d69e85e1d900c978690f747",
+      "requirements": [
+        "observer-settings"
+      ],
+      "recorded_expected_delta": "Separate finite propagation of the completed base equation from nonlocal ambient admission and the physical fermion-domain gap.",
+      "recorded_actual_delta": "The completed base-only toy has speed-one domain of dependence with bounded local lower terms without CW; no native CW-to-fermion causal domain is derived. Tilt metric variations and normal rotations are not uniformly Lorentz boosts.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "fermion-lower-decomposition",
+      "source": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+      "source_commit": "8935e8cf93ce1c2fe69048b8b304dcb9ca016945",
+      "requirements": [
+        "lower-completion"
+      ],
+      "recorded_expected_delta": "Separate native shape torsion, completion dependence and the frozen square from a full covariant Lichnerowicz claim.",
+      "recorded_actual_delta": "Exact shape split and a positive trace-square polynomial exclude homogeneous frozen stabilization by the southeast coefficient alone.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "john-cubic-continuation",
+      "source": "explorations/conditional-build/john-cubic-continuation-2026-12-03.md",
+      "source_commit": "52584eb8e245e9004718b945834a3de429c30c0f",
+      "requirements": [
+        "john-admission"
+      ],
+      "recorded_expected_delta": "Decide the fundamental and third-harmonic cubic equations for the real John histories used in native current tests.",
+      "recorded_actual_delta": "Nonzero fundamental residue excludes regular fixed-frequency continuation; a real radial phase correction and secular tempered completion solve through cubic order.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "john-nonlinear-family",
+      "source": "explorations/conditional-build/john-nonlinear-family-2026-12-03.md",
+      "source_commit": "32b9ed2156848e6ebd796e0db8d64a5bd4da179e",
+      "requirements": [
+        "john-admission"
+      ],
+      "recorded_expected_delta": "Decide whether the formal cubic phase survivor extends to a genuine nonlinear family on the existing operator.",
+      "recorded_actual_delta": "An exact eight-dimensional coefficient closure reduces analytically to six ODE variables and admits a convergent small-amplitude periodic family. Transverse instability persists.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "learning-boundary-brackets",
+      "source": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+      "source_commit": "c02657256c775d41645a5d936c4ea075ea033691",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Resolve native physical-state requirements and distinguish universal geometry from GU-specific completion.",
+      "recorded_actual_delta": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "learning-geometry-universality",
+      "source": "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+      "source_commit": "c02657256c775d41645a5d936c4ea075ea033691",
+      "requirements": [
+        "geometry-universality"
+      ],
+      "recorded_expected_delta": "Resolve native physical-state requirements and distinguish universal geometry from GU-specific completion.",
+      "recorded_actual_delta": "Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "learning-operator-universality",
+      "source": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+      "source_commit": "c02657256c775d41645a5d936c4ea075ea033691",
+      "requirements": [
+        "positivity",
+        "geometry-universality"
+      ],
+      "recorded_expected_delta": "Resolve native physical-state requirements and distinguish universal geometry from GU-specific completion.",
+      "recorded_actual_delta": "All six declared Clifford/shape variants retain negative principal squares and a repair-image separator; switching off the shape lower removes that defect but not the principal obstruction. The native action split does not transfer without its branch and boundary hypotheses.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "local-positive-descent",
+      "source": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+      "source_commit": "c435b0da2ea5af2aee825c65be5ca3450d3a3d2d",
+      "requirements": [
+        "positivity"
+      ],
+      "recorded_expected_delta": "An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not.",
+      "recorded_actual_delta": "An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "local-readout-order",
+      "source": "explorations/conditional-build/local-readout-order-2026-12-03.md",
+      "source_commit": "6bd6a3e7f2b758c14800aa0247ebb8300d101c25",
+      "requirements": [
+        "john-admission"
+      ],
+      "recorded_expected_delta": "Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy.",
+      "recorded_actual_delta": "Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "matter-admission-interaction",
+      "source": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+      "source_commit": "b2e553f9b27d260548da3faac3303e905e3c6e64",
+      "requirements": [
+        "positivity"
+      ],
+      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "metric-bundle-general-statement",
+      "source": "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+      "source_commit": "7dfd60b98f95008d22ebd8f13bb558a60a03c5f1",
+      "requirements": [
+        "positivity",
+        "geometry-universality"
+      ],
+      "recorded_expected_delta": "Prove all-n declared-family generalization with prior-art ceiling.",
+      "recorded_actual_delta": "ESTABLISHED all-n nondegenerate-family bending, density character and signature table; negative-square energy obstruction conditional on symbol. Gauge interpretation remains UNDETERMINED.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "music-geometry-probes",
+      "source": "explorations/conditional-build/music-geometry-probes-2026-12-03.md",
+      "source_commit": "69ef8dae190267b8d8322c4c34474024387c15b4",
+      "requirements": [
+        "comparator-triage"
+      ],
+      "recorded_expected_delta": "Separate fixed-equation scaling from Fibonacci lattice covariance and assess the invariant-readout gate.",
+      "recorded_actual_delta": "Fixed-kappa dilation controls fail; phi-squared is an owned Lorentz covariance with pair-dependent lattice arithmetic; P2 remains gated.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-ambient-green",
+      "source": "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+      "source_commit": "bd06e55bcdf466d04c2edc94fc53fb328a68bef8",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Determine whether restoring normal derivatives and the owned density jet cancels the direct-bar lower Green witness.",
+      "recorded_actual_delta": "The coherent ambient divergence cancels against the owned density gradient at the section; the torsion insertion retains the nonzero -gamma_(2,4,11)/4 defect. Ambient restoration alone fails for the direct tensor bar at this reference.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-boundary-causality",
+      "source": "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+      "source_commit": "ff106297d5a82d9190910d570a0b5213523fdd6f",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Test whether the full mixed-boundary response supplies future-independent current records; distinguish unrestricted probes from on-shell histories.",
+      "recorded_actual_delta": "The terminal-matched bar extension responds to future coefficient changes even at fixed current state and barred record. The native upper-lower product has a nonzero -3 gamma04 block; the fixed-terminal full response also has a nonzero 114 gamma04 block. A causal current cannot be inferred from this one-history boundary functional. On-shell future-intervention transfer remains unbuilt.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-boundary-current",
+      "source": "explorations/conditional-build/native-boundary-current-2026-12-01.md",
+      "source_commit": "2e0ecfd0c91ea7c50d55d29ef19b71ccbaf23ebf",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Derive the full source variation of the held independent-bar class with a specified mixed boundary comparator and test compatibility with the existing transported dual.",
+      "recorded_actual_delta": "A canonical mixed-endpoint functional yields an exact full response and a unique terminal-matched dual extension on the owned graph. The previous initial-dual extension cannot also satisfy arbitrary fixed literal terminal bars; the actual John upper off-diagonal block is nonzero. No endpoint law or physical reality is source-selected.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-graph-current",
+      "source": "explorations/conditional-build/native-graph-current-2026-12-01.md",
+      "source_commit": "f2ef793840d072836d24136b6e6a4f2d8bddd4da",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Test current descent and compatible local and joint positivity on the same surviving native graph.",
+      "recorded_actual_delta": "Primal injectivity removes the old state ambiguity, but the actual first John insertion fails dual-current descent on the natural cotangent quotient already at the initial graph. History-dependent positive norms have compatible subspace restrictions; they do not select a physical bar or repair that ambiguity.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-graph-preservation",
+      "source": "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+      "source_commit": "f2ef793840d072836d24136b6e6a4f2d8bddd4da",
+      "requirements": [
+        "john-admission"
+      ],
+      "recorded_expected_delta": "Decide whether the existing injective graph class survives actual interactions uniformly in base frequency.",
+      "recorded_actual_delta": "The zero graph is not invariant, but an exact compressed-principal polynomial gives a uniformly invertible free graph chart. Bounded actual John coefficients preserve a moving chart for a common short interval independent of base frequency.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-graph-variation",
+      "source": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+      "source_commit": "a41c6669a1558fd49c57ea5b14adee437e4aeccc",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Derive the existing first-order action under the same transported state/bar maps and test whether its correction can be removed by record coordinates.",
+      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-john-preparation-kernel",
+      "source": "explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md",
+      "source_commit": "a41c6669a1558fd49c57ea5b14adee437e4aeccc",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Test Hermitian preparation overlaps for actual John histories with full inverse and graph source variation on the owned common domain.",
+      "recorded_actual_delta": "A Gaussian packet first-amplitude derivative has positive trace-square limit 492032 exp(-1/2), incompatible with Hermitian inverse-kernel overlaps under any fixed positive coefficient-local pairing on all shared coordinates. Physical alternatives remain open.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-john-real-form",
+      "source": "explorations/conditional-build/native-john-real-form-2026-12-03.md",
+      "source_commit": "306982db537ffa3861e4ab42ad3bad66a64a4641",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Audit John real-form fidelity, then test whether direct spinor/form bar transfer makes the existing completed base operator formally real for any scalar density.",
+      "recorded_actual_delta": "Primary-minus John reality survives. For the fixed completed base operator, principal formal reality forces relative scalar weight -1; a lower Green defect -gamma_(2,4,11)/4 cannot be canceled by any positive scalar base density. Direct diagonal bar transfer fails in class; other bars and full ambient adjoints remain open.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-joint-current",
+      "source": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "source_commit": "ff106297d5a82d9190910d570a0b5213523fdd6f",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Separate held-data current conservation from joint covariance and identify the missing physical section-response tuple.",
+      "recorded_actual_delta": "All45 normal tensor-frame generators preserve the base principal operator and initial shared graph, but none commutes with the held lower completion. The evolving graph loses24 directions at first order and its remaining21 at second order. Simultaneous coefficient conjugation restores covariance as a comparator; its native geometry realization and a physical bar, energy or section actuator remain unbuilt.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "native-repair-response",
+      "source": "explorations/conditional-build/native-repair-response-2026-12-03.md",
+      "source_commit": "ddc0c80f2ba0036045d4dbf8ddd28dd147581be9",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Decide fixed-observable equivalence of the existing canonical half-defect correction, rather than graph identity alone.",
+      "recorded_actual_delta": "F deltaG J has coefficient -3/64 on gamma09, so the fixed observed response changes at first time derivative. Actual first John source responses differ under both frozen and recomputed correction conventions.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "null-cone-hypotheses-and-probes",
+      "source": "explorations/conditional-build/null-cone-hypotheses-and-probes-2026-12-02.md",
+      "source_commit": "d25422fb28e9aadeabe75f9827991f05de868c49",
+      "requirements": [
+        "comparator-triage"
+      ],
+      "recorded_expected_delta": "Preserve five literature-motivated hypotheses and test available coefficient controls without selecting physics.",
+      "recorded_actual_delta": "Five hypotheses recorded; single-history transported positivity passes controls but is insufficient for cross-history preparation positivity; native John trace witnesses reproduce. Physical transfer remains incomplete.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "observer-agreement-triage",
+      "source": "explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+      "source_commit": "df66c5b86310cbcd6e1798363f4c11a62333fceb",
+      "requirements": [
+        "positivity"
+      ],
+      "recorded_expected_delta": "Decide whether Q1\u2013Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
+      "recorded_actual_delta": "Deleting tilt and trace derivatives admits a common principal symmetrizer, but slot deletion is not a quotient and is visible; a native John partner breaks the derivative restriction. No derived proper cone is available. Bending scales the defect; mean-zero bending still has a defect. Dirac priority retained.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "physical-state-constraints",
+      "source": "explorations/conditional-build/physical-state-constraints-2026-12-03.md",
+      "source_commit": "1e426a88d9c20c66fb0415ebbc723ca72f112a04",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Derive section constraints where the action is owned, or identify the exact missing canonical bridge; test observability and principal controls first.",
+      "recorded_actual_delta": "Zero joint unobservable space; executed highest mixed temporal Legendre block and secondary-control second-class chain. Full tilt/trace classification remains undetermined because lower terms, fibre integration and action-to-operator transfer are not supplied by that block.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "positivity-gate",
+      "source": "explorations/conditional-build/positivity-gate-2026-12-03.md",
+      "source_commit": "bd06e55bcdf466d04c2edc94fc53fb328a68bef8",
+      "requirements": [
+        "positivity"
+      ],
+      "recorded_expected_delta": "Separate geometric bending, formal defect removability, and physical positivity in one reusable test class; stop unselected bar variants after synthesis.",
+      "recorded_actual_delta": "Forced bending; fixed-bar/density full-unitary spinor-connection repair excluded by exact separator. General lower repair exists but its canonical member changes the graph. Full-core local positivity and scalar half-frequency repair fail; physical admitted-domain positivity remains INCOMPLETE.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "record-interference",
+      "source": "explorations/conditional-build/record-interference-2026-12-03.md",
+      "source_commit": "c638ffc61d6695fd190424e62660631e4d11dc3f",
+      "requirements": [
+        "adjoint-current"
+      ],
+      "recorded_expected_delta": "Calibrate record equality against a quantum branch functional, then test raw inverse-CTP support and the effect of minimal record refinement.",
+      "recorded_actual_delta": "Orthogonal quantum pointer records suppress cross terms, but coefficient-record distinction alone does not. Actual John coefficient histories can have different records and nonzero inverse-CTP kernel; a minimal 128-coordinate refinement leaves the unchanged round-trip pairing equal to 1.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "requirements-boundary-traces",
+      "source": "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md",
+      "source_commit": "0ed3d09423905d25ef4b91f1f006b3a24a38bfe5",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Test whether derived state structure unifies principal positivity and action current, with boundary realization separate.",
+      "recorded_actual_delta": "ESTABLISHED local isotropic/Lagrangian trace feasibility containing the native branch trace; complete Hamiltonian realization and charges UNDETERMINED.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "requirements-inner-product",
+      "source": "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+      "source_commit": "92c5b23004680d9adaa8e17c07ad7b4bd6bbbde0",
+      "requirements": [
+        "positivity"
+      ],
+      "recorded_expected_delta": "Test whether derived state structure unifies principal positivity and action current, with boundary realization separate.",
+      "recorded_actual_delta": "RULED OUT conservation for the fixed principal-derived G, including initial imJ; full derived physical norm/current merge UNDETERMINED.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "requirements-john-range",
+      "source": "explorations/conditional-build/requirements-john-range-2026-12-03.md",
+      "source_commit": "e8ec1090745db216f51fb19c4c767f9f1ebea081",
+      "requirements": [
+        "john-admission"
+      ],
+      "recorded_expected_delta": "Test whether derived state structure unifies principal positivity and action current, with boundary realization separate.",
+      "recorded_actual_delta": "ESTABLISHED H3 time-translation growth; shell-prescription selection and physical conserved energy and fermion adjoint descent UNDETERMINED.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "requirements-native-chain",
+      "source": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "source_commit": "89e509cb955ce2fea5db2535e49e0f26dc34f956",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Test whether derived state structure unifies principal positivity and action current, with boundary realization separate.",
+      "recorded_actual_delta": "ESTABLISHED full formal chi assembly with spatial feedback; native Omega/chi evaluation, further chain and rank remain UNDETERMINED.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "temporal-dilation-quotient",
+      "source": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "source_commit": "89b22e4189194d06e2584a29f562032451e57c15",
+      "requirements": [
+        "constraints-boundary"
+      ],
+      "recorded_expected_delta": "Classify dilation orbits, compare two FP slice measures and test reuse of native constraint/branch objects without selecting a quotient.",
+      "recorded_actual_delta": "Temporal congruence has a smooth free proper quotient, but native fibre-weighted volume does not factor through Haar measure; two FP slices disagree. The invariant vertical-density replacement changes the native stationary equation at leading order.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    },
+    {
+      "id": "tilt-block-annotation",
+      "source": "explorations/conditional-build/tilt-block-annotation-2026-12-01.md",
+      "source_commit": "ff106297d5a82d9190910d570a0b5213523fdd6f",
+      "requirements": [
+        "observer-settings"
+      ],
+      "recorded_expected_delta": "Preserve the read-only basis and normalization clarification of the owned 45/24/21 ranks.",
+      "recorded_actual_delta": "The first defect kernel is the embedded so(6,1) fixing the three shift-like metric directions; consistent equal-negative-weight normalization preserves all three ranks. The kernel alone does not select the trace line.",
+      "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
+      "test_granularity": "report_attempt; may contain multiple tests",
+      "disposition": "reported",
+      "abandonment_reason": null
+    }
+  ],
+  "requirements": {
+    "positivity": {
+      "reported_attempt_ids": [
+        "learning-operator-universality",
+        "local-positive-descent",
+        "matter-admission-interaction",
+        "metric-bundle-general-statement",
+        "observer-agreement-triage",
+        "positivity-gate",
+        "requirements-inner-product"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "adjoint-current": {
+      "reported_attempt_ids": [
+        "bet-2plus1-graph-current-reality",
+        "ctp-initial-dual-current",
+        "native-ambient-green",
+        "native-boundary-causality",
+        "native-boundary-current",
+        "native-graph-current",
+        "native-graph-variation",
+        "native-john-preparation-kernel",
+        "native-john-real-form",
+        "native-joint-current",
+        "native-repair-response",
+        "record-interference"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "constraints-boundary": {
+      "reported_attempt_ids": [
+        "boundary-closed-base",
+        "boundary-phase-space",
+        "boundary-regulator",
+        "dirac-integrated-chain",
+        "dirac-residual-boundary",
+        "learning-boundary-brackets",
+        "physical-state-constraints",
+        "requirements-boundary-traces",
+        "requirements-native-chain",
+        "temporal-dilation-quotient"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "observer-settings": {
+      "reported_attempt_ids": [
+        "counterfactual-five",
+        "eve-causal-ab",
+        "eve-causal-cd",
+        "eve-causal-fg",
+        "tilt-block-annotation"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "john-admission": {
+      "reported_attempt_ids": [
+        "causal-admission-interventions",
+        "john-cubic-continuation",
+        "john-nonlinear-family",
+        "local-readout-order",
+        "native-graph-preservation",
+        "requirements-john-range"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "geometry-universality": {
+      "reported_attempt_ids": [
+        "learning-geometry-universality",
+        "learning-operator-universality",
+        "metric-bundle-general-statement"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "cosmology": {
+      "reported_attempt_ids": [
+        "bet-cosmology-admission-roll",
+        "bet-cosmology-gr-sector",
+        "bet-cosmology-onshell-massive",
+        "bet-cosmology-uniform-envelope"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "resonance": {
+      "reported_attempt_ids": [
+        "bet-mass-gap-phase-covariance",
+        "bet-mass-gap-resonant-feedback",
+        "bet-mass-gap-resonant-lattice"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "lower-completion": {
+      "reported_attempt_ids": [
+        "fermion-lower-decomposition"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "comparator-triage": {
+      "reported_attempt_ids": [
+        "music-geometry-probes",
+        "null-cone-hypotheses-and-probes"
+      ],
+      "historical_total": null,
+      "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
+      "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    }
+  },
+  "entries": [
+    {
+      "id": "eve-conformal-cone",
+      "kind": "historical_backfill",
+      "requirement": "observer-settings",
+      "statement": "Positive conformal metric variation preserves observed null cone",
+      "source": "explorations/conditional-build/eve-causal-ab-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:15:58.214980+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": null,
+        "odds_multiplier_by_outcome": null,
+        "target_hypothesis": "Positive conformal metric variation preserves observed null cone",
+        "provenance": {
+          "ref": "joe-direct-chat#eve-causal-triage-B",
+          "quote": "Expected if the reading is right: zoom preserves causal order (conformal rescaling); the tilts act as frame boosts.",
+          "type": "conditional qualitative expectation, not numeric forecast"
+        },
+        "timing": "Joe supplied expectation; pre-computation timestamp/probability not established"
+      },
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": null,
+      "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
+      "attempt_status": "completed",
+      "attempt_count_at_registration": null
+    },
+    {
+      "id": "eve-tilt-as-boost",
+      "kind": "historical_backfill",
+      "requirement": "observer-settings",
+      "statement": "Active h0i metric variations are observed-cone-preserving boosts",
+      "source": "explorations/conditional-build/eve-causal-ab-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:15:58.214980+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": null,
+        "odds_multiplier_by_outcome": null,
+        "target_hypothesis": "Active h0i metric variations are observed-cone-preserving boosts",
+        "provenance": {
+          "ref": "joe-direct-chat#eve-causal-triage-B",
+          "quote": "the tilts act as frame boosts",
+          "type": "conditional qualitative expectation, not numeric forecast"
+        },
+        "timing": "Joe supplied expectation; pre-computation timestamp/probability not established"
+      },
+      "actual_outcome": "RULED OUT",
+      "brier_score": null,
+      "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
+      "attempt_status": "completed",
+      "attempt_count_at_registration": null
+    },
+    {
+      "id": "quotient-orbits",
+      "kind": "historical_backfill",
+      "requirement": "constraints-boundary",
+      "statement": "Temporal dilation has free proper smooth orbit quotient",
+      "source": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:15:58.214980+00:00",
+      "forecast": {
+        "predicted_outcome": null,
+        "probabilities": null,
+        "odds_multiplier_by_outcome": null,
+        "target_hypothesis": "Temporal dilation has free proper smooth orbit quotient",
+        "provenance": null,
+        "timing": "No directional prior recovered; record objective is not a forecast"
+      },
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": null,
+      "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
+      "attempt_status": "completed",
+      "attempt_count_at_registration": null
+    },
+    {
+      "id": "quotient-haar",
+      "kind": "historical_backfill",
+      "requirement": "constraints-boundary",
+      "statement": "Native fixed-base density factors into quotient measure times Haar measure",
+      "source": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:15:58.214980+00:00",
+      "forecast": {
+        "predicted_outcome": null,
+        "probabilities": null,
+        "odds_multiplier_by_outcome": null,
+        "target_hypothesis": "Native fixed-base density factors into quotient measure times Haar measure",
+        "provenance": null,
+        "timing": "No directional prior recovered; record objective is not a forecast"
+      },
+      "actual_outcome": "RULED OUT",
+      "brier_score": null,
+      "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
+      "attempt_status": "completed",
+      "attempt_count_at_registration": null
+    },
+    {
+      "id": "quotient-full-gauge",
+      "kind": "historical_backfill",
+      "requirement": "constraints-boundary",
+      "statement": "Full natural-lift action has a physical gauge quotient",
+      "source": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:15:58.214980+00:00",
+      "forecast": {
+        "predicted_outcome": null,
+        "probabilities": null,
+        "odds_multiplier_by_outcome": null,
+        "target_hypothesis": "Full natural-lift action has a physical gauge quotient",
+        "provenance": null,
+        "timing": "No directional prior recovered; record objective is not a forecast"
+      },
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": null,
+      "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
+      "attempt_status": "completed",
+      "attempt_count_at_registration": null
+    },
+    {
+      "id": "publication-independent-exact-A4",
+      "kind": "prospective_replication",
+      "requirement": "certificate-reliability",
+      "statement": "The declared independently implemented finite exact checks agree with their existing published certificates, with no claim of full certificate or physical coverage.",
+      "source": "tests/program-focus/statistical_independent_probe.py",
+      "recorded_at": "2026-12-04T03:15:58.214980+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.95,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.02
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 2.0,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The named stored certificate outputs are arithmetically reproducible in the independent path.",
+        "provenance": {
+          "ref": "joe-direct-chat#statistical-discipline-A4",
+          "type": "subjective lead-agent operational forecast before executing new implementation; known-answer replication stratum"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Subjective planning multipliers for certificate reliability only; not measured likelihood ratios, not GU posterior odds."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1
+    }
+  ],
+  "abandoned_attempts": [],
+  "abandoned_coverage": "No authenticated abandoned computations reconstructed in this bounded backfill. Ruled-out completed lines remain completed; paused/gated proposals are not attempts. Total abandoned unknown.",
+  "pending_theory": {
+    "B1": "GATED: requirements4/4 exhausted, native Omega/chi incomplete. No budget reset. Containing-family arithmetic may be reused but joint intersection not classified.",
+    "B2": "QUEUED after due LC and packets; 16 factorial cells must be declared, shape-lower removal is not II removal, F4 requires actions/branches, random baseline ensemble/norm not selected.",
+    "B3": "QUEUED after due LC; must declare measure/topology and relation to CW plus lower completion. No canonical random-data measure currently selected."
+  }
+}

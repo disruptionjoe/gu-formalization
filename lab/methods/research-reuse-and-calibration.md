@@ -152,3 +152,20 @@ compare its source relevance and ability to reduce choices or yield a falsifiabl
 consequence with the strongest eligible SOURCE test. Existing run-selection
 precedence, lane limits, review tiers and authority still govern. This policy
 adds no action-construction permission, choice family or research checkpoint.
+
+
+## Statistical discipline (Joe direction, 2026-12-03)
+
+The single process owner is [scientific-forecasts.json](../process/scientific-forecasts.json), with a [generated short view](../process/scientific-forecasts.md). This supersedes the older “no duplicate cost ledger” wording only for the explicitly requested forecast/attempt record. Scientific results, grades, budgets and acceptance still have their existing owners.
+
+Before each scientific test, register a stable test ID, one precise three-state outcome question, requirement/hypothesis, a full probability vector summing to one, predicted outcome, and subjective odds multipliers for that hypothesis under each outcome. State the baseline hypothesis and conditioning; these multipliers are planning judgments, not empirically estimated likelihood ratios or automatic Bayesian updates. Mark GU-wide odds not applicable unless a justified source bridge exists. Split compound tests with different possible outcomes; group them by attempt ID to avoid inflating retries with individual assertions. Use coarse honest probabilities, never claim calibration from one forecast. Commit the registration before computing when practical; otherwise retain an immutable, timestamped pre-execution record and publish it with the result. Never edit a forecast after seeing the result: append a correction/version with its timing.
+
+After computing, record actual ESTABLISHED / RULED OUT / UNDETERMINED relative to the registered statement, including partial execution or insufficient power as UNDETERMINED. Multiclass Brier score is sum_i(p_i−1[outcome=i])², range0–2; score operational resolution, not theory truth. Report prospective exploration, known-answer replication and historical backfill separately. No numeric prior means no score. A question, desired pass condition, hypothesis confidence, lens vote or expected_delta objective is not a forecast. Retrospective outcomes and inferred expectations cannot create one.
+
+Count every executed attempt per requirement, including failed and abandoned computations with a one-line disposition; mere queue proposals do not count. Publish the cumulative count and ascertainment window beside future passes. The initial historical inventory is a lower bound of committed report attempts, not a census of subtests or undocumented abandonment; unknown totals stay unknown. A decisive proof and 100 assertions checking it are one research attempt, not101 independent successes. Link a new test to its parent report/attempt and avoid duplicate counting on rerun.
+
+Lens/persona panels, including50-lens simulations and Condorcet rankings, are correlated idea-generation and priority judgments. They are never independent observations, scientific evidence about GU, likelihood inputs, calibration samples or grounds for promotion. Votes may rank work; only owned calculations and evidence under existing rules change scientific status.
+
+Load-bearing results state dependence on kappa, branch, witness, regulator and tested domain, and whether the actual diagnostic could detect the proposed effect. Exact nullity has no sampling-power claim; uncomputed terms have no detection power. Publication-bound certificates require an independently written implementation or different CAS for named key checks. Declare shared equations/data, implementation independence, coverage gaps and agreement; do not call reused producer code independent. No outside review is a resolution path.
+
+Validation/view: `python3 scripts/scientific_forecasts.py --check` and `--write-view`. Changes to science remain governed by normal tiers; this process adds no scientific counter credit.

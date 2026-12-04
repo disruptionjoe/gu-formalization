@@ -96,6 +96,7 @@ program_focus:
     (positive, conserved or passive), and literal or modified readout. State whether a single view retains
     every relevant mode and whether individual dynamical autonomy is assumed. For exclusions, name the
     affected view class and surviving partial/moving alternatives; use not applicable elsewhere.'
+  - 'forecast/attempt entry: register each scientific test before computing per lab/methods/research-reuse-and-calibration.md; immutable three-state probability vector, scoped odds shifts and cumulative attempt count; no retrospective imputation.'
   postflight_required:
   - update the matrix or bet file (status, evidence, lane_state counters)
   - one line of actual_delta, or "none"
@@ -110,6 +111,7 @@ program_focus:
     section contraction, CW/arrow rule, quotient) -> affected ledger/pillar items, with ESTABLISHED,
     RULED OUT or NOT MODELED / UNDETERMINED status and evidence pointers; record conflicts or none.
     This line adds no separate ledger or scientific credit.'
+  - 'forecast closeout: actual three-state outcome, Brier score when a documented numeric prior exists, attempt disposition and count; process ledger is not scientific evidence.'
   kitem_frontmatter: Every new explorations/conditional-build/*-YYYY-MM-DD.md result dated 2026-11-09
     or later carries program_target (matrix cell such as P3xglobal_index, intersection such as X-P1-P2,
     bet id, or LB-CLASS task), tier (T1, T2 or T3), expected_delta and actual_delta in its frontmatter.

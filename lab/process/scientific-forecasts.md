@@ -1,0 +1,37 @@
+# Scientific forecasts and attempts
+
+Process only. No scientific grade, source verdict or posterior probability of GU follows. JSON is the sole editable ledger; regenerate this view.
+
+Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
+
+| Requirement | Reported attempts (lower bound) | Total including undocumented/older attempts |
+|---|---:|---|
+|positivity|7|UNDETERMINED|
+|adjoint-current|12|UNDETERMINED|
+|constraints-boundary|10|UNDETERMINED|
+|observer-settings|5|UNDETERMINED|
+|john-admission|6|UNDETERMINED|
+|geometry-universality|3|UNDETERMINED|
+|cosmology|4|UNDETERMINED|
+|resonance|3|UNDETERMINED|
+|lower-completion|1|UNDETERMINED|
+|comparator-triage|2|UNDETERMINED|
+
+## Forecasts
+
+| Test | Stratum | Predicted / p | Actual | Brier |
+|---|---|---|---|---|
+|eve-conformal-cone|historical_backfill|ESTABLISHED / unavailable|ESTABLISHED|unscored|
+|eve-tilt-as-boost|historical_backfill|ESTABLISHED / unavailable|RULED OUT|unscored|
+|quotient-orbits|historical_backfill|not documented / unavailable|ESTABLISHED|unscored|
+|quotient-haar|historical_backfill|not documented / unavailable|RULED OUT|unscored|
+|quotient-full-gauge|historical_backfill|not documented / unavailable|UNDETERMINED|unscored|
+|publication-independent-exact-A4|prospective_replication|ESTABLISHED / 0.95|pending|unscored|
+
+Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
+
+## Deferred theory work
+
+- **B1:** GATED: requirements4/4 exhausted, native Omega/chi incomplete. No budget reset. Containing-family arithmetic may be reused but joint intersection not classified.
+- **B2:** QUEUED after due LC and packets; 16 factorial cells must be declared, shape-lower removal is not II removal, F4 requires actions/branches, random baseline ensemble/norm not selected.
+- **B3:** QUEUED after due LC; must declare measure/topology and relation to CW plus lower completion. No canonical random-data measure currently selected.
