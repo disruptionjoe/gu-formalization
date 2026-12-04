@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-04 — Retarded cosmological tensor transfer
+
+[Result](explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md): ESTABLISHED exact nonzero retarded transfer from the decaying homogeneous tensor seed to the extra growing tensor mode under scalaron backreaction, with a regular g=1/2 limit and protected constant-waveform control. [Evidence](lab/process/cosmology-retarded-transfer.json).43 exact checks and accepted internal T2 specialist review. Coefficient asymptotics only, no uniform nonlinear prediction. Due LC259 completed; counter260, COSMOLOGY17/24, others unchanged; no SOURCE/ledger/pillar/choice/priority or axiom-budget change.
+
 ## 2026-12-04 — Observer-agreement axiom packet
 
 [Result](explorations/conditional-build/axiom-agreement-2026-12-04.md): Literal common-state record gluing adds no state restriction. Fixed-cover smallness passes; negative principal modes remain; broad derived physical pairing and full physical OA are UNDETERMINED. [Evidence](lab/process/axiom-agreement.json).26 exact controls, seven limited Lean lemmas and accepted internal T1 reviews. Two waves used, A3–A5 gated on physical record/category/pairing inputs. Counter259/LB150, LC next; no adopted axiom or SOURCE/ledger/pillar/choice/priority-policy change.

@@ -1770,10 +1770,10 @@
       "attempt_id": "cosmology-retarded-transfer",
       "source": "joe-direct-chat#Go-LC259",
       "recorded_at": "2026-12-04T13:14:00.642724+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.03500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_reduced_coefficient_scope",
       "attempt_count_at_registration": 6,
       "result_ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
       "statement": "Fixed four-data retarded response of the decaying homogeneous tensor seed has a nonzero growing-mode coefficient under the owned homogeneous scalaron roll, including g=1/2.",
@@ -1796,7 +1796,8 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Exact reduced coefficient response only; no physical GU probability."
-      }
+      },
+      "score_note": "Sixth counted cosmology attempt in current incomplete inventory; no GU physical posterior."
     }
   ],
   "abandoned_attempts": [],

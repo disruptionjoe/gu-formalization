@@ -1,0 +1,45 @@
+{
+  "status": "accepted_internal_T2",
+  "basis_revision": "21f1b052514125269252cf23fa471a66ec942ee4",
+  "preregistration_commit": "f9863f4c1",
+  "program_target": "BET-COSMOLOGY",
+  "report": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+  "actual_delta": "ESTABLISHED exact nonzero retarded transfer from the decaying homogeneous tensor seed to the extra growing tensor mode under scalaron backreaction, with a regular g=1/2 limit and protected constant-waveform control.",
+  "class_covered": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon\u00b2 on compact conformal-time intervals.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Owned leading reduced action; no selected SOURCE one-form cosmology, native14D domain or physical detector transfer."
+  },
+  "outcomes": {
+    "transfer": "ESTABLISHED C_plus=3qgP\u00b2/[4F0 r(r+2)(r+3-2g)(2r+3)]>0 for unit decaying tensor seed and fixed data",
+    "resonance": "ESTABLISHED regular g=1/2 double stable pole; constant tensor remains exact control",
+    "rate": "ESTABLISHED r>2g at native moments, coefficient statement only",
+    "physical_transfer": "UNDETERMINED nonlinear/global, finite-k detector, full14D domain and SOURCE cosmology"
+  },
+  "verification": {
+    "checks": 43,
+    "probe": "tests/program-focus/cosmology_retarded_transfer_probe.py",
+    "certificate": "lab/process/cosmology-retarded-transfer-certificates.json",
+    "review": "lab/process/hostile-reviews/cosmology-retarded-transfer-2026-12-04.md",
+    "tier": "T2, one specialist, no new kill or Lean claim"
+  },
+  "forecast": {
+    "probabilities": {
+      "ESTABLISHED": 0.85,
+      "RULED OUT": 0.1,
+      "UNDETERMINED": 0.05
+    },
+    "actual": "ESTABLISHED",
+    "Brier": 0.035,
+    "attempt_count": 6,
+    "scope": "Operational coefficient test, after analytic setup; no physical posterior."
+  },
+  "counter_effect": "259->260; COSMOLOGY16->17,7remaining; LB150 and otherbets unchanged",
+  "linkage": "Same native moments determine scalar background and tensor pole; a causal initial-value response needs no new free dynamics, but future-canceling data would be an extra admission condition. No positivity/current/physical record delivered.",
+  "revival_inputs": [
+    "Uniform nonlinear estimate retaining higher orders over amplitude-dependent times.",
+    "Finite-k or localized readout/constraint transfer on a specified physical domain.",
+    "Source-native cosmology or physical admission map; no scalaron identification by naming."
+  ],
+  "scope_effect": "No SOURCE/ledger/pillar/physical-choice/priority or axiom-packet budget change."
+}

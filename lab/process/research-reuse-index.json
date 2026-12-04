@@ -8416,6 +8416,36 @@
       "reopen_condition_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "Gluing identity is signature independent. Local positivity exclusion does not rule out all nonlocal/moving physical pairings."
+    },
+    {
+      "id": "cosmology-retarded-transfer-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+      "tested_statement": "ESTABLISHED exact nonzero retarded transfer from the decaying homogeneous tensor seed to the extra growing tensor mode under scalaron backreaction, with a regular g=1/2 limit and protected constant-waveform control.",
+      "signature": {
+        "object": "Retarded tensor transfer under homogeneous scalaron roll",
+        "carrier": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon\u00b2 on compact conformal-time intervals.",
+        "convention": "Normalized u(1)=0, h0=x\u00b3, fixed four tensor initial data; scalar order2, tensor linear.",
+        "class": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon\u00b2 on compact conformal-time intervals.",
+        "premises": [
+          "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+          "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/cosmology-retarded-transfer.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/cosmology-retarded-transfer-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_retarded_transfer_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "Different from spatial scalar to mean tensor stress; formal coefficient asymptotics, not uniform physical instability."
     }
   ]
 }
