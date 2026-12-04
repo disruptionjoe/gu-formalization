@@ -1,0 +1,26 @@
+{
+  "status": "accepted_internal_T1_at_scope",
+  "basis_revision": "0ed3d09423905d25ef4b91f1f006b3a24a38bfe5",
+  "report": "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+  "prior_art": "explorations/conditional-build/metric-bundle-prior-art-2026-12-03.md",
+  "scientific_payload": {
+    "actual_delta": "ESTABLISHED all-n nondegenerate-family bending, density character and signature table; negative-square energy obstruction conditional on symbol. Gauge interpretation remains UNDETERMINED.",
+    "class_covered": "n>=2 Lorentzian base, Levi-Civita(g) lift, horizontal y, constant sigma!=0 and lambda!=1/n; explicit conditional normalized Clifford symbol.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "No new SOURCE identification."
+    },
+    "linkage": "Same declared lift yields bending and density character; symbol premise gives principal obstruction, not physical state/current or boundary selection.",
+    "novelty": "No generic novelty claimed. Signature exact prior art; F1/F6 standard; F2/F5 exact prior occurrence unresolved; F3 candidate scoped technical contribution only.",
+    "requirements": "docs/positivity-physical-state-requirements.md"
+  },
+  "verification": {
+    "probe": "tests/program-focus/metric_bundle_general_probe.py",
+    "certificate": "lab/process/metric-bundle-general-certificates.json",
+    "lean": "Lean/GUFormalization/MetricBundleGeneral.lean",
+    "review": "lab/process/hostile-reviews/2026-12-03-metric-bundle-general-review.md"
+  },
+  "counter_effect": "242->243; LB137->138; LC next",
+  "learning_packet_waves_used": 0,
+  "source_ledger_pillar_choice_effect": "none"
+}

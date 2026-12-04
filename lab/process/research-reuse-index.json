@@ -7927,6 +7927,35 @@
       "reopen_condition_ref": "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No physical state, current, boundary or SOURCE selection."
+    },
+    {
+      "id": "metric-bundle-general-statement-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+      "tested_statement": "ESTABLISHED all-n nondegenerate-family bending, density character and signature table; negative-square energy obstruction conditional on symbol. Gauge interpretation remains UNDETERMINED.",
+      "signature": {
+        "object": "General tautological metric-bundle proposition and signature localization",
+        "carrier": "n>=2 Lorentzian base, Levi-Civita(g) lift, horizontal y, constant sigma!=0 and lambda!=1/n; explicit conditional normalized Clifford symbol.",
+        "convention": "Lorentzian base, explicit LC(g) lift, constant nondegenerate sigma/lambda; GU* K95 specialization.",
+        "class": "n>=2 Lorentzian base, Levi-Civita(g) lift, horizontal y, constant sigma!=0 and lambda!=1/n; explicit conditional normalized Clifford symbol.",
+        "premises": [
+          "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+          "explorations/conditional-build/learning-operator-universality-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/metric-bundle-general.json",
+      "source_bridge_ref": "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/metric-bundle-general-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/metric_bundle_general_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No generic novelty or all-observer/gauge/physical positivity theorem."
     }
   ]
 }

@@ -337,6 +337,16 @@
       "ESTABLISHED": "ESTABLISHED local isotropic/Lagrangian trace feasibility containing the native branch trace; complete Hamiltonian realization and charges UNDETERMINED.",
       "UNDETERMINED": "Full native chain/rank; physical class/current/energy and boundary charges.",
       "continuation": "Four-wave limit; no old budget reset or adopted rule."
+    },
+    "metric_bundle_general_statement": {
+      "scope": "n>=2 Lorentzian base, Levi-Civita(g) lift, horizontal y, constant sigma!=0 and lambda!=1/n; explicit conditional normalized Clifford symbol.",
+      "evidence": [
+        "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+        "explorations/conditional-build/metric-bundle-prior-art-2026-12-03.md"
+      ],
+      "ESTABLISHED": "ESTABLISHED all-n nondegenerate-family bending, density character and signature table; negative-square energy obstruction conditional on symbol. Gauge interpretation remains UNDETERMINED.",
+      "UNDETERMINED": "Gauge quotient, native lower brackets, physical current/state/boundary; general F3.",
+      "novelty": "Standard prior art and explicit application separated."
     }
   },
   "dependencies": [

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 137,
+      "runs": 138,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 242,
+    "count": 243,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9509,5 +9509,9 @@
     "waves_consumed": 4,
     "max_waves": 4,
     "scope": "Partial results; no scientific cell, SOURCE/ledger/pillar or adopted choice change."
+  },
+  "metric_bundle_general_statement_2026_12_03": {
+    "evidence": "lab/process/metric-bundle-general.json",
+    "scope": "Declared-family theorem, no scientific matrix cell or SOURCE/ledger/pillar change."
   }
 }

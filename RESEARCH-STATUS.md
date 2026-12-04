@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — General metric-bundle statement and prior art
+
+[Result](explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md): ESTABLISHED all-n nondegenerate-family bending, density character and signature table; negative-square energy obstruction conditional on symbol. Gauge interpretation remains UNDETERMINED. [Prior art](explorations/conditional-build/metric-bundle-prior-art-2026-12-03.md) finds an exact earlier signature-family theorem; generic novelty is not claimed. 428 exact controls, limited Lean and scoped internal T1 review. Counter243/LB138; scheduled LC next. No learning wave consumed or SOURCE/ledger/pillar/choice/priority change.
+
 ## 2026-12-03 — Requirements packet wave 4
 
 [Result](explorations/conditional-build/requirements-boundary-traces-2026-12-03.md): ESTABLISHED local isotropic/Lagrangian trace feasibility containing the native branch trace; complete Hamiltonian realization and charges UNDETERMINED. [Packet](lab/process/requirements-packet.json), [requirements](docs/positivity-physical-state-requirements.md). Exact checks, limited5-lemma Lean and scoped T1 reviews; no formal functional-analysis certification. Counter242; LB-CLASS, independently scoped evidence. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.

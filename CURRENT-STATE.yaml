@@ -39868,3 +39868,7 @@ requirements_packet_2026_12_03:
   evidence: lab/process/requirements-packet.json
   requirements: docs/positivity-physical-state-requirements.md
   source_ledger_pillar_choice_effect: none
+
+metric_bundle_general_statement_2026_12_03:
+  evidence: lab/process/metric-bundle-general.json
+  source_ledger_pillar_choice_effect: none
