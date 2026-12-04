@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Dilation status T1
+
+[Result](explorations/conditional-build/dilation-presymplectic-2026-12-03.md): Explicit full-potential assembly and native tangency obstruction; native bulk/boundary nullity remains UNDETERMINED. Proper-time control and trace-relative-lapse decomposition established. [Packet](lab/process/dilation-status.json). Exact controls, limited Lean coefficient lemmas and scoped internal review; no complete native phase-space certificate. Counter245; Wave1/3, LB139. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — Dilation status lc
 
 [Result](explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md): Only unit positive time-frequency scaling preserves both owned input shells, even allowing every owned nonzero spectral branch. [Packet](lab/process/dilation-status.json). Exact controls, limited Lean coefficient lemmas and scoped internal review; no complete native phase-space certificate. Counter244; LC MASS-GAP16/24. No SOURCE/ledger/pillar/physical-choice change.

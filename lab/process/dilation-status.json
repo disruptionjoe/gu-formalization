@@ -3,7 +3,22 @@
   "basis_revision": "92972b88706b5be88c77edd8f991354e6f276ded",
   "preregistration_commit": "df3ced98e",
   "max_waves": 3,
-  "waves": [],
+  "waves": [
+    {
+      "stage": "T1",
+      "report": "explorations/conditional-build/dilation-presymplectic-2026-12-03.md",
+      "status": "accepted_internal_partial_at_scope",
+      "three_state": "UNDETERMINED",
+      "actual_delta": "Explicit full-potential assembly and native tangency obstruction; native bulk/boundary nullity remains UNDETERMINED. Proper-time control and trace-relative-lapse decomposition established.",
+      "class_covered": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Own-wedge is a repository construction, not an identified printed/fermion action; SC-META-52 supplies no boundary realization."
+      },
+      "counter_effect": "244->245",
+      "scope": "Controls and displayed formal components only; not complete native classification."
+    }
+  ],
   "scheduled_control": {
     "stage": "lc",
     "report": "explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md",
@@ -19,11 +34,11 @@
     "scope": "Controls and displayed formal components only; not complete native classification."
   },
   "scientific_payload": {
-    "actual_delta": "Only unit positive time-frequency scaling preserves both owned input shells, even allowing every owned nonzero spectral branch.",
-    "class_covered": "Frozen K95 low-Phi printed connection operator at kappa12; exact19 nonzero squared-symbol branches and zero Jordan sector; two selected lattice inputs, fixed spatial covectors and metric.",
+    "actual_delta": "Explicit full-potential assembly and native tangency obstruction; native bulk/boundary nullity remains UNDETERMINED. Proper-time control and trace-relative-lapse decomposition established.",
+    "class_covered": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
     "source_bridge": {
       "status": "conditional",
-      "reason": "Frozen printed leading coefficient diagnostic; no own-wedge phase-space or physical mass/energy transfer."
+      "reason": "Own-wedge is a repository construction, not an identified printed/fermion action; SC-META-52 supplies no boundary realization."
     },
     "linkage": "Fixed-box tangency, primitive potential, finite reduction and fibre measure are distinct objects. No common physical quotient supplied.",
     "outcomes": {

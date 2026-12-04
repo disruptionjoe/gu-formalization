@@ -87,3 +87,7 @@ Fibre signature is established prior art (Schmidt; Gil-Medrano–Michor–Neuwir
 [Robustness and detection audit](../lab/process/load-bearing-robustness-2026-12-03.md) separates universal principal/geometry statements from large-|kappa| branch, witness and regulator hypotheses; uncomputed Omega/chi is not a null result. Independent named publication checks agree in one155-assertion recomputation attempt, with explicit coverage gaps.
 
 [Identifiability disposition](../lab/process/statistical-discipline-2026-12-03.md): the fixed-bar affine defect-cancellation family has3,686,400 real coordinates per point; the local rank2r boundary extension family has dimension r(r−1)/2. These are **containing/pre-extra-constraint families**, not the dimension of the package satisfying every condition. That full intersection and physical selection remain UNDETERMINED; no non-uniqueness theorem is inferred from parameter counting. Requirements4/4 remains consumed; B1 is gated, B2/B3 await due cadence. No claim, physical choice or priority changes.
+
+## Dilation-status wave 1
+
+[Result](../explorations/conditional-build/dilation-presymplectic-2026-12-03.md): Explicit full-potential assembly and native tangency obstruction; native bulk/boundary nullity remains UNDETERMINED. Proper-time control and trace-relative-lapse decomposition established. Native classification remains **UNDETERMINED**. Direct requirement(iii): differentiable boundary/measure realization; requirement(i) only if a derived null quotient follows. No physical norm/current or boundary law adopted.
