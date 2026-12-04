@@ -10,6 +10,18 @@ basis_revision: c638ffc61d6695fd190424e62660631e4d11dc3f
 claim_effect: none
 ---
 
+# Current dispatch — Joe-approved reconciliation, 2026-12-04
+
+This section supersedes the dated immediate-dispatch and readiness/budget wording below, not the scientific results or preserved candidate pool. Authority: Joe's explicit Go after the five-item reconciliation recommendation. [Decision, evidence and exact revival inputs](../priority-reconciliation-2026-12-04.md). The70-persona panel is correlated prioritization input, never scientific evidence.
+
+1. Keep started T1 validation and the existing LC cadence/most-remaining rule first.
+2. Leading B dependencies: **01 constraint + boundary realization**, then **02/08 common variational metric/dual/current/readout response**, then **03 interaction-preserved physical states**. Work them only when their named input and budget gates are met. The native lower contractions are owned but unfinished; do not call them absent or substitute another custody audit for their computation. Existing exhausted packets stay exhausted.
+3. **Finite-time readout is consumed at its tested scope** ([e4fe823a4](../../../explorations/conditional-build/finite-readout-2026-12-04.md)): epsilon² accumulated signal bounds on the off-shell C4 control. Physical detection remains UNDETERMINED; transfer needs an on-shell interaction and physical readout/current/domain map. No repeat rank or norm-variant sweep.
+4. **14 / BET-COSMOLOGY:** at its next eligible LC slot, prioritize a finite-time validity/remainder estimate for the existing scalaron/backreacted tensor reduction. Prefer it in an eligible most-remaining tie; never jump cadence or a bet with more budget. Declare the retained approximation, omitted terms, norm, interval and controls before computing. Missing remainder ownership gives a named UNDETERMINED result, not another growing-residue calculation. One initial LC diagnostic within the existing bet box, not a new packet or time-box extension.
+5. If these dependencies are gated, dispatch the highest remaining eligible old candidate under run_selection. This reconciliation is not an instruction to wait, repeatedly inspect the same missing inputs or restart consumed11. Older paused/deferred items and their exact revival triggers remain.
+
+At the frozen reconciliation basis the scientific counter is276; BET-COSMOLOGY and BET-MASS-GAP each used18/24, BET-2PLUS1 used19/24. This is a snapshot, not policy: re-read live values at dispatch. No scientific run or bet credit is consumed here. All older tables and dated dispatches below are history where superseded by this section.
+
 # Decision: finish the native constraint chain, then test its physical transfer
 
 **This is one bounded priority decision, not scientific evidence or a new standing process.** The final Condorcet winner is **01, complete the native lower-term/fibre-integrated Dirac chain**. It beats its nearest rival, **02, transfer to the held printed/fermion system**, 39–11. The decisive distinction is between deriving a constraint in an owned action and showing that it constrains the operators whose readouts we have tested.

@@ -1107,6 +1107,15 @@
         "evidence": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
         "actual_delta": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
         "scope": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a\u00b2>0, F>0."
+      },
+      "priority_dispatch": {
+        "authority": "joe_direct_chat_2026_12_04_go_priority_reconciliation",
+        "decision_ref": "lab/process/priority-reconciliation-2026-12-04.md",
+        "next_test": "Finite-time validity and remainder/error estimate for the existing scalaron/backreacted tensor reduction; separate internal reduced control from14D transfer.",
+        "eligibility": "Existing LC most-remaining rule; prefer in an eligible tie. No slot override or new packet.",
+        "initial_budget": "One initial diagnostic within the existing bet time box; compare continuations after result, no automatic extension.",
+        "stop": "Named missing full reduced/remainder/domain input or controlled estimate/counterexample; do not repeat retarded-residue census.",
+        "claim_effect": "none; no execution, result grade or scientific credit from this process entry"
       }
     }
   ],
