@@ -1227,6 +1227,142 @@
       "attempt_count_at_registration": 8,
       "result_ref": "explorations/conditional-build/dilation-presymplectic-2026-12-03.md",
       "score_note": "Operational result only; no physical hypothesis likelihood or grade effect."
+    },
+    {
+      "id": "local-LC",
+      "kind": "prospective_exploratory",
+      "requirement": "cosmology",
+      "attempt_id": "local-LC",
+      "statement": "Owned homogeneous clock constraint is first-class and growing scalaron remains gauge-invariant at de Sitter.",
+      "source": "lab/process/work-packets/dilation-local-2026-12-03.md",
+      "recorded_at": "2026-12-04T04:18:07.763375+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Owned homogeneous clock constraint is first-class and growing scalaron remains gauge-invariant at de Sitter.",
+        "provenance": {
+          "type": "lead-agent operational before execution",
+          "ref": "joe-direct-chat#dilation-local-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors; no calibrated HG/HP/HB likelihoods."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 5
+    },
+    {
+      "id": "local-W1",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "local-W1",
+      "statement": "Full native finite-jet bulk current and symplectic exactness can be established on the actual coupled solution class.",
+      "source": "lab/process/work-packets/dilation-local-2026-12-03.md",
+      "recorded_at": "2026-12-04T04:18:07.763375+00:00",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.65
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Full native finite-jet bulk current and symplectic exactness can be established on the actual coupled solution class.",
+        "provenance": {
+          "type": "lead-agent operational before execution",
+          "ref": "joe-direct-chat#dilation-local-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors; no calibrated HG/HP/HB likelihoods."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 10
+    },
+    {
+      "id": "local-W2",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "local-W2",
+      "statement": "Existing covariant4D reduction has local time gauge but changes the fixed-reference variation problem.",
+      "source": "lab/process/work-packets/dilation-local-2026-12-03.md",
+      "recorded_at": "2026-12-04T04:18:07.763375+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Existing covariant4D reduction has local time gauge but changes the fixed-reference variation problem.",
+        "provenance": {
+          "type": "lead-agent operational before execution",
+          "ref": "joe-direct-chat#dilation-local-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors; no calibrated HG/HP/HB likelihoods."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 11
+    },
+    {
+      "id": "local-W3",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "local-W3",
+      "statement": "Compute native leading metric Green/concomitant coefficients distinguishing fixed and covariant reference; full higher terms remain separate.",
+      "source": "lab/process/work-packets/dilation-local-2026-12-03.md",
+      "recorded_at": "2026-12-04T04:18:07.763375+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Compute native leading metric Green/concomitant coefficients distinguishing fixed and covariant reference; full higher terms remain separate.",
+        "provenance": {
+          "type": "lead-agent operational before execution",
+          "ref": "joe-direct-chat#dilation-local-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors; no calibrated HG/HP/HB likelihoods."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 12
     }
   ],
   "abandoned_attempts": [],
@@ -1279,6 +1415,32 @@
           "T4": "consistent, non-discriminating"
         }
       }
+    }
+  ],
+  "conditional_panel_forecasts": [
+    {
+      "id": "dilation-local-Joe",
+      "registered_at": "2026-12-04T04:18:07.763375+00:00",
+      "provenance": "joe-direct-chat#dilation-local-packet",
+      "forecasts": {
+        "clear_wave1_bulk_verdict": {
+          "probability": 0.65,
+          "actual": null,
+          "binary_brier": null
+        },
+        "H-P_given_clear_wave1": {
+          "probability": 0.25,
+          "condition": "clear_wave1_bulk_verdict=true",
+          "actual": null,
+          "binary_brier": null
+        },
+        "4D_control_proves_integration_artifact": {
+          "probability": 0.4,
+          "actual": null,
+          "binary_brier": null
+        }
+      },
+      "note": "Panel estimates, not evidence. Unresolved physical proposition remains unscored; clarity is operational. No likelihood model or posterior update supplied."
     }
   ]
 }
