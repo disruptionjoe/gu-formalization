@@ -29,6 +29,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md): ESTABLISHED partial-record conormal condition and positive-Gram selection criterion; an indefinite null residual can preserve the same terminal record as the first-order shell. [Evidence](lab/process/recursion-tests.json). Tier T2; counter264, due LC complete, BET-2PLUS1 18/24. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Recursion N
+
+[Result](explorations/conditional-build/oa2-nested-2026-12-04.md): UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control. [Evidence](lab/process/recursion-tests.json). Tier T3; counter265, LB154. No SOURCE/ledger/pillar/choice or priority change.
+
 ## 2026-12-04 — OA2 wave 3
 
 [Result](explorations/conditional-build/oa2-lyapunov-2026-12-04.md): UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied. [Packet evidence](lab/process/oa2-detectability.json). T3 owner-definition audit; no new no-go or physical interpretation. Counter263/LB153; LC next; D4 dependency-gated. No SOURCE/ledger/pillar/choice or priority-policy change.

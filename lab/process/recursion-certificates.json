@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "stages": {
+    "nested": {
+      "status": "PASS",
+      "checks": 6,
+      "check_names": [
+        "same F overlap all records",
+        "joint pair retains all three record coordinates",
+        "common state provides lift",
+        "growth scalar still glues",
+        "stored inner transfer equality",
+        "copy merge order does not select state"
+      ],
+      "native_OA2_N": "UNDETERMINED: no owned causal access event tstar, independent-write instruments or causal overlap merge supplied.",
+      "control_scope": "Common-state record and delayed-copy identities only; no independently formed causal records or LF experiment."
+    }
+  },
+  "probe_sha256": "ff6a2b5b65dce28902c58ed8d58d3bf54a4d3590297683404039c6be714e14ea"
+}

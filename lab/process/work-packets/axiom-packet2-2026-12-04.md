@@ -25,3 +25,6 @@ Three waves completed and committed independently. D4 remains unused and depende
 
 ## Recursion directive: remaining wave reassigned before testing
 OA2 wave2 already computed at0b88f7d26, so nesting is **OA2-N, attempt3**, not a revision. Joe directs its test in the sole remaining wave4, after dueLC263. Original D4 remains unexecuted and gated; its budget is not reset. OA2-N may use only owned causal domains, transfer time/event, view/update and overlap maps. No t* or merge is invented to remove growth. If these are unavailable, report UNDETERMINED. Delayed common-state copying is only a labeled control, not OA2-N's independent writes. Forecast and exact frozen objects: lab/process/recursion-tests.json.
+
+## OA2-N final disposition
+Wave4 executed as OA2-N attempt3 per recursion directive: UNDETERMINED native causal writes/access event/merge, no t* or rule invented. Six delayed-copy controls demonstrate only common-state automatic compatibility. Packet4/4 consumed. Original D4/single-rule tests were not executed and remain unscored; they receive no extra wave. H-RECURSIVE-COMMIT remains gated on a future actual D4 bridge. No changes to earlier OA2 results.

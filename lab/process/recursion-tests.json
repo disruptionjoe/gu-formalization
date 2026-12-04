@@ -37,6 +37,13 @@
       "outcome": "ESTABLISHED",
       "actual_delta": "ESTABLISHED partial-record conormal condition and positive-Gram selection criterion; an indefinite null residual can preserve the same terminal record as the first-order shell.",
       "counter_after": 264
+    },
+    "N": {
+      "report": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "tier": "T3",
+      "outcome": "UNDETERMINED",
+      "actual_delta": "UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control.",
+      "counter_after": 265
     }
   },
   "scope": "No physical adoption, SOURCE/ledger/pillar/priority change"

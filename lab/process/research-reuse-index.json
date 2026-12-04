@@ -8572,6 +8572,37 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
+    },
+    {
+      "id": "oa2-nested-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "tested_statement": "UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control.",
+      "signature": {
+        "object": "OA2-N: nested causal-record instantiation",
+        "carrier": "Owned q\u00b1/O/F/M/J coefficient maps and transfer identities; abstract delayed-copy control on the onto joint record. No owned independent causal-region record instrument.",
+        "convention": "Declared finite controls, owned maps; no causal instrument or physical state invented.",
+        "class": "Owned q\u00b1/O/F/M/J coefficient maps and transfer identities; abstract delayed-copy control on the onto joint record. No owned independent causal-region record instrument.",
+        "premises": [
+          "explorations/conditional-build/oa2-record-update-2026-12-04.md",
+          "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+          "explorations/conditional-build/partial-view-transfer-2026-11-29.md",
+          "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T3",
+      "status_ref": "lab/process/recursion-tests.json",
+      "source_bridge_ref": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/recursion-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/recursion_tests_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
     }
   ]
 }
