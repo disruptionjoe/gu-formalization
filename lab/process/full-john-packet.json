@@ -1,11 +1,11 @@
 {
-  "status": "in_progress",
+  "status": "complete",
   "basis_revision": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3",
   "criteria_ref": "lab/process/work-packets/full-john-packet-2026-12-04.md",
   "program_target": "LB-CLASS",
   "tier": "T2",
   "waves_max": 3,
-  "waves_completed": 2,
+  "waves_completed": 3,
   "counter_before": 277,
   "scope": "Actual linearized A1 coefficient, full frozen completed fermion operator; no coupled source background or physical adoption.",
   "stages": {
@@ -28,6 +28,38 @@
       "certificate": "lab/process/full-john-packet-certificates.json",
       "review": "lab/process/hostile-reviews/full-john-packet-2026-12-04.md",
       "attempt_count": 1
+    },
+    "preservation": {
+      "status": "accepted_internal_T2",
+      "outcome": "ESTABLISHED",
+      "report": "explorations/conditional-build/full-john-preservation-2026-12-04.md",
+      "actual_delta": "ESTABLISHED formal continuation through second interaction order with equation-determined central feedback. Stable physical-state selection remains UNDETERMINED.",
+      "counter_after": 281,
+      "certificate": "lab/process/full-john-packet-certificates.json",
+      "review": "lab/process/hostile-reviews/full-john-packet-2026-12-04.md",
+      "attempt_count": 1
     }
-  }
+  },
+  "counter_after": 281,
+  "scheduled_control": {
+    "report": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+    "counter": 280,
+    "bet": "BET-COSMOLOGY19/24",
+    "packet_waves_consumed": 0
+  },
+  "next_question": "Exact input kernel and equation-determined G2 on growing inputs; physical consequences still need common variational metric/current/readout transfer.",
+  "requirements_closed": [],
+  "changes": {
+    "SOURCE_verdicts": "none",
+    "scientific_ledger_grades": "none",
+    "priorities": "none",
+    "physical_choices": 0,
+    "old_packets_reset": 0
+  },
+  "limits": [
+    "Particular graph-output boundedness and physical/F detection UNDETERMINED.",
+    "Implicit full H and G2 matrices not explicitly materialized.",
+    "Quadratic formal continuation only; no fixed-strength long-time bound.",
+    "Reduced cosmology background bound only, no tensor/14D remainder."
+  ]
 }

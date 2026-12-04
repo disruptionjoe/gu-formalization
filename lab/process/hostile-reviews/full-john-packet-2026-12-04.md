@@ -24,3 +24,9 @@ A separate exact initial-zero-output argument survives: full output reachability
 # Due LC — finite-time cosmology control
 
 Read-only T2 specialist independently checked the parameter dictionary a7/9,b2/27,c14/3, potential, g1/2,q153/4 and owned moment z27965/52272. Checked the second-order scalar forced equation and zero initial coefficients. Directed interval residual/initial bounds, Lipschitz6 and the convex tube bootstrap support35/4|epsilon|³ through Einstein cosmic t1/4. Accepted only in the homogeneous leading model; no conformal-time tensor remainder or full14D error claim. The result labels ell=log a_E and its auxiliary norm.
+
+# Wave3 — same-history continuation
+
+Specialist checked Fourier indexing: V_s maps m-s to m, yielding G2=V+H-+V-H+ and side forcing W_(2s)+V_s H_s. Central feedback affects the first side equations only at order3. The first-mode normalization matches the predecessor. Independent SymPy gcd checks passed all8 second-harmonic pairs, and independent stored-coefficient checks confirm conjugacy and empty zero-harmonic correction. Acceptance: formal epsilon² implicit continuation, with feedback forced within this ansatz/central-coordinate convention. No assertion that G2 is evaluated/nonzero or stabilizing. No all-order or physical-real-form descent.
+
+Harness corrections before final publication: assert exactly two960 support components before enumerating the8 Sylvester pairs; normalize Python tuple pivots to JSON lists before replay comparison. The initial replay comparison failed on tuple/list representation, not polynomial/rank values. Final serial replay must pass all stages. Native typed-artifact audit rejected the unregistered map label `reduction`; changed to the existing `restriction` label without changing mathematics. Inherited3 typed issues and5 routing gaps remain outside this footprint.

@@ -5,8 +5,8 @@ doc_type: structural-result
 created: '2026-12-04'
 program_target: BET-COSMOLOGY
 tier: T2
-expected_delta: Test the declared full-lower John graph, stability and owned-order
-  continuation without a fitted state selection.
+expected_delta: Certify a finite-time remainder estimate for the owned leading homogeneous
+  cosmology model.
 actual_delta: "ESTABLISHED a35/4 times |epsilon|\xB3 finite-time remainder bound in\
   \ the declared homogeneous reduced model; omitted14D and tensor remainders remain\
   \ UNDETERMINED."
@@ -18,10 +18,10 @@ premises:
 - lab/process/cosmology-validity.json
 source_bridge:
   status: conditional
-  reason: Distinct own-wedge boundary and prescribed printed-connection/completed-fermion
-    constructions; no common coupled source background or physical selection.
-kill_condition: Only the fixed harmonic/all-input claim is tested; no physical or
-  SOURCE kill.
+  reason: Owned leading reduced homogeneous action; no omitted14D remainder or physical
+    normalization supplied.
+kill_condition: Only the fixed approximation and bootstrap are tested; an insufficient
+  bound is UNDETERMINED, not a theory kill.
 classification: INTERNAL_STRUCTURAL_ONLY
 target_claim: NONE-NOT-A-SOURCE-KILL
 canon_verdict_change: none
@@ -34,7 +34,7 @@ tier: T2
 expected_delta: Bound the remainder in the owned leading homogeneous cosmology model.
 actual_delta: ESTABLISHED a35/4 times |epsilon|³ finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.
 
-**GU-COMPARATOR-ROUTING — scope before inference:** INTERNAL_STRUCTURAL_ONLY. [Routing](../../lab/methods/source-native-comparator-routing.md). GU* K95; no SOURCE or physical-state transfer. `observer_readout_premise`: coefficient task maps, not physical detectors. `property_layer`: full ambient coefficient system at fixed frequencies.
+**GU-COMPARATOR-ROUTING — scope before inference:** INTERNAL_STRUCTURAL_ONLY. [Routing](../../lab/methods/source-native-comparator-routing.md). GU* K95; no SOURCE or physical-state transfer. `observer_readout_premise`: no physical detector used. `property_layer`: observed-model homogeneous histories in an auxiliary coordinate norm.
 
 ```gu-typed-objects
 result: cosmology-validity
@@ -43,7 +43,7 @@ pairing: auxiliary coordinate maximum norm, not energy ON=reduced_ODE
 real_structure: real scalar and expanding real H branch
 grading: perturbative order epsilon, not matter grading
 action_owner: repository-construction -- owned leading own-wedge cosmological reduction
-target: finite-time approximation bound MAP-TYPE=reduction
+target: finite-time approximation bound MAP-TYPE=restriction
 ```
 
 ## Fixed control and exact coefficients
@@ -69,7 +69,7 @@ The approximation fixed by the same initial data through second order is
     H_app=1-epsilon² exp(t)/16,
     ell_app=t-epsilon²[exp(t)-1]/16.
 
-Exact symbolic checks show the ODE residual and initial error vanish through order epsilon². The full reduced Friedmann constraint is exactly conserved by the ODE. This is cosmic-time parametrization; it does not silently substitute the previous conformal-time tensor expression.
+Exact symbolic checks show the ODE residual and initial error vanish through order epsilon². The full reduced Friedmann constraint is exactly conserved by the ODE. This is Einstein-frame cosmic-time parametrization; it does not silently substitute the previous conformal-time tensor expression.
 
 ## Directed-interval remainder certificate
 
@@ -77,8 +77,8 @@ Declare the fixed tube |psi|,|v|<=1/10, |H-1|<=1/10, |ell|<=1 and the auxiliary 
 
 | Quantity | Certified bound |
 |---|---:|
-| ODE residual | 3 |epsilon|³ |
-| Initial error | |epsilon|³ |
+| ODE residual | 3 times absolute epsilon cubed |
+| Initial error | absolute epsilon cubed |
 | Vector-field Lipschitz constant on tube | 6 |
 | exp(6/4) | <5 |
 

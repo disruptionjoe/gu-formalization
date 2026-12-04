@@ -17,8 +17,8 @@ premises:
 - lab/process/work-packets/full-john-packet-2026-12-04.md
 source_bridge:
   status: conditional
-  reason: Distinct own-wedge boundary and prescribed printed-connection/completed-fermion
-    constructions; no common coupled source background or physical selection.
+  reason: Prescribed frozen printed John connection and completed fermion coefficient
+    evolution; no common coupled source action or physical selection.
 kill_condition: Only the fixed harmonic/all-input claim is tested; no physical or
   SOURCE kill.
 classification: INTERNAL_STRUCTURAL_ONLY

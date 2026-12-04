@@ -227,3 +227,7 @@ Requirements(i)–(iii) remain separately unclosed; boundary algebra and complet
 ## 2026-12-04 — Reduced cosmology validity
 
 [Result](../explorations/conditional-build/bet-cosmology-validity-2026-12-04.md): ESTABLISHED a35/4 times |epsilon|³ finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED. The35/4|epsilon|³ bound on0<=t<=1/4 is a coordinate-error estimate, not positive energy or a14D completion theorem. No requirement(i)–(iii) is closed. DueLC counter280/COSMOLOGY19/24; no John packet wave consumed.
+
+## 2026-12-04 — Same-history quadratic continuation of the full-lower John graph
+
+[Result](../explorations/conditional-build/full-john-preservation-2026-12-04.md): ESTABLISHED formal continuation through second interaction order with equation-determined central feedback. Stable physical-state selection remains UNDETERMINED. This is the full frozen coefficient system, not a common variational or physical realization. Requirements(i)–(iii) remain unclosed; no physical norm, boundary law or preparation adopted. Counter281/LB166; named attempt1, historical aggregate unknown. See the result for exact proof, limits and remaining inputs.
