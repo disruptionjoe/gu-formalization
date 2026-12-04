@@ -1,9 +1,15 @@
 {
   "basis_revision": "1f8baffbe7612f84bdd2af63e23bd8d4a9ea9e44",
-  "status": "preregistered",
+  "status": "completed",
   "target": "LB-CLASS",
   "tier": "T2",
   "counter_before": 273,
   "criteria_ref": "lab/process/work-packets/metric-vertex-2026-12-04.md",
-  "scientific_effect": "No SOURCE/scientific ledger/pillar/choice/priority change; exhausted packets unchanged."
+  "scientific_effect": "No SOURCE/scientific ledger/pillar/choice/priority change; exhausted packets unchanged.",
+  "report": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+  "outcome": "UNDETERMINED",
+  "actual_delta": "ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained.",
+  "counter_after": 274,
+  "checks": 46,
+  "revival_input": "Common density-dual metric family or intrinsic derivative and boundary term tied to held completion, physical dual preparation and common domain."
 }

@@ -40,6 +40,10 @@ below are dated results, newest first, and are not steering.
 
 [Result](explorations/conditional-build/metric-response-bilinear-2026-12-04.md): ESTABLISHED at algebraic scope: zero-background fermion-induced metric response starts at quadratic order, and independent-dual sources evolve by conjugation, with difference rather than automatic doubled growth rates. Native D1 proper-time visibility remains UNDETERMINED without a common metric vertex, bar/state prescription and coupled domain. [Evidence](lab/process/metric-response-continuation.json). Tier T2; counter273. Exhausted blind-spot/OA2 packets unchanged. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Intrinsic metric vertex
+
+[Result](explorations/conditional-build/metric-vertex-2026-12-04.md): ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained. [Evidence](lab/process/metric-vertex.json). T2,46 exact controls; counter274/LB161. Bounded derivative audit stops on the named common-family input. No SOURCE/ledger/pillar/choice or priority change.
+
 ## 2026-12-04 — OA2 wave 1
 
 [Result](explorations/conditional-build/oa2-detectability-2026-12-04.md): ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory. [Packet evidence](lab/process/oa2-detectability.json). 36 exact checks and internal T2 specialist review. Counter261/LB151; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.

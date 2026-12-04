@@ -8851,6 +8851,37 @@
       "reopen_condition_ref": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No empirical/SOURCE identification; algebra controls are not physical maps."
+    },
+    {
+      "id": "metric-vertex-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "tested_statement": "ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained.",
+      "signature": {
+        "object": "The metric vertex modulo on-shell reidentification terms",
+        "carrier": "Source eq9.16 displayed branch as operator grammar; smooth fixed-signature Hodge variation; conditional first-order density-dual operator on a common Green domain. Finite Lorentz3/4 and four-dimensional algebra controls, not native physical stress.",
+        "convention": "Independent dual; on-shell bulk equivalence retains Green boundary. Source grammar not completed physical action.",
+        "class": "Source eq9.16 displayed branch as operator grammar; smooth fixed-signature Hodge variation; conditional first-order density-dual operator on a common Green domain. Finite Lorentz3/4 and four-dimensional algebra controls, not native physical stress.",
+        "premises": [
+          "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
+          "docs/gu-action-reconstruction-2026-12-03.md",
+          "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+          "explorations/conditional-build/native-ambient-green-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/metric-vertex.json",
+      "source_bridge_ref": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/metric-vertex-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/metric_vertex_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No physical stress, native free-parameter count or SOURCE identification."
     }
   ]
 }

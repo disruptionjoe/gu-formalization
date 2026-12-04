@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 160,
+      "runs": 161,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 273,
+    "count": 274,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9576,5 +9576,10 @@
     "evidence": "lab/process/metric-response-continuation.json",
     "completed_through": "metric",
     "scope": "GU* K95; no SOURCE/scientific-ledger/pillar/choice/priority change; exhausted packets unchanged"
+  },
+  "metric_vertex_2026_12_04": {
+    "evidence": "lab/process/metric-vertex.json",
+    "result": "formal derivative and on-shell factor equivalence established; native intrinsic vertex UNDETERMINED",
+    "effect": "No SOURCE/ledger/pillar/choice/priority change; bounded audit complete"
   }
 }

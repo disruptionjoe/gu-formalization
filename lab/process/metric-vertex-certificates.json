@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "checks": 46,
+  "check_names": [
+    "Hodge variation Lorentz3 degree0",
+    "conformal Hodge weight 3:0",
+    "Hodge variation Lorentz3 degree1",
+    "conformal Hodge weight 3:1",
+    "Hodge variation Lorentz3 degree2",
+    "conformal Hodge weight 3:2",
+    "Hodge variation Lorentz3 degree3",
+    "conformal Hodge weight 3:3",
+    "Hodge variation Lorentz4 degree0",
+    "conformal Hodge weight 4:0",
+    "Hodge variation Lorentz4 degree1",
+    "conformal Hodge weight 4:1",
+    "Hodge variation Lorentz4 degree2",
+    "conformal Hodge weight 4:2",
+    "Hodge variation Lorentz4 degree3",
+    "conformal Hodge weight 4:3",
+    "Hodge variation Lorentz4 degree4",
+    "conformal Hodge weight 4:4",
+    "formal adjoint variation with both Gram terms",
+    "source block derivative 11",
+    "source block derivative 12",
+    "source block derivative 13",
+    "source block derivative 14",
+    "source block derivative 21",
+    "source block derivative 22",
+    "source block derivative 23",
+    "source block derivative 24",
+    "source block derivative 31",
+    "source block derivative 32",
+    "source block derivative 33",
+    "source block derivative 34",
+    "source block derivative 41",
+    "source block derivative 42",
+    "source block derivative 43",
+    "source block derivative 44",
+    "factorization tangent rank12",
+    "all factorization tangents vanish on two-sided kernel",
+    "same frozen operator does not fix intrinsic jet",
+    "finite intrinsic quotient dimension4",
+    "time dependent field-frame jet",
+    "dual frame insertion is exact derivative",
+    "retained endpoint term",
+    "endpoint term can be nonzero",
+    "CTP generator insertion has opposite endpoint",
+    "left density factor on shell",
+    "intrinsic jet can contribute on shell"
+  ],
+  "hodge_controls": [
+    {
+      "n": 3,
+      "k": 0,
+      "conformal_weight": 3
+    },
+    {
+      "n": 3,
+      "k": 1,
+      "conformal_weight": 1
+    },
+    {
+      "n": 3,
+      "k": 2,
+      "conformal_weight": -1
+    },
+    {
+      "n": 3,
+      "k": 3,
+      "conformal_weight": -3
+    },
+    {
+      "n": 4,
+      "k": 0,
+      "conformal_weight": 4
+    },
+    {
+      "n": 4,
+      "k": 1,
+      "conformal_weight": 2
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "conformal_weight": 0
+    },
+    {
+      "n": 4,
+      "k": 3,
+      "conformal_weight": -2
+    },
+    {
+      "n": 4,
+      "k": 4,
+      "conformal_weight": -4
+    }
+  ],
+  "source_block_derivative": [
+    [
+      "S*dot_a + dot_S*a",
+      "S*dot_b + S*dot_d + dot_S*b + dot_S*d",
+      "dot_a",
+      "dot_b + dot_d"
+    ],
+    [
+      "S*dot_c + S*dot_d + dot_S*c + dot_S*d",
+      "S*dot_e + dot_S*e",
+      "dot_c + dot_d",
+      "dot_e"
+    ],
+    [
+      "-dot_ba",
+      "-dot_bb - dot_ds",
+      "0",
+      "0"
+    ],
+    [
+      "-dot_bc - dot_ds",
+      "-dot_be",
+      "0",
+      "0"
+    ]
+  ],
+  "finite_tangent_rank": 12,
+  "finite_quotient_dimension": 4,
+  "endpoint_control": "Matrix([[b, b*exp(-b)], [exp(b) - 1, -b]])",
+  "native_vertex_status": "UNDETERMINED: source grammar and fixed completed coefficients do not supply common metric family/domain",
+  "scope": "Generic exact differential/algebra controls and differentiated source grammar, not native stress or a GU freedom count.",
+  "producer_sha256": "55c8c2e0a6fea823a44f11e5f116545f47506e382b00594f9cb2ce2d491cd3c8",
+  "source_extraction_sha256": "c250ce367774ff593255cd211e18ea793dd3eddcd843e0520437b6d645a2c31b"
+}

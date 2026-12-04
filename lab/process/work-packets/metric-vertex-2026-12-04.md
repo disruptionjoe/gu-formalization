@@ -15,3 +15,7 @@ Basis1f8baffbe; Joe Go on the same-action metric-vertex question. One bounded te
 4. Audit whether the residual intrinsic metric vertex is supplied for the held completion. ESTABLISHED needs a common action metric family and domain; unresolved slots UNDETERMINED. Do not re-score generic algebra as new physics.
 
 Forecast: a common intrinsic metric vertex is computable from the owned families without new choices, E/R/U=.15/.05/.80. Scoped physical-observable-detection attempt3, not an independent replication; earlier totals unknown. Odds multipliers1: no model for GU posterior. If U persists, stop this bounded derivative audit and name the needed input; no further unowned-action reconstruction or arbitrary stress insertion.
+
+## Result
+
+ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained. [Report](../../../explorations/conditional-build/metric-vertex-2026-12-04.md).46 exact controls, T2 specialist review; counter274. Native-vertex forecast UNDETERMINED, Brier .065. One bounded test completed; no packet reset. Stop further derivative audit without the report's common-family/jet and boundary input.
