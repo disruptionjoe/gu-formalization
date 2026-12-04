@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Leading metric tangent locality
+
+[Result](explorations/conditional-build/metric-tangent-locality-2026-12-03.md): ESTABLISHED full ten-row integrated tensor-wave solutions with nonzero pointwise metric Euler density in the declared leading sector; pointwise tangent lifting is RULED OUT there. Full native current exactness remains UNDETERMINED. [Evidence](lab/process/metric-tangent.json).49 exact checks, five limited Lean lemmas and independent internal reviews. Counter254/LB146; no LC due for this run, no packet reset, SOURCE/ledger/pillar/choice/priority change. Full native and current-improvement gates retained.
+
 ## 2026-12-03 — Action reconstruction CS
 
 [Result](explorations/conditional-build/action-transgression-2026-12-03.md): ESTABLISHED exact half-transgression, odd-insertion differential formula and owned connection potential; boundary-only inference RULED OUT in the universal matrix grammar. Native gauge/physical boundary selection remains UNDETERMINED. [Evidence](lab/process/action-reconstruction.json). Counter253/LB145. [Typed source/action/inventory](docs/gu-action-reconstruction-2026-12-03.md); 23 exact controls and seven limited Lean identities. No new packet or reprioritization. No SOURCE/ledger/pillar/physical-choice change.

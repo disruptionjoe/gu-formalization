@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 145,
+      "runs": 146,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 253,
+    "count": 254,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9529,5 +9529,9 @@
   "action_reconstruction_2026_12_03": {
     "evidence": "lab/process/action-reconstruction.json",
     "scope": "Exact scoped algebra plus process inventory; no scientific cell/source/ledger/pillar/physical-choice/priority change."
+  },
+  "metric_tangent_2026_12_03": {
+    "evidence": "lab/process/metric-tangent.json",
+    "scope": "Leading curvature-linear tangent locality only; no native gauge or physical verdict."
   }
 }

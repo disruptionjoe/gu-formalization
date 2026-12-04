@@ -1,0 +1,107 @@
+{
+  "status": "ESTABLISHED leading integrated-to-pointwise tangent implication fails",
+  "full_native": "UNDETERMINED; higher base derivatives and higher inverse-kappa corrections, coupled tangent reconstruction, actual reference moment and current improvement not computed",
+  "count": 49,
+  "checks": [
+    "full integrated row (0, 0)",
+    "full integrated row (0, 1)",
+    "full integrated row (0, 2)",
+    "full integrated row (0, 3)",
+    "full integrated row (1, 1)",
+    "full integrated row (1, 2)",
+    "full integrated row (1, 3)",
+    "full integrated row (2, 2)",
+    "full integrated row (2, 3)",
+    "full integrated row (3, 3)",
+    "local TT row",
+    "local lapse row",
+    "null wave pointwise row (0, 0)",
+    "null wave pointwise row (0, 1)",
+    "null wave pointwise row (0, 2)",
+    "null wave pointwise row (0, 3)",
+    "null wave pointwise row (1, 1)",
+    "null wave pointwise row (1, 2)",
+    "null wave pointwise row (1, 3)",
+    "null wave pointwise row (2, 2)",
+    "null wave pointwise row (2, 3)",
+    "null wave pointwise row (3, 3)",
+    "control on shell 0",
+    "control on shell 1",
+    "control on shell 2",
+    "control on shell 3",
+    "control on shell 4",
+    "control on shell 5",
+    "control on shell 6",
+    "control on shell 7",
+    "control on shell 8",
+    "control on shell 9",
+    "nearby local residual",
+    "witness determinant",
+    "y00 coefficient",
+    "y11 coefficient",
+    "plus integrated row (0, 0)",
+    "plus integrated row (0, 1)",
+    "plus integrated row (0, 2)",
+    "plus integrated row (0, 3)",
+    "plus integrated row (1, 1)",
+    "plus integrated row (1, 2)",
+    "plus integrated row (1, 3)",
+    "plus integrated row (2, 2)",
+    "plus integrated row (2, 3)",
+    "plus integrated row (3, 3)",
+    "reuse homogeneous kinetic coefficient",
+    "non-null diagonal control",
+    "non-null local lapse component"
+  ],
+  "pair_order": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "integrated_TT_symbol": "k**2*(-m1 + m2 + m3) - w**2*(m0 + m2 + m3)",
+  "pointwise_TT_symbol": "-k**2*y4 - 2*k*w*y1 - w**2*y0 + (k**2 - w**2)*(y7 + y9)",
+  "pointwise_nullwave": "-k^2(y00+2y01+y11)",
+  "probe_sha256": "537f35b7222ec6bf86d5ac69cd54abb258346c2b219cf567b281dc71f612a68d",
+  "owners": {
+    "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md": "8d97b959ddc11303378bf367acbe3ff971e6fffdc94e8dca40e1b0216cd2cc39",
+    "explorations/conditional-build/dilation-local-identity-2026-12-03.md": "ff7e80129fc3ced7ac925288720c190c0579a04486f8e4355af01cf96cc0e5df",
+    "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md": "53b7e9b536c28f6bfd4877e69f3bd97a60b6e8cbcfd8f8dc2a71e64fbf1dad6a"
+  }
+}

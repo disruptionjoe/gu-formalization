@@ -1,0 +1,31 @@
+{
+  "status": "accepted_internal_T1_at_scope",
+  "basis_revision": "717736e8bfc732bef1d5f9128eb635bf5317c8d6",
+  "preregistration_commit": "4d2efff2d",
+  "report": "explorations/conditional-build/metric-tangent-locality-2026-12-03.md",
+  "actual_delta": "ESTABLISHED full ten-row integrated tensor-wave solutions with nonzero pointwise metric Euler density in the declared leading sector; pointwise tangent lifting is RULED OUT there. Full native current exactness remains UNDETERMINED.",
+  "class_covered": "Flat Lorentzian base; fixed constant diagonal fibre moment; isolated leading inverse-kappa two-base-derivative density Pi^ab Ric_ab. Nonzero real tensor-wave frequencies in the stated open moment class. No full native coupled or complete same-order derivative expansion.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Own-wedge leading metric sector is a repository construction; no equivalence to SOURCE dynamics or full coupled stationary ideal."
+  },
+  "bounded_continuation": "One regular test of the named stationary-ideal bridge; no consumed packet reset.",
+  "counter_effect": "253->254;LB145->146;noLCdue",
+  "outcomes": {
+    "ESTABLISHED": "Full ten-row integrated tensor-wave solutions and generic open-fibre nonzero Euler density in declared curvature-linear fixed-moment class.",
+    "RULED OUT": "Integrated-to-pointwise tangent-stationarity implication in that class.",
+    "UNDETERMINED": "Specific held reference moment, full coupled native solutions, local current improvement, H-G/H-P/H-B."
+  },
+  "verification": {
+    "probe": "tests/program-focus/metric_tangent_probe.py",
+    "certificate": "lab/process/metric-tangent-certificates.json",
+    "lean": "Lean/GUFormalization/MetricTangent.lean",
+    "review": "lab/process/hostile-reviews/2026-12-03-metric-tangent-review.md",
+    "checks": 49,
+    "limited_lean_lemmas": 5,
+    "ceiling": "Full Hessian independently checked by rational polynomial and polarization routes; PDE/full-native extension not formalized."
+  },
+  "linkage": "Same fixed-moment fibre pushforward supplies integrated metric equation and tangent locality gap; no physical current/adjoint/domain selected.",
+  "next": "Actual reference full linearized symbol including base4, coupled tangent reconstruction and current improvement; not another boundary search.",
+  "source_ledger_pillar_choice_priority_effect": "none"
+}

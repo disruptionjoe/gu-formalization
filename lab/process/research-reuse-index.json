@@ -8261,6 +8261,36 @@
       "reopen_condition_ref": "explorations/conditional-build/action-transgression-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Full physical action/state/boundary/current package UNDETERMINED."
+    },
+    {
+      "id": "metric-tangent-locality-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/metric-tangent-locality-2026-12-03.md",
+      "tested_statement": "ESTABLISHED full ten-row integrated tensor-wave solutions with nonzero pointwise metric Euler density in the declared leading sector; pointwise tangent lifting is RULED OUT there. Full native current exactness remains UNDETERMINED.",
+      "signature": {
+        "object": "Integrated tensor waves and pointwise metric tangent stationarity",
+        "carrier": "Flat Lorentzian base; fixed constant diagonal fibre moment; isolated leading inverse-kappa two-base-derivative density Pi^ab Ric_ab. Nonzero real tensor-wave frequencies in the stated open moment class. No full native coupled or complete same-order derivative expansion.",
+        "convention": "Fixed moment; inverse fibre metric; independent symmetric10coordinates; oscillatory Fourier convention.",
+        "class": "Flat Lorentzian base; fixed constant diagonal fibre moment; isolated leading inverse-kappa two-base-derivative density Pi^ab Ric_ab. Nonzero real tensor-wave frequencies in the stated open moment class. No full native coupled or complete same-order derivative expansion.",
+        "premises": [
+          "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+          "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/metric-tangent.json",
+      "source_bridge_ref": "explorations/conditional-build/metric-tangent-locality-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/metric-tangent-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/metric_tangent_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/metric-tangent-locality-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/metric-tangent-locality-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No full native coupled tangent, no local-current cohomology or physical charge verdict."
     }
   ]
 }
