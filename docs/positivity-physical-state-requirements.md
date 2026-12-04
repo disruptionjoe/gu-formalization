@@ -31,4 +31,8 @@ Living owner synthesis, not a new ledger. K95 conditional-build evidence; SOURCE
 4. **Physical output:** common bosonic/fermion map, reality/adjoint, current, measure and positivity theorem. A formal Green identity or auxiliary norm is insufficient.
 5. **Microlocal step:** gated until first-class rows or a specified reduced class; no wavefront condition chosen to replace this gate.
 
-Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning1/4; older physical-state3/3, boundary3/3 and quotient1/1 stay closed. This document records requirements rather than selecting their realization.
+Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning2/4; older physical-state3/3, boundary3/3 and quotient1/1 stay closed. This document records requirements rather than selecting their realization.
+
+## Wave2: universal only within the declared family
+
+[Geometry comparison](../explorations/conditional-build/learning-geometry-universality-2026-12-03.md) establishes bending and the fixed-base native dilation measure character in all six nondegenerate n3/n4, Frobenius/trace-reversed/sign variants. These do not require the specific GU fermion completion. A horizontal metric independent of fibre coordinates evades bending by changing the lift. Fibre-only volume is invariant but differs from the owned total density. Neither change is adopted. Finite record factorization is generic linear algebra; the exact native128 count is instance-specific. Operator repair and action constraints must still be checked with their additional premises.

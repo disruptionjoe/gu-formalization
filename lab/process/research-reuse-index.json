@@ -7650,6 +7650,37 @@
       "reopen_condition_ref": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Physical boundary/state/positivity remain UNDETERMINED."
+    },
+    {
+      "id": "learning-geometry-universality-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+      "tested_statement": "Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle.",
+      "signature": {
+        "object": "Universality of bending, dilation measure and finite record information",
+        "carrier": "Declared tautological same-metric connection metrics with Lorentz base n=3,4; lambda=0 or1/2 with sigma=+1, and sigma=-1 at lambda1/2; finite linear records.",
+        "convention": "Declared learning-packet controls; K95 held, K77 control only.",
+        "class": "Declared tautological same-metric connection metrics with Lorentz base n=3,4; lambda=0 or1/2 with sigma=+1, and sigma=-1 at lambda1/2; finite linear records.",
+        "premises": [
+          "lab/process/work-packets/learning-packet-2026-12-03.md",
+          "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+          "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+          "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/learning-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/learning-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/learning_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Physical boundary/state/positivity remain UNDETERMINED."
     }
   ]
 }

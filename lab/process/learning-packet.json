@@ -23,11 +23,31 @@
       "new_physical_choices": 0,
       "counter_effect": "232->233;LB129->130",
       "scope_ceiling": "Conditional comparison only; no SOURCE, ledger, pillar, choice or matrix-cell effect."
+    },
+    {
+      "wave": 2,
+      "report": "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+      "tier": "T1",
+      "actual_delta": "Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle.",
+      "class_covered": "Declared tautological same-metric connection metrics with Lorentz base n=3,4; lambda=0 or1/2 with sigma=+1, and sigma=-1 at lambda1/2; finite linear records.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Declared GU* realization and comparison family; no source-selected physical state, boundary or measure."
+      },
+      "verification": {
+        "exact_probe": "tests/program-focus/learning_packet_probe.py",
+        "certificate": "lab/process/learning-packet-certificates.json",
+        "lean": "Lean/GUFormalization/LearningPacket.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-learning-packet-review.md"
+      },
+      "new_physical_choices": 0,
+      "counter_effect": "233->234;LB130->131",
+      "scope_ceiling": "Conditional comparison only; no SOURCE, ledger, pillar, choice or matrix-cell effect."
     }
   ],
   "scientific_payload": {
-    "actual_delta": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
-    "class_covered": "GU* K95 own-wedge large-|kappa| analytic stationary branch, native fixed fibre box, closed base, natural free connection trace diagnostic and formal bulk canonical jets; no chosen boundary domain.",
+    "actual_delta": "Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle.",
+    "class_covered": "Declared tautological same-metric connection metrics with Lorentz base n=3,4; lambda=0 or1/2 with sigma=+1, and sigma=-1 at lambda1/2; finite linear records.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Declared GU* realization and comparison family; no source-selected physical state, boundary or measure."

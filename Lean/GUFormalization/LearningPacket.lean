@@ -14,4 +14,11 @@ theorem compatibility_not_identity (c : ℝ) : ∃ p : ℝ, -p + c ≠ 0 := by
   refine ⟨c + 1, ?_⟩
   linarith
 
+-- Geometry coefficient checks only; Koszul geometry is not formalized here.
+theorem bending_coefficient_nonzero (sigma a : ℝ) (hs : sigma ≠ 0) (ha : a ≠ 0) :
+    -(1 : ℝ) / (2 * sigma * a) ≠ 0 := by
+  exact div_ne_zero (by norm_num) (mul_ne_zero (mul_ne_zero (by norm_num) hs) ha)
+
+theorem dilation_character (n : ℤ) : (n + 1) - n = 1 := by omega
+
 end LearningPacket

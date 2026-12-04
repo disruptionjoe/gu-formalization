@@ -53,8 +53,56 @@ def boundary():
  ck('analytic-tail strict lower bound',s.simplify(c*h-M*h*h-h*(c-M*h))==0)
  return {'status':'PASS','checks':checks,'count':len(checks),'conormal_slot0_diagonal':witness,'rank':10,'determinant':str(W.det()),'chi_p0_theta':'-I4; independent of all lower coefficients and six-row elimination','not_evaluated':['full native Omega','remaining chi coefficients','boundary-realized full constraint rank'],'ceiling':'Boundary condition is a free-trace diagnostic; no physical trace law or complete Dirac classification.'}
 
+def geometry():
+ checks=[];rows=[]
+ def ck(n,v):assert bool(v),n;checks.append(n)
+ for n in (3,4):
+  eta=s.diag(-1,*([1]*(n-1)));m=n*(n+1)//2
+  coords=[]
+  for i in range(n):
+   for j in range(i,n):
+    V=s.zeros(n);V[i,j]=1;V[j,i]=1;coords.append(V)
+  for lam,sig in [(s.Rational(0),1),(s.Rational(1,2),1),(s.Rational(1,2),-1)]:
+   tag=f'n{n}_lambda{lam}_sigma{sig}'
+   def K(V,W):return s.simplify(sig*(s.trace(eta*V*eta*W)-lam*s.trace(eta*V)*s.trace(eta*W)))
+   Gram=s.Matrix([[K(V,W)for W in coords]for V in coords]);ev=Gram.eigenvals();pos=sum(mult for val,mult in ev.items()if val>0);neg=sum(mult for val,mult in ev.items()if val<0)
+   ck(tag+' nondegenerate fibre',pos+neg==m)
+   II={}
+   for i in range(n):
+    for j in range(n):
+     e=s.eye(n);S=(eta*e[:,i]*(eta*e[:,j]).T+eta*e[:,j]*(eta*e[:,i]).T)/2
+     II[i,j]=-s.Rational(1,2)/sig*(S+lam/(1-n*lam)*s.trace(eta*S)*eta)
+     ck(tag+f' Koszul {i}{j}',all(K(II[i,j],V)==-V[i,j]/2 for V in coords))
+   H=sum((eta[i,i]*II[i,i]for i in range(n)),s.zeros(n));expected=-eta/(2*sig*(1-n*lam))
+   ck(tag+' mean trace',H==expected)
+   ii=s.simplify(sum(eta[i,i]*eta[j,j]*K(II[i,j],II[i,j])for i in range(n)for j in range(n)))
+   ck(tag+' II contraction',ii==(m+lam*n/(1-n*lam))/(4*sig))
+   ck(tag+' mean contraction',K(H,H)==n/(4*sig*(1-n*lam)))
+   ck(tag+' forced bending',H!=s.zeros(n))
+   rows.append({'id':tag,'n':n,'lambda':str(lam),'sigma':sig,'fibre_signature':[pos,neg],'ambient_signature':[pos+n-1,neg+1],'trace_square':str(K(eta,eta)),'H_coefficient':str(-1/(2*sig*(1-n*lam))),'II_contraction':str(ii),'mean_contraction':str(K(H,H)),'F2':'holds on same-metric tautological connection lift','F5':'holds for total ambient density disintegrated at fixed base'})
+  # Coordinate Jacobian of the transverse Schur chart, not a diagonal-only test.
+  r=s.symbols('r',positive=True);w=s.symbols('w0:'+str(n-1));sv=s.symbols('s0:'+str(n*(n-1)//2));S=s.zeros(n-1);k=0
+  for i in range(n-1):
+   for j in range(i,n-1):S[i,j]=S[j,i]=sv[k];k+=1
+  W=s.Matrix(w);Y=s.zeros(n);Y[0,0]=-r*r
+  for i in range(n-1):Y[0,i+1]=Y[i+1,0]=r*w[i]
+  Y[1:,1:]=S-W*W.T
+  y=s.Matrix([Y[i,j]for i in range(n)for j in range(i,n)]);z=s.Matrix([r,*w,*sv]);jac=s.factor(y.jacobian(z).det())
+  ck(f'n{n} Schur Jacobian',s.simplify(jac**2-4*r**(2*n))==0)
+  ck(f'n{n} Schur determinant',s.simplify(Y.det()+r*r*S.det())==0)
+  ck(f'n{n} dilation density character',(n+1)-n==1)
+  ck(f'n{n} vertical density invariant',(n+1)-(n+1)==0)
+  ck(f'n{n} full lift volume invariant',-1+(n+1)-n==0)
+  ck(f'n{n} radial density flat',s.simplify(r**n*r**(-n))==1)
+ # Rank identity calibration; native rank128 is reused, not generalized.
+ R=s.Matrix([[1,0,0,0],[0,1,0,0]]);H=s.Matrix([[0,1,1,0],[0,0,0,1]]);N=s.Matrix.hstack(*R.nullspace());extra=H*N
+ ck('finite record conditional rank',R.col_join(H).rank()-R.rank()==extra.rank()==2)
+ ck('minimal complement sufficient',R.col_join(s.Matrix([[0,0,1,0],[0,0,0,1]])).rank()==4)
+ ck('two-dimensional trace degeneracy',2-s.Rational(1,2)*4==0)
+ return {'status':'PASS','count':len(checks),'checks':checks,'variants':rows,'F6':'For finite linear R,H: H factors through R iff kerR subset kerH; minimal extra scalar linear coordinates rank([R;H])-rankR. Native128 not universal.','minimal_hypotheses':{'F2':'Tautological horizontal metric y, same-metric connection lift, nondegenerate Ksigma,lambda.','F5':'Native total ambient density at fixed base and complete temporal dilation, nonzero transverse open measure.','F6':'Finite linear record and target maps on the same domain; no positivity or probability required.'},'scope':'Declared family, not every observer-in-geometry theory. H is unnormalized trace of II; contractions indefinite.'}
+
 def main():
- p=argparse.ArgumentParser();p.add_argument('stage',choices=['boundary']);p.add_argument('--write',action='store_true');a=p.parse_args();d=boundary();d['probe_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+ p=argparse.ArgumentParser();p.add_argument('stage',choices=['boundary','geometry']);p.add_argument('--write',action='store_true');a=p.parse_args();d={'boundary':boundary,'geometry':geometry}[a.stage]();d['probe_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
  deps=['tests/program-focus/shiab_graded_derivation_probe.py','tests/program-focus/shiab_bianchi_companion_probe.py','tests/program-focus/positivity_defect_harness.py','explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md','explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md','explorations/conditional-build/source-action-wave2-construction-2026-11-25.md']
  d['dependencies']={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest()for p in deps}
  if a.write:

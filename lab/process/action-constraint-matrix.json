@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 130,
+      "runs": 131,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 233,
+    "count": 234,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9493,9 +9493,9 @@
   },
   "learning_packet_2026_12_03": {
     "evidence": "lab/process/learning-packet.json",
-    "waves_consumed": 1,
+    "waves_consumed": 2,
     "max_waves": 4,
-    "actual_delta": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
+    "actual_delta": "Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle.",
     "scope": "No matrix-cell, SOURCE, ledger, pillar or adopted choice change."
   }
 }

@@ -12,8 +12,8 @@ Selection within this packet: **Which test most changes what this structure need
 
 | Wave | Task | Fixed success / failure / undetermined criterion | State |
 |---|---|---|---|
-|1|Native residual brackets and boundary Euler contractions|Actual full brackets on specified domain classify lapse/tilts; boundary counterexample excludes only that realization; uncomputed coefficients and unsupplied domain named separately|In progress: free-trace Euler and chi coefficient evaluated; full classification UNDETERMINED|
-|2|Geometry universality F1/F2/F5/F6|Exact n3/n4 metric, shape, measure and factorization identities; failing declared variant narrows minimal hypotheses|Queued|
+|1|Native residual brackets and boundary Euler contractions|Actual full brackets on specified domain classify lapse/tilts; boundary counterexample excludes only that realization; uncomputed coefficients and unsupplied domain named separately|Consumed c71c0a6ef: free-trace Euler and chi coefficient evaluated; full classification UNDETERMINED|
+|2|Geometry universality F1/F2/F5/F6|Exact n3/n4 metric, shape, measure and factorization identities; failing declared variant narrows minimal hypotheses|Consumed: F2/F5 hold in six declared variants; F6 finite-linear generic; F1 follows in wave3|
 |3|Operator/action universality F1/F3/F4 plus mass/sign controls|Actual shared operator checks; no action/branch transfer from equal dimension or signature|Queued|
 |4|Microlocal admission|Only after first-class rows or clear reduced class; owned spectral cone propagated through native principal/John interactions|Gated; no such class from wave1|
 

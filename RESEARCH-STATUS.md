@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Learning packet wave 2
+
+[Result](explorations/conditional-build/learning-geometry-universality-2026-12-03.md): Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle. Exact shared-harness checks, limited Lean certificate and T1 review are linked in the result. [Requirements](docs/positivity-physical-state-requirements.md). Scientific counter234, LB131; no old-budget reset, SOURCE/ledger/pillar/choice change.
+
 ## 2026-12-03 — Learning packet wave 1
 
 [Result](explorations/conditional-build/learning-boundary-brackets-2026-12-03.md): Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED. Exact shared-harness checks, limited Lean certificate and T1 review are linked in the result. [Requirements](docs/positivity-physical-state-requirements.md). Scientific counter233, LB130; no old-budget reset, SOURCE/ledger/pillar/choice change.
