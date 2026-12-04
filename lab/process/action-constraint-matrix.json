@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 166,
+      "runs": 168,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 281,
+    "count": 283,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9628,5 +9628,10 @@
     "evidence": "lab/process/full-john-packet.json",
     "result": "ESTABLISHED formal continuation through second interaction order with equation-determined central feedback. Stable physical-state selection remains UNDETERMINED.",
     "effect": "LB-CLASS conditional coefficient construction only; no scientific matrix-cell, SOURCE, ledger, pillar, choice or priority effect."
+  },
+  "selection_rule_2026_12_04": {
+    "evidence": "lab/process/selection-rule.json",
+    "result": "ESTABLISHED exact common John vertex kernel of dimension128 with oscillatory internal dynamics, and visibility of every growing input eigenvector in both graph outputs. Joint positive selection, minimal external datum and certified growing-sector feedback remain UNDETERMINED.",
+    "effect": "Two scientific runs (T2 diagnostic, T3 music); logical waves1/3 process only. No matrix cell, source, ledger grade, pillar, physical choice or priority effect."
   }
 }

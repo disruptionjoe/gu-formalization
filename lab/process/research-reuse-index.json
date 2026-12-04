@@ -9091,6 +9091,64 @@
       "reopen_condition_ref": "explorations/conditional-build/full-john-preservation-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No common coupled source solution, physical norm, detector, positive current or state selection."
+    },
+    {
+      "id": "selection-rule-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "tested_statement": "ESTABLISHED exact common John vertex kernel of dimension128 with oscillatory internal dynamics, and visibility of every growing input eigenvector in both graph outputs. Joint positive selection, minimal external datum and certified growing-sector feedback remain UNDETERMINED.",
+      "signature": {
+        "object": "Selection-rule kernel and feedback",
+        "carrier": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+        "convention": "Full frozen K95 lower completion; fixed actual John harmonics; complex coefficient representation.",
+        "class": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+        "premises": [
+          "lab/process/work-packets/selection-rule-2026-12-04.md",
+          "explorations/conditional-build/full-john-preservation-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/selection-rule.json",
+      "source_bridge_ref": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/selection-rule-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/selection_rule_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No common positive physical state/boundary realization; uncertified feedback stays UNDETERMINED; music is comparator only."
+    },
+    {
+      "id": "music-geometry-reassessment-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+      "tested_statement": "ESTABLISHED failure of the fixed Fibonacci index map on the actual full-lower John phase pair; prior Lorentz covariance retained. MG1\u2013MG5 remain UNDETERMINED as physical comparators, with explicit revival tests.",
+      "signature": {
+        "object": "Music comparator reassessment",
+        "carrier": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+        "convention": "Full frozen K95 lower completion; fixed actual John harmonics; complex coefficient representation.",
+        "class": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+        "premises": [
+          "lab/process/work-packets/selection-rule-2026-12-04.md",
+          "explorations/conditional-build/full-john-preservation-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T3",
+      "status_ref": "lab/process/selection-rule.json",
+      "source_bridge_ref": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/selection-rule-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/selection_rule_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No common positive physical state/boundary realization; uncertified feedback stays UNDETERMINED; music is comparator only."
     }
   ]
 }

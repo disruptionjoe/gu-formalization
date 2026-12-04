@@ -50,3 +50,7 @@ Reuse fixed-kappauniformdilationfailure and equationLorentzcovariance. Newpair m
 Joint R-A/R-B E/R/U=.15/.15/.70 (Joe). Minimalexternaldatum E=.35 (Joe); R=.10,U=.55 explicitlylead allocation of the unspecifiedremainingmass, fixed now. Kernel/growth-transfer diagnostic E/R/U=.65/.10/.25 (lead). Certified G2 evaluation on growingsector E/R/U=.30/.15/.55 (lead). NewFibonacciindexmap E/R/U=.10/.70/.20 (lead). Each is one namedattempt, historicaltotalunknown; failedcomputationalpaths count within it. OperationalBrier scoring only, no GU posterior.
 
 Before the numerical feedback scout: fix epsilon samples0,0.01,0.1 in A+epsilon²G2. These are not physical parameters or an all-order stability test. Small floating Sylvester residuals alone do not certify H or eigenvalues. Without an inverse/eigenvalue error certificate, report the spectral-change target UNDETERMINED regardless of the observed trend. No sample selection after results.
+
+## Postflight (criteria above unchanged)
+
+Wave2 exact kernel/growth-transfer ESTABLISHED; joint selection, minimal external datum and certified feedback UNDETERMINED. Wave3 uses the explicit named-gap disposition, no third scientific credit. PartB fixed phase-pair map RULED OUT at that control only. See [result](../../../explorations/conditional-build/selection-rule-2026-12-04.md) and [music](../../../explorations/conditional-build/music-geometry-reassessment-2026-12-04.md). Counter281→283; next regular LC. No physical adoption or priority change.

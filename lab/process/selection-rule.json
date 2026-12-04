@@ -1,9 +1,30 @@
 {
-  "status": "preregistered",
+  "status": "complete_with_scoped_results_and_named_gaps",
   "basis": "82597cfa537ed1d851b3676b79a8a0e6dddc0d48",
   "packet": "lab/process/work-packets/selection-rule-2026-12-04.md",
   "waves_max": 3,
-  "waves_completed": 1,
+  "waves_completed": 3,
   "wave1": "compatibility table; no newscientificcredit",
-  "counter_before": 281
+  "counter_before": 281,
+  "wave2": "Exact full vertex kernel and growth transfer; uncertified full feedback scout.",
+  "wave3": "Explicit UNDETERMINED disposition; no additional scientific-run credit.",
+  "music": "Fixed actual phase-pair Gram control and comparator reassessment.",
+  "counter_after": 283,
+  "lb_before": 166,
+  "lb_after": 168,
+  "next_slot": "LC due at counter283; priorities unchanged",
+  "source_effect": "none",
+  "choice_budget_delta": 0,
+  "results": {
+    "joint_rule": "UNDETERMINED",
+    "minimal_external_datum": "UNDETERMINED",
+    "kernel_growth_transfer": "ESTABLISHED",
+    "certified_feedback": "UNDETERMINED",
+    "fixed_new_pair_Fibonacci_map": "RULED OUT"
+  },
+  "result_refs": [
+    "explorations/conditional-build/selection-rule-2026-12-04.md",
+    "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md"
+  ],
+  "certificate": "lab/process/selection-rule-certificates.json"
 }

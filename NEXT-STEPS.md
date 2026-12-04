@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-04 — Selection rule and music reassessment
+
+[Selection result](explorations/conditional-build/selection-rule-2026-12-04.md): ESTABLISHED exact128-dimensional common John vertex kernel with D²=−11I; every growing A eigenvector reaches both graph outputs. Joint positive selection and minimal external-datum status remain UNDETERMINED; G2 spectral change is an uncertified numerical scout. [Music reassessment](explorations/conditional-build/music-geometry-reassessment-2026-12-04.md): the fixed Fibonacci index map fails on the actual rank-one phase pair; MG1–MG5 remain UNDETERMINED comparators. [Packet](lab/process/selection-rule.json), exact replay and internal T2 review. Counter281→283, LB166→168; next regular slot LC. No SOURCE, scientific-ledger grade, pillar, priority or physical-choice change.
+
 ## 2026-12-04 — Blind-spot lc
 
 [Result](explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md): ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua. [Evidence](lab/process/blind-spot-packet.json). TierT2; counter268, packet0/3. No SOURCE/ledger/pillar/choice or priority change.
