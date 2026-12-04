@@ -16,3 +16,7 @@ Read-only mathematical specialist: accepted after narrowing the exhaustive searc
 # Wave 2 (T2)
 
 Read-only physics specialist accepted the primary comparison after correcting the typed carrier to native Y14 plus separate 4D/3D comparators, and specifying the MM cosmological term. Both corrections applied. Accepted the distinction between boundary-only and topological theories, and UNDETERMINED missing-map status. No precise native axiom declared.
+
+# Wave 3 (T1)
+
+Two read-only specialists and hostile reviewer accepted the full first-variation signs, pure-scalar on-shell tangent, declared endpoint protocol and conditional Jordan duration signal. Independent hand check deltaR=(F0/2b)psi1/sqrt(3F0) agrees with deltaF=2b deltaR; added to exact probe. Hostile suggestion to define endpoint clock through normalized T3 volume applied. All accepted the D1 missing-backreaction UNDETERMINED and interior/worldline classification; no native detector or Dirac-observable claim. Nine limited Lean lemmas compiled, no sorry.

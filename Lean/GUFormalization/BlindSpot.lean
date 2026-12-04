@@ -28,4 +28,15 @@ theorem tilted_principal_not_positive (s : ℝ) (hs : s < 0) : 1 / s < 0 := by
 theorem lower_second_moment_positive (c : ℝ) :
     0 < (359 : ℝ)/384 + 3*c^2/8 := by positivity
 
+theorem dilation_square (k l : ℝ) (hl : l ≠ 0) :
+    (k / l^2) * l^2 = k := by
+  field_simp
+
+theorem frozen_metric_zero (k : ℝ) : -(0 / (2*k)) = 0 := by simp
+
+theorem scalar_clock_response_nonzero (C J r g : ℝ)
+    (hC : C ≠ 0) (hJ : 0 < J) (hr : 0 < r) (hg : 0 < g) :
+    -(C*J/(2*r*g)) ≠ 0 := by
+  exact neg_ne_zero.mpr (div_ne_zero (mul_ne_zero hC (ne_of_gt hJ)) (ne_of_gt (by positivity)))
+
 end GUFormalization.BlindSpot

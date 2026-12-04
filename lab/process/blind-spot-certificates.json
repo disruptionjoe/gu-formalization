@@ -61,7 +61,29 @@
       ],
       "scope": "Degree/coefficient checks only; no impossibility proof for a future action map",
       "native_selection_map": "UNDETERMINED; no new axiom declared"
+    },
+    "time": {
+      "status": "PASS",
+      "checks": 13,
+      "check_names": [
+        "fixed curve metric first variation",
+        "positive reparameterization",
+        "temporal dilation",
+        "conformal lapse derivative",
+        "proper time scalar primitive",
+        "finite endpoint response",
+        "growth characteristic",
+        "positive-root characteristic",
+        "extremum scalar stress first order zero",
+        "Jordan curvature scalar consistency",
+        "tensor integrand derivative",
+        "comoving tensor response zero",
+        "frozen metric response zero"
+      ],
+      "D1_physical_visibility": "UNDETERMINED; missing coupled metric/curve response",
+      "scalaron": "Nonzero first-order Jordan proper duration between declared Einstein scale-factor endpoints",
+      "scope": "Conditional observed metric/probe data and same leading FLRW action; not a native detector or probability"
     }
   },
-  "probe_sha256": "7346fc5cceeed166d66a3a44fa11e2be3503c6d4c6baa9da5fa2b7d7d6044075"
+  "probe_sha256": "0f039fc029fdd1e7407b031fafe7b49c81628fe8af5175f425c7a4de8d947214"
 }

@@ -58,8 +58,33 @@ def topology():
  ck('BF degree4 with independent two-form',2+2==4)
  ck('GU T not BF two-form',1!=2)
  return {'status':'PASS','checks':len(checks),'check_names':checks,'scope':'Degree/coefficient checks only; no impossibility proof for a future action map','native_selection_map':'UNDETERMINED; no new axiom declared'}
+def time():
+ checks=[]
+ def ck(n,b):assert b,n;checks.append(n)
+ e,h=s.symbols('e h',real=True);k,lam,F0,gam,H,mu=s.symbols('k lam F0 gam H mu',positive=True)
+ ck('fixed curve metric first variation',s.diff(s.sqrt(k-e*h),e).subs(e,0)==-h/(2*s.sqrt(k)))
+ ck('positive reparameterization',s.simplify(s.sqrt(k/lam**2)*lam-s.sqrt(k))==0)
+ ck('temporal dilation',s.simplify((k/lam**2)*lam**2-k)==0)
+ z,C,tt,t1,t2=s.symbols('z C tt t1 t2',real=True);r=s.sqrt(3*F0)
+ ck('conformal lapse derivative',s.diff(s.exp(-e*z/(2*r)),e).subs(e,0)==-z/(2*r))
+ psi=C*s.exp(gam*tt);prim=-C*s.exp(gam*tt)/(2*r*gam)
+ ck('proper time scalar primitive',s.simplify(s.diff(prim,tt)+psi/(2*r))==0)
+ ck('finite endpoint response',s.simplify(prim.subs(tt,t2)-prim.subs(tt,t1)+C*(s.exp(gam*t2)-s.exp(gam*t1))/(2*r*gam))==0)
+ ck('growth characteristic',s.simplify(s.diff(psi,tt,2)+3*H*s.diff(psi,tt)-mu**2*psi-psi*(gam**2+3*H*gam-mu**2))==0)
+ gp=(-3*H+s.sqrt(9*H**2+4*mu**2))/2
+ ck('positive-root characteristic',s.simplify(gp**2+3*H*gp-mu**2)==0)
+ V0,p,w=s.symbols('V0 p w',real=True)
+ rho=(e*w)**2/2+V0-mu**2*(e*p)**2/2
+ ck('extremum scalar stress first order zero',s.diff(rho,e).subs(e,0)==0)
+ a,b,c=s.symbols('a b c',positive=True)
+ ck('Jordan curvature scalar consistency',s.factor(2*c/a-3*a/(6*b)-(4*b*c-a*a)/(2*a*b))==0)
+ v,beta=s.symbols('v beta',real=True)
+ ck('tensor integrand derivative',s.simplify(s.diff(s.sqrt(1-v*v-e*beta*v*v),e).subs(e,0)+beta*v*v/(2*s.sqrt(1-v*v)))==0)
+ ck('comoving tensor response zero',(beta*v*v).subs(v,0)==0)
+ ck('frozen metric response zero',(-h/(2*s.sqrt(k))).subs(h,0)==0)
+ return {'status':'PASS','checks':len(checks),'check_names':checks,'D1_physical_visibility':'UNDETERMINED; missing coupled metric/curve response','scalaron':'Nonzero first-order Jordan proper duration between declared Einstein scale-factor endpoints','scope':'Conditional observed metric/probe data and same leading FLRW action; not a native detector or probability'}
 def main():
- p=argparse.ArgumentParser();p.add_argument('stage',choices=['lc','vacuum','topology']);p.add_argument('--verify',action='store_true');z=p.parse_args();r=globals()[z.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'stages':{}};digest=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+ p=argparse.ArgumentParser();p.add_argument('stage',choices=['lc','vacuum','topology','time']);p.add_argument('--verify',action='store_true');z=p.parse_args();r=globals()[z.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'stages':{}};digest=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
  if z.verify:assert d['stages'][z.stage]==r and d['probe_sha256']==digest
  else:d['stages'][z.stage]=r;d['probe_sha256']=digest;OUT.write_text(json.dumps(d,indent=2)+'\n')
  print(z.stage,r['status'],r['checks'])

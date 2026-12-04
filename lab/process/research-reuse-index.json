@@ -8757,6 +8757,37 @@
       "reopen_condition_ref": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No empirical or SOURCE identification."
+    },
+    {
+      "id": "blind-spot-proper-time-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "tested_statement": "ESTABLISHED proper-time functional and nonzero first-order reduced scalaron response. Physical visibility of D1 coefficient growth remains UNDETERMINED without a coupled metric-response map.",
+      "signature": {
+        "object": "Proper time as a metric observable: reduced response and the missing D1 bridge",
+        "carrier": "Real observed Lorentzian metric and declared timelike probe curves; fixed-metric D1 coefficient histories separate from leading positive-reference FLRW metric solutions. No detector, matter calibration or native all-field reduction.",
+        "convention": "Declared metric/action controls and typed maps; no new physical state law.",
+        "class": "Real observed Lorentzian metric and declared timelike probe curves; fixed-metric D1 coefficient histories separate from leading positive-reference FLRW metric solutions. No detector, matter calibration or native all-field reduction.",
+        "premises": [
+          "lab/process/blind-spot-packet.json",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+          "explorations/conditional-build/action-transgression-2026-12-03.md",
+          "explorations/conditional-build/oa2-detectability-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/blind-spot-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/blind-spot-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/blind_spot_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No empirical or SOURCE identification."
     }
   ]
 }

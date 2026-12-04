@@ -1,8 +1,8 @@
 {
-  "status": "in_progress",
+  "status": "completed",
   "basis_revision": "14624bd07914ddefd09671086632c604e27d8628",
   "max_waves": 3,
-  "waves_used": 2,
+  "waves_used": 3,
   "due_LC": 267,
   "fixed_tests": {
     "LC": "Same owned f(R)=bR2-aR+c FLRW extended to q=k/a_s2; qdot=-2Hq, scalar trace equation unchanged. Constraint propagation and constant-F branches; no new action.",
@@ -33,6 +33,13 @@
       "outcome": "UNDETERMINED",
       "actual_delta": "ESTABLISHED partial algebraic comparators; a native simplicity/state-selection map remains UNDETERMINED. No new axiom candidate meets the typed-map gate.",
       "counter_after": 270
+    },
+    "time": {
+      "report": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "tier": "T1",
+      "outcome": "UNDETERMINED",
+      "actual_delta": "ESTABLISHED proper-time functional and nonzero first-order reduced scalaron response. Physical visibility of D1 coefficient growth remains UNDETERMINED without a coupled metric-response map.",
+      "counter_after": 271
     }
   },
   "scope": "GU* K95; no SOURCE/ledger/pillar/choice/priority change"
