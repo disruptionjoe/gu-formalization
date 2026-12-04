@@ -8788,6 +8788,37 @@
       "reopen_condition_ref": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No empirical or SOURCE identification."
+    },
+    {
+      "id": "bet-mass-gap-resonant-complement-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+      "tested_statement": "ESTABLISHED: a full-carrier reduced resolvent with loss at most39 completes the quadratic correction on the owned two-phase lattice; the slow-time derivative complement is nonzero and required. Full residual is O(epsilon^3), not a solution-error theorem.",
+      "signature": {
+        "object": "Resonant complementary correction and the full quadratic residual",
+        "carrier": "Frozen complex K95 low-Phi printed connection equation at kappa12; owned two-phase integer lattice, Q=+-1 shells and prior off-shell inverse; weighted coefficient spaces, auxiliary only.",
+        "convention": "Fixed preregistered coefficient topology and independent dual grammar; no physical structure selected.",
+        "class": "Frozen complex K95 low-Phi printed connection equation at kappa12; owned two-phase integer lattice, Q=+-1 shells and prior off-shell inverse; weighted coefficient spaces, auxiliary only.",
+        "premises": [
+          "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
+          "explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md",
+          "explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/metric-response-continuation.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/metric-response-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/metric_response_continuation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No empirical/SOURCE identification; algebra controls are not physical maps."
     }
   ]
 }

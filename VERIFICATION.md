@@ -33,6 +33,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/blind-spot-proper-time-2026-12-04.md): ESTABLISHED proper-time functional and nonzero first-order reduced scalaron response. Physical visibility of D1 coefficient growth remains UNDETERMINED without a coupled metric-response map. [Evidence](lab/process/blind-spot-packet.json). TierT1; counter271, packet3/3. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Metric-response continuation: complement
+
+[Result](explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md): ESTABLISHED: a full-carrier reduced resolvent with loss at most39 completes the quadratic correction on the owned two-phase lattice; the slow-time derivative complement is nonzero and required. Full residual is O(epsilon^3), not a solution-error theorem. [Evidence](lab/process/metric-response-continuation.json). Tier T2; counter272. Exhausted blind-spot/OA2 packets unchanged. No SOURCE/ledger/pillar/choice or priority change.
+
 ## 2026-12-04 — OA2 wave 1
 
 [Result](explorations/conditional-build/oa2-detectability-2026-12-04.md): ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory. [Packet evidence](lab/process/oa2-detectability.json). 36 exact checks and internal T2 specialist review. Counter261/LB151; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.

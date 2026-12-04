@@ -329,7 +329,7 @@
       "external_context": "2026-11-25 evidence refresh: the Nov10 committee assessment and public Lean checks meet the tracking trigger for pure compact-simple four-dimensional Yang\u2013Mills existence. No mass gap or unique infinite-volume limit is established; quark-coupled QCD is outside this assessment. No native GU or Sp(32,32) transfer. SC-META-53 compact shielding still needs a source-compatible positive physical reduction and identification with the Wilson-limit theory. Existing bet result and accounting unchanged.",
       "kill_criterion": "Within the time box, the reduced quadratic operator has massless gauge modes for every guessed action tried, with the reduction typed (contraction, not projection).",
       "status": "active",
-      "runs_used": 17,
+      "runs_used": 18,
       "zero_delta_streak": 0,
       "result": {
         "status": "accepted_internal_T2_at_scope",
@@ -674,6 +674,11 @@
         "assessment": "lab/process/external-results-evidence-2026-11-25.json",
         "note": "lab/active-research/joe-directed/external-results/ym-corpus-and-verification-assessment-2026-11-25.md",
         "effect": "tracking evidence only; no bet credit or scientific verdict"
+      },
+      "resonant_complement_2026_12_04": {
+        "evidence": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+        "actual_delta": "ESTABLISHED: a full-carrier reduced resolvent with loss at most39 completes the quadratic correction on the owned two-phase lattice; the slow-time derivative complement is nonzero and required. Full residual is O(epsilon^3), not a solution-error theorem.",
+        "scope": "Frozen complex K95 low-Phi printed connection equation at kappa12; owned two-phase integer lattice, Q=+-1 shells and prior off-shell inverse; weighted coefficient spaces, auxiliary only."
       }
     },
     {

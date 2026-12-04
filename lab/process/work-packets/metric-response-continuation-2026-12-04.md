@@ -18,3 +18,7 @@ Use the full m_Q(z) annihilator, simple -12 root on Q=+-1. Construct Pi and its 
 Use the same owned action/primitive metric variation, not connection current as stress. At zero-fermion background derive the first nonzero sourced order, retaining both independent barred and unbarred fields and coupled bosonic variables. Inspect whether the needed mixed metric vertex and domain are supplied. Pass physical visibility only with a same-system metric/probe map. Missing source/current/bar/domain U. Exact dual-bilinear controls use L, independent dual evolution and arbitrary fixed insertion V; they do not assign V as native stress. No post-hoc pairing or guessed matter action.
 
 Forecasts committed before computation: LC E/R/U=.75/.05/.20; physical metric map=.15/.05/.80. Both named attempt2 in their scoped requirements; unknown earlier totals stay unknown. Multipliers1, no physical posterior. T2 reviews and exact checks; no new physical exclusions or SOURCE adjudication intended.
+
+## complement: completed
+
+[Resonant complementary correction and the full quadratic residual](../../../explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md): ESTABLISHED: a full-carrier reduced resolvent with loss at most39 completes the quadratic correction on the owned two-phase lattice; the slow-time derivative complement is nonzero and required. Full residual is O(epsilon^3), not a solution-error theorem. Counter272. No packet reset, no choice or priority change.

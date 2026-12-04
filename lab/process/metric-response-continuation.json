@@ -1,8 +1,16 @@
 {
   "basis_revision": "633f92565556709c2bf2a100fef02124404cb23a",
-  "status": "preregistered",
+  "status": "in_progress",
   "counter_before": 271,
-  "tests": {},
+  "tests": {
+    "complement": {
+      "report": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+      "tier": "T2",
+      "outcome": "ESTABLISHED",
+      "actual_delta": "ESTABLISHED: a full-carrier reduced resolvent with loss at most39 completes the quadratic correction on the owned two-phase lattice; the slow-time derivative complement is nonzero and required. Full residual is O(epsilon^3), not a solution-error theorem.",
+      "counter_after": 272
+    }
+  },
   "criteria": {
     "LC": "Same owned full annihilator and Q=+-1. Polynomial reduced inverse vanishes on kernel, retains all complement polarizations incl nilpotent sector. Source=-At Uprime-H(U,U). Existing amplitude solvability must remove Pi source. Full epsilon2 cancellation and finite-loss residual; no exact PDE solution approximation claimed.",
     "metric": "Same common action and background, independent bars. Derive perturbative order and dual-bilinear source spectrum. Native physical response E only if metric vertex, bar, coupled inverse/domain and probe supplied. Missing maps U. Generic finite controls are not GU stress or new physical action.",
