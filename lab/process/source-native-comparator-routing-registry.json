@@ -628,6 +628,10 @@
     {
       "path": "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ]
 }

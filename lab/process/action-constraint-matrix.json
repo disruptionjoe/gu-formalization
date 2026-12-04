@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 129,
+      "runs": 130,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 232,
+    "count": 233,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9490,5 +9490,12 @@
     "actual_delta": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
     "counter_effect": "231->232; COSMOLOGY14->15, remaining9; LB unchanged",
     "scope": "Nonabsorbed LC; no matrix-cell or ledger change."
+  },
+  "learning_packet_2026_12_03": {
+    "evidence": "lab/process/learning-packet.json",
+    "waves_consumed": 1,
+    "max_waves": 4,
+    "actual_delta": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
+    "scope": "No matrix-cell, SOURCE, ledger, pillar or adopted choice change."
   }
 }

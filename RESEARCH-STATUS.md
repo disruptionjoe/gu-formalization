@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Learning packet wave 1
+
+[Result](explorations/conditional-build/learning-boundary-brackets-2026-12-03.md): Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED. Exact shared-harness checks, limited Lean certificate and T1 review are linked in the result. [Requirements](docs/positivity-physical-state-requirements.md). Scientific counter233, LB130; no old-budget reset, SOURCE/ledger/pillar/choice change.
+
 ## 2026-12-03 — Scalaron roll and local tensor admission
 
 [Result](explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md): neither specified de Sitter factor B=D²+pD+k²+r has smooth local broadband continuation on the same-action pure-growing homogeneous scalaron family; obstruction first appears at amplitude2, including g=1/2 resonance.47 exact checks, seven limited Lean lemmas, three internal reviews. Counter231->232; COSMOLOGY14->15,9 remaining; LB unchanged. Nonabsorbed LC only: physical admission/positivity and SOURCE transfer remain UNDETERMINED. Return to eligible regular queue; no priority or closed-packet budget change.

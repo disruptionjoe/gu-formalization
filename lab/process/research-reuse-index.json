@@ -7620,6 +7620,36 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Nonabsorbed LC conditional-build; no source, ledger, pillar or physical choice."
+    },
+    {
+      "id": "learning-boundary-brackets-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+      "tested_statement": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
+      "signature": {
+        "object": "Native free-boundary obstruction and an exact preservation coefficient",
+        "carrier": "GU* K95 own-wedge large-|kappa| analytic stationary branch, native fixed fibre box, closed base, natural free connection trace diagnostic and formal bulk canonical jets; no chosen boundary domain.",
+        "convention": "Declared learning-packet controls; K95 held, K77 control only.",
+        "class": "GU* K95 own-wedge large-|kappa| analytic stationary branch, native fixed fibre box, closed base, natural free connection trace diagnostic and formal bulk canonical jets; no chosen boundary domain.",
+        "premises": [
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+          "lab/process/work-packets/learning-packet-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/learning-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/learning-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/learning_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Physical boundary/state/positivity remain UNDETERMINED."
     }
   ]
 }

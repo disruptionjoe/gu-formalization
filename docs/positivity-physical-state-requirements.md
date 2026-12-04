@@ -1,0 +1,34 @@
+---
+title: Positivity and physical-state requirements for GU*
+status: active_research
+doc_type: requirements-synthesis
+created: '2026-12-03'
+---
+
+# Positivity and physical-state requirements for GU*
+
+Living owner synthesis, not a new ledger. K95 conditional-build evidence; SOURCE and K77 remain separate. Factory [positivity intake](https://github.com/disruptionjoe/drafting-factory/blob/2c1763b601d97618c91c1c1c6f2dd0c615b75ec1/production/gu-positivity-requirements/INTAKE.md) may reuse this with its precise scopes. No physical rule adopted.
+
+## ESTABLISHED at scope
+
+- Same-metric lift forces bending, including traceless shape; mean curvature lies along trace. [Geometry §3](../explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md).
+- Native formal Green defect and the separation between John reality, formal adjoint and physical positivity. [Positivity gate](../explorations/conditional-build/positivity-gate-2026-12-03.md).
+- Own-wedge six spatial acceleration pairs form a regular formal second-class block at large |kappa|; Xi=0 in four temporal acceleration rows. Neither is full gauge classification.
+- [Learning wave1](../explorations/conditional-build/learning-boundary-brackets-2026-12-03.md): rank10 native fibre-conormal boundary witness; exact residual chi coefficient −p0_theta, so left-null Omega forces new compatibility constraints at that stage.
+
+## RULED OUT in declared classes
+
+- Pointwise positive conserved local energy on the unrestricted held completed carrier. Negative principal squares are a standard obstruction; they are not all Green-defect support.
+- Native u(H) connection repair at fixed bar/density/symbol; canonical Delta/2 as an unchanged-graph/readout repair.
+- Finite native complete-dilation-invariant fibre reference containing an open witness; tested fibre quotient slice independence with unchanged branch/clock.
+- Natural unrestricted free connection traces on the native large-|kappa| stationary branch, without boundary compensation. This does not rule out other trace laws.
+
+## UNDETERMINED / required work and input
+
+1. **Owned computation still due:** complete native A21/B2/B1/B0 contractions, Omega and remaining chi, subsequent constraint chain and full rank. The action is owned; these are not missing source formulas.
+2. **Boundary realization:** allowed original traces/variations, regulator treatment, corner law and differentiable symplectic realization. Fixed, isotropic, mixed or extended trace alternatives must satisfy native flux and branch compatibility. Free traces now fail the evaluated test.
+3. **Physical space:** derived jointly preserved restricted/quotient or nonlocal domain, compatible with actual interactions and moving graph. No gauge classification from signature or null acceleration.
+4. **Physical output:** common bosonic/fermion map, reality/adjoint, current, measure and positivity theorem. A formal Green identity or auxiliary norm is insufficient.
+5. **Microlocal step:** gated until first-class rows or a specified reduced class; no wavefront condition chosen to replace this gate.
+
+Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning1/4; older physical-state3/3, boundary3/3 and quotient1/1 stay closed. This document records requirements rather than selecting their realization.

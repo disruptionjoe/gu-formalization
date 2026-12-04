@@ -303,6 +303,15 @@
       "RULED_OUT": "Smooth continuation of these two factor seeds in the declared class.",
       "NOT_MODELED_UNDETERMINED": "Nonlocal/mode-dependent sectors, different waveform/current, other backgrounds and source/physical-state transfer.",
       "continuation": "Regular queue resumes at232; zero choices, no budget reset."
+    },
+    "learning_packet_requirements": {
+      "scope": "Conditional-build declared comparison family; not all observer theories.",
+      "evidence": [
+        "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md"
+      ],
+      "ESTABLISHED": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
+      "NOT_MODELED_UNDETERMINED": "Physical boundary state, complete brackets, positive admitted norm and source transfer.",
+      "continuation": "Learning packet; no budget reset, no adoption."
     }
   },
   "dependencies": [

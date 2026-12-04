@@ -1,0 +1,44 @@
+{
+  "status": "active_bounded_packet",
+  "program_target": "LB-CLASS",
+  "basis_revision": "efe46d644bdc290cc67fc46bbb3715e94890461f",
+  "max_waves": 4,
+  "waves": [
+    {
+      "wave": 1,
+      "report": "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+      "tier": "T1",
+      "actual_delta": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
+      "class_covered": "GU* K95 own-wedge large-|kappa| analytic stationary branch, native fixed fibre box, closed base, natural free connection trace diagnostic and formal bulk canonical jets; no chosen boundary domain.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Declared GU* realization and comparison family; no source-selected physical state, boundary or measure."
+      },
+      "verification": {
+        "exact_probe": "tests/program-focus/learning_packet_probe.py",
+        "certificate": "lab/process/learning-packet-certificates.json",
+        "lean": "Lean/GUFormalization/LearningPacket.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-learning-packet-review.md"
+      },
+      "new_physical_choices": 0,
+      "counter_effect": "232->233;LB129->130",
+      "scope_ceiling": "Conditional comparison only; no SOURCE, ledger, pillar, choice or matrix-cell effect."
+    }
+  ],
+  "scientific_payload": {
+    "actual_delta": "Free connection traces fail on the native branch; chi has exact -p0 temporal coefficient. Complete Omega/chi and lapse/tilt classification remain UNDETERMINED.",
+    "class_covered": "GU* K95 own-wedge large-|kappa| analytic stationary branch, native fixed fibre box, closed base, natural free connection trace diagnostic and formal bulk canonical jets; no chosen boundary domain.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Declared GU* realization and comparison family; no source-selected physical state, boundary or measure."
+    },
+    "requirements": "docs/positivity-physical-state-requirements.md",
+    "linkage": "Shared geometry, action and symbol tested; no physical boundary/current/state selection derived.",
+    "next_condition": "Continue independent universality; microlocal wave gated on first-class rows or clear reduced class.",
+    "outcomes": {
+      "ESTABLISHED": "See accepted wave records and exact certificates.",
+      "RULED_OUT": "Only the precise declared control classes in each wave.",
+      "UNDETERMINED": "Complete native Omega/chi, boundary realization and physical state positivity."
+    }
+  }
+}

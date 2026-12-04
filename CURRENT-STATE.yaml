@@ -6,6 +6,7 @@ program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
+  - lab/process/work-packets/learning-packet-2026-12-03.md
   - lab/process/work-packets/boundary-program-2026-12-03.md
   - lab/process/work-packets/regular-run-priorities-2026-12-03.md
   - lab/process/work-packets/physical-state-constraints-2026-12-03.md
@@ -21,7 +22,11 @@ program_focus:
     Completed or blocked entries remain evidence, not renewed ready work.
   priority_packet_selection:
     slots: B-lane slots only; run_selection rules 1 and 2 remain prior.
-    order: Joe2026-12-03 deep reprioritization installs regular-run-priorities-2026-12-03 as
+    order: Joe direct learning packet has up to four new waves, scheduled LC unchanged. Within this
+      packet select learning about what the structure needs to become physics per effort, without
+      preferring an adjudication outcome. SOURCE stays on NGUYEN-FOREST and ledger rules. Earlier
+      exhausted budgets do not reset. On completion resume the remaining eligible regular queue.
+      Prior custody follows. Joe2026-12-03 deep reprioritization installs regular-run-priorities-2026-12-03 as
       the ranked eligible B queue. Tier1 completion and LC remain prior. Continue the owned full
       lower/fibre-integrated Dirac chain; reuse action custody inside its preflight, then test any
       concrete canonical-to-held transfer and derived physical state/current tuple. Skip explicit
@@ -39839,4 +39844,10 @@ bet_cosmology_admission_roll_2026_12_03:
   bet_runs_used: 15
   bet_runs_remaining: 9
   continuation: Return to eligible regular queue; no neighboring local-factor sweeps on this same growing family. Survivors require a concrete changed admission/readout/domain input. Boundary3/3 and quotient1/1 closed;02/03 and physical04 gated.
+  source_ledger_pillar_choice_effect: none
+
+learning_packet_2026_12_03:
+  evidence: lab/process/learning-packet.json
+  requirements: docs/positivity-physical-state-requirements.md
+  max_waves: 4
   source_ledger_pillar_choice_effect: none
