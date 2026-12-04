@@ -1734,10 +1734,10 @@
       "attempt_id": "axiom-OA-fixed",
       "source": "joe-direct-chat#axiom-program",
       "recorded_at": "2026-12-04T11:59:42.472033+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.03500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_with_typed_dependency_gap",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
       "statement": "Fixed OA on owned records supplies a derived positive conserved physical pairing in the broad class allowed by the directive (not only pointwise stationary forms).",
@@ -1760,7 +1760,8 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No physical probability update; local symmetrizer exclusion is known-answer control."
-      }
+      },
+      "score_note": "Broad pairing question U; local obstruction does not count as a broad kill. One fixed OA attempt, two scientific waves plus light A0."
     }
   ],
   "abandoned_attempts": [],

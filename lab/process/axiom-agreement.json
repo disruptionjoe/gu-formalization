@@ -1,0 +1,61 @@
+{
+  "status": "accepted_internal_T1_scoped",
+  "basis_revision": "e46ad315909cfd50ec84e376999ae475a0e33bdb",
+  "preregistration_commits": {
+    "A0_A1": "e61630358",
+    "A2": "c0a0f3b1b"
+  },
+  "program_target": "LB-CLASS",
+  "report": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+  "actual_delta": "Literal common-state record gluing adds no state restriction. Fixed-cover smallness passes; negative principal modes remain; broad derived physical pairing and full physical OA are UNDETERMINED.",
+  "class_covered": "Common-state linear records on held K95 E1920 and existing histories; owned q+/q- and all-normal covers. Physical all-observer category not supplied.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "GU* K95 working premise; coefficient task maps have no proved physical observer/record identification."
+  },
+  "outcomes": {
+    "A0": "ESTABLISHED coefficient types; physical category UNDETERMINED",
+    "A1": "ESTABLISHED zero new adjustable map parameters on fixed covers; physical completion UNDETERMINED",
+    "A2": "UNDETERMINED broad derived pairing; RULED OUT nontrivial selection by literal gluing and unrestricted positive local symmetrizer",
+    "A3": "UNDETERMINED joint physical preservation, gated; general coefficient gluing identity ESTABLISHED without new wave",
+    "A4": "UNDETERMINED full CF-2, gated; no new constraints from tautological predicate",
+    "A5": "UNDETERMINED physical consequences, gated; unchanged literal admitted histories imply no distinguishing consequence from OA alone"
+  },
+  "comparators": {
+    "GB": "UNDETERMINED concrete GU instantiation and A2 positivity; templates only, no substitute selected",
+    "SC": "UNDETERMINED concrete GU instantiation and A2 positivity; templates only, no substitute selected",
+    "BF": "UNDETERMINED concrete GU instantiation and A2 positivity; templates only, no substitute selected"
+  },
+  "verification": {
+    "probe": "tests/program-focus/axiom_agreement_probe.py",
+    "certificate": "lab/process/axiom-agreement-certificates.json",
+    "checks": 26,
+    "Lean": "Lean/GUFormalization/ObserverAgreement.lean",
+    "Lean_scope": "Seven limited set/evolution/scalar lemmas; no full PDE/physical observer formalization.",
+    "review": "lab/process/hostile-reviews/axiom-agreement-2026-12-04.md",
+    "review_status": "Two specialists and hostile review accepted after Fourier/history scope corrections."
+  },
+  "attempts": {
+    "fixed_candidate": 1,
+    "scientific_waves": 2,
+    "light_stages": [
+      "A0"
+    ],
+    "budget_max": 5,
+    "later_waves": "unused, typed dependency gated",
+    "Brier": {
+      "A0": 0.0042,
+      "A1": 0.0168,
+      "A2": 0.035
+    }
+  },
+  "counter_effect": "257->259; LB148->150; bets unchanged; LC next",
+  "linkage": "One common-state map Q supplies both gluing and its automatic preservation, but neither physical positivity, adjoint nor boundary selection. No independent requirement resolved by adding the identity.",
+  "choice_budget": "No adoption; zero actual change. Hypothetical OA premise is not free just because it adds no continuous parameters.",
+  "revival_inputs": [
+    "Owned physical record instruments/observer category and a non-automatic compatibility predicate, with exact typing against fixed OA.",
+    "Derived physical pairing/admissible class with selection/naturality criterion; constraints-to-held transfer for GB, selfadjoint energy domain for SC, branch-compatible falloff/flux for BF.",
+    "Changed OA requires a separately declared candidate; no substitution in this attempt."
+  ],
+  "scope_effect": "No SOURCE/ledger/pillar/priority-policy or physical choice change."
+}

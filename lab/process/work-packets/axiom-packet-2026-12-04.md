@@ -12,11 +12,13 @@ Joe direct2026-12-04: maximum5 new scientific waves, A0 light, no adoption; LC c
 |---|---|---|
 | A0 statement | light | ESTABLISHED coefficient type; physical type UNDETERMINED |
 | A1 smallness | wave1 | ESTABLISHED zero new map parameters; physical completion UNDETERMINED |
-| A2 positive state selection | wave2 | Registered after A1 |
-| A3 preservation | wave3 | Pending typed class/pairing |
-| A4 surplus | wave4 | Pending independent resolutions and costs |
-| A5 consequences | wave5 | Pending distinguishing selected class |
+| A2 positive state selection | wave2 | UNDETERMINED broad pairing; literal gluing selects no states; local-positive version RULED OUT |
+| A3 preservation | wave3 unused | Gated on physical class/pairing; coefficient gluing identity already known |
+| A4 surplus | wave4 unused | Gated; literal OA supplies no new constraint, no CF-2 surplus claimed |
+| A5 consequences | wave5 unused | Gated; no change from the literal predicate |
 
 Fixed definitions/criteria and result: [OA report](../../../explorations/conditional-build/axiom-agreement-2026-12-04.md). Forecast ledger records one fixed OA candidate, separate staged forecasts; no revisions allowed within the attempt. Counter257 at entry, no scheduled slot displaced. No rule, priority-policy, SOURCE verdict, ledger, pillar or choice-budget effect.
 
 Wave1 complete, counter258/LB149. Two scoped forecasts scored; one OA attempt.
+
+Wave2 complete: counter259/LB150; LC is due next, unchanged. Packet2/5 used; A2 U is not a failed-stage kill. No automatic continuation through missing physical inputs. Revival requires owned physical record category/compatibility and a derived pairing; changing fixed OA requires a new candidate/attempt.

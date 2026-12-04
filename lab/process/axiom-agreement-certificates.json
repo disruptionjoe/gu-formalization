@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "stage": "A1",
+  "stage": "A2",
   "checks": {
     "native two-view right inverse": true,
     "all-normal right inverse": true,
@@ -11,7 +11,23 @@
     "all-normal counts": true,
     "descent countercontrol identified states": true,
     "descent countercontrol loses kernel preservation": true,
-    "common-state records after interaction still glue": true
+    "common-state records after interaction still glue": true,
+    "toy9 negative square 6": true,
+    "toy9 negative square 7": true,
+    "toy9 negative square 8": true,
+    "K95 negative square 10": true,
+    "K95 negative square 11": true,
+    "K95 negative square 12": true,
+    "K95 negative square 13": true,
+    "full trace doubled Fourier square quarter": true,
+    "full trace growing projector nonzero": true,
+    "full trace growing projector idempotent": true,
+    "full trace doubled growing eigenspace": true,
+    "growing projector still in equal-F agreement domain": true,
+    "quadrature block similar to opposite Fourier signs": true,
+    "transported positive metric conserved": true,
+    "transported differential conservation": true,
+    "fixed conserved form forces zero diagonal": true
   },
   "new_adjustable_record_parameters": 0,
   "remaining_state_complex_dimension": 1920,
@@ -24,9 +40,25 @@
     512
   ],
   "scope": "Literal common-state coefficient records; no physical category, norm, adjoint or autonomous record dynamics selected.",
+  "negative_principal_squares": {
+    "toy9": {
+      "6": "-1/2",
+      "7": "-1/2",
+      "8": "-2/3"
+    },
+    "K95": {
+      "10": "-1/2",
+      "11": "-1/2",
+      "12": "-1/2",
+      "13": "-1/4"
+    }
+  },
+  "trace_growing_rate": "1/2 for unit normal13 frequency in principal-only frozen control, not completed lower dynamics",
+  "broad_positive_pairing": "UNDETERMINED; no physical selection/naturality rule, transported/nonlocal forms not excluded",
   "dependencies_sha256": {
     "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
-    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93"
   },
-  "probe_sha256": "87e12625ba482cc14e73ae6b0f64b368d92d0fe91818b9791999b2411b57dcf1"
+  "probe_sha256": "7d1488a12dee2a843e69fe760971cf484dc25d0dc11917a783c1a8a976f37fd9"
 }

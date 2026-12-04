@@ -8383,6 +8383,39 @@
       "reopen_condition_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "Finite typicality is not a physical measure or probabilistic PDE theorem; no positive norm or quantum claim."
+    },
+    {
+      "id": "axiom-agreement-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "tested_statement": "Literal common-state record gluing adds no state restriction. Fixed-cover smallness passes; negative principal modes remain; broad derived physical pairing and full physical OA are UNDETERMINED.",
+      "signature": {
+        "object": "Observer agreement: state gluing versus physical-state selection",
+        "carrier": "Common-state linear records on held K95 E1920 and existing histories; owned q+/q- and all-normal covers. Physical all-observer category not supplied.",
+        "convention": "Literal common-state gluing; full K95 principal and toy9 controls. No physical pairing selected.",
+        "class": "Common-state linear records on held K95 E1920 and existing histories; owned q+/q- and all-normal covers. Physical all-observer category not supplied.",
+        "premises": [
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+          "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+          "explorations/conditional-build/positivity-gate-2026-12-03.md",
+          "docs/gu-action-reconstruction-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_scoped",
+      "status_ref": "lab/process/axiom-agreement.json",
+      "source_bridge_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/axiom-agreement-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/axiom_agreement_probe.py",
+        "Lean/GUFormalization/ObserverAgreement.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "Gluing identity is signature independent. Local positivity exclusion does not rule out all nonlocal/moving physical pairings."
     }
   ]
 }

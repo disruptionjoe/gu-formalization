@@ -19,7 +19,7 @@ Sections below are historical snapshots in file order.
 
 ## 2026-12-04 — Observer-agreement axiom packet
 
-[Result](explorations/conditional-build/axiom-agreement-2026-12-04.md): A0/A1 coefficient typing and finite-map smallness ESTABLISHED. Ten exact controls; no physical observer/record category or pairing supplied. A2 registered. Counter258/LB149, unchanged cadence and no adopted axiom, SOURCE/ledger/pillar/choice change.
+[Result](explorations/conditional-build/axiom-agreement-2026-12-04.md): Literal common-state record gluing adds no state restriction. Fixed-cover smallness passes; negative principal modes remain; broad derived physical pairing and full physical OA are UNDETERMINED. [Evidence](lab/process/axiom-agreement.json).26 exact controls, seven limited Lean lemmas and accepted internal T1 reviews. Two waves used, A3–A5 gated on physical record/category/pairing inputs. Counter259/LB150, LC next; no adopted axiom or SOURCE/ledger/pillar/choice/priority-policy change.
 
 ## 2026-12-04 — Random-data feasibility
 
