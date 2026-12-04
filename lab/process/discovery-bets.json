@@ -587,158 +587,159 @@
       "start_pointer": "CANON.md, theta-field-flrw-dark-energy-eos.md row (corrections DARK-ENERGY-02 to -06)",
       "kill_criterion": "Within the time box, every variant tried is either excluded at theta-star calibration (delta chi^2 >= +10 against DESI DR2 BAO) or has |w0 + 1| < 0.1 everywhere it is allowed.",
       "status": "active",
-      "runs_used": 14,
+      "runs_used": 15,
       "zero_delta_streak": 0,
       "result": {
         "status": "accepted_internal_T1",
-        "actual_delta": "The Q=12/tau\u00b2 massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a\u00b2/(56alpha)>0 realizes it algebraically but is not source-supplied.",
+        "actual_delta": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
         "source_bridge": {
           "status": "conditional",
-          "reason": "Neither reduction/reference nor source-native matter map is selected."
+          "reason": "Repository K95 leading wedge and positive-reference reduction are not selected physical SOURCE dynamics. Native matter, physical state/norm and detector transfer remain open."
         },
+        "next_condition": "Return to eligible regular queue. No neighboring local-factor sweep on the same growing family; a new native nonlocal/mode-dependent/readout or matter/domain input is needed to test a survivor. Closed boundary/quotient budgets and02/03/physical04 gates unchanged.",
         "evidence": [
-          "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
-          "lab/process/bet-cosmology-onshell-massive.json",
-          "tests/program-focus/cosmology_onshell_massive_probe.py",
-          "lab/process/cosmology-onshell-massive-certificates.json",
-          "Lean/GUFormalization/CosmologyOnshellMassive.lean",
-          "lab/process/hostile-reviews/2026-12-03-cosmology-onshell-massive-review.md"
+          "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+          "lab/process/bet-cosmology-admission-roll.json",
+          "tests/program-focus/cosmology_admission_roll_probe.py",
+          "lab/process/cosmology-admission-roll-certificates.json",
+          "Lean/GUFormalization/CosmologyAdmissionRoll.lean",
+          "lab/process/hostile-reviews/2026-12-03-cosmology-admission-roll-review.md"
         ],
-        "next_condition": "Counter224 returns to regular queue dependency assessment. Physical-state packet remains3/3 used: no renewal or unsupported transfer. This cosmology control requires the derived source-compatible vacuum stress or changed reference/dynamics before revival; other massive factors and physical state/current/scale remain open.",
-        "remaining_runs": 10,
+        "remaining_runs": 9,
         "new_action_variants_this_run": 0,
-        "new_physical_choices": 0,
-        "source_selected_predictions": 0,
-        "verdict_effect": "No source/cell/ledger/pillar change.",
-        "bet_wide_verdict": "none; physical empirical criteria remain undecided",
+        "bet_wide_verdict": "none; scoped smooth factor continuation only",
         "last_run_date": "2026-12-03",
-        "prior_gr_sector": {
+        "scientific_matrix_or_ledger_effect": "none; nonabsorbed LC evidence",
+        "prior_result": {
           "status": "accepted_internal_T1",
-          "actual_delta": "Exact necessary and sufficient broadband coefficient conditions admit a nonconstant-Q massive control; unmodified GR friction still requires constant cosmic H. No physical branch selected.",
+          "actual_delta": "The Q=12/tau\u00b2 massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a\u00b2/(56alpha)>0 realizes it algebraically but is not source-supplied.",
           "source_bridge": {
             "status": "conditional",
-            "reason": "K95 repository reconstruction and conditional reductions are not source-selected physical dynamics. Source K77 remains separate."
+            "reason": "Neither reduction/reference nor source-native matter map is selected."
           },
           "evidence": [
-            "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
-            "lab/process/bet-cosmology-gr-sector.json"
+            "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+            "lab/process/bet-cosmology-onshell-massive.json",
+            "tests/program-focus/cosmology_onshell_massive_probe.py",
+            "lab/process/cosmology-onshell-massive-certificates.json",
+            "Lean/GUFormalization/CosmologyOnshellMassive.lean",
+            "lab/process/hostile-reviews/2026-12-03-cosmology-onshell-massive-review.md"
           ],
-          "next_condition": "Follow approved observable-preserving-admission packet: fixed named F/M outputs and interventions, existing Delta/2 control, then simultaneous dual/current/variation descent; no repeated graph/rank census. COSMOLOGY next needs a source/on-shell realization or distinct physical observable, not another factor scan.",
-          "remaining_runs": 11,
+          "next_condition": "Counter224 returns to regular queue dependency assessment. Physical-state packet remains3/3 used: no renewal or unsupported transfer. This cosmology control requires the derived source-compatible vacuum stress or changed reference/dynamics before revival; other massive factors and physical state/current/scale remain open.",
+          "remaining_runs": 10,
           "new_action_variants_this_run": 0,
           "new_physical_choices": 0,
           "source_selected_predictions": 0,
           "verdict_effect": "No source/cell/ledger/pillar change.",
           "bet_wide_verdict": "none; physical empirical criteria remain undecided",
           "last_run_date": "2026-12-03",
-          "prior_uniform_envelope": {
-            "status": "internal_T2_reviewed",
-            "actual_delta": "A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.",
+          "prior_gr_sector": {
+            "status": "accepted_internal_T1",
+            "actual_delta": "Exact necessary and sufficient broadband coefficient conditions admit a nonconstant-Q massive control; unmodified GR friction still requires constant cosmic H. No physical branch selected.",
             "source_bridge": {
               "status": "conditional",
-              "reason": "Source does not select this reduction, physical tensor state, reference, detector or shortwave validity. K95 remains GUstar; no K77 transfer."
+              "reason": "K95 repository reconstruction and conditional reductions are not source-selected physical dynamics. Source K77 remains separate."
             },
             "evidence": [
-              "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
-              "lab/process/bet-cosmology-uniform-envelope.json"
+              "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
+              "lab/process/bet-cosmology-gr-sector.json"
             ],
-            "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
-            "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.",
-            "lane": "LC-BETS",
-            "remaining_runs": 12,
+            "next_condition": "Follow approved observable-preserving-admission packet: fixed named F/M outputs and interventions, existing Delta/2 control, then simultaneous dual/current/variation descent; no repeated graph/rank census. COSMOLOGY next needs a source/on-shell realization or distinct physical observable, not another factor scan.",
+            "remaining_runs": 11,
             "new_action_variants_this_run": 0,
-            "guessed_action_variants": 2,
-            "bet_wide_verdict": "none; no selected physical cosmology or empirical fit",
-            "last_run_date": "2026-12-01",
-            "prior_tensor_envelope_result": {
+            "new_physical_choices": 0,
+            "source_selected_predictions": 0,
+            "verdict_effect": "No source/cell/ledger/pillar change.",
+            "bet_wide_verdict": "none; physical empirical criteria remain undecided",
+            "last_run_date": "2026-12-03",
+            "prior_uniform_envelope": {
               "status": "internal_T2_reviewed",
-              "actual_delta": "Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport.",
+              "actual_delta": "A scaled first-order system gives an explicit O(1/k) error bound against the repeated-wave control for fixed rolling Q and fixed conformal interval; two envelope data survive.",
               "source_bridge": {
                 "status": "conditional",
-                "reason": "The source selects neither this leading reduction nor the physical tensor state, reference, detector or validity at short wavelengths. No K77 transfer."
+                "reason": "Source does not select this reduction, physical tensor state, reference, detector or shortwave validity. K95 remains GUstar; no K77 transfer."
               },
               "evidence": [
-                "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
-                "lab/process/bet-cosmology-tensor-envelope.json"
+                "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+                "lab/process/bet-cosmology-uniform-envelope.json"
               ],
-              "next": "Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.",
-              "verdict_effect": "Nonabsorbed LC; no source, cell, ledger or pillar change.",
+              "next": "Counter198 ordinary B: the ordered preservation/current wave is complete at its next physical-object gate. Test an action-derived simultaneous primal/bar/current law on the actual admitted domain, comparing its reach with a source-native operator/ambient joint-CW bridge discriminator. Do not add a stationary seed, norm-only ansatz or another record-rank census. The source common-background, normal-jet and physical bar maps remain explicit prerequisites; if unavailable, rerank an eligible source-relevant class test. At199 preserve LC cadence.",
+              "verdict_effect": "No source, scientific-cell, canon, ledger, pillar or choice-budget verdict change.",
               "lane": "LC-BETS",
-              "remaining_runs": 13,
+              "remaining_runs": 12,
               "new_action_variants_this_run": 0,
               "guessed_action_variants": 2,
-              "bet_wide_verdict": "none; empirical/source cosmology not decided",
-              "last_run_date": "2026-11-29",
-              "prior_canonical_rule_result": {
-                "status": "internal_T1_reviewed",
-                "actual_delta": "Future-bounded scalar and massive-tensor decays are observable symplectic radicals; exact luminal friction-only tensor sectors require constant Einstein-frame H and, with positive F and NEC, constant Jordan H; the explicit theta decoder is conserved to leading order but differs from the action Euler tensor.",
+              "bet_wide_verdict": "none; no selected physical cosmology or empirical fit",
+              "last_run_date": "2026-12-01",
+              "prior_tensor_envelope_result": {
+                "status": "internal_T2_reviewed",
+                "actual_delta": "Exact carrier modulation retains a second envelope datum; frozen real separated frequencies give bounded beating with a singular coincident-frequency limit. Luminal principal speed alone does not supply GR transport.",
                 "source_bridge": {
                   "status": "conditional",
-                  "reason": "SOURCE selects neither this GU* reduction/reference nor its physical state, detector or theta-to-stress map. All exclusions bind explicitly declared constructions."
+                  "reason": "The source selects neither this leading reduction nor the physical tensor state, reference, detector or validity at short wavelengths. No K77 transfer."
                 },
                 "evidence": [
-                  "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
-                  "lab/process/bet-cosmology-canonical-rule.json"
+                  "explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md",
+                  "lab/process/bet-cosmology-tensor-envelope.json"
                 ],
-                "next": "Counter168 ordinary B. Rank a genuine source-backed cross-sector state/readout or composition bridge against an uncovered full-system CW nonlinear edge. Current LC exclusions require B rederivation before scientific matrix/ledger absorption. No repeat dS growth, pure-fR siren dictionary, positive-matrix ansatz, lower-H matter-era test, or ambient-label anomaly census. The native physical quotient/readout remains the shared input; external review is never a research dependency.",
+                "next": "Joe ordered continuation: fixed-strength exact moving quotient for native C4(T45), classify discrete reversible, polynomial/exponential and continuum possibilities; compare with separately owned one-way leak. Then PH04 constraint-map feasibility. No stationary seeds; normal cadence unchanged.",
+                "verdict_effect": "Nonabsorbed LC; no source, cell, ledger or pillar change.",
                 "lane": "LC-BETS",
-                "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
-                "prior_matter_era_result": {
+                "remaining_runs": 13,
+                "new_action_variants_this_run": 0,
+                "guessed_action_variants": 2,
+                "bet_wide_verdict": "none; empirical/source cosmology not decided",
+                "last_run_date": "2026-11-29",
+                "prior_canonical_rule_result": {
                   "status": "internal_T1_reviewed",
-                  "actual_delta": "Above the de Sitter Hubble scale, a matter-like expansion band lasts less than 0.18 e-fold; positive F extends this bound to all H for a quantified reference subfamily, while a lower-H counterexample preserves the broad-reference escape",
+                  "actual_delta": "Future-bounded scalar and massive-tensor decays are observable symplectic radicals; exact luminal friction-only tensor sectors require constant Einstein-frame H and, with positive F and NEC, constant Jordan H; the explicit theta decoder is conserved to leading order but differs from the action Euler tensor.",
                   "source_bridge": {
                     "status": "conditional",
-                    "reason": "The source does not select this finite positive reference, leading metric reduction, minimally coupled fluid stress or physical clock; native current and retained connection alternatives have not been transferred"
+                    "reason": "SOURCE selects neither this GU* reduction/reference nor its physical state, detector or theta-to-stress map. All exclusions bind explicitly declared constructions."
                   },
                   "evidence": [
-                    "explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md",
-                    "lab/process/bet-cosmology-matter-era.json"
+                    "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
+                    "lab/process/bet-cosmology-canonical-rule.json"
                   ],
-                  "next": "Counter152 returns to ordinary B. Rank actual same-owner native matter/current/state admission and retained-parent response against a distinct broad-reference lowH discriminator. Do not fit reference moments or repeat sign scans; this LC duration bound needs independent B rederivation before scientific matrix/ledger use. Retain analytic constraint/readout mass-gap test for its eligible slot.",
+                  "next": "Counter168 ordinary B. Rank a genuine source-backed cross-sector state/readout or composition bridge against an uncovered full-system CW nonlinear edge. Current LC exclusions require B rederivation before scientific matrix/ledger absorption. No repeat dS growth, pure-fR siren dictionary, positive-matrix ansatz, lower-H matter-era test, or ambient-label anomaly census. The native physical quotient/readout remains the shared input; external review is never a research dependency.",
                   "lane": "LC-BETS",
-                  "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery evidence",
-                  "prior_tensor_stability_result": {
-                    "status": "active_with_accepted_tensor_stability_result",
-                    "actual_delta": "Every expanding de Sitter background of the nonzero fixed-ratio quadratic class has an ordinary local gauge-invariant growing scalar or tensor mode. Some growth exponent is at least0.9324H; positive moments force tensor growth at least2.0554H. Signed scalar stability alone does not stabilize both sectors.",
+                  "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery context only",
+                  "prior_matter_era_result": {
+                    "status": "internal_T1_reviewed",
+                    "actual_delta": "Above the de Sitter Hubble scale, a matter-like expansion band lasts less than 0.18 e-fold; positive F extends this bound to all H for a quantified reference subfamily, while a lower-H counterexample preserves the broad-reference escape",
+                    "source_bridge": {
+                      "status": "conditional",
+                      "reason": "The source does not select this finite positive reference, leading metric reduction, minimally coupled fluid stress or physical clock; native current and retained connection alternatives have not been transferred"
+                    },
                     "evidence": [
-                      "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
-                      "lab/process/bet-cosmology-tensor-stability.json",
-                      "tests/program-focus/cosmology_tensor_probe.py",
-                      "lab/process/cosmology-tensor-certificates.json",
-                      "Lean/GUFormalization/CosmologyTensor.lean",
-                      "lab/process/hostile-reviews/2026-11-28-cosmology-tensor-review.md"
+                      "explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md",
+                      "lab/process/bet-cosmology-matter-era.json"
                     ],
-                    "prior_wedge_growth_result": {
-                      "status": "active_with_conditional_wedge_growth_result",
-                      "actual_delta": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s\u00b2|/H\u00b2=(13068/3995)m1\u00b2/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
+                    "next": "Counter152 returns to ordinary B. Rank actual same-owner native matter/current/state admission and retained-parent response against a distinct broad-reference lowH discriminator. Do not fit reference moments or repeat sign scans; this LC duration bound needs independent B rederivation before scientific matrix/ledger use. Retain analytic constraint/readout mass-gap test for its eligible slot.",
+                    "lane": "LC-BETS",
+                    "scientific_matrix_or_ledger_effect": "none; nonabsorbed discovery evidence",
+                    "prior_tensor_stability_result": {
+                      "status": "active_with_accepted_tensor_stability_result",
+                      "actual_delta": "Every expanding de Sitter background of the nonzero fixed-ratio quadratic class has an ordinary local gauge-invariant growing scalar or tensor mode. Some growth exponent is at least0.9324H; positive moments force tensor growth at least2.0554H. Signed scalar stability alone does not stabilize both sectors.",
                       "evidence": [
-                        "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
-                        "lab/process/bet-cosmology-wedge-growth.json",
-                        "tests/program-focus/bet_cosmology_wedge_growth_probe.py",
-                        "lab/process/bet-cosmology-wedge-growth-certificates.json",
-                        "lab/process/hostile-reviews/2026-11-27-wedge-growth-review.md"
+                        "explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md",
+                        "lab/process/bet-cosmology-tensor-stability.json",
+                        "tests/program-focus/cosmology_tensor_probe.py",
+                        "lab/process/cosmology-tensor-certificates.json",
+                        "Lean/GUFormalization/CosmologyTensor.lean",
+                        "lab/process/hostile-reviews/2026-11-28-cosmology-tensor-review.md"
                       ],
-                      "prior_evidence": [
-                        "explorations/conditional-build/bet-cosmology-regular-perturbations-2026-11-24.md",
-                        "tests/program-focus/bet_cosmology_regular_perturbations_probe.py",
-                        "lab/process/bet-cosmology-regular-perturbations.json",
-                        "lab/process/hostile-reviews/2026-11-24-cosmology-regular-perturbations-review.md",
-                        "explorations/conditional-build/source-action-theta-divergence-2026-11-27.md",
-                        "lab/process/source-action-theta-divergence.json",
-                        "lab/process/source-action-theta-divergence-certificates.json",
-                        "lab/process/hostile-reviews/2026-11-27-source-action-theta-divergence-review.md",
-                        "explorations/conditional-build/bet-cosmology-conservation-descent-2026-11-27.md",
-                        "lab/process/bet-cosmology-conservation-descent.json",
-                        "explorations/conditional-build/bet-cosmology-normal-jets-2026-11-27.md",
-                        "lab/process/bet-cosmology-normal-jets.json",
-                        "Lean/GUFormalization/NormalJetRecursion.lean",
-                        "tests/program-focus/cosmology_normal_jets_probe.py",
-                        "lab/process/hostile-reviews/2026-11-27-cosmology-normal-jets-review.md"
-                      ],
-                      "prior_finite_normal_jet_result": {
-                        "status": "active_with_conditional_finite_normal_jet_result",
-                        "actual_delta": "Every finite ambient jet of a weighted covariantly coclosed one-form along a nondegenerate section is a finite differential expression in finitely many arbitrary section fields. Normal derivatives do not escape the conservation identity or zero compact excitation-charge theorem on the declared cutoff-admissible free-data class.",
+                      "prior_wedge_growth_result": {
+                        "status": "active_with_conditional_wedge_growth_result",
+                        "actual_delta": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s\u00b2|/H\u00b2=(13068/3995)m1\u00b2/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
                         "evidence": [
+                          "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
+                          "lab/process/bet-cosmology-wedge-growth.json",
+                          "tests/program-focus/bet_cosmology_wedge_growth_probe.py",
+                          "lab/process/bet-cosmology-wedge-growth-certificates.json",
+                          "lab/process/hostile-reviews/2026-11-27-wedge-growth-review.md"
+                        ],
+                        "prior_evidence": [
                           "explorations/conditional-build/bet-cosmology-regular-perturbations-2026-11-24.md",
                           "tests/program-focus/bet_cosmology_regular_perturbations_probe.py",
                           "lab/process/bet-cosmology-regular-perturbations.json",
@@ -755,63 +756,9 @@
                           "tests/program-focus/cosmology_normal_jets_probe.py",
                           "lab/process/hostile-reviews/2026-11-27-cosmology-normal-jets-review.md"
                         ],
-                        "prior_evidence": [
-                          "explorations/conditional-build/bet-cosmology-fixed-potentials-2026-11-11.md",
-                          "tests/program-focus/bet_cosmology_fixed_potentials_probe.py",
-                          "lab/process/bet-cosmology-fixed-potentials.json"
-                        ],
-                        "retained_background_diagnostic": "BET-COSMOLOGY active: two fixed speculative scalar potentials tested with initial-state acoustic calibration. Central BAO differences are44.89(EXP) and15.23(COS); an equal approximate matter-prior profile with sound-integral ruler ratios gives21.52 and4.13. COS remains nonmimic(w0=-0.84467) in this diagnostic, not a full-CMB or source-native realization. Canonical acoustic ordering and a uniform fixed-event raw sound-deficit bound below6e-6 Mpc are proved; no source, ledger or matrix verdict.",
-                        "guessed_action_variants": 2,
-                        "new_action_variants_this_run": 0,
-                        "remaining_runs": 19,
-                        "matrix_or_ledger_effect": "none",
-                        "full_cmb_consistency": "not_supplied",
-                        "next_condition": "Finite-order normal-jet repairs under coclosure alone are covered. A distinct conservation discriminator needs an already supplied extra equation or domain restricting the free normal coefficients, or a genuinely nonlocal readout with its actual admission. Homogeneous cosmological backgrounds and held EXP/COS full-CMB inputs remain outside. Counter100 returns to ordinary B selection via existing source-first VOI map; this LC result has no automatic B absorption or ledger credit.",
-                        "prior_regular_perturbation_result": {
-                          "status": "active_with_conditional_structural_result",
-                          "actual_delta": "Held EXP/COS admit regular radiation backgrounds; finite-time zero momentum is generically not the exact regular branch. The constrained ideal-fluid perturbation system has three regular amplitudes, including independent scalar isocurvature, and exact Einstein constraint propagation. Negative COS mass curvature alone gives no unavoidable finite-interval inconsistency. No bet kill, full-CMB acceptance or GU inference.",
-                          "evidence": [
-                            "explorations/conditional-build/bet-cosmology-regular-perturbations-2026-11-24.md",
-                            "tests/program-focus/bet_cosmology_regular_perturbations_probe.py",
-                            "lab/process/bet-cosmology-regular-perturbations.json",
-                            "lab/process/hostile-reviews/2026-11-24-cosmology-regular-perturbations-review.md"
-                          ],
-                          "prior_evidence": [
-                            "explorations/conditional-build/bet-cosmology-fixed-potentials-2026-11-11.md",
-                            "tests/program-focus/bet_cosmology_fixed_potentials_probe.py",
-                            "lab/process/bet-cosmology-fixed-potentials.json"
-                          ],
-                          "retained_background_diagnostic": "BET-COSMOLOGY active: two fixed speculative scalar potentials tested with initial-state acoustic calibration. Central BAO differences are44.89(EXP) and15.23(COS); an equal approximate matter-prior profile with sound-integral ruler ratios gives21.52 and4.13. COS remains nonmimic(w0=-0.84467) in this diagnostic, not a full-CMB or source-native realization. Canonical acoustic ordering and a uniform fixed-event raw sound-deficit bound below6e-6 Mpc are proved; no source, ledger or matrix verdict.",
-                          "guessed_action_variants": 2,
-                          "new_action_variants_this_run": 0,
-                          "remaining_runs": 22,
-                          "matrix_or_ledger_effect": "none",
-                          "full_cmb_consistency": "not_supplied",
-                          "next_condition": "Specify primordial adiabatic/isocurvature covariance and propagate these same fixed potentials with actual photon/baryon/neutrino/recombination/lensing dynamics and a joint CMB likelihood. No repeated BAO profile, mass-sign test or tracking-mode import substitutes for this. The native one-form/action/observation bridge remains separate."
-                        },
-                        "last_run_date": "2026-11-27",
-                        "source_oneform_scope": {
-                          "action": "Existing W2/K95 candidate, no new guessed action/potential",
-                          "source_bridge": {
-                            "status": "conditional",
-                            "reason": "The source prints a distortion one-form and demands an automatic differential identity, but does not uniquely select this action, K95 realization, theta dictionary or particular coderivative. The displayed dictionary is exact within the reconstructed candidate; a 4D Einstein stress/readout bridge remains absent."
-                          },
-                          "bet_wide_verdict": "none",
-                          "observed_Einstein_stress": "not_supplied",
-                          "physical_cosmological_state": "not_supplied"
-                        },
-                        "consumed_endpoint_direction_2026_11_27": {
-                          "status": "consumed",
-                          "direction": "Compare the actual stationary Euler equation with the source-shaped endpoint residual using the now-typed literal bosonic one-form contraction, keeping equation owners distinct. First authenticate the endpoint/glyph dictionary and existing coverage. If the exact same held endpoint is owned, evaluate its full residual and section contraction at the two certified roots and first relevant analytic coefficient. Raise the degree13 endpoint with the ambient Hodge/pairing before literal one-form pullback; direct degree13 section pullback vanishes dimensionally. Do not repeat the known off-shell Helmholtz defect or use fermionic F/R as a bosonic decoder. If the source endpoint is not authenticated, record that exact scope and select another eligible target.",
-                          "evidence": [
-                            "explorations/conditional-build/source-action-endpoint-onshell-2026-11-27.md",
-                            "explorations/conditional-build/source-action-riemann-silence-2026-11-27.md"
-                          ],
-                          "accounting": "No bet attempt, new theorem or LC import; correction of stale instruction only."
-                        },
-                        "prior_candidate_conservation_result": {
-                          "status": "active_with_candidate_conservation_exclusion",
-                          "actual_delta": "Both kappa1 coupled stationary roots have certified nonzero ambient and literal-section coderivatives of the reconstructed theta. The ambient homogeneous map has rank12/kernel47; the observed map rank11/kernel48. The entire sufficiently-small nonzero inverse-kappa analytic branch fails ambient conservation first at order h3, coefficient -27/32, and observed conservation at order h, coefficient21/16. This excludes the automatic C3 implication for this action/dictionary, not GU.",
+                        "prior_finite_normal_jet_result": {
+                          "status": "active_with_conditional_finite_normal_jet_result",
+                          "actual_delta": "Every finite ambient jet of a weighted covariantly coclosed one-form along a nondegenerate section is a finite differential expression in finitely many arbitrary section fields. Normal derivatives do not escape the conservation identity or zero compact excitation-charge theorem on the declared cutoff-admissible free-data class.",
                           "evidence": [
                             "explorations/conditional-build/bet-cosmology-regular-perturbations-2026-11-24.md",
                             "tests/program-focus/bet_cosmology_regular_perturbations_probe.py",
@@ -820,7 +767,14 @@
                             "explorations/conditional-build/source-action-theta-divergence-2026-11-27.md",
                             "lab/process/source-action-theta-divergence.json",
                             "lab/process/source-action-theta-divergence-certificates.json",
-                            "lab/process/hostile-reviews/2026-11-27-source-action-theta-divergence-review.md"
+                            "lab/process/hostile-reviews/2026-11-27-source-action-theta-divergence-review.md",
+                            "explorations/conditional-build/bet-cosmology-conservation-descent-2026-11-27.md",
+                            "lab/process/bet-cosmology-conservation-descent.json",
+                            "explorations/conditional-build/bet-cosmology-normal-jets-2026-11-27.md",
+                            "lab/process/bet-cosmology-normal-jets.json",
+                            "Lean/GUFormalization/NormalJetRecursion.lean",
+                            "tests/program-focus/cosmology_normal_jets_probe.py",
+                            "lab/process/hostile-reviews/2026-11-27-cosmology-normal-jets-review.md"
                           ],
                           "prior_evidence": [
                             "explorations/conditional-build/bet-cosmology-fixed-potentials-2026-11-11.md",
@@ -830,10 +784,32 @@
                           "retained_background_diagnostic": "BET-COSMOLOGY active: two fixed speculative scalar potentials tested with initial-state acoustic calibration. Central BAO differences are44.89(EXP) and15.23(COS); an equal approximate matter-prior profile with sound-integral ruler ratios gives21.52 and4.13. COS remains nonmimic(w0=-0.84467) in this diagnostic, not a full-CMB or source-native realization. Canonical acoustic ordering and a uniform fixed-event raw sound-deficit bound below6e-6 Mpc are proved; no source, ledger or matrix verdict.",
                           "guessed_action_variants": 2,
                           "new_action_variants_this_run": 0,
-                          "remaining_runs": 21,
+                          "remaining_runs": 19,
                           "matrix_or_ledger_effect": "none",
                           "full_cmb_consistency": "not_supplied",
-                          "next_condition": "The printed-endpoint comparison is consumed by the endpoint-onshell result; fixed-linear direct-Riemann architecture is separately scoped by Riemann-silence. A cosmology continuation needs the actual conserved physical stress/readout and source/state bridge or the already-named complete-CMB inputs for held EXP/COS. No repeated endpoint calculation or native K95 transfer is counted as a cosmology bet.",
+                          "next_condition": "Finite-order normal-jet repairs under coclosure alone are covered. A distinct conservation discriminator needs an already supplied extra equation or domain restricting the free normal coefficients, or a genuinely nonlocal readout with its actual admission. Homogeneous cosmological backgrounds and held EXP/COS full-CMB inputs remain outside. Counter100 returns to ordinary B selection via existing source-first VOI map; this LC result has no automatic B absorption or ledger credit.",
+                          "prior_regular_perturbation_result": {
+                            "status": "active_with_conditional_structural_result",
+                            "actual_delta": "Held EXP/COS admit regular radiation backgrounds; finite-time zero momentum is generically not the exact regular branch. The constrained ideal-fluid perturbation system has three regular amplitudes, including independent scalar isocurvature, and exact Einstein constraint propagation. Negative COS mass curvature alone gives no unavoidable finite-interval inconsistency. No bet kill, full-CMB acceptance or GU inference.",
+                            "evidence": [
+                              "explorations/conditional-build/bet-cosmology-regular-perturbations-2026-11-24.md",
+                              "tests/program-focus/bet_cosmology_regular_perturbations_probe.py",
+                              "lab/process/bet-cosmology-regular-perturbations.json",
+                              "lab/process/hostile-reviews/2026-11-24-cosmology-regular-perturbations-review.md"
+                            ],
+                            "prior_evidence": [
+                              "explorations/conditional-build/bet-cosmology-fixed-potentials-2026-11-11.md",
+                              "tests/program-focus/bet_cosmology_fixed_potentials_probe.py",
+                              "lab/process/bet-cosmology-fixed-potentials.json"
+                            ],
+                            "retained_background_diagnostic": "BET-COSMOLOGY active: two fixed speculative scalar potentials tested with initial-state acoustic calibration. Central BAO differences are44.89(EXP) and15.23(COS); an equal approximate matter-prior profile with sound-integral ruler ratios gives21.52 and4.13. COS remains nonmimic(w0=-0.84467) in this diagnostic, not a full-CMB or source-native realization. Canonical acoustic ordering and a uniform fixed-event raw sound-deficit bound below6e-6 Mpc are proved; no source, ledger or matrix verdict.",
+                            "guessed_action_variants": 2,
+                            "new_action_variants_this_run": 0,
+                            "remaining_runs": 22,
+                            "matrix_or_ledger_effect": "none",
+                            "full_cmb_consistency": "not_supplied",
+                            "next_condition": "Specify primordial adiabatic/isocurvature covariance and propagate these same fixed potentials with actual photon/baryon/neutrino/recombination/lensing dynamics and a joint CMB likelihood. No repeated BAO profile, mass-sign test or tracking-mode import substitutes for this. The native one-form/action/observation bridge remains separate."
+                          },
                           "last_run_date": "2026-11-27",
                           "source_oneform_scope": {
                             "action": "Existing W2/K95 candidate, no new guessed action/potential",
@@ -853,74 +829,120 @@
                               "explorations/conditional-build/source-action-riemann-silence-2026-11-27.md"
                             ],
                             "accounting": "No bet attempt, new theorem or LC import; correction of stale instruction only."
+                          },
+                          "prior_candidate_conservation_result": {
+                            "status": "active_with_candidate_conservation_exclusion",
+                            "actual_delta": "Both kappa1 coupled stationary roots have certified nonzero ambient and literal-section coderivatives of the reconstructed theta. The ambient homogeneous map has rank12/kernel47; the observed map rank11/kernel48. The entire sufficiently-small nonzero inverse-kappa analytic branch fails ambient conservation first at order h3, coefficient -27/32, and observed conservation at order h, coefficient21/16. This excludes the automatic C3 implication for this action/dictionary, not GU.",
+                            "evidence": [
+                              "explorations/conditional-build/bet-cosmology-regular-perturbations-2026-11-24.md",
+                              "tests/program-focus/bet_cosmology_regular_perturbations_probe.py",
+                              "lab/process/bet-cosmology-regular-perturbations.json",
+                              "lab/process/hostile-reviews/2026-11-24-cosmology-regular-perturbations-review.md",
+                              "explorations/conditional-build/source-action-theta-divergence-2026-11-27.md",
+                              "lab/process/source-action-theta-divergence.json",
+                              "lab/process/source-action-theta-divergence-certificates.json",
+                              "lab/process/hostile-reviews/2026-11-27-source-action-theta-divergence-review.md"
+                            ],
+                            "prior_evidence": [
+                              "explorations/conditional-build/bet-cosmology-fixed-potentials-2026-11-11.md",
+                              "tests/program-focus/bet_cosmology_fixed_potentials_probe.py",
+                              "lab/process/bet-cosmology-fixed-potentials.json"
+                            ],
+                            "retained_background_diagnostic": "BET-COSMOLOGY active: two fixed speculative scalar potentials tested with initial-state acoustic calibration. Central BAO differences are44.89(EXP) and15.23(COS); an equal approximate matter-prior profile with sound-integral ruler ratios gives21.52 and4.13. COS remains nonmimic(w0=-0.84467) in this diagnostic, not a full-CMB or source-native realization. Canonical acoustic ordering and a uniform fixed-event raw sound-deficit bound below6e-6 Mpc are proved; no source, ledger or matrix verdict.",
+                            "guessed_action_variants": 2,
+                            "new_action_variants_this_run": 0,
+                            "remaining_runs": 21,
+                            "matrix_or_ledger_effect": "none",
+                            "full_cmb_consistency": "not_supplied",
+                            "next_condition": "The printed-endpoint comparison is consumed by the endpoint-onshell result; fixed-linear direct-Riemann architecture is separately scoped by Riemann-silence. A cosmology continuation needs the actual conserved physical stress/readout and source/state bridge or the already-named complete-CMB inputs for held EXP/COS. No repeated endpoint calculation or native K95 transfer is counted as a cosmology bet.",
+                            "last_run_date": "2026-11-27",
+                            "source_oneform_scope": {
+                              "action": "Existing W2/K95 candidate, no new guessed action/potential",
+                              "source_bridge": {
+                                "status": "conditional",
+                                "reason": "The source prints a distortion one-form and demands an automatic differential identity, but does not uniquely select this action, K95 realization, theta dictionary or particular coderivative. The displayed dictionary is exact within the reconstructed candidate; a 4D Einstein stress/readout bridge remains absent."
+                              },
+                              "bet_wide_verdict": "none",
+                              "observed_Einstein_stress": "not_supplied",
+                              "physical_cosmological_state": "not_supplied"
+                            },
+                            "consumed_endpoint_direction_2026_11_27": {
+                              "status": "consumed",
+                              "direction": "Compare the actual stationary Euler equation with the source-shaped endpoint residual using the now-typed literal bosonic one-form contraction, keeping equation owners distinct. First authenticate the endpoint/glyph dictionary and existing coverage. If the exact same held endpoint is owned, evaluate its full residual and section contraction at the two certified roots and first relevant analytic coefficient. Raise the degree13 endpoint with the ambient Hodge/pairing before literal one-form pullback; direct degree13 section pullback vanishes dimensionally. Do not repeat the known off-shell Helmholtz defect or use fermionic F/R as a bosonic decoder. If the source endpoint is not authenticated, record that exact scope and select another eligible target.",
+                              "evidence": [
+                                "explorations/conditional-build/source-action-endpoint-onshell-2026-11-27.md",
+                                "explorations/conditional-build/source-action-riemann-silence-2026-11-27.md"
+                              ],
+                              "accounting": "No bet attempt, new theorem or LC import; correction of stale instruction only."
+                            }
+                          },
+                          "local_descent_scope": {
+                            "status": "conditional",
+                            "reason": "The source requires an automatic dark-energy identity and names an adjoint one-form, but does not select this coderivative alone, a local stress readout, unrestricted local solution germs or the physical domain. The theorem tests a proposed implication class, not the full source equations."
+                          },
+                          "prior_conservation_descent_result": {
+                            "status": "active_with_conditional_conservation_descent_result",
+                            "actual_delta": "Weighted covariantly coclosed one-forms restrict surjectively onto arbitrary smooth local observed one-forms. Conservation of any finite-order observed-only stress readout is therefore an off-shell identity or requires additional premises; every zero-order such readout is field-independent on each connected field domain.",
+                            "next_condition": "Ambient coclosure alone supplies no new local observed identity. Any future source conservation test needs an actual stress/readout and additional equation/domain bridge or an already identically conserved readout, with source selection checked. Do not retest zero-order readouts within this excluded implication class. Held EXP/COS full-CMB inputs remain separate and open."
                           }
                         },
-                        "local_descent_scope": {
-                          "status": "conditional",
-                          "reason": "The source requires an automatic dark-energy identity and names an adjoint one-form, but does not select this coderivative alone, a local stress readout, unrestricted local solution germs or the physical domain. The theorem tests a proposed implication class, not the full source equations."
+                        "retained_background_diagnostic": "BET-COSMOLOGY active: two fixed speculative scalar potentials tested with initial-state acoustic calibration. Central BAO differences are44.89(EXP) and15.23(COS); an equal approximate matter-prior profile with sound-integral ruler ratios gives21.52 and4.13. COS remains nonmimic(w0=-0.84467) in this diagnostic, not a full-CMB or source-native realization. Canonical acoustic ordering and a uniform fixed-event raw sound-deficit bound below6e-6 Mpc are proved; no source, ledger or matrix verdict.",
+                        "guessed_action_variants": 2,
+                        "new_action_variants_this_run": 0,
+                        "remaining_runs": 18,
+                        "matrix_or_ledger_effect": "none",
+                        "full_cmb_consistency": "not_supplied",
+                        "source_oneform_scope": {
+                          "source_bridge": {
+                            "status": "conditional",
+                            "reason": "SC-COS50/51/52 sourceoneform/automaticidentity assertions do notselectthisleadingmetricreduction,reference,physicaldomain orcosmologicalhistory."
+                          },
+                          "physical_cosmological_state": "not_supplied",
+                          "observed_dark_energy_w": "not_supplied"
                         },
-                        "prior_conservation_descent_result": {
-                          "status": "active_with_conditional_conservation_descent_result",
-                          "actual_delta": "Weighted covariantly coclosed one-forms restrict surjectively onto arbitrary smooth local observed one-forms. Conservation of any finite-order observed-only stress readout is therefore an off-shell identity or requires additional premises; every zero-order such readout is field-independent on each connected field domain.",
-                          "next_condition": "Ambient coclosure alone supplies no new local observed identity. Any future source conservation test needs an actual stress/readout and additional equation/domain bridge or an already identically conserved readout, with source selection checked. Do not retest zero-order readouts within this excluded implication class. Held EXP/COS full-CMB inputs remain separate and open."
-                        }
+                        "next_condition": "Counter120 ordinaryB: resume Joe27r2b/27t nonlinearCraig-Weinstein test outside the consumed C2 instantaneous translation-equivariant full-stable-base Sobolev graph class. State its changed premise and outcomes before construction. Then retained antilinear/PT, trapped-section, Lambda and uniqueness steps. Wedge branch budget remains3of3; no fourthwave or W2continuation. A futurecosmology continuation needs a selected reference/state and actual matter/readout/calibration bridge; do not scan signedweights for desiredcoefficients.",
+                        "last_run_date": "2026-11-27"
                       },
-                      "retained_background_diagnostic": "BET-COSMOLOGY active: two fixed speculative scalar potentials tested with initial-state acoustic calibration. Central BAO differences are44.89(EXP) and15.23(COS); an equal approximate matter-prior profile with sound-integral ruler ratios gives21.52 and4.13. COS remains nonmimic(w0=-0.84467) in this diagnostic, not a full-CMB or source-native realization. Canonical acoustic ordering and a uniform fixed-event raw sound-deficit bound below6e-6 Mpc are proved; no source, ledger or matrix verdict.",
                       "guessed_action_variants": 2,
                       "new_action_variants_this_run": 0,
-                      "remaining_runs": 18,
-                      "matrix_or_ledger_effect": "none",
+                      "remaining_runs": 16,
+                      "matrix_or_ledger_effect": "none; LC context only",
                       "full_cmb_consistency": "not_supplied",
-                      "source_oneform_scope": {
-                        "source_bridge": {
-                          "status": "conditional",
-                          "reason": "SC-COS50/51/52 sourceoneform/automaticidentity assertions do notselectthisleadingmetricreduction,reference,physicaldomain orcosmologicalhistory."
-                        },
-                        "physical_cosmological_state": "not_supplied",
-                        "observed_dark_energy_w": "not_supplied"
+                      "source_bridge": {
+                        "status": "conditional",
+                        "reason": "SC-COS-50/51/52 assert a source adjoint-one-form dark-energy mechanism; none selects this reduced action, reference/state, physical stress or matter/ruler bridge."
                       },
-                      "next_condition": "Counter120 ordinaryB: resume Joe27r2b/27t nonlinearCraig-Weinstein test outside the consumed C2 instantaneous translation-equivariant full-stable-base Sobolev graph class. State its changed premise and outcomes before construction. Then retained antilinear/PT, trapped-section, Lambda and uniqueness steps. Wedge branch budget remains3of3; no fourthwave or W2continuation. A futurecosmology continuation needs a selected reference/state and actual matter/readout/calibration bridge; do not scan signedweights for desiredcoefficients.",
-                      "last_run_date": "2026-11-27"
+                      "next_condition": "Counter136 ordinaryB: rederive this joint fixed-ratio statement under B scope before matrix/ledger use, and test whether the surviving zero-quadratic-moment reference also erases an actually required gauge kinetic term; authenticate its action/carrier first. Do not assume common coefficient from analogy. Compare physical-domain alternatives under same fidelity/causal tests.",
+                      "last_run_date": "2026-11-28",
+                      "bet_wide_verdict": "none; empirical CMB-calibrated success/kill criteria not met",
+                      "prior_nonlinear_roll_result": {
+                        "status": "active_with_conditional_nonlinear_roll_result",
+                        "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t\u2192a/(36b), RJ/t\u00b2\u2192a\u00b2/(108b\u00b2), and w_kin\u2192\u22121 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
+                        "evidence": [
+                          "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+                          "lab/process/bet-cosmology-nonlinear-roll.json",
+                          "tests/program-focus/bet_cosmology_nonlinear_roll_probe.py",
+                          "lab/process/bet-cosmology-nonlinear-roll-certificates.json",
+                          "Lean/GUFormalization/CosmologyRoll.lean",
+                          "lab/process/hostile-reviews/2026-11-28-cosmology-nonlinear-roll-review.md"
+                        ],
+                        "next_condition": "Counter128 returns to ordinary B: queued quick-win step3, a concrete additional antilinear/PT realization test on the actual declared sector. CW2b5/5 and wedge3/3 remain complete. Reuse Theta/time-direction, Jordan2 and norm costs. The next cosmology comparison needs a selected physical matter/stress/reference/state bridge or higher-order control, not another sign/growth or arbitrary-weight scan.",
+                        "last_run_date": "2026-11-28"
+                      }
                     },
-                    "guessed_action_variants": 2,
+                    "remaining_runs": 15,
                     "new_action_variants_this_run": 0,
-                    "remaining_runs": 16,
-                    "matrix_or_ledger_effect": "none; LC context only",
-                    "full_cmb_consistency": "not_supplied",
-                    "source_bridge": {
-                      "status": "conditional",
-                      "reason": "SC-COS-50/51/52 assert a source adjoint-one-form dark-energy mechanism; none selects this reduced action, reference/state, physical stress or matter/ruler bridge."
-                    },
-                    "next_condition": "Counter136 ordinaryB: rederive this joint fixed-ratio statement under B scope before matrix/ledger use, and test whether the surviving zero-quadratic-moment reference also erases an actually required gauge kinetic term; authenticate its action/carrier first. Do not assume common coefficient from analogy. Compare physical-domain alternatives under same fidelity/causal tests.",
-                    "last_run_date": "2026-11-28",
-                    "bet_wide_verdict": "none; empirical CMB-calibrated success/kill criteria not met",
-                    "prior_nonlinear_roll_result": {
-                      "status": "active_with_conditional_nonlinear_roll_result",
-                      "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t\u2192a/(36b), RJ/t\u00b2\u2192a\u00b2/(108b\u00b2), and w_kin\u2192\u22121 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
-                      "evidence": [
-                        "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
-                        "lab/process/bet-cosmology-nonlinear-roll.json",
-                        "tests/program-focus/bet_cosmology_nonlinear_roll_probe.py",
-                        "lab/process/bet-cosmology-nonlinear-roll-certificates.json",
-                        "Lean/GUFormalization/CosmologyRoll.lean",
-                        "lab/process/hostile-reviews/2026-11-28-cosmology-nonlinear-roll-review.md"
-                      ],
-                      "next_condition": "Counter128 returns to ordinary B: queued quick-win step3, a concrete additional antilinear/PT realization test on the actual declared sector. CW2b5/5 and wedge3/3 remain complete. Reuse Theta/time-direction, Jordan2 and norm costs. The next cosmology comparison needs a selected physical matter/stress/reference/state bridge or higher-order control, not another sign/growth or arbitrary-weight scan.",
-                      "last_run_date": "2026-11-28"
-                    }
+                    "guessed_action_variants": 2,
+                    "bet_wide_verdict": "none; empirical CMB/DESI criterion not decided",
+                    "next_condition": "Counter152 returns to ordinary B. Rank actual same-owner native matter/current/state admission and retained-parent response against a distinct broad-reference lowH discriminator. Do not fit reference moments or repeat sign scans; this LC duration bound needs independent B rederivation before scientific matrix/ledger use. Retain analytic constraint/readout mass-gap test for its eligible slot.",
+                    "last_run_date": "2026-11-28"
                   },
-                  "remaining_runs": 15,
+                  "remaining_runs": 14,
                   "new_action_variants_this_run": 0,
                   "guessed_action_variants": 2,
-                  "bet_wide_verdict": "none; empirical CMB/DESI criterion not decided",
-                  "next_condition": "Counter152 returns to ordinary B. Rank actual same-owner native matter/current/state admission and retained-parent response against a distinct broad-reference lowH discriminator. Do not fit reference moments or repeat sign scans; this LC duration bound needs independent B rederivation before scientific matrix/ledger use. Retain analytic constraint/readout mass-gap test for its eligible slot.",
+                  "bet_wide_verdict": "none; source physical cosmology and empirical bet criteria not decided",
                   "last_run_date": "2026-11-28"
-                },
-                "remaining_runs": 14,
-                "new_action_variants_this_run": 0,
-                "guessed_action_variants": 2,
-                "bet_wide_verdict": "none; source physical cosmology and empirical bet criteria not decided",
-                "last_run_date": "2026-11-28"
+                }
               }
             }
           }

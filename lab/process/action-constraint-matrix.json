@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 231,
+    "count": 232,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9482,5 +9482,13 @@
     "actual_delta": "The two native John quadratures have independent time-symbol images; varying their amplitudes requires forcing. In CF5 the exact fixed-past and fixed-terminal future-forcing space is a nontrivial codimension-one weighted-moment kernel.",
     "counter_effect": "230->231;LB128->129; nextLC due; boundary3/3 and quotient1/1 unchanged",
     "scope": "No matrix-cell, ledger, source or pillar change."
+  },
+  "bet_cosmology_admission_roll_2026_12_03": {
+    "evidence": "lab/process/bet-cosmology-admission-roll.json",
+    "lane": "LC-BETS",
+    "tier": "T1",
+    "actual_delta": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
+    "counter_effect": "231->232; COSMOLOGY14->15, remaining9; LB unchanged",
+    "scope": "Nonabsorbed LC; no matrix-cell or ledger change."
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "89b22e4189194d06e2584a29f562032451e57c15",
+  "basis_revision": "09b7bab9bdc66fb745b1b6dad94adb3a7a5214cc",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "recurring_structural_findings": {
@@ -293,6 +293,16 @@
       "RULED_OUT": "No new GU route exclusion; finite nonconstant-envelope homogeneous residual is nonzero in the tested pair.",
       "NOT_MODELED_UNDETERMINED": "Native joint source/intervention, state/bar selection, measured current and coupled admission domain.",
       "continuation": "Light04 consumed; physical04 gated on specified native tuple. NextLC at231; no budget reset or adoption."
+    },
+    "cosmology_local_factor_continuation": {
+      "scope": "Nonabsorbed LC; K95 leading positive-reference vacuum flatFLRW; two specified unit-speed common-k local factors and pure-growing scalar perturbation.",
+      "evidence": [
+        "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md"
+      ],
+      "ESTABLISHED": "Same-action Q backreaction begins at amplitude2; native g/q relation fixes uniformly nonzero compatibility coefficient and covers logarithmic resonance.",
+      "RULED_OUT": "Smooth continuation of these two factor seeds in the declared class.",
+      "NOT_MODELED_UNDETERMINED": "Nonlocal/mode-dependent sectors, different waveform/current, other backgrounds and source/physical-state transfer.",
+      "continuation": "Regular queue resumes at232; zero choices, no budget reset."
     }
   },
   "dependencies": [

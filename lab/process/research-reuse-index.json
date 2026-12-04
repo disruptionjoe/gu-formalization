@@ -7588,6 +7588,38 @@
       "reopen_condition_ref": "explorations/conditional-build/causal-admission-interventions-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Coefficient interventions/current selection; physical admission and positive state space unbuilt."
+    },
+    {
+      "id": "bet-cosmology-admission-roll-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+      "tested_statement": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
+      "signature": {
+        "object": "Scalaron backreaction obstructs two de Sitter tensor-factor continuations",
+        "carrier": "Leading K95 positive-reference own-wedge vacuum flat FLRW with F positive; local regular small-amplitude growing homogeneous scalaron families about expanding de Sitter, first-order Einstein-frame metric fixed to zero. Unchanged TT waveform, a common positive wavenumber band, real local mode-independent factors B=D\u00b2+pD+k\u00b2+r, twice amplitude-differentiable into C\u00b2 of conformal time around either owned de Sitter factor.",
+        "convention": "Fixed conformal coordinate, common TT waveform, first-order Einstein metric zero; all smooth p,r variations retained.",
+        "class": "Leading K95 positive-reference own-wedge vacuum flat FLRW with F positive; local regular small-amplitude growing homogeneous scalaron families about expanding de Sitter, first-order Einstein-frame metric fixed to zero. Unchanged TT waveform, a common positive wavenumber band, real local mode-independent factors B=D\u00b2+pD+k\u00b2+r, twice amplitude-differentiable into C\u00b2 of conformal time around either owned de Sitter factor.",
+        "premises": [
+          "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
+          "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/bet-cosmology-admission-roll.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/cosmology-admission-roll-certificates.json",
+        "Lean/GUFormalization/CosmologyAdmissionRoll.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_admission_roll_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Nonabsorbed LC conditional-build; no source, ledger, pillar or physical choice."
     }
   ]
 }

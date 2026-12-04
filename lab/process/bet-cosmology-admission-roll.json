@@ -1,0 +1,41 @@
+{
+  "status": "accepted_internal_T1",
+  "program_target": "BET-COSMOLOGY",
+  "lane": "LC-BETS",
+  "basis_revision": "09b7bab9bdc66fb745b1b6dad94adb3a7a5214cc",
+  "report": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+  "scientific_payload": {
+    "actual_delta": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
+    "class_covered": "Leading K95 positive-reference own-wedge vacuum flat FLRW with F positive; local regular small-amplitude growing homogeneous scalaron families about expanding de Sitter, first-order Einstein-frame metric fixed to zero. Unchanged TT waveform, a common positive wavenumber band, real local mode-independent factors B=D\u00b2+pD+k\u00b2+r, twice amplitude-differentiable into C\u00b2 of conformal time around either owned de Sitter factor.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Repository K95 leading wedge and positive-reference reduction are not selected physical SOURCE dynamics. Native matter, physical state/norm and detector transfer remain open."
+    },
+    "observer_readout_premise": "Same entire TT waveform over a positive k band; no global positive observer or autonomous view.",
+    "property_layer": "Reduced metric background/tensor coefficient solution inclusion, not physical norm/detector.",
+    "outcomes": {
+      "ESTABLISHED": "Native on-shell scalar stress starts at amplitude2, with exact Q correction and uniform mismatch.",
+      "RULED_OUT": "C2-amplitude continuation into C2 time-coefficient space of either specified unit-speed local mode-independent right factor on the pure-growing scalaron family.",
+      "NOT_MODELED_UNDETERMINED": "Nonlocal or k-dependent admission, changed observables, mixed/decaying backgrounds, physical state/positivity and source-GU interpretation."
+    },
+    "new_physical_choices": 0,
+    "new_action_variants": 0,
+    "counter_effect": "231->232; COSMOLOGY14->15, remaining9; LB unchanged",
+    "next_condition": "Return to eligible regular queue. No neighboring local-factor sweep on the same growing family; a new native nonlocal/mode-dependent/readout or matter/domain input is needed to test a survivor. Closed boundary/quotient budgets and02/03/physical04 gates unchanged.",
+    "signature_specific": "Coefficient algebra after LQ is supplied is general; native moment/scalar/tensor dictionary K95 leading wedge only.",
+    "linkage": "Same reference moments fix scalar growth and tensor coefficient, producing a forced mismatch without an added rule.",
+    "verdict_effect": "Nonabsorbed LC only; no source, scientific cell, ledger, pillar or choice-budget change."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS47_exact_checks_replay_seven_Lean_lemmas_three_internal_reviews",
+    "ceiling": "Finite algebra certified; local smooth-family statement independently reviewed prose, not Lean-formalized GU physics.",
+    "sha256": {
+      "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md": "6e922bf4b37d56a3fc75be93ef4eab1ba0448e819beae7d8d3cf46b0eefce010",
+      "tests/program-focus/cosmology_admission_roll_probe.py": "2548d8c79a57fe51f308b3a2ce560b81b12e4a159ceb89b16d055cb7ee835b18",
+      "lab/process/cosmology-admission-roll-certificates.json": "167d0abf7fa4936966f9b4216e6512ff62ea7517dd369774aad5ac4430941b32",
+      "Lean/GUFormalization/CosmologyAdmissionRoll.lean": "717bb69f91b481f9dde45a875ef84eaf783a3c45650b1844cce34cf73a4f65fb",
+      "lab/process/hostile-reviews/2026-12-03-cosmology-admission-roll-review.md": "1a060ed5947a15bc276ebcb7bcc22d80b97249fd0f7a91e6ad813faf15d224e7"
+    }
+  }
+}

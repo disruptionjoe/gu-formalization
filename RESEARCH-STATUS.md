@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Scalaron roll and local tensor admission
+
+[Result](explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md): neither specified de Sitter factor B=D²+pD+k²+r has smooth local broadband continuation on the same-action pure-growing homogeneous scalaron family; obstruction first appears at amplitude2, including g=1/2 resonance.47 exact checks, seven limited Lean lemmas, three internal reviews. Counter231->232; COSMOLOGY14->15,9 remaining; LB unchanged. Nonabsorbed LC only: physical admission/positivity and SOURCE transfer remain UNDETERMINED. Return to eligible regular queue; no priority or closed-packet budget change.
+
 ## 2026-12-03 — Fixed-past intervention requirements
 
 [Result](explorations/conditional-build/causal-admission-interventions-2026-12-03.md): actual John cutoff residual rank2 requires forcing; CF5 has a nontrivial codimension1 future-forcing kernel preserving the full past and terminal condition.33 exact checks and certificate replay. Physical coupled admission/causality remain UNDETERMINED; no SOURCE/ledger/pillar/choice or priority change. Priority04 light pass consumed; revive on the joint forcing/selection/current/domain tuple. Counter230->231,LB128->129: next regular slot LC. Boundary3/3 and quotient1/1 stay closed.

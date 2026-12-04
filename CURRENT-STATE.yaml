@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 89b22e4189194d06e2584a29f562032451e57c15
+revision_basis: 09b7bab9bdc66fb745b1b6dad94adb3a7a5214cc
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -39829,4 +39829,14 @@ causal_admission_interventions_2026_12_03:
   report: explorations/conditional-build/causal-admission-interventions-2026-12-03.md
   result: Native John cutoff requires forcing; CF5 fixed-past allowed futures form a nontrivial moment kernel. Coupled physical admission and causality remain UNDETERMINED.
   continuation: Next regular dispatch LC at counter231. Priority04 physical test awaits native joint forcing-selection-current-domain tuple; no further arbitrary endpoint controls.02/03 still gated; closed boundary and quotient budgets unchanged.
+  source_ledger_pillar_choice_effect: none
+
+bet_cosmology_admission_roll_2026_12_03:
+  status: accepted_internal_T1_nonabsorbed_LC
+  report: explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md
+  result: Both specified local unit-speed broadband de Sitter tensor factors fail smooth continuation under the native pure-growing homogeneous scalaron at amplitude2. No physical or source verdict.
+  counter: 232
+  bet_runs_used: 15
+  bet_runs_remaining: 9
+  continuation: Return to eligible regular queue; no neighboring local-factor sweeps on this same growing family. Survivors require a concrete changed admission/readout/domain input. Boundary3/3 and quotient1/1 closed;02/03 and physical04 gated.
   source_ledger_pillar_choice_effect: none
