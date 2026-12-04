@@ -49,8 +49,9 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |mass-gap-offshell-corrector|prospective_exploratory|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
 |random-data-finite|prospective_exploratory|ESTABLISHED / 0.8|ESTABLISHED|0.065000|
 |random-data-native-transfer|prospective_exploratory|UNDETERMINED / 0.9|UNDETERMINED|0.015000|
-|axiom-OA-A0|prospective_exploratory|ESTABLISHED / 0.95|pending|unscored|
-|axiom-OA-A1|prospective_exploratory|ESTABLISHED / 0.9|pending|unscored|
+|axiom-OA-A0|prospective_exploratory|ESTABLISHED / 0.95|ESTABLISHED|0.004200|
+|axiom-OA-A1|prospective_exploratory|ESTABLISHED / 0.9|ESTABLISHED|0.016800|
+|axiom-OA-A2|prospective_exploratory|UNDETERMINED / 0.85|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

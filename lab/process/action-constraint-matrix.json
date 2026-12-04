@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 148,
+      "runs": 149,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 257,
+    "count": 258,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9545,5 +9545,10 @@
   "random_data_feasibility_2026_12_04": {
     "evidence": "lab/process/random-data-feasibility.json",
     "scope": "T3 queued B3 finite coefficient feasibility; full physical random-data PDE remains UNDETERMINED."
+  },
+  "axiom_agreement_2026_12_04": {
+    "evidence": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+    "stage": "A1 scoped finite-map smallness established; physical typing and positivity unbuilt; A2 registered",
+    "packet_waves_used": 1
   }
 }

@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-04 — Observer-agreement axiom packet
+
+[Result](explorations/conditional-build/axiom-agreement-2026-12-04.md): A0/A1 coefficient typing and finite-map smallness ESTABLISHED. Ten exact controls; no physical observer/record category or pairing supplied. A2 registered. Counter258/LB149, unchanged cadence and no adopted axiom, SOURCE/ledger/pillar/choice change.
+
 ## 2026-12-04 — Random-data feasibility
 
 [Result](explorations/conditional-build/random-data-feasibility-2026-12-04.md): In the declared finite O8 Gaussian class, a growing component is excited almost surely while the zero-insertion F readout is bounded. Connection-only CW product conditioning does not change that law. Full coupled random-data typicality remains UNDETERMINED. [Evidence](lab/process/random-data-feasibility.json).37 exact checks; inherited spectral certificates reused with current hashes. B3 light feasibility complete, counter257/LB148; bets, consumed packet budgets, SOURCE/ledger/pillar/choice and priorities unchanged.

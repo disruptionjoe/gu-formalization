@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "stage": "A1",
+  "checks": {
+    "native two-view right inverse": true,
+    "all-normal right inverse": true,
+    "compatibility holds on every state": true,
+    "joint coordinate left inverse": true,
+    "compatibility space equals image by ranks": true,
+    "two-view counts": true,
+    "all-normal counts": true,
+    "descent countercontrol identified states": true,
+    "descent countercontrol loses kernel preservation": true,
+    "common-state records after interaction still glue": true
+  },
+  "new_adjustable_record_parameters": 0,
+  "remaining_state_complex_dimension": 1920,
+  "quotient_ranks": [
+    384,
+    1408
+  ],
+  "kernel_dimensions": [
+    1536,
+    512
+  ],
+  "scope": "Literal common-state coefficient records; no physical category, norm, adjoint or autonomous record dynamics selected.",
+  "dependencies_sha256": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  },
+  "probe_sha256": "87e12625ba482cc14e73ae6b0f64b368d92d0fe91818b9791999b2411b57dcf1"
+}

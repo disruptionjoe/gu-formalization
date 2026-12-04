@@ -55,3 +55,11 @@ A2 pass requires a derived positive conserved pairing on the admitted class. Neg
 A3 must distinguish preserved gluing from autonomous quotient dynamics and from preserved positivity. A4 counts independent resolved requirements, not synonymous descriptions or rank differences; CF-2 remains its existing test. A5 compares consequences only on a specified admitted class. Missing physical class/pairing gates dependent computations; no made-up GB/SC/BF instantiation.
 
 Observer/readout premise: fixed or owned moving coefficient views, no physical conserved pairing assumed, no single view retains all modes. Target: state admission, not merely information recovery. Source-native comparator notice: GB/SC/BF are typed comparators, not identified GU mechanisms; no SOURCE conclusion or promotion follows.
+
+## A0 / A1 result — wave 1
+
+ESTABLISHED (owned coefficient covers): A0 is well typed; A1 adds zero adjustable map/overlap parameters. E remains1920 complex dimensional; q± compatible tuples have dimension384, with1536-dimensional lift freedom; the all-normal cover has1408-dimensional image and512-dimensional lift freedom. Those kernel counts are hidden-state freedom, not introduced axiom parameters or physical degrees of freedom. History freedom remains functional, inherited from existing dynamics/data, not an extra axiom function. OA would still be one new premise if adopted. No adoption.
+
+Full physical all-observer/category smallness is UNDETERMINED: no physical record instrument or common observer domain is supplied. This is not evidence of infinitely many necessary new choices. GB/SC/BF are typed templates, not instantiated GU subsidiary/spectral/falloff rules; their concrete smallness remains UNDETERMINED. No comparator is selected to fill the gap.
+
+Ten fresh exact controls plus the reused native Clifford cover checks verify the counts/right inverses. One fixed OA attempt; A0/A1 outcomes ESTABLISHED at the forecasted coefficient scope. Scientific wave1, counter257→258, LB148→149. This does not certify physical OA or a source bridge.

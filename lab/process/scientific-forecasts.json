@@ -1664,10 +1664,10 @@
       "attempt_id": "axiom-OA-fixed",
       "source": "joe-direct-chat#axiom-program",
       "recorded_at": "2026-12-04T11:58:14.379745+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.004200000000000004,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_owned_coefficient_scope",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
       "statement": "Literal OA is well typed on the owned finite common-state record cover.",
@@ -1699,10 +1699,10 @@
       "attempt_id": "axiom-OA-fixed",
       "source": "joe-direct-chat#axiom-program",
       "recorded_at": "2026-12-04T11:58:14.379802+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.016799999999999995,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_owned_coefficient_scope",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
       "statement": "OA on the fixed owned coefficient cover introduces only finitely many adjustable choices beyond owned data.",
@@ -1725,6 +1725,41 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Scoped execution result only; no physical GU probability or source update."
+      }
+    },
+    {
+      "id": "axiom-OA-A2",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA-fixed",
+      "source": "joe-direct-chat#axiom-program",
+      "recorded_at": "2026-12-04T11:59:42.472033+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "statement": "Fixed OA on owned records supplies a derived positive conserved physical pairing in the broad class allowed by the directive (not only pointwise stationary forms).",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.85
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Fixed OA on owned records supplies a derived positive conserved physical pairing in the broad class allowed by the directive (not only pointwise stationary forms).",
+        "provenance": {
+          "type": "lead operational forecast after A1 and typing review",
+          "ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No physical probability update; local symmetrizer exclusion is known-answer control."
       }
     }
   ],
