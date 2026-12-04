@@ -2458,6 +2458,42 @@
         "timing": "pre-execution",
         "odds_scope": "Operational resolution only; multipliers1 without likelihood model; no GU posterior. Counts scoped to recorded nonlinear bridge / physical-observable attempts; older totals unknown."
       }
+    },
+    {
+      "id": "metric-vertex-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "physical-observable-detection",
+      "attempt_id": "metric-vertex-fixed",
+      "source": "joe-direct-chat#go-metric-vertex",
+      "recorded_at": "2026-12-04T15:18:35.495104+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 3,
+      "result_ref": null,
+      "statement": "Owned source/constructed operator families determine the intrinsic metric vertex for the held completed fermion operator, modulo on-shell reidentification terms, without a new action choice.",
+      "condition": "Same action, metric family, dual grammar and common domain; no guessed stress.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.8
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Owned source/constructed operator families determine the intrinsic metric vertex for the held completed fermion operator, modulo on-shell reidentification terms, without a new action choice.",
+        "provenance": {
+          "type": "Lead planning judgment before calculation; correlated continuation, not independent evidence.",
+          "ref": "lab/process/work-packets/metric-vertex-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational resolution only; multipliers1 without likelihood model; no GU posterior. Counts scoped to recorded nonlinear bridge / physical-observable attempts; older totals unknown."
+      }
     }
   ],
   "abandoned_attempts": [],
