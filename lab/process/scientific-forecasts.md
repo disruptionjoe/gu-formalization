@@ -4,18 +4,19 @@ Process only. No scientific grade, source verdict or posterior probability of GU
 
 Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
 
-| Requirement | Reported attempts (lower bound) | Total including undocumented/older attempts |
-|---|---:|---|
-|positivity|7|UNDETERMINED|
-|adjoint-current|12|UNDETERMINED|
-|constraints-boundary|10|UNDETERMINED|
-|observer-settings|5|UNDETERMINED|
-|john-admission|6|UNDETERMINED|
-|geometry-universality|3|UNDETERMINED|
-|cosmology|4|UNDETERMINED|
-|resonance|3|UNDETERMINED|
-|lower-completion|1|UNDETERMINED|
-|comparator-triage|2|UNDETERMINED|
+| Requirement | Historical report attempts | New registered attempts | Total including undocumented/older attempts |
+|---|---:|---:|---|
+|positivity|7|0|UNDETERMINED|
+|adjoint-current|12|0|UNDETERMINED|
+|constraints-boundary|10|0|UNDETERMINED|
+|observer-settings|5|0|UNDETERMINED|
+|john-admission|6|0|UNDETERMINED|
+|geometry-universality|3|0|UNDETERMINED|
+|cosmology|4|0|UNDETERMINED|
+|resonance|3|0|UNDETERMINED|
+|lower-completion|1|0|UNDETERMINED|
+|comparator-triage|2|0|UNDETERMINED|
+|certificate-reliability|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -26,7 +27,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |quotient-orbits|historical_backfill|not documented / unavailable|ESTABLISHED|unscored|
 |quotient-haar|historical_backfill|not documented / unavailable|RULED OUT|unscored|
 |quotient-full-gauge|historical_backfill|not documented / unavailable|UNDETERMINED|unscored|
-|publication-independent-exact-A4|prospective_replication|ESTABLISHED / 0.95|pending|unscored|
+|publication-independent-exact-A4|prospective_replication|ESTABLISHED / 0.95|ESTABLISHED|0.003800|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

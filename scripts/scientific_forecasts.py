@@ -17,6 +17,7 @@ def validate(d):
     for r in d['requirements'].values():assert set(r['reported_attempt_ids'])<=reports
     for e in d['entries']:
         f=e['forecast'];p=f['probabilities'];a=e['actual_outcome'];assert a is None or a in STATES
+        assert e.get('attempt_id') and e['requirement'] in d['requirements']
         if p is not None:
             score(p,STATES[0]);assert f['predicted_outcome'] in STATES
             assert p[f['predicted_outcome']]==max(p.values()),'prediction differs from modal outcome'
@@ -31,8 +32,10 @@ def validate(d):
         else:assert math.isclose(e['brier_score'],score(p,a),abs_tol=1e-12),'wrong Brier score'
     return True
 def render(d):
-    rows=['# Scientific forecasts and attempts','', 'Process only. No scientific grade, source verdict or posterior probability of GU follows. JSON is the sole editable ledger; regenerate this view.','',f"Historical inventory: **{len(d['attempt_inventory'])} committed report attempts**, December1–3 at `{d['basis_revision'][:12]}`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.",'','| Requirement | Reported attempts (lower bound) | Total including undocumented/older attempts |','|---|---:|---|']
-    for k,r in d['requirements'].items():rows.append(f"|{k}|{len(r['reported_attempt_ids'])}|UNDETERMINED|")
+    rows=['# Scientific forecasts and attempts','', 'Process only. No scientific grade, source verdict or posterior probability of GU follows. JSON is the sole editable ledger; regenerate this view.','',f"Historical inventory: **{len(d['attempt_inventory'])} committed report attempts**, December1–3 at `{d['basis_revision'][:12]}`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.",'','| Requirement | Historical report attempts | New registered attempts | Total including undocumented/older attempts |','|---|---:|---:|---|']
+    for k,r in d['requirements'].items():
+        newer={e['attempt_id']for e in d['entries']if e['requirement']==k and e['kind'].startswith('prospective')}
+        rows.append(f"|{k}|{len(r['reported_attempt_ids'])}|{len(newer)}|UNDETERMINED|")
     rows+=['','## Forecasts','', '| Test | Stratum | Predicted / p | Actual | Brier |','|---|---|---|---|---|']
     for e in d['entries']:
         f=e['forecast'];p=f['probabilities'];pred=f['predicted_outcome']or'not documented';prob='unavailable'if p is None else str(p[f['predicted_outcome']]);sc='unscored'if e['brier_score'] is None else f"{e['brier_score']:.6f}"

@@ -639,7 +639,9 @@
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
-      "abandonment_reason": null
+      "abandonment_reason": null,
+      "line_disposition": "line_stopped",
+      "line_disposition_reason": "Owned ruler search stopped; unrestricted positive local energy and held native repair image fail, alternative physical-state structure needed."
     },
     {
       "id": "record-interference",
@@ -681,7 +683,9 @@
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
-      "abandonment_reason": null
+      "abandonment_reason": null,
+      "line_disposition": "completed_scoped_failure",
+      "line_disposition_reason": "Fixed auxiliary G fails full conservation; no general physical norm nonexistence conclusion."
     },
     {
       "id": "requirements-john-range",
@@ -709,7 +713,9 @@
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
-      "abandonment_reason": null
+      "abandonment_reason": null,
+      "line_disposition": "partial_execution",
+      "line_disposition_reason": "Formal chi assembled but native coefficients and full rank unfinished; packet wave spent."
     },
     {
       "id": "temporal-dilation-quotient",
@@ -723,7 +729,9 @@
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
-      "abandonment_reason": null
+      "abandonment_reason": null,
+      "line_disposition": "line_stopped_at_budget",
+      "line_disposition_reason": "One extra quotient run consumed; fixed-base Haar descent fails, full joint quotient remains open."
     },
     {
       "id": "tilt-block-annotation",
@@ -863,6 +871,12 @@
       "historical_total": null,
       "count_ceiling": "lower_bound_of_reported_attempts; not total subtests or abandoned searches",
       "missingness": "Pre-Dec1 and undocumented abandoned lines not reconstructed. Do not treat them as zero."
+    },
+    "certificate-reliability": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "count_ceiling": "prospective named recomputation attempts only; historical independent checks not censused",
+      "missingness": "Earlier replication attempts not reconstructed."
     }
   },
   "entries": [
@@ -889,7 +903,8 @@
       "brier_score": null,
       "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
       "attempt_status": "completed",
-      "attempt_count_at_registration": null
+      "attempt_count_at_registration": null,
+      "attempt_id": "eve-causal-ab"
     },
     {
       "id": "eve-tilt-as-boost",
@@ -914,7 +929,8 @@
       "brier_score": null,
       "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
       "attempt_status": "completed",
-      "attempt_count_at_registration": null
+      "attempt_count_at_registration": null,
+      "attempt_id": "eve-causal-ab"
     },
     {
       "id": "quotient-orbits",
@@ -935,7 +951,8 @@
       "brier_score": null,
       "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
       "attempt_status": "completed",
-      "attempt_count_at_registration": null
+      "attempt_count_at_registration": null,
+      "attempt_id": "temporal-dilation-quotient"
     },
     {
       "id": "quotient-haar",
@@ -956,7 +973,8 @@
       "brier_score": null,
       "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
       "attempt_status": "completed",
-      "attempt_count_at_registration": null
+      "attempt_count_at_registration": null,
+      "attempt_id": "temporal-dilation-quotient"
     },
     {
       "id": "quotient-full-gauge",
@@ -977,7 +995,8 @@
       "brier_score": null,
       "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
       "attempt_status": "completed",
-      "attempt_count_at_registration": null
+      "attempt_count_at_registration": null,
+      "attempt_id": "temporal-dilation-quotient"
     },
     {
       "id": "publication-independent-exact-A4",
@@ -1006,11 +1025,16 @@
         "timing": "pre-execution",
         "odds_scope": "Subjective planning multipliers for certificate reliability only; not measured likelihood ratios, not GU posterior odds."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0038000000000000043,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 1
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "completed_at": "2026-12-04T03:18:54.047729+00:00",
+      "outcome_evidence": "lab/process/statistical-independent-checks.json",
+      "forecast_commit": "765a095e3",
+      "implementation_notes": "One recomputation attempt, expanded to direct stored-output comparisons before closeout; 155 exact assertions are not155 attempts. No failed/abandoned scientific candidate.",
+      "attempt_id": "publication-independent-exact-A4"
     }
   ],
   "abandoned_attempts": [],
