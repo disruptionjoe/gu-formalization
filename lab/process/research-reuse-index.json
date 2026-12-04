@@ -8168,6 +8168,37 @@
       "reopen_condition_ref": "explorations/conditional-build/dilation-reduction-control-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Full native finite-jet current, coupled tangent exactness and physical classification UNDETERMINED."
+    },
+    {
+      "id": "dilation-metric-concomitant-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+      "tested_statement": "Computed the curvature-linear primitive metric potential including its density-gradient correction, an explicit flat-branch superpotential, and a nonzero lapse-shape symplectic coefficient for fixed moments. Full native exactness remains UNDETERMINED.",
+      "signature": {
+        "object": "Leading native metric superpotential and the missing symplectic variation",
+        "carrier": "Leading1/kappa, two-base-derivative piece of own-wedge metric effective density; flat base, arbitrary fixed fibre moment at a point or fixed reference; separately declared covariant moment. No higher-order or full solution-space identification.",
+        "convention": "GU* K95; fixed-reference and moving-reference actions distinct; leading identities not full native verdict.",
+        "class": "Leading1/kappa, two-base-derivative piece of own-wedge metric effective density; flat base, arbitrary fixed fibre moment at a point or fixed reference; separately declared covariant moment. No higher-order or full solution-space identification.",
+        "premises": [
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_partial_at_scope",
+      "status_ref": "lab/process/dilation-local.json",
+      "source_bridge_ref": "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/dilation-local-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/dilation_local_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Full native finite-jet current, coupled tangent exactness and physical classification UNDETERMINED."
     }
   ]
 }

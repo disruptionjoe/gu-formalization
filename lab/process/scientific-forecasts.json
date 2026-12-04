@@ -1296,9 +1296,14 @@
       "brier_score": 0.19499999999999998,
       "score_exclusion": null,
       "attempt_status": "completed_at_scope",
-      "attempt_count_at_registration": 10,
+      "attempt_count_at_registration": 9,
       "result_ref": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
-      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update."
+      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update.",
+      "attempt_count_correction": {
+        "original_recorded_count": 10,
+        "corrected_count": 9,
+        "reason": "Prior T4 shares T1 attempt_id and is not a separate attempt. Probability and preregistration unchanged."
+      }
     },
     {
       "id": "local-W2",
@@ -1332,9 +1337,14 @@
       "brier_score": 0.03500000000000001,
       "score_exclusion": null,
       "attempt_status": "completed_at_scope",
-      "attempt_count_at_registration": 11,
+      "attempt_count_at_registration": 10,
       "result_ref": "explorations/conditional-build/dilation-reduction-control-2026-12-03.md",
-      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update."
+      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update.",
+      "attempt_count_correction": {
+        "original_recorded_count": 11,
+        "corrected_count": 10,
+        "reason": "Prior T4 shares T1 attempt_id and is not a separate attempt. Probability and preregistration unchanged."
+      }
     },
     {
       "id": "local-W3",
@@ -1364,11 +1374,18 @@
         "timing": "pre-execution",
         "odds_scope": "Neutral planning factors; no calibrated HG/HP/HB likelihoods."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.10500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 12
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 11,
+      "result_ref": "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update.",
+      "attempt_count_correction": {
+        "original_recorded_count": 12,
+        "corrected_count": 11,
+        "reason": "Prior T4 shares T1 attempt_id and is not a separate attempt. Probability and preregistration unchanged."
+      }
     }
   ],
   "abandoned_attempts": [],
@@ -1450,7 +1467,9 @@
           "score_exclusion": "Changed reduction law does not adjudicate the native artifact proposition."
         }
       },
-      "note": "Panel estimates, not evidence. Unresolved physical proposition remains unscored; clarity is operational. No likelihood model or posterior update supplied."
+      "note": "Panel estimates, not evidence. Unresolved physical proposition remains unscored; clarity is operational. No likelihood model or posterior update supplied.",
+      "posterior_probabilities": null,
+      "posterior_note": "No evidence-selected physical outcome; no numerical posterior update."
     }
   ]
 }

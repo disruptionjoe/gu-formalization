@@ -19,3 +19,7 @@ Two read-only specialists and a hostile reviewer inspected the four actual repor
 103 exact checks: LC11, local69 (including64 connection-jet components), reduction5, metric18. Seven Lean finite coefficient lemmas compile without sorry: superpotential antisymmetry, primitive coefficient decomposition/cancellation, isotropic/anisotropic values, relational exponent and negative perturbation potential. These lemmas do not certify the full native action or constraint algebra. General formulas also have written derivations; finite sampled jets do not replace those arguments.
 
 Full native current and symplectic exactness remain UNDETERMINED. The remaining work is the full primitive metric Euler-density/tangent identity with coupled connection terms and higher completion; boundary laws are separate. No SOURCE verdict, ledger/pillar grade, physical measure/norm/boundary choice or H-G/H-P/H-B posterior changed.
+
+## Repository validation
+
+Program-focus, conditional-evidence, frontmatter, comparator-routing and forecast checks pass. Typed-carrier audit retains exactly the three preexisting RED findings (fermion-canonical-view map type and two November29 review declarations); comparator coverage retains its five baseline unclassified surfaces. No new failure in the changed scope. Attempt bookkeeping corrected an earlier T4/T1 duplicate in the new registration counts; probabilities and forecasts were not changed.

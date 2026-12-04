@@ -17,3 +17,7 @@ Pass requires finite-jet local forms modulo the actual equations. Ordinary Poinc
 W3 ifU: derive the leading1/kappa metric concomitant from owned curvature expansion, compute its fixed-reference kinetic/constraint response, and identify exactly which higher terms remain. This is not substitution for a full native verdict. If W1 resolves otherwise, take Joe's stated M1 or M4 route with no substituted boundary candidate.
 
 No all-mode positive observer requirement. Property layers: local action density, conditional reduced geometry, then actual physical phase space still gated. No boundary/measure/clock rule adopted. Reports and final status: [result](../dilation-local.json). Forecast and attempt counts remain process only.
+
+## Disposition
+
+**Stopped3/3: full native dilation status UNDETERMINED.** Due LC completed first; counter251/LB144, next LC due. W3 followed the missing-term branch, no boundary search. Leading metric calculation is established at scope. Clarity forecast false: Brier0.4225; conditional H-P and unresolved native artifact proposition unscored. No physical posterior or choice-budget change. See the packet result for exact remaining terms.

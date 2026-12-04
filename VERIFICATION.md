@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Dilation local W3
+
+[Result](explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md): Computed the curvature-linear primitive metric potential including its density-gradient correction, an explicit flat-branch superpotential, and a nonzero lapse-shape symplectic coefficient for fixed moments. Full native exactness remains UNDETERMINED. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter251; Wave3/3, LB144. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — Dilation local W2
 
 [Result](explorations/conditional-build/dilation-reduction-control-2026-12-03.md): The owned moving-reference leading4D action admits local diffeomorphism constraints; this does not show the fixed-fibre obstruction is an integration artifact. Full native transfer remains UNDETERMINED. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter250; Wave2/3, LB143. No SOURCE/ledger/pillar/physical-choice change.

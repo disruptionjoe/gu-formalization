@@ -1,5 +1,5 @@
 {
-  "status": "active_bounded_packet",
+  "status": "budget_exhausted_native_inconclusive",
   "basis_revision": "07f99e0ef4f9a21731c274193f00bb1b945d037e",
   "preregistration_commit": "c0cf30d26",
   "max_waves": 3,
@@ -33,6 +33,21 @@
       },
       "counter_effect": "249->250",
       "signature_scope": "K95 held; locality distinction and conditional diffeomorphism identities do not depend on its numerical signature. Native coefficient values are K95-scoped."
+    },
+    {
+      "stage": "W3",
+      "report": "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+      "status": "accepted_internal_partial_at_scope",
+      "native_dilation_classification": "UNDETERMINED",
+      "operational_three_state": "ESTABLISHED",
+      "actual_delta": "Computed the curvature-linear primitive metric potential including its density-gradient correction, an explicit flat-branch superpotential, and a nonzero lapse-shape symplectic coefficient for fixed moments. Full native exactness remains UNDETERMINED.",
+      "class_covered": "Leading1/kappa, two-base-derivative piece of own-wedge metric effective density; flat base, arbitrary fixed fibre moment at a point or fixed reference; separately declared covariant moment. No higher-order or full solution-space identification.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository own-wedge and leading4D construction, not selected SOURCE dynamics or physical observer quotient."
+      },
+      "counter_effect": "250->251",
+      "signature_scope": "K95 held; locality distinction and conditional diffeomorphism identities do not depend on its numerical signature. Native coefficient values are K95-scoped."
     }
   ],
   "scheduled_control": {
@@ -51,8 +66,8 @@
     "signature_scope": "K95 held; locality distinction and conditional diffeomorphism identities do not depend on its numerical signature. Native coefficient values are K95-scoped."
   },
   "scientific_payload": {
-    "actual_delta": "The owned moving-reference leading4D action admits local diffeomorphism constraints; this does not show the fixed-fibre obstruction is an integration artifact. Full native transfer remains UNDETERMINED.",
-    "class_covered": "Owned leading inverse-kappa conformal-support positive-reference reduction and F>0 Einstein frame, arbitrary4D metric and compact interior gauge parameters; full14D and fixed-box realizations not identified.",
+    "actual_delta": "Computed the curvature-linear primitive metric potential including its density-gradient correction, an explicit flat-branch superpotential, and a nonzero lapse-shape symplectic coefficient for fixed moments. Full native exactness remains UNDETERMINED.",
+    "class_covered": "Leading1/kappa, two-base-derivative piece of own-wedge metric effective density; flat base, arbitrary fixed fibre moment at a point or fixed reference; separately declared covariant moment. No higher-order or full solution-space identification.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Repository own-wedge and leading4D construction, not selected SOURCE dynamics or physical observer quotient."
@@ -71,5 +86,28 @@
     "lean": "Lean/GUFormalization/DilationLocal.lean",
     "review": "lab/process/hostile-reviews/2026-12-03-dilation-local-review.md",
     "ceiling": "103 finite checks and seven limited Lean identities, independent leading symbolic derivations; not full native phase-space proof."
+  },
+  "waves_consumed": 3,
+  "leading_hypothesis": "None evidence-selected; no physical posterior update.",
+  "next_test": "Mixed first variation of full pointwise primitive metric Euler density on actual coupled linearized solutions; test local-divergence bridge from integrated stationary ideal.",
+  "requirements_placement": "Local coupled stationary ideal gates bulk; boundary realization separately gates integrated charge and H-G versus H-B.",
+  "source_ledger_pillar_choice_effect": "none",
+  "next_scheduled_slot": "LC at counter251",
+  "hypothesis_test_table": {
+    "H-G": {
+      "W1": "UNDETERMINED",
+      "W2": "reduced control only; native UNDETERMINED",
+      "W3": "leading off-shell/background identities only; native UNDETERMINED"
+    },
+    "H-P": {
+      "W1": "UNDETERMINED",
+      "W2": "reduced control only; native UNDETERMINED",
+      "W3": "leading off-shell/background identities only; native UNDETERMINED"
+    },
+    "H-B": {
+      "W1": "UNDETERMINED",
+      "W2": "reduced control only; native UNDETERMINED",
+      "W3": "leading off-shell/background identities only; native UNDETERMINED"
+    }
   }
 }
