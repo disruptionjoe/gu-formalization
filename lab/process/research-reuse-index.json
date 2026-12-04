@@ -8695,6 +8695,37 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No empirical or SOURCE identification."
+    },
+    {
+      "id": "blind-spot-vacuum-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "tested_statement": "ESTABLISHED symbol/lower/background distinction and finite FLRW potential classification; stabilizing finite scalar vacuum RULED OUT in the searched class. A stabilizing coupled fermion background remains UNDETERMINED.",
+      "signature": {
+        "object": "Growth origin, stationary backgrounds and the scalaron comparison",
+        "carrier": "K95 held completed fermion/printed operators and owned leading positive-reference reduced action. Finite constant-F homogeneous isotropic (FLRW) backgrounds in F>0; no new nonlinear fermion action or condensate supplied.",
+        "convention": "Declared metric/action controls and typed maps; no new physical state law.",
+        "class": "K95 held completed fermion/printed operators and owned leading positive-reference reduced action. Finite constant-F homogeneous isotropic (FLRW) backgrounds in F>0; no new nonlinear fermion action or condensate supplied.",
+        "premises": [
+          "lab/process/blind-spot-packet.json",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+          "explorations/conditional-build/action-transgression-2026-12-03.md",
+          "explorations/conditional-build/oa2-detectability-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/blind-spot-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/blind-spot-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/blind_spot_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No empirical or SOURCE identification."
     }
   ]
 }

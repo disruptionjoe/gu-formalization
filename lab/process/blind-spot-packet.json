@@ -2,7 +2,7 @@
   "status": "in_progress",
   "basis_revision": "14624bd07914ddefd09671086632c604e27d8628",
   "max_waves": 3,
-  "waves_used": 0,
+  "waves_used": 1,
   "due_LC": 267,
   "fixed_tests": {
     "LC": "Same owned f(R)=bR2-aR+c FLRW extended to q=k/a_s2; qdot=-2Hq, scalar trace equation unchanged. Constraint propagation and constant-F branches; no new action.",
@@ -19,6 +19,13 @@
       "outcome": "ESTABLISHED",
       "actual_delta": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
       "counter_after": 268
+    },
+    "vacuum": {
+      "report": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "tier": "T1",
+      "outcome": "UNDETERMINED",
+      "actual_delta": "ESTABLISHED symbol/lower/background distinction and finite FLRW potential classification; stabilizing finite scalar vacuum RULED OUT in the searched class. A stabilizing coupled fermion background remains UNDETERMINED.",
+      "counter_after": 269
     }
   },
   "scope": "GU* K95; no SOURCE/ledger/pillar/choice/priority change"

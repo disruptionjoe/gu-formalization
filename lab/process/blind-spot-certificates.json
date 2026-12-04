@@ -24,7 +24,29 @@
       "constraint": "Cdot=-4HC",
       "constant_F": "F=(4bc-a^2)/a, H^2+q=c/(6a); slicings of same local de Sitter geometry",
       "scope": "Same owned leading reduced action, FLRW constant spatial curvature; no full GU or global vacuum selection."
+    },
+    "vacuum": {
+      "status": "PASS",
+      "checks": 12,
+      "check_names": [
+        "potential decomposition",
+        "unique extremum numerator",
+        "scalar mass at held background",
+        "plateau value",
+        "plateau difference",
+        "GU largeF epsilon",
+        "GU largeF eta positive coefficient",
+        "Starobinsky stationary minimum",
+        "Starobinsky mass",
+        "Starobinsky eta negative coefficient",
+        "SE-only all-real lower second moment positive",
+        "potential ranking has no finite minimum"
+      ],
+      "stable_finite_F_vacuum": "RULED OUT in owned positive-reference finite constant-F FLRW F>0 class; unique extremum is maximum",
+      "fermion_condensate": "UNDETERMINED: common paired nonlinear residual/bar/background not supplied",
+      "Starobinsky": "Shared scalar-tensor form, potential/stability/rolling direction mismatch",
+      "scope": "Same leading action and held completion; no stationary background invented."
     }
   },
-  "probe_sha256": "40ebcd841d6aa4d904e67c8f4fca29155da8fa90307f8b6a146300d2efd36043"
+  "probe_sha256": "6cf4b12b721057b3f8afa2c259a95a0824b42e3f1b0142b0738af877193d1227"
 }

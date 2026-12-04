@@ -12,3 +12,7 @@ Joe direct 2026-12-04. Due LC267 runs first under unchanged cadence. Then W1 ins
 ## lc: completed
 
 [Curved FLRW slices do not supply a different constant-scalar vacuum](../../../explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md): ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua. Packet0/3 used; counter268. DueLC complete.
+
+## vacuum: completed
+
+[Growth origin, stationary backgrounds and the scalaron comparison](../../../explorations/conditional-build/blind-spot-vacuum-2026-12-04.md): ESTABLISHED symbol/lower/background distinction and finite FLRW potential classification; stabilizing finite scalar vacuum RULED OUT in the searched class. A stabilizing coupled fermion background remains UNDETERMINED. Packet1/3 used; counter269. No extra wave or reset.

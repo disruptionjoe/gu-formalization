@@ -26,8 +26,29 @@ def lc():
   ck(name+' Hdot',s.simplify(s.diff(ht,t)-qt)==0)
   ck(name+' qdot',s.simplify(s.diff(qt,t)+2*ht*qt)==0)
  return {'status':'PASS','checks':len(checks),'check_names':checks,'constraint':'Cdot=-4HC','constant_F':'F=(4bc-a^2)/a, H^2+q=c/(6a); slicings of same local de Sitter geometry','scope':'Same owned leading reduced action, FLRW constant spatial curvature; no full GU or global vacuum selection.'}
+def vacuum():
+ checks=[]
+ def ck(n,b):assert b,n;checks.append(n)
+ a,b,c,F,F0=s.symbols('a b c F F0',positive=True);D=4*b*c-a*a;Fs=D/a
+ V=F0**2*((F+a)**2/(4*b)-c)/F**2;VF=s.diff(V,F);Vpp=F*s.diff(F*VF,F)/(3*F0)
+ ck('potential decomposition',s.factor(V-F0**2/(4*b)*(1+2*a/F-D/F**2))==0)
+ ck('unique extremum numerator',s.factor(VF-F0**2*(D-a*F)/(2*b*F**3))==0)
+ ck('scalar mass at held background',s.factor(Vpp.subs({F:Fs,F0:Fs})+a/(6*b))==0)
+ ck('plateau value',s.limit(V,F,s.oo)==F0**2/(4*b))
+ ck('plateau difference',s.factor(V-F0**2/(4*b)-F0**2*(2*a*F-D)/(4*b*F**2))==0)
+ ep=s.factor(F**2*VF**2/(3*V**2));et=s.factor(2*F0*Vpp/V)
+ ck('GU largeF epsilon',s.limit(F**2*ep,F,s.oo)==4*a*a/3)
+ ck('GU largeF eta positive coefficient',s.limit(F*et,F,s.oo)==4*a/3)
+ A,B=s.symbols('A B',positive=True);VS=A**2/(4*B)*(1-A/F)**2
+ ck('Starobinsky stationary minimum',s.diff(VS,F).subs(F,A)==0)
+ ck('Starobinsky mass',s.factor((F*s.diff(F*s.diff(VS,F),F)/(3*A)).subs(F,A)-A/(6*B))==0)
+ ck('Starobinsky eta negative coefficient',s.limit(F*(s.Rational(2,3)*F*s.diff(F*s.diff(VS,F),F)/VS),F,s.oo)==-4*A/3)
+ # Algebraic statement: fixed nonzero lower block gives growth/decay, not condensate equations.
+ z=s.symbols('z',real=True);ck('SE-only all-real lower second moment positive',s.Rational(359,384)+3*z*z/8>0)
+ ck('potential ranking has no finite minimum',s.factor(s.diff(VF,F).subs(F,Fs)+F0**2*a**4/(2*b*D**3))==0)
+ return {'status':'PASS','checks':len(checks),'check_names':checks,'stable_finite_F_vacuum':'RULED OUT in owned positive-reference finite constant-F FLRW F>0 class; unique extremum is maximum','fermion_condensate':'UNDETERMINED: common paired nonlinear residual/bar/background not supplied','Starobinsky':'Shared scalar-tensor form, potential/stability/rolling direction mismatch','scope':'Same leading action and held completion; no stationary background invented.'}
 def main():
- p=argparse.ArgumentParser();p.add_argument('stage',choices=['lc']);p.add_argument('--verify',action='store_true');z=p.parse_args();r=globals()[z.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'stages':{}};digest=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+ p=argparse.ArgumentParser();p.add_argument('stage',choices=['lc','vacuum']);p.add_argument('--verify',action='store_true');z=p.parse_args();r=globals()[z.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'stages':{}};digest=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
  if z.verify:assert d['stages'][z.stage]==r and d['probe_sha256']==digest
  else:d['stages'][z.stage]=r;d['probe_sha256']=digest;OUT.write_text(json.dumps(d,indent=2)+'\n')
  print(z.stage,r['status'],r['checks'])

@@ -169,3 +169,7 @@ H-INTERFACE is preserved, not tested to a physical verdict. D4/single-rule compa
 ## One-step coarse record (2026-12-04)
 
 [Fixed 9D toy probe](../explorations/conditional-build/record-coarse-graining-2026-12-04.md): F=PM is autonomous for the free lower/base-spatial dynamics, but retaining native normal principal propagation exposes discarded information (trace witness FN8Z8=−4gamma0/3). Instantaneous M itself has a free-lower kernel defect. This does not select a physical domain or a trace/zoom scale. The causal-write, positive-state/current and boundary requirements remain UNDETERMINED. H-RECURSIVE-COMMIT is preserved with its actual D4 trigger, not tested. No requirements merger or new physical rule.
+
+## Blind-spot wave 1: instability is not one mechanism
+
+[Growth/vacuum audit](../explorations/conditional-build/blind-spot-vacuum-2026-12-04.md): ESTABLISHED that held principal growth cannot be removed by changing only a lower background term while retaining the unrestricted symbol class. Lower-order fermion growth may depend on the background, but an owned stabilizing common coupled background is UNDETERMINED. The leading positive-reference FLRW scalar potential has one finite constant-F equilibrium, a hilltop; a stable finite alternative is RULED OUT in that class. Healthy Starobinsky potential/stability identification is RULED OUT there despite shared scalar-tensor and plateau structure. No physical instability verdict follows from coefficient growth alone. Three requirements remain open, no adoption or packet reset.
