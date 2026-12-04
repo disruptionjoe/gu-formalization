@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Two-phase lattice covariance and an auxiliary-norm growth diagnostic
+
+[bet-mass-gap-phase-covariance](explorations/conditional-build/bet-mass-gap-phase-covariance-2026-12-03.md): Complete resonant flow is equivariant under two lattice-character phases; its existing transported l1 norm grows to first order from the owned two-seed data. 227->228; LC slot only. Verification: exact controls, internal review. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.
+
 ## 2026-12-03 — Native-volume regulators: dilation exclusion and a compact rotational control
 
 [boundary-regulator](explorations/conditional-build/boundary-regulator-2026-12-03.md): No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations. 226->227; LB125->126; boundary wave2/3. Verification: exact controls, internal review and limited Lean algebra. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.

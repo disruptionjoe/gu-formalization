@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 227,
+    "count": 228,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9453,6 +9453,13 @@
     "tier": "T1",
     "actual_delta": "No positive-volume finite native reference is invariant under complete temporal dilation; compact rotational regulators preserve local rotations but not the missing temporal gauge or global torus rotations.",
     "counter_effect": "226->227; LB125->126; boundary wave2/3",
+    "scope": "No scientific cell, source, ledger or pillar change; branch-scoped only."
+  },
+  "bet_mass_gap_phase_covariance_2026_12_03": {
+    "evidence": "lab/process/bet-mass-gap-phase-covariance.json",
+    "tier": "T2",
+    "actual_delta": "Complete resonant flow is equivariant under two lattice-character phases; its existing transported l1 norm grows to first order from the owned two-seed data.",
+    "counter_effect": "227->228; LC slot only",
     "scope": "No scientific cell, source, ledger or pillar change; branch-scoped only."
   }
 }
