@@ -40,7 +40,7 @@ carrier: frozen printed connection polarizations on two lattice covectors LAYER=
 pairing: Lorentzian covector quadratic form, not physical energy ON=frequency_covectors
 real_structure: real coefficient symbol with declared Fourier convention
 grading: connection form degree and spectral branch, not particles
-action_owner: printed-equation conditional frozen realization; no own-wedge transfer
+action_owner: repository-construction -- frozen realization of printed equation; no own-wedge transfer
 target: common resonance-shell preservation MAP-TYPE=intertwiner
 ```
 
