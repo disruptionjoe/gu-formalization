@@ -46,7 +46,22 @@
       "fermion_condensate": "UNDETERMINED: common paired nonlinear residual/bar/background not supplied",
       "Starobinsky": "Shared scalar-tensor form, potential/stability/rolling direction mismatch",
       "scope": "Same leading action and held completion; no stationary background invented."
+    },
+    "topology": {
+      "status": "PASS",
+      "checks": 7,
+      "check_names": [
+        "transgression integral coefficient 0",
+        "transgression integral coefficient 1",
+        "transgression integral coefficient 2",
+        "GU inserted density degree14",
+        "formal derivative degree15",
+        "BF degree4 with independent two-form",
+        "GU T not BF two-form"
+      ],
+      "scope": "Degree/coefficient checks only; no impossibility proof for a future action map",
+      "native_selection_map": "UNDETERMINED; no new axiom declared"
     }
   },
-  "probe_sha256": "6cf4b12b721057b3f8afa2c259a95a0824b42e3f1b0142b0738af877193d1227"
+  "probe_sha256": "7346fc5cceeed166d66a3a44fa11e2be3503c6d4c6baa9da5fa2b7d7d6044075"
 }

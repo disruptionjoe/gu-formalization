@@ -173,3 +173,7 @@ H-INTERFACE is preserved, not tested to a physical verdict. D4/single-rule compa
 ## Blind-spot wave 1: instability is not one mechanism
 
 [Growth/vacuum audit](../explorations/conditional-build/blind-spot-vacuum-2026-12-04.md): ESTABLISHED that held principal growth cannot be removed by changing only a lower background term while retaining the unrestricted symbol class. Lower-order fermion growth may depend on the background, but an owned stabilizing common coupled background is UNDETERMINED. The leading positive-reference FLRW scalar potential has one finite constant-F equilibrium, a hilltop; a stable finite alternative is RULED OUT in that class. Healthy Starobinsky potential/stability identification is RULED OUT there despite shared scalar-tensor and plateau structure. No physical instability verdict follows from coefficient growth alone. Three requirements remain open, no adoption or packet reset.
+
+## Blind-spot wave 2: constrained topological-gravity comparators
+
+[Typed comparison](../explorations/conditional-build/blind-spot-topological-2026-12-04.md): partial structural analogues ESTABLISHED; native selection map UNDETERMINED. The inserted-transgression identity does not establish a topological parent, a simplicity condition, positive state space or boundary prescription. Independent BF two-forms, a Cartan coframe split, or a 3D geometric sector need actual action/constraint maps to GU. No exact candidate meets the declaration gate, so no new axiom attempt or physical choice is added. Requirements(i)–(iii) remain open.

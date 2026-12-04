@@ -16,3 +16,7 @@ Joe direct 2026-12-04. Due LC267 runs first under unchanged cadence. Then W1 ins
 ## vacuum: completed
 
 [Growth origin, stationary backgrounds and the scalaron comparison](../../../explorations/conditional-build/blind-spot-vacuum-2026-12-04.md): ESTABLISHED symbol/lower/background distinction and finite FLRW potential classification; stabilizing finite scalar vacuum RULED OUT in the searched class. A stabilizing coupled fermion background remains UNDETERMINED. Packet1/3 used; counter269. No extra wave or reset.
+
+## topology: completed
+
+[Topological-gravity comparators and the missing native constraint map](../../../explorations/conditional-build/blind-spot-topological-2026-12-04.md): ESTABLISHED partial algebraic comparators; a native simplicity/state-selection map remains UNDETERMINED. No new axiom candidate meets the typed-map gate. Packet2/3 used; counter270. No extra wave or reset.

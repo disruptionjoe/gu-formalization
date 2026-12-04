@@ -24,6 +24,10 @@ matrix or bet file. The retired follow-through chain and banner stack are kept a
 
 [Result](explorations/conditional-build/blind-spot-vacuum-2026-12-04.md): ESTABLISHED symbol/lower/background distinction and finite FLRW potential classification; stabilizing finite scalar vacuum RULED OUT in the searched class. A stabilizing coupled fermion background remains UNDETERMINED. [Evidence](lab/process/blind-spot-packet.json). TierT1; counter269, packet1/3. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Blind-spot topology
+
+[Result](explorations/conditional-build/blind-spot-topological-2026-12-04.md): ESTABLISHED partial algebraic comparators; a native simplicity/state-selection map remains UNDETERMINED. No new axiom candidate meets the typed-map gate. [Evidence](lab/process/blind-spot-packet.json). TierT2; counter270, packet2/3. No SOURCE/ledger/pillar/choice or priority change.
+
 ## 2026-12-04 — OA2 wave 1
 
 [Result](explorations/conditional-build/oa2-detectability-2026-12-04.md): ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory. [Packet evidence](lab/process/oa2-detectability.json). 36 exact checks and internal T2 specialist review. Counter261/LB151; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.

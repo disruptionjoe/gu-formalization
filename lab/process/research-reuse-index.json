@@ -8726,6 +8726,37 @@
       "reopen_condition_ref": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No empirical or SOURCE identification."
+    },
+    {
+      "id": "blind-spot-topological-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
+      "tested_statement": "ESTABLISHED partial algebraic comparators; a native simplicity/state-selection map remains UNDETERMINED. No new axiom candidate meets the typed-map gate.",
+      "signature": {
+        "object": "Topological-gravity comparators and the missing native constraint map",
+        "carrier": "Owned K95 inserted-transgression action and external-datum inventory; primary-literature comparison, not classification of every possible GU extension.",
+        "convention": "Declared metric/action controls and typed maps; no new physical state law.",
+        "class": "Owned K95 inserted-transgression action and external-datum inventory; primary-literature comparison, not classification of every possible GU extension.",
+        "premises": [
+          "lab/process/blind-spot-packet.json",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+          "explorations/conditional-build/action-transgression-2026-12-03.md",
+          "explorations/conditional-build/oa2-detectability-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/blind-spot-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/blind-spot-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/blind_spot_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No empirical or SOURCE identification."
     }
   ]
 }

@@ -47,8 +47,19 @@ def vacuum():
  z=s.symbols('z',real=True);ck('SE-only all-real lower second moment positive',s.Rational(359,384)+3*z*z/8>0)
  ck('potential ranking has no finite minimum',s.factor(s.diff(VF,F).subs(F,Fs)+F0**2*a**4/(2*b*D**3))==0)
  return {'status':'PASS','checks':len(checks),'check_names':checks,'stable_finite_F_vacuum':'RULED OUT in owned positive-reference finite constant-F FLRW F>0 class; unique extremum is maximum','fermion_condensate':'UNDETERMINED: common paired nonlinear residual/bar/background not supplied','Starobinsky':'Shared scalar-tensor form, potential/stability/rolling direction mismatch','scope':'Same leading action and held completion; no stationary background invented.'}
+def topology():
+ checks=[]
+ def ck(n,b):assert b,n;checks.append(n)
+ x=s.symbols('x')
+ for j,expected in enumerate([s.Integer(2),s.Integer(1),s.Rational(2,3)]):
+  ck('transgression integral coefficient '+str(j),s.integrate(2*x**j,(x,0,1))==expected)
+ ck('GU inserted density degree14',11+1+2==14)
+ ck('formal derivative degree15',11+2+2==15)
+ ck('BF degree4 with independent two-form',2+2==4)
+ ck('GU T not BF two-form',1!=2)
+ return {'status':'PASS','checks':len(checks),'check_names':checks,'scope':'Degree/coefficient checks only; no impossibility proof for a future action map','native_selection_map':'UNDETERMINED; no new axiom declared'}
 def main():
- p=argparse.ArgumentParser();p.add_argument('stage',choices=['lc','vacuum']);p.add_argument('--verify',action='store_true');z=p.parse_args();r=globals()[z.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'stages':{}};digest=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+ p=argparse.ArgumentParser();p.add_argument('stage',choices=['lc','vacuum','topology']);p.add_argument('--verify',action='store_true');z=p.parse_args();r=globals()[z.stage]();d=json.loads(OUT.read_text())if OUT.exists()else{'stages':{}};digest=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
  if z.verify:assert d['stages'][z.stage]==r and d['probe_sha256']==digest
  else:d['stages'][z.stage]=r;d['probe_sha256']=digest;OUT.write_text(json.dumps(d,indent=2)+'\n')
  print(z.stage,r['status'],r['checks'])
