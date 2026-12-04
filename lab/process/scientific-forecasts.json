@@ -917,6 +917,34 @@
       "reported_attempt_ids": [],
       "scope": "Fixed native toy one-step factorization, first registered scoped attempt; older implicit controls not reclassified.",
       "historical_total": null
+    },
+    "cosmology-curved-constraint": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Blind-spot packet named requirement; bounded prior-owner inventory, no exhaustive abandoned-attempt count."
+    },
+    "stable-background": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Blind-spot packet named requirement; bounded prior-owner inventory, no exhaustive abandoned-attempt count.",
+      "pre_inventory_attempt_refs": [
+        "explorations/conditional-build/structural-wave-2026-11-30.md#2-step1"
+      ]
+    },
+    "scalaron-comparator": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Blind-spot packet named requirement; bounded prior-owner inventory, no exhaustive abandoned-attempt count."
+    },
+    "physical-state-constraint-analogue": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Blind-spot packet named requirement; bounded prior-owner inventory, no exhaustive abandoned-attempt count."
+    },
+    "physical-observable-detection": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Blind-spot packet named requirement; bounded prior-owner inventory, no exhaustive abandoned-attempt count."
     }
   },
   "entries": [

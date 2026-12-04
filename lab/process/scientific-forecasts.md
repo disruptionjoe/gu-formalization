@@ -24,6 +24,11 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |observer-agreement-axiom|0|3|UNDETERMINED|
 |self-record-blindspot|0|1|UNDETERMINED|
 |record-coarse-graining|0|1|UNDETERMINED|
+|cosmology-curved-constraint|0|1|UNDETERMINED|
+|stable-background|0|1|UNDETERMINED|
+|scalaron-comparator|0|1|UNDETERMINED|
+|physical-state-constraint-analogue|0|1|UNDETERMINED|
+|physical-observable-detection|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -65,6 +70,11 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |OA2-N|prospective_exploratory|UNDETERMINED / 0.45|UNDETERMINED|0.465000|
 |recursion-selfrecord|prospective_exploratory|ESTABLISHED / 0.65|RULED OUT|1.085000|
 |recursion-coarse|prospective_exploratory|RULED OUT / 0.65|RULED OUT|0.195000|
+|blind-LC|prospective_exploratory|ESTABLISHED / 0.8|pending|unscored|
+|blind-vacuum|prospective_exploratory|UNDETERMINED / 0.5|pending|unscored|
+|blind-scalaron|prospective_exploratory|RULED OUT / 0.65|pending|unscored|
+|blind-topology|prospective_exploratory|UNDETERMINED / 0.5|pending|unscored|
+|blind-time|prospective_exploratory|UNDETERMINED / 0.5|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
