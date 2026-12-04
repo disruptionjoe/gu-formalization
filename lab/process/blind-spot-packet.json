@@ -1,0 +1,17 @@
+{
+  "status": "preregistered",
+  "basis_revision": "14624bd07914ddefd09671086632c604e27d8628",
+  "max_waves": 3,
+  "waves_used": 0,
+  "due_LC": 267,
+  "fixed_tests": {
+    "LC": "Same owned f(R)=bR2-aR+c FLRW extended to q=k/a_s2; qdot=-2Hq, scalar trace equation unchanged. Constraint propagation and constant-F branches; no new action.",
+    "W1": "Growth inventory scoped to held principal/completion domains. Search all finite constant-F homogeneous equilibria of owned positive-reference f(R), rank by owned V and clock H; inspect common paired fermion equations, no guessed condensate. Lower-order does not imply removable. Healthy Starobinsky comparison fixes positive EH and R2, not a sign-tuned GU variant.",
+    "W2": "Primary BF/simplicity, MM and 3DCS sources, type map for five inventory items. Theta degree11, T degree1 retained. No state axiom declared unless concrete native condition and carrier map exists; no test/adoption here.",
+    "W3": "tau[g,gamma;p,q]=integral sqrt(-g(v,v)); curve and endpoints transported under diffeo. First variation fixed probe data and endpoint/curve terms explicit. D1 fixed metric response vs missing coupled metric response separated. Same owned reduced Jordan scalaron, endpoints at fixed Einstein scale-factor values in expanding homogeneous chart; no Einstein metric silently substituted for observed Jordan metric.",
+    "M4": "Preserve weak-field test, trigger stable background plus physical observable.",
+    "M5": "Preserve quantized/PT/Pais-Uhlenbeck comparator, trigger i/ii merge result or stalled axiom program; not run in packet."
+  },
+  "waves": {},
+  "scope": "GU* K95; no SOURCE/ledger/pillar/choice/priority change"
+}

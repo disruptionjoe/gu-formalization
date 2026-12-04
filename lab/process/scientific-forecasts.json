@@ -2178,6 +2178,186 @@
         "timing": "pre-execution",
         "odds_scope": "Operational proposition, no likelihood model: all outcome multipliers1. Selfrecord prior is Joe midpoint despite lead considering counterexample; not retrospective calibration."
       }
+    },
+    {
+      "id": "blind-LC",
+      "kind": "prospective_exploratory",
+      "requirement": "cosmology-curved-constraint",
+      "attempt_id": "blind-LC-fixed",
+      "source": "joe-direct-chat#blind-spot-packet",
+      "recorded_at": "2026-12-04T14:09:01.307933+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "lab/process/blind-spot-packet.json",
+      "statement": "Curved FLRW admits exact constraint propagation and a constant-F family classification in the same owned action.",
+      "condition": "declared packet stage",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Curved FLRW admits exact constraint propagation and a constant-F family classification in the same owned action.",
+        "provenance": {
+          "type": "Joe supplied positive probabilities (.35 midpoint for topology); lead allocated residual probabilities; LC entirely lead. Literature/owners read before registration, no new computation.",
+          "ref": "joe-direct-chat#blind-spot-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test outcomes only; all numerical odds multipliers1 without a likelihood model. No posterior about GU. Attempt counts are bounded known inventory: stable-background includes structural-wave false-vacuum attempt, older proxy attempts uncounted."
+      }
+    },
+    {
+      "id": "blind-vacuum",
+      "kind": "prospective_exploratory",
+      "requirement": "stable-background",
+      "attempt_id": "blind-vacuum-fixed",
+      "source": "joe-direct-chat#blind-spot-packet",
+      "recorded_at": "2026-12-04T14:09:01.307991+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": "lab/process/blind-spot-packet.json",
+      "statement": "At least one owned growing sector has an owned stationary background reached along its growth direction, ranked by owned action/Hamiltonian, on which growth is bounded.",
+      "condition": "declared packet stage",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.35,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.5
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "At least one owned growing sector has an owned stationary background reached along its growth direction, ranked by owned action/Hamiltonian, on which growth is bounded.",
+        "provenance": {
+          "type": "Joe supplied positive probabilities (.35 midpoint for topology); lead allocated residual probabilities; LC entirely lead. Literature/owners read before registration, no new computation.",
+          "ref": "joe-direct-chat#blind-spot-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test outcomes only; all numerical odds multipliers1 without a likelihood model. No posterior about GU. Attempt counts are bounded known inventory: stable-background includes structural-wave false-vacuum attempt, older proxy attempts uncounted."
+      }
+    },
+    {
+      "id": "blind-scalaron",
+      "kind": "prospective_exploratory",
+      "requirement": "scalaron-comparator",
+      "attempt_id": "blind-scalaron-fixed",
+      "source": "joe-direct-chat#blind-spot-packet",
+      "recorded_at": "2026-12-04T14:09:01.308000+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "lab/process/blind-spot-packet.json",
+      "statement": "The leading reduced scalaron matches healthy Starobinsky R+R2 inflation in field content, potential and slow-roll structure.",
+      "condition": "declared packet stage",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.2,
+          "RULED OUT": 0.65,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The leading reduced scalaron matches healthy Starobinsky R+R2 inflation in field content, potential and slow-roll structure.",
+        "provenance": {
+          "type": "Joe supplied positive probabilities (.35 midpoint for topology); lead allocated residual probabilities; LC entirely lead. Literature/owners read before registration, no new computation.",
+          "ref": "joe-direct-chat#blind-spot-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test outcomes only; all numerical odds multipliers1 without a likelihood model. No posterior about GU. Attempt counts are bounded known inventory: stable-background includes structural-wave false-vacuum attempt, older proxy attempts uncounted."
+      }
+    },
+    {
+      "id": "blind-topology",
+      "kind": "prospective_exploratory",
+      "requirement": "physical-state-constraint-analogue",
+      "attempt_id": "blind-topology-fixed",
+      "source": "joe-direct-chat#blind-spot-packet",
+      "recorded_at": "2026-12-04T14:09:01.308006+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "lab/process/blind-spot-packet.json",
+      "statement": "An exact native constraint/state map matches Plebanski, MacDowell-Mansouri or 3D CS gravity selection.",
+      "condition": "declared packet stage",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.35,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.5
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "An exact native constraint/state map matches Plebanski, MacDowell-Mansouri or 3D CS gravity selection.",
+        "provenance": {
+          "type": "Joe supplied positive probabilities (.35 midpoint for topology); lead allocated residual probabilities; LC entirely lead. Literature/owners read before registration, no new computation.",
+          "ref": "joe-direct-chat#blind-spot-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test outcomes only; all numerical odds multipliers1 without a likelihood model. No posterior about GU. Attempt counts are bounded known inventory: stable-background includes structural-wave false-vacuum attempt, older proxy attempts uncounted."
+      }
+    },
+    {
+      "id": "blind-time",
+      "kind": "prospective_exploratory",
+      "requirement": "physical-observable-detection",
+      "attempt_id": "blind-time-fixed",
+      "source": "joe-direct-chat#blind-spot-packet",
+      "recorded_at": "2026-12-04T14:09:01.308012+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "lab/process/blind-spot-packet.json",
+      "statement": "Proper time has an owned coupled metric response that detects at least one D1 growing fermion/principal sector.",
+      "condition": "declared packet stage",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.4,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.5
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Proper time has an owned coupled metric response that detects at least one D1 growing fermion/principal sector.",
+        "provenance": {
+          "type": "Joe supplied positive probabilities (.35 midpoint for topology); lead allocated residual probabilities; LC entirely lead. Literature/owners read before registration, no new computation.",
+          "ref": "joe-direct-chat#blind-spot-packet"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational test outcomes only; all numerical odds multipliers1 without a likelihood model. No posterior about GU. Attempt counts are bounded known inventory: stable-background includes structural-wave false-vacuum attempt, older proxy attempts uncounted."
+      }
     }
   ],
   "abandoned_attempts": [],
