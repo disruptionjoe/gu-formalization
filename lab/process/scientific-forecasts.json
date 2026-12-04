@@ -1762,6 +1762,41 @@
         "odds_scope": "No physical probability update; local symmetrizer exclusion is known-answer control."
       },
       "score_note": "Broad pairing question U; local obstruction does not count as a broad kill. One fixed OA attempt, two scientific waves plus light A0."
+    },
+    {
+      "id": "cosmology-retarded-transfer",
+      "kind": "prospective_exploratory",
+      "requirement": "cosmology",
+      "attempt_id": "cosmology-retarded-transfer",
+      "source": "joe-direct-chat#Go-LC259",
+      "recorded_at": "2026-12-04T13:14:00.642724+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 6,
+      "result_ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+      "statement": "Fixed four-data retarded response of the decaying homogeneous tensor seed has a nonzero growing-mode coefficient under the owned homogeneous scalaron roll, including g=1/2.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Fixed four-data retarded response of the decaying homogeneous tensor seed has a nonzero growing-mode coefficient under the owned homogeneous scalaron roll, including g=1/2.",
+        "provenance": {
+          "type": "lead operational forecast after analytic setup, not blind",
+          "ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Exact reduced coefficient response only; no physical GU probability."
+      }
     }
   ],
   "abandoned_attempts": [],
