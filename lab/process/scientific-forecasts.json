@@ -903,6 +903,10 @@
     "random-data-feasibility": {
       "reported_attempt_ids": [],
       "scope": "Finite coefficient typicality versus physical/random-data PDE transfer. B3 prospective attempt; earlier spectral owners are reused, historical total unknown."
+    },
+    "observer-agreement-axiom": {
+      "reported_attempt_ids": [],
+      "scope": "Fixed OA candidate, owned coefficient gluing versus physical selection. One candidate, staged tests; historical totals unknown."
     }
   },
   "entries": [
@@ -1652,6 +1656,76 @@
         "odds_scope": "Operational finite calculation / transfer custody only; no physical GU probability."
       },
       "score_note": "Operational finite result / transfer availability only; no physical probability update."
+    },
+    {
+      "id": "axiom-OA-A0",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA-fixed",
+      "source": "joe-direct-chat#axiom-program",
+      "recorded_at": "2026-12-04T11:58:14.379745+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "statement": "Literal OA is well typed on the owned finite common-state record cover.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.95,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.04
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Literal OA is well typed on the owned finite common-state record cover.",
+        "provenance": {
+          "type": "lead-agent operational forecast after read-only typing review; not blind",
+          "ref": "joe-direct-chat#axiom-program"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Scoped execution result only; no physical GU probability or source update."
+      }
+    },
+    {
+      "id": "axiom-OA-A1",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA-fixed",
+      "source": "joe-direct-chat#axiom-program",
+      "recorded_at": "2026-12-04T11:58:14.379802+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "statement": "OA on the fixed owned coefficient cover introduces only finitely many adjustable choices beyond owned data.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.08
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "OA on the fixed owned coefficient cover introduces only finitely many adjustable choices beyond owned data.",
+        "provenance": {
+          "type": "lead-agent operational forecast after read-only typing review; not blind",
+          "ref": "joe-direct-chat#axiom-program"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Scoped execution result only; no physical GU probability or source update."
+      }
     }
   ],
   "abandoned_attempts": [],
