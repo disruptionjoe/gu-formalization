@@ -965,6 +965,16 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Prospective scoped operational calculation; predecessor results reused, not independent evidence."
+    },
+    "full-lower-graph": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "New scoped full-completion attempt; predecessor principal-only graph reused."
+    },
+    "full-lower-bounded": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "New scoped full-completion attempt; predecessor principal-only graph reused."
     }
   },
   "entries": [
@@ -2693,6 +2703,78 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "full-lower-graph-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "full-lower-graph",
+      "attempt_id": "full-lower-graph-1",
+      "source": "joe-direct-chat#go-three-wave-full-operator",
+      "recorded_at": "2026-12-04T20:24:02.336941+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The fixed actual John harmonics admit a certified full-lower graph in the declared Sylvester class.",
+      "condition": "Fixed frequencies and full E1920 lower operator.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The fixed actual John harmonics admit a certified full-lower graph in the declared Sylvester class.",
+        "provenance": {
+          "type": "Lead operational forecast before computation; not GU evidence.",
+          "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target; no GU posterior."
+      }
+    },
+    {
+      "id": "full-lower-bounded-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "full-lower-bounded",
+      "attempt_id": "full-lower-bounded-1",
+      "source": "joe-direct-chat#go-three-wave-full-operator",
+      "recorded_at": "2026-12-04T20:24:02.337011+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The full-lower first-order graph response is bounded for all input polarizations in the fixed class.",
+      "condition": "Conditional on an algebraic graph from wave1; no new state restriction.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.2,
+          "RULED OUT": 0.6,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The full-lower first-order graph response is bounded for all input polarizations in the fixed class.",
+        "provenance": {
+          "type": "Lead operational forecast before computation; not GU evidence.",
+          "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target; no GU posterior."
       }
     }
   ],

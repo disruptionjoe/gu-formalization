@@ -1,0 +1,12 @@
+{
+  "status": "preregistered",
+  "basis_revision": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3",
+  "criteria_ref": "lab/process/work-packets/full-john-packet-2026-12-04.md",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "waves_max": 3,
+  "waves_completed": 0,
+  "counter_before": 277,
+  "scope": "Actual linearized A1 coefficient, full frozen completed fermion operator; no coupled source background or physical adoption.",
+  "stages": {}
+}
