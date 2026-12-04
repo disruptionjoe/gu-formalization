@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "basis_revision": "1d10e9f74b2eabfe1582a25d4428e77d401072d4",
+  "basis_revision": "89b22e4189194d06e2584a29f562032451e57c15",
   "scope": "Curated six-pillar x source/class/candidate linked view. Status belongs to cited owners; no scientific verdict promotion, automatic ranking, whole-history coverage or global percentage. Cheapest-next fields are attributed bounded suggestions, not dispatch instructions. Closed means resolved within the cited scope; it does not always mean falsified. Positive fits and remaining source/physical bridges stay explicit.",
   "assumptions_ref": "lab/process/action-constraint-matrix.json#source_relevance_assumption_view.shared_prerequisites",
   "recurring_structural_findings": {
@@ -283,6 +283,16 @@
         "NOT_MODELED_UNDETERMINED": "Full simultaneous natural-lift physical quotient, reduced Omega/chi/charges and positivity; changed weighted branch not attempted.",
         "budget": "Original3/3 plus explicitly authorized additional1/1, both consumed; no adoption."
       }
+    },
+    "fixed_past_intervention_requirements": {
+      "scope": "Conditional-build coefficient diagnostic, not physical causality; T3.",
+      "evidence": [
+        "explorations/conditional-build/causal-admission-interventions-2026-12-03.md"
+      ],
+      "ESTABLISHED": "Native John pair: time-cutoff symbol rank2 requires forcing. Separate CF5 control: fixed full past plus terminal condition permits exactly a codimension1 weighted-moment kernel of future forcing differences.",
+      "RULED_OUT": "No new GU route exclusion; finite nonconstant-envelope homogeneous residual is nonzero in the tested pair.",
+      "NOT_MODELED_UNDETERMINED": "Native joint source/intervention, state/bar selection, measured current and coupled admission domain.",
+      "continuation": "Light04 consumed; physical04 gated on specified native tuple. NextLC at231; no budget reset or adoption."
     }
   },
   "dependencies": [

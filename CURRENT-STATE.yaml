@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 1d10e9f74b2eabfe1582a25d4428e77d401072d4
+revision_basis: 89b22e4189194d06e2584a29f562032451e57c15
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -39822,4 +39822,11 @@ temporal_dilation_quotient_2026_12_03:
   report: explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md
   result: Smooth orbit quotient established; fixed-base native Haar descent and unchanged branch reuse after vertical-density weighting ruled out in class. Full natural-lift gauge and physical-state classification remain UNDETERMINED.
   continuation: Resume existing eligible queue and cadence;02/03 gated; no automatic extra quotient or weighted-background run.
+  source_ledger_pillar_choice_effect: none
+
+causal_admission_interventions_2026_12_03:
+  status: light_dependency_pass_complete
+  report: explorations/conditional-build/causal-admission-interventions-2026-12-03.md
+  result: Native John cutoff requires forcing; CF5 fixed-past allowed futures form a nontrivial moment kernel. Coupled physical admission and causality remain UNDETERMINED.
+  continuation: Next regular dispatch LC at counter231. Priority04 physical test awaits native joint forcing-selection-current-domain tuple; no further arbitrary endpoint controls.02/03 still gated; closed boundary and quotient budgets unchanged.
   source_ledger_pillar_choice_effect: none

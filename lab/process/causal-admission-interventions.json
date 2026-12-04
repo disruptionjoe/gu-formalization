@@ -1,0 +1,39 @@
+{
+  "status": "accepted_internal_T3_diagnostic",
+  "program_target": "LB-CLASS",
+  "basis_revision": "89b22e4189194d06e2584a29f562032451e57c15",
+  "report": "explorations/conditional-build/causal-admission-interventions-2026-12-03.md",
+  "scientific_payload": {
+    "actual_delta": "The two native John quadratures have independent time-symbol images; varying their amplitudes requires forcing. In CF5 the exact fixed-past and fixed-terminal future-forcing space is a nontrivial codimension-one weighted-moment kernel.",
+    "class_covered": "GUstar K95 frozen low-Phi printed connection at kappa12, one owned linear John pair and finite temporal Fourier support through the checked quadratic order; separately the two-coordinate CF5 boundary-selection control. No coupled physical admission theorem.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "The native John coefficient equation and independent-dual CTP grammar do not select coupled source interventions, physical initial-state selection, a physical adjoint or positive state space."
+    },
+    "observer_readout_premise": "No positive global view or autonomous partial view; full past includes hidden state, current may detect kerM.",
+    "property_layer": "Coefficient interventions/current selection; physical admission and positive state space unbuilt.",
+    "outcomes": {
+      "native_cutoff": "ESTABLISHED rank2 time-symbol images, minor96; varying envelopes need forcing.",
+      "control_allowed_future": "ESTABLISHED exact codimension1 weighted-moment kernel, nonzero endpoint-preserving future forcings.",
+      "physical_coupled_causality": "UNDETERMINED; joint forcing, admission, state/bar selection, current and common-domain tuple required."
+    },
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "230->231;LB128->129; nextLC due; boundary3/3 and quotient1/1 unchanged",
+    "next_condition": "Priority04 light dependency pass consumed; no endpoint/control variants. Revive physical test only on a native joint forcing-selection-current-domain tuple. Next regular run is dueLC.",
+    "signature_specific": "Native time-symbol rank checked in K95; product-rule and CF5 control logic general.",
+    "linkage": "Native cutoff residual supplies required forcing shape; CF5 kernel supplies selection constraint in its own control only. Neither transfers to coupled physical law."
+  },
+  "verification": {
+    "tier": "T3",
+    "status": "PASS33_exact_checks_and_certificate_replay",
+    "ceiling": "Finite native symbol and separate finite control, no physical-state or source verdict.",
+    "sha256": {
+      "explorations/conditional-build/causal-admission-interventions-2026-12-03.md": "1f6d6e0efadb328acda8ad713f63a775efc2df09076748a52861b948e4b67efb",
+      "tests/program-focus/causal_admission_interventions_probe.py": "3d7f574b9ed116d3cef0619487699de51c07309c720b26804a66b9be02680041",
+      "lab/process/causal-admission-interventions-certificates.json": "f9553075f2698394326d05438b15af111f9152c5c9e6df0394fae2ee2041fbe6"
+    },
+    "scope_review": "Read-only mathematical reviewer ACCEPT at T3; fixed JSON key replay and Fourier-support wording; no physical promotion.",
+    "routing_scope": "Explicit report classification retained. Existing registry audit rejects paths outside its derived particle-physics scope; no registry or rule change made."
+  }
+}

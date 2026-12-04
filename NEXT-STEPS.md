@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Fixed-past intervention requirements
+
+[Result](explorations/conditional-build/causal-admission-interventions-2026-12-03.md): actual John cutoff residual rank2 requires forcing; CF5 has a nontrivial codimension1 future-forcing kernel preserving the full past and terminal condition.33 exact checks and certificate replay. Physical coupled admission/causality remain UNDETERMINED; no SOURCE/ledger/pillar/choice or priority change. Priority04 light pass consumed; revive on the joint forcing/selection/current/domain tuple. Counter230->231,LB128->129: next regular slot LC. Boundary3/3 and quotient1/1 stay closed.
+
 ## 2026-12-03 — Temporal-dilation quotient test
 
 [Result](explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md): smooth temporal orbit quotient, but native FP slice densities differ. Full14D determinant-weight residual excludes unchanged branch reuse; fixed-clock Gram ranks survive without identical coefficients.49 exact checks, five limited Lean lemmas and three internal reviews. 229->230;LB127->128; additionalB2prime1/1, originalboundary3/3 unchanged. Native Omega/chi, full natural-lift gauge status and positivity remain UNDETERMINED. No SOURCE/ledger/pillar/choice change; no further quotient allowance.

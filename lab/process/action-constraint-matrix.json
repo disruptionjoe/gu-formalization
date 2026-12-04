@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 128,
+      "runs": 129,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 230,
+    "count": 231,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9475,5 +9475,12 @@
     "actual_delta": "Temporal congruence has a smooth free proper quotient, but native fibre-weighted volume does not factor through Haar measure; two FP slices disagree. The invariant vertical-density replacement changes the native stationary equation at leading order.",
     "counter_effect": "229->230;LB127->128; additionalB2prime1/1, originalboundary3/3 unchanged",
     "scope": "No scientific cell, source, ledger or pillar change; conditional-build result only."
+  },
+  "causal_admission_interventions_2026_12_03": {
+    "evidence": "lab/process/causal-admission-interventions.json",
+    "tier": "T3",
+    "actual_delta": "The two native John quadratures have independent time-symbol images; varying their amplitudes requires forcing. In CF5 the exact fixed-past and fixed-terminal future-forcing space is a nontrivial codimension-one weighted-moment kernel.",
+    "counter_effect": "230->231;LB128->129; nextLC due; boundary3/3 and quotient1/1 unchanged",
+    "scope": "No matrix-cell, ledger, source or pillar change."
   }
 }

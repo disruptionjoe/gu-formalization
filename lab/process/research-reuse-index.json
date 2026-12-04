@@ -7556,6 +7556,38 @@
       "reopen_condition_ref": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Fixed-base geometric quotient measure and native own-wedge branch; full joint natural-lift gauge/physical transfer open."
+    },
+    {
+      "id": "causal-admission-interventions-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/causal-admission-interventions-2026-12-03.md",
+      "tested_statement": "The two native John quadratures have independent time-symbol images; varying their amplitudes requires forcing. In CF5 the exact fixed-past and fixed-terminal future-forcing space is a nontrivial codimension-one weighted-moment kernel.",
+      "signature": {
+        "object": "Fixed-past interventions require a forcing and selection map",
+        "carrier": "GUstar K95 frozen low-Phi printed connection at kappa12, one owned linear John pair and finite temporal Fourier support through the checked quadratic order; separately the two-coordinate CF5 boundary-selection control. No coupled physical admission theorem.",
+        "convention": "Native John forcing diagnostic and separate CF5 boundary control; no law imported.",
+        "class": "GUstar K95 frozen low-Phi printed connection at kappa12, one owned linear John pair and finite temporal Fourier support through the checked quadratic order; separately the two-coordinate CF5 boundary-selection control. No coupled physical admission theorem.",
+        "premises": [
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+          "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+          "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+          "explorations/conditional-build/counterfactual-five-2026-12-03.md",
+          "lab/process/protocol-layer-mechanisms-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T3_diagnostic",
+      "status_ref": "lab/process/causal-admission-interventions.json",
+      "source_bridge_ref": "explorations/conditional-build/causal-admission-interventions-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/causal-admission-interventions-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/causal_admission_interventions_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/causal-admission-interventions-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/causal-admission-interventions-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Coefficient interventions/current selection; physical admission and positive state space unbuilt."
     }
   ]
 }

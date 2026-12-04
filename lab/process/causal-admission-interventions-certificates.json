@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "count": 33,
+  "checks": [
+    "native linear John equation",
+    "independent compact time-symbol formula 0",
+    "independent compact time-symbol formula 1",
+    "two time-symbol images independent",
+    "exact native minor",
+    "coefficient Gram only, not energy",
+    "quadrature rotation minor",
+    "cutoff residual zero forces both amplitude derivatives zero",
+    "held frequency strict all19 spatial-support margin",
+    "time-cutoff product rule",
+    "finite first-quadratic temporal jets independent",
+    "nonzero endpoint-preserving future forcing",
+    "forced hidden response",
+    "future bump C2 endpoint 0 jet 0",
+    "future bump C2 endpoint 0 jet 1",
+    "future bump C2 endpoint 0 jet 2",
+    "future bump C2 endpoint 1 jet 0",
+    "future bump C2 endpoint 1 jet 1",
+    "future bump C2 endpoint 1 jet 2",
+    "weighted moment is a boundary derivative",
+    "nonzero admissible control 0",
+    "exact weighted primitive 0",
+    "nonzero admissible control 1",
+    "exact weighted primitive 1",
+    "nonzero admissible control 2",
+    "exact weighted primitive 2",
+    "nonzero admissible control 3",
+    "exact weighted primitive 3",
+    "constant future force moment",
+    "terminal selection control",
+    "current detects hidden initial change",
+    "literal M alone misses hidden initial change",
+    "no positive norm required for coefficient identity"
+  ],
+  "native": {
+    "frequency": {
+      "0": 1,
+      "1": 1,
+      "4": 6
+    },
+    "time_symbol_rank": 2,
+    "minor": "Matrix([[24, 0], [0, 4]])",
+    "minor_determinant": "96",
+    "coefficient_gram": "Matrix([[1152, 0], [0, 23712]])",
+    "spatial_support_margin": 1,
+    "finite_frequency_vandermonde_determinant": "-288"
+  },
+  "control": {
+    "future_response": "t**3*(1 - t)**3",
+    "required_forcing": "r*t**6 - 3*r*t**5 + 3*r*t**4 - r*t**3 - 6*t**5 + 15*t**4 - 12*t**3 + 3*t**2",
+    "allowed_future_condition": "integral_tm^T exp(-r*s) delta_f(s) ds = 0",
+    "codimension": 1
+  },
+  "ceiling": "Native finite homogeneous John quadratures and CF5 finite comparator separately; no coupled physical intervention/selection domain, quantum norm or causal-signalling verdict.",
+  "probe_sha256": "3d7f574b9ed116d3cef0619487699de51c07309c720b26804a66b9be02680041",
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "explorations/conditional-build/native-boundary-causality-2026-12-01.md": "3a4f78ad24cece2954e26ee167411f598f412d6902366b76b86e3d0a28bda650",
+    "explorations/conditional-build/counterfactual-five-2026-12-03.md": "e5008417854503d8b896f9067ccce6f6afd3e187c0d342b8c0aa2a34b8cae636"
+  }
+}
