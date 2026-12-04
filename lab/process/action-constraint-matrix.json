@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 279,
+    "count": 280,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9618,5 +9618,10 @@
     "evidence": "lab/process/full-john-packet.json",
     "result": "ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED.",
     "effect": "LB-CLASS conditional coefficient construction only; no scientific matrix-cell, SOURCE, ledger, pillar, choice or priority effect."
+  },
+  "cosmology_validity_2026_12_04": {
+    "evidence": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+    "result": "ESTABLISHED a35/4 times |epsilon|\u00b3 finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
+    "effect": "LC conditional reduced-model bound only; no matrix-cell effect."
   }
 }

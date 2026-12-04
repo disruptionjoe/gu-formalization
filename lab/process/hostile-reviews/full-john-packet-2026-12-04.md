@@ -20,3 +20,7 @@ The same specialist checked the Hankel/zero-trace proof without assuming diagona
 Correction during review: [V;VA] was not full rank modulo p. The hypothetical all-input visibility argument was withdrawn. The final note leaves particular graph-output and F visibility UNDETERMINED, scores the ambiguously worded graph-response forecast UNDETERMINED (1.04), and does not retype it retrospectively as joint-state boundedness.
 
 A separate exact initial-zero-output argument survives: full output reachability[V,BV], unstable B and spectral separation produce a nonzero positive-half-plane Laplace pole for some input. The reviewer checked the left-eigenvector proof. This is a scoped quantitative diagnostic within the surviving graph construction, not an admission-route or physical-theory kill. No physical detector, full Jordan census, rates or finite-strength asymptotics asserted.
+
+# Due LC — finite-time cosmology control
+
+Read-only T2 specialist independently checked the parameter dictionary a7/9,b2/27,c14/3, potential, g1/2,q153/4 and owned moment z27965/52272. Checked the second-order scalar forced equation and zero initial coefficients. Directed interval residual/initial bounds, Lipschitz6 and the convex tube bootstrap support35/4|epsilon|³ through Einstein cosmic t1/4. Accepted only in the homogeneous leading model; no conformal-time tensor remainder or full14D error claim. The result labels ell=log a_E and its auxiliary norm.

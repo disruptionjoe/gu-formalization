@@ -52,6 +52,10 @@ matrix or bet file. The retired follow-through chain and banner stack are kept a
 
 [stability result](explorations/conditional-build/full-john-stability-2026-12-04.md): ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED. Counter279, LB165; no priority, SOURCE, ledger, pillar or physical choice change. Exact probe and T2 specialist review; [packet](lab/process/full-john-packet.json).
 
+## 2026-12-04 — Local cosmology validity
+
+[Due LC result](explorations/conditional-build/bet-cosmology-validity-2026-12-04.md): ESTABLISHED a35/4 times |epsilon|³ finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED. Counter280, COSMOLOGY19/24, LB165 unchanged. No priority, SOURCE, ledger, pillar or physical choice change.
+
 ## 2026-12-04 — Boundary rank and actual John graph
 
 [Big-wave result](explorations/conditional-build/boundary-admission-wave-2026-12-04.md): ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED. Native rank122850/radical90142; branch-containing trace-family dimension1886484600 per point. Natural odd-plus-radical branch membership holds through h² on the trace-normal face, not the other nine tested normals. Actual A1 first-order principal graphs exist; full-lower residual gamma06=33/2504 in the plus channel. 178 exact checks and two read-only specialists. Counter277, LB163, bets unchanged; no priority, SOURCE, scientific-ledger, pillar or physical choice change. [Evidence](lab/process/boundary-admission-wave.json).

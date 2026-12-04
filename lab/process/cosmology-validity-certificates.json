@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "checks": [
+    "residual Taylor (0, 0)",
+    "residual Taylor (0, 1)",
+    "residual Taylor (0, 2)",
+    "residual Taylor (1, 0)",
+    "residual Taylor (1, 1)",
+    "residual Taylor (1, 2)",
+    "residual Taylor (2, 0)",
+    "residual Taylor (2, 1)",
+    "residual Taylor (2, 2)",
+    "residual Taylor (3, 0)",
+    "residual Taylor (3, 1)",
+    "residual Taylor (3, 2)",
+    "initial Taylor 0",
+    "initial Taylor 1",
+    "initial Taylor 2",
+    "full Friedmann constraint conserved"
+  ],
+  "class": "fixed owned leading homogeneous R+Ricci\u00b2/R\u00b2 reduction, Einstein variables, g1/2 F0=H0=P=1",
+  "potential": "27/8 + 21*exp(-sqrt(3)*psi/3)/4 - 21*exp(-2*sqrt(3)*psi/3)/8",
+  "approximation": [
+    "sqrt(3)*e**2*(7*exp(t/2)/16 - 7*exp(t)/18 - 7*exp(-7*t/2)/144) + e*exp(t/2)",
+    "sqrt(3)*e**2*(7*exp(t/2)/32 - 7*exp(t)/18 + 49*exp(-7*t/2)/288) + e*exp(t/2)/2",
+    "-e**2*exp(t)/16 + 1",
+    "-e**2*(exp(t) - 1)/16 + t"
+  ],
+  "bounds": {
+    "residual_C": 3,
+    "initial_C0": 1,
+    "Lipschitz_L": 6,
+    "exp_L_over4_upper_integer": 5,
+    "K": "35/4",
+    "error_bound": "K*abs(epsilon)^3 for 0<=t<=1/4, |epsilon|<=1/1000",
+    "max_error": "7/800000000",
+    "tube_margin_lower": [
+      "49/500",
+      "99/1000",
+      "99/1000",
+      "749/1000"
+    ],
+    "error_le_epsilon_squared": true
+  },
+  "scope": "No full14D remainder, physical normalization or tensor error theorem; no new action."
+}

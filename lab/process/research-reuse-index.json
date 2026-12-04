@@ -9032,6 +9032,36 @@
       "reopen_condition_ref": "explorations/conditional-build/full-john-stability-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No common coupled source solution, physical norm, detector, positive current or state selection."
+    },
+    {
+      "id": "cosmology-validity-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+      "tested_statement": "ESTABLISHED a35/4 times |epsilon|\u00b3 finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
+      "signature": {
+        "object": "Certified local validity of the reduced scalaron trajectory",
+        "carrier": "Owned leading reduced homogeneous Einstein-variable model at g1/2, normalized F0=H0=P=1, fixed small amplitude and finite interval.",
+        "convention": "Einstein cosmic time; auxiliary coordinate max norm; no physical normalization.",
+        "class": "Owned leading reduced homogeneous Einstein-variable model at g1/2, normalized F0=H0=P=1, fixed small amplitude and finite interval.",
+        "premises": [
+          "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+          "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+          "lab/process/cosmology-validity.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/cosmology-validity.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/cosmology-validity-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_validity_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No14D reduction remainder or full tensor error bound."
     }
   ]
 }

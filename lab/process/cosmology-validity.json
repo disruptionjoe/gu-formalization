@@ -1,5 +1,5 @@
 {
-  "status": "preregistered",
+  "status": "accepted_internal_T2",
   "program_target": "BET-COSMOLOGY",
   "tier": "T2",
   "counter_before": 279,
@@ -24,5 +24,26 @@
   },
   "pass": "interval Taylor residual/initial-error and a Lipschitz bootstrap prove an error bound below tube margin; report separately whether error<=epsilon\u00b2",
   "failure": "exact contradiction of the fixed approximation or bootstrap fails; an insufficient bound is UNDETERMINED, not failure of physics",
-  "limits": "Leading reduced ODE only; no calibrated units,14D completion estimate or full tensor remainder. No new action."
+  "limits": "Leading reduced ODE only; no calibrated units,14D completion estimate or full tensor remainder. No new action.",
+  "outcome": "ESTABLISHED",
+  "actual_delta": "ESTABLISHED a35/4 times |epsilon|\u00b3 finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
+  "report": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+  "counter_after": 280,
+  "budget": "BET-COSMOLOGY19/24",
+  "bounds": {
+    "residual_C": 3,
+    "initial_C0": 1,
+    "Lipschitz_L": 6,
+    "exp_L_over4_upper_integer": 5,
+    "K": "35/4",
+    "error_bound": "K*abs(epsilon)^3 for 0<=t<=1/4, |epsilon|<=1/1000",
+    "max_error": "7/800000000",
+    "tube_margin_lower": [
+      "49/500",
+      "99/1000",
+      "99/1000",
+      "749/1000"
+    ],
+    "error_le_epsilon_squared": true
+  }
 }
