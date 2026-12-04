@@ -7401,6 +7401,36 @@
       "reopen_condition_ref": "explorations/hypothesis-and-test-registry-from-councils-2026-07-21.md",
       "superseded_by": null,
       "scope_note": "Five comparator hypotheses retain UNDETERMINED status; no general discrete symmetry or physical gauge claim."
+    },
+    {
+      "id": "boundary-closed-base-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+      "tested_statement": "Periodic-base lower constraint formula and exact connected fibre-box natural-lift stabilizer; full classification remains open.",
+      "signature": {
+        "object": "Closed spatial base leaves the fibre regulator gate",
+        "carrier": "GU* K95 own-wedge stationary large-|kappa| branch; base R times T3, constant background, native volume on fixed independent-coordinate compact fibre boxes in the owned nonnull witness neighborhood; formal bulk brackets, no chosen trace domain.",
+        "convention": "Native branch and stated reference; no chosen physical boundary rule.",
+        "class": "GU* K95 own-wedge stationary large-|kappa| branch; base R times T3, constant background, native volume on fixed independent-coordinate compact fibre boxes in the owned nonnull witness neighborhood; formal bulk brackets, no chosen trace domain.",
+        "premises": [
+          "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md",
+          "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_scoped_boundary",
+      "status_ref": "lab/process/boundary-closed-base.json",
+      "source_bridge_ref": "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/boundary-closed-base-certificates.json",
+        "Lean/GUFormalization/BoundaryClosedBase.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/boundary_closed_base_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer."
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "status": "accepted_internal_T1_scoped_boundary",
+  "program_target": "LB-CLASS",
+  "basis_revision": "b10916f6f15db3c26c64d496e46818efa934db96",
+  "report": "explorations/conditional-build/boundary-closed-base-2026-12-03.md",
+  "scientific_payload": {
+    "actual_delta": "Periodic-base lower constraint formula and exact connected fibre-box natural-lift stabilizer; full classification remains open.",
+    "class_covered": "GU* K95 own-wedge stationary large-|kappa| branch; base R times T3, constant background, native volume on fixed independent-coordinate compact fibre boxes in the owned nonnull witness neighborhood; formal bulk brackets, no chosen trace domain.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Own-wedge construction is not the printed/completed-fermion system; SC-META-52 does not supply a boundary prescription."
+    },
+    "observer_readout_premise": "No global positive observer or autonomous physical view; no chosen readout.",
+    "property_layer": "Own-wedge bulk/boundary coefficients; no physical quotient or printed/fermion transfer.",
+    "new_physical_choices": 0,
+    "verdict_changes": [],
+    "counter_effect": "225->226; LB124->125; boundary wave1/3",
+    "next_condition": "Continue bounded boundary packet with due LC prior; no extra wave or adopted rule.",
+    "signature_specific": "K95 carrier/branch retained; natural-lift algebra transfers only with its own hypotheses.",
+    "linkage": "Native volume, regulator tangency, action boundary potential and physical-state requirements kept distinct."
+  },
+  "verification": {
+    "tier": "T1",
+    "status": "PASS_scoped_exact_controls_and_internal_review_Lean_algebra",
+    "ceiling": "Finite coefficient/control verification and reviewed written proof; no functional-domain or physical theorem machine-certified.",
+    "sha256": {
+      "explorations/conditional-build/boundary-closed-base-2026-12-03.md": "21a8f0aeef9261a7b7e1b92d97cf802b1ada8e28d136ecd407e56d53ff6f1ccf",
+      "tests/program-focus/boundary_closed_base_probe.py": "345c1093ba71db334a4b8329158dd8d342e84b4d3c84af5aa93e87180d3011c2",
+      "lab/process/boundary-closed-base-certificates.json": "09d27f8701dc4d81a07f9ef62369dfcc07a6a6a6283dea06378b843c57dc58ea",
+      "lab/process/hostile-reviews/2026-12-03-boundary-closed-base-review.md": "196abe9b67dc0983eb53847ae72ed770ea5a7451d9f306faf4c6d9c8172f7e77",
+      "Lean/GUFormalization/BoundaryClosedBase.lean": "56ceb4e62ff3b933274210dc38fd3e16caa4477cd847795c3c83d946a964c6af"
+    }
+  }
+}

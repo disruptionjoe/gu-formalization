@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": [
+    "n3 all Jacobian entries killed",
+    "n3 translations converse",
+    "n3 temporal dilation survives base closure as fibre flux",
+    "n3 tilt face motion",
+    "n4 all Jacobian entries killed",
+    "n4 translations converse",
+    "n4 temporal dilation survives base closure as fibre flux",
+    "n4 tilt face motion",
+    "Fourier boundary endpoints coincide",
+    "full spatial elimination",
+    "exact Omega all terms",
+    "exact chi all lower and spatial feedback",
+    "preservation chi plus Omega theta",
+    "omitting w bracket detected",
+    "omitting spatial feedback detected",
+    "Omega skew"
+  ],
+  "count": 16,
+  "native_box_ranks": {
+    "n3": 9,
+    "n4": 16
+  },
+  "control_Omega": "Matrix([[0, 1/2], [-1/2, 0]])",
+  "ceiling": "Exact native lift algebra and finite canonical controls; actual native lower coefficients and boundary domain not evaluated.",
+  "dependency_sha256": {
+    "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md": "aaefbff77056f4358742e751456cbfa761c12d5f1767bb81407380a369b06be3",
+    "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md": "f1e65ac336c142951a643516f91915ba559a365b1161551d066e8282f2840b94"
+  },
+  "probe_sha256": "345c1093ba71db334a4b8329158dd8d342e84b4d3c84af5aa93e87180d3011c2"
+}

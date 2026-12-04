@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Closed spatial base leaves the fibre regulator gate
+
+[boundary-closed-base](explorations/conditional-build/boundary-closed-base-2026-12-03.md): Periodic-base lower constraint formula and exact connected fibre-box natural-lift stabilizer; full classification remains open. 225->226; LB124->125; boundary wave1/3. Verification: exact controls, internal review and limited Lean algebra. Native physical state, boundary charges and positivity remain UNDETERMINED; no SOURCE, ledger, pillar or choice change.
+
 ## 2026-12-03 — Physics ledger currency, evidence only
 
 [Ledger v0.265](lab/process/conditional-physics-ledger-v0.265.json) · [Audit and non-updates](explorations/conditional-build/conditional-physics-ledger-v0.265.md). Mapped 34 dated result owners and eight process/registry surfaces. Five rows gain scoped evidence: LT-GR1, LT-GR5, LT-GR6b, LT-SM3, LT-SM8. All 88 active targets / 91 records and 33 SAME / 22 DIFFERS / 31 NEEDS / 2 OVER_DETERMINED remain unchanged. Seven LC owners are inventory-only pending the prescribed B rederivation.
