@@ -877,6 +877,18 @@
       "historical_total": null,
       "count_ceiling": "prospective named recomputation attempts only; historical independent checks not censused",
       "missingness": "Earlier replication attempts not reconstructed."
+    },
+    "dilation-status": {
+      "reported_attempt_ids": [
+        "boundary-closed-base",
+        "boundary-regulator",
+        "boundary-phase-space",
+        "temporal-dilation-quotient",
+        "requirements-boundary-traces"
+      ],
+      "historical_total": null,
+      "count_ceiling": "five explicitly linked predecessor reports plus new packet attempts; older/undocumented total unknown",
+      "missingness": "No claim every prior dilation-related subtest was reconstructed."
     }
   },
   "entries": [
@@ -1035,6 +1047,176 @@
       "forecast_commit": "765a095e3",
       "implementation_notes": "One recomputation attempt, expanded to direct stored-output comparisons before closeout; 155 exact assertions are not155 attempts. No failed/abandoned scientific candidate.",
       "attempt_id": "publication-independent-exact-A4"
+    },
+    {
+      "id": "dilation-LC",
+      "kind": "prospective_exploratory",
+      "requirement": "resonance",
+      "attempt_id": "dilation-LC",
+      "statement": "At fixed kappa12, continuous active temporal frequency scaling alone preserves the owned two-input resonant lattice.",
+      "source": "lab/process/work-packets/dilation-status-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:29:46.574292+00:00",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "At fixed kappa12, continuous active temporal frequency scaling alone preserves the owned two-input resonant lattice.",
+        "provenance": {
+          "ref": "joe-direct-chat#dilation-status-packet",
+          "type": "lead-agent operational forecast before calculation"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors: these operational tests have no calibrated likelihood map to H-G/P/B. Do not infer Bayesian evidence from missing realization."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 4
+    },
+    {
+      "id": "dilation-T1",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "dilation-T1",
+      "statement": "A defined full native presymplectic contraction can classify temporal dilation on an owned admitted solution/trace domain.",
+      "source": "lab/process/work-packets/dilation-status-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:29:46.574292+00:00",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.85
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A defined full native presymplectic contraction can classify temporal dilation on an owned admitted solution/trace domain.",
+        "provenance": {
+          "ref": "joe-direct-chat#dilation-status-packet",
+          "type": "lead-agent operational forecast before calculation"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors: these operational tests have no calibrated likelihood map to H-G/P/B. Do not infer Bayesian evidence from missing realization."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 6
+    },
+    {
+      "id": "dilation-T2",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "dilation-T2",
+      "statement": "Full native temporal-dilation charge and its integrability/conservation can be evaluated on the owned solution family.",
+      "source": "lab/process/work-packets/dilation-status-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:29:46.574292+00:00",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.9
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Full native temporal-dilation charge and its integrability/conservation can be evaluated on the owned solution family.",
+        "provenance": {
+          "ref": "joe-direct-chat#dilation-status-packet",
+          "type": "lead-agent operational forecast before calculation"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors: these operational tests have no calibrated likelihood map to H-G/P/B. Do not infer Bayesian evidence from missing realization."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 7
+    },
+    {
+      "id": "dilation-T3",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "dilation-T3",
+      "statement": "The action-derived reduced phase-space measure supplies a native two-fibre-slice comparison.",
+      "source": "lab/process/work-packets/dilation-status-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:29:46.574292+00:00",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.8
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The action-derived reduced phase-space measure supplies a native two-fibre-slice comparison.",
+        "provenance": {
+          "ref": "joe-direct-chat#dilation-status-packet",
+          "type": "lead-agent operational forecast before calculation"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors: these operational tests have no calibrated likelihood map to H-G/P/B. Do not infer Bayesian evidence from missing realization."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 8
+    },
+    {
+      "id": "dilation-T4",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "dilation-T1",
+      "statement": "Specified geometric proper-time ratios are invariant under simultaneous natural base/fibre temporal transport.",
+      "source": "lab/process/work-packets/dilation-status-2026-12-03.md",
+      "recorded_at": "2026-12-04T03:29:46.574292+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Specified geometric proper-time ratios are invariant under simultaneous natural base/fibre temporal transport.",
+        "provenance": {
+          "ref": "joe-direct-chat#dilation-status-packet",
+          "type": "lead-agent operational forecast before calculation"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Neutral planning factors: these operational tests have no calibrated likelihood map to H-G/P/B. Do not infer Bayesian evidence from missing realization."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 8
     }
   ],
   "abandoned_attempts": [],
@@ -1043,5 +1225,31 @@
     "B1": "GATED: requirements4/4 exhausted, native Omega/chi incomplete. No budget reset. Containing-family arithmetic may be reused but joint intersection not classified.",
     "B2": "QUEUED after due LC and packets; 16 factorial cells must be declared, shape-lower removal is not II removal, F4 requires actions/branches, random baseline ensemble/norm not selected.",
     "B3": "QUEUED after due LC; must declare measure/topology and relation to CW plus lower completion. No canonical random-data measure currently selected."
-  }
+  },
+  "hypothesis_forecasts": [
+    {
+      "id": "dilation-status-Joe",
+      "registered_at": "2026-12-04T03:29:46.574292+00:00",
+      "provenance": "joe-direct-chat#dilation-status-packet",
+      "hypotheses": {
+        "H-G": "pure gauge with derived missing ingredient",
+        "H-P": "physical conserved bulk charge",
+        "H-B": "bulk gauge with integrable conserved boundary charge",
+        "INCONCLUSIVE": "packet does not classify"
+      },
+      "probabilities": {
+        "H-G": 0.3,
+        "H-P": 0.2,
+        "H-B": 0.4,
+        "INCONCLUSIVE": 0.1
+      },
+      "scope": "Joe supplied hypotheses; operational packet-resolution scoring distinguished from physical-truth scoring. Not exhaustive ontologies; non-symmetry/nonintegrable cases are recorded explicitly under inconclusive.",
+      "actual_packet_outcome": null,
+      "operational_brier_score": null,
+      "physical_truth_score": null,
+      "posterior_probabilities": null,
+      "posterior_note": "No likelihood model supplied; no automated Bayesian update.",
+      "test_evidence": {}
+    }
+  ]
 }
