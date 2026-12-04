@@ -1951,6 +1951,78 @@
         "timing": "pre-execution",
         "odds_scope": "Operational test only. D1 E=visible-to-some,R=invisible-to-all,U=undetermined; no physical GU posterior."
       }
+    },
+    {
+      "id": "oa2-interface-readout",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA2-fixed",
+      "source": "joe-direct-chat#OA2-interface-addendum",
+      "recorded_at": "2026-12-04T13:33:43.876705+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "statement": "At least one named owned D1 readout is defined as a causal-region interface or boundary-charge readout, rather than only a coefficient task map.",
+      "condition": "D1 addendum inventory",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.5,
+          "RULED OUT": 0.4,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "At least one named owned D1 readout is defined as a causal-region interface or boundary-charge readout, rather than only a coefficient task map.",
+        "provenance": {
+          "type": "Joe positive prior; lead residual split explicitly declared before inventory",
+          "ref": "joe-direct-chat#OA2-interface-addendum"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational inventory/conditional test; no posterior about physical H-INTERFACE."
+      }
+    },
+    {
+      "id": "oa2-interface-single-rule",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA2-fixed",
+      "source": "joe-direct-chat#OA2-interface-addendum",
+      "recorded_at": "2026-12-04T13:33:43.876760+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered_conditional",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "statement": "A well-typed owned interface condition simultaneously supplies admission, boundary law and binding selection.",
+      "condition": "only if OA2 welltyped",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.2,
+          "RULED OUT": 0.2,
+          "UNDETERMINED": 0.6
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A well-typed owned interface condition simultaneously supplies admission, boundary law and binding selection.",
+        "provenance": {
+          "type": "Joe positive prior; lead residual split explicitly declared before inventory",
+          "ref": "joe-direct-chat#OA2-interface-addendum"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational inventory/conditional test; no posterior about physical H-INTERFACE."
+      }
     }
   ],
   "abandoned_attempts": [],

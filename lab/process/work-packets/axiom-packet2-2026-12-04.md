@@ -16,3 +16,6 @@ Joe direct: newattempt2, max4waves; no OA1 reset. LC cadence unchanged. Physical
 |4|D4 overlap/boundary relation|Gated until OA2welltyped|
 
 D1 probabilities invisible/somevisible/U=.30/.50/.20. OA2positive .30 and D4positive .30 fromJoe; residual three-state splits and D3vector supplied bylead, explicit in forecastledger. Gated tests remain unscored. New physical-state attempt count2; original OA1 selection failure and broadpairing question retained separately. No axiom adopted, actual choicebudget0.
+
+## Interface addendum, before its checks
+D1 classifies coefficient vs causal-overlap/interface vs boundary-charge maps from definitions. D3 checks restricted Witten feasibility on the explicitly named available domain. D4 tests one rule for admission/boundary/binding only if OA2 is typed. H-INTERFACE remains a separate hypothesis. Two new forecasts are preregistered; conditional D4 remains unscored if gated. No new wave or adopted choice.

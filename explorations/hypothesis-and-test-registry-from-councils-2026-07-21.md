@@ -735,3 +735,13 @@ Hypothesis: a specified native gluing problem singles out four observed dimensio
 ### NI10 — Rate–load feedback law (W3-d = task E)
 
 Hypothesis: a native lapse/trace constraint ties rate to action-derived local energy/stress, with congestion control as comparator. **Trigger:** evaluated lapse/mixed Omega/chi and boundary-compatible physical density dictionary. **Test:** report the actual relation or gauge freedom; retain trace's split between lapse and spatial blocks. **Kill:** no such relation in the declared completed class or only an imposed controller. **Now:** UNDETERMINED; merged with task E, no separate run or feedback law.
+
+## H-INTERFACE — interface-invariant hypothesis (2026-12-04)
+
+**Status: UNDETERMINED; GU* K95 comparator hypothesis, not adopted.** Region-internal tilt/lapse descriptive freedom may be gauge-like; physical content may consist of interface/boundary invariants. Candidate unification: physical-state admission, boundary/corner law and positivity may be supplied by a single interface rule, with binding selection checked separately. Sharded cross-region invariants, GR boundary charges/positive-energy methods, no-signalling, holographic bounds and structural realism are typed comparators, not evidence or imported laws.
+
+**Tests:** [OA2 packet](../lab/process/work-packets/axiom-packet2-2026-12-04.md), D1 interface classification, D3 restricted Witten feasibility, D4 single-rule comparison. No additional waves. Readouts are classified by their owned maps, not by the word “shared.” If none is an interface readout, the physical hypothesis stays UNDETERMINED.
+
+**Kill conditions in a typed tested class:** growing sectors visible to an actual interface-type readout; OA2 merge demonstrably not boundary-only; restricted boundary positivity fails on a specified admitted class. Mere coefficient visibility, missing update maps or unavailable charge-spinor bridge do not instantiate these kills.
+
+**Revival inputs:** native causal local record-update/overlap maps; common admitted state and boundary-charge domain; physical charge-spinor/current map. Forecasts registered prospectively (.5 interface inventory positive; .2 single-rule positive), no new physical-state attempt beyond OA2 and no grade or choice-budget change.
