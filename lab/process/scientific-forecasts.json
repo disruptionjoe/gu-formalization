@@ -895,6 +895,10 @@
       "historical_total": null,
       "count_ceiling": "New focused identity attempt; related source/action studies not exhaustively inventoried.",
       "missingness": "No complete historic action-transgression attempt census."
+    },
+    "mass-gap-nonlinear-bridge": {
+      "reported_attempt_ids": [],
+      "scope": "Prospective off-shell/nonlinear bridge from the complete two-phase lattice. Earlier resonant and packet work linked in reports, not retrospectively reforecast; older total UNDETERMINED."
     }
   },
   "entries": [
@@ -1536,6 +1540,41 @@
       "attempt_count_at_registration": 13,
       "result_ref": "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md",
       "score_note": "Operational formal-orderh persistence only; full native dilation remains UNDETERMINED, no physical posterior."
+    },
+    {
+      "id": "mass-gap-offshell-corrector",
+      "kind": "prospective_exploratory",
+      "requirement": "mass-gap-nonlinear-bridge",
+      "attempt_id": "mass-gap-offshell-corrector",
+      "statement": "The owned two-phase integer lattice admits a unique full-carrier nonresonant quadratic correction with a finite polynomial regularity-loss bound, including zero frequency.",
+      "source": "joe-direct-chat#go-after-metric-completion",
+      "recorded_at": "2026-12-04T05:24:27.981244+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Controlled nonresonant corrector at quadratic order, not a nonlinear approximation theorem",
+        "provenance": {
+          "type": "lead-agent operational preregistration",
+          "ref": "joe-direct-chat#go-after-metric-completion"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational result only; no physical GU odds update."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md"
     }
   ],
   "abandoned_attempts": [],
