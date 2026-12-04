@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 235,
+    "count": 236,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9497,5 +9497,11 @@
     "max_waves": 4,
     "actual_delta": "All six declared Clifford/shape variants retain negative principal squares and a repair-image separator; switching off the shape lower removes that defect but not the principal obstruction. The native action split does not transfer without its branch and boundary hypotheses.",
     "scope": "No matrix-cell, SOURCE, ledger, pillar or adopted choice change."
+  },
+  "physical_descent_wave_2026_12_03": {
+    "evidence": "lab/process/physical-descent.json",
+    "runs": 1,
+    "budget": 3,
+    "scope": "LC first result nonabsorbed; B results independently derived; no scientific cell, SOURCE/ledger/pillar or choice change."
   }
 }

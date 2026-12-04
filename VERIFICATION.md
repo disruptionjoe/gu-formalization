@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Physical descent test 1
+
+[Result](explorations/conditional-build/local-readout-order-2026-12-03.md): Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy. [Wave](lab/process/physical-descent.json), [requirements](docs/positivity-physical-state-requirements.md). Exact finite tests, limited5-lemma Lean and scoped T1 reviews; no formal PDE certification. Counter236; BET-2PLUS1 15/24, nonabsorbed LC. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.
+
 ## 2026-12-03 — Learning packet wave 3
 
 [Result](explorations/conditional-build/learning-operator-universality-2026-12-03.md): All six declared Clifford/shape variants retain negative principal squares and a repair-image separator; switching off the shape lower removes that defect but not the principal obstruction. The native action split does not transfer without its branch and boundary hypotheses. Exact shared-harness checks, limited Lean certificate and T1 review are linked in the result. [Requirements](docs/positivity-physical-state-requirements.md). Scientific counter235, LB132; no old-budget reset, SOURCE/ledger/pillar/choice change.

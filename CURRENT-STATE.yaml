@@ -6,6 +6,7 @@ program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
+  - lab/process/work-packets/physical-descent-wave-2026-12-03.md
   - lab/process/work-packets/learning-packet-2026-12-03.md
   - lab/process/work-packets/boundary-program-2026-12-03.md
   - lab/process/work-packets/regular-run-priorities-2026-12-03.md
@@ -39855,4 +39856,9 @@ learning_packet_2026_12_03:
   evidence: lab/process/learning-packet.json
   requirements: docs/positivity-physical-state-requirements.md
   max_waves: 4
+  source_ledger_pillar_choice_effect: none
+
+physical_descent_wave_2026_12_03:
+  evidence: lab/process/physical-descent.json
+  requirements: docs/positivity-physical-state-requirements.md
   source_ledger_pillar_choice_effect: none

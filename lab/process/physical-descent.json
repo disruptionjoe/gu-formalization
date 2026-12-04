@@ -1,0 +1,44 @@
+{
+  "status": "active_bounded_wave",
+  "basis_revision": "c02657256c775d41645a5d936c4ea075ea033691",
+  "max_scientific_runs": 3,
+  "results": [
+    {
+      "wave": 1,
+      "target": "BET-2PLUS1",
+      "report": "explorations/conditional-build/local-readout-order-2026-12-03.md",
+      "tier": "T1",
+      "status": "accepted_internal_at_scope",
+      "actual_delta": "Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy.",
+      "class_covered": "Fixed observed section; analytic first-order system solved for base time; arbitrary initial normal/tangential jets; finite differential readout; finite first-order-in-time base evolution; noncharacteristic normal symbol on an open cone. Native K95 and toy9 premises checked.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Held completed K95 equation and selected printed John coefficient are repo constructions. Source supplies no common physical state, adjoint, boundary or norm selection."
+      },
+      "verification": {
+        "exact": "tests/program-focus/physical_descent_probe.py",
+        "certificate": "lab/process/physical-descent-certificates.json",
+        "lean": "Lean/GUFormalization/PhysicalDescent.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-physical-descent-review.md"
+      },
+      "counter_effect": "235->236",
+      "physical_choices": 0
+    }
+  ],
+  "scientific_payload": {
+    "actual_delta": "Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy.",
+    "class_covered": "Fixed observed section; analytic first-order system solved for base time; arbitrary initial normal/tangential jets; finite differential readout; finite first-order-in-time base evolution; noncharacteristic normal symbol on an open cone. Native K95 and toy9 premises checked.",
+    "source_bridge": {
+      "status": "conditional",
+      "reason": "Held completed K95 equation and selected printed John coefficient are repo constructions. Source supplies no common physical state, adjoint, boundary or norm selection."
+    },
+    "linkage": "Same native symbol supplies finite-jet dependence, real-spectrum descent exclusion and auxiliary positive principal norm; actual A1 vertex tests separate-domain composition. No physical norm/admission/current chosen.",
+    "outcomes": {
+      "ESTABLISHED": "Exact operator identities and written theorems within each result class.",
+      "RULED_OUT": "Only unrestricted finite local closures/positive descents and the specified independent spectral product domain.",
+      "UNDETERMINED": "Constraint-derived or interaction-dependent joint domain, physical current and boundary realization; native Omega/chi still uncomputed."
+    },
+    "requirements": "docs/positivity-physical-state-requirements.md",
+    "close_match": "Standard jet hierarchy, spectral separation and nonlocal ultrahyperbolic admission; no novelty claim for generic lemmas."
+  }
+}

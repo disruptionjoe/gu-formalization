@@ -7714,6 +7714,36 @@
       "reopen_condition_ref": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Physical boundary/state/positivity remain UNDETERMINED."
+    },
+    {
+      "id": "local-readout-order-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/local-readout-order-2026-12-03.md",
+      "tested_statement": "Every finite normal-jet linear readout with autonomous finite base evolution is zero on unrestricted analytic completed data in the declared noncharacteristic class. Moving coefficients do not close the normal-jet hierarchy.",
+      "signature": {
+        "object": "Finite normal jets cannot close an unrestricted section readout",
+        "carrier": "Fixed observed section; analytic first-order system solved for base time; arbitrary initial normal/tangential jets; finite differential readout; finite first-order-in-time base evolution; noncharacteristic normal symbol on an open cone. Native K95 and toy9 premises checked.",
+        "convention": "GU* K95; unrestricted vs restricted domains explicitly separated.",
+        "class": "Fixed observed section; analytic first-order system solved for base time; arbitrary initial normal/tangential jets; finite differential readout; finite first-order-in-time base evolution; noncharacteristic normal symbol on an open cone. Native K95 and toy9 premises checked.",
+        "premises": [
+          "explorations/conditional-build/source-action-slice-completion-2026-11-25.md",
+          "explorations/conditional-build/eve-causal-fg-2026-12-03.md",
+          "explorations/conditional-build/learning-operator-universality-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/physical-descent.json",
+      "source_bridge_ref": "explorations/conditional-build/local-readout-order-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/physical-descent-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/physical_descent_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/local-readout-order-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/local-readout-order-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No physical state, current, boundary or SOURCE selection."
     }
   ]
 }
