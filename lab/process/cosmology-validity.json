@@ -1,0 +1,28 @@
+{
+  "status": "preregistered",
+  "program_target": "BET-COSMOLOGY",
+  "tier": "T2",
+  "counter_before": 279,
+  "basis": "owned leading reduced homogeneous Einstein-scalar equations; no14D remainder owner",
+  "criterion": "A certified finite-time error bound validates the second-order homogeneous approximation in the declared owned leading reduced model, on t in[0,1/4], |epsilon|<=1/1000.",
+  "fixed_class": {
+    "g": "1/2",
+    "F0": "1",
+    "H0": "1",
+    "P": "1",
+    "q": "153/4",
+    "a": "119/153",
+    "b": "34/459",
+    "c": "238/51",
+    "potential": "27/8+21/4 exp(-psi/sqrt3)-21/8 exp(-2psi/sqrt3)",
+    "ode": "psi_dot=v; v_dot=-3Hv-Vprime(psi); H_dot=-v\u00b2/4; ell_dot=H",
+    "initial": "psi=epsilon,v=epsilon/2,ell=0,H=positive sqrt((epsilon\u00b2/8+V(epsilon))/6)",
+    "interval": "0<=t<=1/4; |epsilon|<=1/1000",
+    "tube": "|psi|,|v|<=1/10; |H-1|<=1/10; |ell|<=1",
+    "norm": "auxiliary max coordinate norm only",
+    "approximation": "Taylor expansion through epsilon\u00b2, coefficients solved from same ODE/initial data, never tuned"
+  },
+  "pass": "interval Taylor residual/initial-error and a Lipschitz bootstrap prove an error bound below tube margin; report separately whether error<=epsilon\u00b2",
+  "failure": "exact contradiction of the fixed approximation or bootstrap fails; an insufficient bound is UNDETERMINED, not failure of physics",
+  "limits": "Leading reduced ODE only; no calibrated units,14D completion estimate or full tensor remainder. No new action."
+}

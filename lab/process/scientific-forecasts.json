@@ -975,6 +975,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "New scoped full-completion attempt; predecessor principal-only graph reused."
+    },
+    "cosmology-validity": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "New declared scoped attempt, no GU posterior."
     }
   },
   "entries": [
@@ -2772,6 +2777,42 @@
         "provenance": {
           "type": "Lead operational forecast before computation; not GU evidence.",
           "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target; no GU posterior."
+      }
+    },
+    {
+      "id": "cosmology-validity-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "cosmology-validity",
+      "attempt_id": "cosmology-validity-1",
+      "source": "joe-direct-chat#full-john-wave-and-due-LC",
+      "recorded_at": "2026-12-04T20:50:00.920109+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "A certified finite-time error bound validates the second-order homogeneous approximation in the declared owned leading reduced model, on t in[0,1/4], |epsilon|<=1/1000.",
+      "condition": "owned leading reduced homogeneous Einstein-scalar equations; no14D remainder owner",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A certified finite-time error bound validates the second-order homogeneous approximation in the declared owned leading reduced model, on t in[0,1/4], |epsilon|<=1/1000.",
+        "provenance": {
+          "type": "Lead operational forecast before computation; not GU evidence.",
+          "ref": "lab/process/cosmology-validity.json"
         },
         "timing": "pre-execution",
         "odds_scope": "Operational target; no GU posterior."
