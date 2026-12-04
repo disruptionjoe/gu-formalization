@@ -32,3 +32,9 @@ ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output r
 ## stability return
 
 ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED. [Report](../../../explorations/conditional-build/full-john-stability-2026-12-04.md). Counter279/LB165. No SOURCE/ledger/priority/choice effect.
+
+## Wave3 fixed equation before computation
+
+Wave1 algebraic graph survived; wave2 particular-output boundedness remains UNDETERMINED. After dueLC280, use the SAME single real A1 history T±=(12-P(±ip))beta/2. Compute its native frozen printed quadratic forcing Q_r=sum_(s+u=r)Phi(T_s wedge T_u), r=0,+2,-2. Solve (12+P(ir p))T2_r=-Q_r using the owned polynomial inverse, or report exact compatibility if singular. Do not import the three unrelated phase-pair corrections.
+
+Central input x is the actual k Fourier coefficient (embedding identity, H0=0), so the native second-order reduced generator is forced to be G2=W0+V_+H_-+V_-H_+, where W_r is the completed-fermion insertion of T2_r. This is a coordinate normalization, not selection of a state or a fitted frequency. Side equations are i(2s)H2_s+H2_s A-B2_s H2_s=W_(2s)+V_s H_s, B2_s=-iN(k+2s p_sp)+L. Test each on the full generated coordinate support; a nonzero resultant certifies the implicit exact solution. Retain all L. Success: connection residual vanishes through order2 and second-harmonic Sylvester maps invertible; give the forced central-feedback formula without asserting its coefficients evaluated or nonzero. Failure: exact unsatisfied compatibility in this fixed expansion. UNDETERMINED: certificate/input unavailable. No claim of unchanged reduced dynamics, all-order graph, uniform fixed-strength stability or physical real-form descent. Forecast E/R/U=.65/.15/.20, new named next-order attempt1. No new background or action.

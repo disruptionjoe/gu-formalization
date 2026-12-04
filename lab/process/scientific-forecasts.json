@@ -980,6 +980,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "New declared scoped attempt, no GU posterior."
+    },
+    "full-john-next-order": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "New same-history second-order attempt; no GU posterior."
     }
   },
   "entries": [
@@ -2813,6 +2818,42 @@
         "provenance": {
           "type": "Lead operational forecast before computation; not GU evidence.",
           "ref": "lab/process/cosmology-validity.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target; no GU posterior."
+      }
+    },
+    {
+      "id": "full-john-next-order-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "full-john-next-order",
+      "attempt_id": "full-john-next-order-1",
+      "source": "joe-direct-chat#three-wave-full-john",
+      "recorded_at": "2026-12-04T20:53:21.470664+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+      "condition": "Wave1 full graph, same real A1 connection, actual quadratic printed equation, central coordinate identity.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+        "provenance": {
+          "type": "Lead operational forecast before computation; not GU evidence.",
+          "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
         },
         "timing": "pre-execution",
         "odds_scope": "Operational target; no GU posterior."
