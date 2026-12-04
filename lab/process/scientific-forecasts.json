@@ -2494,6 +2494,42 @@
         "timing": "pre-execution",
         "odds_scope": "Operational resolution only; multipliers1 without likelihood model; no GU posterior. Counts scoped to recorded nonlinear bridge / physical-observable attempts; older totals unknown."
       }
+    },
+    {
+      "id": "factorial-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "geometry-universality",
+      "attempt_id": "factorial-fixed16",
+      "source": "joe-direct-chat#statistical-B2-and-go",
+      "recorded_at": "2026-12-04T15:29:17.568266+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Deleting the southeast arrow preserves the existing negative-direction principal obstruction and nonzero shape defect in the declared factorial controls.",
+      "condition": "Declared faithful regular9D symbols, consistent c-dependent time inverse; no physical action or state inference.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Deleting the southeast arrow preserves the existing negative-direction principal obstruction and nonzero shape defect in the declared factorial controls.",
+        "provenance": {
+          "type": "Lead planning judgment before computation, not lens evidence.",
+          "ref": "lab/process/work-packets/factorial-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational resolution only; multipliers1 without likelihood model; no GU posterior. Counts scoped to recorded nonlinear bridge / physical-observable attempts; older totals unknown."
+      }
     }
   ],
   "abandoned_attempts": [],

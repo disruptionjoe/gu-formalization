@@ -1,0 +1,9 @@
+{
+  "status": "preregistered",
+  "basis_revision": "8c647c728191ab054f4ae8ef7aca98ba36b2161e",
+  "criteria_ref": "lab/process/work-packets/factorial-2026-12-04.md",
+  "target": "LB-CLASS",
+  "tier": "T2",
+  "counter_before": 274,
+  "scope": "Declared SE-principal completion control; unspecified independent lower-completion factor U. No SOURCE/ledger/pillar/choice/priority change."
+}
