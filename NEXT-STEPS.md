@@ -32,6 +32,10 @@ matrix or bet file. The retired follow-through chain and banner stack are kept a
 
 [Result](explorations/conditional-build/oa2-nested-2026-12-04.md): UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control. [Evidence](lab/process/recursion-tests.json). Tier T3; counter265, LB154. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Recursion S
+
+[Result](explorations/conditional-build/self-record-blindspot-2026-12-04.md): RULED OUT the representation-only universal blind-kernel claim: a complete injective record can contain a code for its own map. OVST excludes universal valuation enumeration, not injective state records. [Evidence](lab/process/recursion-tests.json). Tier T1; counter266, LB155. No SOURCE/ledger/pillar/choice or priority change.
+
 ## 2026-12-04 — OA2 wave 3
 
 [Result](explorations/conditional-build/oa2-lyapunov-2026-12-04.md): UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied. [Packet evidence](lab/process/oa2-detectability.json). T3 owner-definition audit; no new no-go or physical interpretation. Counter263/LB153; LC next; D4 dependency-gated. No SOURCE/ledger/pillar/choice or priority-policy change.

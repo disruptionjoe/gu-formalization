@@ -14,7 +14,27 @@
       ],
       "native_OA2_N": "UNDETERMINED: no owned causal access event tstar, independent-write instruments or causal overlap merge supplied.",
       "control_scope": "Common-state record and delayed-copy identities only; no independently formed causal records or LF experiment."
+    },
+    "selfrecord": {
+      "status": "PASS",
+      "checks": 11,
+      "check_names": [
+        "state recovery",
+        "self code decodes actual map",
+        "self record injective",
+        "all binary state tasks factor",
+        "all 16 Boolean diagonal exclusions",
+        "16 record-task factorization tests",
+        "linear metadata control left inverse",
+        "linear metadata control kernel zero",
+        "arbitrary linear dynamics descends",
+        "task blindspot witness",
+        "refinement removes this blindspot"
+      ],
+      "representation_only_claim": "RULED OUT",
+      "universal_valuation_claim": "Standard diagonal exclusion; does not imply state-record collision.",
+      "scope": "Finite exact controls and arbitrary 2x2 linear dynamics; no physical observer, universal valuation closure or capacity restriction."
     }
   },
-  "probe_sha256": "ff6a2b5b65dce28902c58ed8d58d3bf54a4d3590297683404039c6be714e14ea"
+  "probe_sha256": "e3297d0e4fd6961dd944e7a6c946b14f6ffd0965162364ab30b776f4fb70152e"
 }

@@ -44,6 +44,13 @@
       "outcome": "UNDETERMINED",
       "actual_delta": "UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control.",
       "counter_after": 265
+    },
+    "S": {
+      "report": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
+      "tier": "T1",
+      "outcome": "RULED OUT",
+      "actual_delta": "RULED OUT the representation-only universal blind-kernel claim: a complete injective record can contain a code for its own map. OVST excludes universal valuation enumeration, not injective state records.",
+      "counter_after": 266
     }
   },
   "scope": "No physical adoption, SOURCE/ledger/pillar/priority change"

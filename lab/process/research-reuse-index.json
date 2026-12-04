@@ -8603,6 +8603,36 @@
       "reopen_condition_ref": "explorations/conditional-build/oa2-nested-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
+    },
+    {
+      "id": "self-record-blindspot-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
+      "tested_statement": "RULED OUT the representation-only universal blind-kernel claim: a complete injective record can contain a code for its own map. OVST excludes universal valuation enumeration, not injective state records.",
+      "signature": {
+        "object": "Self-record representation does not force a blind kernel",
+        "carrier": "GU-independent set maps with fixed decoded self-code; finite two-state and rational linear controls. No universal valuation enumeration or bounded observer capacity assumed.",
+        "convention": "Declared finite controls, owned maps; no causal instrument or physical state invented.",
+        "class": "GU-independent set maps with fixed decoded self-code; finite two-state and rational linear controls. No universal valuation enumeration or bounded observer capacity assumed.",
+        "premises": [
+          "papers/published/observer-value-selection-theorem/observer-value-selection-theorem-2026-07-11.md",
+          "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+          "lab/process/recursion-tests.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/recursion-tests.json",
+      "source_bridge_ref": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/recursion-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/recursion_tests_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
     }
   ]
 }

@@ -161,3 +161,7 @@ H-INTERFACE is preserved, not tested to a physical verdict. D4/single-rule compa
 ## OA2-N nesting (2026-12-04)
 
 [New attempt3](../explorations/conditional-build/oa2-nested-2026-12-04.md): UNDETERMINED. Nesting specifies an access order but current task maps do not define independent causal writes, transfer event/persistence or overlap merge. Delayed common-state copies still glue automatically; no growing-sector exclusion or local-friendliness assumption violation is established. Axiom packet2 is now4/4 used; original D4 remains unexecuted, no budget reset. Required physical-state/current/boundary inputs unchanged.
+
+## Self-record countermodel (2026-12-04)
+
+[Self-code test](../explorations/conditional-build/self-record-blindspot-2026-12-04.md): RULED OUT the claim that merely representing one's own record map forces a nontrivial irreducible kernel. A left-invertible self-coded record is an exact countermodel; the standard OVST diagonal exclusion concerns universal valuation enumeration, not state-record injectivity. Physical self-access restrictions remain UNDETERMINED. No positivity, boundary or causal-write input is supplied by self-reference alone. No positive theorem is submitted to Drafting Factory.
