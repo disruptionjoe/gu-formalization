@@ -19,7 +19,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |certificate-reliability|0|1|UNDETERMINED|
 |dilation-status|5|8|UNDETERMINED|
 |action-reconstruction|0|1|UNDETERMINED|
-|mass-gap-nonlinear-bridge|0|1|UNDETERMINED|
+|mass-gap-nonlinear-bridge|0|2|UNDETERMINED|
 |random-data-feasibility|0|1|UNDETERMINED|
 |observer-agreement-axiom|0|3|UNDETERMINED|
 |self-record-blindspot|0|1|UNDETERMINED|
@@ -28,7 +28,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |stable-background|0|1|UNDETERMINED|
 |scalaron-comparator|0|1|UNDETERMINED|
 |physical-state-constraint-analogue|0|1|UNDETERMINED|
-|physical-observable-detection|0|1|UNDETERMINED|
+|physical-observable-detection|0|2|UNDETERMINED|
 
 ## Forecasts
 
@@ -75,6 +75,8 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |blind-scalaron|prospective_exploratory|RULED OUT / 0.65|RULED OUT|0.185000|
 |blind-topology|prospective_exploratory|UNDETERMINED / 0.5|UNDETERMINED|0.395000|
 |blind-time|prospective_exploratory|UNDETERMINED / 0.5|UNDETERMINED|0.420000|
+|resonant-complement-2026-12-04|prospective_exploratory|ESTABLISHED / 0.75|pending|unscored|
+|metric-response-2026-12-04|prospective_exploratory|UNDETERMINED / 0.8|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

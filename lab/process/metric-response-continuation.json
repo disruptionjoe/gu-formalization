@@ -1,0 +1,11 @@
+{
+  "basis_revision": "633f92565556709c2bf2a100fef02124404cb23a",
+  "status": "preregistered",
+  "counter_before": 271,
+  "tests": {},
+  "criteria": {
+    "LC": "Same owned full annihilator and Q=+-1. Polynomial reduced inverse vanishes on kernel, retains all complement polarizations incl nilpotent sector. Source=-At Uprime-H(U,U). Existing amplitude solvability must remove Pi source. Full epsilon2 cancellation and finite-loss residual; no exact PDE solution approximation claimed.",
+    "metric": "Same common action and background, independent bars. Derive perturbative order and dual-bilinear source spectrum. Native physical response E only if metric vertex, bar, coupled inverse/domain and probe supplied. Missing maps U. Generic finite controls are not GU stress or new physical action.",
+    "scope": "No reset of blind-spot/OA2; no SOURCE/scientific ledger/pillar/choice/priority change."
+  }
+}
