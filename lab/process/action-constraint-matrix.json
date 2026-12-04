@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 267,
+    "count": 268,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9565,5 +9565,11 @@
     "evidence": "lab/process/recursion-tests.json",
     "completed_through": "C",
     "scope": "Independent scientific controls, no SOURCE/ledger/pillar/choice/priority changes."
+  },
+  "blind_spot_packet_2026_12_04": {
+    "evidence": "lab/process/blind-spot-packet.json",
+    "completed_through": "lc",
+    "waves_used": 0,
+    "scope": "GU* K95; no SOURCE/ledger/pillar/choice/priority change"
   }
 }

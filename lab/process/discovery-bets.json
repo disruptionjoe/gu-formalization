@@ -683,7 +683,7 @@
       "start_pointer": "CANON.md, theta-field-flrw-dark-energy-eos.md row (corrections DARK-ENERGY-02 to -06)",
       "kill_criterion": "Within the time box, every variant tried is either excluded at theta-star calibration (delta chi^2 >= +10 against DESI DR2 BAO) or has |w0 + 1| < 0.1 everywhere it is allowed.",
       "status": "active",
-      "runs_used": 17,
+      "runs_used": 18,
       "zero_delta_streak": 0,
       "result": {
         "status": "accepted_internal_T2",
@@ -1079,6 +1079,11 @@
             }
           }
         }
+      },
+      "curved_slices_2026_12_04": {
+        "evidence": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+        "actual_delta": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
+        "scope": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a\u00b2>0, F>0."
       }
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "status": "preregistered",
+  "status": "in_progress",
   "basis_revision": "14624bd07914ddefd09671086632c604e27d8628",
   "max_waves": 3,
   "waves_used": 0,
@@ -12,6 +12,14 @@
     "M4": "Preserve weak-field test, trigger stable background plus physical observable.",
     "M5": "Preserve quantized/PT/Pais-Uhlenbeck comparator, trigger i/ii merge result or stalled axiom program; not run in packet."
   },
-  "waves": {},
+  "waves": {
+    "lc": {
+      "report": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+      "tier": "T2",
+      "outcome": "ESTABLISHED",
+      "actual_delta": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
+      "counter_after": 268
+    }
+  },
   "scope": "GU* K95; no SOURCE/ledger/pillar/choice/priority change"
 }

@@ -1,0 +1,30 @@
+{
+  "stages": {
+    "lc": {
+      "status": "PASS",
+      "checks": 16,
+      "check_names": [
+        "curved constraint propagation",
+        "curvature reconstruction",
+        "trace source identity",
+        "constant F trace unique",
+        "constant F constraint",
+        "constant F Hdot=q",
+        "Einstein static residual nonzero",
+        "closed constant curvature",
+        "closed Hdot",
+        "closed qdot",
+        "open constant curvature",
+        "open Hdot",
+        "open qdot",
+        "flat constant curvature",
+        "flat Hdot",
+        "flat qdot"
+      ],
+      "constraint": "Cdot=-4HC",
+      "constant_F": "F=(4bc-a^2)/a, H^2+q=c/(6a); slicings of same local de Sitter geometry",
+      "scope": "Same owned leading reduced action, FLRW constant spatial curvature; no full GU or global vacuum selection."
+    }
+  },
+  "probe_sha256": "40ebcd841d6aa4d904e67c8f4fca29155da8fa90307f8b6a146300d2efd36043"
+}

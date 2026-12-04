@@ -8664,6 +8664,37 @@
       "reopen_condition_ref": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
+    },
+    {
+      "id": "bet-cosmology-curved-slices-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+      "tested_statement": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
+      "signature": {
+        "object": "Curved FLRW slices do not supply a different constant-scalar vacuum",
+        "carrier": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a\u00b2>0, F>0.",
+        "convention": "Declared metric/action controls and typed maps; no new physical state law.",
+        "class": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a\u00b2>0, F>0.",
+        "premises": [
+          "lab/process/blind-spot-packet.json",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
+          "explorations/conditional-build/action-transgression-2026-12-03.md",
+          "explorations/conditional-build/oa2-detectability-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/blind-spot-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/blind-spot-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/blind_spot_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No empirical or SOURCE identification."
     }
   ]
 }
