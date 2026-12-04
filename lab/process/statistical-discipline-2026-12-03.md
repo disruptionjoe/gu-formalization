@@ -21,7 +21,9 @@ Process/T3; target LB-CLASS research calibration, no scientific credit. Basis GU
 
 The owned structure **constrains containing families but does not yet establish an identifiable physical package**. This is an evidence inventory, not a theorem that every constraint leaves multiple solutions. Revival: eligible bounded work after the unfinished native chain supplies a concrete domain/constraint rank, with explicit packet allowance or the normal documented uncovered-discriminator extension; no silent budget reset. Preserve a rank upper/lower bound when exact rank is unavailable. Do not subtract separately counted conditions unless independence on one parametrization is proved.
 
-## B2 — factorial design: queued, not executed
+## B2 — factorial controls completed at declared scope on 2026-12-04
+
+[Factorial result](../../explorations/conditional-build/factorial-2026-12-04.md):16 predeclared operator cells;70 exact checks. ESTABLISHED: principal obstruction persists, shape defect persists, SEoff admits a bivector repair whereas SEon retains the separator. SE is explicitly a principal completion control, not an independent lower term. UNDETERMINED: a distinct lower-completion switch and F4 action/branch variants. Gaussian auxiliary baseline evaluated analytically, with no draws. The following is the preserved preregistration guidance, not a current claim that the controlled probe remains unexecuted.
 
 After the due LC and eligible packet work, predeclare all16 cells and all reference outputs. Shape-lower on/off is an operator intervention; it is **not** the geometric switch II=0 in F2. Completion off must name a common carrier/symbol realization; deleting a completion slot may change the system and is not an independent factor at fixed carrier. Plain/trace-reversed and relative sign are legitimate declared parameter interventions. F4 needs an action, branch, reference and boundary dictionary in each cell: a changed fermion operator alone does not define them. Mark unbuilt cells UNDETERMINED, not failure.
 
@@ -37,4 +39,4 @@ Distinguish “a random datum has a nonzero growing component” from “the dat
 
 ## Continuation and scope
 
-A1/A2 are active standing practice. A3 notes are linked from the living requirements synthesis. A4 agreement adds verification evidence only. B1 is budget/dependency gated; B2 remains a light probe after due cadence; B3 finite feasibility is complete, with full transfer gated as stated above, with the above type checks. No outside review or new physical assumption is used as resolution. Six scoring/missingness controls and native process gates verify the installation; existing typed-audit baseline findings remain separately reported.
+A1/A2 are active standing practice. A3 notes are linked from the living requirements synthesis. A4 agreement adds verification evidence only. B1 is budget/dependency gated; B2 is complete for the declared controls, with unprovided lower-completion/action variants explicitly UNDETERMINED; B3 finite feasibility is complete, with full transfer gated as stated above, with the above type checks. No outside review or new physical assumption is used as resolution. Six scoring/missingness controls and native process gates verify the installation; existing typed-audit baseline findings remain separately reported.

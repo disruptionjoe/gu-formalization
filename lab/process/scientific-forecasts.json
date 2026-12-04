@@ -2502,12 +2502,12 @@
       "attempt_id": "factorial-fixed16",
       "source": "joe-direct-chat#statistical-B2-and-go",
       "recorded_at": "2026-12-04T15:29:17.568266+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.095,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/factorial-2026-12-04.md",
       "statement": "Deleting the southeast arrow preserves the existing negative-direction principal obstruction and nonzero shape defect in the declared factorial controls.",
       "condition": "Declared faithful regular9D symbols, consistent c-dependent time inverse; no physical action or state inference.",
       "forecast": {
@@ -2528,7 +2528,7 @@
           "ref": "lab/process/work-packets/factorial-2026-12-04.md"
         },
         "timing": "pre-execution",
-        "odds_scope": "Operational resolution only; multipliers1 without likelihood model; no GU posterior. Counts scoped to recorded nonlinear bridge / physical-observable attempts; older totals unknown."
+        "odds_scope": "Operational resolution only; multipliers1 without likelihood model; no GU posterior. Prospective geometry-universality count1; historical correlated geometry reports separately inventoried, total older attempts unknown."
       }
     }
   ],
@@ -2536,7 +2536,7 @@
   "abandoned_coverage": "No authenticated abandoned computations reconstructed in this bounded backfill. Ruled-out completed lines remain completed; paused/gated proposals are not attempts. Total abandoned unknown.",
   "pending_theory": {
     "B1": "GATED: requirements4/4 exhausted, native Omega/chi incomplete. No budget reset. Containing-family arithmetic may be reused but joint intersection not classified.",
-    "B2": "QUEUED after due LC and packets; 16 factorial cells must be declared, shape-lower removal is not II removal, F4 requires actions/branches, random baseline ensemble/norm not selected.",
+    "B2": "COMPLETED declared16 operator controls in factorial-2026-12-04,70 exact checks: SEoff retains principal/shape defects but admits bivector repair. SE is principal factor, not independent lower term; original distinct lower-completion definition and F4 action variants U. Auxiliary Gaussian baseline analytic; no adoption.",
     "B3": "Finite feasibility completed in random-data-feasibility-2026-12-04: Gaussian excitation generic, F bounded at zero insertion; common coupled measure/domain and infinite-dimensional estimates remain UNDETERMINED. Revival inputs in report."
   },
   "hypothesis_forecasts": [

@@ -1,0 +1,2136 @@
+{
+  "status": "PASS",
+  "checks": 70,
+  "check_names": [
+    "lam0_sig1 Gram diagonal",
+    "lam0_sig1 nonzero trace mean curvature",
+    "lam0_sig1 completion0 inverse",
+    "lam0_sig1 completion0 principal sharp",
+    "lam0_sig1 completion0 negative trace witness",
+    "lam0_sig1 SE0 repair direct substitution",
+    "lam0_sig1 c0 shape0 defect support",
+    "lam0_sig1 c0 shape1 defect support",
+    "lam0_sig1 completion1 inverse",
+    "lam0_sig1 completion1 principal sharp",
+    "lam0_sig1 completion1 negative trace witness",
+    "lam0_sig1 completed normalized squares",
+    "lam0_sig1 c1 shape0 defect support",
+    "lam0_sig1 c1 shape1 defect support",
+    "lam0_sig-1 Gram diagonal",
+    "lam0_sig-1 nonzero trace mean curvature",
+    "lam0_sig-1 completion0 inverse",
+    "lam0_sig-1 completion0 principal sharp",
+    "lam0_sig-1 completion0 negative trace witness",
+    "lam0_sig-1 SE0 repair direct substitution",
+    "lam0_sig-1 c0 shape0 defect support",
+    "lam0_sig-1 c0 shape1 defect support",
+    "lam0_sig-1 completion1 inverse",
+    "lam0_sig-1 completion1 principal sharp",
+    "lam0_sig-1 completion1 negative trace witness",
+    "lam0_sig-1 completed normalized squares",
+    "lam0_sig-1 c1 shape0 defect support",
+    "lam0_sig-1 c1 shape1 defect support",
+    "lam1/2_sig1 Gram diagonal",
+    "lam1/2_sig1 nonzero trace mean curvature",
+    "lam1/2_sig1 completion0 inverse",
+    "lam1/2_sig1 completion0 principal sharp",
+    "lam1/2_sig1 completion0 negative trace witness",
+    "lam1/2_sig1 SE0 repair direct substitution",
+    "lam1/2_sig1 c0 shape0 defect support",
+    "lam1/2_sig1 c0 shape1 defect support",
+    "lam1/2_sig1 completion1 inverse",
+    "lam1/2_sig1 completion1 principal sharp",
+    "lam1/2_sig1 completion1 negative trace witness",
+    "lam1/2_sig1 completed normalized squares",
+    "lam1/2_sig1 c1 shape0 defect support",
+    "lam1/2_sig1 c1 shape1 defect support",
+    "lam1/2_sig-1 Gram diagonal",
+    "lam1/2_sig-1 nonzero trace mean curvature",
+    "lam1/2_sig-1 completion0 inverse",
+    "lam1/2_sig-1 completion0 principal sharp",
+    "lam1/2_sig-1 completion0 negative trace witness",
+    "lam1/2_sig-1 SE0 repair direct substitution",
+    "lam1/2_sig-1 c0 shape0 defect support",
+    "lam1/2_sig-1 c0 shape1 defect support",
+    "lam1/2_sig-1 completion1 inverse",
+    "lam1/2_sig-1 completion1 principal sharp",
+    "lam1/2_sig-1 completion1 negative trace witness",
+    "lam1/2_sig-1 completed normalized squares",
+    "lam1/2_sig-1 c1 shape0 defect support",
+    "lam1/2_sig-1 c1 shape1 defect support",
+    "Gaussian exact second moment N2",
+    "Gaussian pair degrees N2",
+    "Gaussian exact second moment N3",
+    "Gaussian pair degrees N3",
+    "Gaussian exact second moment N4",
+    "Gaussian pair degrees N4",
+    "regular carrier dimension",
+    "chi square mean",
+    "chi square variance",
+    "factorial sixteen distinct settings",
+    "completion independent raw defect 0 1",
+    "completion independent raw defect 0 -1",
+    "completion independent raw defect 1/2 1",
+    "completion independent raw defect 1/2 -1"
+  ],
+  "rows": [
+    {
+      "lambda": "0",
+      "sigma": 1,
+      "completion": 0,
+      "c": "0",
+      "shape": 0,
+      "negative_indices": [
+        6,
+        7
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "10/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "0",
+      "sigma": 1,
+      "completion": 0,
+      "c": "0",
+      "shape": 1,
+      "negative_indices": [
+        6,
+        7
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "10/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "9984",
+      "lower_norm2": "5376",
+      "relative_defect_norm2": "13/7",
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "0",
+      "sigma": 1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 0,
+      "negative_indices": [
+        6,
+        7
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "10/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "0",
+      "sigma": 1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 1,
+      "negative_indices": [
+        6,
+        7
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "10/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "9984",
+      "lower_norm2": "5376",
+      "relative_defect_norm2": "13/7",
+      "bivector_image_consistent": false,
+      "full_skew_separator": true,
+      "separator_value": "1/7",
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "0",
+      "sigma": -1,
+      "completion": 0,
+      "c": "0",
+      "shape": 0,
+      "negative_indices": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "-10/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "0",
+      "sigma": -1,
+      "completion": 0,
+      "c": "0",
+      "shape": 1,
+      "negative_indices": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "-10/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "9984",
+      "lower_norm2": "5376",
+      "relative_defect_norm2": "13/7",
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "0",
+      "sigma": -1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 0,
+      "negative_indices": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "-10/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "0",
+      "sigma": -1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 1,
+      "negative_indices": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "-10/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "9984",
+      "lower_norm2": "5376",
+      "relative_defect_norm2": "13/7",
+      "bivector_image_consistent": false,
+      "full_skew_separator": true,
+      "separator_value": "-1/7",
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": 1,
+      "completion": 0,
+      "c": "0",
+      "shape": 0,
+      "negative_indices": [
+        6,
+        7,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "-20/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": 1,
+      "completion": 0,
+      "c": "0",
+      "shape": 1,
+      "negative_indices": [
+        6,
+        7,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "-20/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "12288",
+      "lower_norm2": "6272",
+      "relative_defect_norm2": "96/49",
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": 1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 0,
+      "negative_indices": [
+        6,
+        7,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "-20/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": 1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 1,
+      "negative_indices": [
+        6,
+        7,
+        8
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "5",
+        "5/3",
+        "5",
+        "-5",
+        "-5",
+        "-20/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "12288",
+      "lower_norm2": "6272",
+      "relative_defect_norm2": "96/49",
+      "bivector_image_consistent": false,
+      "full_skew_separator": true,
+      "separator_value": "-2/7",
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": -1,
+      "completion": 0,
+      "c": "0",
+      "shape": 0,
+      "negative_indices": [
+        3,
+        4,
+        5
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "20/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": -1,
+      "completion": 0,
+      "c": "0",
+      "shape": 1,
+      "negative_indices": [
+        3,
+        4,
+        5
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "20/3"
+      ],
+      "exact_square_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "12288",
+      "lower_norm2": "6272",
+      "relative_defect_norm2": "96/49",
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": -1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 0,
+      "negative_indices": [
+        3,
+        4,
+        5
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "20/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "0",
+      "lower_norm2": "0",
+      "relative_defect_norm2": null,
+      "bivector_image_consistent": true,
+      "full_skew_separator": null,
+      "separator_value": null,
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    },
+    {
+      "lambda": "1/2",
+      "sigma": -1,
+      "completion": 1,
+      "c": "-6/7",
+      "shape": 1,
+      "negative_indices": [
+        3,
+        4,
+        5
+      ],
+      "normalized_trace_N2": [
+        "10",
+        "10",
+        "-5",
+        "-5/3",
+        "-5",
+        "5",
+        "5",
+        "20/3"
+      ],
+      "exact_square_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "square_difference_nilpotent_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "defect_norm2": "12288",
+      "lower_norm2": "6272",
+      "relative_defect_norm2": "96/49",
+      "bivector_image_consistent": false,
+      "full_skew_separator": true,
+      "separator_value": "2/7",
+      "F4": "UNDETERMINED: no action/branch transfer to this operator cell"
+    }
+  ],
+  "geometries": [
+    {
+      "lambda": "0",
+      "sigma": 1,
+      "normal_squares": [
+        "2",
+        "6",
+        "2",
+        "-2",
+        "-2",
+        "3"
+      ],
+      "negative_indices": [
+        6,
+        7
+      ],
+      "H_trace_coefficient": "-1/2",
+      "fixed_base_dilation_character": 1
+    },
+    {
+      "lambda": "0",
+      "sigma": -1,
+      "normal_squares": [
+        "-2",
+        "-6",
+        "-2",
+        "2",
+        "2",
+        "-3"
+      ],
+      "negative_indices": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "H_trace_coefficient": "1/2",
+      "fixed_base_dilation_character": 1
+    },
+    {
+      "lambda": "1/2",
+      "sigma": 1,
+      "normal_squares": [
+        "2",
+        "6",
+        "2",
+        "-2",
+        "-2",
+        "-3/2"
+      ],
+      "negative_indices": [
+        6,
+        7,
+        8
+      ],
+      "H_trace_coefficient": "1",
+      "fixed_base_dilation_character": 1
+    },
+    {
+      "lambda": "1/2",
+      "sigma": -1,
+      "normal_squares": [
+        "-2",
+        "-6",
+        "-2",
+        "2",
+        "2",
+        "3/2"
+      ],
+      "negative_indices": [
+        3,
+        4,
+        5
+      ],
+      "H_trace_coefficient": "-1",
+      "fixed_base_dilation_character": 1
+    }
+  ],
+  "repair_diagnostics": [
+    {
+      "lambda": "0",
+      "sigma": 1,
+      "completion": 0,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "dual_functional": [],
+        "full_real_skew_image_annihilated": null,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": true,
+        "separator_target_value": null,
+        "residual_first": null,
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": {
+        "rank": 324,
+        "verified_substitution": true,
+        "coefficients": [
+          [
+            [
+              0,
+              0,
+              3
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              0,
+              0,
+              4
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              0,
+              0,
+              8
+            ],
+            "1/24"
+          ],
+          [
+            [
+              0,
+              1,
+              6
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              0,
+              2,
+              7
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              1,
+              0,
+              6
+            ],
+            "1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              3
+            ],
+            "1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              4
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              1,
+              1,
+              8
+            ],
+            "1/24"
+          ],
+          [
+            [
+              1,
+              2,
+              5
+            ],
+            "1/8"
+          ],
+          [
+            [
+              2,
+              0,
+              7
+            ],
+            "1/8"
+          ],
+          [
+            [
+              2,
+              1,
+              5
+            ],
+            "1/8"
+          ],
+          [
+            [
+              2,
+              2,
+              4
+            ],
+            "1/12"
+          ],
+          [
+            [
+              2,
+              2,
+              8
+            ],
+            "1/24"
+          ],
+          [
+            [
+              3,
+              3,
+              8
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              4,
+              4,
+              8
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              5,
+              5,
+              8
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              6,
+              6,
+              8
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              7,
+              7,
+              8
+            ],
+            "-1/24"
+          ]
+        ]
+      }
+    },
+    {
+      "lambda": "0",
+      "sigma": 1,
+      "completion": 1,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2/21"
+        ],
+        "dual_functional": [
+          [
+            [
+              0,
+              1,
+              259
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              2,
+              261
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              3,
+              265
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              0,
+              4,
+              273
+            ],
+            "-12/7"
+          ],
+          [
+            [
+              0,
+              5,
+              289
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              0,
+              6,
+              321
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              7,
+              385
+            ],
+            "4/7"
+          ],
+          [
+            [
+              1,
+              2,
+              262
+            ],
+            "-6/7"
+          ],
+          [
+            [
+              9,
+              9,
+              256
+            ],
+            "1"
+          ]
+        ],
+        "full_real_skew_image_annihilated": true,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": false,
+        "separator_target_value": "1/7",
+        "residual_first": [
+          [
+            9,
+            9,
+            256
+          ],
+          "1/7"
+        ],
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": null
+    },
+    {
+      "lambda": "0",
+      "sigma": -1,
+      "completion": 0,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "dual_functional": [],
+        "full_real_skew_image_annihilated": null,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": true,
+        "separator_target_value": null,
+        "residual_first": null,
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": {
+        "rank": 324,
+        "verified_substitution": true,
+        "coefficients": [
+          [
+            [
+              0,
+              0,
+              3
+            ],
+            "1/8"
+          ],
+          [
+            [
+              0,
+              0,
+              4
+            ],
+            "1/24"
+          ],
+          [
+            [
+              0,
+              0,
+              8
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              0,
+              1,
+              6
+            ],
+            "1/8"
+          ],
+          [
+            [
+              0,
+              2,
+              7
+            ],
+            "1/8"
+          ],
+          [
+            [
+              1,
+              0,
+              6
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              3
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              4
+            ],
+            "1/24"
+          ],
+          [
+            [
+              1,
+              1,
+              8
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              1,
+              2,
+              5
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              2,
+              0,
+              7
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              2,
+              1,
+              5
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              2,
+              2,
+              4
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              2,
+              2,
+              8
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              3,
+              3,
+              8
+            ],
+            "1/24"
+          ],
+          [
+            [
+              4,
+              4,
+              8
+            ],
+            "1/24"
+          ],
+          [
+            [
+              5,
+              5,
+              8
+            ],
+            "1/24"
+          ],
+          [
+            [
+              6,
+              6,
+              8
+            ],
+            "1/24"
+          ],
+          [
+            [
+              7,
+              7,
+              8
+            ],
+            "1/24"
+          ]
+        ]
+      }
+    },
+    {
+      "lambda": "0",
+      "sigma": -1,
+      "completion": 1,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2/21"
+        ],
+        "dual_functional": [
+          [
+            [
+              0,
+              1,
+              259
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              2,
+              261
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              3,
+              265
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              4,
+              273
+            ],
+            "12/7"
+          ],
+          [
+            [
+              0,
+              5,
+              289
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              6,
+              321
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              0,
+              7,
+              385
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              1,
+              2,
+              262
+            ],
+            "-6/7"
+          ],
+          [
+            [
+              9,
+              9,
+              256
+            ],
+            "1"
+          ]
+        ],
+        "full_real_skew_image_annihilated": true,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": false,
+        "separator_target_value": "-1/7",
+        "residual_first": [
+          [
+            9,
+            9,
+            256
+          ],
+          "-1/7"
+        ],
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": null
+    },
+    {
+      "lambda": "1/2",
+      "sigma": 1,
+      "completion": 0,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "dual_functional": [],
+        "full_real_skew_image_annihilated": null,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": true,
+        "separator_target_value": null,
+        "residual_first": null,
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": {
+        "rank": 324,
+        "verified_substitution": true,
+        "coefficients": [
+          [
+            [
+              0,
+              0,
+              3
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              0,
+              0,
+              4
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              0,
+              0,
+              8
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              0,
+              1,
+              6
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              0,
+              2,
+              7
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              1,
+              0,
+              6
+            ],
+            "1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              3
+            ],
+            "1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              4
+            ],
+            "-1/24"
+          ],
+          [
+            [
+              1,
+              1,
+              8
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              1,
+              2,
+              5
+            ],
+            "1/8"
+          ],
+          [
+            [
+              2,
+              0,
+              7
+            ],
+            "1/8"
+          ],
+          [
+            [
+              2,
+              1,
+              5
+            ],
+            "1/8"
+          ],
+          [
+            [
+              2,
+              2,
+              4
+            ],
+            "1/12"
+          ],
+          [
+            [
+              2,
+              2,
+              8
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              3,
+              3,
+              8
+            ],
+            "1/12"
+          ],
+          [
+            [
+              4,
+              4,
+              8
+            ],
+            "1/12"
+          ],
+          [
+            [
+              5,
+              5,
+              8
+            ],
+            "1/12"
+          ],
+          [
+            [
+              6,
+              6,
+              8
+            ],
+            "1/12"
+          ],
+          [
+            [
+              7,
+              7,
+              8
+            ],
+            "1/12"
+          ]
+        ]
+      }
+    },
+    {
+      "lambda": "1/2",
+      "sigma": 1,
+      "completion": 1,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-4/21"
+        ],
+        "dual_functional": [
+          [
+            [
+              0,
+              1,
+              259
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              2,
+              261
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              3,
+              265
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              0,
+              4,
+              273
+            ],
+            "-12/7"
+          ],
+          [
+            [
+              0,
+              5,
+              289
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              0,
+              6,
+              321
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              7,
+              385
+            ],
+            "4/7"
+          ],
+          [
+            [
+              1,
+              2,
+              262
+            ],
+            "-6/7"
+          ],
+          [
+            [
+              9,
+              9,
+              256
+            ],
+            "1"
+          ]
+        ],
+        "full_real_skew_image_annihilated": true,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": false,
+        "separator_target_value": "-2/7",
+        "residual_first": [
+          [
+            9,
+            9,
+            256
+          ],
+          "-2/7"
+        ],
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": null
+    },
+    {
+      "lambda": "1/2",
+      "sigma": -1,
+      "completion": 0,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "dual_functional": [],
+        "full_real_skew_image_annihilated": null,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": true,
+        "separator_target_value": null,
+        "residual_first": null,
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": {
+        "rank": 324,
+        "verified_substitution": true,
+        "coefficients": [
+          [
+            [
+              0,
+              0,
+              3
+            ],
+            "1/8"
+          ],
+          [
+            [
+              0,
+              0,
+              4
+            ],
+            "1/24"
+          ],
+          [
+            [
+              0,
+              0,
+              8
+            ],
+            "1/12"
+          ],
+          [
+            [
+              0,
+              1,
+              6
+            ],
+            "1/8"
+          ],
+          [
+            [
+              0,
+              2,
+              7
+            ],
+            "1/8"
+          ],
+          [
+            [
+              1,
+              0,
+              6
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              3
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              1,
+              1,
+              4
+            ],
+            "1/24"
+          ],
+          [
+            [
+              1,
+              1,
+              8
+            ],
+            "1/12"
+          ],
+          [
+            [
+              1,
+              2,
+              5
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              2,
+              0,
+              7
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              2,
+              1,
+              5
+            ],
+            "-1/8"
+          ],
+          [
+            [
+              2,
+              2,
+              4
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              2,
+              2,
+              8
+            ],
+            "1/12"
+          ],
+          [
+            [
+              3,
+              3,
+              8
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              4,
+              4,
+              8
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              5,
+              5,
+              8
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              6,
+              6,
+              8
+            ],
+            "-1/12"
+          ],
+          [
+            [
+              7,
+              7,
+              8
+            ],
+            "-1/12"
+          ]
+        ]
+      }
+    },
+    {
+      "lambda": "1/2",
+      "sigma": -1,
+      "completion": 1,
+      "image": {
+        "principal_separator_values": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "4/21"
+        ],
+        "dual_functional": [
+          [
+            [
+              0,
+              1,
+              259
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              2,
+              261
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              3,
+              265
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              4,
+              273
+            ],
+            "12/7"
+          ],
+          [
+            [
+              0,
+              5,
+              289
+            ],
+            "4/7"
+          ],
+          [
+            [
+              0,
+              6,
+              321
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              0,
+              7,
+              385
+            ],
+            "-4/7"
+          ],
+          [
+            [
+              1,
+              2,
+              262
+            ],
+            "-6/7"
+          ],
+          [
+            [
+              9,
+              9,
+              256
+            ],
+            "1"
+          ]
+        ],
+        "full_real_skew_image_annihilated": true,
+        "nonzero_native_pairings": [],
+        "input_dimension": 324,
+        "rank": 324,
+        "homogeneous_dimension": 0,
+        "consistent": false,
+        "separator_target_value": "2/7",
+        "residual_first": [
+          [
+            9,
+            9,
+            256
+          ],
+          "2/7"
+        ],
+        "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+      },
+      "repair_witness": null
+    }
+  ],
+  "random_baseline": {
+    "N": 5120,
+    "ensemble": "iid real Gaussian variance1/N in canonical absolute-bar regular coordinates; no draws",
+    "defect_squared_law": "(4/5120) chi_square(13104640)",
+    "expected_defect_norm2": 10238,
+    "variance_defect_norm2": "5119/320",
+    "expected_lower_norm2": 5120,
+    "ratio_of_expectations": "5119/2560",
+    "principal_obstruction_probability": 1
+  },
+  "completion_typing": "SE switch changes principal grammar; independent additional lower-completion switch not supplied",
+  "scope": "Faithful regular Clifford/operator controls; no physical measure, norm, action or state selection.",
+  "producer_sha256": "4d3e490e14bff439a54f725364c22f555d65972155df4a7481160e1709497a50",
+  "dependency_sha256": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93"
+}

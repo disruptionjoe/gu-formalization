@@ -1,9 +1,15 @@
 {
-  "status": "preregistered",
+  "status": "completed",
   "basis_revision": "8c647c728191ab054f4ae8ef7aca98ba36b2161e",
   "criteria_ref": "lab/process/work-packets/factorial-2026-12-04.md",
   "target": "LB-CLASS",
   "tier": "T2",
   "counter_before": 274,
-  "scope": "Declared SE-principal completion control; unspecified independent lower-completion factor U. No SOURCE/ledger/pillar/choice/priority change."
+  "scope": "Declared SE-principal completion control; unspecified independent lower-completion factor U. No SOURCE/ledger/pillar/choice/priority change.",
+  "report": "explorations/conditional-build/factorial-2026-12-04.md",
+  "outcome": "ESTABLISHED",
+  "actual_delta": "ESTABLISHED in 16 declared 9D controls: the negative principal witness persists; the shape Green defect persists when the southeast arrow is deleted, but then has an exact bivector connection repair. The completed arrow retains the repair separator. Physical repair, independent lower-completion factor and F4 action transfer remain UNDETERMINED.",
+  "counter_after": 275,
+  "checks": 70,
+  "revival_input": "Owned action/current/interaction transfer for SE0 repair, or a separately specified independent lower completion; no adoption."
 }

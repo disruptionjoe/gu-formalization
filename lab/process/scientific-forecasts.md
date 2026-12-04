@@ -78,12 +78,12 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |resonant-complement-2026-12-04|prospective_exploratory|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
 |metric-response-2026-12-04|prospective_exploratory|UNDETERMINED / 0.8|UNDETERMINED|0.065000|
 |metric-vertex-2026-12-04|prospective_exploratory|UNDETERMINED / 0.8|UNDETERMINED|0.065000|
-|factorial-2026-12-04|prospective_exploratory|ESTABLISHED / 0.75|pending|unscored|
+|factorial-2026-12-04|prospective_exploratory|ESTABLISHED / 0.75|ESTABLISHED|0.095000|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
 ## Deferred theory work
 
 - **B1:** GATED: requirements4/4 exhausted, native Omega/chi incomplete. No budget reset. Containing-family arithmetic may be reused but joint intersection not classified.
-- **B2:** QUEUED after due LC and packets; 16 factorial cells must be declared, shape-lower removal is not II removal, F4 requires actions/branches, random baseline ensemble/norm not selected.
+- **B2:** COMPLETED declared16 operator controls in factorial-2026-12-04,70 exact checks: SEoff retains principal/shape defects but admits bivector repair. SE is principal factor, not independent lower term; original distinct lower-completion definition and F4 action variants U. Auxiliary Gaussian baseline analytic; no adoption.
 - **B3:** Finite feasibility completed in random-data-feasibility-2026-12-04: Gaussian excitation generic, F bounded at zero insertion; common coupled measure/domain and infinite-dimensional estimates remain UNDETERMINED. Revival inputs in report.

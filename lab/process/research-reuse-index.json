@@ -8882,6 +8882,37 @@
       "reopen_condition_ref": "explorations/conditional-build/metric-vertex-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No physical stress, native free-parameter count or SOURCE identification."
+    },
+    {
+      "id": "factorial-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/factorial-2026-12-04.md",
+      "tested_statement": "ESTABLISHED in 16 declared 9D controls: the negative principal witness persists; the shape Green defect persists when the southeast arrow is deleted, but then has an exact bivector connection repair. The completed arrow retains the repair separator. Physical repair, independent lower-completion factor and F4 action transfer remain UNDETERMINED.",
+      "signature": {
+        "object": "Factorial separation of principal, shape and completion obstructions",
+        "carrier": "Lorentzian base n3, six-dimensional metric fibre, lambda0/half, relative sign\u00b11, shape-lower C0/native, southeast principal coefficient c0/-6/7; faithful real Clifford regular module, ten slots, dimension5120. Auxiliary Gaussian lower ensemble, not physical states.",
+        "convention": "SE coefficient0/-6/7 changes principal grammar; Cshape0/native separate. Primary-minus bar; faithful regular representation.",
+        "class": "Lorentzian base n3, six-dimensional metric fibre, lambda0/half, relative sign\u00b11, shape-lower C0/native, southeast principal coefficient c0/-6/7; faithful real Clifford regular module, ten slots, dimension5120. Auxiliary Gaussian lower ensemble, not physical states.",
+        "premises": [
+          "tests/program-focus/positivity_defect_harness.py",
+          "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+          "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+          "lab/process/work-packets/factorial-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/factorial.json",
+      "source_bridge_ref": "explorations/conditional-build/factorial-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/factorial-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/factorial_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/factorial-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/factorial-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No physical repair, energy, measure or varied-action constraint result. Independent lower-completion factor still unprovided."
     }
   ]
 }

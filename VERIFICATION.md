@@ -45,6 +45,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/metric-vertex-2026-12-04.md): ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained. [Evidence](lab/process/metric-vertex.json). T2,46 exact controls; counter274/LB161. Bounded derivative audit stops on the named common-family input. No SOURCE/ledger/pillar/choice or priority change.
 
+## 2026-12-04 — Factorial operator controls
+
+[Result](explorations/conditional-build/factorial-2026-12-04.md): ESTABLISHED in 16 declared 9D controls: the negative principal witness persists; the shape Green defect persists when the southeast arrow is deleted, but then has an exact bivector connection repair. The completed arrow retains the repair separator. Physical repair, independent lower-completion factor and F4 action transfer remain UNDETERMINED. [Evidence](lab/process/factorial.json). T2,70 exact checks including four repair substitutions. Counter275/LB162; LC due next. B2 controls complete; original distinct lower-completion factor and F4 action cells U. No SOURCE/ledger/pillar/choice or priority change.
+
 ## 2026-12-04 — OA2 wave 1
 
 [Result](explorations/conditional-build/oa2-detectability-2026-12-04.md): ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory. [Packet evidence](lab/process/oa2-detectability.json). 36 exact checks and internal T2 specialist review. Counter261/LB151; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.
