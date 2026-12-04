@@ -31,8 +31,14 @@ Living owner synthesis, not a new ledger. K95 conditional-build evidence; SOURCE
 4. **Physical output:** common bosonic/fermion map, reality/adjoint, current, measure and positivity theorem. A formal Green identity or auxiliary norm is insufficient.
 5. **Microlocal step:** gated until first-class rows or a specified reduced class; no wavefront condition chosen to replace this gate.
 
-Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning2/4; older physical-state3/3, boundary3/3 and quotient1/1 stay closed. This document records requirements rather than selecting their realization.
+Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning3/4, with wave4 unused and gated; older physical-state3/3, boundary3/3 and quotient1/1 stay closed. This document records requirements rather than selecting their realization.
 
 ## Wave2: universal only within the declared family
 
 [Geometry comparison](../explorations/conditional-build/learning-geometry-universality-2026-12-03.md) establishes bending and the fixed-base native dilation measure character in all six nondegenerate n3/n4, Frobenius/trace-reversed/sign variants. These do not require the specific GU fermion completion. A horizontal metric independent of fibre coordinates evades bending by changing the lift. Fibre-only volume is invariant but differs from the owned total density. Neither change is adopted. Finite record factorization is generic linear algebra; the exact native128 count is instance-specific. Operator repair and action constraints must still be checked with their additional premises.
+
+## Wave3: separate principal, adjoint and boundary requirements
+
+[Full universality map](../explorations/conditional-build/learning-operator-universality-2026-12-03.md) finds the unrestricted principal-energy obstruction in all six declared variants, including plain Frobenius and the K77 sign control. Changing the signature only relocates negative principal directions. The completed-slot fixed-bar connection-repair separator also persists throughout the faithful Clifford family; removing the declared shape-lower term removes that algebraic defect but leaves the principal obstruction and changes the operator. Alternative action/branch constraint chains remain UNDETERMINED.
+
+**Requirements sharpened:** (i) state restriction/quotient/nonlocal or changed evolution addressing negative principal squares; (ii) an actual bar/current/connection grammar addressing the Green defect; (iii) a branch-compatible differentiable boundary realization and remaining owned Omega/chi calculation. Solving one does not automatically solve the other two. No source-selected solution is supplied. Wave4 requires first-class rows or a clear reduced class and stays gated. Next cadence slot is LC at counter235. The most informative unfinished computation here remains the actual residual native brackets, with its boundary dependence explicit.

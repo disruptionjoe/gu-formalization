@@ -39847,6 +39847,11 @@ bet_cosmology_admission_roll_2026_12_03:
   source_ledger_pillar_choice_effect: none
 
 learning_packet_2026_12_03:
+  status: three_waves_recorded_fourth_gated
+  waves_consumed: 3
+  unused_waves: 1
+  next_scheduled_slot: LC_at_counter235
+  unfinished: Full native Omega/chi, further brackets and compatible boundary realization; lapse/tilt classification remains UNDETERMINED.
   evidence: lab/process/learning-packet.json
   requirements: docs/positivity-physical-state-requirements.md
   max_waves: 4

@@ -39,7 +39,7 @@ actual_delta: Forced bending and the dilation-volume obstruction persist in all 
 
 **Wave2/4.** Family frozen before computation in the [packet](../../lab/process/work-packets/learning-packet-2026-12-03.md). No alternative selected as physics. K95 remains held; other signatures are controls. No fixed/positive global view or autonomous partial observer is required. `property_layer`: geometry/measure and finite record maps, not physical Hilbert space.
 
-**GU-COMPARATOR-ROUTING:** INTERNAL_STRUCTURAL_ONLY; [routing](../../lab/methods/source-native-comparator-routing.md). General geometric and record-factorization statements do not adjudicate SOURCE.
+**GU-COMPARATOR-ROUTING — scope before inference.** Classification: `INTERNAL_STRUCTURAL_ONLY`; [routing](../../lab/methods/source-native-comparator-routing.md). General geometric and record-factorization statements do not adjudicate SOURCE.
 
 ```gu-typed-objects
 result: declared-family geometry universality and record factorization

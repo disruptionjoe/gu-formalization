@@ -1,5 +1,5 @@
 {
-  "status": "active_bounded_packet",
+  "status": "three_waves_recorded_fourth_gated",
   "program_target": "LB-CLASS",
   "basis_revision": "efe46d644bdc290cc67fc46bbb3715e94890461f",
   "max_waves": 4,
@@ -43,22 +43,59 @@
       "new_physical_choices": 0,
       "counter_effect": "233->234;LB130->131",
       "scope_ceiling": "Conditional comparison only; no SOURCE, ledger, pillar, choice or matrix-cell effect."
+    },
+    {
+      "wave": 3,
+      "report": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+      "tier": "T1",
+      "actual_delta": "All six declared Clifford/shape variants retain negative principal squares and a repair-image separator; switching off the shape lower removes that defect but not the principal obstruction. The native action split does not transfer without its branch and boundary hypotheses.",
+      "class_covered": "Faithful Clifford coefficient grammar in ambient9/14, n3/4 Ksigma,lambda variants; fixed primary-minus bar/density/symbol and declared shape-lower on/off controls. Native E1920 identification only at K95.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Declared GU* realization and comparison family; no source-selected physical state, boundary or measure."
+      },
+      "verification": {
+        "exact_probe": "tests/program-focus/learning_packet_probe.py",
+        "certificate": "lab/process/learning-packet-certificates.json",
+        "lean": "Lean/GUFormalization/LearningPacket.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-learning-packet-review.md"
+      },
+      "new_physical_choices": 0,
+      "counter_effect": "234->235;LB131->132",
+      "scope_ceiling": "Conditional comparison only; no SOURCE, ledger, pillar, choice or matrix-cell effect."
     }
   ],
   "scientific_payload": {
-    "actual_delta": "Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle.",
-    "class_covered": "Declared tautological same-metric connection metrics with Lorentz base n=3,4; lambda=0 or1/2 with sigma=+1, and sigma=-1 at lambda1/2; finite linear records.",
+    "actual_delta": "All six declared Clifford/shape variants retain negative principal squares and a repair-image separator; switching off the shape lower removes that defect but not the principal obstruction. The native action split does not transfer without its branch and boundary hypotheses.",
+    "class_covered": "Faithful Clifford coefficient grammar in ambient9/14, n3/4 Ksigma,lambda variants; fixed primary-minus bar/density/symbol and declared shape-lower on/off controls. Native E1920 identification only at K95.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Declared GU* realization and comparison family; no source-selected physical state, boundary or measure."
     },
     "requirements": "docs/positivity-physical-state-requirements.md",
     "linkage": "Shared geometry, action and symbol tested; no physical boundary/current/state selection derived.",
-    "next_condition": "Continue independent universality; microlocal wave gated on first-class rows or clear reduced class.",
+    "next_condition": "Next scheduled LC at235; microlocal wave4 requires first-class rows or clear reduced class. Complete native Omega/chi and boundary realization remain unfinished.",
     "outcomes": {
       "ESTABLISHED": "See accepted wave records and exact certificates.",
       "RULED_OUT": "Only the precise declared control classes in each wave.",
       "UNDETERMINED": "Complete native Omega/chi, boundary realization and physical state positivity."
     }
+  },
+  "unused_waves": 1,
+  "verification_summary": {
+    "exact_checks": 275,
+    "lean": "PASS seven narrow algebra lemmas",
+    "reviews": "Two read-only specialists and one hostile per decisive wave; scope restrictions integrated",
+    "gates": "Program focus, conditional delta, routing (five baseline coverage gaps), frontmatter, diff PASS. Typed declaration retains only three pre-existing Nov29 errors.",
+    "fallback": "Fresh-worktree lake attempted dependency clone and failed offline; successful checks used existing mounted cache with absolute task Lean path."
+  },
+  "verification_sha256": {
+    "explorations/conditional-build/learning-operator-universality-2026-12-03.md": "af5158585b1de237e6e40b6016f2a70a14c63ac87385758d58e05dd264854759",
+    "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md": "46f5a1f844180d3788920028abaec49c7b106d738ab9aede65db6092b9c721b6",
+    "explorations/conditional-build/learning-geometry-universality-2026-12-03.md": "e40e2a1569338427bbfe488d3df0949e58777009892492819964227d94c41cc9",
+    "docs/positivity-physical-state-requirements.md": "617b10a858ba61e805c9ad5f0212e3091fd282e540f0cee4ed9458dbb994de04",
+    "Lean/GUFormalization/LearningPacket.lean": "273eaf29ea56bdabe279ff62e41fcc03ca63851355a8f796e7391c5ef14bbf97",
+    "tests/program-focus/learning_packet_probe.py": "61ccbadb4332ad0ec0807a716aab4b3492d8be251333dc6516be4561277e2c6d",
+    "lab/process/learning-packet-certificates.json": "40d63465a25b31e192dc21534242786517feecb0b33a19e1f1bfb36fc480806c"
   }
 }

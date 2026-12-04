@@ -66,14 +66,21 @@
       "boundary-realized full constraint rank"
     ],
     "ceiling": "Boundary condition is a free-trace diagnostic; no physical trace law or complete Dirac classification.",
-    "probe_sha256": "f16eb034cbdbe8017172432d251e119165c8cd835c2634e8fc54e4d8a6363fbc",
+    "probe_sha256": "61ccbadb4332ad0ec0807a716aab4b3492d8be251333dc6516be4561277e2c6d",
     "dependencies": {
       "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
       "tests/program-focus/shiab_bianchi_companion_probe.py": "ec24e1a970c99b3c9665495e9cadce996563a4a2d3e1b25621bfdc31ac2f9933",
       "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
       "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
       "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9",
-      "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md": "6cef6f8213a23a7df54ae5af1f7a4efbb5043aff218e911f30403cb1eb72f0a4"
+      "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md": "6cef6f8213a23a7df54ae5af1f7a4efbb5043aff218e911f30403cb1eb72f0a4",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+      "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f",
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "explorations/conditional-build/joint-record-transfer-2026-11-29.md": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203"
     }
   },
   "geometry": {
@@ -330,14 +337,1089 @@
       "F6": "Finite linear record and target maps on the same domain; no positivity or probability required."
     },
     "scope": "Declared family, not every observer-in-geometry theory. H is unnormalized trace of II; contractions indefinite.",
-    "probe_sha256": "fe206dccba81bba3b63da498e9890426482c8acd43bc9c8129c71422e2ad9471",
+    "probe_sha256": "61ccbadb4332ad0ec0807a716aab4b3492d8be251333dc6516be4561277e2c6d",
     "dependencies": {
       "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
       "tests/program-focus/shiab_bianchi_companion_probe.py": "ec24e1a970c99b3c9665495e9cadce996563a4a2d3e1b25621bfdc31ac2f9933",
       "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
       "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
       "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9",
-      "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md": "6cef6f8213a23a7df54ae5af1f7a4efbb5043aff218e911f30403cb1eb72f0a4"
+      "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md": "6cef6f8213a23a7df54ae5af1f7a4efbb5043aff218e911f30403cb1eb72f0a4",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+      "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f",
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "explorations/conditional-build/joint-record-transfer-2026-11-29.md": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203"
+    }
+  },
+  "operators": {
+    "status": "PASS",
+    "count": 114,
+    "checks": [
+      "n3_lambda0_sigma1 normal basis diagonal",
+      "n3_lambda0_sigma1 time inverse",
+      "n3_lambda0_sigma1 principal square 1",
+      "n3_lambda0_sigma1 principal square 2",
+      "n3_lambda0_sigma1 principal square 3",
+      "n3_lambda0_sigma1 principal square 4",
+      "n3_lambda0_sigma1 principal square 5",
+      "n3_lambda0_sigma1 principal square 6",
+      "n3_lambda0_sigma1 principal square 7",
+      "n3_lambda0_sigma1 principal square 8",
+      "n3_lambda0_sigma1 at least one negative spatial principal square",
+      "n3_lambda0_sigma1 fixed indefinite principal identities",
+      "n3_lambda0_sigma1 shape lower on nonzero defect",
+      "n3_lambda0_sigma1 shape lower off zero defect",
+      "n3_lambda0_sigma1 finite bivector repair obstruction",
+      "n3_lambda0_sigma1 separator annihilates full real skew Clifford image",
+      "n3_lambda1/2_sigma1 normal basis diagonal",
+      "n3_lambda1/2_sigma1 time inverse",
+      "n3_lambda1/2_sigma1 principal square 1",
+      "n3_lambda1/2_sigma1 principal square 2",
+      "n3_lambda1/2_sigma1 principal square 3",
+      "n3_lambda1/2_sigma1 principal square 4",
+      "n3_lambda1/2_sigma1 principal square 5",
+      "n3_lambda1/2_sigma1 principal square 6",
+      "n3_lambda1/2_sigma1 principal square 7",
+      "n3_lambda1/2_sigma1 principal square 8",
+      "n3_lambda1/2_sigma1 at least one negative spatial principal square",
+      "n3_lambda1/2_sigma1 fixed indefinite principal identities",
+      "n3_lambda1/2_sigma1 shape lower on nonzero defect",
+      "n3_lambda1/2_sigma1 shape lower off zero defect",
+      "n3_lambda1/2_sigma1 finite bivector repair obstruction",
+      "n3_lambda1/2_sigma1 separator annihilates full real skew Clifford image",
+      "n3_lambda1/2_sigma-1 normal basis diagonal",
+      "n3_lambda1/2_sigma-1 time inverse",
+      "n3_lambda1/2_sigma-1 principal square 1",
+      "n3_lambda1/2_sigma-1 principal square 2",
+      "n3_lambda1/2_sigma-1 principal square 3",
+      "n3_lambda1/2_sigma-1 principal square 4",
+      "n3_lambda1/2_sigma-1 principal square 5",
+      "n3_lambda1/2_sigma-1 principal square 6",
+      "n3_lambda1/2_sigma-1 principal square 7",
+      "n3_lambda1/2_sigma-1 principal square 8",
+      "n3_lambda1/2_sigma-1 at least one negative spatial principal square",
+      "n3_lambda1/2_sigma-1 fixed indefinite principal identities",
+      "n3_lambda1/2_sigma-1 shape lower on nonzero defect",
+      "n3_lambda1/2_sigma-1 shape lower off zero defect",
+      "n3_lambda1/2_sigma-1 finite bivector repair obstruction",
+      "n3_lambda1/2_sigma-1 separator annihilates full real skew Clifford image",
+      "n4_lambda0_sigma1 normal basis diagonal",
+      "n4_lambda0_sigma1 time inverse",
+      "n4_lambda0_sigma1 principal square 1",
+      "n4_lambda0_sigma1 principal square 2",
+      "n4_lambda0_sigma1 principal square 3",
+      "n4_lambda0_sigma1 principal square 4",
+      "n4_lambda0_sigma1 principal square 5",
+      "n4_lambda0_sigma1 principal square 6",
+      "n4_lambda0_sigma1 principal square 7",
+      "n4_lambda0_sigma1 principal square 8",
+      "n4_lambda0_sigma1 principal square 9",
+      "n4_lambda0_sigma1 principal square 10",
+      "n4_lambda0_sigma1 principal square 11",
+      "n4_lambda0_sigma1 principal square 12",
+      "n4_lambda0_sigma1 principal square 13",
+      "n4_lambda0_sigma1 at least one negative spatial principal square",
+      "n4_lambda0_sigma1 fixed indefinite principal identities",
+      "n4_lambda0_sigma1 shape lower on nonzero defect",
+      "n4_lambda0_sigma1 shape lower off zero defect",
+      "n4_lambda0_sigma1 finite bivector repair obstruction",
+      "n4_lambda0_sigma1 separator annihilates full real skew Clifford image",
+      "n4_lambda1/2_sigma1 normal basis diagonal",
+      "n4_lambda1/2_sigma1 time inverse",
+      "n4_lambda1/2_sigma1 principal square 1",
+      "n4_lambda1/2_sigma1 principal square 2",
+      "n4_lambda1/2_sigma1 principal square 3",
+      "n4_lambda1/2_sigma1 principal square 4",
+      "n4_lambda1/2_sigma1 principal square 5",
+      "n4_lambda1/2_sigma1 principal square 6",
+      "n4_lambda1/2_sigma1 principal square 7",
+      "n4_lambda1/2_sigma1 principal square 8",
+      "n4_lambda1/2_sigma1 principal square 9",
+      "n4_lambda1/2_sigma1 principal square 10",
+      "n4_lambda1/2_sigma1 principal square 11",
+      "n4_lambda1/2_sigma1 principal square 12",
+      "n4_lambda1/2_sigma1 principal square 13",
+      "n4_lambda1/2_sigma1 at least one negative spatial principal square",
+      "n4_lambda1/2_sigma1 fixed indefinite principal identities",
+      "nativeK95 all raw symbols match",
+      "nativeK95 complete lower matches",
+      "n4_lambda1/2_sigma1 shape lower on nonzero defect",
+      "n4_lambda1/2_sigma1 shape lower off zero defect",
+      "n4_lambda1/2_sigma1 finite bivector repair obstruction",
+      "n4_lambda1/2_sigma1 separator annihilates full real skew Clifford image",
+      "n4_lambda1/2_sigma-1 normal basis diagonal",
+      "n4_lambda1/2_sigma-1 time inverse",
+      "n4_lambda1/2_sigma-1 principal square 1",
+      "n4_lambda1/2_sigma-1 principal square 2",
+      "n4_lambda1/2_sigma-1 principal square 3",
+      "n4_lambda1/2_sigma-1 principal square 4",
+      "n4_lambda1/2_sigma-1 principal square 5",
+      "n4_lambda1/2_sigma-1 principal square 6",
+      "n4_lambda1/2_sigma-1 principal square 7",
+      "n4_lambda1/2_sigma-1 principal square 8",
+      "n4_lambda1/2_sigma-1 principal square 9",
+      "n4_lambda1/2_sigma-1 principal square 10",
+      "n4_lambda1/2_sigma-1 principal square 11",
+      "n4_lambda1/2_sigma-1 principal square 12",
+      "n4_lambda1/2_sigma-1 principal square 13",
+      "n4_lambda1/2_sigma-1 at least one negative spatial principal square",
+      "n4_lambda1/2_sigma-1 fixed indefinite principal identities",
+      "n4_lambda1/2_sigma-1 shape lower on nonzero defect",
+      "n4_lambda1/2_sigma-1 shape lower off zero defect",
+      "n4_lambda1/2_sigma-1 finite bivector repair obstruction",
+      "n4_lambda1/2_sigma-1 separator annihilates full real skew Clifford image",
+      "ordinary Dirac negative normal square"
+    ],
+    "variants": [
+      {
+        "id": "n3_lambda0_sigma1",
+        "n": 3,
+        "lambda": "0",
+        "sigma": 1,
+        "signs": [
+          "-1",
+          "1",
+          "1",
+          "2",
+          "6",
+          "2",
+          "-2",
+          "-2",
+          "3"
+        ],
+        "negative_spatial_indices": [
+          6,
+          7
+        ],
+        "F1": "holds: negative principal square excludes common positive symmetrizer",
+        "F3_shape_on": "holds in fixed-bar/density/symbol declared grammar",
+        "F3_shape_off": "fails: this defect vanishes; F1 persists",
+        "spin_image": {
+          "principal_separator_values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2/21"
+          ],
+          "dual_functional": [
+            [
+              [
+                0,
+                1,
+                259
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                2,
+                261
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                3,
+                265
+              ],
+              "-4/7"
+            ],
+            [
+              [
+                0,
+                4,
+                273
+              ],
+              "-12/7"
+            ],
+            [
+              [
+                0,
+                5,
+                289
+              ],
+              "-4/7"
+            ],
+            [
+              [
+                0,
+                6,
+                321
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                7,
+                385
+              ],
+              "4/7"
+            ],
+            [
+              [
+                1,
+                2,
+                262
+              ],
+              "-6/7"
+            ],
+            [
+              [
+                9,
+                9,
+                256
+              ],
+              "1"
+            ]
+          ],
+          "full_real_skew_image_annihilated": true,
+          "nonzero_native_pairings": [],
+          "input_dimension": 324,
+          "rank": 324,
+          "homogeneous_dimension": 0,
+          "consistent": false,
+          "separator_target_value": "1/7",
+          "residual_first": [
+            [
+              9,
+              9,
+              256
+            ],
+            "1/7"
+          ],
+          "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+        },
+        "defect_support_count": 168
+      },
+      {
+        "id": "n3_lambda1/2_sigma1",
+        "n": 3,
+        "lambda": "1/2",
+        "sigma": 1,
+        "signs": [
+          "-1",
+          "1",
+          "1",
+          "2",
+          "6",
+          "2",
+          "-2",
+          "-2",
+          "-3/2"
+        ],
+        "negative_spatial_indices": [
+          6,
+          7,
+          8
+        ],
+        "F1": "holds: negative principal square excludes common positive symmetrizer",
+        "F3_shape_on": "holds in fixed-bar/density/symbol declared grammar",
+        "F3_shape_off": "fails: this defect vanishes; F1 persists",
+        "spin_image": {
+          "principal_separator_values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-4/21"
+          ],
+          "dual_functional": [
+            [
+              [
+                0,
+                1,
+                259
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                2,
+                261
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                3,
+                265
+              ],
+              "-4/7"
+            ],
+            [
+              [
+                0,
+                4,
+                273
+              ],
+              "-12/7"
+            ],
+            [
+              [
+                0,
+                5,
+                289
+              ],
+              "-4/7"
+            ],
+            [
+              [
+                0,
+                6,
+                321
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                7,
+                385
+              ],
+              "4/7"
+            ],
+            [
+              [
+                1,
+                2,
+                262
+              ],
+              "-6/7"
+            ],
+            [
+              [
+                9,
+                9,
+                256
+              ],
+              "1"
+            ]
+          ],
+          "full_real_skew_image_annihilated": true,
+          "nonzero_native_pairings": [],
+          "input_dimension": 324,
+          "rank": 324,
+          "homogeneous_dimension": 0,
+          "consistent": false,
+          "separator_target_value": "-2/7",
+          "residual_first": [
+            [
+              9,
+              9,
+              256
+            ],
+            "-2/7"
+          ],
+          "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+        },
+        "defect_support_count": 168
+      },
+      {
+        "id": "n3_lambda1/2_sigma-1",
+        "n": 3,
+        "lambda": "1/2",
+        "sigma": -1,
+        "signs": [
+          "-1",
+          "1",
+          "1",
+          "-2",
+          "-6",
+          "-2",
+          "2",
+          "2",
+          "3/2"
+        ],
+        "negative_spatial_indices": [
+          3,
+          4,
+          5
+        ],
+        "F1": "holds: negative principal square excludes common positive symmetrizer",
+        "F3_shape_on": "holds in fixed-bar/density/symbol declared grammar",
+        "F3_shape_off": "fails: this defect vanishes; F1 persists",
+        "spin_image": {
+          "principal_separator_values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "4/21"
+          ],
+          "dual_functional": [
+            [
+              [
+                0,
+                1,
+                259
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                2,
+                261
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                3,
+                265
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                4,
+                273
+              ],
+              "12/7"
+            ],
+            [
+              [
+                0,
+                5,
+                289
+              ],
+              "4/7"
+            ],
+            [
+              [
+                0,
+                6,
+                321
+              ],
+              "-4/7"
+            ],
+            [
+              [
+                0,
+                7,
+                385
+              ],
+              "-4/7"
+            ],
+            [
+              [
+                1,
+                2,
+                262
+              ],
+              "-6/7"
+            ],
+            [
+              [
+                9,
+                9,
+                256
+              ],
+              "1"
+            ]
+          ],
+          "full_real_skew_image_annihilated": true,
+          "nonzero_native_pairings": [],
+          "input_dimension": 324,
+          "rank": 324,
+          "homogeneous_dimension": 0,
+          "consistent": false,
+          "separator_target_value": "2/7",
+          "residual_first": [
+            [
+              9,
+              9,
+              256
+            ],
+            "2/7"
+          ],
+          "pivot_digest": "14149663abb385e454be3c20b3720357bb0277963633a428b44bfe68e3347be7"
+        },
+        "defect_support_count": 168
+      },
+      {
+        "id": "n4_lambda0_sigma1",
+        "n": 4,
+        "lambda": "0",
+        "sigma": 1,
+        "signs": [
+          "-1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "6",
+          "12",
+          "-2",
+          "-2",
+          "-2",
+          "4"
+        ],
+        "negative_spatial_indices": [
+          10,
+          11,
+          12
+        ],
+        "F1": "holds: negative principal square excludes common positive symmetrizer",
+        "F3_shape_on": "holds in fixed-bar/density/symbol declared grammar",
+        "F3_shape_off": "fails: this defect vanishes; F1 persists",
+        "spin_image": {
+          "principal_separator_values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/24"
+          ],
+          "dual_functional": [
+            [
+              [
+                0,
+                1,
+                8195
+              ],
+              "3/4"
+            ],
+            [
+              [
+                0,
+                2,
+                8197
+              ],
+              "3/4"
+            ],
+            [
+              [
+                0,
+                3,
+                8201
+              ],
+              "-1/6"
+            ],
+            [
+              [
+                0,
+                4,
+                8209
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                5,
+                8225
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                6,
+                8257
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                7,
+                8321
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                8,
+                8449
+              ],
+              "-1"
+            ],
+            [
+              [
+                0,
+                9,
+                8705
+              ],
+              "-2"
+            ],
+            [
+              [
+                0,
+                10,
+                9217
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                11,
+                10241
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                12,
+                12289
+              ],
+              "1/3"
+            ],
+            [
+              [
+                1,
+                2,
+                8198
+              ],
+              "-11/12"
+            ],
+            [
+              [
+                14,
+                14,
+                8192
+              ],
+              "1"
+            ]
+          ],
+          "full_real_skew_image_annihilated": true,
+          "nonzero_native_pairings": [],
+          "input_dimension": 1274,
+          "rank": 1274,
+          "homogeneous_dimension": 0,
+          "consistent": false,
+          "separator_target_value": "1/12",
+          "residual_first": [
+            [
+              14,
+              14,
+              8192
+            ],
+            "1/12"
+          ],
+          "pivot_digest": "dc48ea12649e037dd950b2aba9345b22876275fc3b1fcc0ccad347883cfb7e9f"
+        },
+        "defect_support_count": 542
+      },
+      {
+        "id": "n4_lambda1/2_sigma1",
+        "n": 4,
+        "lambda": "1/2",
+        "sigma": 1,
+        "signs": [
+          "-1",
+          "1",
+          "1",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "6",
+          "12",
+          "-2",
+          "-2",
+          "-2",
+          "-4"
+        ],
+        "negative_spatial_indices": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "F1": "holds: negative principal square excludes common positive symmetrizer",
+        "F3_shape_on": "holds in fixed-bar/density/symbol declared grammar",
+        "F3_shape_off": "fails: this defect vanishes; F1 persists",
+        "spin_image": {
+          "principal_separator_values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-1/24"
+          ],
+          "dual_functional": [
+            [
+              [
+                0,
+                1,
+                8195
+              ],
+              "3/4"
+            ],
+            [
+              [
+                0,
+                2,
+                8197
+              ],
+              "3/4"
+            ],
+            [
+              [
+                0,
+                3,
+                8201
+              ],
+              "-1/6"
+            ],
+            [
+              [
+                0,
+                4,
+                8209
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                5,
+                8225
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                6,
+                8257
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                7,
+                8321
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                8,
+                8449
+              ],
+              "-1"
+            ],
+            [
+              [
+                0,
+                9,
+                8705
+              ],
+              "-2"
+            ],
+            [
+              [
+                0,
+                10,
+                9217
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                11,
+                10241
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                12,
+                12289
+              ],
+              "1/3"
+            ],
+            [
+              [
+                1,
+                2,
+                8198
+              ],
+              "-11/12"
+            ],
+            [
+              [
+                14,
+                14,
+                8192
+              ],
+              "1"
+            ]
+          ],
+          "full_real_skew_image_annihilated": true,
+          "nonzero_native_pairings": [],
+          "input_dimension": 1274,
+          "rank": 1274,
+          "homogeneous_dimension": 0,
+          "consistent": false,
+          "separator_target_value": "-1/12",
+          "residual_first": [
+            [
+              14,
+              14,
+              8192
+            ],
+            "-1/12"
+          ],
+          "pivot_digest": "dc48ea12649e037dd950b2aba9345b22876275fc3b1fcc0ccad347883cfb7e9f"
+        },
+        "defect_support_count": 542
+      },
+      {
+        "id": "n4_lambda1/2_sigma-1",
+        "n": 4,
+        "lambda": "1/2",
+        "sigma": -1,
+        "signs": [
+          "-1",
+          "1",
+          "1",
+          "1",
+          "-2",
+          "-2",
+          "-2",
+          "-2",
+          "-6",
+          "-12",
+          "2",
+          "2",
+          "2",
+          "4"
+        ],
+        "negative_spatial_indices": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "F1": "holds: negative principal square excludes common positive symmetrizer",
+        "F3_shape_on": "holds in fixed-bar/density/symbol declared grammar",
+        "F3_shape_off": "fails: this defect vanishes; F1 persists",
+        "spin_image": {
+          "principal_separator_values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1/24"
+          ],
+          "dual_functional": [
+            [
+              [
+                0,
+                1,
+                8195
+              ],
+              "3/4"
+            ],
+            [
+              [
+                0,
+                2,
+                8197
+              ],
+              "3/4"
+            ],
+            [
+              [
+                0,
+                3,
+                8201
+              ],
+              "-1/6"
+            ],
+            [
+              [
+                0,
+                4,
+                8209
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                5,
+                8225
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                6,
+                8257
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                7,
+                8321
+              ],
+              "1/3"
+            ],
+            [
+              [
+                0,
+                8,
+                8449
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                9,
+                8705
+              ],
+              "2"
+            ],
+            [
+              [
+                0,
+                10,
+                9217
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                11,
+                10241
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                0,
+                12,
+                12289
+              ],
+              "-1/3"
+            ],
+            [
+              [
+                1,
+                2,
+                8198
+              ],
+              "-11/12"
+            ],
+            [
+              [
+                14,
+                14,
+                8192
+              ],
+              "1"
+            ]
+          ],
+          "full_real_skew_image_annihilated": true,
+          "nonzero_native_pairings": [],
+          "input_dimension": 1274,
+          "rank": 1274,
+          "homogeneous_dimension": 0,
+          "consistent": false,
+          "separator_target_value": "1/12",
+          "residual_first": [
+            [
+              14,
+              14,
+              8192
+            ],
+            "1/12"
+          ],
+          "pivot_digest": "dc48ea12649e037dd950b2aba9345b22876275fc3b1fcc0ccad347883cfb7e9f"
+        },
+        "defect_support_count": 542
+      }
+    ],
+    "F4": "Native K95 own-wedge only: reused six spatial second-class pairs and Xi=0. Alternative action/branch counterparts UNDETERMINED, not supplied by this operator family.",
+    "L5": "Native kappa=0 branch unowned; mass-only control is distinct. Scalar mass is covariant and alone selects no frame.",
+    "scope": "Formal completed exterior-symbol/shape grammar and fixed bar, not source-adopted alternative dynamics. No common positive local principal symmetrizer on unrestricted carrier.",
+    "probe_sha256": "61ccbadb4332ad0ec0807a716aab4b3492d8be251333dc6516be4561277e2c6d",
+    "dependencies": {
+      "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+      "tests/program-focus/shiab_bianchi_companion_probe.py": "ec24e1a970c99b3c9665495e9cadce996563a4a2d3e1b25621bfdc31ac2f9933",
+      "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+      "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+      "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9",
+      "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md": "6cef6f8213a23a7df54ae5af1f7a4efbb5043aff218e911f30403cb1eb72f0a4",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+      "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md": "3b883233b2f0b0f5787fd9091fd877893a052c47c11a91f291a5b9af271cbb3f",
+      "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "explorations/conditional-build/joint-record-transfer-2026-11-29.md": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203"
     }
   }
 }

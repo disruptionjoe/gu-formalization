@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Learning packet wave 3
+
+[Result](explorations/conditional-build/learning-operator-universality-2026-12-03.md): All six declared Clifford/shape variants retain negative principal squares and a repair-image separator; switching off the shape lower removes that defect but not the principal obstruction. The native action split does not transfer without its branch and boundary hypotheses. Exact shared-harness checks, limited Lean certificate and T1 review are linked in the result. [Requirements](docs/positivity-physical-state-requirements.md). Scientific counter235, LB132; no old-budget reset, SOURCE/ledger/pillar/choice change.
+
 ## 2026-12-03 — Learning packet wave 2
 
 [Result](explorations/conditional-build/learning-geometry-universality-2026-12-03.md): Forced bending and the dilation-volume obstruction persist in all six declared metric-bundle variants; finite record information is general linear algebra, not a GU-specific principle. Exact shared-harness checks, limited Lean certificate and T1 review are linked in the result. [Requirements](docs/positivity-physical-state-requirements.md). Scientific counter234, LB131; no old-budget reset, SOURCE/ledger/pillar/choice change.

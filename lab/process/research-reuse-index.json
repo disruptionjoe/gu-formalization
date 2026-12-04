@@ -7681,6 +7681,39 @@
       "reopen_condition_ref": "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Physical boundary/state/positivity remain UNDETERMINED."
+    },
+    {
+      "id": "learning-operator-universality-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+      "tested_statement": "All six declared Clifford/shape variants retain negative principal squares and a repair-image separator; switching off the shape lower removes that defect but not the principal obstruction. The native action split does not transfer without its branch and boundary hypotheses.",
+      "signature": {
+        "object": "Universality map: principal positivity, repair image and action custody",
+        "carrier": "Faithful Clifford coefficient grammar in ambient9/14, n3/4 Ksigma,lambda variants; fixed primary-minus bar/density/symbol and declared shape-lower on/off controls. Native E1920 identification only at K95.",
+        "convention": "Declared learning-packet controls; K95 held, K77 control only.",
+        "class": "Faithful Clifford coefficient grammar in ambient9/14, n3/4 Ksigma,lambda variants; fixed primary-minus bar/density/symbol and declared shape-lower on/off controls. Native E1920 identification only at K95.",
+        "premises": [
+          "lab/process/work-packets/learning-packet-2026-12-03.md",
+          "explorations/conditional-build/positivity-gate-2026-12-03.md",
+          "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+          "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md",
+          "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+          "explorations/conditional-build/learning-geometry-universality-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/learning-packet.json",
+      "source_bridge_ref": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/learning-packet-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/learning_packet_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Physical boundary/state/positivity remain UNDETERMINED."
     }
   ]
 }

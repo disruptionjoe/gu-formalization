@@ -101,9 +101,52 @@ def geometry():
  ck('two-dimensional trace degeneracy',2-s.Rational(1,2)*4==0)
  return {'status':'PASS','count':len(checks),'checks':checks,'variants':rows,'F6':'For finite linear R,H: H factors through R iff kerR subset kerH; minimal extra scalar linear coordinates rank([R;H])-rankR. Native128 not universal.','minimal_hypotheses':{'F2':'Tautological horizontal metric y, same-metric connection lift, nondegenerate Ksigma,lambda.','F5':'Native total ambient density at fixed base and complete temporal dilation, nonzero transverse open measure.','F6':'Finite linear record and target maps on the same domain; no positivity or probability required.'},'scope':'Declared family, not every observer-in-geometry theory. H is unnormalized trace of II; contractions indefinite.'}
 
+def operators():
+ from positivity_defect_harness import algebra,shape_lower,spin_image
+ import importlib.util
+ checks=[];rows=[]
+ def ck(n,v):assert bool(v),n;checks.append(n)
+ for n in (3,4):
+  eta=[-1]+[1]*(n-1)
+  if n==3:
+   normals=[[[1,0,0],[0,1,0],[0,0,0]],[[1,0,0],[0,-1,0],[0,0,2]],[[0,0,0],[0,0,1],[0,1,0]],[[0,1,0],[1,0,0],[0,0,0]],[[0,0,1],[0,0,0],[1,0,0]],[[-1,0,0],[0,1,0],[0,0,1]]]
+  else:
+   p=ROOT/'tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py';sp=importlib.util.spec_from_file_location('declaredshape',p);sh=importlib.util.module_from_spec(sp);sp.loader.exec_module(sh);sh.MUT='';tr,_=sh.adapted_congruence(sh.dewitt(F(1,2)));normals=[sh.vec_to_sym([tr[j][i]for j in range(10)])for i in range(10)]
+  for lam,sig in [(F(0),1),(F(1,2),1),(F(1,2),-1)]:
+   tag=f'n{n}_lambda{lam}_sigma{sig}'
+   def K(v,w):return sig*(sum(eta[i]*eta[j]*v[i][j]*w[j][i]for i in range(n)for j in range(n))-lam*sum(eta[i]*v[i][i]for i in range(n))*sum(eta[i]*w[i][i]for i in range(n)))
+   ds=[K(v,v)for v in normals];ck(tag+' normal basis diagonal',all(K(v,w)==(ds[i]if i==j else 0)for i,v in enumerate(normals)for j,w in enumerate(normals)))
+   a=algebra(eta+ds);d=a['d'];I={(i,i):a['I']for i in range(d+1)}
+   ck(tag+' time inverse',a['inv'](a['raw'](0))==I)
+   negatives=[]
+   for j in range(1,d):
+    N=a['inv'](a['raw'](j));ck(tag+' principal square '+str(j),a['comp'](N,N)==a['opscale'](I,F(1,a['signs'][j])))
+    if a['signs'][j]<0:negatives.append(j)
+   ck(tag+' at least one negative spatial principal square',len(negatives)>0)
+   ck(tag+' fixed indefinite principal identities',all(not a['opadd'](a['sharp'](a['raw'](j)),a['raw'](j))for j in range(d)))
+   C,S=shape_lower(a,eta,normals)
+   if n==4 and lam==F(1,2) and sig==1:
+    from dirac_dressed_quotient_probe import native
+    owned,red,ff,oo,ops=native(ROOT)
+    ck('nativeK95 all raw symbols match',all(a['raw'](j)==owned['qraw'](j)for j in range(d)))
+    ck('nativeK95 complete lower matches',C==owned['qos'](owned['qcomp'](owned['qraw'](0),ops['L']),-1))
+   delta=a['opadd'](a['sharp'](C),a['opscale'](C,-1))
+   ck(tag+' shape lower on nonzero defect',bool(delta))
+   ck(tag+' shape lower off zero defect',not a['opadd'](a['sharp']({}),{}))
+   si=spin_image(a,delta)
+   ck(tag+' finite bivector repair obstruction',not si['consistent'])
+   ck(tag+' separator annihilates full real skew Clifford image',si['full_real_skew_image_annihilated'])
+   rows.append({'id':tag,'n':n,'lambda':str(lam),'sigma':sig,'signs':[str(z)for z in a['signs']],'negative_spatial_indices':negatives,'F1':'holds: negative principal square excludes common positive symmetrizer','F3_shape_on':'holds in fixed-bar/density/symbol declared grammar','F3_shape_off':'fails: this defect vanishes; F1 persists','spin_image':si,'defect_support_count':sum(len(x)for x in delta.values())})
+   print('completed '+tag,file=sys.stderr,flush=True)
+ # Tiny exact alternative illustrating why a principal sign is independent
+ # of the lower completion: standard Clifford Dirac has the same square.
+ a=algebra([-1,1,-2]);N=a['mul'](a['g'][0],a['scale'](a['g'][2],F(1,-2)))
+ ck('ordinary Dirac negative normal square',a['mul'](N,N)=={0:F(-1,2)})
+ return {'status':'PASS','count':len(checks),'checks':checks,'variants':rows,'F4':'Native K95 own-wedge only: reused six spatial second-class pairs and Xi=0. Alternative action/branch counterparts UNDETERMINED, not supplied by this operator family.','L5':'Native kappa=0 branch unowned; mass-only control is distinct. Scalar mass is covariant and alone selects no frame.','scope':'Formal completed exterior-symbol/shape grammar and fixed bar, not source-adopted alternative dynamics. No common positive local principal symmetrizer on unrestricted carrier.'}
+
 def main():
- p=argparse.ArgumentParser();p.add_argument('stage',choices=['boundary','geometry']);p.add_argument('--write',action='store_true');a=p.parse_args();d={'boundary':boundary,'geometry':geometry}[a.stage]();d['probe_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
- deps=['tests/program-focus/shiab_graded_derivation_probe.py','tests/program-focus/shiab_bianchi_companion_probe.py','tests/program-focus/positivity_defect_harness.py','explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md','explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md','explorations/conditional-build/source-action-wave2-construction-2026-11-25.md']
+ p=argparse.ArgumentParser();p.add_argument('stage',choices=['boundary','geometry','operators']);p.add_argument('--write',action='store_true');a=p.parse_args();d={'boundary':boundary,'geometry':geometry,'operators':operators}[a.stage]();d['probe_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+ deps=['tests/program-focus/shiab_graded_derivation_probe.py','tests/program-focus/shiab_bianchi_companion_probe.py','tests/program-focus/positivity_defect_harness.py','explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md','explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md','explorations/conditional-build/source-action-wave2-construction-2026-11-25.md','tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py','tests/program-focus/dirac_dressed_quotient_probe.py','tests/program-focus/compact_invariant_state_probe.py','tests/program-focus/joint_view_cover_probe.py','explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md','explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md','explorations/conditional-build/joint-record-transfer-2026-11-29.md']
  d['dependencies']={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest()for p in deps}
  if a.write:
   old=json.loads(OUT.read_text())if OUT.exists()else{};old[a.stage]=d;OUT.write_text(json.dumps(old,indent=2)+'\n')

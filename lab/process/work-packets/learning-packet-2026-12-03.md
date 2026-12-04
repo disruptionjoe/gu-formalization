@@ -1,6 +1,6 @@
 ---
 title: Learning-maximizing physical-state packet
-status: active_research
+status: exploration
 doc_type: bounded-work-packet
 created: '2026-12-03'
 authority: joe-direct-chat-learning-maximizing-research-plan
@@ -14,8 +14,8 @@ Selection within this packet: **Which test most changes what this structure need
 |---|---|---|---|
 |1|Native residual brackets and boundary Euler contractions|Actual full brackets on specified domain classify lapse/tilts; boundary counterexample excludes only that realization; uncomputed coefficients and unsupplied domain named separately|Consumed c71c0a6ef: free-trace Euler and chi coefficient evaluated; full classification UNDETERMINED|
 |2|Geometry universality F1/F2/F5/F6|Exact n3/n4 metric, shape, measure and factorization identities; failing declared variant narrows minimal hypotheses|Consumed: F2/F5 hold in six declared variants; F6 finite-linear generic; F1 follows in wave3|
-|3|Operator/action universality F1/F3/F4 plus mass/sign controls|Actual shared operator checks; no action/branch transfer from equal dimension or signature|Queued|
-|4|Microlocal admission|Only after first-class rows or clear reduced class; owned spectral cone propagated through native principal/John interactions|Gated; no such class from wave1|
+|3|Operator/action universality F1/F3/F4 plus mass/sign controls|Actual shared operator checks; no action/branch transfer from equal dimension or signature|Consumed: six-variant symbol/separator comparison; F4/mass scope unchanged|
+|4|Microlocal admission|Only after first-class rows or clear reduced class; owned spectral cone propagated through native principal/John interactions|Unused and gated; no such class from wave1|
 
 ## Declared comparison family (before execution)
 
@@ -30,3 +30,7 @@ F4 uses the actual own-wedge action only where its branch and Ward hypotheses ar
 Living synthesis: `docs/positivity-physical-state-requirements.md`; this is the GU owner source for the Factory positivity candidate, without changing its intake automatically. Source mining and inhomogeneous-gauge fibre-action/measure checks are separate read-only adjudication passes, only when no scheduled or learning wave is due. No such source score is inferred from this packet.
 
 Stop at four waves or earlier if the fourth remains gated. Keep exact unresolved work, including owned but uncomputed Omega/chi. No tuned boundary/reference/norm, no new stationary seed, no outside-review resolution, no physical choice adopted.
+
+## Disposition after three waves
+
+Published wave1 c71c0a6ef and wave2 a6ec2f091; wave3 finishes the independent comparison. Three waves consumed, one unused behind the stated gate. No claim that the four-wave allowance is exhausted. Native Omega/chi and compatible boundary realization remain unfinished; a partial coefficient and evaluated free-trace exclusion do not substitute for them. Resume wave4 only on a first-class or clear reduced class. Next dispatch is scheduled LC at counter235, with regular cadence and separate SOURCE adjudication unchanged.

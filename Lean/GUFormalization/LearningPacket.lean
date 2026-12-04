@@ -21,4 +21,10 @@ theorem bending_coefficient_nonzero (sigma a : ℝ) (hs : sigma ≠ 0) (ha : a �
 
 theorem dilation_character (n : ℤ) : (n + 1) - n = 1 := by omega
 
+-- Scalar end of the standard positive-symmetrizer contradiction.
+theorem negative_square_no_positive (x y c : ℝ) (hx : 0 ≤ x)
+    (hy : 0 < y) (hc : 0 < c) (he : x = -c * y) : False := by
+  have hcy : 0 < c * y := mul_pos hc hy
+  nlinarith
+
 end LearningPacket

@@ -38,7 +38,7 @@ actual_delta: Free connection traces fail on the native branch; chi has exact -p
 
 **Wave1/4; partial completion of the requested brackets.** K95, closed base R×T3, fixed native-volume compact fibre box in the owned uniformly nonnull witness neighborhood. No new boundary condition is adopted. The branch already solves both primitive interior metric and connection rows; no missing metric background is alleged.
 
-**GU-COMPARATOR-ROUTING:** INTERNAL_STRUCTURAL_ONLY; [routing](../../lab/methods/source-native-comparator-routing.md). ADM/HKT are comparators. `observer_readout_premise`: no global positive observer or autonomous view assumed. `property_layer`: bosonic boundary/canonical phase space, not fermion physical positivity.
+**GU-COMPARATOR-ROUTING — scope before inference.** Classification: `INTERNAL_STRUCTURAL_ONLY`; [routing](../../lab/methods/source-native-comparator-routing.md). ADM/HKT are comparators. `observer_readout_premise`: no global positive observer or autonomous view assumed. `property_layer`: bosonic boundary/canonical phase space, not fermion physical positivity.
 
 ```gu-typed-objects
 result: free-boundary branch exclusion and native preservation coefficient
