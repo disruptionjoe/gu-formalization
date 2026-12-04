@@ -749,3 +749,9 @@ Hypothesis: a native lapse/trace constraint ties rate to action-derived local en
 ### H-INTERFACE — OA2 disposition (2026-12-04)
 
 [Wave1](conditional-build/oa2-detectability-2026-12-04.md) proves coefficient visibility, but none of the named D1 maps is defined as a causal-region interface or boundary charge. Interface visibility is UNDETERMINED, not invisible. [Wave3](conditional-build/oa2-lyapunov-2026-12-04.md): restricted boundary positivity UNDETERMINED pending common domain and charge-spinor identity. OA2 causal update/merge is unbuilt, so boundary-only and single-rule tests are gated. None of the three physical kill conditions is instantiated. Status remains UNDETERMINED; no grade/priority/choice change.
+
+## H-RECURSIVE-COMMIT (2026-12-04)
+
+**UNDETERMINED, comparator hypothesis; no work now.** One interface/boundary rule repeated over local/shared/global commit levels might provide both a boundary law and selection between the first-order shell and norm-square stationary histories. Comparators: rollup settlement, hierarchical finality, DU stratified finality (sibling grade not promoted). Owner foothold: [finite residual boundary control](conditional-build/bet-2plus1-residual-boundary-2026-12-03.md), not a native quantum or GU selection rule.
+
+**Trigger:** an actual OA2 D4 bridge result with native causal update/merge and boundary map. D4 is currently gated; a missing map is not a negative theorem. Test only then whether the same typed rule propagates through a specified hierarchy and selects first-order solutions without extra choices. No recursion/commit mechanism adopted, no new packet or priority.

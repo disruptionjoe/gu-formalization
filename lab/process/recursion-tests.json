@@ -1,0 +1,35 @@
+{
+  "status": "preregistered",
+  "basis_revision": "837b7ab19256693e7f6e1fa898949e245aaff137",
+  "program_target": "LB-CLASS with due BET-2PLUS1 first",
+  "fixed_tests": {
+    "LC": {
+      "action": "I=1/2 integral (psi-prime-Kpsi)^dagger H(psi-prime-Kpsi), existing finite coefficient control",
+      "domain": "psi(0) fixed; Mpsi(T) prescribed, variations kerM; M full row rank; positive H=I and separate indefinite H=diag(1,-1), K=0 M=(1,1) controls",
+      "criterion": "classify endpoint residual solution space and selection, no native physical map"
+    },
+    "OA2-N": {
+      "attempt": 3,
+      "maps": "owned qplus/qminus, F/M/J and actual coefficient transfer laws only",
+      "tstar": "must be owned causal-access transfer event; no numerical value supplied or chosen",
+      "merge": "owned overlap maps only; if not typed reportU, no invented independent memory",
+      "control": "delaying access to two functions of a common history remains vacuous, not a replacement axiom"
+    },
+    "selfrecord": {
+      "class": "fixed state set, record map, stored finite code and explicit decoder; distinguish universalvaluationclosure",
+      "countercontrol": "S=Bool,C=Unit,R=SxC; q(s)=(s,unit); decode(unit)=q; complete means leftinverse ofstate map, consistency means decodedmap==q",
+      "linearcontrol": "R(x)=(x,0), fixed zero code for that declared map; injective. Universal arbitraryvaluationrepresentation not assumed.",
+      "criterion": "counterexample refutes representation-only universal claim; OVST assumptions separately quantified"
+    },
+    "coarse": {
+      "class": "owned toy9(5,4) from physical_state_constraints_probe",
+      "fine": "M=(F,FN_normals,nu)",
+      "coarse": "P selects first block, PM=F, fixed before computation",
+      "dynamics": "free lower L and all principal Nj; compare base-only against normaltrace; algebraic principal generators separately, no invented toyJohnvertex",
+      "criterion": "F Aj kerF=0 for each held generator, and if native fine evolution descends throughM distinguish compositional factorization from state dynamics",
+      "zoom": "UNDETERMINED no axis map"
+    }
+  },
+  "waves": {},
+  "scope": "No physical adoption, SOURCE/ledger/pillar/priority change"
+}

@@ -907,6 +907,16 @@
     "observer-agreement-axiom": {
       "reported_attempt_ids": [],
       "scope": "Fixed OA candidate, owned coefficient gluing versus physical selection. One candidate, staged tests; historical totals unknown."
+    },
+    "self-record-blindspot": {
+      "reported_attempt_ids": [],
+      "scope": "Representation-only proposed theorem vs diagonal universal valuation; initial registered attempt, older unregistered totals unknown.",
+      "historical_total": null
+    },
+    "record-coarse-graining": {
+      "reported_attempt_ids": [],
+      "scope": "Fixed native toy one-step factorization, first registered scoped attempt; older implicit controls not reclassified.",
+      "historical_total": null
     }
   },
   "entries": [
@@ -2022,6 +2032,151 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational inventory/conditional test; no posterior about physical H-INTERFACE."
+      }
+    },
+    {
+      "id": "recursion-LC",
+      "kind": "prospective_exploratory",
+      "requirement": "adjoint-current",
+      "attempt_id": "residual-partial-record-endpoint",
+      "source": "joe-direct-chat#recursion-items",
+      "recorded_at": "2026-12-04T13:48:15.752269+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 14,
+      "result_ref": "lab/process/recursion-tests.json",
+      "statement": "Partial-record endpoint laws admit the finite conditional Gram classification and distinguish shell selection from observed endpoint agreement.",
+      "condition": "before OA2-N, dueLC263",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Partial-record endpoint laws admit the finite conditional Gram classification and distinguish shell selection from observed endpoint agreement.",
+        "provenance": {
+          "type": "Joe range midpoint for N/self/coarse; lead residual vector. LC entirely lead. Known concerns recorded, no physical posterior.",
+          "ref": "joe-direct-chat#recursion-items"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational proposition, no likelihood model: all outcome multipliers1. Selfrecord prior is Joe midpoint despite lead considering counterexample; not retrospective calibration."
+      },
+      "count_note": "Lower bound of reported and registered distinct attempts; historical unrecorded lines unknown."
+    },
+    {
+      "id": "OA2-N",
+      "kind": "prospective_exploratory",
+      "requirement": "observer-agreement-axiom",
+      "attempt_id": "axiom-OA2-N-fixed",
+      "source": "joe-direct-chat#recursion-items",
+      "recorded_at": "2026-12-04T13:48:15.752330+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 3,
+      "result_ref": "lab/process/recursion-tests.json",
+      "statement": "Owned nested independent gluing is welltyped and excludes a nontrivial class including the principal exp(t/2) control.",
+      "condition": "remainingOA2wave4 afterdueLC",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.35,
+          "RULED OUT": 0.2,
+          "UNDETERMINED": 0.45
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Owned nested independent gluing is welltyped and excludes a nontrivial class including the principal exp(t/2) control.",
+        "provenance": {
+          "type": "Joe range midpoint for N/self/coarse; lead residual vector. LC entirely lead. Known concerns recorded, no physical posterior.",
+          "ref": "joe-direct-chat#recursion-items"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational proposition, no likelihood model: all outcome multipliers1. Selfrecord prior is Joe midpoint despite lead considering counterexample; not retrospective calibration."
+      }
+    },
+    {
+      "id": "recursion-selfrecord",
+      "kind": "prospective_exploratory",
+      "requirement": "self-record-blindspot",
+      "attempt_id": "selfrecord-encoding-fixed",
+      "source": "joe-direct-chat#recursion-items",
+      "recorded_at": "2026-12-04T13:48:15.752340+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "lab/process/recursion-tests.json",
+      "statement": "Representation of its own record map forces a nontrivial irreducible state kernel in a clean finite/general theorem.",
+      "condition": "lightafterpacket; T1ifdecisive",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.2,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Representation of its own record map forces a nontrivial irreducible state kernel in a clean finite/general theorem.",
+        "provenance": {
+          "type": "Joe range midpoint for N/self/coarse; lead residual vector. LC entirely lead. Known concerns recorded, no physical posterior.",
+          "ref": "joe-direct-chat#recursion-items"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational proposition, no likelihood model: all outcome multipliers1. Selfrecord prior is Joe midpoint despite lead considering counterexample; not retrospective calibration."
+      }
+    },
+    {
+      "id": "recursion-coarse",
+      "kind": "prospective_exploratory",
+      "requirement": "record-coarse-graining",
+      "attempt_id": "toy9-M-to-F-fixed",
+      "source": "joe-direct-chat#recursion-items",
+      "recorded_at": "2026-12-04T13:48:15.752346+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "lab/process/recursion-tests.json",
+      "statement": "The fixed 9D M-to-first-row-F coarse step is autonomously consistent under the full held native principal/free dynamics.",
+      "condition": "lightafterpacketandT1",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.65,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The fixed 9D M-to-first-row-F coarse step is autonomously consistent under the full held native principal/free dynamics.",
+        "provenance": {
+          "type": "Joe range midpoint for N/self/coarse; lead residual vector. LC entirely lead. Known concerns recorded, no physical posterior.",
+          "ref": "joe-direct-chat#recursion-items"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational proposition, no likelihood model: all outcome multipliers1. Selfrecord prior is Joe midpoint despite lead considering counterexample; not retrospective calibration."
       }
     }
   ],

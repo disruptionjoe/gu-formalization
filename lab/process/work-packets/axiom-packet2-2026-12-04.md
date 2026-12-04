@@ -22,3 +22,6 @@ D1 classifies coefficient vs causal-overlap/interface vs boundary-charge maps fr
 
 ## Disposition
 Three waves completed and committed independently. D4 remains unused and dependency-gated on a native causal update/merge; no conditional forecast score assigned. Addendum A completed as definition audit, B restricted route U, C gated. H-INTERFACE U. Counter263/LB153, LC due next. No extra wave, adoption or priority change.
+
+## Recursion directive: remaining wave reassigned before testing
+OA2 wave2 already computed at0b88f7d26, so nesting is **OA2-N, attempt3**, not a revision. Joe directs its test in the sole remaining wave4, after dueLC263. Original D4 remains unexecuted and gated; its budget is not reset. OA2-N may use only owned causal domains, transfer time/event, view/update and overlap maps. No t* or merge is invented to remove growth. If these are unavailable, report UNDETERMINED. Delayed common-state copying is only a labeled control, not OA2-N's independent writes. Forecast and exact frozen objects: lab/process/recursion-tests.json.

@@ -7,7 +7,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 | Requirement | Historical report attempts | New registered attempts | Total including undocumented/older attempts |
 |---|---:|---:|---|
 |positivity|7|0|UNDETERMINED|
-|adjoint-current|12|1|UNDETERMINED|
+|adjoint-current|12|2|UNDETERMINED|
 |constraints-boundary|10|0|UNDETERMINED|
 |observer-settings|5|0|UNDETERMINED|
 |john-admission|6|0|UNDETERMINED|
@@ -21,7 +21,9 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |action-reconstruction|0|1|UNDETERMINED|
 |mass-gap-nonlinear-bridge|0|1|UNDETERMINED|
 |random-data-feasibility|0|1|UNDETERMINED|
-|observer-agreement-axiom|0|2|UNDETERMINED|
+|observer-agreement-axiom|0|3|UNDETERMINED|
+|self-record-blindspot|0|1|UNDETERMINED|
+|record-coarse-graining|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -59,6 +61,10 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |oa2-D4-boundary|prospective_exploratory|UNDETERMINED / 0.5|pending|unscored|
 |oa2-interface-readout|prospective_exploratory|ESTABLISHED / 0.5|RULED OUT|0.620000|
 |oa2-interface-single-rule|prospective_exploratory|UNDETERMINED / 0.6|pending|unscored|
+|recursion-LC|prospective_exploratory|ESTABLISHED / 0.8|pending|unscored|
+|OA2-N|prospective_exploratory|UNDETERMINED / 0.45|pending|unscored|
+|recursion-selfrecord|prospective_exploratory|ESTABLISHED / 0.65|pending|unscored|
+|recursion-coarse|prospective_exploratory|RULED OUT / 0.65|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
