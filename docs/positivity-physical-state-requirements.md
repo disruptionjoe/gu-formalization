@@ -91,3 +91,7 @@ Fibre signature is established prior art (Schmidt; Gil-Medrano–Michor–Neuwir
 ## Dilation-status wave 1
 
 [Result](../explorations/conditional-build/dilation-presymplectic-2026-12-03.md): Explicit full-potential assembly and native tangency obstruction; native bulk/boundary nullity remains UNDETERMINED. Proper-time control and trace-relative-lapse decomposition established. Native classification remains **UNDETERMINED**. Direct requirement(iii): differentiable boundary/measure realization; requirement(i) only if a derived null quotient follows. No physical norm/current or boundary law adopted.
+
+## Dilation-status wave 2
+
+[Result](../explorations/conditional-build/dilation-charge-2026-12-03.md): Connection surface form extracted with its bulk remainder; full coupled integrable conserved charge remains UNDETERMINED. Native classification remains **UNDETERMINED**. Direct requirement(iii): differentiable boundary/measure realization; requirement(i) only if a derived null quotient follows. No physical norm/current or boundary law adopted.

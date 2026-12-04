@@ -17,6 +17,20 @@
       },
       "counter_effect": "244->245",
       "scope": "Controls and displayed formal components only; not complete native classification."
+    },
+    {
+      "stage": "T2",
+      "report": "explorations/conditional-build/dilation-charge-2026-12-03.md",
+      "status": "accepted_internal_partial_at_scope",
+      "three_state": "UNDETERMINED",
+      "actual_delta": "Connection surface form extracted with its bulk remainder; full coupled integrable conserved charge remains UNDETERMINED.",
+      "class_covered": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Own-wedge is a repository construction, not an identified printed/fermion action; SC-META-52 supplies no boundary realization."
+      },
+      "counter_effect": "245->246",
+      "scope": "Controls and displayed formal components only; not complete native classification."
     }
   ],
   "scheduled_control": {
@@ -34,7 +48,7 @@
     "scope": "Controls and displayed formal components only; not complete native classification."
   },
   "scientific_payload": {
-    "actual_delta": "Explicit full-potential assembly and native tangency obstruction; native bulk/boundary nullity remains UNDETERMINED. Proper-time control and trace-relative-lapse decomposition established.",
+    "actual_delta": "Connection surface form extracted with its bulk remainder; full coupled integrable conserved charge remains UNDETERMINED.",
     "class_covered": "GU* K95 held own-wedge epsilon=1 eta=0 action, closed base R times T3, native compact fibre reference; separately labeled frozen printed LC control and finite symplectic controls. No boundary law or measure selected.",
     "source_bridge": {
       "status": "conditional",
