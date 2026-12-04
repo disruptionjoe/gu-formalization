@@ -950,6 +950,21 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Prospective finite-time quantitative coefficient diagnostic; prior threshold-memory and OA2 visibility reused, not independent trials."
+    },
+    "boundary-admission-boundary-rank": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Prospective scoped operational calculation; predecessor results reused, not independent evidence."
+    },
+    "boundary-admission-principal-graph": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Prospective scoped operational calculation; predecessor results reused, not independent evidence."
+    },
+    "boundary-admission-lower-transfer": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Prospective scoped operational calculation; predecessor results reused, not independent evidence."
     }
   },
   "entries": [
@@ -2570,6 +2585,114 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational target only, unit odds multipliers; no GU posterior."
+      }
+    },
+    {
+      "id": "bigwave-boundary-rank-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "boundary-admission-boundary-rank",
+      "attempt_id": "boundary-admission-boundary-rank-1",
+      "source": "joe-direct-chat#significant-big-wave",
+      "recorded_at": "2026-12-04T17:11:46.961882+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The native nonnull boundary form admits the proposed exact Clifford block/rank and parity half-split computation.",
+      "condition": "Fixed owned objects, no physical adoption; see preregistration.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The native nonnull boundary form admits the proposed exact Clifford block/rank and parity half-split computation.",
+        "provenance": {
+          "type": "Lead operational forecast before computation, not GU evidence.",
+          "ref": "lab/process/work-packets/boundary-admission-wave-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "bigwave-principal-graph-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "boundary-admission-principal-graph",
+      "attempt_id": "boundary-admission-principal-graph-1",
+      "source": "joe-direct-chat#significant-big-wave",
+      "recorded_at": "2026-12-04T17:11:46.961956+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The fixed actual John harmonic has a unique bounded principal forced graph in the declared Sylvester class.",
+      "condition": "Fixed owned objects, no physical adoption; see preregistration.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The fixed actual John harmonic has a unique bounded principal forced graph in the declared Sylvester class.",
+        "provenance": {
+          "type": "Lead operational forecast before computation, not GU evidence.",
+          "ref": "lab/process/work-packets/boundary-admission-wave-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "bigwave-lower-transfer-2026-12-04",
+      "kind": "prospective_exploratory",
+      "requirement": "boundary-admission-lower-transfer",
+      "attempt_id": "boundary-admission-lower-transfer-1",
+      "source": "joe-direct-chat#significant-big-wave",
+      "recorded_at": "2026-12-04T17:11:46.961972+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The same principal graph remains invariant with the full owned lower completion retained.",
+      "condition": "Fixed owned objects, no physical adoption; see preregistration.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.65,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The same principal graph remains invariant with the full owned lower completion retained.",
+        "provenance": {
+          "type": "Lead operational forecast before computation, not GU evidence.",
+          "ref": "lab/process/work-packets/boundary-admission-wave-2026-12-04.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational target only; no GU posterior."
       }
     }
   ],

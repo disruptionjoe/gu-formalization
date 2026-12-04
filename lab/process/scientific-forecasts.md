@@ -30,6 +30,9 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |physical-state-constraint-analogue|0|1|UNDETERMINED|
 |physical-observable-detection|0|3|UNDETERMINED|
 |quantitative-coefficient-readout|0|1|UNDETERMINED|
+|boundary-admission-boundary-rank|0|1|UNDETERMINED|
+|boundary-admission-principal-graph|0|1|UNDETERMINED|
+|boundary-admission-lower-transfer|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -81,6 +84,9 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |metric-vertex-2026-12-04|prospective_exploratory|UNDETERMINED / 0.8|UNDETERMINED|0.065000|
 |factorial-2026-12-04|prospective_exploratory|ESTABLISHED / 0.75|ESTABLISHED|0.095000|
 |finite-readout-2026-12-04|prospective_exploratory|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
+|bigwave-boundary-rank-2026-12-04|prospective_exploratory|ESTABLISHED / 0.85|pending|unscored|
+|bigwave-principal-graph-2026-12-04|prospective_exploratory|ESTABLISHED / 0.75|pending|unscored|
+|bigwave-lower-transfer-2026-12-04|prospective_exploratory|RULED OUT / 0.65|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
