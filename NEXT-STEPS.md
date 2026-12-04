@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-03 — Dilation local W2
+
+[Result](explorations/conditional-build/dilation-reduction-control-2026-12-03.md): The owned moving-reference leading4D action admits local diffeomorphism constraints; this does not show the fixed-fibre obstruction is an integration artifact. Full native transfer remains UNDETERMINED. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter250; Wave2/3, LB143. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — Dilation local W1
 
 [Result](explorations/conditional-build/dilation-local-identity-2026-12-03.md): Arbitrary base-function naturality and branchwise metric-density cancellation identified; full native finite-jet Noether and symplectic exactness remain UNDETERMINED in the actual basic-field category. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter249; Wave1/3, LB142. No SOURCE/ledger/pillar/physical-choice change.

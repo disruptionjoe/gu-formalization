@@ -105,3 +105,7 @@ Packet stops3/3, independently of earlier consumed budgets. Equal contracted Lio
 ## Dilation-local wave 1
 
 [Result](../explorations/conditional-build/dilation-local-identity-2026-12-03.md): Arbitrary base-function naturality and branchwise metric-density cancellation identified; full native finite-jet Noether and symplectic exactness remain UNDETERMINED in the actual basic-field category. Full native classification remains **UNDETERMINED**. Boundary choice is not needed to formulate the local bulk test; its current gate is the actual basic-field stationary ideal and coupled tangent identity. A boundary realization is still required for integrated charges and H-G versus H-B. No norm/current or boundary rule adopted.
+
+## Dilation-local wave 2
+
+[Result](../explorations/conditional-build/dilation-reduction-control-2026-12-03.md): The owned moving-reference leading4D action admits local diffeomorphism constraints; this does not show the fixed-fibre obstruction is an integration artifact. Full native transfer remains UNDETERMINED. Full native classification remains **UNDETERMINED**. Boundary choice is not needed to formulate the local bulk test; its current gate is the actual basic-field stationary ideal and coupled tangent identity. A boundary realization is still required for integrated charges and H-G versus H-B. No norm/current or boundary rule adopted.

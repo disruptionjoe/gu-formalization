@@ -18,6 +18,21 @@
       },
       "counter_effect": "248->249",
       "signature_scope": "K95 held; locality distinction and conditional diffeomorphism identities do not depend on its numerical signature. Native coefficient values are K95-scoped."
+    },
+    {
+      "stage": "W2",
+      "report": "explorations/conditional-build/dilation-reduction-control-2026-12-03.md",
+      "status": "accepted_internal_partial_at_scope",
+      "native_dilation_classification": "UNDETERMINED",
+      "operational_three_state": "ESTABLISHED",
+      "actual_delta": "The owned moving-reference leading4D action admits local diffeomorphism constraints; this does not show the fixed-fibre obstruction is an integration artifact. Full native transfer remains UNDETERMINED.",
+      "class_covered": "Owned leading inverse-kappa conformal-support positive-reference reduction and F>0 Einstein frame, arbitrary4D metric and compact interior gauge parameters; full14D and fixed-box realizations not identified.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository own-wedge and leading4D construction, not selected SOURCE dynamics or physical observer quotient."
+      },
+      "counter_effect": "249->250",
+      "signature_scope": "K95 held; locality distinction and conditional diffeomorphism identities do not depend on its numerical signature. Native coefficient values are K95-scoped."
     }
   ],
   "scheduled_control": {
@@ -36,8 +51,8 @@
     "signature_scope": "K95 held; locality distinction and conditional diffeomorphism identities do not depend on its numerical signature. Native coefficient values are K95-scoped."
   },
   "scientific_payload": {
-    "actual_delta": "Arbitrary base-function naturality and branchwise metric-density cancellation identified; full native finite-jet Noether and symplectic exactness remain UNDETERMINED in the actual basic-field category.",
-    "class_covered": "Full lower own-wedge bosonic action, primitive g(x), epsilon and T(x,y); formal local densities onY, zero matter background; no replacement of fibre-integrated metric equations by pointwise ambient equations.",
+    "actual_delta": "The owned moving-reference leading4D action admits local diffeomorphism constraints; this does not show the fixed-fibre obstruction is an integration artifact. Full native transfer remains UNDETERMINED.",
+    "class_covered": "Owned leading inverse-kappa conformal-support positive-reference reduction and F>0 Einstein frame, arbitrary4D metric and compact interior gauge parameters; full14D and fixed-box realizations not identified.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Repository own-wedge and leading4D construction, not selected SOURCE dynamics or physical observer quotient."
