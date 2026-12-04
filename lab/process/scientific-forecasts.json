@@ -899,6 +899,10 @@
     "mass-gap-nonlinear-bridge": {
       "reported_attempt_ids": [],
       "scope": "Prospective off-shell/nonlinear bridge from the complete two-phase lattice. Earlier resonant and packet work linked in reports, not retrospectively reforecast; older total UNDETERMINED."
+    },
+    "random-data-feasibility": {
+      "reported_attempt_ids": [],
+      "scope": "Finite coefficient typicality versus physical/random-data PDE transfer. B3 prospective attempt; earlier spectral owners are reused, historical total unknown."
     }
   },
   "entries": [
@@ -1576,6 +1580,76 @@
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
       "score_note": "Finite-loss correction at coefficient scope only; no physical or nonlinear-PDE posterior. One scientific attempt; two probe implementation repairs do not change class or forecast."
+    },
+    {
+      "kind": "prospective_exploratory",
+      "requirement": "random-data-feasibility",
+      "attempt_id": "random-data-feasibility",
+      "source": "joe-direct-chat#statistical-discipline-B3-and-Go",
+      "recorded_at": "2026-12-04T11:13:55.909792+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "id": "random-data-finite",
+      "statement": "Every nondegenerate real Gaussian on the finite free O8 record excites a growing component almost surely, while its named zero-insertion F readout remains bounded.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Every nondegenerate real Gaussian on the finite free O8 record excites a growing component almost surely, while its named zero-insertion F readout remains bounded.",
+        "provenance": {
+          "type": "lead-agent operational preregistration",
+          "ref": "joe-direct-chat#statistical-discipline-B3-and-Go"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational finite calculation / transfer custody only; no physical GU probability."
+      }
+    },
+    {
+      "kind": "prospective_exploratory",
+      "requirement": "random-data-feasibility",
+      "attempt_id": "random-data-feasibility",
+      "source": "joe-direct-chat#statistical-discipline-B3-and-Go",
+      "recorded_at": "2026-12-04T11:13:55.909792+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "id": "random-data-native-transfer",
+      "statement": "Owned CW admission supplies a common physical random-data measure and enough estimates to classify almost-sure growth of the full coupled PDE.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.9
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Owned CW admission supplies a common physical random-data measure and enough estimates to classify almost-sure growth of the full coupled PDE.",
+        "provenance": {
+          "type": "lead-agent operational preregistration",
+          "ref": "joe-direct-chat#statistical-discipline-B3-and-Go"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational finite calculation / transfer custody only; no physical GU probability."
+      }
     }
   ],
   "abandoned_attempts": [],
