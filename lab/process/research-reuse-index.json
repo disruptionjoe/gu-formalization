@@ -8509,6 +8509,40 @@
       "reopen_condition_ref": "explorations/conditional-build/oa2-record-update-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "Readout visibility is not a physical failure, gauge test or interface observable."
+    },
+    {
+      "id": "oa2-lyapunov-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "tested_statement": "UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied.",
+      "signature": {
+        "object": "OA2 wave3: derived bounds and restricted boundary positivity",
+        "carrier": "K95 completed finite free coefficients as diagnostic, connection-only CW product-tangent conditional, owned CTP coefficient functional and own-wedge bosonic boundary potential/charge component; no common physical phase space.",
+        "convention": "Coefficient task maps vs physical interfaces; no independent causal update or norm invented.",
+        "class": "K95 completed finite free coefficients as diagnostic, connection-only CW product-tangent conditional, owned CTP coefficient functional and own-wedge bosonic boundary potential/charge component; no common physical phase space.",
+        "premises": [
+          "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+          "explorations/conditional-build/oa2-record-update-2026-12-04.md",
+          "explorations/conditional-build/requirements-inner-product-2026-12-03.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/dilation-charge-2026-12-03.md",
+          "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+          "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md"
+        ]
+      },
+      "attributed_status": "completed_T3_scoped_audit",
+      "status_ref": "lab/process/oa2-detectability.json",
+      "source_bridge_ref": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/oa2-detectability-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/oa2_detectability_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "Readout visibility is not a physical failure, gauge test or interface observable."
     }
   ]
 }

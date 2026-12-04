@@ -12,10 +12,13 @@ Joe direct: newattempt2, max4waves; no OA1 reset. LC cadence unchanged. Physical
 |---|---|---|
 |1|D1 all named readout visibility/detectability|ESTABLISHED coefficient visibility; interface physicality UNDETERMINED|
 |2|Explicit U_i, merge, smallness and nontrivial selection|UNDETERMINED named missing objects; no substitution|
-|3|Derived Lyapunov if visible; quotient if allinvisible; missingvisibility otherwise|Conditional registered|
+|3|Derived Lyapunov if visible; quotient if allinvisible; missingvisibility otherwise|UNDETERMINED named missing objects; no substitution|
 |4|D4 overlap/boundary relation|Gated until OA2welltyped|
 
 D1 probabilities invisible/somevisible/U=.30/.50/.20. OA2positive .30 and D4positive .30 fromJoe; residual three-state splits and D3vector supplied bylead, explicit in forecastledger. Gated tests remain unscored. New physical-state attempt count2; original OA1 selection failure and broadpairing question retained separately. No axiom adopted, actual choicebudget0.
 
 ## Interface addendum, before its checks
 D1 classifies coefficient vs causal-overlap/interface vs boundary-charge maps from definitions. D3 checks restricted Witten feasibility on the explicitly named available domain. D4 tests one rule for admission/boundary/binding only if OA2 is typed. H-INTERFACE remains a separate hypothesis. Two new forecasts are preregistered; conditional D4 remains unscored if gated. No new wave or adopted choice.
+
+## Disposition
+Three waves completed and committed independently. D4 remains unused and dependency-gated on a native causal update/merge; no conditional forecast score assigned. Addendum A completed as definition audit, B restricted route U, C gated. H-INTERFACE U. Counter263/LB153, LC due next. No extra wave, adoption or priority change.

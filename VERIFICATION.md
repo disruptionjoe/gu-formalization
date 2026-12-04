@@ -25,6 +25,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/oa2-record-update-2026-12-04.md): UNDETERMINED: no owned causal local-input/update/overlap instrument supplies U_i or the arrival-order merge. Existing fixed-record task obstructions and positive co-transport controls do not select OA2 histories. [Packet evidence](lab/process/oa2-detectability.json). T3 owner-definition audit; no new no-go or physical interpretation. Counter262/LB152; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.
 
+## 2026-12-04 — OA2 wave 3
+
+[Result](explorations/conditional-build/oa2-lyapunov-2026-12-04.md): UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied. [Packet evidence](lab/process/oa2-detectability.json). T3 owner-definition audit; no new no-go or physical interpretation. Counter263/LB153; LC next; D4 dependency-gated. No SOURCE/ledger/pillar/choice or priority-policy change.
+
 ## 2026-12-04 — Retarded cosmological tensor transfer
 
 [Result](explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md): ESTABLISHED exact nonzero retarded transfer from the decaying homogeneous tensor seed to the extra growing tensor mode under scalaron backreaction, with a regular g=1/2 limit and protected constant-waveform control. [Evidence](lab/process/cosmology-retarded-transfer.json).43 exact checks and accepted internal T2 specialist review. Coefficient asymptotics only, no uniform nonlinear prediction. Due LC259 completed; counter260, COSMOLOGY17/24, others unchanged; no SOURCE/ledger/pillar/choice/priority or axiom-budget change.

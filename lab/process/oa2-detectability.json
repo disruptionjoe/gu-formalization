@@ -1,5 +1,5 @@
 {
-  "status": "in_progress",
+  "status": "three_waves_complete_D4_dependency_gated",
   "basis_revision": "2bb93d83c8ac06a734120e290bd67ae268a1d3d2",
   "preregistrations": [
     "6d1f78a21",
@@ -21,17 +21,45 @@
       "status": "completed_T3_scoped_audit",
       "outcome": "UNDETERMINED: no owned causal local-input/update/overlap instrument supplies U_i or the arrival-order merge. Existing fixed-record task obstructions and positive co-transport controls do not select OA2 histories.",
       "class_covered": "Owned K95 finite coefficient records and native leading/quadratic John response tasks; inherited finite kernel-factorization tests, not a new local PDE or physical observer model."
+    },
+    "3": {
+      "report": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "tier": "T3",
+      "status": "completed_T3_scoped_audit",
+      "outcome": "UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied.",
+      "class_covered": "K95 completed finite free coefficients as diagnostic, connection-only CW product-tangent conditional, owned CTP coefficient functional and own-wedge bosonic boundary potential/charge component; no common physical phase space."
     }
   },
   "scope": "GU* K95, coefficient maps, no physical rule adopted",
   "choice_budget_delta": 0,
-  "waves_used": 2,
-  "counter_effect": "260->262; LB150->152; bets unchanged",
+  "waves_used": 3,
+  "counter_effect": "260->263; LB150->153; bets unchanged",
   "verification": {
     "checks": 36,
     "probe": "tests/program-focus/oa2_detectability_probe.py",
     "certificate": "lab/process/oa2-detectability-certificates.json",
     "review": "lab/process/hostile-reviews/oa2-detectability-2026-12-04.md",
     "scope": "Exact Clifford identities, rank lower bounds with exact upper witnesses; inherited interval results reused with hashes; no full PDE certificate."
-  }
+  },
+  "wave4": {
+    "status": "UNDETERMINED",
+    "executed": false,
+    "reason": "No owned independent causal update/merge; single-rule comparison also gated."
+  },
+  "interface": {
+    "hypothesis": "H-INTERFACE",
+    "status": "UNDETERMINED",
+    "A": "No named coefficient map is typed as causal interface/charge",
+    "B": "Missing common charge-spinor/domain identity",
+    "C": "Dependency-gated"
+  },
+  "forecasts": {
+    "D1": 0.38,
+    "interface_inventory": 0.62,
+    "OA2_selection": 0.38,
+    "D3_bound": 0.095,
+    "D4": null,
+    "single_rule": null
+  },
+  "next": "Due LC at263; OA2 revival requires native causal record-update/merge owner, no new packet authorized."
 }

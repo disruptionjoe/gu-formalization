@@ -151,3 +151,9 @@ No named D1 record is defined as a causal-region interface or boundary charge. G
 ## OA2 wave2: causal instrument required
 
 [Update typing](../explorations/conditional-build/oa2-record-update-2026-12-04.md): UNDETERMINED independent-record selection. Fixed coefficient maps and special exact task updates do not define causal local-input channels, closed observer writes, overlap restrictions or an arrival-order merge. Time-jet recovery and global co-transport are not substitutes. The existing128/384 coordinate defects constrain any proposed instrument, without excluding history/message-based alternatives. No OA2 admitted class, freedom count or exp(t/2) exclusion is established. D4 and single-interface-rule comparison are gated, not failed.
+
+## OA2 wave3 / interface addendum: bounded audit closeout
+
+[Bound and restricted-boundary audit](../explorations/conditional-build/oa2-lyapunov-2026-12-04.md): physical derived bound UNDETERMINED. Connection CW alone does not furnish a common fermion domain; the product-tangent argument is conditional on a shared background that has not been transferred to this closure. Co-moving constants, stable estimation error and the inverse-based CTP current are not positive coercive state bounds. Restricted Witten positivity remains UNDETERMINED: common admitted domain, completed integrable charge and charge-spinor identity are needed. The unrestricted local-pattern obstruction does not close the restricted route.
+
+H-INTERFACE is preserved, not tested to a physical verdict. D4/single-rule comparison is gated on an explicit OA2 write/merge instrument; no logical independence or unification of requirements is proved. Three proof obligations remain open. OA2 used3/4 waves; the fourth is unused/gated, no new packet. Counter263/LB153 makes LC next. No physical failure, gauge quotient, axiom, SOURCE/ledger/pillar or choice change.

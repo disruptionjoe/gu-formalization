@@ -745,3 +745,7 @@ Hypothesis: a native lapse/trace constraint ties rate to action-derived local en
 **Kill conditions in a typed tested class:** growing sectors visible to an actual interface-type readout; OA2 merge demonstrably not boundary-only; restricted boundary positivity fails on a specified admitted class. Mere coefficient visibility, missing update maps or unavailable charge-spinor bridge do not instantiate these kills.
 
 **Revival inputs:** native causal local record-update/overlap maps; common admitted state and boundary-charge domain; physical charge-spinor/current map. Forecasts registered prospectively (.5 interface inventory positive; .2 single-rule positive), no new physical-state attempt beyond OA2 and no grade or choice-budget change.
+
+### H-INTERFACE — OA2 disposition (2026-12-04)
+
+[Wave1](conditional-build/oa2-detectability-2026-12-04.md) proves coefficient visibility, but none of the named D1 maps is defined as a causal-region interface or boundary charge. Interface visibility is UNDETERMINED, not invisible. [Wave3](conditional-build/oa2-lyapunov-2026-12-04.md): restricted boundary positivity UNDETERMINED pending common domain and charge-spinor identity. OA2 causal update/merge is unbuilt, so boundary-only and single-rule tests are gated. None of the three physical kill conditions is instantiated. Status remains UNDETERMINED; no grade/priority/choice change.
