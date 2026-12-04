@@ -27,7 +27,9 @@ After the due LC and eligible packet work, predeclare all16 cells and all refere
 
 For a finite random-lower-operator baseline, declare the ensemble, dimension, covariance, scale, seed, norm and statistic before drawing samples. Fixed negative principal squares already exclude a positive unrestricted local symmetrizer regardless of lower matrices; a histogram there is a known-answer control, not a novel effect rate. “Typical defect size” depends on the auxiliary norm and ensemble normalization and has no physical units without a map. No baseline or factor was fitted or sampled here.
 
-## B3 — random-data feasibility: queued, not executed
+## B3 — random-data feasibility: completed at finite scope on 2026-12-04
+
+[Result](../../explorations/conditional-build/random-data-feasibility-2026-12-04.md): ESTABLISHED generic growing-component excitation for nondegenerate finite Gaussian data, while the zero-insertion F readout remains bounded. Full coupled/physical and infinite-dimensional typicality remains UNDETERMINED. One light scientific attempt; exact37-check probe, no measure adopted. The following is the preserved pre-execution scope, not a current “untested” status.
 
 Specify state space/topology, random measure, covariance/regularity, support and CW projection before the calculation, including whether CW controls connection, fermion or coupled data. No native canonical probability measure is supplied by the existing auxiliary positive norm. Do not erase lower-term fermion growth by a connection-only support projection.
 
@@ -35,4 +37,4 @@ Distinguish “a random datum has a nonzero growing component” from “the dat
 
 ## Continuation and scope
 
-A1/A2 are active standing practice. A3 notes are linked from the living requirements synthesis. A4 agreement adds verification evidence only. B1 is budget/dependency gated; B2/B3 remain light probes after due cadence, with the above type checks. No outside review or new physical assumption is used as resolution. Six scoring/missingness controls and native process gates verify the installation; existing typed-audit baseline findings remain separately reported.
+A1/A2 are active standing practice. A3 notes are linked from the living requirements synthesis. A4 agreement adds verification evidence only. B1 is budget/dependency gated; B2 remains a light probe after due cadence; B3 finite feasibility is complete, with full transfer gated as stated above, with the above type checks. No outside review or new physical assumption is used as resolution. Six scoring/missingness controls and native process gates verify the installation; existing typed-audit baseline findings remain separately reported.

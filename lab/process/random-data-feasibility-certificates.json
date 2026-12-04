@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "checks": 37,
+  "check_names": [
+    "inherited interval certificate records PASS",
+    "inherited dependency current tests/program-focus/dirac_threshold_memory_probe.py",
+    "inherited dependency current tests/program-focus/dirac_dressed_quotient_probe.py",
+    "inherited dependency current tests/program-focus/compact_invariant_state_probe.py",
+    "inherited dependency current tests/program-focus/joint_view_cover_probe.py",
+    "inherited dependency current tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+    "half-plane separation (1, 1)",
+    "cluster dimension (1, 1)",
+    "zero coupling in certified interval (1, 1)",
+    "half-plane separation (1, -1)",
+    "cluster dimension (1, -1)",
+    "zero coupling in certified interval (1, -1)",
+    "half-plane separation (-1, 1)",
+    "cluster dimension (-1, 1)",
+    "zero coupling in certified interval (-1, 1)",
+    "half-plane separation (-1, -1)",
+    "cluster dimension (-1, -1)",
+    "zero coupling in certified interval (-1, -1)",
+    "native reduced F intertwining k1",
+    "native D square k1",
+    "native record closure k1",
+    "native F kills lower k1",
+    "native reduced F intertwining k-1",
+    "native D square k-1",
+    "native record closure k-1",
+    "native F kills lower k-1",
+    "oblique projection control",
+    "positive covariance by congruence",
+    "growing projection covariance has positive rank",
+    "complement also nonzero",
+    "degenerate measure can erase growing projection",
+    "counterclass is not positive definite",
+    "strict CW packet cube p",
+    "strict CW packet cube m",
+    "independent product conditional covariance",
+    "record dimension realification",
+    "spectral lower bound is finite and positive"
+  ],
+  "basis_revision": "68d76158c77ef412f47596b7bb6bbba65120f618",
+  "measure_class": "All real Gaussian laws on realified O8 R2048, arbitrary mean and positive-definite covariance; auxiliary diagnostic, not selected physics.",
+  "spectral_reuse": {
+    "certificate": "lab/process/dirac-threshold-memory-certificates.json",
+    "fresh_interval_recomputation": false,
+    "hash_current": true,
+    "bounds": [
+      {
+        "k": 1,
+        "side": 1,
+        "absolute_real_part_lower": "7343215002433578503/10000000000000000000"
+      },
+      {
+        "k": 1,
+        "side": -1,
+        "absolute_real_part_lower": "3671637573628184057/5000000000000000000"
+      },
+      {
+        "k": -1,
+        "side": 1,
+        "absolute_real_part_lower": "7343307910322467797/10000000000000000000"
+      },
+      {
+        "k": -1,
+        "side": -1,
+        "absolute_real_part_lower": "7343191600378038343/10000000000000000000"
+      }
+    ]
+  },
+  "native_fresh_checks": "O Mfull=M O; F M=D F; D^2=-I; F L=0 at k=+-1 and zero insertion",
+  "connection_comparator": [
+    {
+      "center": "p",
+      "coordinate_half_width": "1/100",
+      "spatial_square_lower": "1459187/10000",
+      "threshold": 36
+    },
+    {
+      "center": "m",
+      "coordinate_half_width": "1/100",
+      "spatial_square_lower": "448187/10000",
+      "threshold": 36
+    }
+  ],
+  "calibration": {
+    "oblique_projection": [
+      [
+        "1",
+        "-1",
+        "1",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "projected_covariance_rank": 1,
+    "degenerate_countercontrol_rank": 0
+  },
+  "scope": "Finite-dimensional Gaussian null-set application only. Full coupled CW random measure, infinite-dimensional estimates and physical typicality remain UNDETERMINED. No Monte Carlo or new eigenspectrum claimed.",
+  "probe_sha256": "163733d13ee6ed40b5bd473ec22e3a9a2debabc09586657e6d4af0e2bd6b5b96",
+  "dependencies": {
+    "lab/process/dirac-threshold-memory-certificates.json": "95a8761c0def6b5bab54fb151c40d727fdd24d14f3e62ff15fb95380906d73aa",
+    "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md": "da3af513156428dbd5d3562acb2ce2b6d33d8c45dbf13cc6adac91e41e696268",
+    "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md": "46339b4ccb67d496adb12bea02923b30a9058a56b9be16f8da2271bc39b04c36",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+  }
+}

@@ -8352,6 +8352,37 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Full nonlinear PDE approximation and physical admission remain UNDETERMINED; no gap/energy/SOURCE claim."
+    },
+    {
+      "id": "random-data-feasibility-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "tested_statement": "In the declared finite O8 Gaussian class, a growing component is excited almost surely while the zero-insertion F readout is bounded. Connection-only CW product conditioning does not change that law. Full coupled random-data typicality remains UNDETERMINED.",
+      "signature": {
+        "object": "Random-data feasibility: generic coefficient growth and bounded readout",
+        "carrier": "Free frozen K95 completed O8 record at k=+-1, zero insertion, arbitrary nondegenerate real Gaussian initial coefficients; connection-CW independent finite packet comparator only.",
+        "convention": "K95 free O8, k+-1, all nondegenerate finite Gaussians; independent connection-CW comparator only.",
+        "class": "Free frozen K95 completed O8 record at k=+-1, zero insertion, arbitrary nondegenerate real Gaussian initial coefficients; connection-CW independent finite packet comparator only.",
+        "premises": [
+          "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+          "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+          "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
+          "lab/process/statistical-discipline-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T3_feasibility",
+      "status_ref": "lab/process/random-data-feasibility.json",
+      "source_bridge_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/random-data-feasibility-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/random_data_feasibility_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "Finite typicality is not a physical measure or probabilistic PDE theorem; no positive norm or quantum claim."
     }
   ]
 }

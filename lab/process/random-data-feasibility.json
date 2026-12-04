@@ -1,0 +1,34 @@
+{
+  "status": "accepted_internal_T3_feasibility",
+  "basis_revision": "68d76158c77ef412f47596b7bb6bbba65120f618",
+  "preregistration_commit": "bf2cd4ce7",
+  "program_target": "LB-CLASS",
+  "report": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+  "actual_delta": "In the declared finite O8 Gaussian class, a growing component is excited almost surely while the zero-insertion F readout is bounded. Connection-only CW product conditioning does not change that law. Full coupled random-data typicality remains UNDETERMINED.",
+  "class_covered": "Free frozen K95 completed O8 record at k=+-1, zero insertion, arbitrary nondegenerate real Gaussian initial coefficients; connection-CW independent finite packet comparator only.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "No source-selected probability, physical adjoint or common coupled CW/fermion domain; finite coefficient diagnostic only."
+  },
+  "outcomes": {
+    "finite_typicality": "ESTABLISHED for every nondegenerate Gaussian on realified free O8; growing projection a.s. nonzero, entirely-growing data measure zero.",
+    "readout": "ESTABLISHED bounded F output at zero insertion, despite generic coefficient growth.",
+    "connection_CW": "ESTABLISHED marginal invariance for independent finite connection-admitted product comparator only.",
+    "physical_PDE": "UNDETERMINED common domain, selected measure, covariance regularity and infinite-dimensional estimates."
+  },
+  "verification": {
+    "probe": "tests/program-focus/random_data_feasibility_probe.py",
+    "certificate": "lab/process/random-data-feasibility-certificates.json",
+    "checks": 37,
+    "reuse_ceiling": "Inherited interval clusters hash-current, not fresh spectral recomputation; native closure/readout identities fresh exact.",
+    "review_tier": "T3 exact probes and gates, no T1/Lean claim"
+  },
+  "attempt": "One prospective B3 feasibility attempt, two scoped operational forecasts; historical total unknown.",
+  "counter_effect": "256->257; LB147->148; bets unchanged",
+  "revival_inputs": [
+    "Common coupled CW/fermion state space, background and admission map.",
+    "Specified probability law with covariance, topology and physical status.",
+    "Uniform propagation/regularity estimates; actual on-shell readout evolution for visible-growth claim."
+  ],
+  "scope_effect": "No SOURCE/ledger/pillar/choice/priority or packet-budget change."
+}

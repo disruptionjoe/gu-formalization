@@ -46,8 +46,8 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |metric-tangent-locality|prospective_exploratory|ESTABLISHED / 0.65|ESTABLISHED|0.185000|
 |metric-quadratic-completion|prospective_exploratory|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
 |mass-gap-offshell-corrector|prospective_exploratory|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
-|random-data-finite|prospective_exploratory|ESTABLISHED / 0.8|pending|unscored|
-|random-data-native-transfer|prospective_exploratory|UNDETERMINED / 0.9|pending|unscored|
+|random-data-finite|prospective_exploratory|ESTABLISHED / 0.8|ESTABLISHED|0.065000|
+|random-data-native-transfer|prospective_exploratory|UNDETERMINED / 0.9|UNDETERMINED|0.015000|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
@@ -55,4 +55,4 @@ Historical qualitative expectations are backfilled and unscored. No numeric hist
 
 - **B1:** GATED: requirements4/4 exhausted, native Omega/chi incomplete. No budget reset. Containing-family arithmetic may be reused but joint intersection not classified.
 - **B2:** QUEUED after due LC and packets; 16 factorial cells must be declared, shape-lower removal is not II removal, F4 requires actions/branches, random baseline ensemble/norm not selected.
-- **B3:** QUEUED after due LC; must declare measure/topology and relation to CW plus lower completion. No canonical random-data measure currently selected.
+- **B3:** Finite feasibility completed in random-data-feasibility-2026-12-04: Gaussian excitation generic, F bounded at zero insertion; common coupled measure/domain and infinite-dimensional estimates remain UNDETERMINED. Revival inputs in report.

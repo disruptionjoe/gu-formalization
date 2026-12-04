@@ -1587,10 +1587,10 @@
       "attempt_id": "random-data-feasibility",
       "source": "joe-direct-chat#statistical-discipline-B3-and-Go",
       "recorded_at": "2026-12-04T11:13:55.909792+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.06499999999999997,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_at_feasibility_scope",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
       "id": "random-data-finite",
@@ -1614,7 +1614,8 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational finite calculation / transfer custody only; no physical GU probability."
-      }
+      },
+      "score_note": "Operational finite result / transfer availability only; no physical probability update."
     },
     {
       "kind": "prospective_exploratory",
@@ -1622,10 +1623,10 @@
       "attempt_id": "random-data-feasibility",
       "source": "joe-direct-chat#statistical-discipline-B3-and-Go",
       "recorded_at": "2026-12-04T11:13:55.909792+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.014999999999999996,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_at_feasibility_scope",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
       "id": "random-data-native-transfer",
@@ -1649,7 +1650,8 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational finite calculation / transfer custody only; no physical GU probability."
-      }
+      },
+      "score_note": "Operational finite result / transfer availability only; no physical probability update."
     }
   ],
   "abandoned_attempts": [],
@@ -1657,7 +1659,7 @@
   "pending_theory": {
     "B1": "GATED: requirements4/4 exhausted, native Omega/chi incomplete. No budget reset. Containing-family arithmetic may be reused but joint intersection not classified.",
     "B2": "QUEUED after due LC and packets; 16 factorial cells must be declared, shape-lower removal is not II removal, F4 requires actions/branches, random baseline ensemble/norm not selected.",
-    "B3": "QUEUED after due LC; must declare measure/topology and relation to CW plus lower completion. No canonical random-data measure currently selected."
+    "B3": "Finite feasibility completed in random-data-feasibility-2026-12-04: Gaussian excitation generic, F bounded at zero insertion; common coupled measure/domain and infinite-dimensional estimates remain UNDETERMINED. Revival inputs in report."
   },
   "hypothesis_forecasts": [
     {
