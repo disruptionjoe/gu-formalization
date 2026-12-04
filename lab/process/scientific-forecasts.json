@@ -1421,11 +1421,13 @@
         "timing": "pre-execution",
         "odds_scope": "Neutral planning factors; no calibrated physical likelihood."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.059999999999999984,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 13
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 13,
+      "result_ref": "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md",
+      "score_note": "Scoped operational statement only; not physical probability or calibrated GU likelihood."
     },
     {
       "id": "action-CS",
@@ -1455,11 +1457,13 @@
         "timing": "pre-execution",
         "odds_scope": "Neutral planning factors; no calibrated physical likelihood."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.03500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 1
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/action-transgression-2026-12-03.md",
+      "score_note": "Scoped operational statement only; not physical probability or calibrated GU likelihood."
     }
   ],
   "abandoned_attempts": [],

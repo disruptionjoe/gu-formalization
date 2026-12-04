@@ -1,0 +1,84 @@
+{
+  "residual": {
+    "status": "ESTABLISHED finite regular residual endpoint selection",
+    "native_transfer": "UNDETERMINED; no physical adjoint, PDE domain or Grassmann total-square supplied",
+    "new_delta": "mixed endpoint versus fixed endpoint laws and residual Cauchy condition; H2 factorization reused",
+    "count": 8,
+    "checks": [
+      "square Euler",
+      "extra residual branch",
+      "residual adjoint transport",
+      "natural boundary momentum is residual",
+      "residual adjoint block",
+      "r zero invariant without positive norm",
+      "Dirichlet endpoint determinant",
+      "fixed initial free final forces extra coefficient zero"
+    ],
+    "probe_sha256": "84975443b26895fe43d5ab336211786ddf1732921fcdf717cce403ad55e5803e",
+    "dependencies": {
+      "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+      "explorations/conditional-build/source-layer-state-closure-2026-11-28.md": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
+    }
+  },
+  "transgression": {
+    "class": "universal matrix exterior algebra, graded cyclic trace, Theta degree11",
+    "weighted_remainder": {
+      "F,X,T": "1",
+      "T,U,X": "1/2",
+      "T,T,T,X": "2/3",
+      "F,T,X": "1",
+      "T,X,U": "1/2",
+      "F,T,H,T": "1",
+      "H,T,U,T": "2/3",
+      "H,T,T,T,T": "1",
+      "F,T,T,H": "1/2",
+      "H,U,T,T": "1/3",
+      "F,H,T,T": "1/2",
+      "H,T,T,U": "1/3"
+    },
+    "variation_bulk": {
+      "F,H,u": "1",
+      "H,u,U": "1",
+      "H,T,v,T": "1",
+      "H,T,T,v": "1/2",
+      "H,u,T,T": "2/3",
+      "H,T,u,T": "2/3",
+      "H,T,T,u": "2/3",
+      "F,u,H": "-1",
+      "H,v,T,T": "1/2",
+      "H,U,u": "1",
+      "T,v,X": "-1",
+      "H,U,v": "1",
+      "H,v,U": "1",
+      "T,X,v": "-1",
+      "T,u,X": "-1/2",
+      "T,X,u": "-1/2"
+    },
+    "status": "ESTABLISHED identities; pure boundary/topological inference not licensed",
+    "count": 15,
+    "checks": [
+      "path average coefficients",
+      "half transgression exact equality",
+      "ordinary Chern Weil derivative",
+      "CS difference plus exact term",
+      "odd inserted action sign",
+      "weighted differential identity",
+      "compatible flat insertion remainder",
+      "formal compatible remainder not trace zero",
+      "owned connection potential cancels all derivative variations",
+      "DBTheta dependent Euler terms retained",
+      "compatible cubic Euler remains",
+      "wrong odd insertion sign rejected",
+      "dimension14 cubic trace witness",
+      "dimension14 inserted action witness",
+      "dimension14 scaling Euler witness"
+    ],
+    "probe_sha256": "84975443b26895fe43d5ab336211786ddf1732921fcdf717cce403ad55e5803e",
+    "dependencies": {
+      "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+      "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+      "explorations/conditional-build/source-layer-state-closure-2026-11-28.md": "0958522a3ed54d211462b04f90ac024c6e97c82ac5c043c1afb0a2f9e068e9e1"
+    }
+  }
+}

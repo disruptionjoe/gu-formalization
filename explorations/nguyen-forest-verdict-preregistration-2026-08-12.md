@@ -105,3 +105,7 @@ register's rows, not against folk readings; CF-2 inherits the surplus
 discipline verbatim. Charge 3: needs-recheck — successor artifacts must
 re-pin CF/CN refs as ledger versions advance; dissolved: nothing;
 survives: all standing fences. Empty lists stated where empty.
+
+## Non-amending evidence pointer — 2026-12-03
+
+[GU* action reconstruction and external-datum inventory](../docs/gu-action-reconstruction-2026-12-03.md#4-external-datum-inventory-cf-2-typing) types candidate inputs for CF-1/CF-2. It does not establish source action selection or positive independence-ranked surplus. CF-2 remains UNDETERMINED at this new inventory's scope. This pointer changes none of the preregistered conditions, verdict texts or acceptance rules above.

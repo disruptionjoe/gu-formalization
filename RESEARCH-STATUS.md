@@ -16,6 +16,14 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Action reconstruction CS
+
+[Result](explorations/conditional-build/action-transgression-2026-12-03.md): ESTABLISHED exact half-transgression, odd-insertion differential formula and owned connection potential; boundary-only inference RULED OUT in the universal matrix grammar. Native gauge/physical boundary selection remains UNDETERMINED. [Evidence](lab/process/action-reconstruction.json). Counter253/LB145. [Typed source/action/inventory](docs/gu-action-reconstruction-2026-12-03.md); 23 exact controls and seven limited Lean identities. No new packet or reprioritization. No SOURCE/ledger/pillar/physical-choice change.
+
+## 2026-12-03 — Action reconstruction LC
+
+[Result](explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md): ESTABLISHED mixed-endpoint selection of the first-order shell in a regular finite coefficient system; fixed endpoint data need not select it. Native fermion/PDE transfer remains UNDETERMINED. [Evidence](lab/process/action-reconstruction.json). Due LC completed: counter252, BET-2PLUS1 17/24. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — Dilation local W3
 
 [Result](explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md): Computed the curvature-linear primitive metric potential including its density-gradient correction, an explicit flat-branch superpotential, and a nonzero lapse-shape symplectic coefficient for fixed moments. Full native exactness remains UNDETERMINED. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter251; Wave3/3, LB144. No SOURCE/ledger/pillar/physical-choice change.

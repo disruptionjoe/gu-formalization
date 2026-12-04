@@ -8199,6 +8199,68 @@
       "reopen_condition_ref": "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Full native finite-jet current, coupled tangent exactness and physical classification UNDETERMINED."
+    },
+    {
+      "id": "bet-2plus1-residual-boundary-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md",
+      "tested_statement": "ESTABLISHED mixed-endpoint selection of the first-order shell in a regular finite coefficient system; fixed endpoint data need not select it. Native fermion/PDE transfer remains UNDETERMINED.",
+      "signature": {
+        "object": "A residual-square layer needs a domain statement",
+        "carrier": "Finite regular first-order complex coefficient histories with continuous K(t), fixed nonsingular auxiliary H and explicitly compared endpoint laws. No native PDE/Grassmann/physical-adjoint transfer.",
+        "convention": "Graded cyclic trace and declared finite coefficient histories; no selected physical adjoint or total-residual action.",
+        "class": "Finite regular first-order complex coefficient histories with continuous K(t), fixed nonsingular auxiliary H and explicitly compared endpoint laws. No native PDE/Grassmann/physical-adjoint transfer.",
+        "premises": [
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/action-reconstruction.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/action-reconstruction-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/action_reconstruction_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Full physical action/state/boundary/current package UNDETERMINED."
+    },
+    {
+      "id": "action-transgression-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/action-transgression-2026-12-03.md",
+      "tested_statement": "ESTABLISHED exact half-transgression, odd-insertion differential formula and owned connection potential; boundary-only inference RULED OUT in the universal matrix grammar. Native gauge/physical boundary selection remains UNDETERMINED.",
+      "signature": {
+        "object": "Own-wedge transgression identity and the limits of the inserted form",
+        "carrier": "Universal matrix exterior algebra with graded cyclic trace; Theta degree11, compatible-reference specialization; GU* K95 owner kept distinct.",
+        "convention": "Graded cyclic trace and declared finite coefficient histories; no selected physical adjoint or total-residual action.",
+        "class": "Universal matrix exterior algebra with graded cyclic trace; Theta degree11, compatible-reference specialization; GU* K95 owner kept distinct.",
+        "premises": [
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/source-layer-state-closure-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/action-reconstruction.json",
+      "source_bridge_ref": "explorations/conditional-build/action-transgression-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/action-reconstruction-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/action_reconstruction_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/action-transgression-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/action-transgression-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Full physical action/state/boundary/current package UNDETERMINED."
     }
   ]
 }
