@@ -1500,6 +1500,40 @@
       "attempt_count_at_registration": 12,
       "result_ref": "explorations/conditional-build/metric-tangent-locality-2026-12-03.md",
       "score_note": "Operational countercontrol existence established; full native dilation remains UNDETERMINED, no physical posterior."
+    },
+    {
+      "id": "metric-quadratic-completion",
+      "kind": "prospective_exploratory",
+      "requirement": "dilation-status",
+      "attempt_id": "metric-quadratic-completion",
+      "statement": "Restoring every derivative order in the formal leading-inverse-kappa quadratic metric action preserves a simple real low-frequency tensor branch and its pointwise Euler mismatch in the declared finite reflection-invariant reference class.",
+      "source": "joe-direct-chat#go-after-metric-tangent",
+      "recorded_at": "2026-12-04T05:10:14.792935+00:00",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "robustness of tangent-locality gap to all derivative orders at formal orderh",
+        "provenance": {
+          "type": "lead-agent operational preregistration",
+          "ref": "joe-direct-chat#go-after-metric-tangent"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Operational statement only; no physical GU likelihood."
+      },
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 13
     }
   ],
   "abandoned_attempts": [],
