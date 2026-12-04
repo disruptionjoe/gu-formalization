@@ -7773,6 +7773,36 @@
       "reopen_condition_ref": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "No physical state, current, boundary or SOURCE selection."
+    },
+    {
+      "id": "matter-admission-interaction-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+      "tested_statement": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "signature": {
+        "object": "A positive principal spectral norm survives, but an admitted John interaction exits its domain",
+        "carrier": "Frozen K95 completed fermion principal equation; full q>0 coefficient support with both temporal signs; actual owned on-shell A1 connection at kappa12 composed with native spinor-only vertex; first interaction order, product tangent data. Not a common coupled source background.",
+        "convention": "GU* K95; unrestricted vs restricted domains explicitly separated.",
+        "class": "Frozen K95 completed fermion principal equation; full q>0 coefficient support with both temporal signs; actual owned on-shell A1 connection at kappa12 composed with native spinor-only vertex; first interaction order, product tangent data. Not a common coupled source background.",
+        "premises": [
+          "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+          "explorations/conditional-build/eve-causal-fg-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_at_scope",
+      "status_ref": "lab/process/physical-descent.json",
+      "source_bridge_ref": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/physical-descent-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/physical_descent_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "No physical state, current, boundary or SOURCE selection."
     }
   ]
 }

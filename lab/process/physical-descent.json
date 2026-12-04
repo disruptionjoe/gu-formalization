@@ -1,5 +1,5 @@
 {
-  "status": "active_bounded_wave",
+  "status": "complete_three_tests",
   "basis_revision": "c02657256c775d41645a5d936c4ea075ea033691",
   "max_scientific_runs": 3,
   "results": [
@@ -44,11 +44,32 @@
       },
       "counter_effect": "236->237",
       "physical_choices": 0
+    },
+    {
+      "wave": 3,
+      "target": "LB-CLASS",
+      "report": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
+      "tier": "T1",
+      "status": "accepted_internal_at_scope",
+      "actual_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "class_covered": "Frozen K95 completed fermion principal equation; full q>0 coefficient support with both temporal signs; actual owned on-shell A1 connection at kappa12 composed with native spinor-only vertex; first interaction order, product tangent data. Not a common coupled source background.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Held completed K95 equation and selected printed John coefficient are repo constructions. Source supplies no common physical state, adjoint, boundary or norm selection."
+      },
+      "verification": {
+        "exact": "tests/program-focus/physical_descent_probe.py",
+        "certificate": "lab/process/physical-descent-certificates.json",
+        "lean": "Lean/GUFormalization/PhysicalDescent.lean",
+        "review": "lab/process/hostile-reviews/2026-12-03-physical-descent-review.md"
+      },
+      "counter_effect": "237->238",
+      "physical_choices": 0
     }
   ],
   "scientific_payload": {
-    "actual_delta": "An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not.",
-    "class_covered": "Analytic first-order source with unrestricted initial jets on an ambient open set; [N(x,xi)-c_x(xi)I]^2=q_x(xi)I with real linear c_x and q_x<0 on an open cone; finite differential readout; first-order target with real principal spectrum for every real covector.",
+    "actual_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+    "class_covered": "Frozen K95 completed fermion principal equation; full q>0 coefficient support with both temporal signs; actual owned on-shell A1 connection at kappa12 composed with native spinor-only vertex; first interaction order, product tangent data. Not a common coupled source background.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Held completed K95 equation and selected printed John coefficient are repo constructions. Source supplies no common physical state, adjoint, boundary or norm selection."
@@ -61,5 +82,6 @@
     },
     "requirements": "docs/positivity-physical-state-requirements.md",
     "close_match": "Standard jet hierarchy, spectral separation and nonlocal ultrahyperbolic admission; no novelty claim for generic lemmas."
-  }
+  },
+  "next_condition": "Next informative constructive test: first-order interaction-dressed spectral graph on a separated stable/unstable pair, with actual A1 vertex, its lower-term resonance denominators and unchanged F/M current obligations fixed first. This is a candidate test, not a new authorized packet or selected rule. Native brackets remain an independent unfinished priority."
 }

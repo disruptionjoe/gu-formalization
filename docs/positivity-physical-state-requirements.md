@@ -50,3 +50,9 @@ Choice-budget delta0. SOURCE/ledger/pillar grades unchanged. Learning3/4, with w
 ## Physical-descent test 2
 
 [local-positive-descent](../explorations/conditional-build/local-positive-descent-2026-12-03.md): The open negative principal cone excludes every nonzero finite differential readout into a finite real-speed first-order target on unrestricted ambient histories. This includes local positive quotients, but not constraint-selected solution ideals. This is an independently derived B result, not scientific absorption of the LC bet.
+
+## Physical-descent test 3
+
+[matter-admission-interaction](../explorations/conditional-build/matter-admission-interaction-2026-12-03.md): On the frozen q>0 principal sector G=I+N†N/q is a positive auxiliary symmetrizer; it is nonlocal and loses uniform conditioning at nonzero null directions. An actual all19-admitted John mode sends q=11 matter data to q=-24 with a nonzero F-visible coefficient. Separate field-by-field principal admission is therefore not enough: joint interaction/domain compatibility must be supplied. Full lower completion, current, measure and physical selection remain UNDETERMINED.
+
+Three-test big wave complete; no old packet reset. Counter238/LB134, next regular B then LC at239. Boundary brackets and learning wave4 remain unfinished/gated; the present principal/product-domain test did not satisfy that gate. No physical choices adopted.

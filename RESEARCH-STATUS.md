@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-03 — Physical descent test 3
+
+[Result](explorations/conditional-build/matter-admission-interaction-2026-12-03.md): On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order. [Wave](lab/process/physical-descent.json), [requirements](docs/positivity-physical-state-requirements.md). Exact finite tests, limited5-lemma Lean and scoped T1 reviews; no formal PDE certification. Counter238; LB134; independent B derivation. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.
+
 ## 2026-12-03 — Physical descent test 2
 
 [Result](explorations/conditional-build/local-positive-descent-2026-12-03.md): An open negative Clifford cone excludes every nonzero finite-order spatial differential intertwiner from unrestricted completed dynamics to a finite first-order real-spectrum target. Positive local quotients are included; constrained domains and nonlocal reductions are not. [Wave](lab/process/physical-descent.json), [requirements](docs/positivity-physical-state-requirements.md). Exact finite tests, limited5-lemma Lean and scoped T1 reviews; no formal PDE certification. Counter237; LB133; independent B derivation. No SOURCE, scientific cell, ledger, pillar or choice change. Native Omega/chi remains unfinished.
