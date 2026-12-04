@@ -201,6 +201,15 @@ def stability():
  assert tr(AA)==0 and ms[0]==1920
  h=s.Matrix([[ms[i+j]for j in range(3)]for i in range(3)]);det=s.factor(h.det());assert det<0
  out={'input_moments':list(map(str,ms)),'input_hankel_determinant':str(det),'trace_A':'0','output':{}}
+ cert=json.loads((ROOT/'lab/process/full-john-packet-certificates.json').read_text())['closure']
+ traces=[0]*9
+ for block in range(2):
+  coeff=list(reversed(cert['polynomials']['A'+str(block)]));v=[960]
+  for k in range(1,9):v.append((-sum(coeff[j]*v[k-j]for j in range(1,k))-k*coeff[k])%p)
+  traces=[(a+b)%p for a,b in zip(traces,v)]
+ assert traces[1]==0
+ assert all(traces[2*j]==fp((-1)**j*ms[j])for j in range(5))
+ out['independent_Newton_moment_residues']=traces
  for sign,op in B.items():
   BB=convert(op);BB2=mul(BB,BB);m=[s.Integer(1920),-tr(BB2),trace_product(BB2,BB2)];assert tr(BB)==0
   d=s.factor(m[0]*m[2]-m[1]**2)

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 164,
+      "runs": 165,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 278,
+    "count": 279,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9612,6 +9612,11 @@
   "full_john_closure_2026_12_04": {
     "evidence": "lab/process/full-john-packet.json",
     "result": "ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED.",
+    "effect": "LB-CLASS conditional coefficient construction only; no scientific matrix-cell, SOURCE, ledger, pillar, choice or priority effect."
+  },
+  "full_john_stability_2026_12_04": {
+    "evidence": "lab/process/full-john-packet.json",
+    "result": "ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED.",
     "effect": "LB-CLASS conditional coefficient construction only; no scientific matrix-cell, SOURCE, ledger, pillar, choice or priority effect."
   }
 }

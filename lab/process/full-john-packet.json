@@ -5,7 +5,7 @@
   "program_target": "LB-CLASS",
   "tier": "T2",
   "waves_max": 3,
-  "waves_completed": 1,
+  "waves_completed": 2,
   "counter_before": 277,
   "scope": "Actual linearized A1 coefficient, full frozen completed fermion operator; no coupled source background or physical adoption.",
   "stages": {
@@ -15,6 +15,16 @@
       "report": "explorations/conditional-build/full-john-closure-2026-12-04.md",
       "actual_delta": "ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED.",
       "counter_after": 278,
+      "certificate": "lab/process/full-john-packet-certificates.json",
+      "review": "lab/process/hostile-reviews/full-john-packet-2026-12-04.md",
+      "attempt_count": 1
+    },
+    "stability": {
+      "status": "accepted_internal_T2",
+      "outcome": "UNDETERMINED",
+      "report": "explorations/conditional-build/full-john-stability-2026-12-04.md",
+      "actual_delta": "ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED.",
+      "counter_after": 279,
       "certificate": "lab/process/full-john-packet-certificates.json",
       "review": "lab/process/hostile-reviews/full-john-packet-2026-12-04.md",
       "attempt_count": 1

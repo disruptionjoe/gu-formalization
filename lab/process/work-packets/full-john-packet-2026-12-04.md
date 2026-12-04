@@ -28,3 +28,7 @@ At count279 run the due eligible most-remaining bet, currently COSMOLOGY/MASS-GA
 ## closure return
 
 ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED. [Report](../../../explorations/conditional-build/full-john-closure-2026-12-04.md). Counter278/LB164. No SOURCE/ledger/priority/choice effect.
+
+## stability return
+
+ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED. [Report](../../../explorations/conditional-build/full-john-stability-2026-12-04.md). Counter279/LB165. No SOURCE/ledger/priority/choice effect.

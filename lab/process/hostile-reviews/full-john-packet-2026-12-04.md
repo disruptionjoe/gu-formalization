@@ -12,3 +12,11 @@ The specialist independently verified all8 stored polynomial gcds with SymPy and
 Accepted at scope: C=B-i nu I has the correct Sylvester sign; good-prime reduction and nonzero modular resultants prove characteristic-zero invertibility. Native finite arithmetic stays within int64. [V,BV] full rank proves output reachability1920. The rank1792 vertex calculation is only a characteristic-zero lower bound. A unique implicit adjugate solution is an exact construction; explicit H entries are not claimed.
 
 Corrections incorporated: call this ring reduction, not a Q-to-finite-field embedding; distinguish support components from invariant linear closure; retain only complex coefficient acceptance. No stability, positive pairing, real-spinor descent, common analytic domain, SOURCE transfer or finite-strength claim follows. Weakest remaining seam is matrix-to-polynomial reproduction, supplied by the retained probe rather than review authority. Review is internal specialist scrutiny, not independent-expert or Lean certification.
+
+# Wave2 — T2 exact spectral diagnostic
+
+The same specialist checked the Hankel/zero-trace proof without assuming diagonalizability. Independent Fraction arithmetic reproduced the determinant; Newton identities from the modular spin-representation characteristic polynomials reproduced the input moments through order8. The retained probe includes that second-path check.
+
+Correction during review: [V;VA] was not full rank modulo p. The hypothetical all-input visibility argument was withdrawn. The final note leaves particular graph-output and F visibility UNDETERMINED, scores the ambiguously worded graph-response forecast UNDETERMINED (1.04), and does not retype it retrospectively as joint-state boundedness.
+
+A separate exact initial-zero-output argument survives: full output reachability[V,BV], unstable B and spectral separation produce a nonzero positive-half-plane Laplace pole for some input. The reviewer checked the left-eigenvector proof. This is a scoped quantitative diagnostic within the surviving graph construction, not an admission-route or physical-theory kill. No physical detector, full Jordan census, rates or finite-strength asymptotics asserted.

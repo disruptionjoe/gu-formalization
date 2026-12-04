@@ -48,6 +48,10 @@ below are dated results, newest first, and are not steering.
 
 [closure result](explorations/conditional-build/full-john-closure-2026-12-04.md): ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED. Counter278, LB164; no priority, SOURCE, ledger, pillar or physical choice change. Exact probe and T2 specialist review; [packet](lab/process/full-john-packet.json).
 
+## 2026-12-04 — Full-lower John stability and preparation
+
+[stability result](explorations/conditional-build/full-john-stability-2026-12-04.md): ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED. Counter279, LB165; no priority, SOURCE, ledger, pillar or physical choice change. Exact probe and T2 specialist review; [packet](lab/process/full-john-packet.json).
+
 ## 2026-12-04 — Boundary rank and actual John graph
 
 [Big-wave result](explorations/conditional-build/boundary-admission-wave-2026-12-04.md): ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED. Native rank122850/radical90142; branch-containing trace-family dimension1886484600 per point. Natural odd-plus-radical branch membership holds through h² on the trace-normal face, not the other nine tested normals. Actual A1 first-order principal graphs exist; full-lower residual gamma06=33/2504 in the plus channel. 178 exact checks and two read-only specialists. Counter277, LB163, bets unchanged; no priority, SOURCE, scientific-ledger, pillar or physical choice change. [Evidence](lab/process/boundary-admission-wave.json).

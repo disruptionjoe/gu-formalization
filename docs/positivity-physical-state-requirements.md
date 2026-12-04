@@ -219,3 +219,7 @@ Requirements(i)–(iii) remain separately unclosed; boundary algebra and complet
 ## 2026-12-04 — Full-lower John graph: exact existence and uniqueness
 
 [Result](../explorations/conditional-build/full-john-closure-2026-12-04.md): ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED. This is the full frozen coefficient system, not a common variational or physical realization. Requirements(i)–(iii) remain unclosed; no physical norm, boundary law or preparation adopted. Counter278/LB164; named attempt1, historical aggregate unknown. See the result for exact proof, limits and remaining inputs.
+
+## 2026-12-04 — Full-lower John stability and preparation
+
+[Result](../explorations/conditional-build/full-john-stability-2026-12-04.md): ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED. This is the full frozen coefficient system, not a common variational or physical realization. Requirements(i)–(iii) remain unclosed; no physical norm, boundary law or preparation adopted. Counter279/LB165; named attempt1, historical aggregate unknown. See the result for exact proof, limits and remaining inputs.
