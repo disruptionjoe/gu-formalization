@@ -6,6 +6,7 @@ program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
+  - lab/process/work-packets/dilation-local-2026-12-03.md
   - lab/process/work-packets/dilation-status-2026-12-03.md
   - lab/process/work-packets/requirements-packet-2026-12-03.md
   - lab/process/work-packets/physical-descent-wave-2026-12-03.md
@@ -39878,5 +39879,10 @@ metric_bundle_general_statement_2026_12_03:
 
 dilation_status_packet_2026_12_03:
   evidence: lab/process/dilation-status.json
+  requirements: docs/positivity-physical-state-requirements.md
+  source_ledger_pillar_choice_effect: none
+
+dilation_local_packet_2026_12_03:
+  evidence: lab/process/dilation-local.json
   requirements: docs/positivity-physical-state-requirements.md
   source_ledger_pillar_choice_effect: none

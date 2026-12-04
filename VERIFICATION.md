@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-03 — Dilation local lc
+
+[Result](explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md): Derived homogeneous lapse constraint and expanding-clock Hamiltonian; the positive background square root has an indefinite perturbation Hessian and retains the scalaron growth. [Packet](lab/process/dilation-local.json). Exact controls, limited Lean identities and scoped internal review; full native classification UNDETERMINED. Counter248; LC COSMOLOGY16/24. No SOURCE/ledger/pillar/physical-choice change.
+
 ## 2026-12-03 — Dilation status T3
 
 [Result](explorations/conditional-build/dilation-measure-2026-12-03.md): Known second-class determinant cancels its elimination Jacobian; equal orbit-slice measures do not imply gauge. Native full reduced measure and dilation status remain UNDETERMINED. [Packet](lab/process/dilation-status.json). Exact controls, limited Lean coefficient lemmas and scoped internal review; no complete native phase-space certificate. Counter247; Wave3/3, LB141. No SOURCE/ledger/pillar/physical-choice change.

@@ -8075,6 +8075,37 @@
       "reopen_condition_ref": "explorations/conditional-build/dilation-measure-2026-12-03.md",
       "superseded_by": null,
       "scope_note": "Native full charge, measure and classification UNDETERMINED."
+    },
+    {
+      "id": "bet-cosmology-clock-constraint-2026-12-03",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+      "tested_statement": "Derived homogeneous lapse constraint and expanding-clock Hamiltonian; the positive background square root has an indefinite perturbation Hessian and retains the scalaron growth.",
+      "signature": {
+        "object": "Clock reduction preserves the scalaron instability",
+        "carrier": "Owned leading K95 positive-reference4D action in its F>0 Einstein-frame chart; flat FLRW on spatial T3, a,N,F0>0; expanding branch near de Sitter; no full14D reduction.",
+        "convention": "GU* K95; fixed-reference and moving-reference actions distinct; leading identities not full native verdict.",
+        "class": "Owned leading K95 positive-reference4D action in its F>0 Einstein-frame chart; flat FLRW on spatial T3, a,N,F0>0; expanding branch near de Sitter; no full14D reduction.",
+        "premises": [
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+          "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+          "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+          "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/dilation-local.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+      "certificate_refs": [
+        "lab/process/dilation-local-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/dilation_local_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+      "superseded_by": null,
+      "scope_note": "Full native finite-jet current, coupled tangent exactness and physical classification UNDETERMINED."
     }
   ]
 }

@@ -1256,11 +1256,13 @@
         "timing": "pre-execution",
         "odds_scope": "Neutral planning factors; no calibrated HG/HP/HB likelihoods."
       },
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.03500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
-      "attempt_count_at_registration": 5
+      "attempt_status": "completed_at_scope",
+      "attempt_count_at_registration": 5,
+      "result_ref": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update."
     },
     {
       "id": "local-W1",
