@@ -1,5 +1,5 @@
 {
-  "status": "preregistered",
+  "status": "in_progress",
   "basis_revision": "837b7ab19256693e7f6e1fa898949e245aaff137",
   "program_target": "LB-CLASS with due BET-2PLUS1 first",
   "fixed_tests": {
@@ -30,6 +30,14 @@
       "zoom": "UNDETERMINED no axis map"
     }
   },
-  "waves": {},
+  "waves": {
+    "LC": {
+      "report": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
+      "tier": "T2",
+      "outcome": "ESTABLISHED",
+      "actual_delta": "ESTABLISHED partial-record conormal condition and positive-Gram selection criterion; an indefinite null residual can preserve the same terminal record as the first-order shell.",
+      "counter_after": 264
+    }
+  },
   "scope": "No physical adoption, SOURCE/ledger/pillar/priority change"
 }

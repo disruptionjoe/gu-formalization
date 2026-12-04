@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "checks": 21,
+  "check_names": [
+    "positive auxiliary residual equals p",
+    "adjoint residual transport",
+    "fixed initial zero",
+    "terminal record equals1",
+    "terminal natural conormal",
+    "W independently integrated",
+    "endpoint positive Gram",
+    "explicit terminal response",
+    "nonzero residual",
+    "incompatible record differs first order",
+    "positive Gram rank Matrix([[1, 0], [0, 1]])",
+    "positive Gram rank Matrix([[1, 0]])",
+    "positive Gram rank Matrix([[1, 1]])",
+    "indefinite momentum",
+    "indefinite bulk EL",
+    "indefinite initial zero",
+    "indefinite terminal record matches zero shell",
+    "indefinite natural conormal",
+    "indefinite zero action nonzero residual",
+    "indefinite endpoint Gram singular",
+    "annihilator control"
+  ],
+  "positive_example": {
+    "K": "diag(1,-1)",
+    "H": "I",
+    "T": "log2",
+    "M": "(1,1)",
+    "pT": [
+      "8/15",
+      "8/15"
+    ],
+    "psiT": [
+      "4/5",
+      "1/5"
+    ],
+    "Gram": "15/8"
+  },
+  "indefinite_example": {
+    "K": 0,
+    "H": "diag(1,-1)",
+    "M": "(1,1)",
+    "psi": "(a t,-a t)",
+    "p": "(a,a)",
+    "terminal_record": 0,
+    "residual_nonzero": true,
+    "action": 0
+  },
+  "scope": "Declared finite commuting coefficient control; not a native fermion boundary law, physical energy or family count.",
+  "probe_sha256": "42fa4546b828b1e42fe2cb1998566c5170bc1a0639e2b8021c0d397d9743c5ae"
+}

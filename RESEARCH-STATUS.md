@@ -24,6 +24,10 @@ below are dated results, newest first, and are not steering.
 
 [Result](explorations/conditional-build/oa2-record-update-2026-12-04.md): UNDETERMINED: no owned causal local-input/update/overlap instrument supplies U_i or the arrival-order merge. Existing fixed-record task obstructions and positive co-transport controls do not select OA2 histories. [Packet evidence](lab/process/oa2-detectability.json). T3 owner-definition audit; no new no-go or physical interpretation. Counter262/LB152; cadence unchanged. No SOURCE/ledger/pillar/choice or priority-policy change.
 
+## 2026-12-04 — Recursion LC
+
+[Result](explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md): ESTABLISHED partial-record conormal condition and positive-Gram selection criterion; an indefinite null residual can preserve the same terminal record as the first-order shell. [Evidence](lab/process/recursion-tests.json). Tier T2; counter264, due LC complete, BET-2PLUS1 18/24. No SOURCE/ledger/pillar/choice or priority change.
+
 ## 2026-12-04 — OA2 wave 3
 
 [Result](explorations/conditional-build/oa2-lyapunov-2026-12-04.md): UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied. [Packet evidence](lab/process/oa2-detectability.json). T3 owner-definition audit; no new no-go or physical interpretation. Counter263/LB153; LC next; D4 dependency-gated. No SOURCE/ledger/pillar/choice or priority-policy change.

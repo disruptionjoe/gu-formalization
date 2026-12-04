@@ -24,7 +24,7 @@
       "routing_note": "Ordinary index and net-chirality calculations are controls only for this mechanism (GEOMETER-VS-PHYSICS-OBJECTS.md, generation/chirality row).",
       "kill_criterion": "Within the time box, no invariant separates the imposter sector from the true families, or the observation/quotient map from sectors to a realized count cannot be typed for any guessed action tried.",
       "status": "active",
-      "runs_used": 17,
+      "runs_used": 18,
       "zero_delta_streak": 0,
       "result": {
         "status": "accepted_internal_T2",
@@ -315,6 +315,11 @@
           "evidence": "explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md",
           "note": "Accepted resonant normal gamma-kernel is not the imposter. The old hidden-index packet note remains a question, not an identification."
         }
+      },
+      "record_endpoint_2026_12_04": {
+        "evidence": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
+        "actual_delta": "ESTABLISHED partial-record conormal condition and positive-Gram selection criterion; an indefinite null residual can preserve the same terminal record as the first-order shell.",
+        "scope": "Finite comparator, no native family count or physical boundary law."
       }
     },
     {

@@ -8543,6 +8543,35 @@
       "reopen_condition_ref": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "Readout visibility is not a physical failure, gauge test or interface observable."
+    },
+    {
+      "id": "bet-2plus1-record-endpoint-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
+      "tested_statement": "ESTABLISHED partial-record conormal condition and positive-Gram selection criterion; an indefinite null residual can preserve the same terminal record as the first-order shell.",
+      "signature": {
+        "object": "Partial terminal records and residual-layer selection",
+        "carrier": "Finite regular commuting coefficient residual-square control with continuous K(t), fixed nonsingular Hermitian H, fixed initial state and prescribed full-row-rank terminal record Mpsi(T). No native fermion/physical boundary law.",
+        "convention": "Declared finite controls, owned maps; no causal instrument or physical state invented.",
+        "class": "Finite regular commuting coefficient residual-square control with continuous K(t), fixed nonsingular Hermitian H, fixed initial state and prescribed full-row-rank terminal record Mpsi(T). No native fermion/physical boundary law.",
+        "premises": [
+          "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md",
+          "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/recursion-tests.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/residual-record-endpoint-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/residual_record_endpoint_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "No novel general blindspot theorem, native causal independence or scale interpretation inferred."
     }
   ]
 }
