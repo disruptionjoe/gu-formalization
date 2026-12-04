@@ -141,3 +141,9 @@ No requirement (i)–(iii), binding law, layer selection or dilation status is r
 ## Causal tensor transfer, 2026-12-04 (nonabsorbed LC)
 
 [Result](../explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md): the owned homogeneous scalaron roll converts the decaying GR-like homogeneous tensor seed into the extra growing tensor branch with an exact nonzero retarded coefficient. Constant waveforms stay protected; the g=1/2 logarithmic limit is regular. These are formal perturbation coefficients, not a uniform nonlinear forecast or physical energy result. A future-canceling initial correction would be a different domain/data rule. Literal common-state gluing alone does not select it. Requirements(i)–(iii) remain open, no physical admission law adopted, no scientific ledger absorption. Scheduled LC259 complete; COSMOLOGY17/24, counter260, axiom2/5 unchanged.
+
+## OA2 D1 and interface inventory, 2026-12-04
+
+[Detectability](../explorations/conditional-build/oa2-detectability-2026-12-04.md): ESTABLISHED at frozen k=±1 that M or Oall plus its first derivative recovers all1920 completed-free coefficients. F-invisible growing modes are therefore not invisible to every owned coefficient record. The principal-only normal13 growing space retains256 blind dimensions for M and512 for Oall; the separately owned three-task John bank recovers more than these fixed maps. Co-moving records are constant initial-map data, not an energy estimate. No physical failure or gauge classification follows.
+
+No named D1 record is defined as a causal-region interface or boundary charge. Genuine interface visibility and H-INTERFACE remain UNDETERMINED. A physical detector/charge map and a common coupled admitted domain remain required inputs. The literal OA1 attempt is closed at A2 by Joe direction; OA2 is distinct attempt2, not a repair. No reduction in the three outstanding physical requirements is established.

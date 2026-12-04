@@ -8446,6 +8446,38 @@
       "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "Different from spatial scalar to mean tensor stress; formal coefficient asymptotics, not uniform physical instability."
+    },
+    {
+      "id": "oa2-detectability-2026-12-04",
+      "kind": "result",
+      "path": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "tested_statement": "ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=\u00b11. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory.",
+      "signature": {
+        "object": "OA2 wave1: growing-state visibility across owned records",
+        "carrier": "Owned K95 completed free generator and O8 clusters, principal normal13 Fourier control, owned record maps and separately labeled compact/John insertion tasks.",
+        "convention": "Coefficient task maps vs physical interfaces; no independent causal update or norm invented.",
+        "class": "Owned K95 completed free generator and O8 clusters, principal normal13 Fourier control, owned record maps and separately labeled compact/John insertion tasks.",
+        "premises": [
+          "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md",
+          "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+          "explorations/conditional-build/axiom-agreement-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/oa2-detectability.json",
+      "source_bridge_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "certificate_refs": [
+        "lab/process/oa2-detectability-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/oa2_detectability_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "reopen_condition_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "superseded_by": null,
+      "scope_note": "Readout visibility is not a physical failure, gauge test or interface observable."
     }
   ]
 }

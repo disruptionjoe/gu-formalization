@@ -10,7 +10,7 @@ Joe direct: newattempt2, max4waves; no OA1 reset. LC cadence unchanged. Physical
 
 |Wave|Test|State|
 |---|---|---|
-|1|D1 all named readout visibility/detectability|Registered|
+|1|D1 all named readout visibility/detectability|ESTABLISHED coefficient visibility; interface physicality UNDETERMINED|
 |2|Explicit U_i, merge, smallness and nontrivial selection|Registered, afterD1|
 |3|Derived Lyapunov if visible; quotient if allinvisible; missingvisibility otherwise|Conditional registered|
 |4|D4 overlap/boundary relation|Gated until OA2welltyped|

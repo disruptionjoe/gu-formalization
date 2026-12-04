@@ -1,0 +1,30 @@
+{
+  "status": "in_progress",
+  "basis_revision": "2bb93d83c8ac06a734120e290bd67ae268a1d3d2",
+  "preregistrations": [
+    "6d1f78a21",
+    "efe6811be"
+  ],
+  "program_target": "LB-CLASS",
+  "attempt_count": 2,
+  "waves": {
+    "1": {
+      "report": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "tier": "T2",
+      "status": "accepted_internal_T2",
+      "outcome": "ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=\u00b11. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory.",
+      "class_covered": "Owned K95 completed free generator and O8 clusters, principal normal13 Fourier control, owned record maps and separately labeled compact/John insertion tasks."
+    }
+  },
+  "scope": "GU* K95, coefficient maps, no physical rule adopted",
+  "choice_budget_delta": 0,
+  "waves_used": 1,
+  "counter_effect": "260->261; LB150->151; bets unchanged",
+  "verification": {
+    "checks": 36,
+    "probe": "tests/program-focus/oa2_detectability_probe.py",
+    "certificate": "lab/process/oa2-detectability-certificates.json",
+    "review": "lab/process/hostile-reviews/oa2-detectability-2026-12-04.md",
+    "scope": "Exact Clifford identities, rank lower bounds with exact upper witnesses; inherited interval results reused with hashes; no full PDE certificate."
+  }
+}
