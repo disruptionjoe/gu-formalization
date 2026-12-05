@@ -1010,6 +1010,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Named scoped attempt; no global GU posterior."
+    },
+    "mass-gap-lattice-growth": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Named scoped attempt; not GU posterior."
     }
   },
   "entries": [
@@ -3062,6 +3067,78 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Operational target only; no GU posterior."
+      }
+    },
+    {
+      "id": "mass-gap-lattice-growth-2026-12-05",
+      "kind": "prospective_exploratory",
+      "requirement": "mass-gap-lattice-growth",
+      "attempt_id": "mass-gap-lattice-growth-1",
+      "source": "joe-direct-chat#go-growth-successor",
+      "recorded_at": "2026-12-05T12:16:44.497989+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "The owned spatial lattice has a proved uniform bound on temporal exponential growth rates.",
+      "condition": "Fixed native operators; exact/interval certification only, limits in preregistration.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The owned spatial lattice has a proved uniform bound on temporal exponential growth rates.",
+        "provenance": {
+          "type": "lead coarse planning judgment before computing",
+          "ref": "lab/process/work-packets/growth-certification-2026-12-05.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No posterior update"
+      }
+    },
+    {
+      "id": "john-feedback-certification-2026-12-05",
+      "kind": "prospective_exploratory",
+      "requirement": "selection-feedback",
+      "attempt_id": "selection-feedback-2",
+      "source": "joe-direct-chat#go-growth-successor",
+      "recorded_at": "2026-12-05T12:16:44.498060+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": null,
+      "statement": "At least one native growing John spectral cluster has certified evaluated G2 feedback (nonzero effect or exact vanishing).",
+      "condition": "Fixed native operators; exact/interval certification only, limits in preregistration.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.5
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "At least one native growing John spectral cluster has certified evaluated G2 feedback (nonzero effect or exact vanishing).",
+        "provenance": {
+          "type": "lead coarse planning judgment before computing",
+          "ref": "lab/process/work-packets/growth-certification-2026-12-05.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No posterior update"
       }
     }
   ],
