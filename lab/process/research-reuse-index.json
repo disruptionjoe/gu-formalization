@@ -9205,6 +9205,34 @@
       "reopen_condition_ref": "explorations/conditional-build/john-feedback-certification-2026-12-05.md",
       "superseded_by": null,
       "scope_note": "No physical-state, SOURCE, nonlinear stability or all-strength transfer."
+    },
+    {
+      "id": "john-finite-coupling-2026-12-05",
+      "kind": "result",
+      "path": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "tested_statement": "ESTABLISHED explicit local damping window rho<=1e-11, full implicit-G2 enclosure and growing eigenvalues at epsilon .01 and .1; fixed-sample branch tracking and native higher-order transfer remain UNDETERMINED.",
+      "signature": {
+        "object": "Finite John feedback and remainder",
+        "carrier": "Full complex K95 E1920 with native lower terms",
+        "convention": "Full frozen K95 lower completion; fixed actual John harmonics; complex coefficient representation.",
+        "class": "Exact second-order reduced generator A+rho G2; no all-order evolution transfer",
+        "premises": [
+          "lab/process/work-packets/john-finite-coupling-2026-12-05.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/john-finite-coupling.json",
+      "source_bridge_ref": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "certificate_refs": [
+        "lab/process/john-finite-coupling-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/john_finite_coupling_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "reopen_condition_ref": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "superseded_by": null,
+      "scope_note": "Local branch damping is not stabilization; endpoint eigenpairs not certified as the continued branch or maximal spectral roots."
     }
   ]
 }

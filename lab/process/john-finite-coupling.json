@@ -1,6 +1,15 @@
 {
-  "status": "preregistered",
+  "status": "complete_at_scope",
   "basis": "29468566eb19e30090fde738cf1ff24977414fbe",
   "counter_before": 285,
-  "criteria": "lab/process/work-packets/john-finite-coupling-2026-12-05.md"
+  "criteria": "lab/process/work-packets/john-finite-coupling-2026-12-05.md",
+  "counter_after": 286,
+  "actual_delta": "ESTABLISHED explicit local damping window rho<=1e-11, full implicit-G2 enclosure and growing eigenvalues at epsilon .01 and .1; fixed-sample branch tracking and native higher-order transfer remain UNDETERMINED.",
+  "result_ref": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+  "certificate": "lab/process/john-finite-coupling-certificates.json",
+  "fixed_sample_forecast_outcome": "UNDETERMINED",
+  "omitted_order_forecast_outcome": "UNDETERMINED",
+  "source_effect": "none",
+  "choice_budget_delta": 0,
+  "next": "First omitted native feedback and resolvent/domain transfer bound; endpoint branch tracking is a separate reduced-system question."
 }

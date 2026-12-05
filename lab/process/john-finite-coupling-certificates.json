@@ -1,0 +1,72 @@
+{
+  "status": "ESTABLISHED local damping window, implicit feedback enclosure and two finite growing eigenvalues; fixed-sample branch tracking and native all-order transfer UNDETERMINED",
+  "basis": "29468566e",
+  "carrier": "complex full K95 E1920; computational similarity only",
+  "Sylvester_bounds": {
+    "plus_upper": 15400,
+    "minus_upper": 54,
+    "power": 128,
+    "contraction_upper": 0.03
+  },
+  "G2_error_upper": 1e-05,
+  "finite_pairs": [
+    {
+      "epsilon": "0.01",
+      "real_interval": [
+        0.60943,
+        0.60945
+      ],
+      "imag_interval": [
+        2.76739,
+        2.76742
+      ],
+      "status": "ESTABLISHED isolated growing eigenvalue; continued-branch identity UNDETERMINED"
+    },
+    {
+      "epsilon": "0.1",
+      "real_interval": [
+        1.2279,
+        1.22794
+      ],
+      "imag_interval": [
+        -3.3495,
+        -3.34944
+      ],
+      "status": "ESTABLISHED isolated growing eigenvalue; continued-branch identity UNDETERMINED"
+    }
+  ],
+  "local": {
+    "rho_interval": [
+      "0",
+      "1e-11"
+    ],
+    "epsilon_upper": "sqrt(1e-11)",
+    "Taylor_remainder_bound": "28899000000 rho^2",
+    "real_shift_bounds": [
+      "(-0.91-0.28899)rho",
+      "(-0.90+0.28899)rho"
+    ],
+    "status": "ESTABLISHED strictly reduced growth for0<rho<=1e-11; still positive growth",
+    "fixed_sample_branch_tracking": "UNDETERMINED"
+  },
+  "controls": {
+    "DD_controls": "Fraction exact TwoSum/TwoProd and bounded low-part errors; cancellation and exponent separation",
+    "graph_residual": {
+      "-4": "-eps**4*W-2*H2m",
+      "-3": "-eps**3*V-1*H2m - eps**3*W-2*Hm",
+      "-2": "eps**4*H2m*V-1*Hp + eps**4*H2m*V1*Hm",
+      "-1": "eps**3*Hm*V-1*Hp + eps**3*Hm*V1*Hm - eps**3*V1*H2m - eps**3*W-2*Hp",
+      "0": "-eps**4*W-2*H2p - eps**4*W2*H2m",
+      "1": "eps**3*Hp*V-1*Hp + eps**3*Hp*V1*Hm - eps**3*V-1*H2p - eps**3*W2*Hm",
+      "2": "eps**4*H2p*V-1*Hp + eps**4*H2p*V1*Hm",
+      "3": "-eps**3*V1*H2p - eps**3*W2*Hp",
+      "4": "-eps**4*W2*H2p"
+    },
+    "central_order": 4,
+    "side_order": 3,
+    "higher_order_sensitivity": "c epsilon^4 I shifts eigenvalues exactly, preserving the second-order jet and parity; generic inference control only",
+    "full_evolution_transfer": "UNDETERMINED: all-order connection/graph remainder and an evolution-domain bound not established"
+  },
+  "arithmetic": "binary64 round-to-nearest; exact-transform compensated residual;70dps native-entry intervals; gamma16n and explicit underflow/range/accumulation guards",
+  "physical_effect": "none; no state, pairing, boundary, coupling or measure adopted"
+}

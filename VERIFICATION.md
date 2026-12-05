@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-05 — Finite John feedback and the remainder obligation
+
+[Result](explorations/conditional-build/john-finite-coupling-2026-12-05.md): ESTABLISHED local damping for0<epsilon squared<=1e-11 with an explicit Taylor bound; the mode still grows. The exact second-order generator has certified growing eigenvalues with real parts[.60943,.60945] at epsilon .01 and[1.22790,1.22794] at epsilon .1. Their identity with the base branch and full native higher-order transfer remain UNDETERMINED. [Evidence](lab/process/john-finite-coupling.json). Full implicit G2 enclosure; central order4 versus side order3 residual identity. Forecasts remain U (.485/.095), not retroactive passes. Counter285→286, LB169→170; budgets and cadence unchanged. No SOURCE, scientific-ledger grade, pillar, priority or physical-choice change.
+
 ## 2026-12-05 — Native growth and feedback certificates
 
 [Due LC](explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md): ESTABLISHED oscillatory exponential modes at every nonzero label of the owned spatial lattice, and sharp homogeneous growth bound6. [John feedback](explorations/conditional-build/john-feedback-certification-2026-12-05.md): ESTABLISHED nonzero G2 on one simple growing mode and negative infinitesimal real eigenvalue shift in[-.906,-.903]. Finite-strength stability, nonlinear approximation and physical positivity remain UNDETERMINED. [Evidence](lab/process/growth-certification.json). Counter283→285, MASS-GAP18→19/24, LB168→169; next LC at287. No SOURCE, scientific-ledger grade, pillar, priority or physical-choice change.
