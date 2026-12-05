@@ -1,0 +1,159 @@
+{
+  "lattice": {
+    "zero_mode_witness": "native A1 channel beta+Gamma beta; P_dt eigenvalue -2, temporal rate6",
+    "null_covector_control": "Polynomial continuation gives P^40=0 at q=0; finite degree39 inverse of 12I+P",
+    "status": "ESTABLISHED",
+    "spatial_square": "45*l**2 - 135*l*n + 585*n**2/4",
+    "integer_factor": "45/4*((2l-3n)^2+4n^2)",
+    "minimum_nonzero_r_squared": 45,
+    "dispersion": [
+      {
+        "a": 1,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 - 36",
+        "zero_mode_squared": "-36"
+      },
+      {
+        "a": 12,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 - 3",
+        "zero_mode_squared": "-3"
+      },
+      {
+        "a": 22,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 - 18/11",
+        "zero_mode_squared": "-18/11"
+      },
+      {
+        "a": 30,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 - 6/5",
+        "zero_mode_squared": "-6/5"
+      },
+      {
+        "a": 36,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 - 1",
+        "zero_mode_squared": "-1"
+      },
+      {
+        "a": 40,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 - 9/10",
+        "zero_mode_squared": "-9/10"
+      },
+      {
+        "a": 42,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 - 6/7",
+        "zero_mode_squared": "-6/7"
+      },
+      {
+        "a": -1,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 36",
+        "zero_mode_squared": "36"
+      },
+      {
+        "a": -2,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 18",
+        "zero_mode_squared": "18"
+      },
+      {
+        "a": -3,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 12",
+        "zero_mode_squared": "12"
+      },
+      {
+        "a": -4,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 9",
+        "zero_mode_squared": "9"
+      },
+      {
+        "a": -5,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 36/5",
+        "zero_mode_squared": "36/5"
+      },
+      {
+        "a": -6,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 6",
+        "zero_mode_squared": "6"
+      },
+      {
+        "a": -7,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 36/7",
+        "zero_mode_squared": "36/7"
+      },
+      {
+        "a": -8,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 9/2",
+        "zero_mode_squared": "9/2"
+      },
+      {
+        "a": -9,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 4",
+        "zero_mode_squared": "4"
+      },
+      {
+        "a": -10,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 18/5",
+        "zero_mode_squared": "18/5"
+      },
+      {
+        "a": -11,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 36/11",
+        "zero_mode_squared": "36/11"
+      },
+      {
+        "a": -12,
+        "lambda_squared": "-(-3*l + 21*n/2)**2 - 36*(-l + n)**2 + 3",
+        "zero_mode_squared": "3"
+      }
+    ],
+    "growth_bound": 6,
+    "nonzero_labels": "all temporal exponential exponents imaginary; no semigroup/Jordan norm bound asserted",
+    "zero_label": "rates +/-6/sqrt(j), j=1..12; oscillatory positive-a channels also present",
+    "preservation": "spatial lattice closed under addition; zero mode already forced; no zero-mode deletion",
+    "scope": "Frozen printed connection linear homogeneous exponential modes only, not completed fermion A or nonlinear error."
+  },
+  "feedback": {
+    "status": "ESTABLISHED",
+    "carrier": "full E1920, similar slot-rescaled coordinates, no state restriction",
+    "support_blocks": [
+      960,
+      960
+    ],
+    "eigenvalue_real_interval": [
+      0.6096825125,
+      0.6096825127
+    ],
+    "eigenvalue_imag_interval": [
+      2.7787947391,
+      2.7787947395
+    ],
+    "eigenpair_radius_upper": 1e-10,
+    "contraction_upper": 0.0001,
+    "other_A_block_inverse_defect_upper": 0.0001,
+    "side_inverse_defect_upper": 1e-07,
+    "G2v_component": 1162,
+    "G2v_real_interval": [
+      -35.31651,
+      -35.31647
+    ],
+    "G2v_imag_interval": [
+      44.81471,
+      44.81475
+    ],
+    "G2v_error_upper": 1e-05,
+    "slope_parameter": "rho=epsilon\u00b2 in A+rho G2 at rho0",
+    "slope_real_interval": [
+      -0.906,
+      -0.903
+    ],
+    "slope_imag_interval": [
+      -105.255,
+      -105.252
+    ],
+    "slope_error_upper": 0.001,
+    "physical_status": "UNDETERMINED; no all-order, finite-strength or positive-state claim",
+    "arithmetic": "native entries outward interval70dps; binary64 product error bounded by gamma16n; induced complex1/maximum-row-sum norm; conservative upward inflation",
+    "controls": [
+      "2x2 derivative=-3",
+      "zero-inverse plant rejected",
+      "independent Fraction complex-dot bound"
+    ]
+  }
+}

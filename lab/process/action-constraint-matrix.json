@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 168,
+      "runs": 169,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 283,
+    "count": 285,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9633,5 +9633,10 @@
     "evidence": "lab/process/selection-rule.json",
     "result": "ESTABLISHED exact common John vertex kernel of dimension128 with oscillatory internal dynamics, and visibility of every growing input eigenvector in both graph outputs. Joint positive selection, minimal external datum and certified growing-sector feedback remain UNDETERMINED.",
     "effect": "Two scientific runs (T2 diagnostic, T3 music); logical waves1/3 process only. No matrix cell, source, ledger grade, pillar, physical choice or priority effect."
+  },
+  "growth_certification_2026_12_05": {
+    "evidence": "lab/process/growth-certification.json",
+    "result": "ESTABLISHED: on the owned integer spatial lattice, every nonzero-label temporal exponential mode is oscillatory; only the homogeneous label grows, with sharp maximal rate6. Uniform evolution and nonlinear approximation remain UNDETERMINED. ESTABLISHED: native G2 is nonzero on a certified simple growing input; its eigenvalue branch in A+rho G2 has negative real derivative in [-0.906,-0.903] at rho=0. Finite-coupling stabilization and physical positivity remain UNDETERMINED.",
+    "effect": "LC then LB diagnostic; no matrix-cell, SOURCE, ledger grade, pillar, priority or physical choice effect."
   }
 }

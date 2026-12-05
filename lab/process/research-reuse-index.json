@@ -9149,6 +9149,62 @@
       "reopen_condition_ref": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
       "superseded_by": null,
       "scope_note": "No common positive physical state/boundary realization; uncertified feedback stays UNDETERMINED; music is comparator only."
+    },
+    {
+      "id": "bet-mass-gap-lattice-growth-2026-12-05",
+      "kind": "result",
+      "path": "explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md",
+      "tested_statement": "ESTABLISHED: on the owned integer spatial lattice, every nonzero-label temporal exponential mode is oscillatory; only the homogeneous label grows, with sharp maximal rate6. Uniform evolution and nonlinear approximation remain UNDETERMINED.",
+      "signature": {
+        "object": "Printed-lattice temporal growth",
+        "carrier": "Full complex printed connection229376, kappa12, held integer spatial lattice",
+        "convention": "Full frozen K95 lower completion; fixed actual John harmonics; complex coefficient representation.",
+        "class": "Full complex printed connection229376, kappa12, held integer spatial lattice",
+        "premises": [
+          "lab/process/work-packets/growth-certification-2026-12-05.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/growth-certification.json",
+      "source_bridge_ref": "explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md",
+      "certificate_refs": [
+        "lab/process/growth-certification-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/growth_certification_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md",
+      "superseded_by": null,
+      "scope_note": "No physical-state, SOURCE, nonlinear stability or all-strength transfer."
+    },
+    {
+      "id": "john-feedback-certification-2026-12-05",
+      "kind": "result",
+      "path": "explorations/conditional-build/john-feedback-certification-2026-12-05.md",
+      "tested_statement": "ESTABLISHED: native G2 is nonzero on a certified simple growing input; its eigenvalue branch in A+rho G2 has negative real derivative in [-0.906,-0.903] at rho=0. Finite-coupling stabilization and physical positivity remain UNDETERMINED.",
+      "signature": {
+        "object": "Certified native John feedback",
+        "carrier": "Full complex E1920 fixed lower completion and actual John harmonics",
+        "convention": "Full frozen K95 lower completion; fixed actual John harmonics; complex coefficient representation.",
+        "class": "Full complex E1920 fixed lower completion and actual John harmonics",
+        "premises": [
+          "lab/process/work-packets/growth-certification-2026-12-05.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/growth-certification.json",
+      "source_bridge_ref": "explorations/conditional-build/john-feedback-certification-2026-12-05.md",
+      "certificate_refs": [
+        "lab/process/growth-certification-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/growth_certification_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/john-feedback-certification-2026-12-05.md",
+      "reopen_condition_ref": "explorations/conditional-build/john-feedback-certification-2026-12-05.md",
+      "superseded_by": null,
+      "scope_note": "No physical-state, SOURCE, nonlinear stability or all-strength transfer."
     }
   ]
 }

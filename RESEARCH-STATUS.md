@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-05 — Native growth and feedback certificates
+
+[Due LC](explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md): ESTABLISHED oscillatory exponential modes at every nonzero label of the owned spatial lattice, and sharp homogeneous growth bound6. [John feedback](explorations/conditional-build/john-feedback-certification-2026-12-05.md): ESTABLISHED nonzero G2 on one simple growing mode and negative infinitesimal real eigenvalue shift in[-.906,-.903]. Finite-strength stability, nonlinear approximation and physical positivity remain UNDETERMINED. [Evidence](lab/process/growth-certification.json). Counter283→285, MASS-GAP18→19/24, LB168→169; next LC at287. No SOURCE, scientific-ledger grade, pillar, priority or physical-choice change.
+
 ## 2026-12-04 — Selection rule and music reassessment
 
 [Selection result](explorations/conditional-build/selection-rule-2026-12-04.md): ESTABLISHED exact128-dimensional common John vertex kernel with D²=−11I; every growing A eigenvector reaches both graph outputs. Joint positive selection and minimal external-datum status remain UNDETERMINED; G2 spectral change is an uncertified numerical scout. [Music reassessment](explorations/conditional-build/music-geometry-reassessment-2026-12-04.md): the fixed Fibonacci index map fails on the actual rank-one phase pair; MG1–MG5 remain UNDETERMINED comparators. [Packet](lab/process/selection-rule.json), exact replay and internal T2 review. Counter281→283, LB166→168; next regular slot LC. No SOURCE, scientific-ledger grade, pillar, priority or physical-choice change.

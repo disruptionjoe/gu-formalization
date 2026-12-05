@@ -1,7 +1,20 @@
 {
-  "status": "preregistered",
+  "status": "complete",
   "basis": "f392f135d1c141a93e80f639e5a089efe26657d9",
   "counter_before": 283,
   "lc_first": "BET-MASS-GAP",
-  "criteria": "lab/process/work-packets/growth-certification-2026-12-05.md"
+  "criteria": "lab/process/work-packets/growth-certification-2026-12-05.md",
+  "counter_after": 285,
+  "results": {
+    "lattice": "ESTABLISHED: on the owned integer spatial lattice, every nonzero-label temporal exponential mode is oscillatory; only the homogeneous label grows, with sharp maximal rate6. Uniform evolution and nonlinear approximation remain UNDETERMINED.",
+    "feedback": "ESTABLISHED: native G2 is nonzero on a certified simple growing input; its eigenvalue branch in A+rho G2 has negative real derivative in [-0.906,-0.903] at rho=0. Finite-coupling stabilization and physical positivity remain UNDETERMINED."
+  },
+  "refs": [
+    "explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md",
+    "explorations/conditional-build/john-feedback-certification-2026-12-05.md"
+  ],
+  "certificate": "lab/process/growth-certification-certificates.json",
+  "source_effect": "none",
+  "choice_budget_delta": 0,
+  "next": "Certified finite-coupling continuation/remainder before any stabilization claim; ordinary cadence unchanged."
 }
