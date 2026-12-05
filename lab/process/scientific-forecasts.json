@@ -1015,6 +1015,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Named scoped attempt; not GU posterior."
+    },
+    "john-omitted-order": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Named coefficient attempt; no GU posterior."
     }
   },
   "entries": [
@@ -3136,6 +3141,78 @@
         "provenance": {
           "type": "lead coarse planning judgment before computing",
           "ref": "lab/process/work-packets/growth-certification-2026-12-05.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No posterior update"
+      }
+    },
+    {
+      "id": "john-finite-coupling-2026-12-05",
+      "kind": "prospective_exploratory",
+      "requirement": "selection-feedback",
+      "attempt_id": "selection-feedback-3",
+      "source": "joe-direct-chat#go-finite-coupling-successor",
+      "recorded_at": "2026-12-05T13:25:47.785125+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 3,
+      "result_ref": null,
+      "statement": "At least one fixed epsilon .01/.1 has certified damping of the previously growing simple branch in the exact second-order generator.",
+      "condition": "Fixed native operators and preregistered samples; rigorous certification only.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.4,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.45
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "At least one fixed epsilon .01/.1 has certified damping of the previously growing simple branch in the exact second-order generator.",
+        "provenance": {
+          "type": "lead coarse planning judgment before computing",
+          "ref": "lab/process/work-packets/john-finite-coupling-2026-12-05.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No posterior update"
+      }
+    },
+    {
+      "id": "john-omitted-order-2026-12-05",
+      "kind": "prospective_exploratory",
+      "requirement": "john-omitted-order",
+      "attempt_id": "john-omitted-order-1",
+      "source": "joe-direct-chat#go-finite-coupling-successor",
+      "recorded_at": "2026-12-05T13:25:47.785192+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Owned higher-order bounds transfer the finite second-order spectral comparison to full native evolution.",
+      "condition": "Fixed native operators and preregistered samples; rigorous certification only.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.75
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Owned higher-order bounds transfer the finite second-order spectral comparison to full native evolution.",
+        "provenance": {
+          "type": "lead coarse planning judgment before computing",
+          "ref": "lab/process/work-packets/john-finite-coupling-2026-12-05.md"
         },
         "timing": "pre-execution",
         "odds_scope": "No posterior update"
