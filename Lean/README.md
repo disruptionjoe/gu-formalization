@@ -15,6 +15,7 @@ documents.
 
 | Lean file | Scope | Owner surface |
 |---|---|---|
+| `GUFormalization/OperatorCertificate.lean` | Fourteen abstract block-power, Sylvester solvability/bound, exact scalar-control and pointwise remainder/resolvent-transfer lemmas. Native matrices, numerical enclosures, domains and physical positivity remain outside this certificate. | `lab/process/lean-operator-pilot-2026-12-05.md` |
 | `GUFormalization/WedgeEinsteinReduction.lean` | Seven finite curvature-identity, moment-sign, coefficient-bound and scalar-growth lemmas; no geometry/measure/PDE realization. | `explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md` |
 | `GUFormalization/NormalSMCharacteristic.lean` | Nine finite Chern-coefficient, twist, divisibility and countercontrol lemmas; topology is written and reviewed. | `explorations/conditional-build/normal-sm-characteristic-constraints-2026-11-27.md` |
 | `GUFormalization/PrintedEndpointBranch.lean` | Six finite recurrence, elimination, nonfactorization and rational/sign lemmas. Analytic geometry remains written and reviewed. | `explorations/conditional-build/printed-endpoint-analytic-branch-2026-11-27.md` |

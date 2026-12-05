@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "classification": "T3 proof infrastructure; no scientific counter credit",
+  "status": "ESTABLISHED abstract proofs and small controls; native instantiation UNDETERMINED",
+  "basis": "b0854d65cd40678e961d425792caaa1da2c924cf",
+  "toolchain": "leanprover/lean4:v4.32.0-rc1",
+  "mathlib": "96ec947e9b66a5e6059131fc9c6d13a14cef756e",
+  "source_sha256": "d4a7af4ff247b5df46ce48f6f9a50f189eb1a786da4e22dea79a677a686d86c7",
+  "theorems": {
+    "power_contraction_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "block_residual_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "remainder_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sylvester_iterate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "small_certificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "threshold_countercontrol": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sylvester_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "scalar_instance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "damping_window": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "resolvent_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "two_sided_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sylvester_exists_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "sylvester_equation_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "original_sylvester_exists_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "exact_controls": "PASS",
+  "false_theorem_rejected": true,
+  "elaboration_seconds": [
+    2.5092145409435034,
+    2.4286636244505644
+  ],
+  "timing_scope": "two fresh single-thread Lean processes; existing dependency cache warm",
+  "full_native_matrix_certificate_checked": false,
+  "external_numerics_libraries_installed_or_benchmarked": false,
+  "coverage_limits": [
+    "No native matrix assembly or norm-enclosure import",
+    "No PDE realization, unbounded-operator domain, physical norm or state selection",
+    "Resolvent transfer is pointwise, not eigenvalue counting or evolution stability",
+    "Scalar and rational controls do not verify the native 1920-dimensional numerator"
+  ]
+}

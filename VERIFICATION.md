@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-05 — Lean operator-certificate pilot
+
+[Report](lab/process/lean-operator-pilot-2026-12-05.md): ESTABLISHED fourteen abstract and small-control lemmas on the existing Lean/mathlib pin: block-power invertibility, Sylvester existence/uniqueness and bounds, and pointwise remainder/resolvent transfer. Standard-axiom audit and false-theorem rejection pass. Native matrix/enclosure instantiation and full remainder/domain transfer remain UNDETERMINED in Lean. [Evidence](lab/process/lean-operator-pilot.json). T3 infrastructure; no science-counter, forecast, SOURCE, grade, priority or physical-choice change.
+
 ## 2026-12-05 — Finite John feedback and the remainder obligation
 
 [Result](explorations/conditional-build/john-finite-coupling-2026-12-05.md): ESTABLISHED local damping for0<epsilon squared<=1e-11 with an explicit Taylor bound; the mode still grows. The exact second-order generator has certified growing eigenvalues with real parts[.60943,.60945] at epsilon .01 and[1.22790,1.22794] at epsilon .1. Their identity with the base branch and full native higher-order transfer remain UNDETERMINED. [Evidence](lab/process/john-finite-coupling.json). Full implicit G2 enclosure; central order4 versus side order3 residual identity. Forecasts remain U (.485/.095), not retroactive passes. Counter285→286, LB169→170; budgets and cadence unchanged. No SOURCE, scientific-ledger grade, pillar, priority or physical-choice change.
