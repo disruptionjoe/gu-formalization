@@ -1,0 +1,127 @@
+{
+  "status": "ESTABLISHED abstract rectangular proof and exact native free quotient certificate; full interacting transfer UNDETERMINED",
+  "classification": "T3 verification hardening; no scientific credit",
+  "basis": "21b7332825d1f732b2b83ef069afff05161fe8c4",
+  "mathlib": "96ec947e9b66a5e6059131fc9c6d13a14cef756e",
+  "toolchain": "leanprover/lean4:v4.32.0-rc1",
+  "native_extraction": {
+    "F_L_zero": true,
+    "F_full_generator_equals_D_F": true,
+    "D_square_minus_identity": true,
+    "all_128_entries_checked": true,
+    "selected_spin_coordinates": [
+      0,
+      64
+    ],
+    "native_block": [
+      [
+        "I",
+        "0"
+      ],
+      [
+        "0",
+        "-I"
+      ]
+    ],
+    "adapter_value_mismatch_rejected": true,
+    "first_actual_John_interaction_kernel_leak": {
+      "block": [
+        0,
+        4
+      ],
+      "blade": 209,
+      "coefficient": "-18"
+    },
+    "provenance": {
+      "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+      "tests/program-focus/full_john_packet_probe.py": "edb140f8be400a42d6c82804f2ac09365b97b776f28d98e121d8f8df60a9a058",
+      "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+      "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+      "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+      "tests/program-focus/john_view_transfer_probe.py": "b58d741f43d0d810b598f4f3e9f27d7d99715614a2462261651c4197c495ee52",
+      "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+      "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+      "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+    }
+  },
+  "axioms": {
+    "GUFormalization.RectangularSylvester.transport_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.RectangularSylvester.norm_transport_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.RectangularSylvester.original_exists_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.RectangularSylvester.residual_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.native_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.inverse_left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.inverse_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.native_norm_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.inverse_norm_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.native_resolvent_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.native_rectangular_exists_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GUFormalization.NativeDiracCertificate.native_rectangular_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "probe_sha256": "19869ae87b41751d29aaa788efcafc8b805fc64e0ee126ecb9149f6c048636fa",
+  "source_hashes": {
+    "Lean/GUFormalization/RectangularSylvester.lean": "f04772e5efb5c44b44041ece41562aa1a0d782c2f208dd65d5d19779c1715807",
+    "Lean/GUFormalization/NativeDiracCertificate.lean": "b7abb4883106832e82a35bf6153619ff0b469d7b3420b8b3f907d59c8bac23f3"
+  },
+  "false_theorem_rejected": true,
+  "seconds": {
+    "Lean/GUFormalization/RectangularSylvester.lean": 5.944949208758771,
+    "Lean/GUFormalization/NativeDiracCertificate.lean": 4.079481041058898
+  },
+  "timing_scope": "single-thread source elaboration, warm dependency cache",
+  "trust_boundary": "Native E1920 extraction/intertwining checked exactly in Python; Lean proves the stated extracted block and abstract operators, not the Python fixture.",
+  "limits": [
+    "k=1, zero insertion, coefficient F quotient; no physical detector or positivity assertion",
+    "z=2 is a computational resolvent test point, not a selected physical parameter",
+    "Pointwise resolvent bound does not prove evolution stability or eigenvalue counts",
+    "Full interacting John matrix power/enclosure certificate and native remainder remain open"
+  ]
+}

@@ -286,3 +286,6 @@ import GUFormalization.NativeBoundaryCurrent
 import GUFormalization.NativeJointCurrent
 
 import GUFormalization.OperatorCertificate
+
+import GUFormalization.RectangularSylvester
+import GUFormalization.NativeDiracCertificate

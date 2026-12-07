@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-07 — Rectangular and native free-block Lean certificate
+
+[Report](lab/process/lean-native-certificate-2026-12-07.md): ESTABLISHED abstract rectangular Sylvester solvability/bounds and a native free Dirac quotient block's inverse, computational norm bound and pointwise resolvent transfer in Lean. Exact Python replay retains the full lower operator in F L=0 and checks all128 quotient entries. The actual John interaction has nonzero record-kernel leakage; full interacting numerical/PDE certification remains UNDETERMINED. [Evidence](lab/process/lean-native-certificate.json). T3 known-result verification; no science-counter, forecast, SOURCE, grade, priority or physical-choice change.
+
 ## 2026-12-05 — Lean operator-certificate pilot
 
 [Report](lab/process/lean-operator-pilot-2026-12-05.md): ESTABLISHED fourteen abstract and small-control lemmas on the existing Lean/mathlib pin: block-power invertibility, Sylvester existence/uniqueness and bounds, and pointwise remainder/resolvent transfer. Standard-axiom audit and false-theorem rejection pass. Native matrix/enclosure instantiation and full remainder/domain transfer remain UNDETERMINED in Lean. [Evidence](lab/process/lean-operator-pilot.json). T3 infrastructure; no science-counter, forecast, SOURCE, grade, priority or physical-choice change.
