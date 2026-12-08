@@ -1194,6 +1194,11 @@
       "historical_total": null,
       "count_ceiling": "Three recent scientific runs contain five prospective questions; counts are not independent scientific confirmations. Historical total unknown.",
       "missingness": "Earlier undocumented/other-domain attempts not reconstructed; registration key repaired at source-image closeout without changing forecasts or scores."
+    },
+    "cw-packet-domain-transfer": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Finite-horizon completed-base PDE packet transfer and auxiliary spectral concentration cost; no full ambient or physical-state claim."
     }
   },
   "entries": [
@@ -3871,6 +3876,86 @@
       "attempt_count": 2,
       "attempt_scope": "Registered quantitative readout questions; named CW finite-window attempt1; historical total unknown",
       "resolution_scope": "Short finite-record CW-shell coefficient response and waveform margin only; no physical or spatial-PDE transfer."
+    },
+    {
+      "id": "cw-packet-transfer-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "cw-packet-domain-transfer",
+      "attempt_id": "cw-packet-transfer-2026-12-08",
+      "source": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md",
+      "recorded_at": "2026-12-08T15:48:01.846270+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+      "statement": "Spatial-L2 CW connection packets preserve nonzero local readout in the full held completed base PDE over the declared finite interval.",
+      "condition": "Declared shell bump and completed-base domain; coefficient norms only.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Spatial-L2 CW connection packets preserve nonzero local readout in the full held completed base PDE over the declared finite interval.",
+        "provenance": {
+          "type": "lead judgment before computation",
+          "ref": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T15:48:01.846270+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First named test; two complementary questions in one run, historical total unknown",
+      "resolution_scope": null
+    },
+    {
+      "id": "cw-packet-transfer-2026-12-08-cost",
+      "kind": "prospective_exploratory",
+      "requirement": "cw-packet-domain-transfer",
+      "attempt_id": "cw-packet-transfer-2026-12-08-cost",
+      "source": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md",
+      "recorded_at": "2026-12-08T15:48:01.846335+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+      "statement": "Fixed nonzero local amplitude in the declared shrinking spectral support requires divergent auxiliary spatial L2 norm.",
+      "condition": "Declared shell bump and completed-base domain; coefficient norms only.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.08
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Fixed nonzero local amplitude in the declared shrinking spectral support requires divergent auxiliary spatial L2 norm.",
+        "provenance": {
+          "type": "lead judgment before computation",
+          "ref": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T15:48:01.846335+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First named test; two complementary questions in one run, historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
