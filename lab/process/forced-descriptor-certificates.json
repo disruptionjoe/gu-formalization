@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "checks": [
+    "general nonzero kappa Bezout identity",
+    "numerator total differential order39",
+    "scalar denominator factorization",
+    "finite coefficient majorant positive",
+    "Fraction division 0",
+    "Fraction division 1",
+    "Fraction division -1",
+    "native all branch inverse frequencies below2",
+    "native maximal real rate6",
+    "nineteen convolution volume",
+    "source sup integral volume",
+    "time generalized zero projector idempotent",
+    "time generalized zero square vanishes",
+    "actual native top chain nonzero",
+    "actual native top chain ends",
+    "native nilpotent source identity",
+    "owned fixed source nonzero",
+    "source projector nilpotent square",
+    "fixed-source squared eigensector 1",
+    "fixed-source squared eigensector 12",
+    "fixed-source squared eigensector 22",
+    "fixed-source squared eigensector 30",
+    "fixed-source squared eigensector 36",
+    "fixed-source squared eigensector 40",
+    "fixed-source squared eigensector 42",
+    "fixed-source squared eigensector -1",
+    "fixed-source squared eigensector -2",
+    "fixed-source squared eigensector -3",
+    "fixed-source squared eigensector -4",
+    "fixed-source squared eigensector -5",
+    "fixed-source squared eigensector -6",
+    "fixed-source squared eigensector -7",
+    "fixed-source squared eigensector -8",
+    "fixed-source squared eigensector -9",
+    "fixed-source squared eigensector -10",
+    "fixed-source squared eigensector -11",
+    "fixed-source squared eigensector -12",
+    "fixed-source complete sector sum"
+  ],
+  "order": {
+    "numerator": 39,
+    "scalar_time": 38,
+    "source_time_upper": 39,
+    "source_spatial_weight_upper": 39
+  },
+  "native_bound_C": "137353680563274029485000704179630182574955235443556572586046792810229355190917535949302772519507667315894165152839/116700507000",
+  "retarded_bound": "2^19 C integral_0^t exp(6(t-s))(t-s)^18/18! sum_j=0^39 ||f^(j)(s)||_X(sigma+39) ds",
+  "source_control": {
+    "statement": "T Pi0 F0=0",
+    "outcome": "ESTABLISHED",
+    "Pi0_F0": [
+      [
+        1,
+        1,
+        "-2304"
+      ]
+    ],
+    "T_Pi0_F0": [],
+    "source_entries": 12,
+    "nonzero_squared_sectors": {
+      "1": {
+        "norm": "101376/13",
+        "Tnorm": "202752/13"
+      },
+      "-12": {
+        "norm": "25344",
+        "Tnorm": "50688"
+      }
+    },
+    "algebraic_C0_coefficient": "192",
+    "memory_C0_coefficient": "64416"
+  },
+  "nilpotent_control": {
+    "w": [
+      [
+        2,
+        16382,
+        "1"
+      ]
+    ],
+    "Tw": [
+      [
+        2,
+        16383,
+        "2"
+      ]
+    ],
+    "inverse": "f*w/12 - f_prime*Tw/144",
+    "scope": "known one-derivative issue replayed on actual native chain; not new full-source no-go"
+  },
+  "scope": "General polynomial identity plus native frozen K95 lattice bound. Smooth past-vanishing forcing; no arbitrary switch-on or nonlinear contraction theorem. Retarded prescription not physically adopted.",
+  "probe_sha256": "c0e234eaa92732b77dc16c122fb1f463354f47a37290bfafc7f16164519d3baf",
+  "dependencies": {
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/printed-equation-jets-symbol-certificates.json": "2196d41a6879e222f7f9757f8aa2feddedea0f8c724ebae25eaf44f3d258bb0a",
+    "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md": "d0fc17f026f254a93bf8a4a82891abba9b9fe0ec809f73fd7bd4ca06ae61b3c5",
+    "lab/process/mass-gap-corrector-certificates.json": "23fc9aa8eb5028d910b842e1ca74471d36e55cfb58320902ddb4ae7e2ec8d9ba",
+    "explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md": "6a44179387be14785db4336dd4ff2bdfc3ecf589fcf87b53780dc22e0316a256"
+  }
+}

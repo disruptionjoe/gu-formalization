@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 174,
+      "runs": 175,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 292,
+    "count": 293,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9658,5 +9658,10 @@
     "evidence": "lab/process/lattice-evolution.json",
     "actual_delta": "ESTABLISHED full native homogeneous temporal decomposition and closed branch-data evolution with exp(6|t|) group bound; sufficient time-jet37/spatial-weight36 comparison. No homogeneous temporal Jordan factors on this lattice.",
     "effect": "Discovery cadence/evidence accounting only; no matrix-cell or ledger adoption."
+  },
+  "forced_descriptor_2026_12_07": {
+    "evidence": "lab/process/forced-descriptor.json",
+    "actual_delta": "ESTABLISHED structural polynomial retarded inverse and finite-loss native forcing bound. Fixed conjugate-pair zero-mode source has Pi0F0=-2304 theta0 gamma0 and TPi0F0=0, giving C0-in-time source-line estimate192|alpha|+64416 integral exp(sqrt3(t-s))|alpha(s)|ds.",
+    "effect": "Structural operator requirement/estimate only, not an action or discovery absorption into a scientific cell/ledger."
   }
 }

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 1b58290c679484d26dba9863d37425751f79e76e
+revision_basis: 7efd518e583984f0ac9db59fcfc63320a273f1d5
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5607,6 +5607,12 @@ lattice_evolution_2026_12_07:
   status: ESTABLISHED augmented native linear lattice evolution; raw-trace and nonlinear transfer UNDETERMINED
   scientific_counter: 292
   priority_effect: unchanged; ordinary work resumes
+
+forced_descriptor_2026_12_07:
+  evidence: lab/process/forced-descriptor.json
+  status: ESTABLISHED finite-loss retarded inverse and fixed-source cancellation; nonlinear and physical transfer UNDETERMINED
+  scientific_counter: 293
+  priority_effect: unchanged
 
 purpose: >-
   Establish the honest truth-status of the Observerse / Geometric Unity

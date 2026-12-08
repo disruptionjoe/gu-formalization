@@ -830,6 +830,34 @@
       "test_granularity": "one coupled domain/projector/evolution result",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "forced-descriptor-2026-12-07",
+      "source": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "native-forced-descriptor-domain"
+      ],
+      "recorded_expected_delta": "The declared polynomial-symbol class has a unique retarded inverse with an explicit finite derivative-loss bound on the declared source class.",
+      "recorded_actual_delta": "Fixed structural retarded/source-line statement only; whole nonlinear image and physical transfer remain U.",
+      "forecast_status": "prospective",
+      "test_granularity": "main theorem or predeclared native source control within one scientific run",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "forced-descriptor-2026-12-07-source",
+      "source": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "native-forced-descriptor-domain"
+      ],
+      "recorded_expected_delta": "The owned conjugate-pair quadratic zero-mode source satisfies T Pi0 F0=0.",
+      "recorded_actual_delta": "Fixed structural retarded/source-line statement only; whole nonlinear image and physical transfer remain U.",
+      "forecast_status": "prospective",
+      "test_granularity": "main theorem or predeclared native source control within one scientific run",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3549,10 +3577,10 @@
       "attempt_id": "forced-descriptor-2026-12-07",
       "source": "lab/process/work-packets/forced-descriptor-2026-12-07.md",
       "recorded_at": "2026-12-08T04:43:33.155478+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.14,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
       "statement": "The declared polynomial-symbol class has a unique retarded inverse with an explicit finite derivative-loss bound on the declared source class.",
@@ -3580,7 +3608,7 @@
       "registered_at": "2026-12-08T04:43:33.155478+00:00",
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Fixed structural retarded/source-line statement only; whole nonlinear image and physical transfer remain U."
     },
     {
       "id": "forced-descriptor-2026-12-07-source",
@@ -3589,10 +3617,10 @@
       "attempt_id": "forced-descriptor-2026-12-07-source",
       "source": "lab/process/work-packets/forced-descriptor-2026-12-07.md",
       "recorded_at": "2026-12-08T04:43:33.155536+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.375,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
       "statement": "The owned conjugate-pair quadratic zero-mode source satisfies T Pi0 F0=0.",
@@ -3620,7 +3648,7 @@
       "registered_at": "2026-12-08T04:43:33.155536+00:00",
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Fixed structural retarded/source-line statement only; whole nonlinear image and physical transfer remain U."
     }
   ],
   "abandoned_attempts": [],

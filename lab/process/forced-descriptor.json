@@ -1,0 +1,32 @@
+{
+  "status": "complete_at_scope",
+  "basis": "f01ba77ce798c1e514bfd5cd8282df57fb4dd235",
+  "preregistration_commit": "7efd518e5",
+  "criteria": "lab/process/work-packets/forced-descriptor-2026-12-07.md",
+  "target": "LB-CLASS",
+  "tier": "T2",
+  "counter_before": 292,
+  "counter_after": 293,
+  "result_ref": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
+  "actual_delta": "ESTABLISHED structural polynomial retarded inverse and finite-loss native forcing bound. Fixed conjugate-pair zero-mode source has Pi0F0=-2304 theta0 gamma0 and TPi0F0=0, giving C0-in-time source-line estimate192|alpha|+64416 integral exp(sqrt3(t-s))|alpha(s)|ds.",
+  "outcomes": {
+    "retarded_inverse": "ESTABLISHED in declared structural pencil/source class",
+    "native_forcing_bound": "ESTABLISHED with up to39 time derivatives and spatial weight39; sufficient not optimal",
+    "fixed_source_cancellation": "ESTABLISHED",
+    "whole_quadratic_image": "UNDETERMINED",
+    "nonlinear_error": "UNDETERMINED",
+    "physical_preparation_state_current": "UNDETERMINED"
+  },
+  "verification": {
+    "certificate": "lab/process/forced-descriptor-certificates.json",
+    "review": "lab/process/hostile-reviews/forced-descriptor-2026-12-07.md",
+    "Lean": "no new formalization; exact checks and written reviewed causal estimate",
+    "reuse": "polynomial off-shell inverse and nilpotent one-derivative mechanism reused; retarded estimate and actual source projection are new covered steps"
+  },
+  "source_effect": "none",
+  "matrix_cell_or_ledger_effect": "none",
+  "choice_budget_delta": 0,
+  "bet_counter_effect": "none",
+  "priority_effect": "unchanged",
+  "next": "Compare T Pi0 against whole owned quadratic/residual image; one source-line cancellation does not remove generic derivative loss or close nonlinear error. Ordinary queue at293; LC next295."
+}

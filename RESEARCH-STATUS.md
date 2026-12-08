@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-07 — Retarded forcing and native source cancellation
+
+[Structural forcing result](explorations/conditional-build/forced-descriptor-2026-12-07.md): ESTABLISHED a polynomial retarded inverse with explicit finite derivative loss. The fixed owned quadratic zero-mode source avoids nilpotent derivative feedthrough and admits a stronger C0-in-time bound. Whole nonlinear source-image cancellation, error closure and physical preparation remain UNDETERMINED. [Evidence](lab/process/forced-descriptor.json). Counter292→293, LB174→175; bets unchanged. No SOURCE, scientific matrix-cell, ledger-grade, pillar, choice or priority change.
+
 ## 2026-12-07 — Constraint-compatible lattice evolution
 
 [Due MASS-GAP discovery](explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md): ESTABLISHED a complete native homogeneous temporal decomposition and closed augmented branch-data evolution with bound exp(6|t|). A sufficient comparison uses time jets through37 and spatial weight(1+r²)^18. Raw-trace conditioning, native forcing lift, nonlinear error, physical energy and quantum gap remain UNDETERMINED. [Evidence](lab/process/lattice-evolution.json). Counter291→292; MASS-GAP19→20/24, no matrix-cell or ledger absorption. Ordinary work resumes under the unchanged queue.
