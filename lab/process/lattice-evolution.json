@@ -1,0 +1,33 @@
+{
+  "status": "complete_at_scope",
+  "basis": "33b5b268f9eda1ed25f764feae697c9f00801abd",
+  "preregistration_commit": "1b58290c6",
+  "criteria": "lab/process/work-packets/lattice-evolution-2026-12-07.md",
+  "target": "BET-MASS-GAP",
+  "tier": "T2",
+  "counter_before": 291,
+  "counter_after": 292,
+  "bet_runs_before": 19,
+  "bet_runs_after": 20,
+  "result_ref": "explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md",
+  "actual_delta": "ESTABLISHED full native homogeneous temporal decomposition and closed branch-data evolution with exp(6|t|) group bound; sufficient time-jet37/spatial-weight36 comparison. No homogeneous temporal Jordan factors on this lattice.",
+  "outcomes": {
+    "linear_evolution": "ESTABLISHED on declared augmented branch-data class",
+    "raw_Cauchy_norm": "UNDETERMINED",
+    "forced_source_lift": "UNDETERMINED",
+    "nonlinear_error": "UNDETERMINED",
+    "physical_state_energy_mass_gap": "UNDETERMINED"
+  },
+  "verification": {
+    "certificate": "lab/process/lattice-evolution-certificates.json",
+    "review": "lab/process/hostile-reviews/lattice-evolution-2026-12-07.md",
+    "Lean": "no new formalization; exact rational checks and reviewed written proof",
+    "reuse": "native full-symbol and lattice owners hash-pinned, no fresh full-carrier recomputation credit"
+  },
+  "choice_budget_delta": 0,
+  "new_action_variants": 0,
+  "source_effect": "none",
+  "matrix_cell_or_ledger_effect": "none; LC nonabsorbed",
+  "priority_effect": "unchanged",
+  "next": "Ordinary work at292. Future eligible MASS-GAP: actual forcing-to-branch map and derivative cost, then existing nonlinear residual compatibility; no repeated root census."
+}

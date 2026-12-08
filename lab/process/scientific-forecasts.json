@@ -816,6 +816,20 @@
       "test_granularity": "one named uniform-horizon test with fixed derivative diagnostic",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lattice-evolution-2026-12-07",
+      "source": "explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "printed-lattice-evolution-domain"
+      ],
+      "recorded_expected_delta": "The fixed temporal-branch coefficient space gives a constraint-compatible native lattice evolution with a uniform computational group bound.",
+      "recorded_actual_delta": "Declared augmented native branch-data domain only; raw trace, forced/nonlinear transfer and physical claims remain U.",
+      "forecast_status": "prospective",
+      "test_granularity": "one coupled domain/projector/evolution result",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3495,10 +3509,10 @@
       "attempt_id": "lattice-evolution-2026-12-07",
       "source": "lab/process/work-packets/lattice-evolution-2026-12-07.md",
       "recorded_at": "2026-12-08T04:32:09.245858+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.14,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md",
       "statement": "The fixed temporal-branch coefficient space gives a constraint-compatible native lattice evolution with a uniform computational group bound.",
@@ -3526,7 +3540,7 @@
       "registered_at": "2026-12-08T04:32:09.245858+00:00",
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Declared augmented native branch-data domain only; raw trace, forced/nonlinear transfer and physical claims remain U."
     }
   ],
   "abandoned_attempts": [],

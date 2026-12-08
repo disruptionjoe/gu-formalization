@@ -16,3 +16,7 @@ ESTABLISHED if this space is closed, the native constraints are preserved, all s
 Controls: verify exact19-factor polynomial projectors, distinct temporal roots on this lattice, a repeated-root model where Jordan growth remains, and an unconstrained scalar solution that need not solve a first-order equation. Exact rational checks plus one read-only specialist review; no dense full-carrier diagonalization or harmonic cutoff.
 
 Forecast E/R/U=.70/.10/.20, named attempt1 for this evolution-domain construction; earlier spectral attempts reused, historical aggregate unknown. Probabilities and criteria fixed before compute, Brier scored at closeout. No numerical GU posterior change. Counter291→292; MASS-GAP19→20/24 if completed. No SOURCE, matrix-cell, ledger-grade, pillar, physical-choice or priority change.
+
+## Disposition
+
+ESTABLISHED at the fixed augmented coefficient scope: complete native temporal decomposition, closed group bound, and explicit jet cost. All19 branches and zero-mode growth retained. Raw trace and forced/nonlinear transfer remain UNDETERMINED. Forecast E scores .14; named attempt1. Counter291→292, MASS-GAP19→20. [Result](../../../explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md).

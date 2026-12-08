@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-07 — Constraint-compatible lattice evolution
+
+[Due MASS-GAP discovery](explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md): ESTABLISHED a complete native homogeneous temporal decomposition and closed augmented branch-data evolution with bound exp(6|t|). A sufficient comparison uses time jets through37 and spatial weight(1+r²)^18. Raw-trace conditioning, native forcing lift, nonlinear error, physical energy and quantum gap remain UNDETERMINED. [Evidence](lab/process/lattice-evolution.json). Counter291→292; MASS-GAP19→20/24, no matrix-cell or ledger absorption. Ordinary work resumes under the unchanged queue.
+
 ## 2026-12-07 — Fixed-record prediction horizon
 
 [Record-horizon result](explorations/conditional-build/record-horizon-2026-12-07.md): RULED OUT a positive uniform initial-F prediction horizon on the full unit-difference Wiener class, using an exact hidden high-frequency witness under the full John phase evolution. ESTABLISHED a sufficient horizon with a predeclared derivative cap. This is loss of uniform record predictability, not dynamical instability or a physical detector result. [Evidence](lab/process/record-horizon.json); counter290→291, LB173→174. Scheduled LC is next. No SOURCE, ledger-grade, pillar, priority or choice change.

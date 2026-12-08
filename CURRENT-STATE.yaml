@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: d931cad87271ea458943861b9f91bc8bdb625cba
+revision_basis: 1b58290c679484d26dba9863d37425751f79e76e
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5601,6 +5601,12 @@ record_horizon_2026_12_07:
   status: RULED OUT uniform initial-F horizon in the declared class; derivative-controlled bound ESTABLISHED; physical transfer UNDETERMINED
   scientific_counter: 291
   priority_effect: unchanged; scheduled LC next
+
+lattice_evolution_2026_12_07:
+  evidence: lab/process/lattice-evolution.json
+  status: ESTABLISHED augmented native linear lattice evolution; raw-trace and nonlinear transfer UNDETERMINED
+  scientific_counter: 292
+  priority_effect: unchanged; ordinary work resumes
 
 purpose: >-
   Establish the honest truth-status of the Observerse / Geometric Unity
