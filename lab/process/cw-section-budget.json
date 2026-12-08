@@ -1,0 +1,33 @@
+{
+  "status": "complete_at_scope",
+  "basis_revision": "25012273461a466ceed162d0db44634d021593c3",
+  "preregistration_commit": "378b0e6e4",
+  "criteria_ref": "lab/process/work-packets/cw-section-budget-2026-12-08.md",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "counter_before": 297,
+  "counter_after": 298,
+  "report": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+  "actual_delta": "ESTABLISHED: actual strict-CW massive packets have bounded bulk coefficient L2 but instantaneous native section drive growing as R^5. Equal-time receiver is nonclosable in L2_x H_y^s for s<=5 and bounded for s>5. Integrated finite-time response and physical norm remain UNDETERMINED.",
+  "outcomes": {
+    "native_bulk_L2_budget_suffices": "RULED OUT in declared coefficient class",
+    "equal_time_receiver_nonclosable_s_le_5": "ESTABLISHED",
+    "s_gt_5_sufficient": "ESTABLISHED auxiliary topology only",
+    "integrated_finite_time_bound": "UNDETERMINED",
+    "physical_detector_energy_current": "UNDETERMINED"
+  },
+  "verification": {
+    "probe": "tests/program-focus/cw_section_budget_probe.py",
+    "certificate": "lab/process/cw-section-budget-certificates.json",
+    "review": "lab/process/hostile-reviews/cw-section-budget-2026-12-08.md",
+    "checks": 19,
+    "reuse": "General A1 transverse identity and original CW receiver; no finite point substituted for continuum proof.",
+    "Lean": "Lean/GUFormalization/CWSectionBudget.lean: five conditional/arithmetic lemmas; native Fourier proof remains reviewed prose."
+  },
+  "source_effect": "none",
+  "matrix_cell_or_ledger_effect": "none",
+  "choice_budget_delta": 0,
+  "priority_effect": "unchanged",
+  "bet_counter_effect": "none",
+  "next": "Test the integrated finite-time response directly under a declared preparation topology; no inference from instantaneous trace. Common physical action/current/domain gates retain priority."
+}

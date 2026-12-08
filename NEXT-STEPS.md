@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-08 — Bulk coefficient budget does not control native section drive
+
+[CW section budget](explorations/conditional-build/cw-section-budget-2026-12-08.md): ESTABLISHED actual massive strict-CW packets with uniformly bounded bulk coefficient L2 and instantaneous native section drive of order R^5. Equal-time L2_x H_y^s receiver is nonclosable for s<=5 and bounded for s>5. This is an auxiliary trace-domain requirement, not a physical instability or integrated detector claim. [Evidence](lab/process/cw-section-budget.json). Scientific297→298, LB178→179; bets unchanged. No SOURCE, ledger-grade, pillar, choice or priority change.
+
 ## 2026-12-08 — Spatial CW packets preserve a local coefficient response
 
 [Packet transfer](explorations/conditional-build/cw-packet-transfer-2026-12-08.md): ESTABLISHED local finite-horizon readout transfer through full E1920 completed base evolution for genuine spatial-L2 CW connection packets and compactly supported base fermion data. The narrowing family costs squared coefficient norm h^-13 at fixed local amplitude. Full ambient coupled admission, physical detector/current and fixed-budget useful detection remain UNDETERMINED. [Evidence](lab/process/cw-packet-transfer.json). Scientific296→297, LB177→178; bets unchanged. No SOURCE, ledger-grade, pillar, choice or priority change.

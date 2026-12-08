@@ -299,3 +299,11 @@ The output Gramian is an auxiliary conditioning object, not a conserved state no
 The derived G is an auxiliary base estimate, not conserved energy or a physical bar. The lower growth and negative normal squares remain. Narrowing at fixed local amplitude costs squared coefficient L2 norm proportional to h^-13; a uniform norm budget forces point amplitude toward zero within that support class. No physical energy cost is assigned.
 
 Full ambient normal-jet consistency, nonlinear coupled admission, physical current/detector and fixed-budget useful detection remain UNDETERMINED. Requirements(i)–(iii), state/selection and choices are unchanged. The next input for this route is a fixed-budget packet preparation/response estimate, not another plane-wave approximation.
+
+## Native section budget needs a trace-controlling domain (2026-12-08)
+
+[CW section budget](../explorations/conditional-build/cw-section-budget-2026-12-08.md) supplies actual massive, primary-minus, strict-CW connection packets with bounded auxiliary bulk coefficient L2 and instantaneous F V(a|section) K drive of order R^5. This is not the old homogeneous full18 spacetime trace result: it checks the actual massive connection-to-fermion vertex.
+
+In the declared L2_x H_y^s scale, equal-time restriction is nonclosable for s<=5 and bounded for s>5. A finite normal bandwidth supplies a Lambda^5 bound. These are sufficient/necessary statements within that auxiliary norm scale, not source-selected physical preparation, energy, cutoff or state law. Other domains or integrated response maps remain possible.
+
+A fixed bulk coefficient budget alone therefore cannot justify a uniform bound on the instantaneous section multiplier. The next response test must specify a trace-controlling preparation topology, or evaluate the time-integrated map directly. Rapid temporal oscillations may cancel, so no unbounded finite-time detector response follows. Joint ambient nonlinear admission, physical current/bar/energy and requirements(i)–(iii) remain UNDETERMINED. No rule adopted.

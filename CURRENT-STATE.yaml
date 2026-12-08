@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 9f6d51dc32179996b8d78d47d8dbdc3c4a68590e
+revision_basis: 378b0e6e4a6578d30132462de868b1620987d835
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5636,6 +5636,12 @@ cw_packet_transfer_2026_12_08:
   evidence: lab/process/cw-packet-transfer.json
   status: ESTABLISHED finite-horizon completed-base packet transfer and concentration cost; physical domain/current UNDETERMINED
   scientific_counter: 297
+  priority_effect: unchanged
+
+cw_section_budget_2026_12_08:
+  evidence: lab/process/cw-section-budget.json
+  status: ESTABLISHED native equal-time trace-budget obstruction and auxiliary regularity threshold; integrated response UNDETERMINED
+  scientific_counter: 298
   priority_effect: unchanged
 
 purpose: >-

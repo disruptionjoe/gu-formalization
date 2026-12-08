@@ -942,6 +942,34 @@
       "test_granularity": "two complementary questions in one structural packet-transfer run",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "cw-section-budget-2026-12-08",
+      "source": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "cw-section-budget"
+      ],
+      "recorded_expected_delta": "Uniform bulk coefficient L2 budget does not bound instantaneous native section drive on declared strict-CW massive packets.",
+      "recorded_actual_delta": "Native equal-time coefficient drive counterexample and auxiliary sufficient trace control. Endpoint strengthening is proof content, not a separately forecast result.",
+      "forecast_status": "prospective",
+      "test_granularity": "two complementary questions in one structural section-budget run",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "cw-section-budget-2026-12-08-regularity",
+      "source": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "cw-section-budget"
+      ],
+      "recorded_expected_delta": "Normal Sobolev s>5 or finite normal bandwidth supplies a sufficient auxiliary trace estimate.",
+      "recorded_actual_delta": "Native equal-time coefficient drive counterexample and auxiliary sufficient trace control. Endpoint strengthening is proof content, not a separately forecast result.",
+      "forecast_status": "prospective",
+      "test_granularity": "two complementary questions in one structural section-budget run",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3997,10 +4025,10 @@
       "attempt_id": "cw-section-budget-2026-12-08",
       "source": "lab/process/work-packets/cw-section-budget-2026-12-08.md",
       "recorded_at": "2026-12-08T16:18:36.960501+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0378,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
       "statement": "Uniform bulk coefficient L2 budget does not bound instantaneous native section drive on declared strict-CW massive packets.",
@@ -4028,7 +4056,7 @@
       "registered_at": "2026-12-08T16:18:36.960501+00:00",
       "attempt_count": 1,
       "attempt_scope": "First named native-section budget test; prior homogeneous trace result reused, historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Native equal-time coefficient drive counterexample and auxiliary sufficient trace control. Endpoint strengthening is proof content, not a separately forecast result."
     },
     {
       "id": "cw-section-budget-2026-12-08-regularity",
@@ -4037,10 +4065,10 @@
       "attempt_id": "cw-section-budget-2026-12-08-regularity",
       "source": "lab/process/work-packets/cw-section-budget-2026-12-08.md",
       "recorded_at": "2026-12-08T16:18:36.960559+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0042,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
       "statement": "Normal Sobolev s>5 or finite normal bandwidth supplies a sufficient auxiliary trace estimate.",
@@ -4068,7 +4096,7 @@
       "registered_at": "2026-12-08T16:18:36.960559+00:00",
       "attempt_count": 1,
       "attempt_scope": "First named native-section budget test; prior homogeneous trace result reused, historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Native equal-time coefficient drive counterexample and auxiliary sufficient trace control. Endpoint strengthening is proof content, not a separately forecast result."
     }
   ],
   "abandoned_attempts": [],

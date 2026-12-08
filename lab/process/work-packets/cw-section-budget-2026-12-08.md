@@ -15,3 +15,7 @@ Independent sufficient-control part: derive normal Sobolev s>5 or finite normal 
 
 
 No finite-time integrated response conclusion from an instantaneous trace. No SOURCE, ledger, pillar, choice or priority change. Two complementary questions in one run; two specialists, hostile review and scoped Lean check.
+
+## Disposition
+
+Both questions ESTABLISHED at scope: bounded bulk coefficient norm does not control the native equal-time section drive; s>5 normal Sobolev regularity or finite bandwidth supplies an auxiliary bound. Written proof also closes the s=5 endpoint nonclosability. Scores .0378/.0042. Nineteen exact checks, five scoped Lean lemmas, two specialist and one hostile reviews. Counter297→298, LB178→179; bets, priorities and choice budget unchanged. [Result](../../../explorations/conditional-build/cw-section-budget-2026-12-08.md).

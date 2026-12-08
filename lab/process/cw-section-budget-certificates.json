@@ -1,0 +1,242 @@
+{
+  "status": "PASS",
+  "checks": 19,
+  "check_names": [
+    "A1 square on symbolic axis shell",
+    "all companion rows on symbolic axis shell",
+    "primary-minus quadrature re",
+    "primary-minus quadrature im",
+    "inherited K is F invisible",
+    "nonzero cubic imaginary receiver",
+    "quadratic real receiver vanishes under cubic scaling",
+    "leading receiver nonzero but nilpotent",
+    "full normalized polarization cubic degree",
+    "normal cone has positive margin",
+    "whole cone strict CW core for R>=4",
+    "whole cone has real massive frequency",
+    "bulk squared scaling exponent zero",
+    "section scaling exponent five",
+    "Sobolev radial sufficient inequality",
+    "dyadic radial supports disjoint",
+    "strict all19 cone has no upper positive-normal bound",
+    "matches independently owned kappa1 receiver real",
+    "matches independently owned kappa1 receiver imag"
+  ],
+  "mode": [
+    [
+      1,
+      32,
+      "-4*n*w"
+    ],
+    [
+      1,
+      33,
+      "-2*I*n*(4*k**2 + 4*n**2 - 1)"
+    ],
+    [
+      1,
+      34,
+      "8*I*k*n*w"
+    ],
+    [
+      1,
+      48,
+      "8*I*n**2*w"
+    ],
+    [
+      2,
+      32,
+      "-4*k*n"
+    ],
+    [
+      2,
+      33,
+      "-8*I*k*n*w"
+    ],
+    [
+      2,
+      34,
+      "8*I*k**2*n"
+    ],
+    [
+      2,
+      48,
+      "8*I*k*n**2"
+    ],
+    [
+      16,
+      32,
+      "-(2*n - 1)*(2*n + 1)"
+    ],
+    [
+      16,
+      33,
+      "-2*I*w*(2*n - 1)*(2*n + 1)"
+    ],
+    [
+      16,
+      34,
+      "2*I*k*(2*n - 1)*(2*n + 1)"
+    ],
+    [
+      16,
+      48,
+      "2*I*n*(2*n - 1)*(2*n + 1)"
+    ],
+    [
+      32,
+      1,
+      "-4*n*w"
+    ],
+    [
+      32,
+      2,
+      "4*k*n"
+    ],
+    [
+      32,
+      16,
+      "(2*n - 1)*(2*n + 1)"
+    ],
+    [
+      32,
+      17,
+      "-2*I*w"
+    ],
+    [
+      32,
+      18,
+      "2*I*k"
+    ]
+  ],
+  "beta": [
+    [
+      1,
+      32,
+      "-4*n*w"
+    ],
+    [
+      2,
+      32,
+      "-4*k*n"
+    ],
+    [
+      16,
+      32,
+      "-(2*n - 1)*(2*n + 1)"
+    ],
+    [
+      32,
+      1,
+      "-4*n*w"
+    ],
+    [
+      32,
+      2,
+      "4*k*n"
+    ],
+    [
+      32,
+      16,
+      "(2*n - 1)*(2*n + 1)"
+    ]
+  ],
+  "receiver": {
+    "real": [
+      [
+        0,
+        0,
+        [
+          [
+            0,
+            "-12*sqrt(2)*n*w"
+          ],
+          [
+            3,
+            "-12*sqrt(2)*k*n"
+          ],
+          [
+            17,
+            "-6*(2*n - 1)*(2*n + 1)"
+          ]
+        ]
+      ]
+    ],
+    "imag": [
+      [
+        0,
+        0,
+        [
+          [
+            1,
+            "-6*sqrt(2)*n*(2*n - 1)*(2*n + 1)"
+          ],
+          [
+            16,
+            "12*w*(2*n**2 - 1)"
+          ],
+          [
+            19,
+            "12*k*(2*n**2 - 1)"
+          ]
+        ]
+      ]
+    ]
+  },
+  "degrees_on_axis": {
+    "real": 2,
+    "imag": 3
+  },
+  "receiver_Rminus3_limits": {
+    "real": [
+      [
+        0,
+        0,
+        [
+          [
+            0,
+            "0"
+          ],
+          [
+            3,
+            "0"
+          ],
+          [
+            17,
+            "0"
+          ]
+        ]
+      ]
+    ],
+    "imag": [
+      [
+        0,
+        0,
+        [
+          [
+            1,
+            "-24*sqrt(2)"
+          ],
+          [
+            16,
+            "24"
+          ],
+          [
+            19,
+            "0"
+          ]
+        ]
+      ]
+    ]
+  },
+  "scope": "Actual linear massive connection shell and full completed fermion vertex at coefficient level; not a finite-time detector or coupled ambient solution.",
+  "dependencies": {
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "lab/process/cw-fermion-admission-certificates.json": "ee249b767caa7a7bfd6508d411022c7b003376f3c82a35548d5935a39e5bc9c7"
+  },
+  "probe_sha256": "d28fc5367c5e3e428f3ffad78cf5b085f9c6100c7aceaf62da2e9cb2efdc11cd"
+}

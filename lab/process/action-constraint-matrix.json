@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 178,
+      "runs": 179,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 297,
+    "count": 298,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9683,5 +9683,10 @@
     "evidence": "lab/process/cw-packet-transfer.json",
     "actual_delta": "ESTABLISHED: strict-CW spatial-L2 connection packets preserve nonzero local finite-window coefficient readout through the full held E1920 base PDE with compactly supported fermion data. Fixed local amplitude costs squared connection coefficient norm proportional to h^-13 in the narrowing family; full ambient/physical transfer remains UNDETERMINED.",
     "effect": "Class-level finite-horizon localization with native specialization; no scientific cell or physical-state promotion."
+  },
+  "cw_section_budget_2026_12_08": {
+    "evidence": "lab/process/cw-section-budget.json",
+    "actual_delta": "ESTABLISHED: actual strict-CW massive packets have bounded bulk coefficient L2 but instantaneous native section drive growing as R^5. Equal-time receiver is nonclosable in L2_x H_y^s for s<=5 and bounded for s>5. Integrated finite-time response and physical norm remain UNDETERMINED.",
+    "effect": "Structural native equal-time trace requirement; no scientific cell or physical-state promotion."
   }
 }
