@@ -1227,6 +1227,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Finite-horizon completed-base PDE packet transfer and auxiliary spectral concentration cost; no full ambient or physical-state claim."
+    },
+    "cw-section-budget": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Native strict-CW connection packet to section drive under auxiliary bulk coefficient budget; separate from old homogeneous solution trace."
     }
   },
   "entries": [
@@ -3984,6 +3989,86 @@
       "attempt_count": 1,
       "attempt_scope": "First named test; two complementary questions in one run, historical total unknown",
       "resolution_scope": "Finite-horizon completed-base packet localization and shrinking-spectrum coefficient norm cost only; no physical or joint ambient admission."
+    },
+    {
+      "id": "cw-section-budget-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "cw-section-budget",
+      "attempt_id": "cw-section-budget-2026-12-08",
+      "source": "lab/process/work-packets/cw-section-budget-2026-12-08.md",
+      "recorded_at": "2026-12-08T16:18:36.960501+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+      "statement": "Uniform bulk coefficient L2 budget does not bound instantaneous native section drive on declared strict-CW massive packets.",
+      "condition": "Fixed massive shell polarization, both real quadratures, high positive normal-frequency cone; no physical norm.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.12
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Uniform bulk coefficient L2 budget does not bound instantaneous native section drive on declared strict-CW massive packets.",
+        "provenance": {
+          "type": "lead judgment before computation",
+          "ref": "lab/process/work-packets/cw-section-budget-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T16:18:36.960501+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First named native-section budget test; prior homogeneous trace result reused, historical total unknown",
+      "resolution_scope": null
+    },
+    {
+      "id": "cw-section-budget-2026-12-08-regularity",
+      "kind": "prospective_exploratory",
+      "requirement": "cw-section-budget",
+      "attempt_id": "cw-section-budget-2026-12-08-regularity",
+      "source": "lab/process/work-packets/cw-section-budget-2026-12-08.md",
+      "recorded_at": "2026-12-08T16:18:36.960559+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+      "statement": "Normal Sobolev s>5 or finite normal bandwidth supplies a sufficient auxiliary trace estimate.",
+      "condition": "Fixed massive shell polarization, both real quadratures, high positive normal-frequency cone; no physical norm.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.95,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.04
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Normal Sobolev s>5 or finite normal bandwidth supplies a sufficient auxiliary trace estimate.",
+        "provenance": {
+          "type": "lead judgment before computation",
+          "ref": "lab/process/work-packets/cw-section-budget-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T16:18:36.960559+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First named native-section budget test; prior homogeneous trace result reused, historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
