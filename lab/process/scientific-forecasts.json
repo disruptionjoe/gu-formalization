@@ -1260,6 +1260,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Native strict-CW connection packet to section drive under auxiliary bulk coefficient budget; separate from old homogeneous solution trace."
+    },
+    "cw-time-budget": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Native strict-CW packet to fixed-time full-base first variation, with temporal integration and a fixed preparation."
     }
   },
   "entries": [
@@ -4097,6 +4102,86 @@
       "attempt_count": 1,
       "attempt_scope": "First named native-section budget test; prior homogeneous trace result reused, historical total unknown",
       "resolution_scope": "Native equal-time coefficient drive counterexample and auxiliary sufficient trace control. Endpoint strengthening is proof content, not a separately forecast result."
+    },
+    {
+      "id": "cw-time-budget-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "cw-time-budget",
+      "attempt_id": "cw-time-budget-2026-12-08",
+      "source": "lab/process/work-packets/cw-time-budget-2026-12-08.md",
+      "recorded_at": "2026-12-08T16:34:12.429588+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/cw-time-budget-2026-12-08.md",
+      "statement": "Uniform bulk coefficient L2 budget does not bound the fixed-time native first variation for the declared packet phase and free fermion preparation.",
+      "condition": "T=1, phase centered atT, free initial data U0(-1)phiKh, massive positive cone and compact base band; linear response only.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Uniform bulk coefficient L2 budget does not bound the fixed-time native first variation for the declared packet phase and free fermion preparation.",
+        "provenance": {
+          "type": "lead judgment before computation",
+          "ref": "lab/process/work-packets/cw-time-budget-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T16:34:12.429588+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First named integrated-response budget test; equal-time result reused, historical total unknown",
+      "resolution_scope": null
+    },
+    {
+      "id": "cw-time-budget-2026-12-08-regularity",
+      "kind": "prospective_exploratory",
+      "requirement": "cw-time-budget",
+      "attempt_id": "cw-time-budget-2026-12-08-regularity",
+      "source": "lab/process/work-packets/cw-time-budget-2026-12-08.md",
+      "recorded_at": "2026-12-08T16:34:12.429640+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/cw-time-budget-2026-12-08.md",
+      "statement": "Time integration recovers one normal derivative: s>4 suffices on the declared positive cone and compact base band.",
+      "condition": "T=1, phase centered atT, free initial data U0(-1)phiKh, massive positive cone and compact base band; linear response only.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.12
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Time integration recovers one normal derivative: s>4 suffices on the declared positive cone and compact base band.",
+        "provenance": {
+          "type": "lead judgment before computation",
+          "ref": "lab/process/work-packets/cw-time-budget-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T16:34:12.429640+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First named integrated-response budget test; equal-time result reused, historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
