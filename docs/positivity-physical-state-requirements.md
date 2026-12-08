@@ -313,3 +313,13 @@ A fixed bulk coefficient budget alone therefore cannot justify a uniform bound o
 [Packet A](../explorations/conditional-build/source-selection-rule-2026-12-08.md): UNDETERMINED transfer of a common boundary/preparation/positive-state rule from the source K77 grammar to held K95. The official draft supplies split Clifford pairing, independent bars, gauge maps and action layers; the owned TOE transcript explicitly leaves boundary and indefinite-spectrum handling open (SC-META-52/53, unchanged). These are relevant source ingredients, not a positive physical domain. Corpus coverage and audio/semantic limits are in the report; no absence-in-theory claim.
 
 Requirements(i)–(iii) remain separate obligations until one compatible construction proves otherwise. B must distinguish the prescribed nonlinear John connection from a simultaneously backreacted solution and provide an actual remainder/resolvent estimate. C must specify its algebra/star and trace representation; an auxiliary H^s domain with s>5 is trace control, not a physical state law, and a GNS null ideal is not automatically boundary-Lagrangian. No extra datum is declared minimal or adopted here.
+
+## Forced lattice and B/C dispatch, 2026-12-08
+
+[Linear forcing budget](../explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md): ESTABLISHED sufficient38-spatial-derivative residue estimate, plus H0 f+H1 f' algebraic contact terms already owned Nov28. The latter restore all descriptor rows. This does not close nonlinear error estimates or transfer to the completed fermion operator.
+
+[B/C dispatch](../explorations/conditional-build/packet-bc-dispatch-2026-12-08.md): UNDETERMINED native finite-strength spectral transfer on the fixed epsilon interval; reduced endpoints and finite-time growth remain distinct. H6 trace control is supplied analytically, but the common readout algebra/star and state-to-history/boundary representation is not established. No minimal-datum proof, positive state, physical detector, or requirements merger. Requirements(i)–(iii) remain separately unresolved. Source scope, choice budget and priority order unchanged.
+
+### Packet B correction and computed advance
+
+The prescribed John phase operator/domain is typed; its missing estimates are eligible mathematical work. B2 now proves the two algebraic profile rows have constant Jacobian12I everywhere, unique quadratic h(y), and a globally polynomial cubic6D reduced vector field in the fixed8D class. No all-amplitude periodicity, global-time existence or finite-strength spectral conclusion follows. B has used2/3 waves, forecast pending; B3 retains the original controlled native-transfer target. C still requires the common state representation.

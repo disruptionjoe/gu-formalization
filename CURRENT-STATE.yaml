@@ -5649,6 +5649,14 @@ source_selection_rule_2026_12_08:
   next: due LC slot, then Packet B and Packet C under Joe source-first priorities
   source_grade_effect: none
 
+forcing_packet_dispatch_2026_12_08:
+  evidence: lab/process/bet-mass-gap-forced-lattice.json
+  packet_dispatch: lab/process/packet-bc-dispatch.json
+  scientific_counter: 301
+  status: linear forcing and global John elimination ESTABLISHED; B target pending, C dispatch UNDETERMINED
+  next: B3 quantitative periodic-profile extension on explicit cubic flow; C common representation; bank track separate
+  source_grade_effect: none
+
 purpose: >-
   Establish the honest truth-status of the Observerse / Geometric Unity
   program by forcing, falsifying, or precisely locating its claims, while

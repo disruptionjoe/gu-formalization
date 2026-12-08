@@ -17,6 +17,14 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Forced lattice budget and B/C dispatch
+
+[Due LC result](explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md): ESTABLISHED sufficient38-spatial-derivative residue estimate plus the owned time-derivative contact term for prescribed forcing. Nov28 already owned the reconstruction identity; this closes an explicit lattice-budget gap, not nonlinear error control. Scientific299→300; MASS20→21/24, other bets20/24; LB unchanged.
+
+[Packet B/C work](explorations/conditional-build/packet-bc-dispatch-2026-12-08.md): B's typed prescribed family remains eligible. B2 establishes global quadratic elimination of two algebraic variables and an explicit cubic6D flow; scientific300→301, LB180→181. B uses2/3 waves; its finite-strength forecast remains pending. B3 is the quantitative periodic-profile/spectral-transfer extension, not a repeat reduced spectrum. C dispatch remains UNDETERMINED: H6 controls traces but the common algebra/star/state-history-boundary representation is unowned; C waves0/3. No source/grade/choice or priority change. Independent bank/factory track remains alongside.
+
+Validation:40 exact checks and read-only T2 review pass, as do program-focus, conditional-evidence, public-path hygiene, frontmatter and whitespace gates. Typed audit has4 unchanged base-revision reds (including prior source-selection OWNER-UNTOKENED), routing retains5 known labels. Forecast check still stops on6 inherited missing requirement registrations; scoped validation excluding exactly those6 passes, with B unscored and C .86/.725, LC .105. Generated forecast view remains stale; not silently regenerated through invalid inherited data. No claim of a fully green repository.
+
 ## 2026-12-08 — Source-first priorities and Packet A transfer gap
 
 Joe's [priority reconciliation](lab/process/priority-reconciliation-2026-12-08.md) installs P1 source search, P2 finite-strength stability, P3 state plus trace domain; retained CW/conditioning/music/F-kernel work has explicit revival triggers. [Packet A](explorations/conditional-build/source-selection-rule-2026-12-08.md) is UNDETERMINED for the complete K95 selection-rule transfer: source adjoints, independent bars and open boundary/spectrum statements are located, not converted into a positive physical domain.242 repository source files and69 draft pages indexed; no exhaustive absence-in-theory claim. Counter298→299, LB179→180; **LC is due next**, then B/C. A cap2 used; B/C cap3 each unspent. Grades, SOURCE adjudication, choice budget and bets unchanged.

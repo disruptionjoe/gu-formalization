@@ -1,0 +1,27 @@
+{
+  "status": "complete_at_scope",
+  "basis": "0142ad0b3d5549e055719a93cb0053335287b690",
+  "preregistration_commit": "b2b59588a",
+  "target": "BET-MASS-GAP",
+  "tier": "T2",
+  "counter_before": 299,
+  "counter_after": 300,
+  "bet_runs_before": 20,
+  "bet_runs_after": 21,
+  "result_ref": "explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md",
+  "actual_delta": "ESTABLISHED sufficient38-spatial-derivative residue bound and one-time-derivative contact term for prescribed forcing on the owned lattice. Nonlinear feedback/error and physical energy remain UNDETERMINED.",
+  "outcomes": {
+    "prescribed_linear_forcing": "ESTABLISHED",
+    "nonlinear_error": "UNDETERMINED",
+    "completed_fermion_transfer": "UNDETERMINED"
+  },
+  "verification": {
+    "certificate": "lab/process/bet-mass-gap-forced-lattice-certificates.json",
+    "review": "lab/process/hostile-reviews/forcing-packet-dispatch-2026-12-08.md",
+    "reuse": "Nov28 forced descriptor identity; Dec7 lattice; no full-carrier rebuild or Lean claim"
+  },
+  "choice_budget_delta": 0,
+  "source_effect": "none",
+  "matrix_cell_or_ledger_effect": "none; LC nonabsorbed",
+  "next": "Native nonlinear derivative-loss closure or new fermion profile/resolvent; no repeated mass-factor census."
+}

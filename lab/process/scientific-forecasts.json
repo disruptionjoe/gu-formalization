@@ -1012,6 +1012,34 @@
       "test_granularity": "one integrated source search and transfer test, two waves",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "bet-mass-gap-forced-lattice-2026-12-08",
+      "source": "explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "printed-lattice-forcing"
+      ],
+      "recorded_expected_delta": "Explicit sufficient finite-loss forced estimate on the owned resonant lattice, including descriptor contact terms.",
+      "recorded_actual_delta": "Prescribed linear lattice estimate only",
+      "forecast_status": "prospective",
+      "test_granularity": "one lattice estimate",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "state-trace-domain-dispatch-2026-12-08",
+      "source": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "state-trace-representation"
+      ],
+      "recorded_expected_delta": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map.",
+      "recorded_actual_delta": "Typed dispatch only; no computed native spectrum or state, no wave credit.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered typed dispatch; zero scientific credit",
+      "disposition": "dispatch_stopped",
+      "abandonment_reason": "Exact object/transfer gap in packet-bc-dispatch; retained with revival input."
     }
   ],
   "requirements": {
@@ -1316,7 +1344,9 @@
       "scope": "New source-first packet A; complete corpus search and transfer to held K95 objects, not an absent-in-theory claim."
     },
     "printed-lattice-forcing": {
-      "reported_attempt_ids": [],
+      "reported_attempt_ids": [
+        "bet-mass-gap-forced-lattice-2026-12-08"
+      ],
       "historical_total": null,
       "scope": "Explicit sufficient finite-loss forced estimate on the owned resonant lattice, including descriptor contact terms."
     },
@@ -1326,7 +1356,9 @@
       "scope": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate."
     },
     "state-trace-representation": {
-      "reported_attempt_ids": [],
+      "reported_attempt_ids": [
+        "state-trace-domain-dispatch-2026-12-08"
+      ],
       "historical_total": null,
       "scope": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map."
     }
@@ -4303,10 +4335,10 @@
       "attempt_id": "bet-mass-gap-forced-lattice-2026-12-08",
       "source": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md",
       "recorded_at": "2026-12-08T17:07:56.963409+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.105,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md",
       "statement": "Explicit sufficient finite-loss forced estimate on the owned resonant lattice, including descriptor contact terms.",
@@ -4334,7 +4366,7 @@
       "registered_at": "2026-12-08T17:07:56.963409+00:00",
       "attempt_count": 1,
       "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
-      "resolution_scope": null
+      "resolution_scope": "Prescribed linear lattice estimate only"
     },
     {
       "id": "finite-strength-stability-dispatch-2026-12-08",
@@ -4346,7 +4378,7 @@
       "actual_outcome": null,
       "brier_score": null,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "in_progress",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
       "statement": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate.",
@@ -4374,7 +4406,7 @@
       "registered_at": "2026-12-08T17:07:56.963409+00:00",
       "attempt_count": 1,
       "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
-      "resolution_scope": null
+      "resolution_scope": "B2 global algebraic elimination established, original finite-strength packet target pending."
     },
     {
       "id": "state-trace-domain-dispatch-2026-12-08",
@@ -4383,10 +4415,10 @@
       "attempt_id": "state-trace-domain-dispatch-2026-12-08",
       "source": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md",
       "recorded_at": "2026-12-08T17:07:56.963409+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.86,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "dispatch_stopped",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
       "statement": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map.",
@@ -4414,7 +4446,7 @@
       "registered_at": "2026-12-08T17:07:56.963409+00:00",
       "attempt_count": 1,
       "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
-      "resolution_scope": null,
+      "resolution_scope": "Typed dispatch only; no computed native spectrum or state, no wave credit.",
       "refined_forecast": {
         "probabilities": {
           "positive_invariant_state": 0.15,
@@ -4422,8 +4454,8 @@
           "RULED OUT": 0.1,
           "UNDETERMINED": 0.3
         },
-        "actual_outcome": null,
-        "brier_score": null
+        "actual_outcome": "UNDETERMINED",
+        "brier_score": 0.725
       }
     }
   ],

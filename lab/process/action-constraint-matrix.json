@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 180,
+      "runs": 181,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 299,
+    "count": 301,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9699,5 +9699,15 @@
     "evidence": "lab/process/source-selection-rule.json",
     "actual_delta": "UNDETERMINED: source ingredients are located but no complete K77-source to held-K95 boundary/preparation/positive-state transfer is established. This is not an absence-in-theory result.",
     "effect": "Source ingredient/transfer typing only; no claim-row promotion."
+  },
+  "forced_lattice_2026_12_08": {
+    "evidence": "lab/process/bet-mass-gap-forced-lattice.json",
+    "actual_delta": "ESTABLISHED sufficient38-spatial-derivative residue bound and one-time-derivative contact term for prescribed forcing on the owned lattice. Nonlinear feedback/error and physical energy remain UNDETERMINED.",
+    "effect": "LC only; no claim-cell move."
+  },
+  "john_global_elimination_2026_12_08": {
+    "evidence": "lab/process/packet-bc-dispatch.json",
+    "actual_delta": "ESTABLISHED unique quadratic algebraic h on all R6 and explicit cubic reduced flow in owned8D closure; periodic finite-strength/spectral transfer still UNDETERMINED.",
+    "effect": "B2 prerequisite; no physical grade change."
   }
 }

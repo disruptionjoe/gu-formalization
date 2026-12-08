@@ -1,0 +1,29 @@
+{
+  "status": "B_active_after_exact_prerequisite_C_dispatch_stopped",
+  "basis": "0142ad0b3d5549e055719a93cb0053335287b690",
+  "preregistration_commit": "b2b59588a",
+  "report": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+  "B": {
+    "outcome": "ESTABLISHED global algebraic elimination; original packet target UNDETERMINED/pending",
+    "gap": "Validated native full-phase spectral transfer on epsilon[.01,.1], including profile enclosure/remainder/contour resolvent; joint backreaction is a separate unowned realization.",
+    "waves_used": 2,
+    "wave_cap": 3,
+    "next": "B3 quantitative periodic continuation/shooting on explicit cubic6D flow, then native spectral-transfer bounds if achieved",
+    "dispatch_correction": "Prescribed operator/domain typed. Missing estimates remain eligible work. Joint backreaction is untyped.",
+    "computation_preregistration_commit": "3c8848631"
+  },
+  "C": {
+    "outcome": "UNDETERMINED",
+    "gap": "Common owned observable product/involution and state representation on H6 into the same history and boundary carrier.",
+    "waves_used": 0,
+    "wave_cap": 3
+  },
+  "scientific_counter_delta": 1,
+  "attempts_registered": 2,
+  "source_effect": "none",
+  "choice_budget_delta": 0,
+  "priority_effect": "none; B remains eligible for final bounded wave, C needs new common representation",
+  "counter_before": 300,
+  "counter_after": 301,
+  "certificate": "lab/process/bet-mass-gap-forced-lattice-certificates.json"
+}

@@ -23,3 +23,7 @@ If the packet cannot be typed at dispatch, name the exact gap once and move to t
 ## Packet A dependency disposition (before dispatch)
 
 A is UNDETERMINED for a common source-to-held selection rule. No source-selected new domain, physical star, preparation or coupled evolution is imported. Apply the explicit typing distinctions in the A report. This packet remains unspent and awaits the due LC slot; record its forecast and exact computational class before execution.
+
+## Dispatch disposition after due LC
+
+[Typed dispatch](../../../explorations/conditional-build/packet-bc-dispatch-2026-12-08.md), prospective criteria b2b59588a: **UNDETERMINED**. Exact missing input: one owned product/involution and state representation on the declared H6 domain into the same history and boundary carrier. Joe's cross-packet dispatch stop applies; no repeated substitute calculation. One forecast attempt registered/scored; no computational wave or scientific credit consumed. Cap3 remains unspent, not reset. Revival only on the named input. Earlier “awaits due LC” text is historical; LC is now completed at scientific300.
