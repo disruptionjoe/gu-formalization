@@ -1314,6 +1314,21 @@
       ],
       "historical_total": null,
       "scope": "New source-first packet A; complete corpus search and transfer to held K95 objects, not an absent-in-theory claim."
+    },
+    "printed-lattice-forcing": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Explicit sufficient finite-loss forced estimate on the owned resonant lattice, including descriptor contact terms."
+    },
+    "native-full-spectrum-transfer": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate."
+    },
+    "state-trace-representation": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map."
     }
   },
   "entries": [
@@ -4279,6 +4294,136 @@
         },
         "actual_outcome": "UNDETERMINED",
         "brier_score": 0.62
+      }
+    },
+    {
+      "id": "bet-mass-gap-forced-lattice-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "printed-lattice-forcing",
+      "attempt_id": "bet-mass-gap-forced-lattice-2026-12-08",
+      "source": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md",
+      "recorded_at": "2026-12-08T17:07:56.963409+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md",
+      "statement": "Explicit sufficient finite-loss forced estimate on the owned resonant lattice, including descriptor contact terms.",
+      "condition": "Fixed class and dispatch gates in the linked preregistration; no substitute physical norm/domain.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Explicit sufficient finite-loss forced estimate on the owned resonant lattice, including descriptor contact terms.",
+        "provenance": {
+          "type": "Assistant prospective scoped mathematical forecast",
+          "ref": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T17:07:56.963409+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
+      "resolution_scope": null
+    },
+    {
+      "id": "finite-strength-stability-dispatch-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "native-full-spectrum-transfer",
+      "attempt_id": "finite-strength-stability-dispatch-2026-12-08",
+      "source": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md",
+      "recorded_at": "2026-12-08T17:07:56.963409+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+      "statement": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate.",
+      "condition": "Fixed class and dispatch gates in the linked preregistration; no substitute physical norm/domain.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate.",
+        "provenance": {
+          "type": "Joe direct Packet B forecast, fixed before dispatch assessment",
+          "ref": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T17:07:56.963409+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
+      "resolution_scope": null
+    },
+    {
+      "id": "state-trace-domain-dispatch-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "state-trace-representation",
+      "attempt_id": "state-trace-domain-dispatch-2026-12-08",
+      "source": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md",
+      "recorded_at": "2026-12-08T17:07:56.963409+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+      "statement": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map.",
+      "condition": "Fixed class and dispatch gates in the linked preregistration; no substitute physical norm/domain.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map.",
+        "provenance": {
+          "type": "Joe direct Packet C forecast, fixed before dispatch assessment",
+          "ref": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T17:07:56.963409+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
+      "resolution_scope": null,
+      "refined_forecast": {
+        "probabilities": {
+          "positive_invariant_state": 0.15,
+          "minimal_external_datum": 0.45,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.3
+        },
+        "actual_outcome": null,
+        "brier_score": null
       }
     }
   ],
