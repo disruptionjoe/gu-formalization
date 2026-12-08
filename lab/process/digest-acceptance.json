@@ -1,0 +1,284 @@
+{
+  "header": {
+    "notice": "GENERATED — not hand-editable, not a claim/grade authority. Literal declarations only; omitted or unparsed evidence is not absent.",
+    "generator": "digest-acceptance-1.0",
+    "basis_commit": "5fa309324cecb79580f21cb12276246d7866fb2f",
+    "source_files": [
+      "lab/process/whats-new-digest.json",
+      "lab/process/requirement-state-cards.json",
+      "lab/process/requirement-state-drift.json"
+    ],
+    "method": "Lead-agent hand digest of30 commit subjects and12 scientific-note deltas/status/scope, plus17 packet notes; independent Git diff inventory and exact quote comparisons."
+  },
+  "commit_count": 30,
+  "manual_digest": [
+    {
+      "group": "source-image and mean-source",
+      "notes": 2,
+      "summary": "Feedthrough receiver and second-jet results; no physical detector or backreaction transfer."
+    },
+    {
+      "group": "CW finite-window / packet / section-budget",
+      "notes": 3,
+      "summary": "Coefficient bounds, packet normalization cost and trace threshold; no physical state law."
+    },
+    {
+      "group": "source selection and B/C dispatch",
+      "notes": 3,
+      "summary": "Source transfer gap, John elimination and two periodic profile endpoints; full coupled spectrum remains UNDETERMINED."
+    },
+    {
+      "group": "connection-sharp state",
+      "notes": 1,
+      "summary": "Literal full/even algebra positive-state target RULED OUT at scope; derived physical algebra UNDETERMINED."
+    },
+    {
+      "group": "LC and invariant measure",
+      "notes": 3,
+      "summary": "Forced-lattice residue budget, tensor Taylor error and scoped stationary-measure exclusion; no physical energy/adoption."
+    }
+  ],
+  "result_note_count": 12,
+  "packet_note_count": 17,
+  "compared_notes": [
+    {
+      "source": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/cw-finite-window-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/mean-source-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/source-image-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "scientific result note"
+    },
+    {
+      "source": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/connection-sharp-state-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/cw-finite-window-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/cw-section-budget-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/cw-time-budget-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/finite-strength-stability-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/john-profile-validation-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/lc-measure-wave-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/mean-source-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/regular-run-priorities-2026-12-03.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/source-image-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/source-selection-rule-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    },
+    {
+      "source": "lab/process/work-packets/state-trace-domain-2026-12-08.md",
+      "delta_verbatim": true,
+      "status_rows_verbatim": true,
+      "class_verbatim": true,
+      "remaining_excerpt_available": true,
+      "scientific_or_packet": "packet/process source"
+    }
+  ],
+  "omissions_within_declared_note_scope": [],
+  "limits": [
+    "Non-result changed files remain in commit inventory; not semantically summarized.",
+    "State cards contain1 explicitly tagged requirement(i) claim, none for(ii)/(iii);523 untagged claims not guessed.",
+    "Hand synthesis has no indexed claim IDs; semantic status disagreement is UNDETERMINED, not agreement.",
+    "Remaining-work excerpts use literal keywords and may include historical context; significance intentionally unfilled."
+  ]
+}

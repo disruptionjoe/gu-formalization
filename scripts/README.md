@@ -40,3 +40,11 @@ Queries: `owns positivity`, `undetermined --requirement i`, `ruled-out`, `establ
 Failure modes: duplicate/malformed YAML is reported, mixed-status rows are rejected, unstructured prose/SURVIVES/INCOMPLETE is not promoted into three-state claims, unsupported escaped table pipes are reported, missing object/requirement/scope stays untyped. Explicit requirement tags only; thematic membership is never guessed. Unknown aliases stay visible in exact UNDETERMINED contexts. No long log is altered. Coverage gaps warrant a separately authorized metadata cleanup, not automatic repair.
 
 Self-test: `python tests/process-tools/test_claims.py` (PyYAML as in existing research_context). Acceptance sample and manual alias-count comparison live in `lab/process/claims-acceptance.json`. Generated requirement summaries cap output below20KB and disclose omission counts.
+
+## Digest and requirement cards (Tool 2)
+
+`python scripts/digest.py --since HEAD~30 --write` fetches origin, freezes origin/main, and quotes changed exploration/work-packet notes grouped by explicit packet pointers. `--since 2026-12-01T00:00:00Z` uses commit timestamps; `--basis SHA --no-fetch` is explicit historical/offline mode, never a freshness claim. Significance is always an unfilled human/model placeholder. Full commit/file inventory and parse errors remain in `lab/process/whats-new-digest.json`. Actual deltas, scopes, status tables and named remaining-work sections are verbatim; mixed outcomes are not collapsed. Forecasts are file-associated, not necessarily predictions of each extracted claim.
+
+State cards read the frozen claims index and compare its input hashes. Only explicit requirement tags produce card entries; untagged claims stay unassigned. `requirement-state-drift.json` detects explicit claim-ID/status disagreements and stale inputs, but marks semantic prose comparisons UNDETERMINED instead of claiming agreement. It never edits `docs/positivity-physical-state-requirements.md`. Missing/invalid frontmatter, deleted notes, unknown Git ranges and unparseable dates are reported. The 30-commit acceptance inventory explicitly lists parse omissions and lack of inferred packet/requirement membership.
+
+Self-test: `python tests/process-tools/test_digest.py`. Acceptance: `lab/process/digest-acceptance.json`; no scientific counter credit.

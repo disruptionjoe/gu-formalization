@@ -1,0 +1,22 @@
+{
+  "header": {
+    "notice": "GENERATED — not hand-editable, not a claim/grade authority. Literal declarations only; omitted or unparsed evidence is not absent.",
+    "generator": "digest-1.0",
+    "basis_commit": "5fa309324cecb79580f21cb12276246d7866fb2f",
+    "index_basis_commit": "44cb2efb82f979a5f807efb2ef247205e825ca1d",
+    "source_files": [
+      "lab/process/claims.jsonl",
+      "docs/positivity-physical-state-requirements.md"
+    ],
+    "source_sha256": {
+      "lab/process/claims.jsonl": "b6165ab0dd552e857c10df4c64b41067b06c13e91773c7df9b74425a6276a872",
+      "docs/positivity-physical-state-requirements.md": "f08a8ae77dd2684fe900208231d358635c9eaf6d253125a8bf81c29eda0a8b73"
+    }
+  },
+  "stale_index_inputs": [],
+  "explicit_identity_disagreements": [],
+  "matched_claim_ids": [],
+  "comparison_status": "UNDETERMINED",
+  "unassessable": "No semantic equivalence inferred between differently scoped prose and indexed claims; source IDs are needed for mechanical status comparison.",
+  "untagged_claim_count": 523
+}

@@ -3,7 +3,7 @@ frozen_revision: 14778ad8a4308d2d88357bba8a81819cedbc3f40
 scope: tracked Markdown files with a scalar top-level frontmatter status
 mapping_digest_sha256: 272117bc83db48466d06c8c60c699661e34ab6300f1e39c7f3c728aff86955f2
 counts:
-  tracked_markdown: 6261
+  tracked_markdown: 6264
   status_bearing: 4856
   document_role: 3352
   legacy_untyped: 1504
