@@ -3541,6 +3541,86 @@
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
       "resolution_scope": "Declared augmented native branch-data domain only; raw trace, forced/nonlinear transfer and physical claims remain U."
+    },
+    {
+      "id": "forced-descriptor-2026-12-07",
+      "kind": "prospective_exploratory",
+      "requirement": "native-forced-descriptor-domain",
+      "attempt_id": "forced-descriptor-2026-12-07",
+      "source": "lab/process/work-packets/forced-descriptor-2026-12-07.md",
+      "recorded_at": "2026-12-08T04:43:33.155478+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
+      "statement": "The declared polynomial-symbol class has a unique retarded inverse with an explicit finite derivative-loss bound on the declared source class.",
+      "condition": "Fixed structural pencil/source class; no physical or nonlinear transfer.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The declared polynomial-symbol class has a unique retarded inverse with an explicit finite derivative-loss bound on the declared source class.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/forced-descriptor-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T04:43:33.155478+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": null
+    },
+    {
+      "id": "forced-descriptor-2026-12-07-source",
+      "kind": "prospective_exploratory",
+      "requirement": "native-forced-descriptor-domain",
+      "attempt_id": "forced-descriptor-2026-12-07-source",
+      "source": "lab/process/work-packets/forced-descriptor-2026-12-07.md",
+      "recorded_at": "2026-12-08T04:43:33.155536+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
+      "statement": "The owned conjugate-pair quadratic zero-mode source satisfies T Pi0 F0=0.",
+      "condition": "Fixed structural pencil/source class; no physical or nonlinear transfer.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.5,
+          "RULED OUT": 0.25,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The owned conjugate-pair quadratic zero-mode source satisfies T Pi0 F0=0.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/forced-descriptor-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T04:43:33.155536+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
