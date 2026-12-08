@@ -21,3 +21,9 @@ H6 in ten normal coordinates at equal base time, hence above existing trace thre
 
 ## Controls
 SOURCE, scientific ledger grades, choice budget, prior packet budgets unchanged. B/C may each use at most3 computational waves, none prepaid by this note. No posterior about GU from these forecasts. Reuse previous state/selection compatibility rather than repeated negative census. Results name the exact revival input. Independent bank/factory track retains separate owner and lifecycle.
+
+## B dispatch correction before any B computation
+
+The prescribed phase operator X,D is typed; a missing quantitative estimate is work to perform, not an unowned operator. The genuinely backreacted interpretation remains untyped. Keep the prescribed B branch eligible. B's original finite-strength success criteria and forecast stay fixed and unresolved.
+
+Bounded first computation within B2: use the owned eight-dimensional polynomial-profile closure and its fixed image/kernel splitting, explicitly evaluate the two algebraic constraints and their kernel Jacobian. Solve them exactly if possible; locate their native singular set and test whether a quantitative algebraic elimination can be certified on a fixed simple neighborhood. No periodic profile, norm or coupling is adjusted to pass. This is a prerequisite to a validated periodic shooting/profile bound, not a substitute spectrum or stability certificate. Report whether this removes the algebraic IFT-radius uncertainty; if the periodic flow/return and full resolvent remain uncomputed, name those estimates as unfinished work, not untyped objects. B1 criteria + B2 bounded prerequisite computation use two logical waves, one scientific credit; B3 remains available for the named estimate, with no reset. Do not score the B packet outcome from this prerequisite alone.
