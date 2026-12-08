@@ -1361,6 +1361,11 @@
       ],
       "historical_total": null,
       "scope": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map."
+    },
+    "native-john-periodic-profile": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Quantify periodic native John profiles over declared finite amplitude interval with residual/inverse/tail control."
     }
   },
   "entries": [
@@ -4457,6 +4462,46 @@
         "actual_outcome": "UNDETERMINED",
         "brier_score": 0.725
       }
+    },
+    {
+      "id": "john-profile-validation-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "native-john-periodic-profile",
+      "attempt_id": "john-profile-validation-2026-12-08",
+      "source": "lab/process/work-packets/john-profile-validation-2026-12-08.md",
+      "recorded_at": "2026-12-08T17:22:59.488628+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "statement": "Quantify periodic native John profiles over declared finite amplitude interval with residual/inverse/tail control.",
+      "condition": "Owned cubic flow, fixed Fourier amplitude chart, target[.01,.1]; no physical norm or spectral-transfer inference.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.4,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.55
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Quantify periodic native John profiles over declared finite amplitude interval with residual/inverse/tail control.",
+        "provenance": {
+          "type": "Assistant prospective quantitative-profile feasibility estimate",
+          "ref": "lab/process/work-packets/john-profile-validation-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T17:22:59.488628+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
