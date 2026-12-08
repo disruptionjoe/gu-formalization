@@ -3649,6 +3649,46 @@
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
       "resolution_scope": "Fixed structural retarded/source-line statement only; whole nonlinear image and physical transfer remain U."
+    },
+    {
+      "id": "source-image-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "native-forced-descriptor-domain",
+      "attempt_id": "source-image-2026-12-08",
+      "source": "lab/process/work-packets/source-image-2026-12-08.md",
+      "recorded_at": "2026-12-08T15:07:20.353954+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/source-image-2026-12-08.md",
+      "statement": "T Pi0 Phi vanishes on the entire frozen complex K95 curvature two-form carrier.",
+      "condition": "Whole curvature image, not a selected source or on-shell class.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.3,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "T Pi0 Phi vanishes on the entire frozen complex K95 curvature two-form carrier.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/source-image-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T15:07:20.353954+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
