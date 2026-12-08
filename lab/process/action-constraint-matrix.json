@@ -2428,7 +2428,7 @@
       "target": "X-P1-P2",
       "previous_status": "constrained",
       "status": "constrained",
-      "actual_delta": "Full source-shaped raw symbols require six spinor-rank autonomous outputs retaining literal observation and independent trace/scalar data; the prior five-spinor projected survivor discards a visible channel. In the natural two-channel category, complete chiral stability conditions P_+=P_-=0 admit a zero-southeast mixed subfamily c_\u00b1=-a_\u00b1/12. The older wedge-only Ward/K filter is an additional predicate, not a source law. No source-selected action or full-C realization follows.",
+      "actual_delta": "Full source-shaped raw symbols require six spinor-rank autonomous outputs retaining literal observation and independent trace/scalar data; the prior five-spinor projected survivor discards a visible channel. In the natural two-channel category, complete chiral stability conditions P_+=P_-=0 admit a zero-southeast mixed subfamily c_±=-a_±/12. The older wedge-only Ward/K filter is an additional predicate, not a source law. No source-selected action or full-C realization follows.",
       "evidence": [
         "explorations/conditional-build/source-symbol-quotient-membership-2026-11-12.md",
         "explorations/conditional-build/source-current-grading-membership-2026-11-12.md",
@@ -5005,7 +5005,7 @@
             "explorations/conditional-build/source-action-wave2-specialist-assessment-2026-11-25.md",
             "lab/process/source-action-wave2.json"
           ],
-          "completion": "SE\u22121/2 repairs chosen principal defect; source/current/decoder retained. Formal nonlinear all-component connection branch exists.",
+          "completion": "SE−1/2 repairs chosen principal defect; source/current/decoder retained. Formal nonlinear all-component connection branch exists.",
           "remaining": "Actual printed endpoint identification, convergence/stationary metric+matter, charged boundary, physical gauge/domain and family receiver are not proved.",
           "assumption_status": "reconstructed source-admitted choice; no source selection, not a class-C witness"
         },
@@ -5194,7 +5194,7 @@
             {
               "step": "5q",
               "status": "scoping and first-shell tests done; full weak scalar remains open",
-              "result": "Full lower source stays in highest7; generic normal sources reachspin5;2\u219295 common-family first shell, actual2-span failsbothroots.",
+              "result": "Full lower source stays in highest7; generic normal sources reachspin5;2→95 common-family first shell, actual2-span failsbothroots.",
               "successor": "5q.1"
             },
             {
@@ -6234,9 +6234,9 @@
                 "outside": 13,
                 "low_active": "all axes except3,13",
                 "high_active": "all axes except13",
-                "volume_normalization": "I=gamma0...gamma13/Engine.volume, owned divisor196608; verify I\u00b2=1",
+                "volume_normalization": "I=gamma0...gamma13/Engine.volume, owned divisor196608; verify I²=1",
                 "spin_normalization": "Actual curvature_spin R[a][b]/(2*d[b]) is half historical B3 injection. Proposed F=2Phi2 means sectional scale4, expected Ricci/scalar magnitudes44/528 and48/624; verify, do not copy old rows.",
-                "pairing": "Engine.pair uses\u2212Re trace/128 with rational metric. Recompute all signs and Hodge conversion.",
+                "pairing": "Engine.pair uses−Re trace/128 with rational metric. Recompute all signs and Hodge conversion.",
                 "real_form": "Verify native sharp-skew grades1,2,13 on actual full-U carrier, four independent real restriction maps plus inherited complex upper bound; no imposed Sp restriction."
               },
               "kill_condition": "Any native type, curvature identification, normalization or rank check fails; retain failed transfer rather than assuming signatures interchangeable.",
@@ -7824,7 +7824,7 @@
       {
         "id": "directed_offsection_followthrough_2026_11_25",
         "status": "consumed_in_local_coefficient_scope",
-        "original_direction": "Finish the prior metric-response follow-through, then assess the new completeness proposal before executing its steps1\u20133.",
+        "original_direction": "Finish the prior metric-response follow-through, then assess the new completeness proposal before executing its steps1–3.",
         "evidence": [
           "explorations/conditional-build/source-action-offsection-metric-2026-11-25.md",
           "lab/process/source-action-offsection-metric.json",
@@ -8046,6 +8046,12 @@
       "authority": "joe_direct_chat_reprioritization",
       "evidence": "lab/process/priority-reconciliation-2026-12-08.md",
       "effect": "P1 source rule, P2 finite-strength stability, P3 state plus trace; budgets/cadence preserved",
+      "scientific_credit": 0
+    },
+    "2026-12-08-post-e9d7edbf": {
+      "authority": "joe_direct_chat_complete_D_E_F_directive",
+      "evidence": "lab/process/priority-reconciliation-post-panel-2026-12-08.md",
+      "effect": "P1 D coupled model; P2 E derived algebra/star; P3 F datum aid; bank alongside; caps and cadence retained",
       "scientific_credit": 0
     }
   },
@@ -8342,7 +8348,7 @@
   },
   "printed_nonlinear_2026_11_27": {
     "status": "internal_T1_reviewed",
-    "actual_delta": "The actual printed quadratic term admits an exact real frozen nonlinear growing null-hook sector, but its literal native continuation has receiver1/2+O(h\u00b2). The actual analytic branch first obstructs the fixed-leading order38 scalarizer correction at h5 with cokernel receiver1296; the protected h1\u2013h4 pattern does not extend. Two stable printed modes have a nonzero mixed vertex outside the stable support band, excluding the strict all-field cutoff that admits both.",
+    "actual_delta": "The actual printed quadratic term admits an exact real frozen nonlinear growing null-hook sector, but its literal native continuation has receiver1/2+O(h²). The actual analytic branch first obstructs the fixed-leading order38 scalarizer correction at h5 with cokernel receiver1296; the protected h1–h4 pattern does not extend. Two stable printed modes have a nonzero mixed vertex outside the stable support band, excluding the strict all-field cutoff that admits both.",
     "evidence": [
       "explorations/conditional-build/printed-nonlinear-transfer-2026-11-27.md",
       "lab/process/printed-nonlinear-transfer.json"
@@ -8355,7 +8361,7 @@
   },
   "printed_state_completion_2026_11_27": {
     "status": "internal_T1_reviewed",
-    "actual_delta": "The actual printed quadratic interaction has a full massive left-null receiver104448 at the tested resonance, scaling as(2176/3)kappa\u00b2. This excludes the declared regular equivariant slaving graphs. Nonresonant and compatible forcing have exact stationary responses; the resonant forcing has an exact polynomial-time response with an unavoidable secular functional. No nonlinear ill-posedness or physical ghost follows.",
+    "actual_delta": "The actual printed quadratic interaction has a full massive left-null receiver104448 at the tested resonance, scaling as(2176/3)kappa². This excludes the declared regular equivariant slaving graphs. Nonresonant and compatible forcing have exact stationary responses; the resonant forcing has an exact polynomial-time response with an unavoidable secular functional. No nonlinear ill-posedness or physical ghost follows.",
     "evidence": [
       "explorations/conditional-build/printed-state-completion-2026-11-27.md",
       "lab/process/printed-state-completion.json"
@@ -8368,7 +8374,7 @@
   },
   "cw_fullsystem_2026_11_27": {
     "status": "internal_T1_reviewed",
-    "actual_delta": "The full frozen printed system has complete compatible linear Cauchy evolution on r\u00b2>kappa\u00b2/4, with conserved auxiliary modal norm and compact-patch L2 equivalence. Actual admitted Schwartz packets defeat strict nonlinear cutoff closure; a boosted actual resonant pair has frequencies inside the stable region and defeats the already specified character/smooth-kernel regular slaving class. Same-domain Schwartz solutions retain finite-initial-section-jet nonautonomy. The resonant temporal threshold has Jordan length2 and an invariant forced quadratic coefficient; actual antilinear symmetry preserves the nonzero forcing.",
+    "actual_delta": "The full frozen printed system has complete compatible linear Cauchy evolution on r²>kappa²/4, with conserved auxiliary modal norm and compact-patch L2 equivalence. Actual admitted Schwartz packets defeat strict nonlinear cutoff closure; a boosted actual resonant pair has frequencies inside the stable region and defeats the already specified character/smooth-kernel regular slaving class. Same-domain Schwartz solutions retain finite-initial-section-jet nonautonomy. The resonant temporal threshold has Jordan length2 and an invariant forced quadratic coefficient; actual antilinear symmetry preserves the nonzero forcing.",
     "evidence": [
       "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
       "lab/process/cw-fullsystem-domain.json"
@@ -8459,7 +8465,7 @@
   },
   "sibling_import_adjudication_2026_11_27": {
     "status": "internal_T2_reviewed",
-    "actual_delta": "Ordered bb1\u201310 applicability pass complete after cc July reconciliation. Retained ray-level quaternionic involution, causal/records and completion controls; reused mirror/measure results; no DU dark-energy or physical issuance identification. Sharpened W159/W130, contour and sibling-debt scope without changing verdicts.",
+    "actual_delta": "Ordered bb1–10 applicability pass complete after cc July reconciliation. Retained ray-level quaternionic involution, causal/records and completion controls; reused mirror/measure results; no DU dark-energy or physical issuance identification. Sharpened W159/W130, contour and sibling-debt scope without changing verdicts.",
     "evidence": [
       "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
       "lab/process/sibling-import-adjudication.json"
@@ -9225,7 +9231,7 @@
   },
   "native_graph_variation_2026_12_01": {
     "status": "accepted_internal_T1",
-    "actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+    "actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
     "source_bridge": {
       "status": "conditional",
       "reason": "Source p46 eq9.16-20 gives independent-bar grammar; the completed K95 base-space operator, transported domain/dual extension and physical reality law are not source-selected."
@@ -9441,21 +9447,21 @@
   "fermion_lower_decomposition_2026_12_03": {
     "evidence": "lab/process/fermion-lower-decomposition.json",
     "tier": "T1",
-    "actual_delta": "Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c\u00b2/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.",
+    "actual_delta": "Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c²/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.",
     "counter_effect": "222->223; LB122->123; one priority11 diagnostic consumed; physical-state budget remains3/3.",
     "scope": "Frozen coefficient-family result; no scientific cell or source/ledger verdict change"
   },
   "bet_cosmology_onshell_massive_2026_12_03": {
     "evidence": "lab/process/bet-cosmology-onshell-massive.json",
     "tier": "T1",
-    "actual_delta": "The Q=12/tau\u00b2 massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a\u00b2/(56alpha)>0 realizes it algebraically but is not source-supplied.",
+    "actual_delta": "The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.",
     "counter_effect": "223->224; COSMOLOGY13->14,10 remaining; LB123 unchanged; physical-state packet3/3 unchanged.",
     "scope": "LC scoped realization exclusion, no scientific cell/source/ledger verdict"
   },
   "music_geometry_probes_2026_12_03": {
     "evidence": "lab/process/music-geometry-probes.json",
     "tier": "T3",
-    "actual_delta": "MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi\u00b2 is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.",
+    "actual_delta": "MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi² is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.",
     "counter_effect": "224->225, LB123->124; no discovery-bet increment; priority packet unchanged.",
     "scope": "Comparator controls; no scientific-cell/source/ledger verdict or priority change"
   },
@@ -9505,7 +9511,7 @@
     "evidence": "lab/process/bet-cosmology-admission-roll.json",
     "lane": "LC-BETS",
     "tier": "T1",
-    "actual_delta": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
+    "actual_delta": "Both specified de Sitter local broadband factors B=D²+pD+k²+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g²+19g−22)<−12/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
     "counter_effect": "231->232; COSMOLOGY14->15, remaining9; LB unchanged",
     "scope": "Nonabsorbed LC; no matrix-cell or ledger change."
   },
@@ -9627,7 +9633,7 @@
   },
   "cosmology_validity_2026_12_04": {
     "evidence": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
-    "result": "ESTABLISHED a35/4 times |epsilon|\u00b3 finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
+    "result": "ESTABLISHED a35/4 times |epsilon|³ finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
     "effect": "LC conditional reduced-model bound only; no matrix-cell effect."
   },
   "full_john_preservation_2026_12_04": {

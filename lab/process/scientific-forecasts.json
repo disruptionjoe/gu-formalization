@@ -409,8 +409,8 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
-      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -523,7 +523,7 @@
         "adjoint-current"
       ],
       "recorded_expected_delta": "Derive the existing first-order action under the same transported state/bar maps and test whether its correction can be removed by record coordinates.",
-      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -606,7 +606,7 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "Decide whether Q1\u2013Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
+      "recorded_expected_delta": "Decide whether Q1–Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
       "recorded_actual_delta": "Deleting tilt and trace derivatives admits a common principal symmetrizer, but slot deletion is not a quotient and is visible; a native John partner breaks the derivative restriction. No derived proper cone is available. Bending scales the defect; mean-zero bending still has a defect. Dirac priority retained.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
@@ -1419,6 +1419,26 @@
       ],
       "historical_total": null,
       "scope": "Normalized positive state for full held K95 Clifford algebra with primary-minus connection sharp as candidate observable star."
+    },
+    "coupled-common-model": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "One common coupled realization with descent, branch-containing Lagrangian boundary and spectral properties."
+    },
+    "coupled-backreaction-stability": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Instability persists with backreaction / stabilized in class / UNDETERMINED."
+    },
+    "action-derived-observable-algebra": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Derived observable algebra/star with positive state and common descent / all tested candidates excluded / UNDETERMINED."
+    },
+    "external-datum-cost-aid": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Complete typed decision table, or UNDETERMINED untyped entries; no minimality/adoption."
     }
   },
   "entries": [
@@ -3270,7 +3290,7 @@
       "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/full-john-preservation-2026-12-04.md",
-      "statement": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+      "statement": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
       "condition": "Wave1 full graph, same real A1 connection, actual quadratic printed equation, central coordinate identity.",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
@@ -3284,7 +3304,7 @@
           "RULED OUT": 1.0,
           "UNDETERMINED": 1.0
         },
-        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
         "provenance": {
           "type": "Lead operational forecast before computation; not GU evidence.",
           "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
@@ -4595,6 +4615,162 @@
       "attempt_count": 1,
       "attempt_scope": "First attempt for this literal star-transfer candidate; original C dispatch and earlier physical-state attempts retained, historical aggregate unknown.",
       "resolution_scope": "Literal connection-sharp transfer on full/even coefficient algebra only; original joint C dispatch and source remain U."
+    },
+    {
+      "id": "packet-d-common-model-2026-12-08",
+      "kind": "prospective_dispatch",
+      "requirement": "coupled-common-model",
+      "attempt_id": "packet-d-common-model-2026-12-08",
+      "source": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
+      "recorded_at": "2026-12-08T19:36:31.461579+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "One common coupled realization with descent, branch-containing Lagrangian boundary and spectral properties.",
+      "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.75
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "One common coupled realization with descent, branch-containing Lagrangian boundary and spectral properties.",
+        "provenance": {
+          "type": "Joe directive prospective estimate, uncalibrated",
+          "ref": "lab/process/work-packets/common-coupled-model-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No numerical GU posterior change; multipliers1 are explicit no-update bookkeeping."
+      },
+      "registered_at": "2026-12-08T19:36:31.461579+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
+    },
+    {
+      "id": "packet-d-backreaction-stability-2026-12-08",
+      "kind": "prospective_dispatch",
+      "requirement": "coupled-backreaction-stability",
+      "attempt_id": "packet-d-backreaction-stability-2026-12-08",
+      "source": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
+      "recorded_at": "2026-12-08T19:36:31.461579+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Instability persists with backreaction / stabilized in class / UNDETERMINED.",
+      "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.4,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.45
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Instability persists with backreaction / stabilized in class / UNDETERMINED.",
+        "provenance": {
+          "type": "Joe directive prospective estimate, uncalibrated",
+          "ref": "lab/process/work-packets/common-coupled-model-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No numerical GU posterior change; multipliers1 are explicit no-update bookkeeping."
+      },
+      "registered_at": "2026-12-08T19:36:31.461579+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
+    },
+    {
+      "id": "packet-e-derived-algebra-2026-12-08",
+      "kind": "prospective_dispatch",
+      "requirement": "action-derived-observable-algebra",
+      "attempt_id": "packet-e-derived-algebra-2026-12-08",
+      "source": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md",
+      "recorded_at": "2026-12-08T19:36:31.461579+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Derived observable algebra/star with positive state and common descent / all tested candidates excluded / UNDETERMINED.",
+      "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.2,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.65
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Derived observable algebra/star with positive state and common descent / all tested candidates excluded / UNDETERMINED.",
+        "provenance": {
+          "type": "Joe directive prospective estimate, uncalibrated",
+          "ref": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No numerical GU posterior change; multipliers1 are explicit no-update bookkeeping."
+      },
+      "registered_at": "2026-12-08T19:36:31.461579+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
+    },
+    {
+      "id": "packet-f-datum-table-2026-12-08",
+      "kind": "prospective_process",
+      "requirement": "external-datum-cost-aid",
+      "attempt_id": "packet-f-datum-table-2026-12-08",
+      "source": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
+      "recorded_at": "2026-12-08T19:36:31.461579+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Complete typed decision table, or UNDETERMINED untyped entries; no minimality/adoption.",
+      "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Complete typed decision table, or UNDETERMINED untyped entries; no minimality/adoption.",
+        "provenance": {
+          "type": "Joe directive prospective estimate, uncalibrated",
+          "ref": "lab/process/work-packets/datum-cost-table-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No numerical GU posterior change; multipliers1 are explicit no-update bookkeeping."
+      },
+      "registered_at": "2026-12-08T19:36:31.461579+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
     }
   ],
   "abandoned_attempts": [],
