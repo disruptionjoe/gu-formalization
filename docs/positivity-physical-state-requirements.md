@@ -323,3 +323,7 @@ Requirements(i)–(iii) remain separate obligations until one compatible constru
 ### Packet B correction and computed advance
 
 The prescribed John phase operator/domain is typed; its missing estimates are eligible mathematical work. B2 now proves the two algebraic profile rows have constant Jacobian12I everywhere, unique quadratic h(y), and a globally polynomial cubic6D reduced vector field in the fixed8D class. No all-amplitude periodicity, global-time existence or finite-strength spectral conclusion follows. B has used2/3 waves, forecast pending; B3 retains the original controlled native-transfer target. C still requires the common state representation.
+
+## Validated periodic endpoints, 2026-12-08
+
+[Final B3](../explorations/conditional-build/john-profile-validation-2026-12-08.md) certifies native periodic profiles at exact Fourier amplitudes.01 and.1, including every omitted harmonic, and insertion norms below26.599/351.475. This supplies quantitative prescribed-connection data at two points. It does not certify connected continuation, an exact old-amplitude bridge, full fermion spectrum, common backreaction or positivity/current. Packet B's original target is UNDETERMINED at its3-wave cap. Requirements(i)–(iii), C's common state representation and SOURCE status remain unresolved/unchanged; no norm or state is adopted.

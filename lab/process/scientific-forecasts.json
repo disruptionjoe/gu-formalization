@@ -1040,6 +1040,34 @@
       "test_granularity": "one preregistered typed dispatch; zero scientific credit",
       "disposition": "dispatch_stopped",
       "abandonment_reason": "Exact object/transfer gap in packet-bc-dispatch; retained with revival input."
+    },
+    {
+      "id": "john-profile-validation-2026-12-08",
+      "source": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "native-john-periodic-profile"
+      ],
+      "recorded_expected_delta": "Quantify periodic native John profiles over declared finite amplitude interval with residual/inverse/tail control.",
+      "recorded_actual_delta": "Endpoint subresult established, whole preregistered amplitude interval UNDETERMINED; no retrospective narrowing of forecast.",
+      "forecast_status": "prospective",
+      "test_granularity": "one final B3 quantitative profile wave",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "finite-strength-stability-dispatch-2026-12-08",
+      "source": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "native-full-spectrum-transfer"
+      ],
+      "recorded_expected_delta": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate.",
+      "recorded_actual_delta": "Full native finite-strength spectral target UNDETERMINED at cap3; point profiles do not establish branch/remainder transfer.",
+      "forecast_status": "prospective",
+      "test_granularity": "one Packet B target across3 waves, no additional scientific credit for scoring",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -1351,7 +1379,9 @@
       "scope": "Explicit sufficient finite-loss forced estimate on the owned resonant lattice, including descriptor contact terms."
     },
     "native-full-spectrum-transfer": {
-      "reported_attempt_ids": [],
+      "reported_attempt_ids": [
+        "finite-strength-stability-dispatch-2026-12-08"
+      ],
       "historical_total": null,
       "scope": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate."
     },
@@ -1363,7 +1393,9 @@
       "scope": "Positive state and invariant boundary class, minimal extra datum proved, exclusion, or missing map."
     },
     "native-john-periodic-profile": {
-      "reported_attempt_ids": [],
+      "reported_attempt_ids": [
+        "john-profile-validation-2026-12-08"
+      ],
       "historical_total": null,
       "scope": "Quantify periodic native John profiles over declared finite amplitude interval with residual/inverse/tail control."
     }
@@ -4380,12 +4412,12 @@
       "attempt_id": "finite-strength-stability-dispatch-2026-12-08",
       "source": "lab/process/work-packets/forcing-packet-dispatch-2026-12-08.md",
       "recorded_at": "2026-12-08T17:07:56.963409+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.585,
       "score_exclusion": null,
-      "attempt_status": "in_progress",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+      "result_ref": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
       "statement": "Finite-strength native instability certified, stabilized in class, or exact missing native estimate.",
       "condition": "Fixed class and dispatch gates in the linked preregistration; no substitute physical norm/domain.",
       "forecast": {
@@ -4411,7 +4443,7 @@
       "registered_at": "2026-12-08T17:07:56.963409+00:00",
       "attempt_count": 1,
       "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
-      "resolution_scope": "B2 global algebraic elimination established, original finite-strength packet target pending."
+      "resolution_scope": "Full native finite-strength spectral target UNDETERMINED at cap3; point profiles do not establish branch/remainder transfer."
     },
     {
       "id": "state-trace-domain-dispatch-2026-12-08",
@@ -4470,10 +4502,10 @@
       "attempt_id": "john-profile-validation-2026-12-08",
       "source": "lab/process/work-packets/john-profile-validation-2026-12-08.md",
       "recorded_at": "2026-12-08T17:22:59.488628+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.365,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
       "statement": "Quantify periodic native John profiles over declared finite amplitude interval with residual/inverse/tail control.",
@@ -4501,7 +4533,7 @@
       "registered_at": "2026-12-08T17:22:59.488628+00:00",
       "attempt_count": 1,
       "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
-      "resolution_scope": null
+      "resolution_scope": "Endpoint subresult established, whole preregistered amplitude interval UNDETERMINED; no retrospective narrowing of forecast."
     }
   ],
   "abandoned_attempts": [],

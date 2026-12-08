@@ -1,16 +1,17 @@
 {
-  "status": "B_active_after_exact_prerequisite_C_dispatch_stopped",
+  "status": "B_closed_at_cap3_U_C_dispatch_stopped",
   "basis": "0142ad0b3d5549e055719a93cb0053335287b690",
   "preregistration_commit": "b2b59588a",
-  "report": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+  "report": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
   "B": {
-    "outcome": "ESTABLISHED global algebraic elimination; original packet target UNDETERMINED/pending",
-    "gap": "Validated native full-phase spectral transfer on epsilon[.01,.1], including profile enclosure/remainder/contour resolvent; joint backreaction is a separate unowned realization.",
-    "waves_used": 2,
+    "outcome": "UNDETERMINED full spectral target; ESTABLISHED endpoint profiles and insertion bounds",
+    "gap": "Uncomputed connected epsilon interval and exact old parameter bridge; native fermion contour-resolvent/remainder; common backreaction separately unowned.",
+    "waves_used": 3,
     "wave_cap": 3,
-    "next": "B3 quantitative periodic continuation/shooting on explicit cubic6D flow, then native spectral-transfer bounds if achieved",
+    "next": "No fourth wave. Future investigation requires connected profile/coordinate continuation and full-phase spectral remainder/resolvent.",
     "dispatch_correction": "Prescribed operator/domain typed. Missing estimates remain eligible work. Joint backreaction is untyped.",
-    "computation_preregistration_commit": "3c8848631"
+    "computation_preregistration_commit": "3c8848631",
+    "completion_ref": "lab/process/john-profile-validation.json"
   },
   "C": {
     "outcome": "UNDETERMINED",
@@ -22,8 +23,9 @@
   "attempts_registered": 2,
   "source_effect": "none",
   "choice_budget_delta": 0,
-  "priority_effect": "none; B remains eligible for final bounded wave, C needs new common representation",
+  "priority_effect": "Order unchanged; B budget exhausted, C exact common representation gap; no automatic extension.",
   "counter_before": 300,
   "counter_after": 301,
-  "certificate": "lab/process/bet-mass-gap-forced-lattice-certificates.json"
+  "certificate": "lab/process/bet-mass-gap-forced-lattice-certificates.json",
+  "prior_report": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md"
 }

@@ -1,0 +1,29 @@
+{
+  "status": "complete_at_endpoint_scope_packet_U",
+  "basis": "87d613ab425ace16a1458eb72b0b28f6fd4552d9",
+  "preregistration_commit": "5ab95c9e0",
+  "target": "LB-CLASS",
+  "tier": "T2",
+  "report": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+  "actual_delta": "ESTABLISHED native periodic profiles at exact Fourier amplitudes.01 and.1, with infinite-tail contraction and insertion upper bounds26.599/351.475. Connected-interval and full native fermion spectral transfer UNDETERMINED; B cap3 closes.",
+  "counter_before": 301,
+  "counter_after": 302,
+  "LB_before": 181,
+  "LB_after": 182,
+  "B_waves_used": 3,
+  "B_wave_cap": 3,
+  "outcomes": {
+    "endpoint_profiles": "ESTABLISHED",
+    "whole_amplitude_interval": "UNDETERMINED",
+    "old_parameter_branch_identity": "UNDETERMINED",
+    "native_full_spectrum": "UNDETERMINED",
+    "physical_state_current": "UNDETERMINED"
+  },
+  "certificate": "lab/process/john-profile-validation-certificates.json",
+  "review": "lab/process/hostile-reviews/john-profile-validation-2026-12-08.md",
+  "choice_budget_delta": 0,
+  "source_effect": "none",
+  "scientific_ledger_effect": "none",
+  "bet_effect": "none",
+  "next": "Packet B exhausted without reset. New work would need connected profile/coordinate continuation and full-phase resolvent/remainder. C common representation remains unowned; no repeated reduced endpoint spectrum."
+}

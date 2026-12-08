@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Native endpoint profiles certified; Packet B closes
+
+[Final B3 result](explorations/conditional-build/john-profile-validation-2026-12-08.md): ESTABLISHED two periodic profiles at exact Fourier amplitudes.01 and.1, with infinite-tail contraction and native insertion upper bounds26.599/351.475. This is more than a small residual; the order16/.1 certificate fails and order32 passes. Connected-interval continuation, old finite-amplitude coordinate identity and full E1920 spectral transfer remain UNDETERMINED. Packet B closes at3/3 with original forecast U,.585; whole-interval profile diagnostic U,.365. Scientific301→302, LB181→182; bets unchanged, LC due at pre-increment303. No automatic B extension or repeated reduced endpoint spectrum. C remains0/3 with its common algebra/star/state-history-boundary gap; bank track remains separate. SOURCE grades, priorities and choice budget unchanged.
+
+Verification: final interval replay and internal T2 specialist agree on the two passes and retained lower-order failure. Program-focus, conditional-evidence, public-path hygiene, frontmatter and whitespace gates pass. The4 typed-carrier reds and5 routing labels are inherited; forecast validation retains6 old missing requirement registrations and a stale generated view. Otherwise registered forecasts validate, including B.585 and profile.365. No fully green repository claim.
+
 ## 2026-12-08 — Forced lattice budget and B/C dispatch
 
 [Due LC result](explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md): ESTABLISHED sufficient38-spatial-derivative residue estimate plus the owned time-derivative contact term for prescribed forcing. Nov28 already owned the reconstruction identity; this closes an explicit lattice-budget gap, not nonlinear error control. Scientific299→300; MASS20→21/24, other bets20/24; LB unchanged.
