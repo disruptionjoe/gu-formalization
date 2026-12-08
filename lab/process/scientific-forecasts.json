@@ -3817,6 +3817,46 @@
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
       "resolution_scope": "Declared leading amplitude flow mean-source bound/actual second jet only; no full PDE or physical transfer."
+    },
+    {
+      "id": "cw-finite-window-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "quantitative-coefficient-readout",
+      "attempt_id": "cw-finite-window-2026-12-08",
+      "source": "lab/process/work-packets/cw-finite-window-2026-12-08.md",
+      "recorded_at": "2026-12-08T15:33:04.895130+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/cw-finite-window-2026-12-08.md",
+      "statement": "The actual homogeneous CW-shell vertex admits an explicit finite-window lower readout bound on the whole baseline growing cluster and a nonzero waveform margin.",
+      "condition": "Native completed O8 coefficient evolution, no physical detector or PDE transfer.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The actual homogeneous CW-shell vertex admits an explicit finite-window lower readout bound on the whole baseline growing cluster and a nonzero waveform margin.",
+        "provenance": {
+          "type": "lead planning judgment before computation",
+          "ref": "lab/process/work-packets/cw-finite-window-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T15:33:04.895130+00:00",
+      "attempt_count": 2,
+      "attempt_scope": "Registered quantitative readout questions; named CW finite-window attempt1; historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
