@@ -1,0 +1,89 @@
+{
+  "header": {
+    "generated": true,
+    "hand_editable": false,
+    "generator": "tool3-acceptance-1.0",
+    "basis_commit": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+    "source_files": [
+      "scripts/process_lint.py",
+      "scripts/verified_probes.py",
+      "scripts/reproduce_all.py",
+      "scripts/verify-manifest.json",
+      "tests/process-tools/test_process_lint.py",
+      "tests/process-tools/test_verified_probes.py"
+    ],
+    "source_hashes": {
+      "scripts/process_lint.py": "b682add650820ea7047f1f67b82c390b1a45fd0431a68342f70ede6c83d74e8b",
+      "scripts/verified_probes.py": "4e4cf29fc9d68c69802824017b0c863b6bffcb0ad16c415289220933b68846fa",
+      "scripts/reproduce_all.py": "ddc63903bf96e109660e8745bafa73a6144cd23dfa1807e30ec43e614f9f5589",
+      "scripts/verify-manifest.json": "c41f37b2f2c7b17eebf293cd4b4394b0c5815fab85d43c87f8b313830cda91da"
+    }
+  },
+  "deliberate_branch_violations": [
+    {
+      "branch": "violation/no-prereg",
+      "base": "ec69e9f1dfed84d5224652cc0969db0e2f59fb26",
+      "result_commit": "78b5c1581343523d442fad5d17bb72b01ee2bf84",
+      "codes": [
+        "PREREG_ORDER"
+      ],
+      "caught": true,
+      "cleanup": "Temporary repository removed after test"
+    },
+    {
+      "branch": "violation/no-typed-block",
+      "base": "ec69e9f1dfed84d5224652cc0969db0e2f59fb26",
+      "result_commit": "ebda19b32b598e346b1c0dc21eea437f8638bb2e",
+      "codes": [
+        "TYPED_OBJECTS"
+      ],
+      "caught": true,
+      "cleanup": "Temporary repository removed after test"
+    },
+    {
+      "branch": "violation/posthoc-forecast",
+      "base": "ec69e9f1dfed84d5224652cc0969db0e2f59fb26",
+      "result_commit": "4ea476859f1b3988b239cde3c17bdb81ecb2e2ed",
+      "codes": [
+        "PREREG_ORDER"
+      ],
+      "caught": true,
+      "cleanup": "Temporary repository removed after test"
+    }
+  ],
+  "self_tests": {
+    "count": 29,
+    "status": "PASS",
+    "fixture_only": true,
+    "command": "python -m unittest discover -s tests/process-tools -v"
+  },
+  "native_lint": {
+    "checked_results": [
+      "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "explorations/conditional-build/invariant-measure-2026-12-08.md"
+    ],
+    "errors": 0,
+    "warnings": [
+      {
+        "code": "WORDING_REVIEW",
+        "path": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+        "message": "line 86: inspect absence/overclaim wording; lexical warning only",
+        "severity": "warning"
+      }
+    ]
+  },
+  "cache_acceptance": {
+    "first_executed": 1,
+    "second_executed": 0,
+    "second_cache_hits": 1,
+    "full_executed": 1
+  },
+  "protected_science": "No scientific input or certificate bytes changed; repository diff contains admitted process/tool/generated paths only.",
+  "limitations": [
+    "New conditional-build result chronology only, plus explicitly named directive outputs.",
+    "Commit order does not prove calculation time or semantic criteria immutability.",
+    "Legacy reproduce_all defaults can mutate; new verified mode never falls back to them.",
+    "One safe native manifest entry initially; Lean/dynamic imports unregistered and unsupported.",
+    "Manifest completeness/read-only behavior and package installation integrity are reviewed assumptions; runner is not a sandbox."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "generated": true,
+  "hand_editable": false,
+  "tool": "process_lint",
+  "version": "1.0",
+  "basis": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
+  "head": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+  "mode": "committed-range",
+  "sources": [
+    "lab/process/scientific-forecasts.json",
+    "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+    "explorations/conditional-build/invariant-measure-2026-12-08.md"
+  ],
+  "source_hashes": {
+    "lab/process/scientific-forecasts.json": "4bd41780dbe53e606524b6a0631a04f6c41ef9b10e1d0e9be6990cd867e4d5b4",
+    "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md": "9998760d3e27e797f44986a8a0fec02e98d49fc25b72858d4bcddd0a3f51aa36",
+    "explorations/conditional-build/invariant-measure-2026-12-08.md": "d096203db856cf09630e5ddb3fc9c700e716ad3ba1588a9d188a7d1a3005f5ca"
+  },
+  "checked_results": [
+    "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+    "explorations/conditional-build/invariant-measure-2026-12-08.md"
+  ],
+  "issues": [
+    {
+      "code": "WORDING_REVIEW",
+      "path": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "message": "line 86: inspect absence/overclaim wording; lexical warning only",
+      "severity": "warning"
+    }
+  ],
+  "ok": true,
+  "ceiling": "Record chronology and structural syntax only; no scientific acceptance, actual execution timing or complete global governance audit. Existing debt is not silently cleared."
+}

@@ -1,0 +1,204 @@
+{
+  "header": {
+    "generated": true,
+    "hand_editable": false,
+    "generator": "tool3-acceptance-1.0",
+    "basis_commit": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+    "source_files": [
+      "scripts/process_lint.py",
+      "scripts/verified_probes.py",
+      "scripts/reproduce_all.py",
+      "scripts/verify-manifest.json",
+      "tests/process-tools/test_process_lint.py",
+      "tests/process-tools/test_verified_probes.py"
+    ],
+    "source_hashes": {
+      "scripts/process_lint.py": "b682add650820ea7047f1f67b82c390b1a45fd0431a68342f70ede6c83d74e8b",
+      "scripts/verified_probes.py": "4e4cf29fc9d68c69802824017b0c863b6bffcb0ad16c415289220933b68846fa",
+      "scripts/reproduce_all.py": "ddc63903bf96e109660e8745bafa73a6144cd23dfa1807e30ec43e614f9f5589",
+      "scripts/verify-manifest.json": "c41f37b2f2c7b17eebf293cd4b4394b0c5815fab85d43c87f8b313830cda91da"
+    }
+  },
+  "sequence": {
+    "first_incremental": {
+      "generated": true,
+      "hand_editable": false,
+      "tool": "verified_probes",
+      "version": "1.0",
+      "basis": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+      "manifest": "scripts/verify-manifest.json",
+      "results": [
+        {
+          "input_hashes": {
+            "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md": "39e04b3a7a1c164520714a5b0e3cccba915337e5b7d02e497ae317ed40e1713e",
+            "lab/process/cosmology-tensor-error-certificates.json": "8710e5a1748057a2f058508c9bc55c37cb0557cec9555270da2dc66c1dd21cd4",
+            "lab/process/cosmology-tensor-taylor-certificates.json": "fec2eeb0f8f039c7ab8a94cdd18b192507c977165527aa1076b44684e0f7b28f",
+            "lab/process/cosmology-validity-certificates.json": "5953d45e1665d6d72a657ba410b0bb24048827d351da01fc84a6c34e6cd07f87",
+            "tests/program-focus/cosmology_tensor_error_probe.py": "f020d5d92be3c9843729fe2b20ae21590339de5c8a0dfc6466a4622cf908c384",
+            "tests/program-focus/cosmology_tensor_taylor_probe.py": "23bcd44008cc160cd17d4068375bcfb20b69378c9b2767fdc1c06eaafcc20a09"
+          },
+          "runtime": {
+            "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+            "executable_sha256": "b502cb4c5b46b8d4192ec6bcb600ce8922f1afc396fcf646e8765c6eba74a0bf",
+            "implementation": "CPython",
+            "platform": "macOS-26.7-arm64-arm-64bit-Mach-O",
+            "machine": "arm64",
+            "packages": {
+              "sympy": "1.14.0",
+              "mpmath": "1.3.0"
+            },
+            "environment": {
+              "PYTHONDONTWRITEBYTECODE": "1",
+              "PYTHONHASHSEED": "0",
+              "OPENBLAS_NUM_THREADS": "1",
+              "OMP_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1"
+            }
+          },
+          "id": "cosmology-tensor-taylor",
+          "status": "PASS",
+          "freshly_executed": true,
+          "key": "05214d0b17101d9ca2e82c51fbec0fc0f2a7575686f267d7ba1baed287d1375a",
+          "seconds": 0.35250779148191214,
+          "sources": [
+            "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+            "lab/process/cosmology-tensor-error-certificates.json",
+            "lab/process/cosmology-tensor-taylor-certificates.json",
+            "lab/process/cosmology-validity-certificates.json",
+            "tests/program-focus/cosmology_tensor_error_probe.py",
+            "tests/program-focus/cosmology_tensor_taylor_probe.py"
+          ],
+          "output_tail": "{\"checks\": 14, \"bounds\": {\"M_scaled_norm\": 9, \"B1_norm\": 1, \"half_second_delta_derivative_norm\": 1, \"approx_background_Taylor_error_C4\": \"9000001/3200000\", \"total_error\": \"2275/8*abs(epsilon)^3+C4*epsilon^4, times scaled initial norm\", \"uniform_C3\": \"910009000001/3200000000\", \"maximum_error_for_unit_initial_norm\": \"910009000001/3200000000000000000\"}}\n",
+          "inconsistent_observed_statuses": false,
+          "observed_runs_same_key": 1
+        }
+      ],
+      "ok": true,
+      "fresh_count": 1,
+      "cache_hit_count": 0,
+      "ceiling": "Declared verify-only contracts and runtime/package identities. Cached success is not fresh verification; no scientific grade or dependency-completeness proof. Manifest execution is trusted, not sandboxed."
+    },
+    "second_incremental": {
+      "generated": true,
+      "hand_editable": false,
+      "tool": "verified_probes",
+      "version": "1.0",
+      "basis": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+      "manifest": "scripts/verify-manifest.json",
+      "results": [
+        {
+          "input_hashes": {
+            "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md": "39e04b3a7a1c164520714a5b0e3cccba915337e5b7d02e497ae317ed40e1713e",
+            "lab/process/cosmology-tensor-error-certificates.json": "8710e5a1748057a2f058508c9bc55c37cb0557cec9555270da2dc66c1dd21cd4",
+            "lab/process/cosmology-tensor-taylor-certificates.json": "fec2eeb0f8f039c7ab8a94cdd18b192507c977165527aa1076b44684e0f7b28f",
+            "lab/process/cosmology-validity-certificates.json": "5953d45e1665d6d72a657ba410b0bb24048827d351da01fc84a6c34e6cd07f87",
+            "tests/program-focus/cosmology_tensor_error_probe.py": "f020d5d92be3c9843729fe2b20ae21590339de5c8a0dfc6466a4622cf908c384",
+            "tests/program-focus/cosmology_tensor_taylor_probe.py": "23bcd44008cc160cd17d4068375bcfb20b69378c9b2767fdc1c06eaafcc20a09"
+          },
+          "runtime": {
+            "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+            "executable_sha256": "b502cb4c5b46b8d4192ec6bcb600ce8922f1afc396fcf646e8765c6eba74a0bf",
+            "implementation": "CPython",
+            "platform": "macOS-26.7-arm64-arm-64bit-Mach-O",
+            "machine": "arm64",
+            "packages": {
+              "sympy": "1.14.0",
+              "mpmath": "1.3.0"
+            },
+            "environment": {
+              "PYTHONDONTWRITEBYTECODE": "1",
+              "PYTHONHASHSEED": "0",
+              "OPENBLAS_NUM_THREADS": "1",
+              "OMP_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1"
+            }
+          },
+          "id": "cosmology-tensor-taylor",
+          "status": "CACHED_PASS",
+          "freshly_executed": false,
+          "key": "05214d0b17101d9ca2e82c51fbec0fc0f2a7575686f267d7ba1baed287d1375a",
+          "seconds": 0,
+          "prior_seconds": 0.35250779148191214,
+          "receipt_sha256": "dbb96555ef81cfbd274c7645dfbfd28cef74b0461d5638a9a86d4a0520843ce1",
+          "sources": [
+            "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+            "lab/process/cosmology-tensor-error-certificates.json",
+            "lab/process/cosmology-tensor-taylor-certificates.json",
+            "lab/process/cosmology-validity-certificates.json",
+            "tests/program-focus/cosmology_tensor_error_probe.py",
+            "tests/program-focus/cosmology_tensor_taylor_probe.py"
+          ]
+        }
+      ],
+      "ok": true,
+      "fresh_count": 0,
+      "cache_hit_count": 1,
+      "ceiling": "Declared verify-only contracts and runtime/package identities. Cached success is not fresh verification; no scientific grade or dependency-completeness proof. Manifest execution is trusted, not sandboxed."
+    },
+    "full_fresh": {
+      "generated": true,
+      "hand_editable": false,
+      "tool": "verified_probes",
+      "version": "1.0",
+      "basis": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+      "manifest": "scripts/verify-manifest.json",
+      "results": [
+        {
+          "input_hashes": {
+            "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md": "39e04b3a7a1c164520714a5b0e3cccba915337e5b7d02e497ae317ed40e1713e",
+            "lab/process/cosmology-tensor-error-certificates.json": "8710e5a1748057a2f058508c9bc55c37cb0557cec9555270da2dc66c1dd21cd4",
+            "lab/process/cosmology-tensor-taylor-certificates.json": "fec2eeb0f8f039c7ab8a94cdd18b192507c977165527aa1076b44684e0f7b28f",
+            "lab/process/cosmology-validity-certificates.json": "5953d45e1665d6d72a657ba410b0bb24048827d351da01fc84a6c34e6cd07f87",
+            "tests/program-focus/cosmology_tensor_error_probe.py": "f020d5d92be3c9843729fe2b20ae21590339de5c8a0dfc6466a4622cf908c384",
+            "tests/program-focus/cosmology_tensor_taylor_probe.py": "23bcd44008cc160cd17d4068375bcfb20b69378c9b2767fdc1c06eaafcc20a09"
+          },
+          "runtime": {
+            "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+            "executable_sha256": "b502cb4c5b46b8d4192ec6bcb600ce8922f1afc396fcf646e8765c6eba74a0bf",
+            "implementation": "CPython",
+            "platform": "macOS-26.7-arm64-arm-64bit-Mach-O",
+            "machine": "arm64",
+            "packages": {
+              "sympy": "1.14.0",
+              "mpmath": "1.3.0"
+            },
+            "environment": {
+              "PYTHONDONTWRITEBYTECODE": "1",
+              "PYTHONHASHSEED": "0",
+              "OPENBLAS_NUM_THREADS": "1",
+              "OMP_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1"
+            }
+          },
+          "id": "cosmology-tensor-taylor",
+          "status": "PASS",
+          "freshly_executed": true,
+          "key": "05214d0b17101d9ca2e82c51fbec0fc0f2a7575686f267d7ba1baed287d1375a",
+          "seconds": 0.25717420782893896,
+          "sources": [
+            "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+            "lab/process/cosmology-tensor-error-certificates.json",
+            "lab/process/cosmology-tensor-taylor-certificates.json",
+            "lab/process/cosmology-validity-certificates.json",
+            "tests/program-focus/cosmology_tensor_error_probe.py",
+            "tests/program-focus/cosmology_tensor_taylor_probe.py"
+          ],
+          "output_tail": "{\"checks\": 14, \"bounds\": {\"M_scaled_norm\": 9, \"B1_norm\": 1, \"half_second_delta_derivative_norm\": 1, \"approx_background_Taylor_error_C4\": \"9000001/3200000\", \"total_error\": \"2275/8*abs(epsilon)^3+C4*epsilon^4, times scaled initial norm\", \"uniform_C3\": \"910009000001/3200000000\", \"maximum_error_for_unit_initial_norm\": \"910009000001/3200000000000000000\"}}\n",
+          "inconsistent_observed_statuses": false,
+          "observed_runs_same_key": 2
+        }
+      ],
+      "ok": true,
+      "fresh_count": 1,
+      "cache_hit_count": 0,
+      "ceiling": "Declared verify-only contracts and runtime/package identities. Cached success is not fresh verification; no scientific grade or dependency-completeness proof. Manifest execution is trusted, not sandboxed."
+    }
+  },
+  "runtime_seconds": {
+    "first_probe": 0.35250779148191214,
+    "cache_probe_execution": 0,
+    "full_probe": 0.25717420782893896
+  },
+  "observed_flaky_native_probes": [],
+  "flakiness_scope": "Two fresh passes for one native verifier, not proof of determinism; fixture deliberately alternating outcomes is detected by repeated same-key fresh runs. Cache hit itself performs no flakiness experiment."
+}

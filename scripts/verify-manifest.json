@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "probes": [
+    {
+      "id": "cosmology-tensor-taylor",
+      "script": "tests/program-focus/cosmology_tensor_taylor_probe.py",
+      "args": ["--verify"],
+      "cwd": ".",
+      "inputs": [
+        "tests/program-focus/cosmology_tensor_taylor_probe.py",
+        "tests/program-focus/cosmology_tensor_error_probe.py",
+        "lab/process/cosmology-tensor-error-certificates.json",
+        "lab/process/cosmology-validity-certificates.json",
+        "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md"
+      ],
+      "certificates": ["lab/process/cosmology-tensor-taylor-certificates.json"],
+      "packages": ["sympy", "mpmath"],
+      "toolchain_inputs": [],
+      "read_only": true,
+      "dependencies_complete": true
+    }
+  ]
+}

@@ -206,7 +206,25 @@ def main(argv=None):
                          "runs when untracked work-in-progress exists under tests/")
     ap.add_argument("-k", dest="filter", default=None,
                     help="only run certs whose repository-relative slash path contains this substring")
+    ap.add_argument("--verified-manifest", help="Explicit safe verifier manifest; bypass legacy discovery")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--incremental", action="store_true")
+    mode.add_argument("--fresh", action="store_true")
+    mode.add_argument("--full", action="store_true", help="Freshly replay every declared safe verifier")
+    ap.add_argument("--probe", action="append", help="Exact declared verifier ID")
     args = ap.parse_args(argv)
+    if args.verified_manifest:
+        if args.quick or args.tracked_only or args.filter or args.list_only:
+            ap.error("verified mode does not use legacy discovery/filter/list options")
+        import verified_probes
+        forwarded = ["--root", REPO_ROOT, "--manifest", args.verified_manifest,
+                     "--timeout", str(args.timeout)]
+        for flag in ("incremental", "fresh", "full"):
+            if getattr(args, flag): forwarded.append("--" + flag)
+        for probe in args.probe or []: forwarded += ["--probe", probe]
+        return verified_probes.main(forwarded)
+    if args.incremental or args.fresh or args.full or args.probe:
+        ap.error("verified-mode options require --verified-manifest")
 
     roots = [TESTS_DIR] if args.quick else [TESTS_DIR] + PAPER_CERT_DIRS
     certs = discover(roots, tracked_only=args.tracked_only)
