@@ -31,3 +31,9 @@ A is UNDETERMINED for a common source-to-held selection rule. No source-selected
 ## Common-representation specification (directed T3 audit)
 
 [Executable contract](../../../docs/packet-c-common-representation.md) distinguishes pointwise readout functions, coefficient endomorphisms and boundary functions. Positive evaluation states alone do not select histories. It gives exact null-descent, inherited-pairing, maximal-isotropy, branch, dynamics and current obligations for a common linearized realization. Existing native bridge remains UNDETERMINED; C stays at0/3, no new scientific attempt or rescore. This is an implementation contract for a future owned candidate, not revival by an auxiliary algebra.
+
+## Candidate wave 1 — literal connection-sharp transfer
+
+After the directed specification and Joe Go, [preregistered candidate](connection-sharp-state-2026-12-08.md) tests the full unital K95 coefficient Clifford algebra and its full even subalgebra, with primary-minus sharp as proposed observable star. [Result](../../../explorations/conditional-build/connection-sharp-state-2026-12-08.md): RULED OUT normalized positive state, from exact a# a=−1 witnesses; T1 exact probe, conditional Lean and three internal reviews. This is a declared reconstruction test, not an owned physical identification. No r/tau is invented after this early failure.
+
+C now consumes1/3 candidate waves, not zero; the preceding0/3 dispatch/specification statements are historical. The joint native representation remains UNDETERMINED. Candidate forecast resolves R,.0062; original C dispatch score is unchanged. No automatic replacement star/algebra or budget reset. Scientific302→303, LB182→183; next regular slot LC. B3/3, bets, grades and choices unchanged.

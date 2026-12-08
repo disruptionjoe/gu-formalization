@@ -1,5 +1,5 @@
 {
-  "status": "B_closed_at_cap3_U_C_dispatch_stopped",
+  "status": "B_closed_at_cap3_U_C_candidate1_excluded_joint_U",
   "basis": "0142ad0b3d5549e055719a93cb0053335287b690",
   "preregistration_commit": "b2b59588a",
   "report": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
@@ -14,12 +14,13 @@
     "completion_ref": "lab/process/john-profile-validation.json"
   },
   "C": {
-    "outcome": "UNDETERMINED",
+    "outcome": "UNDETERMINED joint native representation; literal full/even connection-sharp candidate RULED OUT",
     "gap": "Common owned observable product/involution and state representation on H6 into the same history and boundary carrier.",
-    "waves_used": 0,
+    "waves_used": 1,
     "wave_cap": 3,
     "interface_specification": "docs/packet-c-common-representation.md",
-    "next_gate": "Supply owned algebra/star/state, r and same-action trace tau; verify null-kernel descent and isotropy before a large cone search. No physical representation adopted."
+    "next_gate": "Owned smaller physical observable algebra/adjoint and state-history-boundary realization. No automatic substitute candidate.",
+    "candidate1": "lab/process/connection-sharp-state.json"
   },
   "scientific_counter_delta": 1,
   "attempts_registered": 2,

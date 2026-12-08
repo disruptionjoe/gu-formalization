@@ -128,3 +128,7 @@ Packet B stays closed3/3; C remains dispatch-UNDETERMINED at0/3, with a sharper 
 ## Verification and limits
 
 All13 exact elementary controls pass. Internal read-only mathematical review accepted the corrected specification; adjoint-domain equality is not assumed and null descent explicitly depends on the candidate state. Program-focus, conditional-evidence, frontmatter and changed-public-path checks pass. The global typed audit retains four pre-existing red artifacts; routing retains five inherited unclassified entries. No new scoped defect is introduced and no repository-wide green claim is made. No Lean certificate or native positive-state computation is claimed.
+
+## Later candidate test, 2026-12-08
+
+The preceding0/3 disposition is the historical specification stage. [Literal connection-sharp candidate](../explorations/conditional-build/connection-sharp-state-2026-12-08.md) now consumes C wave1: normalized positive states are RULED OUT on that declared full/even coefficient algebra. This is not the physical observable algebra being established or excluded. The common representation contract remains open; a smaller derived observable algebra or different physical adjoint is not selected by the result.

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 182,
+      "runs": 183,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 302,
+    "count": 303,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9714,5 +9714,10 @@
     "evidence": "lab/process/john-profile-validation.json",
     "actual_delta": "ESTABLISHED native periodic profiles at exact Fourier amplitudes.01 and.1, with infinite-tail contraction and insertion upper bounds26.599/351.475. Connected-interval and full native fermion spectral transfer UNDETERMINED; B cap3 closes.",
     "effect": "B3 prerequisite certificate only; no scientific claim-row change."
+  },
+  "connection_sharp_state_2026_12_08": {
+    "evidence": "lab/process/connection-sharp-state.json",
+    "actual_delta": "RULED OUT normalized positive state for the declared full/even K95 Clifford coefficient algebra with primary-minus connection sharp as observable star; native physical algebra, current and boundary map remain UNDETERMINED.",
+    "effect": "Candidate-only T1 exclusion; no scientific ledger or matrix-cell verdict change."
   }
 }

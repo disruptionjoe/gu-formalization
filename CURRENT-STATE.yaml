@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 6825fb6e978c56f81ec5e2e2a73da8fee3185338
+revision_basis: 8319ae8db193e36025a1fced09080889eaddf23b
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5662,6 +5662,13 @@ john_profile_validation_2026_12_08:
   scientific_counter: 302
   status: endpoint profiles ESTABLISHED; full Packet B target UNDETERMINED at cap3
   next: no fourth B wave; C common representation gap remains; LC due at pre-increment303
+  source_grade_effect: none
+
+connection_sharp_state_2026_12_08:
+  evidence: lab/process/connection-sharp-state.json
+  scientific_counter: 303
+  status: literal full/even connection-sharp state candidate RULED OUT; common physical construction UNDETERMINED
+  next: LC due now; C1/3 used, no automatic substitute algebra or adjoint
   source_grade_effect: none
 
 purpose: >-

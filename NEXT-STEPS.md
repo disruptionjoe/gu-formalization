@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-08 — Connection sharp fails as full observable star
+
+[Candidate result](explorations/conditional-build/connection-sharp-state-2026-12-08.md): RULED OUT normalized positive state on the declared full/even K95 coefficient Clifford algebra with primary-minus connection sharp. Exact odd and even witnesses give a# a=−1; conditional Lean proof and three independent internal reviews. No physical observable algebra or boundary map is thereby identified, and the computational-dagger positive control is not adopted. C candidate1/3; joint physical construction remains UNDETERMINED. Scientific302→303, LB182→183; next regular slot LC. Original C forecast retained, new candidate R score.0062. B3/3, bets, SOURCE/ledger/pillar grades, priorities and choice budget unchanged.
+
 ## 2026-12-08 — Packet C common representation specified
 
 [Interface contract](docs/packet-c-common-representation.md): exact obligations now distinguish a positive algebra state from a physical history and boundary realization. Thirteen elementary rational controls check null descent, inherited pairing, isotropy, radical/maximality and invariance. These are specification controls, not native GU proofs. C remains UNDETERMINED at0/3; B stays closed3/3. No new scientific attempt, forecast rescore, count, grade, choice or priority change; count302 and LC due303 remain. Next discriminator: an owned algebra/star/state with realization and same-action trace, tested for null descent and boundary flux before a large cone search.

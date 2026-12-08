@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "scope": "declared full/even K95 coefficient Clifford algebra with primary-minus star; not native physical observable identification",
+  "checks": [
+    "all 16384 native blade squares match independent word reduction",
+    "full trace Gram has 8192 positive and 8192 negative blades",
+    "even trace Gram has 4096 positive and 4096 negative blades",
+    "computational dagger control all blade norms positive",
+    "sharp reverses all 196 generator products",
+    "gamma4 square is +1",
+    "gamma4 is sharp-skew",
+    "gamma4 sharp square is -1",
+    "gamma4_gamma10 square is +1",
+    "gamma4_gamma10 is sharp-skew",
+    "gamma4_gamma10 sharp square is -1",
+    "positive rescaling cannot repair odd witness",
+    "positive rescaling cannot repair even witness"
+  ],
+  "witnesses": [
+    {
+      "name": "gamma4",
+      "blade_mask": 16,
+      "degree": 1,
+      "square": "1",
+      "sharp_sign": -1,
+      "sharp_square": "-1"
+    },
+    {
+      "name": "gamma4_gamma10",
+      "blade_mask": 1040,
+      "degree": 2,
+      "square": "1",
+      "sharp_sign": -1,
+      "sharp_square": "-1"
+    }
+  ],
+  "trace_gram_counts": {
+    "full_positive": 8192,
+    "full_negative": 8192,
+    "even_positive": 4096,
+    "even_negative": 4096
+  },
+  "dependencies": {
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "explorations/conditional-build/native-john-real-form-2026-12-03.md": "013e0e85b8cfd8fa9efa883669f20bf1dfc4ab47ed7019f137487d7f742dfbe3"
+  },
+  "positive_control": "scalar coefficient trace for computational dagger has diagonal Gram identity; not adopted as physical star",
+  "does_not_claim": [
+    "a physical observable algebra",
+    "state-history-boundary transfer",
+    "positivity for every subalgebra",
+    "SOURCE GU exclusion"
+  ]
+}
