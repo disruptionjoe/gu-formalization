@@ -1,0 +1,28 @@
+{
+  "status": "complete_at_scope",
+  "basis": "f31165ffec99a5213f070d0b8ec79a8aa5175dde",
+  "preregistration_commit": "d931cad87",
+  "criteria": "lab/process/work-packets/record-horizon-2026-12-07.md",
+  "target": "LB-CLASS",
+  "tier": "T2",
+  "counter_before": 290,
+  "counter_after": 291,
+  "result_ref": "explorations/conditional-build/record-horizon-2026-12-07.md",
+  "outcomes": {
+    "uniform_initial_F_horizon": "RULED OUT on fixed unit-difference Wiener class at accuracy1/100; exact native high-frequency kernel witness and bounded full-lower remainder",
+    "derivative_control": "ESTABLISHED sufficient bound, e.g. <3/1000 output ambiguity for t<=1e-6, difference gradient<=1, |omega|<=2, actual insertion norm<=1",
+    "physical_admission_detector": "UNDETERMINED",
+    "computational_irreducibility": "UNDETERMINED; not tested"
+  },
+  "verification": {
+    "certificate": "lab/process/record-horizon-certificates.json",
+    "review": "lab/process/hostile-reviews/record-horizon-2026-12-07.md",
+    "Lean": "no new formalization; exact sparse checks and reviewed written analytic proof"
+  },
+  "scientific_effect": "Refines record-kernel failure into a quantitative distinction between fixed-data continuity and lack of uniform initial-record prediction. Gradient control supplies one sufficient resource; no necessity of hard cutoff. No dynamical-instability inference.",
+  "choice_budget_delta": 0,
+  "source_effect": "none",
+  "ledger_grade_effect": "none",
+  "priority_effect": "unchanged",
+  "next": "Due scheduled LC at291. Any later record test should use a richer owned record or owned regularity/admission input, rather than repeat unrestricted F kernel failure."
+}

@@ -24,3 +24,7 @@ Forecast E/R/U=.15/.65/.20, predicted RULED OUT; multiclass Brier scored on this
 ## Scope of learning
 
 The Wolfram observer/computation framing motivates asking what a fixed record loses. This test cannot establish computational irreducibility, quantum measurement, physical causality or positivity. It separates fixed-input continuity from uniform control over a large class. The derivative control tests one sufficient extra resource, not the necessity of a hard band limit.
+
+## Disposition
+
+RULED OUT the preregistered uniform initial-F horizon; exact native witness persists under the full bounded lower perturbation. ESTABLISHED the fixed derivative diagnostic's sufficient bound. No threshold, class or criterion changed; a guessed native coefficient was corrected from1 to3/2 after the initial assertion stopped. Named attempt1, Brier .185. [Result](../../../explorations/conditional-build/record-horizon-2026-12-07.md). Counter290→291; scheduled LC next.

@@ -802,6 +802,20 @@
       "test_granularity": "named stage",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "record-horizon-2026-12-07",
+      "source": "explorations/conditional-build/record-horizon-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "uniform-record-predictability"
+      ],
+      "recorded_expected_delta": "A positive uniform F-record prediction horizon exists at accuracy1/100 on the fixed unit-difference Wiener class.",
+      "recorded_actual_delta": "Fixed initial F record on preregistered unit-difference Wiener class only; physical prediction, richer records, memory and admitted domains not adjudicated.",
+      "forecast_status": "prospective",
+      "test_granularity": "one named uniform-horizon test with fixed derivative diagnostic",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3441,10 +3455,10 @@
       "attempt_id": "record-horizon-2026-12-07",
       "source": "lab/process/work-packets/record-horizon-2026-12-07.md",
       "recorded_at": "2026-12-08T03:50:25.351512+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.185,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/record-horizon-2026-12-07.md",
       "statement": "A positive uniform F-record prediction horizon exists at accuracy1/100 on the fixed unit-difference Wiener class.",
@@ -3472,7 +3486,7 @@
       "registered_at": "2026-12-08T03:50:25.351512+00:00",
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Fixed initial F record on preregistered unit-difference Wiener class only; physical prediction, richer records, memory and admitted domains not adjudicated."
     }
   ],
   "abandoned_attempts": [],

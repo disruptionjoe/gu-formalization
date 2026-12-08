@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "checks": [
+    "native slot4 weight2",
+    "native P square37I",
+    "fixed F erases normal slot4",
+    "base principal cannot expose slot4",
+    "normal principal exposes gamma0",
+    "exact phase exposure coefficient",
+    "gamma0 is unit normalized single blade",
+    "F l1 upper5",
+    "P l1 upper40",
+    "native full lower bound73",
+    "projector equivalence yields K560",
+    "normalized witness L exceeds1over6",
+    "two characteristic phases give sine",
+    "bounded perturbation transport error identity",
+    "regularity control bound below3over1000",
+    "same-record separation exceeds twice eta at witness times",
+    "phase speed control below16",
+    "reused norm owner matches recomputation",
+    "predecessor probe hash unchanged",
+    "all reused native dependency hashes unchanged"
+  ],
+  "native": {
+    "FZ4": "0",
+    "FN1Z4": "0",
+    "FN4Z4": "3 gamma0/2",
+    "FPZ4": "9 sqrt(2) gamma0",
+    "F_l1_upper": 5,
+    "P_l1_upper": 40,
+    "A_l1_upper": 73,
+    "K": 560,
+    "witness_scale": "3/23",
+    "transport_separation": "27 sqrt(2)/(23 sqrt(37))",
+    "separation_lower": "1/6",
+    "regularity_example": {
+      "difference_gradient_upper": 1,
+      "omega_absolute_upper": 2,
+      "insertion_norm_upper": 1,
+      "time_upper": "1/1000000",
+      "output_bound_exact_upper": "36061939/12492987500",
+      "output_bound_strict_upper": "3/1000",
+      "physical_units": "not calibrated"
+    }
+  },
+  "formulas": {
+    "ambiguity": "sup_{Fh=0, ||h||_X<=1} ||F U(t)h||_W",
+    "witness": "h_n(theta)=exp(i n theta)(3/23) Z4 v0, |v0|_1=1",
+    "times": "pi/(2 n |omega| sqrt(37))",
+    "full_lower_remainder": "5(exp((560+v)t)-1)",
+    "regularity_bound": "5(|omega|(1+sqrt(37)) B t+exp((560+v)t)-1)",
+    "scope": "Fixed exact nonlinear prescribed connection; full complex E1920 phase class. No common coupled physical state, detector, or uniform epsilon endpoint."
+  },
+  "probe_sha256": "2434aa60cb35c1ef30bbc3b0d68fd4cf8b2b55386c62478d7d711d405ac6e7ae",
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/john_transfer_probe.py": "2b5fbac87e3f84635ddc1aed919cb67b172ce40a9d643a97d15aa859277b78ab",
+    "lab/process/john-transfer-certificates.json": "12d5e88d994d1036aad721eb9fd209d42da26a7e72a157dc0d12af543e1225e8",
+    "explorations/conditional-build/john-transfer-domain-2026-12-07.md": "587e6baca3a0c54640e3abb781c4f2b87ce585b06eafacee8224da042279507f",
+    "explorations/conditional-build/john-transfer-bounds-2026-12-07.md": "5fc711a5bc9e404c1cdc67fb5c9f8b5599e0b27bc22846183cbf31f99e54ac88"
+  }
+}

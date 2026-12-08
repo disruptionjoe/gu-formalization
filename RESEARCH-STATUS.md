@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-07 — Fixed-record prediction horizon
+
+[Record-horizon result](explorations/conditional-build/record-horizon-2026-12-07.md): RULED OUT a positive uniform initial-F prediction horizon on the full unit-difference Wiener class, using an exact hidden high-frequency witness under the full John phase evolution. ESTABLISHED a sufficient horizon with a predeclared derivative cap. This is loss of uniform record predictability, not dynamical instability or a physical detector result. [Evidence](lab/process/record-horizon.json); counter290→291, LB173→174. Scheduled LC is next. No SOURCE, ledger-grade, pillar, priority or choice change.
+
 ## 2026-12-07 — Full-phase John finite-time transfer and tensor error
 
 [Domain](explorations/conditional-build/john-transfer-domain-2026-12-07.md), [bounds](explorations/conditional-build/john-transfer-bounds-2026-12-07.md), [growth](explorations/conditional-build/john-transfer-growth-2026-12-07.md): ESTABLISHED full infinite-harmonic evolution on the owned exact nonlinear single-phase class and finite-time coefficient amplification for sufficiently small amplitude at each fixed time. Numerical amplitude radius, G2 spectral transfer, all-time instability and physical state remain UNDETERMINED. [Due LC](explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md): ESTABLISHED2275/8 |epsilon|³ error for tensor propagation on exact versus approximate backgrounds in the same leading model. Exact probes and T2 specialist review; [evidence](lab/process/john-transfer.json). Counter286→290, LB170→173, COSMOLOGY19→20/24. No SOURCE/ledger-grade/pillar/priority/physical-choice change.

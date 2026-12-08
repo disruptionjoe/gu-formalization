@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 66e0b55cbe1cbf4d145e956a8b4ce7c9aaf4f119
+revision_basis: d931cad87271ea458943861b9f91bc8bdb625cba
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5595,6 +5595,12 @@ john_transfer_2026_12_07:
   status: ESTABLISHED full restricted-class finite-time amplification; explicit amplitude and all-time/physical transfer UNDETERMINED
   scientific_counter: 290
   priority_effect: unchanged
+
+record_horizon_2026_12_07:
+  evidence: lab/process/record-horizon.json
+  status: RULED OUT uniform initial-F horizon in the declared class; derivative-controlled bound ESTABLISHED; physical transfer UNDETERMINED
+  scientific_counter: 291
+  priority_effect: unchanged; scheduled LC next
 
 purpose: >-
   Establish the honest truth-status of the Observerse / Geometric Unity
