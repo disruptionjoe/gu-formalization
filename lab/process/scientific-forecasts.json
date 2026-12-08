@@ -3217,6 +3217,162 @@
         "timing": "pre-execution",
         "odds_scope": "No posterior update"
       }
+    },
+    {
+      "id": "john-transfer-domain-2026-12-07",
+      "kind": "prospective_exploratory",
+      "requirement": "john-omitted-order",
+      "attempt_id": "john-omitted-order-1",
+      "source": "joe-direct-chat#go-finite-coupling-successor",
+      "recorded_at": "2026-12-05T13:25:47.785192+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/john-transfer-domain-2026-12-07.md",
+      "statement": "Full infinite-harmonic phase evolution is well-defined on a declared computational domain for the owned nonlinear John family.",
+      "condition": "Declared frozen K95 coefficient class; no physical-state or all-time inference.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Full infinite-harmonic phase evolution is well-defined on a declared computational domain for the owned nonlinear John family.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/john-transfer-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T02:56:48.054384+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown"
+    },
+    {
+      "id": "cosmology-tensor-error-2026-12-07",
+      "kind": "prospective_exploratory",
+      "requirement": "john-omitted-order",
+      "attempt_id": "john-omitted-order-1",
+      "source": "joe-direct-chat#go-finite-coupling-successor",
+      "recorded_at": "2026-12-05T13:25:47.785192+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md",
+      "statement": "The existing homogeneous background error gives a uniform finite-time tensor propagation error in the same leading model.",
+      "condition": "Declared frozen K95 coefficient class; no physical-state or all-time inference.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The existing homogeneous background error gives a uniform finite-time tensor propagation error in the same leading model.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/john-transfer-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T02:56:48.054448+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown"
+    },
+    {
+      "id": "john-transfer-bounds-2026-12-07",
+      "kind": "prospective_exploratory",
+      "requirement": "john-omitted-order",
+      "attempt_id": "john-omitted-order-1",
+      "source": "joe-direct-chat#go-finite-coupling-successor",
+      "recorded_at": "2026-12-05T13:25:47.785192+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/john-transfer-bounds-2026-12-07.md",
+      "statement": "Native projectors and insertions give explicit conditional finite-time perturbation bounds without finite harmonic truncation.",
+      "condition": "Declared frozen K95 coefficient class; no physical-state or all-time inference.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Native projectors and insertions give explicit conditional finite-time perturbation bounds without finite harmonic truncation.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/john-transfer-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T02:56:48.054458+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown"
+    },
+    {
+      "id": "john-transfer-growth-2026-12-07",
+      "kind": "prospective_exploratory",
+      "requirement": "john-omitted-order",
+      "attempt_id": "john-omitted-order-1",
+      "source": "joe-direct-chat#go-finite-coupling-successor",
+      "recorded_at": "2026-12-05T13:25:47.785192+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/john-transfer-growth-2026-12-07.md",
+      "statement": "For each fixed positive time, exact sufficiently small nonlinear John histories retain a growing free input amplification at coefficient scope.",
+      "condition": "Declared frozen K95 coefficient class; no physical-state or all-time inference.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "For each fixed positive time, exact sufficiently small nonlinear John histories retain a growing free input amplification at coefficient scope.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/john-transfer-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T02:56:48.054466+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown"
     }
   ],
   "abandoned_attempts": [],
