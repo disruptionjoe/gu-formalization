@@ -1146,6 +1146,12 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Named coefficient attempt; no GU posterior."
+    },
+    "native-forced-descriptor-domain": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "count_ceiling": "Named prospective entries retained; two scientific runs include three forecast questions, not three independent scientific attempts.",
+      "missingness": "Earlier undocumented/other-domain attempts not reconstructed; registration key repaired at source-image closeout without changing forecasts or scores."
     }
   },
   "entries": [
