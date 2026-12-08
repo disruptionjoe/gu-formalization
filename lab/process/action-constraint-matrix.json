@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "artifact": "ACTION_CONSTRAINT_MATRIX",
   "version": "v1-seed",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-07",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "action_class_ref": "lab/process/action-class.json",
@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 170,
+      "runs": 173,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 286,
+    "count": 290,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9643,5 +9643,10 @@
     "evidence": "lab/process/john-finite-coupling.json",
     "result": "ESTABLISHED explicit local damping window rho<=1e-11, full implicit-G2 enclosure and growing eigenvalues at epsilon .01 and .1; fixed-sample branch tracking and native higher-order transfer remain UNDETERMINED.",
     "effect": "One LB-CLASS coefficient result; no matrix-cell, source, ledger grade, pillar, priority or choice effect."
+  },
+  "john_transfer_2026_12_07": {
+    "evidence": "lab/process/john-transfer.json",
+    "result": "ESTABLISHED amplification at every fixed finite time for sufficiently small exact nonlinear John histories; all-time spectrum and physical state U.",
+    "effect": "Three LB-CLASS conditional coefficient results. Interleaved LC remains separate and is not absorbed into science ledger/matrix cells. No source, cell, ledger-grade, pillar, priority or choice change."
   }
 }

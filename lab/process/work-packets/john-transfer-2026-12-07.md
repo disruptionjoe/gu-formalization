@@ -20,3 +20,7 @@ Interleaved LC: same normalized g1/2 background and t<=1/4, |epsilon|<=1/1000 as
 Forecasts E/R/U: domain .65/.10/.25; LC .65/.10/.25; bounds .70/.10/.20; growth .60/.10/.30. Registered prospectively in scientific-forecasts.json; named attempts1, predecessor counts retained. Insufficient bounds give U, not a class kill. New conclusions require exact checks and T2 specialist review.
 
 Efficiency: sparse Clifford/projector algebra; finite-time Duhamel before dense Floquet matrices; retain all harmonics. If that route fails, record exact limiting term before any large-block certificate. No fitted physical subspace or changed interaction.
+
+## Disposition
+
+All three John stages complete, with the due LC tensor-error test between domain and bounds. Domain and finite-time amplification are ESTABLISHED on the exact restricted phase class; numerical amplitude radius, second-order G2 transfer, full Floquet spectrum and physical-state conclusions remain UNDETERMINED. No substituted axiom or physical norm. Counter286→290; all stages score only their fixed forecast statements. [Evidence](../john-transfer.json).

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 09b7bab9bdc66fb745b1b6dad94adb3a7a5214cc
+revision_basis: 66e0b55cbe1cbf4d145e956a8b4ce7c9aaf4f119
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5590,6 +5590,12 @@ matrix_constraints_2026_11_11:
   - explorations/conditional-build/p2-phase-variational-2026-11-11.md
   - explorations/conditional-build/p1-p2-domain-index-2026-11-11.md
   - lab/process/matrix-remaining-constraints.json
+john_transfer_2026_12_07:
+  evidence: lab/process/john-transfer.json
+  status: ESTABLISHED full restricted-class finite-time amplification; explicit amplitude and all-time/physical transfer UNDETERMINED
+  scientific_counter: 290
+  priority_effect: unchanged
+
 purpose: >-
   Establish the honest truth-status of the Observerse / Geometric Unity
   program by forcing, falsifying, or precisely locating its claims, while

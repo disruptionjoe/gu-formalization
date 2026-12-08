@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "checks": [
+    "cosmic last row from full conformal tensor equation",
+    "declared tensor propagator bound9",
+    "declared matrix derivative bound13",
+    "exp9over4 below10",
+    "reuse owned35over4 background certificate",
+    "same tube H",
+    "expquarter below2",
+    "tight H tube from existing approximation",
+    "tight ell tube from existing approximation",
+    "tensor error2275over8",
+    "decaying tensor jet norm1",
+    "constant tensor protected for every background",
+    "missing derivative coefficient detected"
+  ],
+  "q": "153/4",
+  "matrix": [
+    [
+      "0",
+      "exp(-l)",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "exp(-l)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "exp(-l)"
+    ],
+    [
+      "0",
+      "153*H*exp(2*l)/2",
+      "153*exp(l)/4",
+      "0"
+    ]
+  ],
+  "scaling": [
+    "1",
+    "1/8",
+    "1/64",
+    "1/512"
+  ],
+  "tube": {
+    "H": [
+      ".9",
+      "1.1"
+    ],
+    "ell": [
+      "-.01",
+      ".26"
+    ]
+  },
+  "bounds": {
+    "matrix_norm": 9,
+    "matrix_derivative_norm": 13,
+    "exp_9_over4_integer": 10,
+    "tensor_error_C": "2275/8",
+    "epsilon_max": "1/1000",
+    "time_max": "1/4",
+    "max_error": "91/320000000",
+    "initial_norm": "1"
+  },
+  "statement": "Exact and approximate-background tensor propagators, identical initial conformal jets: scaled sup-norm difference <=2275/8 |epsilon|^3 times initial norm on [0,1/4]. Approximate-background tensor IVP is solved exactly in the statement, not Taylor-truncated or numerically sampled.",
+  "limits": [
+    "same leading reduced model only",
+    "no full14D or infinite-time transfer",
+    "does not alone certify sign of the order2 tensor response",
+    "initial jets held equal; no future cancellation"
+  ],
+  "probe_sha256": "f020d5d92be3c9843729fe2b20ae21590339de5c8a0dfc6466a4622cf908c384",
+  "dependencies": {
+    "lab/process/cosmology-validity-certificates.json": "5953d45e1665d6d72a657ba410b0bb24048827d351da01fc84a6c34e6cd07f87",
+    "tests/program-focus/cosmology_validity_probe.py": "730eeb0921a5cd6ef6d6223c2e0d4ff29bc7447bb5e500781b22dbd1f54c184d",
+    "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md": "166dc8b5ac74c8534dfd9bb8a23a30d80bf11110b06eaf27172b55de82f35e7c"
+  }
+}

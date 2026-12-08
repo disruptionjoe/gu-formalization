@@ -746,6 +746,62 @@
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
       "abandonment_reason": null
+    },
+    {
+      "id": "john-transfer-domain-2026-12-07",
+      "source": "explorations/conditional-build/john-transfer-domain-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "native-full-evolution-transfer"
+      ],
+      "recorded_expected_delta": "Full infinite-harmonic phase evolution is well-defined on a declared computational domain for the owned nonlinear John family.",
+      "recorded_actual_delta": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U.",
+      "forecast_status": "prospective",
+      "test_granularity": "named stage",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "cosmology-tensor-error-2026-12-07",
+      "source": "explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "cosmology-tensor-transfer"
+      ],
+      "recorded_expected_delta": "The existing homogeneous background error gives a uniform finite-time tensor propagation error in the same leading model.",
+      "recorded_actual_delta": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U.",
+      "forecast_status": "prospective",
+      "test_granularity": "named stage",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "john-transfer-bounds-2026-12-07",
+      "source": "explorations/conditional-build/john-transfer-bounds-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "native-full-evolution-transfer"
+      ],
+      "recorded_expected_delta": "Native projectors and insertions give explicit conditional finite-time perturbation bounds without finite harmonic truncation.",
+      "recorded_actual_delta": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U.",
+      "forecast_status": "prospective",
+      "test_granularity": "named stage",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "john-transfer-growth-2026-12-07",
+      "source": "explorations/conditional-build/john-transfer-growth-2026-12-07.md",
+      "source_commit": null,
+      "requirements": [
+        "native-full-evolution-transfer"
+      ],
+      "recorded_expected_delta": "For each fixed positive time, exact sufficiently small nonlinear John histories retain a growing free input amplification at coefficient scope.",
+      "recorded_actual_delta": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U.",
+      "forecast_status": "prospective",
+      "test_granularity": "named stage",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3225,10 +3281,10 @@
       "attempt_id": "john-transfer-domain-2026-12-07",
       "source": "lab/process/work-packets/john-transfer-2026-12-07.md",
       "recorded_at": "2026-12-08T02:56:48.054384+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.195,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/john-transfer-domain-2026-12-07.md",
       "statement": "Full infinite-harmonic phase evolution is well-defined on a declared computational domain for the owned nonlinear John family.",
@@ -3255,7 +3311,8 @@
       },
       "registered_at": "2026-12-08T02:56:48.054384+00:00",
       "attempt_count": 1,
-      "attempt_scope": "named test; predecessors retained; historical total unknown"
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U."
     },
     {
       "id": "cosmology-tensor-error-2026-12-07",
@@ -3264,10 +3321,10 @@
       "attempt_id": "cosmology-tensor-error-2026-12-07",
       "source": "lab/process/work-packets/john-transfer-2026-12-07.md",
       "recorded_at": "2026-12-08T02:56:48.054448+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.195,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md",
       "statement": "The existing homogeneous background error gives a uniform finite-time tensor propagation error in the same leading model.",
@@ -3294,7 +3351,8 @@
       },
       "registered_at": "2026-12-08T02:56:48.054448+00:00",
       "attempt_count": 1,
-      "attempt_scope": "named test; predecessors retained; historical total unknown"
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U."
     },
     {
       "id": "john-transfer-bounds-2026-12-07",
@@ -3303,10 +3361,10 @@
       "attempt_id": "john-transfer-bounds-2026-12-07",
       "source": "lab/process/work-packets/john-transfer-2026-12-07.md",
       "recorded_at": "2026-12-08T02:56:48.054458+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.14,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/john-transfer-bounds-2026-12-07.md",
       "statement": "Native projectors and insertions give explicit conditional finite-time perturbation bounds without finite harmonic truncation.",
@@ -3333,7 +3391,8 @@
       },
       "registered_at": "2026-12-08T02:56:48.054458+00:00",
       "attempt_count": 1,
-      "attempt_scope": "named test; predecessors retained; historical total unknown"
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U."
     },
     {
       "id": "john-transfer-growth-2026-12-07",
@@ -3342,10 +3401,10 @@
       "attempt_id": "john-transfer-growth-2026-12-07",
       "source": "lab/process/work-packets/john-transfer-2026-12-07.md",
       "recorded_at": "2026-12-08T02:56:48.054466+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.26,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/john-transfer-growth-2026-12-07.md",
       "statement": "For each fixed positive time, exact sufficiently small nonlinear John histories retain a growing free input amplification at coefficient scope.",
@@ -3372,7 +3431,8 @@
       },
       "registered_at": "2026-12-08T02:56:48.054466+00:00",
       "attempt_count": 1,
-      "attempt_scope": "named test; predecessors retained; historical total unknown"
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U."
     }
   ],
   "abandoned_attempts": [],

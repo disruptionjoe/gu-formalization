@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-07 — Full-phase John finite-time transfer and tensor error
+
+[Domain](explorations/conditional-build/john-transfer-domain-2026-12-07.md), [bounds](explorations/conditional-build/john-transfer-bounds-2026-12-07.md), [growth](explorations/conditional-build/john-transfer-growth-2026-12-07.md): ESTABLISHED full infinite-harmonic evolution on the owned exact nonlinear single-phase class and finite-time coefficient amplification for sufficiently small amplitude at each fixed time. Numerical amplitude radius, G2 spectral transfer, all-time instability and physical state remain UNDETERMINED. [Due LC](explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md): ESTABLISHED2275/8 |epsilon|³ error for tensor propagation on exact versus approximate backgrounds in the same leading model. Exact probes and T2 specialist review; [evidence](lab/process/john-transfer.json). Counter286→290, LB170→173, COSMOLOGY19→20/24. No SOURCE/ledger-grade/pillar/priority/physical-choice change.
+
 ## 2026-12-05 — Finite John feedback and the remainder obligation
 
 [Result](explorations/conditional-build/john-finite-coupling-2026-12-05.md): ESTABLISHED local damping for0<epsilon squared<=1e-11 with an explicit Taylor bound; the mode still grows. The exact second-order generator has certified growing eigenvalues with real parts[.60943,.60945] at epsilon .01 and[1.22790,1.22794] at epsilon .1. Their identity with the base branch and full native higher-order transfer remain UNDETERMINED. [Evidence](lab/process/john-finite-coupling.json). Full implicit G2 enclosure; central order4 versus side order3 residual identity. Forecasts remain U (.485/.095), not retroactive passes. Counter285→286, LB169→170; budgets and cadence unchanged. No SOURCE, scientific-ledger grade, pillar, priority or physical-choice change.

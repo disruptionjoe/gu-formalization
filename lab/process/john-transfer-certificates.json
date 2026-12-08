@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "checks": [
+    "native phase spatial principal square37I",
+    "phase temporal coefficient two-sided inverse",
+    "both full lower harmonic generators",
+    "projector equivalence bound uses sqrt37 greater6",
+    "eight actual profile insertions bounded",
+    "owned certified free gamma exceeds3over5",
+    "same epsilon normalization phase coefficient",
+    "error differential identity",
+    "resolvent point not stability control",
+    "rational exponential certificate exp5point6 below271",
+    "full-time illustrative growth margin",
+    "only finite harmonic principal runaway on this line",
+    "high harmonic q monotonic identity"
+  ],
+  "native": {
+    "P_square": 37,
+    "C_inverse": "(P-I)/36",
+    "phase_speeds": [
+      "1+sqrt(37)",
+      "1-sqrt(37)"
+    ],
+    "P_l1_upper": 40,
+    "A_l1_upper": 73,
+    "projector_equivalence_upper": "23/3",
+    "A_projector_norm_upper": "560",
+    "profile_basis_insertion_l1_upper": [
+      11,
+      87,
+      34,
+      263,
+      11,
+      302,
+      87,
+      41
+    ],
+    "insertion_projector_bound": "c * sum_j b_j * ||profile_coordinate_j||_Wiener",
+    "phase_coefficient_epsilon2": "2276/235",
+    "illustrative_certificate": {
+      "T": "1/100",
+      "gamma_lower": "3/5",
+      "v_upper": "1/2000",
+      "final_norm_lower": "251/250",
+      "meaning": "conditional on actual profile insertion norm, not a certified numerical epsilon interval"
+    },
+    "exact_exp_bound": {
+      "argument": "28/5",
+      "Taylor_order": 64,
+      "upper_integer": 271
+    }
+  },
+  "formulas": {
+    "domain": "l1(Z; E1920), projector norm; generator domain sum_n (1+abs(n))*norm_star(u_n)<infinity",
+    "evolution": "u_t=-omega C u_theta + A u + V_epsilon(theta)u",
+    "error": "exp(K t)(exp(v t)-1) for unit constant-mode initial vector",
+    "growth_threshold": "v < log(1+exp(-K T)*(exp(gamma T)-1))/T",
+    "sufficient_threshold": "v <= exp(-K T)*(exp(gamma T)-1)/(4 T), T>0; implies final norm >= (exp(gamma T)+1)/2",
+    "scope": "finite fixed T; analytic family ensures v(epsilon)->0, but no explicit epsilon radius or all-time spectral theorem"
+  },
+  "probe_sha256": "2b5fbac87e3f84635ddc1aed919cb67b172ce40a9d643a97d15aa859277b78ab",
+  "dependencies": {
+    "tests/program-focus/full_john_packet_probe.py": "edb140f8be400a42d6c82804f2ac09365b97b776f28d98e121d8f8df60a9a058",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "lab/process/john-nonlinear-family-certificates.json": "312418cc055f8a04b945127546ce5e6ab2075cebb2f53d53ab91472623876814",
+    "explorations/conditional-build/john-nonlinear-family-2026-12-03.md": "c856c6d1f832a21336e357a0ba10180f5ef5c1cb2b6f31f2b77004c06b77d338",
+    "lab/process/growth-certification-certificates.json": "229244f3d8fcc209618cfe94ecc96f24dcbe080c59f746d5b34405939dda8789",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/john_view_transfer_probe.py": "b58d741f43d0d810b598f4f3e9f27d7d99715614a2462261651c4197c495ee52",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/john-finite-coupling-certificates.json": "764959c219d5ca3c73ff39c56cd322bfe1205ced94ba940435864b9c9c25c9d9"
+  }
+}

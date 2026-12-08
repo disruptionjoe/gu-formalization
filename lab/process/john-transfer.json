@@ -1,0 +1,72 @@
+{
+  "status": "complete_at_scope",
+  "basis": "abda395ac94e74c9170709bd7d98c41f43c88f7d",
+  "preregistration_commit": "66e0b55cbe1cbf4d145e956a8b4ce7c9aaf4f119",
+  "criteria": "lab/process/work-packets/john-transfer-2026-12-07.md",
+  "counter_before": 286,
+  "counter_after": 290,
+  "john_stages_used": 3,
+  "john_stages_cap": 3,
+  "scheduled_lc": {
+    "counter_before": 287,
+    "bet": "BET-COSMOLOGY",
+    "reason": "three bets tied19/24; existing cosmology validity preference; new tensor error rather than repeated background estimate",
+    "runs_used_before": 19,
+    "runs_used_after": 20
+  },
+  "results": [
+    {
+      "id": "john-transfer-domain",
+      "counter_before": 286,
+      "counter_after": 287,
+      "target": "LB-CLASS",
+      "actual_delta": "ESTABLISHED exact full harmonic phase evolution with a common Wiener domain; no unrestricted ambient conclusion.",
+      "result_ref": "explorations/conditional-build/john-transfer-domain-2026-12-07.md"
+    },
+    {
+      "id": "bet-cosmology-tensor-error",
+      "counter_before": 287,
+      "counter_after": 288,
+      "target": "BET-COSMOLOGY",
+      "actual_delta": "ESTABLISHED2275/8 |epsilon|\u00b3 tensor propagation error from the owned background bound; same leading model and fixed interval.",
+      "result_ref": "explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md"
+    },
+    {
+      "id": "john-transfer-bounds",
+      "counter_before": 288,
+      "counter_after": 289,
+      "target": "LB-CLASS",
+      "actual_delta": "ESTABLISHED native computational bounds K560 and exact insertion controls, giving full harmonic Duhamel error; explicit profile amplitude radius U.",
+      "result_ref": "explorations/conditional-build/john-transfer-bounds-2026-12-07.md"
+    },
+    {
+      "id": "john-transfer-growth",
+      "counter_before": 289,
+      "counter_after": 290,
+      "target": "LB-CLASS",
+      "actual_delta": "ESTABLISHED amplification at every fixed finite time for sufficiently small exact nonlinear John histories; all-time spectrum and physical state U.",
+      "result_ref": "explorations/conditional-build/john-transfer-growth-2026-12-07.md"
+    }
+  ],
+  "verification": {
+    "native_certificate": "lab/process/john-transfer-certificates.json",
+    "tensor_certificate": "lab/process/cosmology-tensor-error-certificates.json",
+    "review": "lab/process/hostile-reviews/john-transfer-2026-12-07.md",
+    "old_eigenvalue_and_periodic_family": "reused at exact stated scope; no fresh full predecessor recomputation credit",
+    "Lean": "prior rectangular proof reused context; no new formalization or infinite-dimensional Lean claim"
+  },
+  "requirements": {
+    "physical_state": "UNDETERMINED",
+    "principal_positivity": "UNDETERMINED on physical space; computational norm only",
+    "adjoint_current": "UNDETERMINED",
+    "boundary": "UNDETERMINED",
+    "full_phase_domain": "ESTABLISHED on declared exact Bloch/Wiener class",
+    "all_time_instability": "UNDETERMINED",
+    "G2_damping_transfer": "UNDETERMINED",
+    "explicit_epsilon_radius": "UNDETERMINED"
+  },
+  "source_effect": "none",
+  "choice_budget_delta": 0,
+  "priority_effect": "unchanged",
+  "next": "Validated amplitude-to-profile bound on existing8D family to quantify delta(T), compared with full Floquet/resolvent question; no repeated fixed-frequency coefficients. Common physical response remains independently gated."
+}

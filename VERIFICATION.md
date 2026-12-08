@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-07 — Full-phase John finite-time transfer and tensor error
+
+[Domain](explorations/conditional-build/john-transfer-domain-2026-12-07.md), [bounds](explorations/conditional-build/john-transfer-bounds-2026-12-07.md), [growth](explorations/conditional-build/john-transfer-growth-2026-12-07.md): ESTABLISHED full infinite-harmonic evolution on the owned exact nonlinear single-phase class and finite-time coefficient amplification for sufficiently small amplitude at each fixed time. Numerical amplitude radius, G2 spectral transfer, all-time instability and physical state remain UNDETERMINED. [Due LC](explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md): ESTABLISHED2275/8 |epsilon|³ error for tensor propagation on exact versus approximate backgrounds in the same leading model. Exact probes and T2 specialist review; [evidence](lab/process/john-transfer.json). Counter286→290, LB170→173, COSMOLOGY19→20/24. No SOURCE/ledger-grade/pillar/priority/physical-choice change.
+
 ## 2026-12-07 — Rectangular and native free-block Lean certificate
 
 [Report](lab/process/lean-native-certificate-2026-12-07.md): ESTABLISHED abstract rectangular Sylvester solvability/bounds and a native free Dirac quotient block's inverse, computational norm bound and pointwise resolvent transfer in Lean. Exact Python replay retains the full lower operator in F L=0 and checks all128 quotient entries. The actual John interaction has nonzero record-kernel leakage; full interacting numerical/PDE certification remains UNDETERMINED. [Evidence](lab/process/lean-native-certificate.json). T3 known-result verification; no science-counter, forecast, SOURCE, grade, priority or physical-choice change.
