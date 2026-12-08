@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "artifact": "ACTION_CONSTRAINT_MATRIX",
   "version": "v1-seed",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "action_class_ref": "lab/process/action-class.json",
@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 175,
+      "runs": 176,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 293,
+    "count": 294,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9663,5 +9663,10 @@
     "evidence": "lab/process/forced-descriptor.json",
     "actual_delta": "ESTABLISHED structural polynomial retarded inverse and finite-loss native forcing bound. Fixed conjugate-pair zero-mode source has Pi0F0=-2304 theta0 gamma0 and TPi0F0=0, giving C0-in-time source-line estimate192|alpha|+64416 integral exp(sqrt3(t-s))|alpha(s)|ds.",
     "effect": "Structural operator requirement/estimate only, not an action or discovery absorption into a scientific cell/ledger."
+  },
+  "source_image_2026_12_08": {
+    "evidence": "lab/process/source-image.json",
+    "actual_delta": "ESTABLISHED rank8203 of T Pi0 Phi; universal curvature/quadratic-image cancellation RULED OUT. Owned p source still cancels; owned on-shell r/conjugate-r source has receiver3456 theta0 gamma04+13824 theta0 gamma05. Constant amplitudes do not differentiate; evolving amplitudes require a named derivative correction.",
+    "effect": "Structural source-map requirement only, no scientific cell/ledger or action-class change."
   }
 }

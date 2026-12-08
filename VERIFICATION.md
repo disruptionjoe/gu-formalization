@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Whole source image and selective cancellation
+
+[Source-image result](explorations/conditional-build/source-image-2026-12-08.md): ESTABLISHED rank8203 of the curvature-to-nilpotent derivative receiver. Universal cancellation is RULED OUT at coefficient scope. The prior p-mode source cancels; the owned r-mode source reaches the receiver, but its constant plane-wave amplitude does not differentiate. Actual nonlinear amplitude derivative and spatial error control remain UNDETERMINED. [Evidence](lab/process/source-image.json). Counter293→294, LB175→176, bets unchanged; no SOURCE, matrix-cell, ledger-grade, pillar, choice or priority change.
+
 ## 2026-12-07 — Retarded forcing and native source cancellation
 
 [Structural forcing result](explorations/conditional-build/forced-descriptor-2026-12-07.md): ESTABLISHED a polynomial retarded inverse with explicit finite derivative loss. The fixed owned quadratic zero-mode source avoids nilpotent derivative feedthrough and admits a stronger C0-in-time bound. Whole nonlinear source-image cancellation, error closure and physical preparation remain UNDETERMINED. [Evidence](lab/process/forced-descriptor.json). Counter292→293, LB174→175; bets unchanged. No SOURCE, scientific matrix-cell, ledger-grade, pillar, choice or priority change.

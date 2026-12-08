@@ -858,6 +858,20 @@
       "test_granularity": "main theorem or predeclared native source control within one scientific run",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "source-image-2026-12-08",
+      "source": "explorations/conditional-build/source-image-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "native-forced-descriptor-domain"
+      ],
+      "recorded_expected_delta": "T Pi0 Phi vanishes on the entire frozen complex K95 curvature two-form carrier.",
+      "recorded_actual_delta": "Exact nonzero curvature/quadratic image with rank8203; no physical-route or nonlinear solution exclusion.",
+      "forecast_status": "prospective",
+      "test_granularity": "whole-source-image map and predeclared quadratic/owned-source controls in one scientific run",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3657,10 +3671,10 @@
       "attempt_id": "source-image-2026-12-08",
       "source": "lab/process/work-packets/source-image-2026-12-08.md",
       "recorded_at": "2026-12-08T15:07:20.353954+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.86,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/source-image-2026-12-08.md",
       "statement": "T Pi0 Phi vanishes on the entire frozen complex K95 curvature two-form carrier.",
@@ -3688,7 +3702,7 @@
       "registered_at": "2026-12-08T15:07:20.353954+00:00",
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Exact nonzero curvature/quadratic image with rank8203; no physical-route or nonlinear solution exclusion."
     }
   ],
   "abandoned_attempts": [],

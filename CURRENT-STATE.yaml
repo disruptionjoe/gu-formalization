@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 7efd518e583984f0ac9db59fcfc63320a273f1d5
+revision_basis: d27fcde80a51e2a4ff3d3e308ecb58a6ebde8d6c
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5612,6 +5612,12 @@ forced_descriptor_2026_12_07:
   evidence: lab/process/forced-descriptor.json
   status: ESTABLISHED finite-loss retarded inverse and fixed-source cancellation; nonlinear and physical transfer UNDETERMINED
   scientific_counter: 293
+  priority_effect: unchanged
+
+source_image_2026_12_08:
+  evidence: lab/process/source-image.json
+  status: ESTABLISHED source feedthrough rank8203; universal cancellation RULED OUT in class; nonlinear and physical consequences UNDETERMINED
+  scientific_counter: 294
   priority_effect: unchanged
 
 purpose: >-

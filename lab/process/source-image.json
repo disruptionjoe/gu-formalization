@@ -1,0 +1,33 @@
+{
+  "status": "complete_at_scope",
+  "basis": "a87ac8dee10d775fbf260ce44be46f079134f579",
+  "preregistration_commit": "d27fcde80",
+  "criteria": "lab/process/work-packets/source-image-2026-12-08.md",
+  "target": "LB-CLASS",
+  "tier": "T2",
+  "counter_before": 293,
+  "counter_after": 294,
+  "result_ref": "explorations/conditional-build/source-image-2026-12-08.md",
+  "actual_delta": "ESTABLISHED rank8203 of T Pi0 Phi; universal curvature/quadratic-image cancellation RULED OUT. Owned p source still cancels; owned on-shell r/conjugate-r source has receiver3456 theta0 gamma04+13824 theta0 gamma05. Constant amplitudes do not differentiate; evolving amplitudes require a named derivative correction.",
+  "outcomes": {
+    "universal_source_cancellation": "RULED OUT in frozen coefficient class",
+    "curvature_feedthrough_rank": "ESTABLISHED8203",
+    "curvature_kernel_dimension": "ESTABLISHED1482741",
+    "owned_p_source": "ESTABLISHED cancellation",
+    "owned_r_source": "ESTABLISHED nonzero receiver; constant source has no derivative response",
+    "nonlinear_error": "UNDETERMINED",
+    "physical_preparation_state_current": "UNDETERMINED"
+  },
+  "verification": {
+    "certificate": "lab/process/source-image-certificates.json",
+    "review": "lab/process/hostile-reviews/source-image-2026-12-08.md",
+    "Lean": "no new formalization; exact rational census and written coverage proof",
+    "reuse": "full-symbol projector and prior p-source cancellation reused; full image and r-source receiver new"
+  },
+  "source_effect": "none",
+  "matrix_cell_or_ledger_effect": "none",
+  "choice_budget_delta": 0,
+  "bet_counter_effect": "none",
+  "priority_effect": "unchanged",
+  "next": "Evaluate actual amplitude intensity derivative and corresponding zero-mode corrector, then spatial source regularity. Regular counter294; LC next295."
+}
