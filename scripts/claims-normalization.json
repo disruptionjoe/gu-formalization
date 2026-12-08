@@ -1,0 +1,11 @@
+{
+  "version": "1",
+  "status": "process mapping; not scientific evidence",
+  "review": "Agent hand-reviewed literal aliases on 2026-12-08. Retain exact alias and context for reversal. No fuzzy, stem or model-driven merging. Adding aliases requires an explicit reviewed mapping edit.",
+  "missing_objects": [
+    {"tag": "common-realization", "aliases": ["common action/state/boundary realization", "common action/domain/representation", "common coupled action/domain/representation", "common history/boundary realization"]},
+    {"tag": "physical-adjoint", "aliases": ["physical adjoint", "physical bar / adjoint"]},
+    {"tag": "boundary-realization", "aliases": ["boundary realization", "boundary trace law", "boundary/corner law"]},
+    {"tag": "coupled-backreaction", "aliases": ["simultaneously backreacted", "coupled backreaction"]}
+  ]
+}

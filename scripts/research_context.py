@@ -546,6 +546,7 @@ def render_context(state, verification, *, matrix=None, bets=None, register=None
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     query = parser.add_mutually_exclusive_group()
+    query.add_argument("--claims-topic", help="Literal query of generated frozen-basis claims; no log reload")
     query.add_argument("--target", help="Exact cell (P3xglobal_index), intersection or bet ID")
     query.add_argument("--claim", help="Exact SC-ID; show its registered polarity and source custody")
     query.add_argument("--reuse", metavar="QUERY", help="Exact indexed report ID, otherwise literal case-insensitive text search")
@@ -558,6 +559,10 @@ def main(argv=None):
     if (args.hypothesis or args.check_cache) and args.reuse is None:
         parser.error("--hypothesis and --check-cache require --reuse")
     try:
+        if args.claims_topic is not None:
+            from claims import query as claim_query
+            print(json.dumps(claim_query(ROOT, "owns", args.claims_topic), indent=2, ensure_ascii=False))
+            return 0
         if args.rule_layers:
             from rule_layer_view import build
             view = build(ROOT)
