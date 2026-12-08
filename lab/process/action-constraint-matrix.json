@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 183,
+      "runs": 184,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 303,
+    "count": 305,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4595,6 +4595,26 @@
       "counter_after": 203,
       "lane": "LB-CLASS",
       "selection": "One linked current/domain class result with section-response application; no extra credit for reused Noether facts or physical gap table."
+    },
+    {
+      "date": "2026-12-08",
+      "authority": "joe_direct_chat_next_big_wave_with_LC",
+      "item": "cosmology_tensor_taylor_2026_12_08",
+      "counter_before": 303,
+      "counter_after": 304,
+      "lane": "LC-BETS",
+      "selection": "Due LC first, then bounded measure diagnostic attached to E, not E2; no packet reset.",
+      "actual_delta": "ESTABLISHED full second-order tensor waveform bound2275/8 |epsilon|^3+9000001/3200000 epsilon^4 in same leading fixed interval."
+    },
+    {
+      "date": "2026-12-08",
+      "authority": "joe_direct_chat_next_big_wave_with_LC",
+      "item": "invariant_measure_2026_12_08",
+      "counter_before": 304,
+      "counter_after": 305,
+      "lane": "LB-CLASS",
+      "selection": "Due LC first, then bounded measure diagnostic attached to E, not E2; no packet reset.",
+      "actual_delta": "RULED OUT invariant full-carrier probability with finite positive-definite covariance on frozen realified L/O8; invariant volume and free F-output Gaussian ESTABLISHED; physical section state/current UNDETERMINED."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -9732,5 +9752,15 @@
     "evidence": "lab/process/connection-sharp-state.json",
     "actual_delta": "RULED OUT normalized positive state for the declared full/even K95 Clifford coefficient algebra with primary-minus connection sharp as observable star; native physical algebra, current and boundary map remain UNDETERMINED.",
     "effect": "Candidate-only T1 exclusion; no scientific ledger or matrix-cell verdict change."
+  },
+  "cosmology_tensor_taylor_2026_12_08": {
+    "evidence": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+    "actual_delta": "ESTABLISHED full second-order tensor waveform bound2275/8 |epsilon|^3+9000001/3200000 epsilon^4 in same leading fixed interval.",
+    "effect": "LC only; no matrix-cell or ledger verdict."
+  },
+  "invariant_measure_2026_12_08": {
+    "evidence": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+    "actual_delta": "RULED OUT invariant full-carrier probability with finite positive-definite covariance on frozen realified L/O8; invariant volume and free F-output Gaussian ESTABLISHED; physical section state/current UNDETERMINED.",
+    "effect": "Scoped T1 LB-CLASS result; no cell, SOURCE, pillar or ledger grade change; D1/3 E1/2 C1/3 unchanged."
   }
 }

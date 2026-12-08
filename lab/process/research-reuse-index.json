@@ -9233,6 +9233,62 @@
       "reopen_condition_ref": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
       "superseded_by": null,
       "scope_note": "Local branch damping is not stabilization; endpoint eigenpairs not certified as the continued branch or maximal spectral roots."
+    },
+    {
+      "id": "cosmology-tensor-taylor-2026-12-08",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "tested_statement": "ESTABLISHED full second-order tensor waveform bound2275/8 |epsilon|^3+9000001/3200000 epsilon^4 in same leading fixed interval.",
+      "signature": {
+        "object": "cosmology-tensor-taylor-2026-12-08",
+        "carrier": "Real homogeneous conformal tensor jets",
+        "convention": "GU* K95; computational norms not physical energy",
+        "class": "g=1/2,q=153/4,|eps|<=.001,t<=.25, fixed initial conformal jets",
+        "premises": [
+          "lab/process/work-packets/lc-measure-wave-2026-12-08.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "source_bridge_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/cosmology-tensor-taylor-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_tensor_taylor_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "No SOURCE/cell/ledger promotion; physical action/state/current bridge remains unbuilt."
+    },
+    {
+      "id": "invariant-measure-2026-12-08",
+      "kind": "result",
+      "owner_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+      "tested_statement": "RULED OUT invariant full-carrier probability with finite positive-definite covariance on frozen realified L/O8; invariant volume and free F-output Gaussian ESTABLISHED; physical section state/current UNDETERMINED.",
+      "signature": {
+        "object": "invariant-measure-2026-12-08",
+        "carrier": "Underlying real frozen E1920/O8 coefficient spaces",
+        "convention": "GU* K95; computational norms not physical energy",
+        "class": "Free homogeneous c=-11/12 or k=+-1 zero insertion; finite-second-moment full covariance target",
+        "premises": [
+          "lab/process/work-packets/lc-measure-wave-2026-12-08.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+      "source_bridge_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/invariant-measure-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/invariant_measure_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "No SOURCE/cell/ledger promotion; physical action/state/current bridge remains unbuilt."
     }
   ]
 }

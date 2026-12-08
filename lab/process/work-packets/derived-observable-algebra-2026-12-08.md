@@ -61,3 +61,7 @@ The action does supply variational variables and native covariances; this is not
 ### Plain-English closeout
 
 The failed connection-sharp transfer does not tell us which physical adjoint to use instead. The three allowed routes require different additional derivations, and none is supplied merely by declaring an algebra smaller or a matrix adjoint positive. The action's variables and independent bars remain useful starting data, but the action-to-observable representation is not yet authenticated. No new algebra was adopted or excluded. The next informative test is membership of the exact sharp witnesses once a derived product/star and common representation are supplied, followed by C's descent checks.
+
+## Attached classical-statistical diagnostic — no E2 consumption
+
+[2026-12-08 result](../../../explorations/conditional-build/invariant-measure-2026-12-08.md): RULED OUT nondegenerate stationary finite-covariance law on the specified frozen full carrier; ESTABLISHED infinite invariant coefficient volume and free F-output Gaussian. No physical section measure or action-derived expectation/current map is supplied. Pointwise positive laws cannot carry a unital star-preserving image of b#b=−1. Changing the observable algebra/star remains a map obligation, not an automatic rescue. E stays1/2; D and C counters unchanged. Revival requires the common representation or genuinely changed owned coupled flow, not a fitted covariance/support.

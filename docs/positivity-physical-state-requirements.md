@@ -9,6 +9,12 @@ created: '2026-12-03'
 
 Living owner synthesis, not a new ledger. K95 conditional-build evidence; SOURCE and K77 remain separate. Factory [positivity intake](https://github.com/disruptionjoe/drafting-factory/blob/2c1763b601d97618c91c1c1c6f2dd0c615b75ec1/production/gu-positivity-requirements/INTAKE.md) may reuse this with its precise scopes. No physical rule adopted.
 
+## 2026-12-08 — Statistical positivity is a separate typed route
+
+[Invariant-measure diagnostic](../explorations/conditional-build/invariant-measure-2026-12-08.md) rules out the declared nondegenerate finite-covariance stationary law on the frozen full coefficient carrier. Exact real second trace320 is the obstruction; the free output alone admits a computational Gaussian, and real volume is invariant but infinite. A time-dependent positive ensemble remains possible. No conclusion on a measure over physical sections or the simultaneously backreacted flow follows.
+
+Requirements(i)–(iii) remain separate: no statistical law here supplies coercive energy/well-posedness, an action-derived adjoint/current, or a branch-containing Lagrangian boundary class. Packet E still needs the derived algebra/star and its realization; no singular ensemble or computational output law is adopted. D1/3,E1/2,C1/3 unchanged. The [LC Taylor result](../explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md) advances leading-model error control, not any physical-state requirement.
+
 ## ESTABLISHED at scope
 
 - Same-metric lift forces bending, including traceless shape; mean curvature lies along trace. [Geometry §3](../explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md).

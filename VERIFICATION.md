@@ -17,6 +17,16 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Due LC Taylor remainder and stationary-measure diagnostic
+
+[LC result](explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md): ESTABLISHED uniform full second-order waveform error2275/8 |epsilon|³+9000001/3200000 epsilon⁴ on the owned leading-model interval. Tensor truncation is quartic; the inherited cubic background error dominates. No full14D or physical cosmology claim.
+
+[Measure result](explorations/conditional-build/invariant-measure-2026-12-08.md): RULED OUT stationary full-carrier probability with finite positive-definite covariance for the frozen realified L/O8 flows. Real invariant volume and a free F-output Gaussian are ESTABLISHED; neither gives a physical section state/current. Singular, time-dependent and nonlinear alternatives remain distinct. Physical requirements(i)–(iii) remain UNDETERMINED and separate.
+
+Counters303→304→305; COSMOLOGY20→21/24, LB183→184; other bets unchanged. D1/3,E1/2,C1/3 unchanged: attached diagnostic is not E2. No source/ledger/pillar/choice-budget or priority change. Fourteen exact/interval LC controls and one internal specialist review; measure exact/Lean replay and two internal specialists plus hostile review. Six generic Lean lemmas do not formalize the probability/whitening/native matrix arguments. Forecast scores.155/.035, each first registered attempt at its exact target, not a physical posterior update. Next useful D/E input is the common coupled representation; a frozen covariance rescan would not supply it.
+
+Validation limits: program-focus, conditional-evidence, frontmatter, changed-public-path and whitespace checks pass. Global typed-carrier audit retains four inherited errors; source routing retains its prior unclassified items. Forecast validation passes86 entries whose requirement IDs are registered, with four inherited missing requirement IDs and stale generated view retained explicitly. The legacy Lean inventory audit remains red (three old owner mappings and its incomplete manual inventory); this new directly compiled manual certificate is also not registered in that static inventory. No claim of a fully green repository or a default-library build is made. Targeted Lean replay, axioms and all new native controls pass.
+
 ## 2026-12-08 — Packet C interface Lean pilot (process only)
 
 [Interface §7](docs/packet-c-common-representation.md#7-lean-interface-pilot-2026-12-08-process-only): seven generic Lean lemmas reuse Mathlib to separate quotient descent, faithful pairing transfer and conditional composition. Eight exact finite fixtures and ten controls include collapse, flux, mixing, norm growth, equivalent scaling and the zero-space case. Hash-bound replay recompiles proofs, audits axioms and rejects stale inputs. These are infrastructure controls, not native GU counterexamples or a new physical-state construction. Independent internal T3 review confirms the kernel directions; no scientific/forecast/bet credit. B3/3, C1/3, count303 and LC-next remain unchanged. SOURCE, grades, governance, priorities and choice budget unchanged.

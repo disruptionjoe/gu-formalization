@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "check_count": 14,
+  "checks": [
+    "first variation bound at most1",
+    "second derivative half bound at most1",
+    "same propagator cap9",
+    "exp9quarter cap10",
+    "zero amplitude matrix",
+    "complete second amplitude matrix",
+    "decaying seed exact deSitter IVP",
+    "nonzero causal forcing",
+    "initial derivative forcing not dropped",
+    "constant seed exact every amplitude",
+    "residual decomposition",
+    "Qeta omission detected",
+    "reused background propagation constant",
+    "initial scaled norm1"
+  ],
+  "fixed_class": {
+    "g": "1/2",
+    "q": "153/4",
+    "epsilon_max": "1/1000",
+    "time_max": "1/4",
+    "initial_data": "identical conformal jets at cosmic t0"
+  },
+  "second_order_matrix": [
+    [
+      "0",
+      "(exp(t)/16 - 1/16)*exp(-t)",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "(exp(t)/16 - 1/16)*exp(-t)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "(exp(t)/16 - 1/16)*exp(-t)"
+    ],
+    [
+      "0",
+      "153*(1/8 - exp(t)/8)*exp(2*t)/2 - 153*exp(3*t)/32",
+      "153*(1/16 - exp(t)/16)*exp(t)/4",
+      "0"
+    ]
+  ],
+  "decaying_seed_forcing": [
+    "3*(1 - exp(t))*exp(-3*t)/16",
+    "(3*exp(t) - 3)*exp(-2*t)/8",
+    "-3/8 + 3*exp(-t)/8",
+    "459*exp(t)/16 - 459/32"
+  ],
+  "bounds": {
+    "M_scaled_norm": 9,
+    "B1_norm": 1,
+    "half_second_delta_derivative_norm": 1,
+    "approx_background_Taylor_error_C4": "9000001/3200000",
+    "total_error": "2275/8*abs(epsilon)^3+C4*epsilon^4, times scaled initial norm",
+    "uniform_C3": "910009000001/3200000000",
+    "maximum_error_for_unit_initial_norm": "910009000001/3200000000000000000"
+  },
+  "statement": "w2 solves B0 w2+B1 w0 with zero data; Duhamel gives C4 delta^2. Combined with owned exact-background propagation error yields full leading-model tensor Taylor remainder.",
+  "limits": [
+    "not the conformal-tau fixed-data coefficient without coordinate/data transfer",
+    "no full14D error",
+    "no long-time or physical-energy/current claim",
+    "initial conformal jets independent of epsilon"
+  ],
+  "probe_sha256": "23bcd44008cc160cd17d4068375bcfb20b69378c9b2767fdc1c06eaafcc20a09",
+  "dependencies": {
+    "tests/program-focus/cosmology_tensor_error_probe.py": "f020d5d92be3c9843729fe2b20ae21590339de5c8a0dfc6466a4622cf908c384",
+    "lab/process/cosmology-tensor-error-certificates.json": "8710e5a1748057a2f058508c9bc55c37cb0557cec9555270da2dc66c1dd21cd4",
+    "lab/process/cosmology-validity-certificates.json": "5953d45e1665d6d72a657ba410b0bb24048827d351da01fc84a6c34e6cd07f87",
+    "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md": "39e04b3a7a1c164520714a5b0e3cccba915337e5b7d02e497ae317ed40e1713e"
+  }
+}

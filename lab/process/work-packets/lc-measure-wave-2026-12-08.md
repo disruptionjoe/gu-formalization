@@ -36,11 +36,24 @@ result: LC remainder plus classical invariant-measure diagnostic
 carrier: reduced real tensor jets; separate realifications of frozen E1920 and O8 LAYER=ambient BRIDGE=conditional CHIRALITY=S-FULL-DIRAC
 pairing: fixed auxiliary S maximum norm; covariance and L2(mu) function pairing kept distinct ON=distinct_carriers
 real_structure: underlying real coefficient spaces, not physical conjugation
-signatures: K95 owner coefficients; general probability lemmas signature-independent
+grading: epsilon-order tensor truncation; separate zero-insertion coefficient flow
 action_owner: repository-construction -- leading cosmology action and separate completed frozen fermion operator
-target: remainder estimate and invariant-law existence MAP-TYPE=conditional-state-interface
+target: remainder estimate and invariant-law existence MAP-TYPE=not-a-map
 ```
 
 Precedents only: [Koopman1931](https://doi.org/10.1073/pnas.17.5.315) uses invariant measure to construct function-space unitary evolution; [Wetterich2009](https://arxiv.org/abs/0906.4919) requires additional subsystem/observable structure. No novelty claim for finite covariance/recurrence mathematics. Existing Packet C already supplies positive evaluation states on pointwise readout algebras; that alone selects no history.
 
 Pass/fail and measure/support choices above are frozen. No GU posterior multipliers assigned (explicit1 bookkeeping); no outcome changes SOURCE/ledger/pillar/choice budget. LC T2 one reviewer; any new measure exclusion T1 two specialists, one hostile and a Lean check. Lean scope must say exactly which finite lemmas are formalized. Heavy jobs serialized. Reports record attempt counts, actual errors, limits and exact next discriminator; native cadence persists.
+
+## Postflight
+
+| Run | Result | Forecast / Brier | Accounting |
+|---|---|---|---|
+| Due LC tensor Taylor | ESTABLISHED full leading-model cubic-plus-quartic bound | E .70/.05/.25; .155 |303→304; COSMOLOGY21/24 |
+| Frozen stationary measure | RULED OUT full finite-covariance target; free output law ESTABLISHED; physical measure UNDETERMINED | R .05/.85/.10; .035 |304→305; LB-CLASS184 |
+
+Both exact-target attempt counts1, historical related totals unknown. Preregistration was published7140c45c2 before calculation. No criteria/domain changed. The measure probe initially encountered a domain-element/integer equality bug; corrected without altering coefficients or the target. LC T2 and measure T1 accepted after [internal reviews](../hostile-reviews/lc-measure-wave-2026-12-08.md), exact/interval controls and scoped Lean checks. D1/3,E1/2,C1/3 and other bets remain unchanged. No source/ledger/grade/adoption/priority effect.
+
+**Closeout:** cosmology now has the actual second-order waveform remainder, not only an approximate-background propagator estimate. The statistical hypothesis separates into invariant volume, a failed nondegenerate stationary full-state law, and a surviving free-output law. None is a physical section measure/current. The single most informative next object is the common action-derived state/readout realization in D/E, with simultaneous backreaction; no repeat of the frozen measure census is warranted.
+
+Validation limits: program-focus, conditional-evidence, frontmatter, changed-public-path and whitespace checks pass. Global typed-carrier audit retains four inherited errors; source routing retains its prior unclassified items. Forecast validation passes86 entries whose requirement IDs are registered, with four inherited missing requirement IDs and stale generated view retained explicitly. The legacy Lean inventory audit remains red (three old owner mappings and its incomplete manual inventory); this new directly compiled manual certificate is also not registered in that static inventory. No claim of a fully green repository or a default-library build is made. Targeted Lean replay, axioms and all new native controls pass.

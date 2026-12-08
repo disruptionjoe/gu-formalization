@@ -1,0 +1,182 @@
+{
+  "status": "PASS",
+  "lean": {
+    "status": "compiled",
+    "version": "Lean (version 4.32.0-rc1, arm64-apple-darwin24.6.0, commit b4812ae53eea93439ad5dce5a5c26591c31cb697, Release)",
+    "declarations": {
+      "skew_trace_square_nonpos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "positive_second_trace_excludes_skew": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_second_trace_positive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "growth_variance_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "expansion_variance_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "normalized_positive_star_square_excludes_minus_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "parallelism": 1,
+    "scope": "finite algebra only; probability/whitening/native matrices/support proof not formalized"
+  },
+  "check_count": 52,
+  "checks": [
+    "E1920 complex trace zero",
+    "E1920 normalized second trace5over4",
+    "realification second trace320",
+    "native full record closure L",
+    "inherited spectral PASS",
+    "spectral input hash tests/program-focus/dirac_threshold_memory_probe.py",
+    "spectral input hash tests/program-focus/dirac_dressed_quotient_probe.py",
+    "spectral input hash tests/program-focus/compact_invariant_state_probe.py",
+    "spectral input hash tests/program-focus/joint_view_cover_probe.py",
+    "spectral input hash tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+    "inherited cluster coverage nonvacuous",
+    "inherited cluster dimensions positive",
+    "F output surjective scalar slot",
+    "certified nonzero halfplane (1, 1)",
+    "zero insertion covered (1, 1)",
+    "certified nonzero halfplane (1, -1)",
+    "zero insertion covered (1, -1)",
+    "certified nonzero halfplane (-1, 1)",
+    "zero insertion covered (-1, 1)",
+    "certified nonzero halfplane (-1, -1)",
+    "zero insertion covered (-1, -1)",
+    "O8 trace zero k1",
+    "record evolution k1",
+    "F intertwining k1",
+    "F annihilates lower k1",
+    "output D square minusI k1",
+    "computational output skew adjoint k1",
+    "O8 trace zero k-1",
+    "record evolution k-1",
+    "F intertwining k-1",
+    "F annihilates lower k-1",
+    "output D square minusI k-1",
+    "computational output skew adjoint k-1",
+    "saddle Lyapunov residual",
+    "PSD forces zero when diagonal zero",
+    "saddle invariant volume",
+    "saddle evolving Gaussian covariance",
+    "nonnormal trace-square invariant",
+    "positive initial covariance not stationary",
+    "positive initial covariance determinant",
+    "rotation positive stationary covariance",
+    "rotation nonpositive second trace",
+    "negative star square conflicts with normalized positivity",
+    "Lean cache matches lean-toolchain",
+    "Lean cache matches lake-manifest.json",
+    "Lean source has no unproved declarations",
+    "Lean dependencies skew_trace_square_nonpos",
+    "Lean dependencies positive_second_trace_excludes_skew",
+    "Lean dependencies native_second_trace_positive",
+    "Lean dependencies growth_variance_zero",
+    "Lean dependencies expansion_variance_zero",
+    "Lean dependencies normalized_positive_star_square_excludes_minus_one"
+  ],
+  "fixed_class": "realified free frozen E1920 homogeneous L; O8 k=+-1 zero insertion; finite-second-moment invariant probability, positive-definite covariance on entire carrier",
+  "native_full": {
+    "complex_dimension": 1920,
+    "real_dimension": 3840,
+    "Tr_L": 0,
+    "Tr_complex_L2": 160,
+    "Tr_real_L2": 320,
+    "scope": "fixed owned c=-11/12 only"
+  },
+  "records": [
+    {
+      "k": 1,
+      "Tr_complex_M": "0",
+      "Tr_complex_M2_over128": "-27/4",
+      "output_covariance": "identity on realified F output; computational only"
+    },
+    {
+      "k": -1,
+      "Tr_complex_M": "0",
+      "Tr_complex_M2_over128": "-27/4",
+      "output_covariance": "identity on realified F output; computational only"
+    }
+  ],
+  "spectral_reuse": {
+    "fresh_recertification": false,
+    "clusters": [
+      {
+        "k": 1,
+        "side": 1,
+        "dimension_complex": 4,
+        "absolute_real_part_lower": "7343215002433578503/10000000000000000000"
+      },
+      {
+        "k": 1,
+        "side": -1,
+        "dimension_complex": 4,
+        "absolute_real_part_lower": "3671637573628184057/5000000000000000000"
+      },
+      {
+        "k": -1,
+        "side": 1,
+        "dimension_complex": 4,
+        "absolute_real_part_lower": "7343307910322467797/10000000000000000000"
+      },
+      {
+        "k": -1,
+        "side": -1,
+        "dimension_complex": 4,
+        "absolute_real_part_lower": "7343191600378038343/10000000000000000000"
+      }
+    ]
+  },
+  "outcomes": {
+    "positive_definite_stationary_covariance": "RULED OUT in declared finite frozen classes",
+    "invariant_Lebesgue_volume": "ESTABLISHED on underlying real coefficient spaces, infinite total mass",
+    "stationary_F_output_Gaussian": "ESTABLISHED computational zero-insertion output only",
+    "native_section_measure_current": "UNDETERMINED"
+  },
+  "controls": [
+    "saddle volume does not normalize",
+    "positive evolving Gaussian not stationary",
+    "nonnormal basis does not evade obstruction",
+    "rotation has positive stationary Gaussian",
+    "constant mean cannot certify bounded variance"
+  ],
+  "limits": [
+    "no physical reality condition",
+    "no nonlinear/backreacted or section-space flow",
+    "no infinite-dimensional Lebesgue measure",
+    "no probability from signed fibre metric",
+    "no physical energy or action-current transfer"
+  ],
+  "probe_sha256": "51541d5c3ea13bd2e07c8cca82d00fec8d397273b88ef7196036f592843a03bd",
+  "dependencies": {
+    "Lean/GUFormalization/InvariantMeasure.lean": "f99cb120e834e4e78b001ff196ca662a0982e0390714ed7c4f4ed25b84ff4f5a",
+    "lean-toolchain": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed",
+    "lake-manifest.json": "bec56f5d3bd033a5060fd2ec0e9b7a9457bb559395b8e562370dddf01caf6607",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "lab/process/dirac-threshold-memory-certificates.json": "95a8761c0def6b5bab54fb151c40d727fdd24d14f3e62ff15fb95380906d73aa",
+    "lab/process/fermion-lower-decomposition-certificates.json": "9d8d47c9fca7d505d81578f87b549a092feb80f8cecb8deb1bae83757c8b8449",
+    "docs/packet-c-common-representation.md": "3213abfaee556cb2075a60c431d0523d44369b987a9b1f5e8300d7a250dcfc99",
+    "explorations/conditional-build/connection-sharp-state-2026-12-08.md": "288e23c482df2656447e3538b96552aa3ca2ef21818a3af76f5f2bbfffd43050"
+  }
+}

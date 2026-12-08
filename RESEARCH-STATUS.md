@@ -16,6 +16,14 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — Due LC Taylor remainder and stationary-measure diagnostic
+
+[LC result](explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md): ESTABLISHED uniform full second-order waveform error2275/8 |epsilon|³+9000001/3200000 epsilon⁴ on the owned leading-model interval. Tensor truncation is quartic; the inherited cubic background error dominates. No full14D or physical cosmology claim.
+
+[Measure result](explorations/conditional-build/invariant-measure-2026-12-08.md): RULED OUT stationary full-carrier probability with finite positive-definite covariance for the frozen realified L/O8 flows. Real invariant volume and a free F-output Gaussian are ESTABLISHED; neither gives a physical section state/current. Singular, time-dependent and nonlinear alternatives remain distinct. Physical requirements(i)–(iii) remain UNDETERMINED and separate.
+
+Counters303→304→305; COSMOLOGY20→21/24, LB183→184; other bets unchanged. D1/3,E1/2,C1/3 unchanged: attached diagnostic is not E2. No source/ledger/pillar/choice-budget or priority change. Fourteen exact/interval LC controls and one internal specialist review; measure exact/Lean replay and two internal specialists plus hostile review. Six generic Lean lemmas do not formalize the probability/whitening/native matrix arguments. Forecast scores.155/.035, each first registered attempt at its exact target, not a physical posterior update. Next useful D/E input is the common coupled representation; a frozen covariance rescan would not supply it.
+
 ## 2026-12-08 — Connection sharp fails as full observable star
 
 [Candidate result](explorations/conditional-build/connection-sharp-state-2026-12-08.md): RULED OUT normalized positive state on the declared full/even K95 coefficient Clifford algebra with primary-minus connection sharp. Exact odd and even witnesses give a# a=−1; conditional Lean proof and three independent internal reviews. No physical observable algebra or boundary map is thereby identified, and the computational-dagger positive control is not adopted. C candidate1/3; joint physical construction remains UNDETERMINED. Scientific302→303, LB182→183; next regular slot LC. Original C forecast retained, new candidate R score.0062. B3/3, bets, SOURCE/ledger/pillar grades, priorities and choice budget unchanged.

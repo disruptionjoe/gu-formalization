@@ -4793,12 +4793,12 @@
       "attempt_id": "cosmology-tensor-taylor-2026-12-08",
       "source": "lab/process/work-packets/lc-measure-wave-2026-12-08.md",
       "recorded_at": "2026-12-08T19:56:53.524587+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.155,
       "score_exclusion": null,
-      "attempt_status": "preregistered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
       "statement": "Uniform second-order tensor waveform remainder on the fixed owned reduced interval.",
       "condition": "Frozen class and criteria; analytic setup informed, not blind; no post-hoc changes.",
       "forecast": {
@@ -4821,7 +4821,8 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior update inferred."
       },
-      "attempt_scope": "First registered test of this exact question; related prior attempts retained, historical cumulative total UNDETERMINED."
+      "attempt_scope": "First registered test of this exact question; related prior attempts retained, historical cumulative total UNDETERMINED.",
+      "resolution_scope": "Exact scoped reduced-model error bound; not physical cosmology."
     },
     {
       "id": "invariant-measure-2026-12-08",
@@ -4830,12 +4831,12 @@
       "attempt_id": "invariant-measure-2026-12-08",
       "source": "lab/process/work-packets/lc-measure-wave-2026-12-08.md",
       "recorded_at": "2026-12-08T19:56:53.524587+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.035,
       "score_exclusion": null,
-      "attempt_status": "preregistered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
       "statement": "Invariant finite-second-moment probability with positive-definite covariance on the whole declared frozen coefficient carrier.",
       "condition": "Frozen class and criteria; analytic setup informed, not blind; no post-hoc changes.",
       "forecast": {
@@ -4858,7 +4859,8 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior update inferred."
       },
-      "attempt_scope": "First registered test of this exact question; related prior attempts retained, historical cumulative total UNDETERMINED."
+      "attempt_scope": "First registered test of this exact question; related prior attempts retained, historical cumulative total UNDETERMINED.",
+      "resolution_scope": "Frozen finite coefficient probability target; not section-space or coupled physical state."
     }
   ],
   "abandoned_attempts": [],
