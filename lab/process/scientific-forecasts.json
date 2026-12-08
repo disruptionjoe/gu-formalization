@@ -3709,6 +3709,86 @@
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
       "resolution_scope": "Exact nonzero curvature/quadratic image with rank8203; no physical-route or nonlinear solution exclusion."
+    },
+    {
+      "id": "mean-source-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "native-forced-descriptor-domain",
+      "attempt_id": "mean-source-2026-12-08",
+      "source": "lab/process/work-packets/mean-source-2026-12-08.md",
+      "recorded_at": "2026-12-08T15:20:52.157252+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/mean-source-2026-12-08.md",
+      "statement": "The declared weighted amplitude flow gives a bounded mean-source derivative and an epsilon-cubed nilpotent correction.",
+      "condition": "Declared leading-resonant flow/mean source, not full nonlinear PDE.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The declared weighted amplitude flow gives a bounded mean-source derivative and an epsilon-cubed nilpotent correction.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/mean-source-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T15:20:52.157252+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": null
+    },
+    {
+      "id": "mean-source-2026-12-08-jet",
+      "kind": "prospective_exploratory",
+      "requirement": "native-forced-descriptor-domain",
+      "attempt_id": "mean-source-2026-12-08-jet",
+      "source": "lab/process/work-packets/mean-source-2026-12-08.md",
+      "recorded_at": "2026-12-08T15:20:52.157314+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/mean-source-2026-12-08.md",
+      "statement": "The actual owned unit two-mode initial data have nonzero NQ0 second slow-time derivative.",
+      "condition": "Declared leading-resonant flow/mean source, not full nonlinear PDE.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.25,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The actual owned unit two-mode initial data have nonzero NQ0 second slow-time derivative.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/mean-source-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T15:20:52.157314+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
