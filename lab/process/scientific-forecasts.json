@@ -872,6 +872,34 @@
       "test_granularity": "whole-source-image map and predeclared quadratic/owned-source controls in one scientific run",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "mean-source-2026-12-08",
+      "source": "explorations/conditional-build/mean-source-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "native-forced-descriptor-domain"
+      ],
+      "recorded_expected_delta": "The declared weighted amplitude flow gives a bounded mean-source derivative and an epsilon-cubed nilpotent correction.",
+      "recorded_actual_delta": "Declared leading amplitude flow mean-source bound/actual second jet only; no full PDE or physical transfer.",
+      "forecast_status": "prospective",
+      "test_granularity": "one structural mean-source run with estimate and fixed native control",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "mean-source-2026-12-08-jet",
+      "source": "explorations/conditional-build/mean-source-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "native-forced-descriptor-domain"
+      ],
+      "recorded_expected_delta": "The actual owned unit two-mode initial data have nonzero NQ0 second slow-time derivative.",
+      "recorded_actual_delta": "Declared leading amplitude flow mean-source bound/actual second jet only; no full PDE or physical transfer.",
+      "forecast_status": "prospective",
+      "test_granularity": "one structural mean-source run with estimate and fixed native control",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -1150,7 +1178,7 @@
     "native-forced-descriptor-domain": {
       "reported_attempt_ids": [],
       "historical_total": null,
-      "count_ceiling": "Named prospective entries retained; two scientific runs include three forecast questions, not three independent scientific attempts.",
+      "count_ceiling": "Three recent scientific runs contain five prospective questions; counts are not independent scientific confirmations. Historical total unknown.",
       "missingness": "Earlier undocumented/other-domain attempts not reconstructed; registration key repaired at source-image closeout without changing forecasts or scores."
     }
   },
@@ -3717,10 +3745,10 @@
       "attempt_id": "mean-source-2026-12-08",
       "source": "lab/process/work-packets/mean-source-2026-12-08.md",
       "recorded_at": "2026-12-08T15:20:52.157252+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.065,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/mean-source-2026-12-08.md",
       "statement": "The declared weighted amplitude flow gives a bounded mean-source derivative and an epsilon-cubed nilpotent correction.",
@@ -3748,7 +3776,7 @@
       "registered_at": "2026-12-08T15:20:52.157252+00:00",
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Declared leading amplitude flow mean-source bound/actual second jet only; no full PDE or physical transfer."
     },
     {
       "id": "mean-source-2026-12-08-jet",
@@ -3757,10 +3785,10 @@
       "attempt_id": "mean-source-2026-12-08-jet",
       "source": "lab/process/work-packets/mean-source-2026-12-08.md",
       "recorded_at": "2026-12-08T15:20:52.157314+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.245,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/mean-source-2026-12-08.md",
       "statement": "The actual owned unit two-mode initial data have nonzero NQ0 second slow-time derivative.",
@@ -3788,7 +3816,7 @@
       "registered_at": "2026-12-08T15:20:52.157314+00:00",
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Declared leading amplitude flow mean-source bound/actual second jet only; no full PDE or physical transfer."
     }
   ],
   "abandoned_attempts": [],

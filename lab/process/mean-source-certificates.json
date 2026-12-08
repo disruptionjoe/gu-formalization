@@ -1,0 +1,184 @@
+{
+  "status": "PASS",
+  "checks": 20,
+  "check_names": [
+    "owned initial kernel p",
+    "owned initial kernel m",
+    "actual projector agrees owner forward",
+    "actual projector agrees owner return_plus",
+    "actual projector agrees owner return_minus",
+    "generated first derivative",
+    "plus second derivative",
+    "minus second derivative",
+    "initial unique generated signed pair",
+    "mean first derivative vanishes initially",
+    "prior r source receiver retained",
+    "mean second receiver in nilpotent image",
+    "independent polynomial mean second derivative",
+    "frame even bound ratio",
+    "frame positive odd bound ratio",
+    "frame negative odd bound ratio",
+    "declared weight and quadratic constant",
+    "mean bilinear derivative factor",
+    "slow physical derivative order",
+    "local majorant horizon"
+  ],
+  "initial_mean_receiver": [
+    [
+      1,
+      17,
+      "3456"
+    ],
+    [
+      1,
+      33,
+      "13824"
+    ]
+  ],
+  "mean_second_derivative": [
+    [
+      1,
+      1,
+      "61440"
+    ],
+    [
+      1,
+      16,
+      "276480"
+    ],
+    [
+      1,
+      32,
+      "-138240"
+    ],
+    [
+      4,
+      4,
+      "184320"
+    ],
+    [
+      8,
+      8,
+      "61440"
+    ],
+    [
+      16,
+      1,
+      "-276480"
+    ],
+    [
+      16,
+      16,
+      "245760"
+    ],
+    [
+      16,
+      32,
+      "322560"
+    ],
+    [
+      32,
+      1,
+      "138240"
+    ],
+    [
+      32,
+      16,
+      "322560"
+    ],
+    [
+      32,
+      32,
+      "-307200"
+    ],
+    [
+      64,
+      64,
+      "61440"
+    ],
+    [
+      128,
+      128,
+      "61440"
+    ],
+    [
+      256,
+      256,
+      "61440"
+    ],
+    [
+      512,
+      512,
+      "61440"
+    ],
+    [
+      1024,
+      1024,
+      "61440"
+    ],
+    [
+      2048,
+      2048,
+      "61440"
+    ],
+    [
+      4096,
+      4096,
+      "61440"
+    ],
+    [
+      8192,
+      8192,
+      "61440"
+    ]
+  ],
+  "mean_second_receiver": [
+    [
+      1,
+      17,
+      "552960"
+    ],
+    [
+      1,
+      33,
+      "-276480"
+    ]
+  ],
+  "receiver_by_second_derivative_part": {
+    "p": [],
+    "m": [
+      [
+        1,
+        17,
+        "552960"
+      ],
+      [
+        1,
+        33,
+        "-276480"
+      ]
+    ],
+    "generated": []
+  },
+  "nonzero_second_receiver": true,
+  "constants": {
+    "R": "88529281/160000",
+    "C_rho": "244506707414024991585574372095541252267751249358565186310046493478548635087853295515560602475506664532044097363635293698303552772092064485015780712733469/18578125000",
+    "C_Pi0": "175063719735180937914733232367778449062162555220873849180820913714604485535620516561637198660955644976225/2673",
+    "C_N": "450964142037826096068352806579397284784130742248971035489794673728821154739758450662777423750621741458755600/2673",
+    "C_mean": "14253214241/5000",
+    "C_mean_derivative": "3485006484133601293197413810516801589425685652403043428841172922220563033645302877761169816302431444598540529383357123670877755912077640880917256764465810388132029/46445312500000"
+  },
+  "probe_sha256": "3b32103d87fbf8332b1f2637b08b6035ca10fae4960caa2f543f17ee81df2d7d",
+  "dependencies": {
+    "tests/program-focus/mass_gap_resonant_feedback_probe.py": "37ece8616559fa480bb4b573386341451b3c0f1b7de1a10e217f9f8c090db3cd",
+    "lab/process/mass-gap-resonant-feedback-certificates.json": "42bdc862af7497cf501ec98211921a0d4cd18ce61aef5c57cf3a6f366929bbe3",
+    "tests/program-focus/mass_gap_resonant_lattice_probe.py": "7aa6bdcfbe63d4848347c277107b8c732790514fbf25deb385892a234efec43d",
+    "lab/process/mass-gap-resonant-lattice-certificates.json": "7e1dfd00b807648f3f9a0a1e8f50641cda8d0577e89f6ac7a8905233397fb87c",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "lab/process/source-image-certificates.json": "49c2b4741e00a6424e5db3584e9695cb859d40a5068147aaac15b3c1f1cc2999"
+  },
+  "scope": "Actual leading-amplitude second jet and finite controls of written Banach source estimate; not nonlinear PDE approximation or physical energy."
+}

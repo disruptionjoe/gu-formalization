@@ -1,0 +1,32 @@
+{
+  "status": "complete_at_scope",
+  "basis": "6a14a76666e11a0faae0a9ffe4d6a6f19df774ef",
+  "preregistration_commit": "38f76316a",
+  "criteria": "lab/process/work-packets/mean-source-2026-12-08.md",
+  "target": "LB-CLASS",
+  "tier": "T2",
+  "counter_before": 294,
+  "counter_after": 295,
+  "result_ref": "explorations/conditional-build/mean-source-2026-12-08.md",
+  "actual_delta": "ESTABLISHED mean-source C1 bound on the declared weighted full-polarization amplitude flow, giving a locally bounded epsilon-cubed nilpotent correction. Actual two-mode NQ0 first derivative is zero and second derivative is552960 theta0 gamma04-276480 theta0 gamma05; full PDE and growing complement remain UNDETERMINED.",
+  "outcomes": {
+    "mean_source_C1": "ESTABLISHED at rho=half log R0",
+    "nilpotent_response_bound": "ESTABLISHED locally, epsilon-cubed derivative term",
+    "actual_second_jet": "ESTABLISHED nonzero; nonparallel polarization feedback",
+    "complementary_mean_sectors": "UNDETERMINED",
+    "full_nonlinear_PDE": "UNDETERMINED",
+    "physical_preparation_state_current": "UNDETERMINED"
+  },
+  "verification": {
+    "certificate": "lab/process/mean-source-certificates.json",
+    "review": "lab/process/hostile-reviews/mean-source-2026-12-08.md",
+    "Lean": "no new formalization; exact finite controls plus written Banach estimates",
+    "reuse": "complete resonant flow, feedback/projector structure and source receiver owners retained"
+  },
+  "source_effect": "none",
+  "matrix_cell_or_ledger_effect": "none",
+  "choice_budget_delta": 0,
+  "bet_counter_effect": "none",
+  "priority_effect": "unchanged",
+  "next": "LC due at295 under normal most-remaining rule. Dependent source frontier: complementary mean-sector preparation/control, then nonzero spatial residual."
+}

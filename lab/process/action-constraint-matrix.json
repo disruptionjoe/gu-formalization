@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 176,
+      "runs": 177,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 294,
+    "count": 295,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9668,5 +9668,10 @@
     "evidence": "lab/process/source-image.json",
     "actual_delta": "ESTABLISHED rank8203 of T Pi0 Phi; universal curvature/quadratic-image cancellation RULED OUT. Owned p source still cancels; owned on-shell r/conjugate-r source has receiver3456 theta0 gamma04+13824 theta0 gamma05. Constant amplitudes do not differentiate; evolving amplitudes require a named derivative correction.",
     "effect": "Structural source-map requirement only, no scientific cell/ledger or action-class change."
+  },
+  "mean_source_2026_12_08": {
+    "evidence": "lab/process/mean-source.json",
+    "actual_delta": "ESTABLISHED mean-source C1 bound on the declared weighted full-polarization amplitude flow, giving a locally bounded epsilon-cubed nilpotent correction. Actual two-mode NQ0 first derivative is zero and second derivative is552960 theta0 gamma04-276480 theta0 gamma05; full PDE and growing complement remain UNDETERMINED.",
+    "effect": "Structural quadratic-flow/source regularity only; no class-C or scientific cell/ledger promotion."
   }
 }

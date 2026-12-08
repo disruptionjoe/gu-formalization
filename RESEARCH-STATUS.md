@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — Mean-source derivative controlled by the owned flow
+
+[Mean-source result](explorations/conditional-build/mean-source-2026-12-08.md): ESTABLISHED a weighted full-polarization mean-source derivative bound and locally controlled epsilon-cubed nilpotent correction. Native second jet is nonzero and changes receiver direction; no fitted scalar envelope. Complementary growing mean sectors, full nonlinear PDE and physical transfer remain UNDETERMINED. [Evidence](lab/process/mean-source.json). Counter294→295, LB176→177; LC now due by existing cadence. No bet, SOURCE, scientific cell, ledger-grade, pillar, choice or priority change.
+
 ## 2026-12-08 — Whole source image and selective cancellation
 
 [Source-image result](explorations/conditional-build/source-image-2026-12-08.md): ESTABLISHED rank8203 of the curvature-to-nilpotent derivative receiver. Universal cancellation is RULED OUT at coefficient scope. The prior p-mode source cancels; the owned r-mode source reaches the receiver, but its constant plane-wave amplitude does not differentiate. Actual nonlinear amplitude derivative and spatial error control remain UNDETERMINED. [Evidence](lab/process/source-image.json). Counter293→294, LB175→176, bets unchanged; no SOURCE, matrix-cell, ledger-grade, pillar, choice or priority change.
