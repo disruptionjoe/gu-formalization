@@ -3487,6 +3487,46 @@
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
       "resolution_scope": "Fixed initial F record on preregistered unit-difference Wiener class only; physical prediction, richer records, memory and admitted domains not adjudicated."
+    },
+    {
+      "id": "lattice-evolution-2026-12-07",
+      "kind": "prospective_exploratory",
+      "requirement": "printed-lattice-evolution-domain",
+      "attempt_id": "lattice-evolution-2026-12-07",
+      "source": "lab/process/work-packets/lattice-evolution-2026-12-07.md",
+      "recorded_at": "2026-12-08T04:32:09.245858+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md",
+      "statement": "The fixed temporal-branch coefficient space gives a constraint-compatible native lattice evolution with a uniform computational group bound.",
+      "condition": "Frozen complex K95 printed linear connection equation, kappa12; all19 branches and homogeneous mode retained.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The fixed temporal-branch coefficient space gives a constraint-compatible native lattice evolution with a uniform computational group bound.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/lattice-evolution-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T04:32:09.245858+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
