@@ -1,0 +1,387 @@
+<!-- GENERATED — not hand-editable, not a claim/grade authority. Literal declarations only; omitted or unparsed evidence is not absent.
+Generator: claims-1.0; basis: 44cb2efb82f979a5f807efb2ef247205e825ca1d; exact source hashes: claims.jsonl header. -->
+
+
+# Claim parse coverage
+Parsed 200 of 4463 candidate files; attempted 200. 524 literal claims.
+
+Errors/unsupported shapes are listed below; all unattempted paths are in the JSON header. No cleanup performed.
+
+- `explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cw-finite-window-2026-12-08.md` 128: table column count mismatch
+- `explorations/conditional-build/cw-packet-transfer-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-section-budget-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-section-budget-2026-12-08.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/invariant-measure-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-profile-validation-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/packet-bc-dispatch-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/packet-bc-dispatch-2026-12-08.md` line:142: forecast/criterion table, not result
+- `explorations/conditional-build/packet-bc-dispatch-2026-12-08.md` line:143: forecast/criterion table, not result
+- `explorations/conditional-build/source-image-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/source-selection-rule-2026-12-08.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/forced-descriptor-2026-12-07.md` 170: table column count mismatch
+- `explorations/conditional-build/forced-descriptor-2026-12-07.md` 171: table column count mismatch
+- `explorations/conditional-build/john-transfer-bounds-2026-12-07.md` 60: table column count mismatch
+- `explorations/conditional-build/john-transfer-bounds-2026-12-07.md` 61: table column count mismatch
+- `explorations/conditional-build/john-transfer-bounds-2026-12-07.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-transfer-bounds-2026-12-07.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/john-transfer-domain-2026-12-07.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-transfer-domain-2026-12-07.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/john-transfer-growth-2026-12-07.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/record-horizon-2026-12-07.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-feedback-certification-2026-12-05.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-finite-coupling-2026-12-05.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/axiom-agreement-2026-12-04.md` line:131: forecast/criterion table, not result
+- `explorations/conditional-build/axiom-agreement-2026-12-04.md` line:132: forecast/criterion table, not result
+- `explorations/conditional-build/axiom-agreement-2026-12-04.md` line:133: forecast/criterion table, not result
+- `explorations/conditional-build/bet-cosmology-validity-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md` 127: table column count mismatch
+- `explorations/conditional-build/blind-spot-proper-time-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/blind-spot-topological-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/blind-spot-vacuum-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/blind-spot-vacuum-2026-12-04.md` line:63: mixed or missing exact three-state outcome
+- `explorations/conditional-build/blind-spot-vacuum-2026-12-04.md` line:64: mixed or missing exact three-state outcome
+- `explorations/conditional-build/blind-spot-vacuum-2026-12-04.md` line:66: mixed or missing exact three-state outcome
+- `explorations/conditional-build/blind-spot-vacuum-2026-12-04.md` line:67: mixed or missing exact three-state outcome
+- `explorations/conditional-build/blind-spot-vacuum-2026-12-04.md` line:68: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-admission-wave-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-admission-wave-2026-12-04.md` line:142: mixed or missing exact three-state outcome
+- `explorations/conditional-build/factorial-2026-12-04.md` 71: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 72: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 73: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 74: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 75: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 76: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 77: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 78: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 79: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 80: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 81: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 82: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 83: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 84: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 85: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` 86: table column count mismatch
+- `explorations/conditional-build/factorial-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/factorial-2026-12-04.md` line:96: mixed or missing exact three-state outcome
+- `explorations/conditional-build/finite-readout-2026-12-04.md` 76: escaped table pipe unsupported
+- `explorations/conditional-build/finite-readout-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/finite-readout-2026-12-04.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/full-john-closure-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/full-john-preservation-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/full-john-preservation-2026-12-04.md` line:98: mixed or missing exact three-state outcome
+- `explorations/conditional-build/full-john-stability-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-response-bilinear-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-response-bilinear-2026-12-04.md` line:131: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-vertex-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/music-geometry-reassessment-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/music-geometry-reassessment-2026-12-04.md` line:54: mixed or missing exact three-state outcome
+- `explorations/conditional-build/music-geometry-reassessment-2026-12-04.md` line:55: mixed or missing exact three-state outcome
+- `explorations/conditional-build/oa2-lyapunov-2026-12-04.md` line:106: mixed or missing exact three-state outcome
+- `explorations/conditional-build/random-data-feasibility-2026-12-04.md` line:47: mixed or missing exact three-state outcome
+- `explorations/conditional-build/record-coarse-graining-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/record-coarse-graining-2026-12-04.md` line:105: mixed or missing exact three-state outcome
+- `explorations/conditional-build/selection-rule-2026-12-04.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/selection-rule-2026-12-04.md` line:144: forecast/criterion table, not result
+- `explorations/conditional-build/selection-rule-2026-12-04.md` line:145: forecast/criterion table, not result
+- `explorations/conditional-build/selection-rule-2026-12-04.md` line:146: forecast/criterion table, not result
+- `explorations/conditional-build/selection-rule-2026-12-04.md` line:147: forecast/criterion table, not result
+- `explorations/conditional-build/selection-rule-2026-12-04.md` line:148: forecast/criterion table, not result
+- `explorations/conditional-build/selection-rule-2026-12-04.md` line:149: forecast/criterion table, not result
+- `explorations/conditional-build/action-transgression-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/action-transgression-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/admission-premise-audit-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/admission-premise-audit-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md` 99: table column count mismatch
+- `explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-phase-covariance-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-phase-covariance-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-resonant-feedback-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md` 139: table column count mismatch
+- `explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-resonant-lattice-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-temporal-dilation-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/boundary-closed-base-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-closed-base-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/boundary-phase-space-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-phase-space-2026-12-03.md` line:139: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-phase-space-2026-12-03.md` line:140: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-phase-space-2026-12-03.md` line:141: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-phase-space-2026-12-03.md` line:142: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-phase-space-2026-12-03.md` line:143: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-phase-space-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/boundary-regulator-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/boundary-regulator-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/causal-admission-interventions-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/counterfactual-five-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/counterfactual-five-2026-12-03.md` line:35: mixed or missing exact three-state outcome
+- `explorations/conditional-build/counterfactual-five-2026-12-03.md` line:39: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-integrated-chain-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-integrated-chain-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/dirac-residual-boundary-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-residual-boundary-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/eve-causal-ab-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/eve-causal-cd-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/eve-causal-fg-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/john-cubic-continuation-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-cubic-continuation-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/john-nonlinear-family-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-nonlinear-family-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/learning-geometry-universality-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/learning-operator-universality-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/local-positive-descent-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/local-readout-order-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/matter-admission-interaction-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md` line:135: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md` line:136: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md` line:137: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md` line:138: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-bundle-prior-art-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-quadratic-completion-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/metric-quadratic-completion-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/metric-tangent-locality-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/music-geometry-probes-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/music-geometry-probes-2026-12-03.md` line:35: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-ambient-green-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-ambient-green-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/native-john-real-form-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-john-real-form-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/native-repair-response-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-repair-response-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/observer-agreement-triage-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/physical-state-constraints-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/positivity-gate-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/record-interference-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/record-interference-2026-12-03.md` line:37: mixed or missing exact three-state outcome
+- `explorations/conditional-build/requirements-boundary-traces-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/requirements-boundary-traces-2026-12-03.md` line:75: mixed or missing exact three-state outcome
+- `explorations/conditional-build/requirements-inner-product-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/requirements-inner-product-2026-12-03.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/requirements-john-range-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/requirements-john-range-2026-12-03.md` line:82: mixed or missing exact three-state outcome
+- `explorations/conditional-build/requirements-john-range-2026-12-03.md` line:83: mixed or missing exact three-state outcome
+- `explorations/conditional-build/requirements-native-chain-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md` line:176: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/null-cone-hypotheses-and-probes-2026-12-02.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/null-cone-hypotheses-and-probes-2026-12-02.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-boundary-causality-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-boundary-current-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-boundary-current-2026-12-01.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/native-graph-current-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-graph-current-2026-12-01.md` line:90: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-graph-preservation-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-graph-preservation-2026-12-01.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/native-graph-variation-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-joint-current-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/tilt-block-annotation-2026-12-01.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/john-packet-deformation-2026-11-30.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-packet-deformation-2026-11-30.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/john-view-transfer-2026-11-30.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/john-view-transfer-2026-11-30.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/joint-admission-defects-2026-11-30.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/joint-admission-defects-2026-11-30.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/structural-wave-2026-11-30.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/structural-wave-2026-11-30.md` line:59: mixed or missing exact three-state outcome
+- `explorations/conditional-build/structural-wave-2026-11-30.md` line:60: mixed or missing exact three-state outcome
+- `explorations/conditional-build/structural-wave-2026-11-30.md` line:62: mixed or missing exact three-state outcome
+- `explorations/conditional-build/structural-wave-2026-11-30.md` line:346: mixed or missing exact three-state outcome
+- `explorations/conditional-build/structural-wave-2026-11-30.md` line:347: mixed or missing exact three-state outcome
+- `explorations/conditional-build/structural-wave-2026-11-30.md` line:348: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md` 65: table column count mismatch
+- `explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-tensor-envelope-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/compact-invariant-state-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/compact-invariant-state-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cross-repo-finality-puzzle-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cw-driven-fermion-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-threshold-memory-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/dirac-threshold-memory-2026-11-29.md` line:217: mixed or missing exact three-state outcome
+- `explorations/conditional-build/fermion-canonical-view-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/fermion-canonical-view-2026-11-29.md` line:233: mixed or missing exact three-state outcome
+- `explorations/conditional-build/fermion-common-module-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/fermion-common-module-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/fermion-instability-origin-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/joint-record-transfer-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/joint-view-cover-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/joint-view-cover-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/k2-john-range-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/k2-john-range-2026-11-29.md` line:204: mixed or missing exact three-state outcome
+- `explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/layer-aware-observer-synthesis-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/moving-view-current-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/moving-view-current-2026-11-29.md` line:292: mixed or missing exact three-state outcome
+- `explorations/conditional-build/moving-view-current-2026-11-29.md` line:295: mixed or missing exact three-state outcome
+- `explorations/conditional-build/observer-polarization-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/observer-polarization-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/partial-view-transfer-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/partial-view-transfer-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/shiab-classification-formalization-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/slow-mode-current-2026-11-29.md` 173: table column count mismatch
+- `explorations/conditional-build/slow-mode-current-2026-11-29.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/slow-mode-current-2026-11-29.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/arrow-admissibility-and-observer-bit-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-compact-current-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-fermion-response-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-positive-current-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-matter-era-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-tensor-stability-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-analytic-shielding-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-observed-threshold-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-resonant-return-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cubic-global-check-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cubic-global-check-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cw-all-threshold-boundary-estimate-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-all-threshold-boundary-estimate-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cw-edge-decay-and-global-norm-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-edge-decay-and-global-norm-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cw-global-quadratic-boundary-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-global-quadratic-boundary-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/cw-state-lifting-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-state-lifting-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/localized-gravity-response-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/localized-gravity-response-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/native-matter-order-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-matter-order-2026-11-28.md` line:160: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-matter-order-2026-11-28.md` line:161: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-matter-order-2026-11-28.md` line:162: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-matter-order-2026-11-28.md` line:165: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-onshell-current-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-onshell-current-2026-11-28.md` line:169: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-onshell-current-2026-11-28.md` line:172: mixed or missing exact three-state outcome
+- `explorations/conditional-build/native-onshell-current-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/observer-horizon-compatibility-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/observer-rule-compatibility-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/pt-positive-quotient-observation-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/source-layer-state-closure-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/source-layer-state-closure-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/two-plus-one-current-and-data-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/two-plus-one-resonant-current-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/unimodular-lambda-and-scalar-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-causal-source-response-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-causal-source-response-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-coupled-sector-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-eft-control-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-eft-control-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-future-branch-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-future-branch-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-material-matching-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-material-matching-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-matter-duration-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md` line:180: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md` line:192: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md` line:193: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md` line:195: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-native-contact-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-native-contact-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-observable-bridge-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-observable-bridge-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-reference-scaling-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-retained-symbol-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-retained-symbol-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md` 107: table column count mismatch
+- `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md` 108: table column count mismatch
+- `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md` 109: table column count mismatch
+- `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-shape-factorization-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/wedge-state-quotient-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-static-gravity-2026-11-28.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/wedge-static-gravity-2026-11-28.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-evolution-complement-2026-11-27.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-2plus1-local-complement-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-2plus1-local-complement-2026-11-27.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-2plus1-unitary-dual-closure-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-conservation-descent-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-normal-jets-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-local-current-2026-11-27.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/bet-mass-gap-reference-holonomy-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/bet-mass-gap-stationary-torus-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/closed-spin-normal-reduction-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/closed-spin-normal-reduction-2026-11-27.md` : no supported unambiguous actual_delta or three-state result-table row
+- `explorations/conditional-build/compact-excitation-charge-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-bilinear-boundary-estimate-2026-11-27.md` frontmatter:actual_delta: mixed or missing exact three-state outcome
+- `explorations/conditional-build/cw-bilinear-boundary-estimate-2026-11-27.md` : no supported unambiguous actual_delta or three-state result-table row
+
+## Oldest unattempted files (last20 of explicit ordered coverage)
+- `explorations/rg-universality/rg-universality-axis-note.md`
+- `explorations/signed-calm-jordan/01-jordan-calm-formalization.md`
+- `explorations/signed-calm-jordan/02-option-b-metric-cointegration.md`
+- `explorations/signed-calm-jordan/03-bridge-to-gw-tests.md`
+- `explorations/signed-calm-jordan/04-five-perspective-dialectic.md`
+- `explorations/signed-calm-jordan/05-verdict-and-walkthrough-packet.md`
+- `explorations/sorkin-causal-set/sorkin-causal-set-axis-note.md`
+- `explorations/stochastic/stochastic-parity-breaking-test.md`
+- `explorations/time-as-finality-crosswalk/README.md`
+- `explorations/time-as-finality-crosswalk/bridge-audit-crosswalk.md`
+- `explorations/time-as-finality-crosswalk/claim-crosswalk.md`
+- `explorations/time-as-finality-crosswalk/dual-record-opportunity-section-retrieval-v0.1.md`
+- `explorations/time-as-finality-crosswalk/dual-record-section-retrieval-witness-v0.1.md`
+- `explorations/time-as-finality-crosswalk/falsification-methodology-note.md`
+- `explorations/time-as-finality-crosswalk/legitimacy-monad-observer-mathematics-v0.1.md`
+- `explorations/time-as-finality-crosswalk/observer-finality-layer.md`
+- `explorations/time-as-finality-crosswalk/sheafification-as-observer-finality-bridge-v0.1.md`
+- `explorations/time-as-finality-crosswalk/signed-readout-record-graph-test.md`
+- `explorations/time-as-finality-crosswalk/ten-perspective-dialectic-summary.md`
+- `explorations/woit-principles/README.md`

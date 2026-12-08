@@ -1,0 +1,274 @@
+{
+  "header": {
+    "notice": "GENERATED — not hand-editable, not a claim/grade authority. Literal declarations only; omitted or unparsed evidence is not absent.",
+    "generator": "claims-acceptance-1.0",
+    "basis_commit": "44cb2efb82f979a5f807efb2ef247205e825ca1d",
+    "source_files": [
+      "lab/process/claims.jsonl",
+      "lab/process/claims-parse-report.json",
+      "lab/process/missing-object-registry.json"
+    ],
+    "method": "Deterministic random seed20261208; source fragments/status/scope inspected by lead agent; exact extraction independently compared. Not independent scientific review."
+  },
+  "spot_checks": [
+    {
+      "id": "claim-cd4d03a8197a6f085d13",
+      "source": "explorations/conditional-build/compact-excitation-charge-2026-11-27.md",
+      "locator": "line:47",
+      "statement": "| **NOT MODELED / UNDETERMINED** | Actual PDE-restricted states, sectors failing cutoff closure, homogeneous/noncompact backgrounds, nonlocal or normal-jet readouts, a source-selected stress or physical energy, and GU falsification. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-1f73250644fd1a61c59a",
+      "source": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+      "locator": "line:57",
+      "statement": "| B4 invariant magnitudes | UNDETERMINED; gated P2 stays gated. PartA supplies no boundary-compatible first-class generator. | Derive such generators and their action on physical readouts before a magnitude/phase split. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-7f2f0e64e36669fca164",
+      "source": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "locator": "line:126",
+      "statement": "| .1 |16|2.216×10⁻¹²|1.482139|—|—|UNDETERMINED by this sufficient test |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-8d10b18ccc499131defa",
+      "source": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "locator": "line:57",
+      "statement": "| Correct normal tensor-frame action on derivative coefficients | **ESTABLISHED:** all45 commute with all three base principal matrices. | Spin-only action would falsely suggest a principal defect; it omits the one-form index. |",
+      "outcome": "ESTABLISHED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-47af313ac460c2155847",
+      "source": "explorations/conditional-build/music-geometry-probes-2026-12-03.md",
+      "locator": "line:38",
+      "statement": "| P2 invariant magnitudes | **UNDETERMINED; gated** | Boundary-compatible first-class generators, their action-to-held map and an independently justified magnitude structure are not supplied |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-47130510725bd7297384",
+      "source": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+      "locator": "line:100",
+      "statement": "| How long the approximation stays valid beyond t1/4 | UNDETERMINED |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-73be04c49bbf7df49bb5",
+      "source": "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "locator": "line:92",
+      "statement": "| mu, mc, mt; md, ms, mb; me, mmu, mtau (9) | **UNDETERMINED** values; source has a mass/curvature mechanism claim, not these nine selected numbers in the audited custody. | Requires physical carrier, Yukawa/mass operator and scale; no mass values inferred from sector dimensions. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-84cdd2fc9981583d934a",
+      "source": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+      "locator": "line:36",
+      "statement": "| **UNDETERMINED** | Nonlocal or mode-dependent admission, a physical selected state space, detector/norm transfer, source-native dynamics and observed cosmology. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-5c7efbe6333b42dc837c",
+      "source": "explorations/conditional-build/eve-causal-ab-2026-12-03.md",
+      "locator": "line:35",
+      "statement": "|B(i) positive conformal variation|**ESTABLISHED**, same oriented observed null cones|Unique only among symmetric metric variations preserving the fixed tangent cone; not a unique physical clock|",
+      "outcome": "ESTABLISHED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-3a40b93d32829259ae34",
+      "source": "explorations/conditional-build/bet-2plus1-paired-current-2026-11-28.md",
+      "locator": "line:54",
+      "statement": "| RULED OUT within scope | Retain the Jordan packets and vertex image, conserved PSD pairing, literal observation descent, and unchanged same-pairing current descent simultaneously. |",
+      "outcome": "RULED OUT",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-d1ada895216b56ed26d2",
+      "source": "explorations/conditional-build/cw-driven-fermion-2026-11-29.md",
+      "locator": "line:41",
+      "statement": "| RULED OUT | Automatic stabilization or readout invisibility for all sufficiently weak generalized CW-shell controls in this completed class. |",
+      "outcome": "RULED OUT",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-b0565bc1c12c42fcba8b",
+      "source": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "locator": "line:229",
+      "statement": "| (a) physical rather than a setting | **UNDETERMINED** for an additional section/fibre channel. | Admitted linearized joint solutions modulo actual gauge, and a nonzero gauge-invariant detector response. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-e7cb000b2336c82b57d7",
+      "source": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+      "locator": "line:111",
+      "statement": "| CF-1 selected source action, completed weight invariant p, reality/adjoint and global domain | UNDETERMINED: the located ingredients do not complete the selected source-to-held map. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-60bf1121e1c92a90a2b1",
+      "source": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+      "locator": "line:89",
+      "statement": "| Draft §3 pp17–19, Def3.2, (3.8–10) | Section pullback; fibre-sign choice. | Map from section to an isotropic, maximal boundary trace subspace is UNDETERMINED. A geometric split alone supplies no such map. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-54557afe49f533a4af5c",
+      "source": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "locator": "line:45",
+      "statement": "|Does that datum lie entirely in a growing subspace?|**ESTABLISHED**, probability0; the complementary stable sector is also nontrivial.|",
+      "outcome": "ESTABLISHED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-9fd87c5941e46080d674",
+      "source": "explorations/conditional-build/wedge-mixed-symbol-2026-11-28.md",
+      "locator": "line:197",
+      "statement": "| Future/arrow rule | Mode admission UNDETERMINED; principal cancellation and paired exchange do not remove homogeneous solutions. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-1a73ac3ae11ad602299c",
+      "source": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "locator": "line:90",
+      "statement": "| John periodic or resonant-lattice coefficients without metric transfer | No owned map to h for this task | UNDETERMINED; neither hidden nor physical by fiat. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-4cd601a0a9cb554a7009",
+      "source": "explorations/conditional-build/record-interference-2026-12-03.md",
+      "locator": "line:36",
+      "statement": "|R2(i) raw doubled kernel supported only on equal-record histories|**RULED OUT** as an automatic coefficient identity|Nearby actual John coefficient histories have distinct records and kernel near 1|",
+      "outcome": "RULED OUT",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-f8b3a5599967ccc7fa54",
+      "source": "explorations/conditional-build/record-horizon-2026-12-07.md",
+      "locator": "line:131",
+      "statement": "| Uniform initial-F prediction at eta=.01 with no derivative cap | RULED OUT | Fixed exact John profile, full unit-difference Wiener class |",
+      "outcome": "RULED OUT",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-fcd3c2e4cb1569687187",
+      "source": "explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md",
+      "locator": "frontmatter:actual_delta",
+      "statement": "ESTABLISHED a complete temporal-branch domain with group bound exp(6 abs(t)), preserving native symbol constraints; finite initial-jet cost is explicit.",
+      "outcome": "ESTABLISHED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-c648f965453257715b41",
+      "source": "explorations/conditional-build/kinematic-comparison-and-residual-2026-11-28.md",
+      "locator": "line:91",
+      "statement": "| gY, g2, g3 (3) | **UNDETERMINED** numbers; relative charges do not fix kinetic normalizations. | Effective couplings require selected action/reference/current and calibration. Chosen numerical values are imported if used. |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-0b5474f360df9d757672",
+      "source": "explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+      "locator": "line:35",
+      "statement": "|Q1 principal deletion|**SURVIVES / ESTABLISHED**, only after deleting both tilt and trace derivatives; either alone fails|Keep restriction/quotient route viable, but no first-class or BRST promotion|",
+      "outcome": "ESTABLISHED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-c7d4caaf8bd5150e0423",
+      "source": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "locator": "line:132",
+      "statement": "| Common fermion metric vertex for the held completion, density and section variation | UNDETERMINED | Cannot compute J_g or its overlap with D1 modes |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-223044577133e88c0dff",
+      "source": "explorations/conditional-build/source-image-2026-12-08.md",
+      "locator": "line:175",
+      "statement": "| Does this establish physical instability, energy negativity or failure of GU? | UNDETERMINED; no physical transfer is established |",
+      "outcome": "UNDETERMINED",
+      "exact_source_match": true,
+      "outcome_match": true
+    },
+    {
+      "id": "claim-bfb034241888dbe371a8",
+      "source": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "locator": "frontmatter:actual_delta",
+      "statement": "ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory.",
+      "outcome": "ESTABLISHED",
+      "exact_source_match": true,
+      "outcome_match": true
+    }
+  ],
+  "mismatches": [],
+  "manual_registry_case": {
+    "tag": "physical-adjoint",
+    "manual_source_rows": {
+      "explorations/conditional-build/invariant-measure-2026-12-08.md": [
+        [
+          91,
+          "| Expectation equal to physical current/readout | UNDETERMINED | Common action, physical adjoint/star, domain and boundary descent still required |"
+        ]
+      ],
+      "explorations/conditional-build/source-selection-rule-2026-12-08.md": [
+        [
+          90,
+          "| Draft p23 (3.23–28) | Split spinor pairing and Clifford adjoint. | Positive state and common physical adjoint on held E1920, with domain and conserved current: UNDETERMINED. U(64,64) is not a positive unitary Hilbert structure. |"
+        ]
+      ],
+      "explorations/conditional-build/metric-vertex-2026-12-04.md": [
+        [
+          156,
+          "| Boundary response and dual solution/initial-state prescription | UNDETERMINED physically | Retain(6), and do not identify U^−1 with a physical adjoint |"
+        ]
+      ],
+      "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md": [
+        [
+          57,
+          "| Real / positive physical realization | **INCOMPLETE / UNDETERMINED.** | Physical adjoint, positive state/norm and an interaction-preserved admitted sector. |"
+        ]
+      ]
+    },
+    "manual_result_count": 4,
+    "generated_result_count": 4,
+    "match": true
+  },
+  "limitations": "Scope200 exploration notes. Missing-object mention count is not a dependency proof. No inference of a single common datum; common-realization tag has0 within extracted rows, not an absence claim."
+}
