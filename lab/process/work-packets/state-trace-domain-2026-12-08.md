@@ -19,3 +19,7 @@ C3 allows one bounded extension on a named gap, otherwise types the minimal extr
 Joe refined forecast: invariant positive state .15; minimal external datum .45; excluded in declared class .10; U .30. Aggregate E .60/R .10/U .30. Preserve subtype scores; enter at dispatch before computing, after A-dependent typing. No candidate or physical rule adopted.
 
 If the packet cannot be typed at dispatch, name the exact gap once and move to the next eligible item. No repeated residue census. SOURCE adjudication and all pre-existing packet/bet budgets remain unchanged.
+
+## Packet A dependency disposition (before dispatch)
+
+A is UNDETERMINED for a common source-to-held selection rule. No source-selected new domain, physical star, preparation or coupled evolution is imported. Apply the explicit typing distinctions in the A report. This packet remains unspent and awaits the due LC slot; record its forecast and exact computational class before execution.

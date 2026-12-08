@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 378b0e6e4a6578d30132462de868b1620987d835
+revision_basis: 6825fb6e978c56f81ec5e2e2a73da8fee3185338
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5641,6 +5641,13 @@ cw_section_budget_2026_12_08:
   status: ESTABLISHED native equal-time trace-budget obstruction and auxiliary regularity threshold; integrated response UNDETERMINED
   scientific_counter: 298
   priority_effect: unchanged
+
+source_selection_rule_2026_12_08:
+  evidence: lab/process/source-selection-rule.json
+  status: UNDETERMINED complete source-to-K95 selection-rule transfer
+  scientific_counter: 299
+  next: due LC slot, then Packet B and Packet C under Joe source-first priorities
+  source_grade_effect: none
 
 purpose: >-
   Establish the honest truth-status of the Observerse / Geometric Unity

@@ -17,3 +17,7 @@ One T2 specialist reviews concrete result; exact search manifest/line/page hashe
 
 
 A1 search and A2 transfer are sequential obligations in one integrated scientific proposition. Wave cap2, no extension. Three-state result and one-paragraph closeout required. Register exact corpus limits and every lexical hit, with substantive hits classified separately from incidental words. No missing audio/text is inferred absent. No source grade or NGUYEN-FOREST criterion changes.
+
+## Disposition
+
+A1 and A2 completed at bounded search/typing scope. **UNDETERMINED**: relevant source statements exist but the common K95 action/domain/state transfer is unproved. No absence-in-theory claim; no source kill. One prospective attempt, aggregate Brier .72 and refined-category Brier .62; historical source-search count unknown. Two-wave cap consumed, no extension. Counter298→299 once; LC due before B/C scientific dispatch. [Result](../../../explorations/conditional-build/source-selection-rule-2026-12-08.md).

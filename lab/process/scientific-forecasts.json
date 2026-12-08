@@ -998,6 +998,20 @@
       "test_granularity": "two complementary questions in one interrupted run",
       "disposition": "deferred_by_joe",
       "abandonment_reason": "2026-12-08 priority reconciliation deprioritizes further CW/finite-window variants except on a new owned domain/detector/object trigger"
+    },
+    {
+      "id": "source-selection-rule-2026-12-08",
+      "source": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "source-selection-rule"
+      ],
+      "recorded_expected_delta": "Source search and transfer resolves either a supplied K95 physical selection tuple or an exactly scoped typed gap.",
+      "recorded_actual_delta": "UNDETERMINED: source ingredients are located but no complete K77-source to held-K95 boundary/preparation/positive-state transfer is established. This is not an absence-in-theory result.",
+      "forecast_status": "prospective",
+      "test_granularity": "one integrated source search and transfer test, two waves",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -1295,7 +1309,9 @@
       "scope": "Native strict-CW packet to fixed-time full-base first variation, with temporal integration and a fixed preparation."
     },
     "source-selection-rule": {
-      "reported_attempt_ids": [],
+      "reported_attempt_ids": [
+        "source-selection-rule-2026-12-08"
+      ],
       "historical_total": null,
       "scope": "New source-first packet A; complete corpus search and transfer to held K95 objects, not an absent-in-theory claim."
     }
@@ -4223,10 +4239,10 @@
       "attempt_id": "source-selection-rule-2026-12-08",
       "source": "lab/process/work-packets/source-selection-rule-2026-12-08.md",
       "recorded_at": "2026-12-08T16:46:44.576843+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.72,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
       "statement": "Source search and transfer resolves either a supplied K95 physical selection tuple or an exactly scoped typed gap.",
@@ -4254,15 +4270,15 @@
       "registered_at": "2026-12-08T16:46:44.576843+00:00",
       "attempt_count": 1,
       "attempt_scope": "First attempt of new authorized Packet A; previous source inventories reused; historical total unknown",
-      "resolution_scope": null,
+      "resolution_scope": "UNDETERMINED: source ingredients are located but no complete K77-source to held-K95 boundary/preparation/positive-state transfer is established. This is not an absence-in-theory result.",
       "refined_forecast": {
         "probabilities": {
           "transferable_rule": 0.1,
           "scoped_typed_gap": 0.5,
           "UNDETERMINED": 0.4
         },
-        "actual_outcome": null,
-        "brier_score": null
+        "actual_outcome": "UNDETERMINED",
+        "brier_score": 0.62
       }
     }
   ],

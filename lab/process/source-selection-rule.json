@@ -1,0 +1,34 @@
+{
+  "status": "complete_at_search_scope",
+  "basis_revision": "6825fb6e978c56f81ec5e2e2a73da8fee3185338",
+  "preregistration_commit": "4cff7e8a5",
+  "criteria_ref": "lab/process/work-packets/source-selection-rule-2026-12-08.md",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "counter_before": 298,
+  "counter_after": 299,
+  "waves": {
+    "A1": "completed bounded textual census and context review; limits explicit",
+    "A2": "UNDETERMINED transfer; missing common source-to-held action/domain/state map"
+  },
+  "report": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+  "actual_delta": "UNDETERMINED: source ingredients are located but no complete K77-source to held-K95 boundary/preparation/positive-state transfer is established. This is not an absence-in-theory result.",
+  "corpus": {
+    "repository_files": 242,
+    "lexical_hits": 3079,
+    "official_draft_pages": 69,
+    "equation_ids": 184,
+    "manifest": "lab/process/source-selection-rule-search.json"
+  },
+  "verification": {
+    "scanner": "tests/program-focus/source_selection_rule_scan.py",
+    "review": "lab/process/hostile-reviews/source-selection-rule-2026-12-08.md",
+    "limit": "Textual provenance and typing review, not mathematical verification of every source equation or audio re-verification."
+  },
+  "source_effect": "none",
+  "ledger_grade_effect": "none",
+  "choice_budget_delta": 0,
+  "priority_effect": "Joe-directed P1 A, P2 B, P3 C; LC cadence unchanged",
+  "bet_counter_effect": "none",
+  "next": "Due LC slot, then B/C dispatch with source-to-held coupling/domain distinctions. No repeat same-corpus census."
+}

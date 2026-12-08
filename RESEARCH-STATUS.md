@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — Source-first priorities and Packet A transfer gap
+
+Joe's [priority reconciliation](lab/process/priority-reconciliation-2026-12-08.md) installs P1 source search, P2 finite-strength stability, P3 state plus trace domain; retained CW/conditioning/music/F-kernel work has explicit revival triggers. [Packet A](explorations/conditional-build/source-selection-rule-2026-12-08.md) is UNDETERMINED for the complete K95 selection-rule transfer: source adjoints, independent bars and open boundary/spectrum statements are located, not converted into a positive physical domain.242 repository source files and69 draft pages indexed; no exhaustive absence-in-theory claim. Counter298→299, LB179→180; **LC is due next**, then B/C. A cap2 used; B/C cap3 each unspent. Grades, SOURCE adjudication, choice budget and bets unchanged.
+
 ## 2026-12-08 — Bulk coefficient budget does not control native section drive
 
 [CW section budget](explorations/conditional-build/cw-section-budget-2026-12-08.md): ESTABLISHED actual massive strict-CW packets with uniformly bounded bulk coefficient L2 and instantaneous native section drive of order R^5. Equal-time L2_x H_y^s receiver is nonclosable for s<=5 and bounded for s>5. This is an auxiliary trace-domain requirement, not a physical instability or integrated detector claim. [Evidence](lab/process/cw-section-budget.json). Scientific297→298, LB178→179; bets unchanged. No SOURCE, ledger-grade, pillar, choice or priority change.
