@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — Actual CW-shell readout has an explicit short window
+
+[CW finite-window result](explorations/conditional-build/cw-finite-window-2026-12-08.md): ESTABLISHED a rank8 finite-time coefficient readout bound and waveform margin for the actual periodic CW-shell interaction, retaining both quadratures. The conservative interval is only8.32e-14 coefficient-time units; useful physical detection, full spatial packet transfer and long-time finite-strength growth remain UNDETERMINED. [Evidence](lab/process/cw-finite-window.json). Scientific295→296, BET-2PLUS1 19→20 (four remaining); normal B selection next. No SOURCE, scientific cell, ledger-grade, pillar, priority or choice change.
+
 ## 2026-12-08 — Mean-source derivative controlled by the owned flow
 
 [Mean-source result](explorations/conditional-build/mean-source-2026-12-08.md): ESTABLISHED a weighted full-polarization mean-source derivative bound and locally controlled epsilon-cubed nilpotent correction. Native second jet is nonzero and changes receiver direction; no fitted scalar envelope. Complementary growing mean sectors, full nonlinear PDE and physical transfer remain UNDETERMINED. [Evidence](lab/process/mean-source.json). Counter294→295, LB176→177; LC now due by existing cadence. No bet, SOURCE, scientific cell, ledger-grade, pillar, choice or priority change.

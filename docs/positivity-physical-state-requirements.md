@@ -285,3 +285,9 @@ This refines the source regularity obligation: dynamics or admission must contro
 [Mean-source bound](../explorations/conditional-build/mean-source-2026-12-08.md): the owned full-polarization leading resonant flow bounds Q0 and its slow-time derivative in the declared weight rho=half log((97/20)^4). Therefore the nilpotent response to epsilon²Q0(a(epsilon t)) has a bounded epsilon³ derivative correction on the owned local slow-time interval. The actual two-mode second jet activates the correction through nonparallel minus-mode feedback. The derivative obligation is met at this leading-amplitude/mean-sector scope, without a chosen scalar envelope.
 
 Complementary zero-spatial-frequency growing sectors and their preparation remain unresolved, as do nonzero spatial residual estimates and full nonlinear PDE approximation. The analytic weighted norm is not physical energy or source-selected admission. Requirements(i)–(iii), boundary/current/selection and choice counts remain unchanged.
+
+## Actual-shell finite-window readout (2026-12-08)
+
+[CW finite window](../explorations/conditional-build/cw-finite-window-2026-12-08.md) supplies an explicit short coefficient-response bound on all eight baseline growing directions under the complete homogeneous CW-shell vertex, plus a bounded waveform tolerance. This removes the off-shell-control limitation of the finite-window coefficient diagnostic. It does not remove the held normal-jet completion, generalized-shell or physical-readout limitations. The conservative interval8.32e-14 is in coefficient units; no practical detection horizon follows.
+
+The output Gramian is an auxiliary conditioning object, not a conserved state norm or a physical current. Requirements(i)–(iii), shared variational detector/state/domain and spatial packet transfer remain UNDETERMINED. No positive rule, preparation, boundary or choice is adopted.

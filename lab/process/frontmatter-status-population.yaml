@@ -1,11 +1,11 @@
 schema_version: '1.0'
 frozen_revision: 14778ad8a4308d2d88357bba8a81819cedbc3f40
 scope: tracked Markdown files with a scalar top-level frontmatter status
-mapping_digest_sha256: 47b382aaacfe1848f1b751080d2f4f263e5ee0106ddffeeb7b5225f04b9b119f
+mapping_digest_sha256: f94a114bcb11688a9e9394b95866d1e7bdf7e152d2944454a8f76fc871622c7f
 counts:
-  tracked_markdown: 6215
-  status_bearing: 4816
-  document_role: 3312
+  tracked_markdown: 6218
+  status_bearing: 4819
+  document_role: 3315
   legacy_untyped: 1504
   distinct_values: 926
   distinct_legacy_values: 919
@@ -26,5 +26,6 @@ axes:
   operational_state:
     metadata_key: operational_state
     boundary: local workflow, review, run, or append-only ledger state
-future_rule: New Markdown documents and intentional changes to a legacy untyped status must use the axis-specific
-  key. Existing values are a protected legacy population and are never normalized by string substitution.
+future_rule: New Markdown documents and intentional changes to a legacy untyped status
+  must use the axis-specific key. Existing values are a protected legacy population
+  and are never normalized by string substitution.

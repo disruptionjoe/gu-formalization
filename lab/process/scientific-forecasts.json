@@ -900,6 +900,20 @@
       "test_granularity": "one structural mean-source run with estimate and fixed native control",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "cw-finite-window-2026-12-08",
+      "source": "explorations/conditional-build/cw-finite-window-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "quantitative-coefficient-readout"
+      ],
+      "recorded_expected_delta": "The actual homogeneous CW-shell vertex admits an explicit finite-window lower readout bound on the whole baseline growing cluster and a nonzero waveform margin.",
+      "recorded_actual_delta": "ESTABLISHED: the actual homogeneous CW-shell vertex has a uniform finite-window rank8 F-response bound for abs(epsilon)<=1 and a nonzero waveform margin. The conservative T*=8.32e-14 coefficient-time window establishes local visibility only; physical detection, spatial packet transfer and long-time finite-strength growth remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one finite-window theorem and native coefficient specialization",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3825,10 +3839,10 @@
       "attempt_id": "cw-finite-window-2026-12-08",
       "source": "lab/process/work-packets/cw-finite-window-2026-12-08.md",
       "recorded_at": "2026-12-08T15:33:04.895130+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.065,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 2,
       "result_ref": "explorations/conditional-build/cw-finite-window-2026-12-08.md",
       "statement": "The actual homogeneous CW-shell vertex admits an explicit finite-window lower readout bound on the whole baseline growing cluster and a nonzero waveform margin.",
@@ -3856,7 +3870,7 @@
       "registered_at": "2026-12-08T15:33:04.895130+00:00",
       "attempt_count": 2,
       "attempt_scope": "Registered quantitative readout questions; named CW finite-window attempt1; historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Short finite-record CW-shell coefficient response and waveform margin only; no physical or spatial-PDE transfer."
     }
   ],
   "abandoned_attempts": [],

@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 295,
+    "count": 296,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -9673,5 +9673,10 @@
     "evidence": "lab/process/mean-source.json",
     "actual_delta": "ESTABLISHED mean-source C1 bound on the declared weighted full-polarization amplitude flow, giving a locally bounded epsilon-cubed nilpotent correction. Actual two-mode NQ0 first derivative is zero and second derivative is552960 theta0 gamma04-276480 theta0 gamma05; full PDE and growing complement remain UNDETERMINED.",
     "effect": "Structural quadratic-flow/source regularity only; no class-C or scientific cell/ledger promotion."
+  },
+  "cw_finite_window_2026_12_08": {
+    "evidence": "lab/process/cw-finite-window.json",
+    "actual_delta": "ESTABLISHED: the actual homogeneous CW-shell vertex has a uniform finite-window rank8 F-response bound for abs(epsilon)<=1 and a nonzero waveform margin. The conservative T*=8.32e-14 coefficient-time window establishes local visibility only; physical detection, spatial packet transfer and long-time finite-strength growth remain UNDETERMINED.",
+    "effect": "LC coefficient readout only, no scientific matrix cell or ledger change."
   }
 }

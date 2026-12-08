@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 38f76316a62681fe23ec6ea6c74b6c5b43f1d5f9
+revision_basis: 833240787
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5624,6 +5624,12 @@ mean_source_2026_12_08:
   evidence: lab/process/mean-source.json
   status: ESTABLISHED local source-derivative control and nonzero native second jet; full PDE and physical transfer UNDETERMINED
   scientific_counter: 295
+  priority_effect: unchanged
+
+cw_finite_window_2026_12_08:
+  evidence: lab/process/cw-finite-window.json
+  status: ESTABLISHED short actual-shell coefficient readout bound; physical and packet transfer UNDETERMINED
+  scientific_counter: 296
   priority_effect: unchanged
 
 purpose: >-

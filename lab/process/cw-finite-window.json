@@ -1,0 +1,63 @@
+{
+  "status": "accepted_internal_T2",
+  "basis_revision": "0b5486f8a4cfbf637a74f0d71c771f67b3bc98fe",
+  "preregistration_commit": "833240787",
+  "criteria_ref": "lab/process/work-packets/cw-finite-window-2026-12-08.md",
+  "program_target": "LC-BETS",
+  "bet_id": "BET-2PLUS1",
+  "tier": "T2",
+  "counter_before": 295,
+  "counter_after": 296,
+  "report": "explorations/conditional-build/cw-finite-window-2026-12-08.md",
+  "actual_delta": "ESTABLISHED: the actual homogeneous CW-shell vertex has a uniform finite-window rank8 F-response bound for abs(epsilon)<=1 and a nonzero waveform margin. The conservative T*=8.32e-14 coefficient-time window establishes local visibility only; physical detection, spatial packet transfer and long-time finite-strength growth remain UNDETERMINED.",
+  "outcome": "ESTABLISHED",
+  "attempt_count": 2,
+  "named_test_attempt_count": 1,
+  "verification": {
+    "probe": "tests/program-focus/cw_finite_window_probe.py",
+    "certificate": "lab/process/cw-finite-window-certificates.json",
+    "review": "lab/process/hostile-reviews/cw-finite-window-2026-12-08.md",
+    "checks": 34,
+    "owner_bounds": "Inherited spectral graph and joint receiver reused with hashes; fresh native closure and matrix majorants.",
+    "Lean": "No new Lean proof; written Duhamel estimate and exact controls.",
+    "review_disposition": "Accepted after exact graph-radius comparison and norm-comment fixes; constants unchanged.",
+    "passed_gates": [
+      "program_focus",
+      "conditional_evidence_delta",
+      "source_native_comparator_routing (five inherited unclassified)",
+      "changed_public_path_hygiene",
+      "frontmatter population and five selftests",
+      "exact15-path footprint",
+      "focus/other bets/B counters unchanged",
+      "both quantitative readout forecasts",
+      "JSON/YAML parse",
+      "git diff --check"
+    ],
+    "inherited_audit_debt": {
+      "typed_carrier": [
+        "explorations/conditional-build/fermion-canonical-view-2026-11-29.md: coisotropic-reduction MAP-TYPE",
+        "lab/process/hostile-reviews/2026-11-29-joint-record-transfer-review.md: missing block",
+        "lab/process/hostile-reviews/2026-11-29-fermion-canonical-view-review.md: coisotropic-reduction MAP-TYPE"
+      ],
+      "forecast": "Six pre-existing entries have unregistered requirements; generated Markdown view already stale. Invalid-entry set unchanged; no whole-ledger pass claimed.",
+      "routing": "Five pre-existing unclassified artifacts; coverage unchanged."
+    },
+    "artifact_hashes": {
+      "report": "495f7d04a592d8ba9c127b33718542135b11d11471646cbe9dac309a7a97b770",
+      "certificate": "41deccc43ee4d6c45ff2302f24fb24afb269d223c630af7fc13f1e6ffbb08654",
+      "review": "0d1dd7f9e17275b73aadb54503afabb190d874b5aa8873a836d929c588c80bcc"
+    }
+  },
+  "outcomes": {
+    "actual_shell_finite_window": "ESTABLISHED",
+    "waveform_tolerance": "ESTABLISHED on same finite record",
+    "long_time_finite_strength_growth": "UNDETERMINED",
+    "normalizable_packet_dynamics": "UNDETERMINED",
+    "physical_detector_current_domain": "UNDETERMINED"
+  },
+  "source_effect": "none",
+  "matrix_or_ledger_effect": "none",
+  "priority_effect": "unchanged",
+  "choice_budget_delta": 0,
+  "next": "Regular selection resumes at296. Spatial packet transfer requires a spatial evolution/domain estimate; physical detector requires common variational map. No repeat of neighboring finite-window norm sweeps."
+}

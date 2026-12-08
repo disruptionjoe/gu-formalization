@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "checks": 34,
+  "check_names": [
+    "prior certificate accepted PASS",
+    "reuse hash tests/program-focus/dirac_dressed_quotient_probe.py",
+    "reuse hash tests/program-focus/dirac_threshold_memory_probe.py",
+    "reuse hash tests/program-focus/cw_fermion_admission_probe.py",
+    "reuse hash tests/program-focus/joint_view_cover_probe.py",
+    "reuse hash tests/program-focus/compact_invariant_state_probe.py",
+    "reuse hash tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py",
+    "reuse hash tests/program-focus/cw_fullsystem_domain_probe.py",
+    "reuse hash tests/program-focus/printed_equation_jets_symbol_probe.py",
+    "reuse hash tests/program-focus/source_action_deep_algebra.py",
+    "prior probe hash",
+    "complete shell, primary-minus quadratures and full O8 closure",
+    "full FM0=DF k-1",
+    "full FM0=DF k1",
+    "radical majorants",
+    "whole rank8 receiver k-1",
+    "baseline cluster unstable k-1",
+    "graph basis bound k-1 b0",
+    "graph basis bound k-1 b1",
+    "whole rank8 receiver k1",
+    "baseline cluster unstable k1",
+    "graph basis bound k1 b0",
+    "graph basis bound k1 b1",
+    "X infinity norm <=16 in both disjoint baseline blocks",
+    "nonzero uniform coefficient window and waveform margin",
+    "exponential exponent <=1",
+    "nominal Taylor remainder <=half receiver",
+    "perturbed readout error <=quarter receiver",
+    "Euclidean Gramian dimension conversion",
+    "triangular positive control solves full equation",
+    "positive control first-jet receiver",
+    "zero-coupling invisible control",
+    "invisible drive control has zero receiver",
+    "exponential rational majorant"
+  ],
+  "native_norm_majorants": {
+    "F": 34,
+    "VR": 82698,
+    "VI": 4207771,
+    "M-1": 18,
+    "D-1": 2,
+    "M1": 18,
+    "D1": 2
+  },
+  "constants": {
+    "X_bound": "16",
+    "receiver_inverse_bound": "1/2500",
+    "V_bound": "4290469",
+    "V_derivative_bound": "42900399531/400",
+    "M_bound": "18",
+    "D_bound": "2",
+    "C": "250353115284621654/25",
+    "epsilon_max": "1",
+    "T_star": "31250/375529672926932481",
+    "waveform_delta_star": "625/2176",
+    "robust_lower_slope": "625",
+    "robust_upper_slope": "28008183507/4",
+    "robust_Gramian_lower_factor": "390625/24",
+    "robust_Gramian_upper_factor": "2091888915631431517464"
+  },
+  "readable": {
+    "T_star": 8.321579425783584e-14,
+    "waveform_delta_star": 0.28722426470588236
+  },
+  "dependencies": {
+    "lab/process/cw-driven-fermion-certificates.json": "3661af09fd3fee07092db9a46165beb57a98c1f73c6e56d321f52f215ea7c983",
+    "tests/program-focus/cw_driven_fermion_probe.py": "026eecb00c334e6a8d4573fb8d6f61dbf6f64e1bfdda00124cca3e5b6d76408b",
+    "tests/program-focus/dirac_threshold_memory_probe.py": "b6497a9ee7b9c4282619250f2ebcd3e27c4db0370091249cd3384ccf96b69deb"
+  },
+  "probe_sha256": "31093d79c4d8762fe852ee4b6658111d46e00519be18836a78de31fc3ff68a7c",
+  "limits": [
+    "Inherited interval spectral graph and joint receiver reused with hashes, not freshly recomputed.",
+    "All norms auxiliary coefficients; epsilon range has no physical normalization.",
+    "Waveform perturbations are bounded O8 matrix coefficients, not a claim of spatial PDE or packet transfer.",
+    "Initial data are baseline-cluster states, not a finite-strength Floquet eigenspace.",
+    "No asymptotic rate or physical detectability follows from this short-window estimate."
+  ]
+}

@@ -14,3 +14,7 @@ Fix abs(epsilon)<=1, coefficient units only. Derive a positive explicit T* and t
 Fix controls before computing: exact triangular hidden-to-visible system, invisible drive, all-eight-column receiver (not separate old parity blocks), full native closure and FM0=DF, exact rational majorants for actual matrices. Reuse previous spectral/receiver certificate with hashes; do not call it freshly recomputed. Auxiliary norms are fixed computational norms, not fitted physical pairings.
 
 This is a finite-record response test. A normalizable spatial connection packet introduces spatially varying coefficients and cannot be substituted into an independent fixed-k ODE; that transfer remains gated on a spatial evolution estimate. No full ambient or coupled fermion admission, physical detector, generation count, finite-strength long-time Floquet growth, new stationary seed or physical rule. No SOURCE/ledger/pillar/choice/priority change. T2 specialist review and exact probe; regular selection resumes at296.
+
+## Disposition
+
+ESTABLISHED at coefficient scope: all-eight-column finite window, T*=8.32158e-14 and operator waveform tolerance0.2872243; squared output scales epsilon²T³. The interval is conservative, not physical time or a useful detector horizon. Forecast .80/.05/.15→ESTABLISHED scores .065. Scientific295→296, BET19→20. [Result](../../../explorations/conditional-build/cw-finite-window-2026-12-08.md). Physical and spatial-packet transfer remain UNDETERMINED.
