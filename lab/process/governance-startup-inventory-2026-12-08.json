@@ -1,0 +1,1716 @@
+{
+  "artifact": "governance_startup_inventory",
+  "generated": true,
+  "generator_version": "one-shot-inventory-v1",
+  "basis_commit": "ae080b3d264bf80262e7bb3e97bf1aa2ae286699",
+  "source_files": [
+    "AGENTS.md",
+    "GEOMETER-VS-PHYSICS-OBJECTS.md",
+    "lab/methods/source-native-comparator-routing.md",
+    "lab/process/subagent-brief.md",
+    "lab/process/session-agent-card.md",
+    "RESEARCH-POSTURE.md",
+    "CONTRIBUTING.md",
+    "lab/methods/research-reuse-and-calibration.md",
+    "CURRENT-STATE.yaml#program_focus",
+    "scripts/research_context.py",
+    ".github/workflows/"
+  ],
+  "scope": "All concrete file references from enumerated startup/routing roots plus explicit audit surfaces and reader inputs; conditional references are distinct from mandatory loading. Not recursively every scientific citation. No assertion of hidden harness injection coverage.",
+  "unconfirmed_role": "Untracked host-side prompt injection and whether every orchestrator actually inlines subagent-brief: no tracked harness injection configuration establishes this.",
+  "entries": [
+    {
+      "path": ".github/README.md",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 1148,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "f30bf023f3743761895ac1c6324e7c5324fd22bc8c57359e44035db6f7475d55",
+      "verdict": "CURRENT",
+      "evidence": "Contributor intake/CI boundary; explicitly not authority over scientific status.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": ".github/workflows/lean.yml",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 311,
+      "last_changed": "2026-08-03",
+      "last_commit": "08777eb10bc0893926f78481dbb5373bb212846a",
+      "sha256": "95a02e144ea7a7ecf9b61d87ee9c3f6141ffea4643b93671c435e07797f2ddab",
+      "verdict": "CURRENT",
+      "evidence": "CI workflow, not run-start prompt injection; no modification.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": ".github/workflows/python-ci.yml",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 2068,
+      "last_changed": "2026-11-25",
+      "last_commit": "696c7df10315c72bd8dbfb890b86cbf7f69e8a68",
+      "sha256": "8d933afee09cd2ae55ac43a5caf1709f018c2d40d39debaadfc3f3fed5ebe53e",
+      "verdict": "CURRENT",
+      "evidence": "CI runs probes and gates; no prompt injection. Historical skip list explicitly not freshly re-audited.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "AGENTS.md",
+      "parents": [
+        "CONTRIBUTING.md",
+        "explicit audit/entry surface",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 5972,
+      "last_changed": "2026-11-27",
+      "last_commit": "4215ddda8b6ffab99955f658c7a236f1f15dddc8",
+      "sha256": "f8678d6286b5617caaa148fad96c1492f98612d1fef5350fab8fe709f97a50b1",
+      "verdict": "CURRENT",
+      "evidence": "Universal entrypoint; already routes timing to program_focus and commits to native durability. Missing short pointers are discoverability, not missing rules.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "CANON.md",
+      "parents": [
+        "AGENTS.md"
+      ],
+      "bytes": 39465,
+      "last_changed": "2026-08-31",
+      "last_commit": "b91842c43cb70936f16db03f5e1a003a366b7184",
+      "sha256": "b8f09386104893f8aa58f45393e020f0190b27ef5b0228c3b3169293d0d6d0bb",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "parents": [
+        "AGENTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 15125,
+      "last_changed": "2026-11-25",
+      "last_commit": "696c7df10315c72bd8dbfb890b86cbf7f69e8a68",
+      "sha256": "a995d975c9e9e9023564c95b9f6f9117bacbccad12458a99fece7c07043030ab",
+      "verdict": "CURRENT",
+      "evidence": "Read in full. Maintainer expectations explicitly exempt agent research from external-contributor review promise. Reverse-scaffold default inherits current research priority.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "CURRENT-STATE.yaml",
+      "parents": [
+        "AGENTS.md",
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "RESEARCH-POSTURE.md",
+        "explicit audit/entry surface",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 2844748,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "0ceb10d44225e49af40814e8604e8cfa9637d80a4cf631b31f8e6e653fb73c27",
+      "verdict": "CONFLICTING",
+      "evidence": "Full program_focus read. Nov29 metadata is stale; Dec8 D/E/F order is current. structure_not_specifics/forbidden still ban specific-action building outside C; D/E specify a coupled action model. Direct authority is legible but generic text remains a routing tension.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "parents": [
+        "AGENTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 25522,
+      "last_changed": "2026-11-29",
+      "last_commit": "2b881a6a633b350aa6f33db22283076c15ebc894",
+      "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69",
+      "verdict": "CURRENT",
+      "evidence": "Required startup index; relevant-only route expansion explicitly specified; science not re-adjudicated.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "LICENSE-CODE.md",
+      "parents": [
+        "CONTRIBUTING.md"
+      ],
+      "bytes": 199,
+      "last_changed": "2026-05-30",
+      "last_commit": "26f4b71a885e1da97c155f37adc8ffe3b8e04884",
+      "sha256": "a6d9e5202ea79f10dd423307c8030410cb971490bc047da1006f30b3782d58e6",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "LICENSE-DOCS.md",
+      "parents": [
+        "CONTRIBUTING.md"
+      ],
+      "bytes": 327,
+      "last_changed": "2026-05-30",
+      "last_commit": "26f4b71a885e1da97c155f37adc8ffe3b8e04884",
+      "sha256": "7099064723eef91f015dedfaf32eac38b0647a63c947b49d215716219714893c",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "NEXT-STEPS.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 1851749,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "f530acd881b7f6243468ff72f056fcc3f9d1d0740022c39870040bfcfb1f9b91",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "README.md",
+      "parents": [
+        "CONTRIBUTING.md"
+      ],
+      "bytes": 12178,
+      "last_changed": "2026-11-25",
+      "last_commit": "696c7df10315c72bd8dbfb890b86cbf7f69e8a68",
+      "sha256": "5aec2909fb55352aefffd2233e143f03883c082e6729b75d05f4cc9470a032cf",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "RESEARCH-POSTURE.md",
+      "parents": [
+        "AGENTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 13022,
+      "last_changed": "2026-11-09",
+      "last_commit": "d1e26d68381ca0332e75c6970e238c1af9336bba",
+      "sha256": "1c087a945a937c95086dfb13086ac26d1efb4883306de8f9531ec19b51a82f8a",
+      "verdict": "CONFLICTING",
+      "evidence": "Read in full. Aug31 reverse-scaffold/action-first prohibition and largest-wave wording can misroute current bounded D/E action work; Nov9 generic selection is subordinate to current program_focus.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "RESEARCH-STATUS.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 1293297,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "5bee6963835815a1875d02aeaa45e25bcd751ff9686fa296fbea03f2d4f79dea",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "parents": [
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        "CURRENT-STATE.yaml#program_focus",
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 2095107,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "caa0a5901af3eead63d58714035f222e74974bc66a15c53b3cefc3d24135093e",
+      "verdict": "CURRENT",
+      "evidence": "Pinned standard read in full; remaining sections explicitly historical snapshots. Tier rules agree with program_focus; historical results are not re-adjudicated.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "canon/firewall-boundary-hypothesis.md",
+      "parents": [
+        "RESEARCH-POSTURE.md"
+      ],
+      "bytes": 18106,
+      "last_changed": "2026-07-15",
+      "last_commit": "c217b50259d7d0c17b4127e1c40a797c29227581",
+      "sha256": "3033f19a1f71f70f6b225991cdcdcb8c96bb2cd5cceaa996274a91d1da198afc",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "canon/ghost-parity-krein-synthesis.md",
+      "parents": [
+        "RESEARCH-POSTURE.md"
+      ],
+      "bytes": 16062,
+      "last_changed": "2026-08-24",
+      "last_commit": "80977803411e070070967e71f5ecee2edd122176",
+      "sha256": "a728f0dcbd99aaaeaf1a0b8dfbed004c3f78863479a28cf0a161ade2320eaedf",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "canon/leg3-closure-and-spinor-2smoothness.md",
+      "parents": [
+        "RESEARCH-POSTURE.md"
+      ],
+      "bytes": 5145,
+      "last_changed": "2026-07-03",
+      "last_commit": "eae0d640f0889b7320e03d9523e2b8962b60376d",
+      "sha256": "3d26ac182b4892b534643d66cef7049dfa1a368dd1a04a61e213541eeb2ab964",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/H59-krein-loop-positivity-gate-2026-07-12.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 5419,
+      "last_changed": "2026-07-12",
+      "last_commit": "99c79bc95c60091182b5ed55717c85412cf5ab34",
+      "sha256": "871193f0c7124671acf779bcae9db4b6eb70bcae7cca51c3266dabd18635e6cd",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/chirality-grading-and-77-rerun-2026-08-03.md",
+      "parents": [
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 24578,
+      "last_changed": "2026-08-14",
+      "last_commit": "d2762e794ba4aa0d769a8ec68fad7de72b1bd66d",
+      "sha256": "3b10573be993cd79e815daa9fbfa2e7b54f55e1aff06501f05c6b42715c4dbc5",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/claim-indexed-verdict-doctrine-2026-08-12.md",
+      "parents": [
+        "AGENTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 5160,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "995dce114955eb3ab8c246aa733eb7d372317b483ad7cbdcc172e03a792af4c6",
+      "verdict": "CURRENT",
+      "evidence": "Full read; conditional registered-verdict grammar, historical examples not new results.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 20163,
+      "last_changed": "2026-11-29",
+      "last_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
+      "sha256": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/k1032-k1031-indefinite-born-obstruction-2026-10-04.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 2021,
+      "last_changed": "2026-10-04",
+      "last_commit": "540dd1d854486648509b10ec59e98d6f44197613",
+      "sha256": "995422de98fae26b1886c9c01dbf990febd7826943b7f166fb6880da3dbfb6af",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/k1092-k1091-ward-insufficiency-2026-10-04.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 2116,
+      "last_changed": "2026-10-04",
+      "last_commit": "7fa20efc1885cb98b13758bcc77511d7eff65256",
+      "sha256": "b987efbf143ee4ee8d0cbd65d544dfd572893d431a699a1bd875df48bef95884",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/k130-k129-compact-cylindrical-gauss-pairing-fock-measure-boundary-wave-2026-09-07.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 15980,
+      "last_changed": "2026-09-07",
+      "last_commit": "0a0d3b69bf12473146757d9e734156a5c11d574e",
+      "sha256": "4982516ef275c9641e03f6d2cc7e1ea935a3563867a483182852eb1df4a27559",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/k383-k387-order-nine-node-jet-and-global-architecture-2026-09-23.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 2437,
+      "last_changed": "2026-09-23",
+      "last_commit": "2c2a90711753fca96bcbfa608b4482e40e17b985",
+      "sha256": "e75e4017aaa6f7e220d4434665bb92243b77e94b51864462dec1362007af99d6",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/k464-k77-properness-demand-sieve-2026-09-25.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 4623,
+      "last_changed": "2026-09-28",
+      "last_commit": "7481ff1145d3a2e2aea99f82f856b7138eae1da3",
+      "sha256": "d98cd63dd3eca931ceda5e565b7b672b7726d3a5eea3a545e22368300451aa42",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/krein-order3-observation-label-2026-11-20.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 12544,
+      "last_changed": "2026-11-20",
+      "last_commit": "276e4d73b09182c9c4a8c6bebc3e2861ea10628c",
+      "sha256": "86e75ac21adc10ab33049b5c206a68419d32eefb19369758d894817c537bbecd",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/selected-k128-native-i1b-t0-coupled-hessian-and-schur-domain-gate-2026-08-16.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 8905,
+      "last_changed": "2026-08-16",
+      "last_commit": "a75a388f23d9552336bf5f53e4bcfe8ec66c40a4",
+      "sha256": "d6aa21dd583dd5db72d2242ef464e7973d35b7ae2fed36eab032b58bf612443d",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/selected-k129-native-i1b-t0-ac-kernel-and-domain-classification-2026-08-16.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 8400,
+      "last_changed": "2026-08-16",
+      "last_commit": "98448613ba9cc2c8ca744a77ba2e3b54feeca632",
+      "sha256": "6c31e88db0da1b6cf498d75f00ad1d518bc0494c092c252da829515cdcd9a437",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/selected-k132-native-i1b-t0-all-grade-noether-complex-2026-08-16.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 9671,
+      "last_changed": "2026-08-16",
+      "last_commit": "55b6e877908da6804c739dfbdf3900da15ff4bee",
+      "sha256": "134d4a06b414b5249ea2e4317abb5f37278b5954f38d4a67e0da4164143fa95a",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/selected-k77-source-epsilon-cotangent-parent-2026-08-14.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 4621,
+      "last_changed": "2026-08-14",
+      "last_commit": "7fd3b872414dadc5f784d45dc88bb63595dc6133",
+      "sha256": "d81ff3e3ac81b89973f54d1e02e4d25528188ea881e7b69d9c112e734f2199d2",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/selected-moving-k77-vacuum-p2-norm-placement-2026-08-05.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 16209,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "6df454f6c321333637286ae124411fbd96e155c4b2c75fba1de8768dac5d3adc",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/signature-rationale-and-build-branch-retype-2026-08-08.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 4903,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "eeb04b585bae32c9bc8359b1ccbee6efe8b3e7865a385104f06d5eafe134bdcf",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-material-matching-2026-11-28.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 19375,
+      "last_changed": "2026-11-28",
+      "last_commit": "d36bd8a20cdbce47f8c72e21d1e6b0fa61ea5315",
+      "sha256": "ea1a6faf78f67eb2c61107fe07b850f5a8c372804d74c00f7bc6fccaa1cfe72a",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-shape-factorization-2026-11-28.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 18588,
+      "last_changed": "2026-11-28",
+      "last_commit": "fee69383380588b03ba97a35a21d07f7e6df694f",
+      "sha256": "048f998e3975182c9fcb9a91e6a79d0ef6147b5407ef08fae6501e004609e0d7",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-static-gravity-2026-11-28.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 23422,
+      "last_changed": "2026-11-28",
+      "last_commit": "834358df23e9a45f85ee5c20ec822a4f4d96b95e",
+      "sha256": "777c588c3be2f4bc09df8721bd95333b216b56d938188f6e94cd346f0dbcb276",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/disproof-hunt-given-working-action-2026-07-11.md",
+      "parents": [
+        "RESEARCH-POSTURE.md"
+      ],
+      "bytes": 5715,
+      "last_changed": "2026-07-11",
+      "last_commit": "3aa9ed20c1bdbfd9cc07286b7d15287efcc01899",
+      "sha256": "2bde99e74d56082bb26664dd7080c67e2941b633693c5491b7b2a93008ab26ef",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/explanatory-scope-audit-source-action-bottleneck-2026-07-11.md",
+      "parents": [
+        "RESEARCH-POSTURE.md"
+      ],
+      "bytes": 6004,
+      "last_changed": "2026-07-11",
+      "last_commit": "b7ed9a8a215be10f7ebcc0c2f356fc9efd622ba5",
+      "sha256": "410b0565d644a428592128b441860916872fe545153e86d7a50a273b7c2b6143",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/generation-sector/generation-count-rs-k3-symbol-index-attempt-2026-06-24.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 11724,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "7418cf5ac99bd1981ef8f0fec14c7d294d53545fa6fb302c72fcc938a4f5b095",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/geometry-curvature-emergence/graded-exterior-bundle-14d-comparator-2026-07-26.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 8587,
+      "last_changed": "2026-07-26",
+      "last_commit": "ac9315c0569d81b6e8a4652693be9542de58d64c",
+      "sha256": "8fc3a4f196e994833d1c6736a246b671ab2bf4e8d6c9843f6b51c657d8609ae7",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/gimmel-dewitt-normalization-ledger-2026-07-20.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 2234,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "e2c81f7e5c8b34032e6719a8ebe074db399ac0ddf471d402fc0a1a534f5da69e",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/layer0-pass-on-the-two-higgs-objects-2026-07-29.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 6887,
+      "last_changed": "2026-08-14",
+      "last_commit": "d2762e794ba4aa0d769a8ec68fad7de72b1bd66d",
+      "sha256": "7c44e015df2ef0ae5d20f95943b07069eb73a91ecd817c3ae0f99eb8f36f0d54",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/misc/super-ig-algebra-construction-2026-06-23.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 15677,
+      "last_changed": "2026-08-04",
+      "last_commit": "e76e97e000cfeb91931879845f1c3fe66ed2fafb",
+      "sha256": "b79824e109750cdc59f0c3d3689e94349704827859ffa527a159c81fc62d231f",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/precontract-wave-0b-trace-reversal-robustness-2026-08-05.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 6212,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "f12590851b902ead27c9e90afb30bbadf7466bcd621919095d25c1e0746f9eca",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/signature-chirality-conjugation-check-2026-08-13.md",
+      "parents": [
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 6152,
+      "last_changed": "2026-08-14",
+      "last_commit": "d2762e794ba4aa0d769a8ec68fad7de72b1bd66d",
+      "sha256": "9ceb75fb5ea0d4f930aa66a12c91df593c4db4837930edcd4ede00bdbbf761a6",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/source-native-spin64-observation-sector-obstruction-2026-08-30.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 10783,
+      "last_changed": "2026-08-30",
+      "last_commit": "787a96a2f9277a56f56f4dd15b93eea722c4c416",
+      "sha256": "eaaa4f62faca02e8cc663e4949c0b9ca099ba3b41759a19183f2eb289d3d54af",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/torsion-generation-arena-2026-07-20.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 25587,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "699956b98561e7ad717601a479ffca5f3e8b47f523967b5809d978d904247c05",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/vertical-vev-chirality-bridge-2026-07-29.md",
+      "parents": [
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 7327,
+      "last_changed": "2026-08-14",
+      "last_commit": "d2762e794ba4aa0d769a8ec68fad7de72b1bd66d",
+      "sha256": "dda06c8548a7a9293fdebc45dda3aefea6e02abc70ae99906a5258032f8f3d50",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "explorations/wave3/H15-gravity-fork-2026-07-11.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 10606,
+      "last_changed": "2026-07-11",
+      "last_commit": "49abbc2e4dffafd66f11f09584c7dbaa0d0450ca",
+      "sha256": "28ba25ddbb0d52cbe977ad2f0bfedc9533790b0e228f92ad4b27f80efce60605",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/active-research/joe-directed/four-d-mode-decomposition/md1-form-leg-survives-ad-leg-is-untyped-2026-08-14.md",
+      "parents": [
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 27080,
+      "last_changed": "2026-08-14",
+      "last_commit": "0bac8e0a486dad820e6c5231a49cfde4ecdaeb23",
+      "sha256": "b9a899c0b072d63838d023125f8fc98c926731640bfbbc5b61cbbfb58b223452",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/active-research/joe-directed/high-energy-two-plus-one/he1-imposter-separation-invariant-2026-08-14.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 33262,
+      "last_changed": "2026-08-14",
+      "last_commit": "d2762e794ba4aa0d769a8ec68fad7de72b1bd66d",
+      "sha256": "d236fdd819df6ff4312b5f8454f40d81d03fa7d19165ba2dc044661aae898aca",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/active-research/joe-directed/majorana-126-neutrino/src1-source-steelman-of-the-vev-2026-08-14.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 9234,
+      "last_changed": "2026-08-14",
+      "last_commit": "d2762e794ba4aa0d769a8ec68fad7de72b1bd66d",
+      "sha256": "f5895be981a1b348266c6729f7edaf389759ee745e34a3d23a40317d801dc399",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/active-research/joe-directed/majorana-126-neutrino/src2-mexican-hat-is-automatic-2026-08-14.md",
+      "parents": [
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 6994,
+      "last_changed": "2026-08-14",
+      "last_commit": "d2762e794ba4aa0d769a8ec68fad7de72b1bd66d",
+      "sha256": "fc9a518d412e7cbb20c704c83e0c0d555e8b587f2f2698b44e3a42fc115cdd95",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/active-research/pati-salam-chain-verification.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 16464,
+      "last_changed": "2026-06-29",
+      "last_commit": "b1b59cbd68ae9239605ea60034be9dba2c6994e1",
+      "sha256": "9f1fa7f1e460b5528852b45c7ed7d5a14bf2502e969bba97276901fe28b1c377",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/methods/claim-status-consistency.md",
+      "parents": [
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 5732,
+      "last_changed": "2026-08-24",
+      "last_commit": "f5222bd41c7208cc855527f2bf1f6b4e8279d228",
+      "sha256": "bb826641e6f7d282466c8f838804434e34acfe6f70afb4a6b603817e5edfbc1d",
+      "verdict": "CURRENT",
+      "evidence": "Full read; exact owner/correction precedence and historical marking. No scientific status edits authorized by this audit.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/methods/research-evidence-contract-v1.0.json",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "scripts/research_context.py (default or named query input)"
+      ],
+      "bytes": 95718,
+      "last_changed": "2026-12-03",
+      "last_commit": "b10916f6f15db3c26c64d496e46818efa934db96",
+      "sha256": "0e9c60ac1223e1666bd767fed02ab0b8e08ccdafd552ed05984b34b87fd8b1ec",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/methods/research-reuse-and-calibration.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 13479,
+      "last_changed": "2026-12-03",
+      "last_commit": "765a095e30095bc15ad22364714110793ac2eea8",
+      "sha256": "d103807dd1ac470367162811d19fccb7396a47df7ec9c7039ebffa54814322e5",
+      "verdict": "CURRENT",
+      "evidence": "Read in full. Dec3 Statistical discipline already owns forecast timing, outcomes, attempts, panel limits. Commit-before-compute when practical has an explicit immutable timestamp fallback.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/methods/source-native-comparator-routing.md",
+      "parents": [
+        "AGENTS.md",
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "explicit audit/entry surface",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 10187,
+      "last_changed": "2026-08-17",
+      "last_commit": "f93cbe6b7db56ec3891dbe68c35ede2d15bb6197",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a",
+      "verdict": "CURRENT",
+      "evidence": "Conditional particle-physics load; INTERNAL_STRUCTURAL_ONLY explicitly permits internal-target kills, unlike brief rule4 wording.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/process/CURRENT-RESEARCH-CONTEXT.md",
+      "parents": [
+        "explicit audit/entry surface",
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 212752,
+      "last_changed": "2026-08-20",
+      "last_commit": "35cd94919fdbcc0056bc0b6953e47296525ceb0b",
+      "sha256": "a3a8d6ad87e3004f3d3194834ae7dbdf85423aabbf34f275ca056e92d7d8bec5",
+      "verdict": "STALE",
+      "evidence": "Opening inspected: Aug20 header and old B5 build-next directions. Card calls it current working memory; AGENTS makes program_focus authoritative. Historical scientific contents not re-adjudicated.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/NAMES.md",
+      "parents": [
+        "lab/process/session-agent-card.md",
+        "lab/process/subagent-brief.md"
+      ],
+      "bytes": 3577,
+      "last_changed": "2026-08-12",
+      "last_commit": "68eddd04706efe3d73cceecd3ee5ccd2e2e96246",
+      "sha256": "a27944424c636930eb351bf50c10b6b04f3c78e0c862ff1bb00dcc777665f02a",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/RESEARCH-AGENDA.json",
+      "parents": [
+        "AGENTS.md (historical latest_result keys)",
+        "process_gates/learning_transport_contract_audit.py"
+      ],
+      "bytes": 1018056,
+      "last_changed": "2026-12-03",
+      "last_commit": "b10916f6f15db3c26c64d496e46818efa934db96",
+      "sha256": "3e2cc53c623ef34b7c9c4107f6c9684c41d51d071dda04a96e4879225158fd04",
+      "review_scope": "existing gate input; scientific content not re-adjudicated",
+      "verdict": "CONFLICTING",
+      "evidence": "Existing learning_transport_contract_audit expects evidence-contract v0.265 reference in work_state_refs, which still names v0.263. Identical failure at basis and after this edit. No ledger/agenda edits allowed."
+    },
+    {
+      "path": "lab/process/action-class.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 6644,
+      "last_changed": "2026-11-25",
+      "last_commit": "696c7df10315c72bd8dbfb890b86cbf7f69e8a68",
+      "sha256": "9296ba96061d3ac0f45274a6e5916024886606a3300f510d0c6d387805facd20",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/action-constraint-matrix.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus",
+        "scripts/research_context.py (default or named query input)"
+      ],
+      "bytes": 760152,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "2805ab2f7cb2fc10b046063a7eaf454f46d5f7f81aad8b7f17b9808e39599879",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/boundary-adapter-standing-axiom.md",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 2052,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "a183940c78342d56169a510c3b104103afab01ae5165b7a2f1f3d390c932c82a",
+      "verdict": "CURRENT",
+      "evidence": "Read in full. Scoped July19 construction-space assumption A_boundary; not a native GU boundary trace/positive-state law or fresh authorization to choose one.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/process/correction-registry.yaml",
+      "parents": [
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 39344,
+      "last_changed": "2026-10-21",
+      "last_commit": "c22fb0f5039fbe5d2d4ccf1da2ee44d31dddba85",
+      "sha256": "05a2702a8cbab04d5476d11a545dbe077d40a942b02975d552d95f999c292387",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/cw-fullsystem-domain.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 37790,
+      "last_changed": "2026-11-27",
+      "last_commit": "4186f265ceccdd02d11125ec6de2268580eedd65",
+      "sha256": "f057882459391ba616aa2f9a6bb22387d2b1e12b0e958b3d98bb59a0a792d69c",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/discovery-bets.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus",
+        "scripts/research_context.py (default or named query input)"
+      ],
+      "bytes": 123951,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "c3fcf802e1c1c6704b1bd1c503f7e8e4fc2068a168a14eb914b39662d5315e42",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/falsification-progress-map.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus",
+        "scripts/research_context.py (default or named query input)"
+      ],
+      "bytes": 298838,
+      "last_changed": "2026-12-03",
+      "last_commit": "7dfd60b98f95008d22ebd8f13bb558a60a03c5f1",
+      "sha256": "6709d407d81227ac0057df2b70a6cdf6e64de8be90fea0993dd092692b26ebde",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/hostile-reviews/2026-08-03-imposter-ab-review.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 26878,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "094fbd04643799de4513940cc448cec37ff39c69633d451a46b008aad59f9612",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/k1075-k1074-action-pairing-selection-boundary.json",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 2186,
+      "last_changed": "2026-10-04",
+      "last_commit": "383b89b9523f1eea06259e3f7800d34a5f9661bc",
+      "sha256": "60623cbaef6ec20718a5d5e2179cdf521a51d594d54c3f4bab683bec8ffa4b1e",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/k784-sc-act-06-i1b-i2b-action-sum-ownership-correction.json",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 2758,
+      "last_changed": "2026-10-01",
+      "last_commit": "c477618203360e40701d9d8725a0707b64c06841",
+      "sha256": "ae60fcfb2811b1e1dfa01c50323c770878d17f68618e8e47c0e179874865e011",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/k803-sc-act-06-nonzero-t-principal-invariance.json",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 3860,
+      "last_changed": "2026-10-02",
+      "last_commit": "93151894e6dc776440b0f31e0b9ea6a8f3a8551f",
+      "sha256": "0975cbfb2dd7ee2f4634198b29bdae51fc6a425879afd69ed4c890bba76f1d62",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/k831-sc-act-06-noncompact-fredholm-boundary.json",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 2307,
+      "last_changed": "2026-10-02",
+      "last_commit": "6879b0246a45afacd610ab78887868de2becb8c2",
+      "sha256": "c7a23cb1192b18d80163e6dbfdb9c1a61638449c962f6f974874316b2c165137",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/k867-sc-act-06-compact-equivariance-audit.json",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 4747,
+      "last_changed": "2026-10-02",
+      "last_commit": "c56d57647af2a1289765c3a3aadca70aeeabb8d0",
+      "sha256": "73aabaac2e78bc8eaf7225363036e221dc4b90c809e3d70a725fddfdbf36c20e",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/novelty-check.py",
+      "parents": [
+        "lab/process/session-agent-card.md",
+        "lab/process/subagent-brief.md"
+      ],
+      "bytes": 4935,
+      "last_changed": "2026-08-09",
+      "last_commit": "0e8948047d3307abcfb8b989717ada0c3106c704",
+      "sha256": "a4b56a6ca9afc31937c762437f266c6f7fd056ad685bf2064b013dd3bf2636b7",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/path-dependencies.md",
+      "parents": [
+        "AGENTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 40316,
+      "last_changed": "2026-11-25",
+      "last_commit": "696c7df10315c72bd8dbfb890b86cbf7f69e8a68",
+      "sha256": "81a080ae3eaab09b0333f918640e3bdca1f48f4adbce4fe2e3f19eb4a054648c",
+      "verdict": "CURRENT",
+      "evidence": "Generated check/trigger view; edit YAML owner, not Markdown. Conditional blocker lookup, not a second queue.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/process/prediction-package-standing-rule.md",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 10495,
+      "last_changed": "2026-08-13",
+      "last_commit": "9554352808c1dd7ba07539b8a7636c242956c1b8",
+      "sha256": "64cf2549f4723c815db49a3786b6bbcf899fbecd3c019eeddea3dde1cab2e41c",
+      "verdict": "CONFLICTING",
+      "evidence": "Read in full. All-work prediction interrupt versus retained Tier1/LC/packet precedence is unresolved generic wording; July21 current shelf is dated history. No posting authority inferred.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/process/priority-reconciliation-post-panel-2026-12-08.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 8275,
+      "last_changed": "2026-12-08",
+      "last_commit": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
+      "sha256": "38ddc00bb28bb9b8c1b08d5955d7bfb5eca373202f1145da39e8d8883c1db41f",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/research-reuse-index.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus",
+        "lab/methods/research-reuse-and-calibration.md",
+        "scripts/research_context.py (default or named query input)"
+      ],
+      "bytes": 574285,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "47d6ee622b8a06b4fb7d63f4828b3d945f7865ad7e055812afa62b8aee6fc97d",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/reverse-scaffold-method-contract.json",
+      "parents": [
+        "CONTRIBUTING.md",
+        "CURRENT-STATE.yaml#program_focus",
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "RESEARCH-POSTURE.md"
+      ],
+      "bytes": 10278,
+      "last_changed": "2026-11-09",
+      "last_commit": "c5969431ce71da14c6a0af3e798a9cabc33950fa",
+      "sha256": "4f1138022e0d4c39b373f6b71a72278e17f97e91caf184dc34e22116df16ca82",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/session-agent-card.md",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 4548,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "56bd28c7c46371a9e7a7a845e39c7baac35ce8e538e3c17f6a4d2d46c1f37a69",
+      "verdict": "CONFLICTING",
+      "evidence": "Read in full. Already contains K95 and structure fingerprints. Historical16-review sample instructed use as prior; newer Statistical discipline forbids panel-derived calibration. Opening directs to historical campaign context.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/process/source-action-opportunity-register-2026-11-25.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 399877,
+      "last_changed": "2026-11-29",
+      "last_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
+      "sha256": "fec83a88cf3572ff27f4fbb694f69a69f4cf71412b23db61719b715eeb7301a7",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/source-native-comparator-routing-registry.json",
+      "parents": [
+        "AGENTS.md",
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 29441,
+      "last_changed": "2026-12-03",
+      "last_commit": "c02657256c775d41645a5d936c4ea075ea033691",
+      "sha256": "6c07a1fbc7dccd363ee1e9e1c47193c45ab5f2fdc0fe437421e40c8ae80a616d",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/standing-goal-update-2026-11-27.json",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 2295,
+      "last_changed": "2026-11-27",
+      "last_commit": "bfdac9869547d9e16f47e5bd6879422bf239e601",
+      "sha256": "6b5ed711c7b7d0e518ff7e54256cd4dc11a91eeb23de4bd9514254ede3ada886",
+      "verdict": "CURRENT",
+      "evidence": "Read in full. Historical before/after receipt, not a live priority queue. Original date/authority should remain.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/process/subagent-brief.md",
+      "parents": [
+        "explicit audit/entry surface"
+      ],
+      "bytes": 5292,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "f15c7510e1d3d5317085234b44f0ec9c910f89cdee004e11bcc9694a12845cfa",
+      "verdict": "CONFLICTING",
+      "evidence": "Read in full. v1.2 echoes1.0; exclusive hourly-writer description stale. Rule1 files-never-directives conflicts literally with AGENTS standing instructions; rule4 all kills require SC IDs conflicts with internal-target routing. Five inline lenses remains explicitly ratified, not silently repealed.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "lab/process/two-track-adoption-2026-11-27.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 2662,
+      "last_changed": "2026-11-27",
+      "last_commit": "42ab7d096b635b4b3260277d9d8a8ac1f872f0a4",
+      "sha256": "b1ab2cf766d1e1ee42abdded876dc5fcc2b84426a0c73ec0a58e28e8fadfdc59",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/weekly-metrics.json",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 15432,
+      "last_changed": "2026-11-28",
+      "last_commit": "5ffd7528dba5e35763424db425f32cebb11fa4e2",
+      "sha256": "67d27c612546492892682bce15d05abe6506717fe4c93b89b5dd60ca71112909",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/boundary-program-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 4319,
+      "last_changed": "2026-12-03",
+      "last_commit": "89b22e4189194d06e2584a29f562032451e57c15",
+      "sha256": "f23b5daa022716a175bb3481a2baf724dda89bda552155dbbf5045bc42218666",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 10071,
+      "last_changed": "2026-12-08",
+      "last_commit": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
+      "sha256": "1b46305b40874e3cc4b49d955f9778fffb15d3312ef264880b92a8b640da319e",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 9224,
+      "last_changed": "2026-12-08",
+      "last_commit": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
+      "sha256": "cc73b3d63ad431bb1752f103eea98a9aea29b9b80a3b1e9dfbfad0f669056c17",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 8960,
+      "last_changed": "2026-12-08",
+      "last_commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "e6ca6b9fef37dd41e60d177c716c601904e14e24f4dfbc042d8474df646a1369",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/dilation-local-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 2680,
+      "last_changed": "2026-12-03",
+      "last_commit": "79bc3d53b352cbc479f88b357f3c8d2a25a57753",
+      "sha256": "29667b4a5a34e53d3c00ba703767faaad3de7fb0a042447be71bca71032f8216",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/dilation-status-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 2569,
+      "last_changed": "2026-12-03",
+      "last_commit": "bc2ea88b415d0f3cf2fbccf96628d0a52b2c6f99",
+      "sha256": "fc321237fac0947282638e94f2c114a3a19d776d22e5c222a9904236a35e2daf",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/finite-strength-stability-2026-12-08.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 3722,
+      "last_changed": "2026-12-08",
+      "last_commit": "007f99c3edb1b5de858a3cc12c99af83e9a05cbd",
+      "sha256": "e00801faeafbcec0fd3fb507e4852a7e9be826d7e76cae3e1312182e1058c4e5",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/learning-packet-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 3986,
+      "last_changed": "2026-12-03",
+      "last_commit": "c02657256c775d41645a5d936c4ea075ea033691",
+      "sha256": "f0bff4a60a13bd50eaac9c24304ba09f6ce7810e4ad397f477ef8092bc67685a",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/localization-falsifier-2026-11-24.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 8526,
+      "last_changed": "2026-11-24",
+      "last_commit": "9194773daccb220187d39435ddeec8e1fc6baf25",
+      "sha256": "7f085b4d0d2c4c7af7db7d12428d0ebce7ff89c9d5b72b54e23e4f13cb9ee395",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/native-complex-order3-fork-2026-11-20.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 8440,
+      "last_changed": "2026-11-21",
+      "last_commit": "bcaf26a2068bc3dad0cfcf19e14ea11eb5da4673",
+      "sha256": "908d844a5f6574d348a19d3699c6602a857e379cf12f8af559eacbb84bf356ee",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/observable-preserving-admission-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 5539,
+      "last_changed": "2026-12-03",
+      "last_commit": "ddc0c80f2ba0036045d4dbf8ddd28dd147581be9",
+      "sha256": "8cec5616c5c3283580986e2ef537b8790e08c62a16950ac0558f06df583cb14c",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/observed-hidden-index-split-2026-11-20.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 10665,
+      "last_changed": "2026-11-21",
+      "last_commit": "bcaf26a2068bc3dad0cfcf19e14ea11eb5da4673",
+      "sha256": "f7dd4b16cce2a435614b4dfffd59f94b70da5c991392b20774625e1da45264d9",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/physical-descent-wave-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 2711,
+      "last_changed": "2026-12-03",
+      "last_commit": "b2e553f9b27d260548da3faac3303e905e3c6e64",
+      "sha256": "8f766d55065e343270d083e6a284e58d84201ef8aa3091924e57407b79fd204b",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/physical-state-constraints-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 10623,
+      "last_changed": "2026-12-03",
+      "last_commit": "9e96777e9cfaa5ef58384caad11f6a98bda7d98a",
+      "sha256": "c37cf81abba38910daf276783314783e989f156c7e68b3b1f7d5886213e68938",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/quick-win-sequence-2026-11-27.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 19947,
+      "last_changed": "2026-11-28",
+      "last_commit": "33bf0e4504794df6c48ad2d9b539489aec53b0e6",
+      "sha256": "593134289089a4a7b2c8a0540bb4f37397d57eee67c161b212677b97383ae483",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/regular-run-priorities-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 39061,
+      "last_changed": "2026-12-08",
+      "last_commit": "4cff7e8a5dbc0b0695e6c2a0379fd719596c0132",
+      "sha256": "fa9bc019f0ebd34feb1184044451368aebfe040ca4ae43860cebb01072384377",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/requirements-packet-2026-12-03.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 1074,
+      "last_changed": "2026-12-03",
+      "last_commit": "89e509cb955ce2fea5db2535e49e0f26dc34f956",
+      "sha256": "4121e753db478652c9cd46181d8eca6e8a6bf391810fd64e15ec4b589f95c0d5",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/six-spinor-grading-compatibility-2026-11-24.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 6473,
+      "last_changed": "2026-11-24",
+      "last_commit": "14778ad8a4308d2d88357bba8a81819cedbc3f40",
+      "sha256": "99a82c8be10997f3b736bacbdd38ba09bdc6489b2fc72a5899c39d7935e5b5c4",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/source-required-class-tests-2026-11-24.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 5493,
+      "last_changed": "2026-11-25",
+      "last_commit": "663b4b402fd374491dfcc7b7cb4061cd2e2d3c5b",
+      "sha256": "aca589e713d62ba01c78b5f2ab9743d0d443bbe4d22dc61ff6f92ea02253a6a5",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/source-selection-rule-2026-12-08.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 2755,
+      "last_changed": "2026-12-08",
+      "last_commit": "0142ad0b3d5549e055719a93cb0053335287b690",
+      "sha256": "70311913b1fad709b48cb7a34dac2a7e5a805056ed2056501397627d50e93864",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/process/work-packets/state-trace-domain-2026-12-08.md",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 4385,
+      "last_changed": "2026-12-08",
+      "last_commit": "8f2948209c0112863061639cf5b11baf7a53fd2f",
+      "sha256": "16a2b5dcc01398984d2d87c66efc3ce181ba63d7565559f12e2b276a2a8c2c56",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/sources/gu-eddy-augmented-torsion-euler-functor-source-reinspection-2026-08-05.md",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md"
+      ],
+      "bytes": 7665,
+      "last_changed": "2026-08-05",
+      "last_commit": "7c30b1ac159012ccdbc4e958611cea33773a3077",
+      "sha256": "c125a62d7f7ca08ed4491e0df02b3c0864ad88b814f6d690892a6ea36ba14a5a",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/sources/media-index.md",
+      "parents": [
+        "lab/process/subagent-brief.md"
+      ],
+      "bytes": 25908,
+      "last_changed": "2026-08-13",
+      "last_commit": "66b10ad9db624fcee1b163a04d538b596a5d6c57",
+      "sha256": "b5de01913cba9e5b7678755d8b0ada49e23add534031a082de8cef82ff96a8a3",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/sources/source-claim-register.yaml",
+      "parents": [
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "lab/process/subagent-brief.md",
+        "scripts/research_context.py (default or named query input)"
+      ],
+      "bytes": 166782,
+      "last_changed": "2026-08-27",
+      "last_commit": "39d8ca7279eb89ce2bed2d438ce21e1cf14fd34f",
+      "sha256": "dc3ae173b4cc0eb2a0e343e3d92d5f110b8e4f6eef3e2852a1e897ab4371ade6",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "lab/specifications/six-axis/six-axis-template.md",
+      "parents": [
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        "GEOMETER-VS-PHYSICS-OBJECTS.md",
+        "explicit audit/entry surface"
+      ],
+      "bytes": 14486,
+      "last_changed": "2026-08-26",
+      "last_commit": "6f1f8bc08bda33a78118a4f131eaf67abd247a0e",
+      "sha256": "b78256ed1430189b52fc2489f7ba53bfccc39db655a3e9625f43024760438196",
+      "verdict": "CURRENT",
+      "evidence": "Layer0/seven-axis candidate semantics; historical six-axis filename is explicitly explained by ratification.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "papers/published/README.md",
+      "parents": [
+        "CONTRIBUTING.md"
+      ],
+      "bytes": 968,
+      "last_changed": "2026-08-13",
+      "last_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "sha256": "eb993cbcd2c959b907301eb7f9a08ebf7bbf443af8fe71e7ebd6b1267078721a",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "process_gates/conditional_evidence_delta_gate.py",
+      "parents": [
+        "CONTRIBUTING.md"
+      ],
+      "bytes": 7636,
+      "last_changed": "2026-08-14",
+      "last_commit": "0c3f42bd834cb57928221a9c85c34239a9418b89",
+      "sha256": "0089651cb7ca318045d2d8d4c4a5f02f102bb1ebf700019bf14c22d84bc0d509",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "process_gates/program_focus_audit.py",
+      "parents": [
+        "CURRENT-STATE.yaml#program_focus"
+      ],
+      "bytes": 19102,
+      "last_changed": "2026-11-24",
+      "last_commit": "f6f2f65da1aefac25b45d9160e0ecdc6038f5dbb",
+      "sha256": "43602a3fe657d154c7d176ccf7635fcc5db46fdb3a474e755904014222abb2c3",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "process_gates/source_native_comparator_routing_audit.py",
+      "parents": [
+        "lab/methods/source-native-comparator-routing.md"
+      ],
+      "bytes": 13017,
+      "last_changed": "2026-08-28",
+      "last_commit": "746f37f8f9e737d4524010778b84d652d8c88ebf",
+      "sha256": "a476a2f5ae5174b90f034a48eeee3e67abc343bdb46b06c2ae194423abac9642",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "scripts/research_context.py",
+      "parents": [
+        "AGENTS.md",
+        "explicit audit/entry surface",
+        "lab/methods/research-reuse-and-calibration.md"
+      ],
+      "bytes": 35518,
+      "last_changed": "2026-12-08",
+      "last_commit": "44cb2efb82f979a5f807efb2ef247205e825ca1d",
+      "sha256": "994a227cef1ac0f767c60e07ad6d5ef8d4ddfea4ac1131275ab29b4bb1538de3",
+      "verdict": "CURRENT",
+      "evidence": "Read-only CLI, no automatic injection. Default renders full program_focus and opens all priority packets for readiness; partial-view notice and no work selection. --history adds history; not a thin summary of program_focus.",
+      "review_scope": "policy/content"
+    },
+    {
+      "path": "scripts/scientific_forecasts.py",
+      "parents": [
+        "lab/methods/research-reuse-and-calibration.md"
+      ],
+      "bytes": 4519,
+      "last_changed": "2026-12-03",
+      "last_commit": "92972b88706b5be88c77edd8f991354e6f276ded",
+      "sha256": "fc16a62181b37d236db5ae5d1a60cde79f54277f4c52250741139bf205bcf8c4",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "tests/README.md",
+      "parents": [
+        "CONTRIBUTING.md"
+      ],
+      "bytes": 876493,
+      "last_changed": "2026-10-19",
+      "last_commit": "c79f46c35fbfea64e40c87d3232dcfc9c97ab322",
+      "sha256": "57adcc14d6dd7056c9da0f8378fa146957415de38708cb33889ef6d8239326c9",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "tests/channel-swings/k77_exact_bank_api.py",
+      "parents": [
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 14120,
+      "last_changed": "2026-08-09",
+      "last_commit": "55bc3bb06954553a2b75cd171228949846ef5e4d",
+      "sha256": "5f9ca5458e55669bce226bf65e82b11a54d81d7cffeb2d18a1fb4635f575cf5b",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "tests/dc-h1/dc_h1_orbit_sign_monodromy_probe.py",
+      "parents": [
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 36836,
+      "last_changed": "2026-08-04",
+      "last_commit": "96973728b8e7559f014dfb739d1033cb905fffc7",
+      "sha256": "3ee48efc51610a05a8f38ad2dd87266232addf05c47c59214804a27c32c89573",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "tests/generation-sector/gen_sector_bridge.py",
+      "parents": [
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 2768,
+      "last_changed": "2026-08-26",
+      "last_commit": "e574fbf46c7303a8c7bea527773735290d00f3ad",
+      "sha256": "8b43bc0aa445d3734ddb0258c7458e6055b3806c74f7eb97f05e9541d0cee106",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "tests/gu-independent/frame_active_antilinear_chiralizer_hunt.py",
+      "parents": [
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 17984,
+      "last_changed": "2026-06-29",
+      "last_commit": "e68175fd300236aed6f5da67d5cee8938b35cbdf",
+      "sha256": "4b3b386182eee5bab73d590ce5f335da81eed0654abd0af19d15b82ff1adb9b5",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "tests/oq_rk1_cl95_explicit_rep.py",
+      "parents": [
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 7578,
+      "last_changed": "2026-06-26",
+      "last_commit": "0c101de5cfa58e4ca44b52f4d7e3e3b683a630cf",
+      "sha256": "2515368e31997933afd450809d8dbeff3b6eeb115c20de82d0be1b10126d8ae5",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    },
+    {
+      "path": "tests/source-action/sw_moment_map_cl95.py",
+      "parents": [
+        "lab/process/session-agent-card.md"
+      ],
+      "bytes": 12329,
+      "last_changed": "2026-08-03",
+      "last_commit": "e53e8ae0a6cc4d304286f3630ca1df43b16483af",
+      "sha256": "e22622a0b480af6cd38a231ef74f57b561c88444d137e38a71e93c4226331e44",
+      "verdict": "CURRENT",
+      "evidence": "Conditional reference/data or evidence target explicitly named by listed parent; path exists at basis. This classification verifies routing, not scientific currency or mandatory loading on every run.",
+      "review_scope": "stated active section/routing; historical science not re-adjudicated"
+    }
+  ],
+  "excluded_literal_tokens": {
+    "FILE.json": "CLI metavariable in research-reuse method; not a concrete startup file.",
+    "INDEX.md": "Basename suffix from PUBLICATIONS-INDEX.md; full path retained.",
+    "OBJECTS.md": "Line-wrapped GEOMETER-VS-PHYSICS-OBJECTS.md in brief; complete path retained.",
+    "RESEARCH-AGENDA.json": "Basename shorthand in AGENTS; resolved as lab/process/RESEARCH-AGENDA.json, historical selection keys are explicitly non-steering.",
+    "RESULTS.md": "Suffix of a hyphenated referenced certificate path; full path retained.",
+    "YYYY-MM-DD.md": "Dated filename pattern, not a concrete required file."
+  }
+}

@@ -3,6 +3,8 @@ title: "Session-agent card: one-screen quickstart. GUIDANCE, NOT OBLIGATIONS."
 status: process
 doc_type: context-card
 created: 2026-08-10
+updated: 2026-12-08
+refresh_authority: "Joe direct chat 2026-12-08 governance currency audit; pointers/history labels only"
 maintenance: "Keep under ~70 lines. Guidance voice ('worth doing'), never requirement voice ('must'),
   except where a rule is ratified elsewhere — this card only points at those. Posture ratified by Joe
   (direct chat 2026-08-10): prefer in-path guidance over hard requirements; hard-require only what a
@@ -11,9 +13,9 @@ maintenance: "Keep under ~70 lines. Guidance voice ('worth doing'), never requir
 
 # Session-agent card
 
-Everything below is **useful next-step guidance, not obligation**. The hourly campaign's working memory is
-`lab/process/CURRENT-RESEARCH-CONTEXT.md` — that is ITS surface (current fences, ledger state); read it for
-campaign context, do not restructure it mid-campaign.
+Everything below is **useful next-step guidance, not obligation**. Start with `AGENTS.md` and
+`CURRENT-STATE.yaml` `program_focus` (authority: AGENTS “Start here”). The older
+`lab/process/CURRENT-RESEARCH-CONTEXT.md` is contextual history, not the current queue.
 
 ## Machinery index — import by path, don't rebuild
 
@@ -40,13 +42,13 @@ campaign context, do not restructure it mid-campaign.
   `OBJECT_CHANGED__LAYER0_RESET`. Equal rank, dimension or abstract group name
   is not an adapter.
 
-## Measured base rates (3 days, 16 hostile verifies — load this as your prior)
+## Historical sample (3 days, 16 hostile verifies; not current forecast calibration)
 
-- **Zero arithmetic failures anywhere.** Every material defect was claim-strength or correction-propagation.
-  Attack sentences; trust-and-spot-check numbers.
-- The only clean CONFIRMEDs were files whose correction banners had been maintained.
-- Pre-flight panels, when used, called every kill in advance; the only two items shipped without one were
-  both walked back same-day. Worth five paragraphs on canon edits, new tooling, and decisive-test launches.
+The old sample reported zero arithmetic failures, correction-banner effects and panels anticipating kills.
+Its “load this as your prior” and “trust-and-spot-check numbers” advice is superseded by
+`lab/methods/research-reuse-and-calibration.md#statistical-discipline-joe-direction-2026-12-03`:
+use documented forecasts and scope; simulated panels are planning aids, not scientific evidence.
+The sample is historical evidence, not a measured current base rate or a reason to skip exact checks.
 
 ## Hazards that actually fired (one line each)
 

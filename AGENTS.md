@@ -38,6 +38,17 @@ source records, papers, and branch-relative current state.
    alignment precedes L1--L7.
 5. Follow `RESEARCH-POSTURE.md`, `VERIFICATION.md`, and `CONTRIBUTING.md`.
 
+## Current process pointers
+
+- Forecast timing, attempts, three-state outcomes and panel limits live in
+  `lab/methods/research-reuse-and-calibration.md#statistical-discipline-joe-direction-2026-12-03`.
+- Use the active packet's declared criteria and adoption limits, linked by
+  `program_focus.priority_packets`; this pointer grants no datum-adoption authority
+  (Joe direct chat 2026-12-08, post-e9d7edbf reprioritization, Cross-packet rules).
+- Preserve UNDETERMINED outcomes in normal validated commits; unproven is not
+  “absent” (Joe direct chat 2026-12-08, Governance currency audit, Hard constraints
+  and Deliverables; durability remains under Validation and durability below).
+
 ## Scientific integrity
 
 - Preserve the distinction among source-confirmed, repository-derived,
