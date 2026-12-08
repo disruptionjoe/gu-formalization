@@ -1,0 +1,55 @@
+{
+  "status": "accepted_internal_T2",
+  "basis_revision": "4c558592b16d769d112ad4489c6e73f76adf7512",
+  "preregistration_commit": "9f6d51dc3",
+  "criteria_ref": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "counter_before": 296,
+  "counter_after": 297,
+  "report": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+  "actual_delta": "ESTABLISHED: strict-CW spatial-L2 connection packets preserve nonzero local finite-window coefficient readout through the full held E1920 base PDE with compactly supported fermion data. Fixed local amplitude costs squared connection coefficient norm proportional to h^-13 in the narrowing family; full ambient/physical transfer remains UNDETERMINED.",
+  "outcomes": {
+    "full_base_G_and_localization": "ESTABLISHED",
+    "CW_spatial_L2_packet_response": "ESTABLISHED in held completed base PDE",
+    "narrowing_cost": "ESTABLISHED h^-13 squared coefficient norm",
+    "full_ambient_coupled_domain": "UNDETERMINED",
+    "physical_detector_current": "UNDETERMINED",
+    "fixed_budget_useful_detection": "UNDETERMINED"
+  },
+  "verification": {
+    "probe": "tests/program-focus/cw_packet_transfer_probe.py",
+    "certificate": "lab/process/cw-packet-transfer-certificates.json",
+    "review": "lab/process/hostile-reviews/cw-packet-transfer-2026-12-08.md",
+    "checks": 47,
+    "reuse": "Inherited shell/receiver and finite-window certificate with hashes; fresh full-carrier G and transverse shell controls.",
+    "Lean": "No new Lean proof; written localization/Parseval proof plus exact controls.",
+    "review_disposition": "Accepted after uniform k-sign constant, full-readout/non-invariant-imJ and frozen-flat-model clarifications; no computation changed.",
+    "passed_gates": [
+      "program_focus",
+      "conditional_evidence_delta",
+      "source_native_routing with inherited five unclassified",
+      "changed_public_path_hygiene",
+      "frontmatter population and five mutation controls",
+      "new forecasts and Brier scores",
+      "exact14-path footprint and unchanged bets/focus",
+      "JSON/YAML and whitespace"
+    ],
+    "inherited_audit_debt": {
+      "typed_carrier": "Same three old failures in fermion-canonical-view and two Nov29 review files; no new failure.",
+      "forecasts": "Same six old entries have unregistered requirements; generated Markdown view remains stale. Current two entries validate, no whole-ledger pass claimed.",
+      "routing": "Five inherited unclassified artifacts unchanged."
+    },
+    "artifact_hashes": {
+      "report": "881b589d64394d304d62d418d847abd08000a419b5988747d36d114566aeeace",
+      "certificate": "27fe84e76fb0e8d47a4bb9064416909c00b516fd53be80e63626deeab95662c8",
+      "review": "3f3701925d35cc160c1c6baf1b482e8f21dd6359539af4575556ef6edbd06650"
+    }
+  },
+  "source_effect": "none",
+  "matrix_cell_or_ledger_effect": "none",
+  "choice_budget_delta": 0,
+  "priority_effect": "unchanged",
+  "bet_counter_effect": "none",
+  "next": "For this route, fixed-budget finite-time packet response, not further approximate-delta norm sweeps. Main physical current/metric/domain requirements unchanged."
+}

@@ -291,3 +291,11 @@ Complementary zero-spatial-frequency growing sectors and their preparation remai
 [CW finite window](../explorations/conditional-build/cw-finite-window-2026-12-08.md) supplies an explicit short coefficient-response bound on all eight baseline growing directions under the complete homogeneous CW-shell vertex, plus a bounded waveform tolerance. This removes the off-shell-control limitation of the finite-window coefficient diagnostic. It does not remove the held normal-jet completion, generalized-shell or physical-readout limitations. The conservative interval8.32e-14 is in coefficient units; no practical detection horizon follows.
 
 The output Gramian is an auxiliary conditioning object, not a conserved state norm or a physical current. Requirements(i)–(iii), shared variational detector/state/domain and spatial packet transfer remain UNDETERMINED. No positive rule, preparation, boundary or choice is adopted.
+
+## Spatially normalizable connection transfer at completed-base scope (2026-12-08)
+
+[Packet transfer](../explorations/conditional-build/cw-packet-transfer-2026-12-08.md) closes the finite-horizon spatial evolution bridge for the held completed base PDE: full E1920 base Clifford symmetrization and finite propagation let strict-CW Schwartz connection packets retain the local F signal with compactly supported fermion data. This is not an independent fixed-k O8 substitution.
+
+The derived G is an auxiliary base estimate, not conserved energy or a physical bar. The lower growth and negative normal squares remain. Narrowing at fixed local amplitude costs squared coefficient L2 norm proportional to h^-13; a uniform norm budget forces point amplitude toward zero within that support class. No physical energy cost is assigned.
+
+Full ambient normal-jet consistency, nonlinear coupled admission, physical current/detector and fixed-budget useful detection remain UNDETERMINED. Requirements(i)–(iii), state/selection and choices are unchanged. The next input for this route is a fixed-budget packet preparation/response estimate, not another plane-wave approximation.

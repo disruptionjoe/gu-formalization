@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "checks": 47,
+  "check_names": [
+    "finite-window certificate PASS",
+    "inherited hash lab/process/cw-driven-fermion-certificates.json",
+    "inherited hash tests/program-focus/cw_driven_fermion_probe.py",
+    "inherited hash tests/program-focus/dirac_threshold_memory_probe.py",
+    "finite-window probe hash",
+    "full E1920 base square 1",
+    "full E1920 base square 2",
+    "full E1920 base square 3",
+    "full base anticommutator (1, 2)",
+    "full base anticommutator (1, 3)",
+    "full base anticommutator (2, 3)",
+    "full G Hermitian",
+    "full G principal symmetry 1",
+    "full G principal symmetry 2",
+    "full G principal symmetry 3",
+    "eight squares identity with identity summand",
+    "lower not auxiliary skew",
+    "negative normal square retained 10",
+    "negative normal square retained 13",
+    "shell q quarter 2",
+    "strict all19 core 2",
+    "transverse A1 square 2",
+    "complete native shell 2",
+    "primary-minus quadrature 2 re",
+    "primary-minus quadrature 2 im",
+    "center equals owned full shell",
+    "shell q quarter 3",
+    "strict all19 core 3",
+    "transverse A1 square 3",
+    "complete native shell 3",
+    "primary-minus quadrature 3 re",
+    "primary-minus quadrature 3 im",
+    "rotated mode actually has base2 dependence",
+    "fixed transverse witness within core ball",
+    "whole declared ball in all19 core",
+    "smooth positive frequency sheet",
+    "positive and conjugate supports disjoint",
+    "full center vertex intertwines R",
+    "full center vertex intertwines I",
+    "perturbed full vertex exists without Fourier closure",
+    "F full compatible with O8",
+    "compact polynomial calibration integral1",
+    "compact polynomial calibration L2 factor",
+    "13D approximate delta L2 exponent",
+    "bounded norm amplitude decays exponent",
+    "speed1 transport control",
+    "local integrated readout factor"
+  ],
+  "principal": {
+    "carrier_dimension": 1920,
+    "base_dimensions": 3,
+    "G_positive_lower_bound": "I/8",
+    "G_sha256": "9192eaadc5c13748e7aa8e160d249867bb2fd5fca44ccd46e1b3f227c669afc5",
+    "G_block_count": 225,
+    "lower_G_skew": false,
+    "negative_normal_squares": {
+      "10": "-1/2",
+      "13": "-1/4"
+    }
+  },
+  "shell": {
+    "center_omega": "9999/400",
+    "center_normal": "10001/400",
+    "declared_ball_radius": "1/100",
+    "spatial_square_lower_bound": "99939977/160000",
+    "rotated_point": {
+      "0": "9999/400",
+      "2": "500050/100000001",
+      "4": "1000099989999/40000000400"
+    },
+    "rotated_distance_squared": "100020001/4000000040000",
+    "polarization_coefficient_norm_squared_at_center": "1000199989995999900020001/16000000000000"
+  },
+  "packet": {
+    "spatial_dimension": 13,
+    "profile": "fixed nonnegative smooth compact unit-ball bump, integral1",
+    "L2_squared_asymptotic": "(2*pi)^13/2 * h^-13 * ||b||2^2 * ||v(eta0)||2^2",
+    "fixed_norm_point_amplitude_bound": "O(h^(13/2))",
+    "scope": "Connection spatial-L2 on R13; fermion initial data compactly supported on observed R3; held completed base PDE only."
+  },
+  "dependencies": {
+    "lab/process/cw-finite-window-certificates.json": "41deccc43ee4d6c45ff2302f24fb24afb269d223c630af7fc13f1e6ffbb08654",
+    "tests/program-focus/cw_driven_fermion_probe.py": "026eecb00c334e6a8d4573fb8d6f61dbf6f64e1bfdda00124cca3e5b6d76408b",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/eve_causal_triage_probe.py": "0cd0a7bd16c3d1143abefdc3b6ab9cfd2ebf937d405458d45c0864cf20b62e7b",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8"
+  },
+  "probe_sha256": "c0e0568d000d2982a3bc7fb5be31e24aafb6931089b638150bbbb03ccc834728",
+  "limits": [
+    "Written finite-propagation/Duhamel proof not replaced by finite tests.",
+    "No ambient fermion normal-jet or nonlinear coupled-domain consistency.",
+    "No physical positive energy; auxiliary base estimate retains lower growth.",
+    "Finite-window inherited interval is tiny; no long-time uniform or practical detection claim.",
+    "Fixed local amplitude costs divergent auxiliary connection norm as bandwidth shrinks."
+  ]
+}

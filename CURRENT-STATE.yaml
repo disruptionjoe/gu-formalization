@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 833240787
+revision_basis: 9f6d51dc32179996b8d78d47d8dbdc3c4a68590e
 program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
@@ -5630,6 +5630,12 @@ cw_finite_window_2026_12_08:
   evidence: lab/process/cw-finite-window.json
   status: ESTABLISHED short actual-shell coefficient readout bound; physical and packet transfer UNDETERMINED
   scientific_counter: 296
+  priority_effect: unchanged
+
+cw_packet_transfer_2026_12_08:
+  evidence: lab/process/cw-packet-transfer.json
+  status: ESTABLISHED finite-horizon completed-base packet transfer and concentration cost; physical domain/current UNDETERMINED
+  scientific_counter: 297
   priority_effect: unchanged
 
 purpose: >-

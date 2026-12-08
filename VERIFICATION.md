@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Spatial CW packets preserve a local coefficient response
+
+[Packet transfer](explorations/conditional-build/cw-packet-transfer-2026-12-08.md): ESTABLISHED local finite-horizon readout transfer through full E1920 completed base evolution for genuine spatial-L2 CW connection packets and compactly supported base fermion data. The narrowing family costs squared coefficient norm h^-13 at fixed local amplitude. Full ambient coupled admission, physical detector/current and fixed-budget useful detection remain UNDETERMINED. [Evidence](lab/process/cw-packet-transfer.json). Scientific296→297, LB177→178; bets unchanged. No SOURCE, ledger-grade, pillar, choice or priority change.
+
 ## 2026-12-08 — Actual CW-shell readout has an explicit short window
 
 [CW finite-window result](explorations/conditional-build/cw-finite-window-2026-12-08.md): ESTABLISHED a rank8 finite-time coefficient readout bound and waveform margin for the actual periodic CW-shell interaction, retaining both quadratures. The conservative interval is only8.32e-14 coefficient-time units; useful physical detection, full spatial packet transfer and long-time finite-strength growth remain UNDETERMINED. [Evidence](lab/process/cw-finite-window.json). Scientific295→296, BET-2PLUS1 19→20 (four remaining); normal B selection next. No SOURCE, scientific cell, ledger-grade, pillar, priority or choice change.

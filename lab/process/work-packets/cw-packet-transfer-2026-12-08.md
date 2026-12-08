@@ -16,3 +16,7 @@ B: for this same fixed approximate-delta family, determine the power of h in the
 Fresh controls: full K95 base Clifford identities and G symmetrization; nonconserved lower; negative normal square; complete shell/primary-minus at center and one fixed rational spatial rotation with stereographic parameter1/10000 toward base axis2; strict-core ball radius1/100; scalar transport control and Fourier scaling. The rotation is a certification point, not a tuned state or new stationary background.
 
 Both questions form one scientific run296→297, LB177→178, no bet increment. First named packet-transfer and normalization attempts; prior finite-window questions reused. Forecasts registered before computation. T2 specialist; no SOURCE, ledger, pillar, choice, physical-state or priority adoption. Full interacting ambient fermion PDE, nonlinear connection admission, conserved current and physical detector stay separate.
+
+## Disposition
+
+Both questions ESTABLISHED in the stated class: local readout transfer through the full held completed base PDE; divergent h^-13 squared coefficient norm at fixed local amplitude. Scores .105/.0168. Forty-seven exact controls and written continuum proof; no ambient coupled or physical-domain transfer. Counter296→297/LB177→178; no bet or priority change. [Result](../../../explorations/conditional-build/cw-packet-transfer-2026-12-08.md).

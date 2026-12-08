@@ -914,6 +914,34 @@
       "test_granularity": "one finite-window theorem and native coefficient specialization",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "cw-packet-transfer-2026-12-08",
+      "source": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "cw-packet-domain-transfer"
+      ],
+      "recorded_expected_delta": "Spatial-L2 CW connection packets preserve nonzero local readout in the full held completed base PDE over the declared finite interval.",
+      "recorded_actual_delta": "Finite-horizon completed-base packet localization and shrinking-spectrum coefficient norm cost only; no physical or joint ambient admission.",
+      "forecast_status": "prospective",
+      "test_granularity": "two complementary questions in one structural packet-transfer run",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "cw-packet-transfer-2026-12-08-cost",
+      "source": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+      "source_commit": null,
+      "requirements": [
+        "cw-packet-domain-transfer"
+      ],
+      "recorded_expected_delta": "Fixed nonzero local amplitude in the declared shrinking spectral support requires divergent auxiliary spatial L2 norm.",
+      "recorded_actual_delta": "Finite-horizon completed-base packet localization and shrinking-spectrum coefficient norm cost only; no physical or joint ambient admission.",
+      "forecast_status": "prospective",
+      "test_granularity": "two complementary questions in one structural packet-transfer run",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3884,10 +3912,10 @@
       "attempt_id": "cw-packet-transfer-2026-12-08",
       "source": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md",
       "recorded_at": "2026-12-08T15:48:01.846270+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.105,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
       "statement": "Spatial-L2 CW connection packets preserve nonzero local readout in the full held completed base PDE over the declared finite interval.",
@@ -3915,7 +3943,7 @@
       "registered_at": "2026-12-08T15:48:01.846270+00:00",
       "attempt_count": 1,
       "attempt_scope": "First named test; two complementary questions in one run, historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Finite-horizon completed-base packet localization and shrinking-spectrum coefficient norm cost only; no physical or joint ambient admission."
     },
     {
       "id": "cw-packet-transfer-2026-12-08-cost",
@@ -3924,10 +3952,10 @@
       "attempt_id": "cw-packet-transfer-2026-12-08-cost",
       "source": "lab/process/work-packets/cw-packet-transfer-2026-12-08.md",
       "recorded_at": "2026-12-08T15:48:01.846335+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0168,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
       "statement": "Fixed nonzero local amplitude in the declared shrinking spectral support requires divergent auxiliary spatial L2 norm.",
@@ -3955,7 +3983,7 @@
       "registered_at": "2026-12-08T15:48:01.846335+00:00",
       "attempt_count": 1,
       "attempt_scope": "First named test; two complementary questions in one run, historical total unknown",
-      "resolution_scope": null
+      "resolution_scope": "Finite-horizon completed-base packet localization and shrinking-spectrum coefficient norm cost only; no physical or joint ambient admission."
     }
   ],
   "abandoned_attempts": [],
