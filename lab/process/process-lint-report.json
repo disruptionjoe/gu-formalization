@@ -4,7 +4,7 @@
   "tool": "process_lint",
   "version": "1.0",
   "basis": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
-  "head": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+  "head": "14c077dcdbff8084a8d1e15e5a025a7f2f78f2af",
   "mode": "committed-range",
   "sources": [
     "lab/process/scientific-forecasts.json",

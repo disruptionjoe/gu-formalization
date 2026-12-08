@@ -3,7 +3,7 @@
     "generated": true,
     "hand_editable": false,
     "generator": "tool3-acceptance-1.0",
-    "basis_commit": "28ae182ae0842774e5438ac819d0094d8161c6e3",
+    "basis_commit": "14c077dcdbff8084a8d1e15e5a025a7f2f78f2af",
     "source_files": [
       "scripts/process_lint.py",
       "scripts/verified_probes.py",
@@ -13,7 +13,7 @@
       "tests/process-tools/test_verified_probes.py"
     ],
     "source_hashes": {
-      "scripts/process_lint.py": "b682add650820ea7047f1f67b82c390b1a45fd0431a68342f70ede6c83d74e8b",
+      "scripts/process_lint.py": "41d13ae2edb74aacff86850c20ab51847c681bf3a95e9f0f056fab973ec5e105",
       "scripts/verified_probes.py": "4e4cf29fc9d68c69802824017b0c863b6bffcb0ad16c415289220933b68846fa",
       "scripts/reproduce_all.py": "ddc63903bf96e109660e8745bafa73a6144cd23dfa1807e30ec43e614f9f5589",
       "scripts/verify-manifest.json": "c41f37b2f2c7b17eebf293cd4b4394b0c5815fab85d43c87f8b313830cda91da"
@@ -22,8 +22,8 @@
   "deliberate_branch_violations": [
     {
       "branch": "violation/no-prereg",
-      "base": "ec69e9f1dfed84d5224652cc0969db0e2f59fb26",
-      "result_commit": "78b5c1581343523d442fad5d17bb72b01ee2bf84",
+      "base": "afec3c61c67a08c03306f29d47e0d0d49b5eef2a",
+      "result_commit": "c9bf8a399aba002c7e3175d8adad0b0da7e9028c",
       "codes": [
         "PREREG_ORDER"
       ],
@@ -32,8 +32,8 @@
     },
     {
       "branch": "violation/no-typed-block",
-      "base": "ec69e9f1dfed84d5224652cc0969db0e2f59fb26",
-      "result_commit": "ebda19b32b598e346b1c0dc21eea437f8638bb2e",
+      "base": "afec3c61c67a08c03306f29d47e0d0d49b5eef2a",
+      "result_commit": "031f62c956f029440cc04b20f9c26acb52629175",
       "codes": [
         "TYPED_OBJECTS"
       ],
@@ -42,8 +42,8 @@
     },
     {
       "branch": "violation/posthoc-forecast",
-      "base": "ec69e9f1dfed84d5224652cc0969db0e2f59fb26",
-      "result_commit": "4ea476859f1b3988b239cde3c17bdb81ecb2e2ed",
+      "base": "afec3c61c67a08c03306f29d47e0d0d49b5eef2a",
+      "result_commit": "f13213aa5c1f76882ba5ed216123a995607db9ac",
       "codes": [
         "PREREG_ORDER"
       ],
@@ -52,7 +52,7 @@
     }
   ],
   "self_tests": {
-    "count": 29,
+    "count": 30,
     "status": "PASS",
     "fixture_only": true,
     "command": "python -m unittest discover -s tests/process-tools -v"

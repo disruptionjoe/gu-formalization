@@ -48,6 +48,9 @@ class LintTest(unittest.TestCase):
   self.prereg();self.put(RESULT,TEXT);self.put(m.LEDGER,json.dumps({'entries':[entry(True)]}));self.g('add','.');r=m.inspect(self.root,staged=True);self.assertTrue(r['ok'],r);self.assertIn('STAGED_RESULT',{i['code'] for i in r['issues']});self.assertIn('UNCOMMITTED_RESULT',self.codes())
  def test_declared_directive_output_requires_commit(self):
   self.put('report.md','process output');r=m.inspect(self.root,self.base,required_committed=['report.md']);self.assertIn('DIRECTIVE_UNCOMMITTED',{i['code']for i in r['issues']});self.commit('finish process output');self.assertTrue(m.inspect(self.root,self.base,required_committed=['report.md'])['ok'])
+ def test_duplicate_metadata_is_not_guessed(self):
+  self.prereg();self.result(TEXT.replace("tier: T3","tier: T3\ntier: T1"))
+  with self.assertRaisesRegex(ValueError,"duplicate frontmatter key"):m.inspect(self.root,self.base)
  def test_three_state_required(self):
   self.prereg();self.result(TEXT.replace('ESTABLISHED fixture identity','no outcome token'));self.assertIn('THREE_STATE',self.codes())
  def test_wrong_score(self):

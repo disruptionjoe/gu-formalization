@@ -9,6 +9,7 @@ from pathlib import Path
 import yaml
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from scientific_forecasts import score as forecast_score
+from claims import StrictLoader
 VERSION='1.0'
 LEDGER='lab/process/scientific-forecasts.json'
 RESULT_PREFIX='explorations/conditional-build/'
@@ -32,7 +33,7 @@ def metadata(text):
     if not text.startswith('---\n'):return {}
     end=text.find('\n---',4)
     if end<0:raise ValueError('unterminated front matter')
-    x=yaml.safe_load(text[4:end]);return x if isinstance(x,dict) else {}
+    x=yaml.load(text[4:end],Loader=StrictLoader);return x if isinstance(x,dict) else {}
 
 def score_check(e):
     f=e.get('forecast',{});p=f.get('probabilities');a=e.get('actual_outcome')
@@ -64,7 +65,9 @@ def inspect(root,base=None,head='HEAD',staged=False,required_committed=()):
     positions={c:i for i,c in enumerate(all_commits)}
     for path in paths:
         if not path.startswith(RESULT_PREFIX) or not path.endswith('.md'):continue
-        text=snapshot(root,ref,path) or '';fm=metadata(text)
+        text=snapshot(root,ref,path) or ''
+        try:fm=metadata(text)
+        except (ValueError,yaml.YAMLError)as e:raise ValueError(path+': '+str(e)) from e
         if fm.get('doc_type') in ('process','preregistration','process-document'):continue
         checked.append(path)
         for field in ('program_target','tier','expected_delta','actual_delta','class_covered','kill_condition'):
