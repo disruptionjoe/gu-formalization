@@ -8052,7 +8052,14 @@
       "authority": "joe_direct_chat_complete_D_E_F_directive",
       "evidence": "lab/process/priority-reconciliation-post-panel-2026-12-08.md",
       "effect": "P1 D coupled model; P2 E derived algebra/star; P3 F datum aid; bank alongside; caps and cadence retained",
-      "scientific_credit": 0
+      "scientific_credit": 0,
+      "dispatch": {
+        "evidence": "lab/process/def-packet-dispatch-2026-12-08.json",
+        "D": "D1 typed U; D2/D3 unrun, candidate realization wake",
+        "E": "E1 typed U; E2 unrun, derived star-representation wake",
+        "F": "F1/1 process aid E; minimum joint datum U",
+        "cadence": "303 unchanged; due LC retained"
+      }
     }
   },
   "priority_follow_through_2026_11_25": {

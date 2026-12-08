@@ -44,3 +44,29 @@ Preparation comparison: auxiliary normal H6 (s=6>5), no finite bandwidth imposed
 ## Fixed outcomes and forecasts
 
 E: coupled model with all stated properties in the declared class. R: explicit failing identity/counterexample for that class. U: exact missing object or required unevaluated term, distinguished. Model E/R/U=.10/.15/.75. Separate stability persists/stabilized/U=.40/.15/.45. Forecasts are Joe estimates, not calibrated evidence; no posterior odds for GU. Requirements(i)–(iii) remain separate unless proved otherwise.
+
+## D1 published-criteria and dispatch result
+
+Criteria/forecasts commit `a1e3308b6df8b723e9cfad086ea5d2719935572a` preceded this dispatch assessment. **UNDETERMINED** for the common model and, separately, **UNDETERMINED** for instability after simultaneous backreaction. No new spectral computation was run. One logical criteria/typing stage D1 used; D2/D3 unrun, no scientific credit. The dispatch stop is the directive's untyped-object rule, not exhaustion of D's cap. Reopen on a well-typed declared candidate common realization with supplied action, maps and domains (D2 compatibility properties need not already be proved; D2 tests them), using the two unused stages without resetting any old packet.
+
+| Required object | Owned input / exact owner | Dispatch result |
+|---|---|---|
+| Bosonic action and Euler/Green data | `docs/gu-action-reconstruction-2026-12-03.md` §2; own-wedge action/boundary owners | ESTABLISHED at their own scope, not the printed endpoint |
+| Same fermion functional yielding the held E1920 completion | Reconstruction §2 explicitly leaves density contraction, completion, divergence and common domain unresolved | UNDETERMINED; the formal sum is not an authenticated complete functional |
+| Coupled source and solution realization | `metric-response-bilinear-2026-12-04` §§2–4: J_A differs from J_g; common completed-operator metric vertex/bar/domain unprovided | UNDETERMINED common second variation/response realization |
+| Prescribed profile and reduced G2 | `john-profile-validation-2026-12-08`; `john-finite-coupling-2026-12-05`; `packet-bc-dispatch-2026-12-08` §2 | ESTABLISHED respective profile/finite reduced statements; G2 describes feedback in the prescribed-connection fermion graph, not fermion backreaction on that connection |
+| Positive state and map r, same-action trace tau | `docs/packet-c-common-representation.md` C-R through C-J | UNDETERMINED tuple `(A,star,omega,r,tau)` on that common realization |
+| Boundary alternating form | `boundary-admission-wave-2026-12-04`, rank122850/radical90142 on real W212992 | ESTABLISHED frozen connection trace form; not a boson+fermion physical boundary realization |
+| Coupled resolvent/remainder | No common closed coupled generator from the inputs above | UNDETERMINED. Existing prescribed full-phase remainder/resolvent is owned-but-uncomputed work, not an unowned-operator excuse |
+
+**Single named bridge gap D-common:** the action-to-coupled-realization map giving the held fermion operator, its dual/current and bosonic/metric feedback on one domain and boundary, together with the state/history realization. Its components above are not independent new requirements by counting. Nothing in this audit says it cannot be constructed. The available formal action family can motivate a future declared construction; it cannot silently identify two different owned equations today.
+
+Reuse the exact conditional coefficient equation from the metric-response owner, `H_B q2 = -J2[barChi1,Chi1]` when independent homogeneous q1 is held zero. J2 requires varying the same density, lower completion, shape, reference connection and boundary; frozen U alone does not supply those derivatives. Inverse-dual insertions have difference rates rather than an automatic doubled growing exponent. This is why reusing the G2 slope or multiplying .735 by two would not test backreaction.
+
+**D2 bridge checklist:** null-kernel/descent, isotropy/maximality, branch containment, second-order coupled invariance and Green/current are all UNDETERMINED on D-common. They are not failures of the generic C interface lemmas. No identity map, arbitrary Hilbert form, spectral contour, joint norm or phase-to-H6 map was substituted. The interval [.01,.1] remains a target, not a certified connected profile interval. D3 is not spent on a repeat audit.
+
+**Forecast resolution:** model U, Brier .095; separate stability U, Brier .485. These score inability to reach the declared test at dispatch, not an observed neutral/stable/unstable spectrum. One D attempt with two correlated forecasts. No GU posterior movement.
+
+### Plain-English closeout
+
+The owned components still do not define the single coupled physical model needed to ask whether backreaction cures growth. The existing G2 correction is useful, but it is feedback within a fermion calculation driven by a prescribed connection. It is not the connection's response to the fermions. We therefore learned exactly which map must be supplied before reusing those estimates, and made no stability verdict. The next informative step is to authenticate the fermion functional and its bosonic/metric variation on the same domain and boundary, then run the already-fixed bridge tests; ordinary scientific cadence remains unchanged.

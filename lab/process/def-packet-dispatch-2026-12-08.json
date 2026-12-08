@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "basis": "e9d7edbf0496ba0e7dd0757184f4359293e105d5",
+  "criteria_commit": "a1e3308b6df8b723e9cfad086ea5d2719935572a",
+  "scope": "typed dispatch and process decision aid; no new native spectral/state computation",
+  "D": {
+    "outcome": "UNDETERMINED",
+    "stability": "UNDETERMINED",
+    "logical_stages_used": 1,
+    "cap": 3,
+    "computational_waves": 0,
+    "gap": "D-common action-to-coupled-realization and same state/history/boundary tuple",
+    "next": "Well-typed declared candidate common realization with supplied action/maps/domains, then D2 tests compatibility; no prior proof required"
+  },
+  "E": {
+    "outcome": "UNDETERMINED",
+    "logical_stages_used": 1,
+    "cap": 2,
+    "computational_waves": 0,
+    "candidates": {
+      "smaller-derived-algebra": "UNDETERMINED",
+      "different-physical-adjoint": "UNDETERMINED",
+      "independent-bar-realization": "UNDETERMINED"
+    },
+    "gap": "E-derived action-to-observable-star representation",
+    "D_algebra_star_changed": false
+  },
+  "F": {
+    "outcome": "ESTABLISHED",
+    "logical_stages_used": 1,
+    "cap": 1,
+    "physical_package_minimality": "UNDETERMINED",
+    "adopted_choices": 0
+  },
+  "protected": {
+    "A": "2/2 exhausted",
+    "B": "3/3 exhausted",
+    "C": "1/3 unchanged",
+    "scientific_counter": 303,
+    "LC_due": true,
+    "scientific_credit": 0
+  },
+  "owners": [
+    {
+      "path": "docs/gu-action-reconstruction-2026-12-03.md",
+      "sha256": "fc59dcfd4e3864308578101083f95a57df917c60eaa2d6f52ff53117e0106c13",
+      "last_commit": "21f1b052514125269252cf23fa471a66ec942ee4"
+    },
+    {
+      "path": "docs/packet-c-common-representation.md",
+      "sha256": "3213abfaee556cb2075a60c431d0523d44369b987a9b1f5e8300d7a250dcfc99",
+      "last_commit": "e9d7edbf0496ba0e7dd0757184f4359293e105d5"
+    },
+    {
+      "path": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "sha256": "c0f01494582dffbe1bb26d07cda822d1a8086cdb2fb4e3c8b000c3c61dce87d0",
+      "last_commit": "1f8baffbe7612f84bdd2af63e23bd8d4a9ea9e44"
+    },
+    {
+      "path": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "sha256": "9f526d85061268249d4b47746edb169ad9abb4ef0b23612283d7f26ebf8cb0da",
+      "last_commit": "007f99c3edb1b5de858a3cc12c99af83e9a05cbd"
+    },
+    {
+      "path": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "sha256": "8a0003f038843d09fdbc73a51c88bbc152437d363ed6e8e43ec4769296139b35",
+      "last_commit": "b0854d65cd40678e961d425792caaa1da2c924cf"
+    },
+    {
+      "path": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "sha256": "61ae24695d8fc536e42d12cd73f4b80e653c7c3da6b283d1f5da222e57939197",
+      "last_commit": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3"
+    },
+    {
+      "path": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+      "sha256": "288e23c482df2656447e3538b96552aa3ca2ef21818a3af76f5f2bbfffd43050",
+      "last_commit": "8f2948209c0112863061639cf5b11baf7a53fd2f"
+    }
+  ],
+  "review": "lab/process/hostile-reviews/def-packet-typing-2026-12-08.md"
+}

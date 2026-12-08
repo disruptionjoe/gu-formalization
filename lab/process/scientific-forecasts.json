@@ -4623,12 +4623,12 @@
       "attempt_id": "packet-d-common-model-2026-12-08",
       "source": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
       "recorded_at": "2026-12-08T19:36:31.461579+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.095,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "closed_at_untyped_dispatch",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
       "statement": "One common coupled realization with descent, branch-containing Lagrangian boundary and spectral properties.",
       "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
       "forecast": {
@@ -4653,7 +4653,8 @@
       },
       "registered_at": "2026-12-08T19:36:31.461579+00:00",
       "attempt_count": 1,
-      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments.",
+      "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence."
     },
     {
       "id": "packet-d-backreaction-stability-2026-12-08",
@@ -4662,12 +4663,12 @@
       "attempt_id": "packet-d-backreaction-stability-2026-12-08",
       "source": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
       "recorded_at": "2026-12-08T19:36:31.461579+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.485,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "closed_at_untyped_dispatch",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
       "statement": "Instability persists with backreaction / stabilized in class / UNDETERMINED.",
       "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
       "forecast": {
@@ -4692,7 +4693,8 @@
       },
       "registered_at": "2026-12-08T19:36:31.461579+00:00",
       "attempt_count": 1,
-      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments.",
+      "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence."
     },
     {
       "id": "packet-e-derived-algebra-2026-12-08",
@@ -4701,12 +4703,12 @@
       "attempt_id": "packet-e-derived-algebra-2026-12-08",
       "source": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md",
       "recorded_at": "2026-12-08T19:36:31.461579+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.185,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "closed_at_untyped_dispatch",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md",
       "statement": "Derived observable algebra/star with positive state and common descent / all tested candidates excluded / UNDETERMINED.",
       "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
       "forecast": {
@@ -4731,7 +4733,8 @@
       },
       "registered_at": "2026-12-08T19:36:31.461579+00:00",
       "attempt_count": 1,
-      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments.",
+      "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence."
     },
     {
       "id": "packet-f-datum-table-2026-12-08",
@@ -4740,12 +4743,12 @@
       "attempt_id": "packet-f-datum-table-2026-12-08",
       "source": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
       "recorded_at": "2026-12-08T19:36:31.461579+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.18,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_process_aid",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
       "statement": "Complete typed decision table, or UNDETERMINED untyped entries; no minimality/adoption.",
       "condition": "New directive candidate, no post-hoc substitutions; dispatch U permitted. Existing relevant attempts retained; not independent GU evidence.",
       "forecast": {
@@ -4770,7 +4773,8 @@
       },
       "registered_at": "2026-12-08T19:36:31.461579+00:00",
       "attempt_count": 1,
-      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments."
+      "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments.",
+      "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence."
     }
   ],
   "abandoned_attempts": [],
