@@ -1439,6 +1439,16 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Complete typed decision table, or UNDETERMINED untyped entries; no minimality/adoption."
+    },
+    "cosmology-tensor-taylor": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Uniform second-order tensor waveform remainder on the fixed owned reduced interval."
+    },
+    "stationary-coefficient-probability": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Invariant finite-second-moment probability with positive-definite covariance on the whole declared frozen coefficient carrier."
     }
   },
   "entries": [
@@ -4775,6 +4785,80 @@
       "attempt_count": 1,
       "attempt_scope": "First registered attempt for this exact new question; original A/B/C and older positivity attempts retained, historical cumulative total UNDETERMINED. D model/stability are two forecasts of one D attempt, not two independent experiments.",
       "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence."
+    },
+    {
+      "id": "cosmology-tensor-taylor-2026-12-08",
+      "kind": "prospective",
+      "requirement": "cosmology-tensor-taylor",
+      "attempt_id": "cosmology-tensor-taylor-2026-12-08",
+      "source": "lab/process/work-packets/lc-measure-wave-2026-12-08.md",
+      "recorded_at": "2026-12-08T19:56:53.524587+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "preregistered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Uniform second-order tensor waveform remainder on the fixed owned reduced interval.",
+      "condition": "Frozen class and criteria; analytic setup informed, not blind; no post-hoc changes.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Uniform second-order tensor waveform remainder on the fixed owned reduced interval.",
+        "provenance": {
+          "type": "agent prospective estimate after analytic setup, uncalibrated",
+          "ref": "lab/process/work-packets/lc-measure-wave-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update inferred."
+      },
+      "attempt_scope": "First registered test of this exact question; related prior attempts retained, historical cumulative total UNDETERMINED."
+    },
+    {
+      "id": "invariant-measure-2026-12-08",
+      "kind": "prospective",
+      "requirement": "stationary-coefficient-probability",
+      "attempt_id": "invariant-measure-2026-12-08",
+      "source": "lab/process/work-packets/lc-measure-wave-2026-12-08.md",
+      "recorded_at": "2026-12-08T19:56:53.524587+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "preregistered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Invariant finite-second-moment probability with positive-definite covariance on the whole declared frozen coefficient carrier.",
+      "condition": "Frozen class and criteria; analytic setup informed, not blind; no post-hoc changes.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Invariant finite-second-moment probability with positive-definite covariance on the whole declared frozen coefficient carrier.",
+        "provenance": {
+          "type": "agent prospective estimate after analytic setup, uncalibrated",
+          "ref": "lab/process/work-packets/lc-measure-wave-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update inferred."
+      },
+      "attempt_scope": "First registered test of this exact question; related prior attempts retained, historical cumulative total UNDETERMINED."
     }
   ],
   "abandoned_attempts": [],
