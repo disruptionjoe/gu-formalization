@@ -1398,6 +1398,11 @@
       ],
       "historical_total": null,
       "scope": "Quantify periodic native John profiles over declared finite amplitude interval with residual/inverse/tail control."
+    },
+    "connection-sharp-observable-state": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Normalized positive state for full held K95 Clifford algebra with primary-minus connection sharp as candidate observable star."
     }
   },
   "entries": [
@@ -4534,6 +4539,46 @@
       "attempt_count": 1,
       "attempt_scope": "First registered attempt for this specific new packet target; earlier related attempts retained, cumulative historical total unknown.",
       "resolution_scope": "Endpoint subresult established, whole preregistered amplitude interval UNDETERMINED; no retrospective narrowing of forecast."
+    },
+    {
+      "id": "connection-sharp-state-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "connection-sharp-observable-state",
+      "attempt_id": "connection-sharp-state-2026-12-08",
+      "source": "lab/process/work-packets/connection-sharp-state-2026-12-08.md",
+      "recorded_at": "2026-12-08T18:11:50.518581+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+      "statement": "Normalized positive state for full held K95 Clifford algebra with primary-minus connection sharp as candidate observable star.",
+      "condition": "Declared transfer candidate, not source-selected physical algebra; full and even algebra checked, no fitted restriction.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.01,
+          "RULED OUT": 0.94,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Normalized positive state for full held K95 Clifford algebra with primary-minus connection sharp as candidate observable star.",
+        "provenance": {
+          "type": "Assistant prospective anticipated sign-identity estimate, not calibrated evidence",
+          "ref": "lab/process/work-packets/connection-sharp-state-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No numerical GU posterior; E opens boundary map test, R closes literal transfer only, U names convention/verification gap."
+      },
+      "registered_at": "2026-12-08T18:11:50.518581+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First attempt for this literal star-transfer candidate; original C dispatch and earlier physical-state attempts retained, historical aggregate unknown.",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
