@@ -1,0 +1,43 @@
+{
+  "basis_commit": "e8267fc226924023c642cd4126e1dc66f8db4d52",
+  "authority": "Joe direct 2026-12-08, Wolfram layer-typing comparator",
+  "tier": "T3",
+  "program_target": "LB-CLASS requirements (i)-(iii) and observer-program semantic typing",
+  "class_covered": "Listed owned objects and their directly relevant interfaces at frozen basis; not an exhaustive census of every repository object",
+  "claim_effect": "none",
+  "criteria": {
+    "typing_complete": "ESTABLISHED only when every listed object is placed or marked does not fit with owner and reasons",
+    "new_question": "ESTABLISHED only when documented prior-answer search finds at least one new testable question in reviewed scope",
+    "untyped": "UNDETERMINED with exact missing object; no RULED OUT verdict on analogy as a whole",
+    "decision": "a drop; b vocabulary only; c exactly one named preregistered follow-up, not run"
+  },
+  "forecasts": [
+    {
+      "event": "typing complete with reasons",
+      "p_yes": 0.8,
+      "p_no": 0.2
+    },
+    {
+      "event": "at least one new testable previously unasked question",
+      "p_yes": 0.15,
+      "p_no": 0.85
+    },
+    {
+      "event": "at least two does-not-fit or double placements",
+      "p_yes": 0.7,
+      "p_no": 0.3
+    }
+  ],
+  "forecast_scope": "binary process-event predictions supplied by Joe, not GU probabilities; no inapplicable RULED OUT probability invented",
+  "forecast_outcome": null,
+  "scoring": "not performed: explicit directive forbids forecast-outcome changes",
+  "premises": [
+    "K95 held working premise; SOURCE separate",
+    "LITERATURE definitions sourced before mappings",
+    "all physical state/detector and gauge identifications require owned maps"
+  ],
+  "kill_condition": "No new owned test exposed: recommend vocabulary only or drop, no campaign",
+  "revival_trigger": "new native update/merge map or boundary-compatible frame action changes testability",
+  "observer_readout_premise": "F/M/J coefficient task maps, not physical detectors; no retained-mode/positive-pairing change",
+  "source_bridge": "not claimed; comparator typing only"
+}
