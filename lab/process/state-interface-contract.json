@@ -1,0 +1,71 @@
+{
+  "status": "specification_complete_native_representation_UNDETERMINED",
+  "tier": "T3",
+  "basis": "007f99c3edb1b5de858a3cc12c99af83e9a05cbd",
+  "target": "LB-CLASS physical-state requirements",
+  "report": "docs/packet-c-common-representation.md",
+  "probe": "tests/program-focus/state_interface_contract_probe.py",
+  "owners": [
+    {
+      "path": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "sha256": "61ae24695d8fc536e42d12cd73f4b80e653c7c3da6b283d1f5da222e57939197",
+      "latest_commit": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3"
+    },
+    {
+      "path": "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md",
+      "sha256": "cb23688aff88ee36a7510aedf5ee9fe372a973c4ed41cb8910968acae21e65aa",
+      "latest_commit": "d25422fb28e9aadeabe75f9827991f05de868c49"
+    },
+    {
+      "path": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+      "sha256": "48bb625ffc93df38afa92f8b799466e3778647913c459ce2cb208a0d54afcd6f",
+      "latest_commit": "f815e0408b6117fce07130fa4794c317b0f986ae"
+    },
+    {
+      "path": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "sha256": "9f526d85061268249d4b47746edb169ad9abb4ef0b23612283d7f26ebf8cb0da",
+      "latest_commit": "007f99c3edb1b5de858a3cc12c99af83e9a05cbd"
+    },
+    {
+      "path": "explorations/conditional-build/john-transfer-domain-2026-12-07.md",
+      "sha256": "587e6baca3a0c54640e3abb781c4f2b87ce585b06eafacee8224da042279507f",
+      "latest_commit": "f31165ffec99a5213f070d0b8ec79a8aa5175dde"
+    },
+    {
+      "path": "explorations/conditional-build/joint-record-transfer-2026-11-29.md",
+      "sha256": "40ed95d0b1ebfa7a383e3edcbe289aef83ef58fa4ba5941d9af8f781a6ae5203",
+      "latest_commit": "b9a0e526aa208452877af563474775eb4f3602ff"
+    },
+    {
+      "path": "explorations/conditional-build/k83-positive-star-state-tsirelson-boundary-wave-2026-09-01.md",
+      "sha256": "dc70c89a8d9424c20f1c10d0f1e126b4922b099e0430e95429448ecdf606dbdf",
+      "latest_commit": "a9dbcdc7f9e6dc6e689de27a98240d9aaa686180"
+    },
+    {
+      "path": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "sha256": "c0f01494582dffbe1bb26d07cda822d1a8086cdb2fb4e3c8b000c3c61dce87d0",
+      "latest_commit": "1f8baffbe7612f84bdd2af63e23bd8d4a9ea9e44"
+    },
+    {
+      "path": "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+      "sha256": "5f3d3037c3ce5b471f434a78c957c02d90d463d626669ba208f7fd0d95b02018",
+      "latest_commit": "bd06e55bcdf466d04c2edc94fc53fb328a68bef8"
+    },
+    {
+      "path": "explorations/conditional-build/native-john-real-form-2026-12-03.md",
+      "sha256": "013e0e85b8cfd8fa9efa883669f20bf1dfc4ab47ed7019f137487d7f742dfbe3",
+      "latest_commit": "306982db537ffa3861e4ab42ad3bad66a64a4641"
+    }
+  ],
+  "tests": "13 exact elementary interface controls, not native GU calculations",
+  "C_waves_used": 0,
+  "C_wave_cap": 3,
+  "B_waves_used": 3,
+  "B_wave_cap": 3,
+  "scientific_counter_delta": 0,
+  "forecast_effect": "none; existing C dispatch U score retained, no new scientific attempt",
+  "choice_budget_delta": 0,
+  "priority_effect": "none",
+  "claim_effect": "none",
+  "next": "An owned candidate algebra/star/state with realization r and same-action trace tau; first check null-kernel descent and pulled-back boundary flux before positive-state search."
+}

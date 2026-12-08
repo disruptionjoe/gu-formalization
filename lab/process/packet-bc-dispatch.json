@@ -17,7 +17,9 @@
     "outcome": "UNDETERMINED",
     "gap": "Common owned observable product/involution and state representation on H6 into the same history and boundary carrier.",
     "waves_used": 0,
-    "wave_cap": 3
+    "wave_cap": 3,
+    "interface_specification": "docs/packet-c-common-representation.md",
+    "next_gate": "Supply owned algebra/star/state, r and same-action trace tau; verify null-kernel descent and isotropy before a large cone search. No physical representation adopted."
   },
   "scientific_counter_delta": 1,
   "attempts_registered": 2,

@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Packet C common representation specified
+
+[Interface contract](docs/packet-c-common-representation.md): exact obligations now distinguish a positive algebra state from a physical history and boundary realization. Thirteen elementary rational controls check null descent, inherited pairing, isotropy, radical/maximality and invariance. These are specification controls, not native GU proofs. C remains UNDETERMINED at0/3; B stays closed3/3. No new scientific attempt, forecast rescore, count, grade, choice or priority change; count302 and LC due303 remain. Next discriminator: an owned algebra/star/state with realization and same-action trace, tested for null descent and boundary flux before a large cone search.
+
 ## 2026-12-08 — Native endpoint profiles certified; Packet B closes
 
 [Final B3 result](explorations/conditional-build/john-profile-validation-2026-12-08.md): ESTABLISHED two periodic profiles at exact Fourier amplitudes.01 and.1, with infinite-tail contraction and native insertion upper bounds26.599/351.475. This is more than a small residual; the order16/.1 certificate fails and order32 passes. Connected-interval continuation, old finite-amplitude coordinate identity and full E1920 spectral transfer remain UNDETERMINED. Packet B closes at3/3 with original forecast U,.585; whole-interval profile diagnostic U,.365. Scientific301→302, LB181→182; bets unchanged, LC due at pre-increment303. No automatic B extension or repeated reduced endpoint spectrum. C remains0/3 with its common algebra/star/state-history-boundary gap; bank track remains separate. SOURCE grades, priorities and choice budget unchanged.

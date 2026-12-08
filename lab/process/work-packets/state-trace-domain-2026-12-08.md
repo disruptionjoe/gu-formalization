@@ -27,3 +27,7 @@ A is UNDETERMINED for a common source-to-held selection rule. No source-selected
 ## Dispatch disposition after due LC
 
 [Typed dispatch](../../../explorations/conditional-build/packet-bc-dispatch-2026-12-08.md), prospective criteria b2b59588a: **UNDETERMINED**. Exact missing input: one owned product/involution and state representation on the declared H6 domain into the same history and boundary carrier. Joe's cross-packet dispatch stop applies; no repeated substitute calculation. One forecast attempt registered/scored; no computational wave or scientific credit consumed. Cap3 remains unspent, not reset. Revival only on the named input. Earlier “awaits due LC” text is historical; LC is now completed at scientific300.
+
+## Common-representation specification (directed T3 audit)
+
+[Executable contract](../../../docs/packet-c-common-representation.md) distinguishes pointwise readout functions, coefficient endomorphisms and boundary functions. Positive evaluation states alone do not select histories. It gives exact null-descent, inherited-pairing, maximal-isotropy, branch, dynamics and current obligations for a common linearized realization. Existing native bridge remains UNDETERMINED; C stays at0/3, no new scientific attempt or rescore. This is an implementation contract for a future owned candidate, not revival by an auxiliary algebra.

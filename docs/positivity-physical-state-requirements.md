@@ -327,3 +327,7 @@ The prescribed John phase operator/domain is typed; its missing estimates are el
 ## Validated periodic endpoints, 2026-12-08
 
 [Final B3](../explorations/conditional-build/john-profile-validation-2026-12-08.md) certifies native periodic profiles at exact Fourier amplitudes.01 and.1, including every omitted harmonic, and insertion norms below26.599/351.475. This supplies quantitative prescribed-connection data at two points. It does not certify connected continuation, an exact old-amplitude bridge, full fermion spectrum, common backreaction or positivity/current. Packet B's original target is UNDETERMINED at its3-wave cap. Requirements(i)–(iii), C's common state representation and SOURCE status remain unresolved/unchanged; no norm or state is adopted.
+
+## 2026-12-08 — Packet C representation contract
+
+[Specification](packet-c-common-representation.md): the gap is a common action/domain/representation, not inability to write any algebra. Pointwise readout-function algebras admit positive evaluation states at every existing history; that fact alone selects nothing. The required linearized bridge must check null-kernel descent (and kernel equality if the cyclic form is inherited), real boundary isotropy/maximality, branch containment, second-order dynamics and the native Green/current identity. No such common realization is established by the reviewed owners. C and requirements(i)–(iii) remain UNDETERMINED; no minimal extra-datum count, adoption or scientific credit.
