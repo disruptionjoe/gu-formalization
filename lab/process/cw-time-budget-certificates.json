@@ -1,0 +1,82 @@
+{
+  "status": "FINITE_CHECKS_ONLY",
+  "checks": 32,
+  "check_names": [
+    "cw-section-budget inherited PASS",
+    "cw-section-budget probe hash",
+    "cw-section-budget dependency tests/program-focus/cw_fullsystem_domain_probe.py",
+    "cw-section-budget dependency tests/program-focus/printed_equation_jets_symbol_probe.py",
+    "cw-section-budget dependency tests/program-focus/source_action_deep_algebra.py",
+    "cw-section-budget dependency tests/program-focus/joint_view_cover_probe.py",
+    "cw-section-budget dependency tests/program-focus/compact_invariant_state_probe.py",
+    "cw-section-budget dependency lab/process/cw-fermion-admission-certificates.json",
+    "cw-packet-transfer inherited PASS",
+    "cw-packet-transfer probe hash",
+    "cw-packet-transfer dependency lab/process/cw-finite-window-certificates.json",
+    "cw-packet-transfer dependency tests/program-focus/cw_driven_fermion_probe.py",
+    "cw-packet-transfer dependency tests/program-focus/dirac_dressed_quotient_probe.py",
+    "cw-packet-transfer dependency tests/program-focus/eve_causal_triage_probe.py",
+    "cw-packet-transfer dependency tests/program-focus/cw_fullsystem_domain_probe.py",
+    "cw-packet-transfer dependency tests/program-focus/printed_equation_jets_symbol_probe.py",
+    "fresh full vertex cubic receiver",
+    "fixed hidden injection F K zero",
+    "leading receiver nonzero not invertible",
+    "principal commutators retained nonzero",
+    "oscillatory primitive degree0",
+    "oscillatory primitive degree1",
+    "oscillatory primitive degree2",
+    "imaginary cubic endpoint sign",
+    "time response scaling fourth power",
+    "second integration remainder scaling third power",
+    "cone real frequency lower at R4",
+    "normal phase derivative nonzero",
+    "normal Hs time trace radial threshold algebra",
+    "dyadic packet shells disjoint",
+    "base symmetrizer inherited positive",
+    "native lower is not silently skew or zero"
+  ],
+  "cubic_mode": [
+    [
+      1,
+      33,
+      "-8"
+    ],
+    [
+      1,
+      48,
+      "8"
+    ],
+    [
+      16,
+      33,
+      "-8"
+    ],
+    [
+      16,
+      48,
+      "8"
+    ]
+  ],
+  "native_receiver": {
+    "gamma0": "-24*sqrt(2)",
+    "gamma4": "24"
+  },
+  "principal_commutator_nonzero_blocks": {
+    "1": 211,
+    "2": 211,
+    "3": 211
+  },
+  "observation_time": "1 coefficient unit, fixed before computation",
+  "initial_fermion": "U0(-1) phi K h, independent of R",
+  "packet_phase": "exp(i omega (t-1))",
+  "response_order": "first derivative in epsilon at zero",
+  "scope": "Frozen full completed base PDE with all lower L, linear CW coefficient packet; no fixed finite epsilon or physical detector claim.",
+  "dependencies": {
+    "lab/process/cw-section-budget-certificates.json": "b39b3cf789fae8eed5526f3d4c9c6fe8b6a670e8e2c307086312625750f22eaf",
+    "lab/process/cw-packet-transfer-certificates.json": "27fe84e76fb0e8d47a4bb9064416909c00b516fd53be80e63626deeab95662c8",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b"
+  },
+  "probe_sha256": "47ea975387e0b50e934a2301119adabd81aeeaaa810d3b234f4c810474be0d5e",
+  "response_asymptotic_candidate": "R^4 W is unproved here; run deferred before continuum proof and acceptance"
+}

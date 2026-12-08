@@ -15,3 +15,9 @@ Independent upper-bound question: on the same high positive normal cone and comp
 
 
 No finite-time integrated response conclusion from an instantaneous trace. No SOURCE, ledger, pillar, choice or priority change. Two complementary questions in one run; two specialists, hostile review and scoped Lean check.
+
+## Joe-directed deferral (2026-12-08)
+
+Joe's new priority reconciliation supersedes this in-progress diagnostic. It is **deprioritized**, not disproved: no continuum Duhamel theorem, finite-strength claim or regularity threshold is accepted from this attempt. Only preliminary exact algebra controls ran. No scientific counter or bet increment. Both forecasts remain unscored because work stopped for a priority instruction, not a scientific outcome.
+
+Revival requires a new owned domain or detector, or a new object that changes what this test can show. The existing equal-time trace theorem remains unchanged. A future revival must reuse this preregistration as history and explicitly restate its scope; no automatic continuation is authorized by this note.

@@ -970,6 +970,34 @@
       "test_granularity": "two complementary questions in one structural section-budget run",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "cw-time-budget-2026-12-08",
+      "source": "lab/process/work-packets/cw-time-budget-2026-12-08.md",
+      "source_commit": "151d66fda",
+      "requirements": [
+        "cw-time-budget"
+      ],
+      "recorded_expected_delta": "Uniform bulk coefficient L2 budget does not bound the fixed-time native first variation for the declared packet phase and free fermion preparation.",
+      "recorded_actual_delta": "UNDETERMINED; process deferral before accepted analytic result",
+      "forecast_status": "prospective_unresolved",
+      "test_granularity": "two complementary questions in one interrupted run",
+      "disposition": "deferred_by_joe",
+      "abandonment_reason": "2026-12-08 priority reconciliation deprioritizes further CW/finite-window variants except on a new owned domain/detector/object trigger"
+    },
+    {
+      "id": "cw-time-budget-2026-12-08-regularity",
+      "source": "lab/process/work-packets/cw-time-budget-2026-12-08.md",
+      "source_commit": "151d66fda",
+      "requirements": [
+        "cw-time-budget"
+      ],
+      "recorded_expected_delta": "Time integration recovers one normal derivative: s>4 suffices on the declared positive cone and compact base band.",
+      "recorded_actual_delta": "UNDETERMINED; process deferral before accepted analytic result",
+      "forecast_status": "prospective_unresolved",
+      "test_granularity": "two complementary questions in one interrupted run",
+      "disposition": "deferred_by_joe",
+      "abandonment_reason": "2026-12-08 priority reconciliation deprioritizes further CW/finite-window variants except on a new owned domain/detector/object trigger"
     }
   ],
   "requirements": {
@@ -4112,8 +4140,8 @@
       "recorded_at": "2026-12-08T16:34:12.429588+00:00",
       "actual_outcome": null,
       "brier_score": null,
-      "score_exclusion": null,
-      "attempt_status": "registered",
+      "score_exclusion": "Stopped by explicit reprioritization before analytic proof/review; no scientific outcome or score imputed.",
+      "attempt_status": "deferred_by_joe",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/cw-time-budget-2026-12-08.md",
       "statement": "Uniform bulk coefficient L2 budget does not bound the fixed-time native first variation for the declared packet phase and free fermion preparation.",
@@ -4152,8 +4180,8 @@
       "recorded_at": "2026-12-08T16:34:12.429640+00:00",
       "actual_outcome": null,
       "brier_score": null,
-      "score_exclusion": null,
-      "attempt_status": "registered",
+      "score_exclusion": "Stopped by explicit reprioritization before analytic proof/review; no scientific outcome or score imputed.",
+      "attempt_status": "deferred_by_joe",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/cw-time-budget-2026-12-08.md",
       "statement": "Time integration recovers one normal derivative: s>4 suffices on the declared positive cone and compact base band.",

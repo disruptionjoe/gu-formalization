@@ -1,0 +1,16 @@
+{
+  "status": "deferred_by_joe",
+  "tier": "process closeout of interrupted T1 attempt",
+  "criteria_ref": "lab/process/work-packets/cw-time-budget-2026-12-08.md",
+  "preregistration_commit": "151d66fda",
+  "outcome": "UNDETERMINED",
+  "reason": "Explicit 2026-12-08 reprioritization; preliminary finite algebra is not an accepted continuum or finite-strength result.",
+  "counter_before": 298,
+  "counter_after": 298,
+  "forecast_scoring": "unscored priority deferral",
+  "source_effect": "none",
+  "choice_budget_delta": 0,
+  "revival_trigger": "new owned domain or detector, or new object changing what the test can show",
+  "preliminary_probe": "tests/program-focus/cw_time_budget_probe.py",
+  "preliminary_certificate": "lab/process/cw-time-budget-certificates.json"
+}
