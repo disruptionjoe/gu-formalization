@@ -1,0 +1,33 @@
+{
+  "basis_commit": "ae080b3d264bf80262e7bb3e97bf1aa2ae286699",
+  "authority": "joe_direct_chat_2026_12_08_governance_currency_audit",
+  "tier": "T3 process",
+  "target": "LB-CLASS startup process coherence",
+  "criteria": {
+    "established": "Classify every confirmed repo startup surface with evidence and cite authority for each applied edit",
+    "undetermined": "Name exact unconfirmed context-injection or policy-role gap",
+    "ruled_out": "Specific stale assertion only, never science or whole governance"
+  },
+  "forecasts": {
+    "opinion_partition": {
+      "largely_confirmed": 0.6,
+      "partly_confirmed_important_correction": 0.35,
+      "largely_wrong": 0.05
+    },
+    "at_least_one_loaded_conflict": 0.45
+  },
+  "forecast_outcome": null,
+  "scoring": "Unscored: directive forbids forecast-outcome changes",
+  "scope": "One run, inventory then decisions then meaning-preserving refresh; no priority or scientific effect",
+  "no_change": [
+    "science",
+    "grades",
+    "verdicts",
+    "forecast outcomes",
+    "preregistrations other than this new process registration",
+    "work-packet criteria",
+    "budgets",
+    "priorities"
+  ],
+  "initial_orientation": "AGENTS, brief and card opened for preflight; full inventory adjudication follows this registration"
+}
