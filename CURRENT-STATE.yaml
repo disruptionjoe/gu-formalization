@@ -6,6 +6,9 @@ program_focus:
   version: 2026-11-29-v1
   authority: joe_direct_chat_2026_11_29_observer_summary_continuity
   priority_packets:
+  - lab/process/work-packets/source-selection-rule-2026-12-08.md
+  - lab/process/work-packets/finite-strength-stability-2026-12-08.md
+  - lab/process/work-packets/state-trace-domain-2026-12-08.md
   - lab/process/work-packets/dilation-local-2026-12-03.md
   - lab/process/work-packets/dilation-status-2026-12-03.md
   - lab/process/work-packets/requirements-packet-2026-12-03.md
@@ -26,19 +29,14 @@ program_focus:
     Completed or blocked entries remain evidence, not renewed ready work.
   priority_packet_selection:
     slots: B-lane slots only; run_selection rules 1 and 2 remain prior.
-    order: Joe2026-12-04 approved the post-panel reconciliation in lab/process/priority-reconciliation-2026-12-04.md
-      and the current-dispatch section of regular-run-priorities-2026-12-03. Tier1 completion and LC most-remaining/cadence
-      remain prior. Leading dependencies are (1) a common constraint/boundary realization, (2) a common variational
-      metric/dual/current/readout model, then (3) a derived state space preserved by actual interactions.
-      Existing boundary, requirements, dilation, OA/OA2 and blind-spot budgets stay consumed; neither a panel
-      rank nor this process update renews them. Skip explicit input/budget gates and consumed diagnostics,
-      then use the remaining eligible regular queue and LB-LADDER/LB-CLASS rules. The finite-time readout
-      diagnostic is complete at coefficient/off-shell scope; physical transfer is gated. At the next eligible
-      LC slot prefer the cosmology finite-time reduction-validity test when BET-COSMOLOGY ties for most remaining
-      budget and its owned equations support that test; otherwise use the existing rule. This is not a cosmology
-      slot override or a new wave allocation. Source adjudication remains on NGUYEN-FOREST and ledger rules.
-      Learning about requirements, whichever way it lands, guides eligible choices; no repeated boundary audit,
-      residue census or fitted physical rule.
+    order: 'Joe2026-12-08 directive: regular priorities P1 Packet A source selection-rule search, P2
+      Packet B coupled nonlinear finite-strength stability, P3 Packet C positive-state existence with
+      a trace-controlling domain. A completes before B/C criteria freeze; B/C may interleave under unchanged
+      LC cadence. Existing Tier1 acceptance and scheduled LC selection remain prior. New caps A2/B3/C3
+      do not reset any old budget. Further CW variants, finite-window/conditioning bounds, music probes
+      and unrestricted F-kernel tests are deprioritized, retained with revival only on a new owned domain/detector
+      or new object changing what the test can show. Independent Drafting Factory/bank track runs alongside,
+      not ahead. No panel vote is scientific evidence; NGUYEN-FOREST and all grades unchanged. See lab/process/priority-reconciliation-2026-12-08.md.'
     tie_first: lab/process/work-packets/observed-hidden-index-split-2026-11-20.md
     terminal_handling: Skip packets done or killed and steps blocked by explicit dependencies; record
       supporting evidence. Do not infer a packet kill from an unbuilt object or unresolved hypothesis.

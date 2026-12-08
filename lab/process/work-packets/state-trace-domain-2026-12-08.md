@@ -1,0 +1,21 @@
+---
+title: Packet C — state existence and trace domain
+status: process
+doc_type: work-packet
+created: '2026-12-08'
+authority: joe_direct_chat_2026_12_08_priority_reconciliation
+program_target: LB-CLASS physical-state requirements
+tier: T2
+---
+
+# Packet C — state existence and trace domain
+
+Wave cap3, T2 unless native decisive-result rules require more verification. Pending A and LC cadence. No wave consumed here.
+
+C1 declares one trace-controlling preparation domain (normal smoothness above the owned equal-time s>5 threshold, or finite normal bandwidth) and the exact owned readout algebra and involutions before computation. An analytical budget is not physical energy. Name all unowned maps.
+C2 tests a positive state on that algebra/domain via cone/Hahn–Banach/GNS, and whether its induced subspace is Lagrangian, contains the stationary branch and is invariant through second order under the full-lower John graph. Abstract existence of a state on a chosen matrix-star algebra alone is insufficient.
+C3 allows one bounded extension on a named gap, otherwise types the minimal extra datum, its size, precedent class and constraints. No norm/domain tuned to force success.
+
+Joe refined forecast: invariant positive state .15; minimal external datum .45; excluded in declared class .10; U .30. Aggregate E .60/R .10/U .30. Preserve subtype scores; enter at dispatch before computing, after A-dependent typing. No candidate or physical rule adopted.
+
+If the packet cannot be typed at dispatch, name the exact gap once and move to the next eligible item. No repeated residue census. SOURCE adjudication and all pre-existing packet/bet budgets remain unchanged.

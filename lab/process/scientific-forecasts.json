@@ -1293,6 +1293,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Native strict-CW packet to fixed-time full-base first variation, with temporal integration and a fixed preparation."
+    },
+    "source-selection-rule": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "New source-first packet A; complete corpus search and transfer to held K95 objects, not an absent-in-theory claim."
     }
   },
   "entries": [
@@ -4210,6 +4215,55 @@
       "attempt_count": 1,
       "attempt_scope": "First named integrated-response budget test; equal-time result reused, historical total unknown",
       "resolution_scope": null
+    },
+    {
+      "id": "source-selection-rule-2026-12-08",
+      "kind": "prospective_exploratory",
+      "requirement": "source-selection-rule",
+      "attempt_id": "source-selection-rule-2026-12-08",
+      "source": "lab/process/work-packets/source-selection-rule-2026-12-08.md",
+      "recorded_at": "2026-12-08T16:46:44.576843+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+      "statement": "Source search and transfer resolves either a supplied K95 physical selection tuple or an exactly scoped typed gap.",
+      "condition": "Full declared available source corpus; source K77 and held K95 distinct; exact required tuple boundary/preparation/positive state-current.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Source search and transfer resolves either a supplied K95 physical selection tuple or an exactly scoped typed gap.",
+        "provenance": {
+          "type": "Joe direct forecast before search",
+          "ref": "lab/process/work-packets/source-selection-rule-2026-12-08.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T16:46:44.576843+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "First attempt of new authorized Packet A; previous source inventories reused; historical total unknown",
+      "resolution_scope": null,
+      "refined_forecast": {
+        "probabilities": {
+          "transferable_rule": 0.1,
+          "scoped_typed_gap": 0.5,
+          "UNDETERMINED": 0.4
+        },
+        "actual_outcome": null,
+        "brier_score": null
+      }
     }
   ],
   "abandoned_attempts": [],

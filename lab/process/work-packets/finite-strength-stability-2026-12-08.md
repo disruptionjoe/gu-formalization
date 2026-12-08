@@ -1,0 +1,20 @@
+---
+title: Packet B — finite-strength stability
+status: process
+doc_type: work-packet
+created: '2026-12-08'
+authority: joe_direct_chat_2026_12_08_priority_reconciliation
+program_target: LB-CLASS physical-state requirements
+tier: T2
+---
+
+# Packet B — finite-strength stability
+
+Wave cap3, T2 unless a decisive native acceptance rule requires more verification. Pending A and LC cadence. No wave consumed here.
+
+B1 fixes carrier, norm, interval, coupling range, remainder and resolvent/domain criterion before computation. Reuse certified G2 slope, epsilon .01/.1 reduced endpoints, full infinite-harmonic single-phase evolution and Jordan-compatible Sylvester bound. Distinguish prescribed nonlinear John connection driving linear fermions from a simultaneously backreacted connection/fermion system; do not silently identify them.
+B2 certifies finite-strength branch spectrum and branch identity across the fixed interval with native remainder and resolvent/domain estimate. Coefficient residual/parity alone cannot pass. B3 only one bounded extension on a named gap, otherwise close.
+
+Outcome E: instability persists with controlled remainder in stated class. R: certified stabilizing mechanism in that class only. U: exact missing operator/remainder/domain estimate. Joe forecast E .45/R .15/U .40, to be entered prospectively in the existing ledger at dispatch after A-dependent criteria freeze. No stabilizing frequency choice or selected stable subspace.
+
+If the packet cannot be typed at dispatch, name the exact gap once and move to the next eligible item. No repeated residue census. SOURCE adjudication and all pre-existing packet/bet budgets remain unchanged.

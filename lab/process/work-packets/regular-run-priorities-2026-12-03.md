@@ -10,7 +10,11 @@ basis_revision: c638ffc61d6695fd190424e62660631e4d11dc3f
 claim_effect: none
 ---
 
-# Current dispatch — Joe-approved reconciliation, 2026-12-04
+# Current dispatch — Joe-directed source-first reconciliation, 2026-12-08
+
+This supersedes the Dec4 dispatch order below, which remains history. **P1** Packet A source rule; **P2** Packet B finite-strength coupled stability; **P3** Packet C state plus trace domain. A first; B/C criteria freeze after A, then may interleave under unchanged LC cadence. New caps2/3/3, old budgets never reset. [Decision and revival triggers](../priority-reconciliation-2026-12-08.md). Further CW variants, finite-window/conditioning, music and unrestricted F-kernel runs are deprioritized until a new owned domain/detector/object changes their discriminating value. Independent paper banking runs alongside, not ahead. Ten simulated lenses are correlated idea generation, never evidence.
+
+# Historical dispatch — Joe-approved reconciliation, 2026-12-04
 
 This section supersedes the dated immediate-dispatch and readiness/budget wording below, not the scientific results or preserved candidate pool. Authority: Joe's explicit Go after the five-item reconciliation recommendation. [Decision, evidence and exact revival inputs](../priority-reconciliation-2026-12-04.md). The70-persona panel is correlated prioritization input, never scientific evidence.
 
