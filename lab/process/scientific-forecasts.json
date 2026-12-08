@@ -3433,6 +3433,46 @@
       "attempt_count": 1,
       "attempt_scope": "named test; predecessors retained; historical total unknown",
       "resolution_scope": "Exactly the preregistered finite-time/conditional statement; explicit amplitude radius and all-time spectral/physical claims remain U."
+    },
+    {
+      "id": "record-horizon-2026-12-07",
+      "kind": "prospective_exploratory",
+      "requirement": "uniform-record-predictability",
+      "attempt_id": "record-horizon-2026-12-07",
+      "source": "lab/process/work-packets/record-horizon-2026-12-07.md",
+      "recorded_at": "2026-12-08T03:50:25.351512+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/record-horizon-2026-12-07.md",
+      "statement": "A positive uniform F-record prediction horizon exists at accuracy1/100 on the fixed unit-difference Wiener class.",
+      "condition": "Fixed exact nonlinear John profile near the owned branch; coefficient task map only.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.65,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A positive uniform F-record prediction horizon exists at accuracy1/100 on the fixed unit-difference Wiener class.",
+        "provenance": {
+          "type": "lead planning judgment before execution",
+          "ref": "lab/process/work-packets/record-horizon-2026-12-07.md"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update"
+      },
+      "registered_at": "2026-12-08T03:50:25.351512+00:00",
+      "attempt_count": 1,
+      "attempt_scope": "named test; predecessors retained; historical total unknown",
+      "resolution_scope": null
     }
   ],
   "abandoned_attempts": [],
