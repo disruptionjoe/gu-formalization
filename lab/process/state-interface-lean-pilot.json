@@ -1,0 +1,278 @@
+{
+  "bindings": {
+    "Lean/GUFormalization/StateInterface.lean": "d4d887e05bbf632614e100489eebe505e718d4c3363214623eb5fcc3787015e1",
+    "docs/packet-c-common-representation.md": "3213abfaee556cb2075a60c431d0523d44369b987a9b1f5e8300d7a250dcfc99",
+    "lake-manifest.json": "bec56f5d3bd033a5060fd2ec0e9b7a9457bb559395b8e562370dddf01caf6607",
+    "lean-toolchain": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed",
+    "tests/program-focus/state_interface_lean_pilot.py": "0340489ae6e0cf4ca08de4469b0ada75af500e14e650b94ff0f1d5295051fd5a"
+  },
+  "claim_effect": "none",
+  "contract": {
+    "conserved_pairing": "independent obligation; supplied K satisfies r*K=A*r and K.T*P+P*K=0",
+    "descent": "ker h subset ker r",
+    "faithful": "ker r = ker h",
+    "flux": "(tau*r).T*beta*(tau*r)=0",
+    "invariant": "A(im r) subset im r",
+    "not_certified": [
+      "maximal isotropy",
+      "stationary branch membership",
+      "complex GNS construction",
+      "PDE closure",
+      "native John invariance",
+      "physical adjoint/current",
+      "nonempty domains at all parameter values"
+    ],
+    "nullspace": "N=ker h, P=h.T*h, supplied positive Euclidean target for fixtures only",
+    "pairing_descent": "ker r subset ker h",
+    "scope": "generic real linear interface and exact finite fixtures, not native GU physics"
+  },
+  "contract_sha256": "7dc44aa8b5cf4d31c22fd2520534ce86f2c1bdff2779e4fc944602aabb1c4421",
+  "control_count": 10,
+  "controls": {
+    "collapsed_witness_pairing_ambiguity": true,
+    "fresh_binding_accepted": true,
+    "growth_does_not_conserve_pairing": true,
+    "growth_intertwines": true,
+    "nonisotropic_plane_witness": true,
+    "positive_norm_explicit_growth": true,
+    "scaled_pairing_not_naive_euclidean": true,
+    "stale_proof_rejected": true,
+    "swap_exit_witness": true,
+    "weakened_statement_rejected": true
+  },
+  "fixture_count": 8,
+  "fixtures": [
+    {
+      "actual": {
+        "descent": true,
+        "faithful": true,
+        "invariant": true,
+        "isotropic": true,
+        "pairing_descent": true
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "inputs": {
+        "A": "Matrix([[0, 0], [0, 0]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[1, 0]])",
+        "r": "Matrix([[1, 0], [0, 0]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "faithful_line"
+    },
+    {
+      "actual": {
+        "descent": true,
+        "faithful": true,
+        "invariant": true,
+        "isotropic": true,
+        "pairing_descent": true
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "inputs": {
+        "A": "Matrix([[0, 0], [0, 0]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[0, 0], [0, 0]])",
+        "r": "Matrix([[0, 0], [0, 0]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "zero_realized_space"
+    },
+    {
+      "actual": {
+        "descent": true,
+        "faithful": false,
+        "invariant": true,
+        "isotropic": true,
+        "pairing_descent": false
+      },
+      "expected": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "inputs": {
+        "A": "Matrix([[0, 0], [0, 0]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[1, 0]])",
+        "r": "Matrix([[0, 0], [0, 0]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "collapsed_positive_coordinate"
+    },
+    {
+      "actual": {
+        "descent": false,
+        "faithful": false,
+        "invariant": true,
+        "isotropic": true,
+        "pairing_descent": false
+      },
+      "expected": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "inputs": {
+        "A": "Matrix([[0, 0], [0, 0]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[1, 0]])",
+        "r": "Matrix([[0, 1], [0, 0]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "null_coordinate_leaks"
+    },
+    {
+      "actual": {
+        "descent": true,
+        "faithful": true,
+        "invariant": true,
+        "isotropic": false,
+        "pairing_descent": true
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "inputs": {
+        "A": "Matrix([[0, 0], [0, 0]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[1, 0], [0, 1]])",
+        "r": "Matrix([[1, 0], [0, 1]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "faithful_plane_has_flux"
+    },
+    {
+      "actual": {
+        "descent": true,
+        "faithful": true,
+        "invariant": false,
+        "isotropic": true,
+        "pairing_descent": true
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "inputs": {
+        "A": "Matrix([[0, 1], [1, 0]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[1, 0]])",
+        "r": "Matrix([[1, 0], [0, 0]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "faithful_line_exits_under_swap"
+    },
+    {
+      "actual": {
+        "descent": true,
+        "faithful": true,
+        "invariant": true,
+        "isotropic": true,
+        "pairing_descent": true
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "inputs": {
+        "A": "Matrix([[1, 0], [0, 1]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[1, 0]])",
+        "r": "Matrix([[1, 0], [0, 0]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "faithful_line_with_growth"
+    },
+    {
+      "actual": {
+        "descent": true,
+        "faithful": true,
+        "invariant": true,
+        "isotropic": true,
+        "pairing_descent": true
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "inputs": {
+        "A": "Matrix([[0, 0], [0, 0]])",
+        "beta": "Matrix([[0, 1], [-1, 0]])",
+        "h": "Matrix([[1, 0]])",
+        "r": "Matrix([[2, 0], [0, 0]])",
+        "tau": "Matrix([[1, 0], [0, 1]])"
+      },
+      "name": "faithful_line_equivalent_scale"
+    }
+  ],
+  "lean": {
+    "declarations": {
+      "combined_descent_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "domain_composition": [],
+      "faithful_quotient_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pairing_descent_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "quotient_descent_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "representative_iff_kernel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "transported_invariance": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "parallelism": 1,
+    "status": "compiled",
+    "version": "Lean (version 4.32.0-rc1, arm64-apple-darwin24.6.0, commit b4812ae53eea93439ad5dce5a5c26591c31cb697, Release)"
+  },
+  "native_state_construction": "UNDETERMINED",
+  "schema": "state-interface-pilot.v1",
+  "scope": "generic real linear interface and exact finite fixtures, not native GU physics"
+}

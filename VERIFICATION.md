@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Packet C interface Lean pilot (process only)
+
+[Interface §7](docs/packet-c-common-representation.md#7-lean-interface-pilot-2026-12-08-process-only): seven generic Lean lemmas reuse Mathlib to separate quotient descent, faithful pairing transfer and conditional composition. Eight exact finite fixtures and ten controls include collapse, flux, mixing, norm growth, equivalent scaling and the zero-space case. Hash-bound replay recompiles proofs, audits axioms and rejects stale inputs. These are infrastructure controls, not native GU counterexamples or a new physical-state construction. Independent internal T3 review confirms the kernel directions; no scientific/forecast/bet credit. B3/3, C1/3, count303 and LC-next remain unchanged. SOURCE, grades, governance, priorities and choice budget unchanged.
+
 ## 2026-12-08 — Connection sharp fails as full observable star
 
 [Candidate result](explorations/conditional-build/connection-sharp-state-2026-12-08.md): RULED OUT normalized positive state on the declared full/even K95 coefficient Clifford algebra with primary-minus connection sharp. Exact odd and even witnesses give a# a=−1; conditional Lean proof and three independent internal reviews. No physical observable algebra or boundary map is thereby identified, and the computational-dagger positive control is not adopted. C candidate1/3; joint physical construction remains UNDETERMINED. Scientific302→303, LB182→183; next regular slot LC. Original C forecast retained, new candidate R score.0062. B3/3, bets, SOURCE/ledger/pillar grades, priorities and choice budget unchanged.

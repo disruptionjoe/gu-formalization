@@ -132,3 +132,47 @@ All13 exact elementary controls pass. Internal read-only mathematical review acc
 ## Later candidate test, 2026-12-08
 
 The preceding0/3 disposition is the historical specification stage. [Literal connection-sharp candidate](../explorations/conditional-build/connection-sharp-state-2026-12-08.md) now consumes C wave1: normalized positive states are RULED OUT on that declared full/even coefficient algebra. This is not the physical observable algebra being established or excluded. The common representation contract remains open; a smaller derived observable algebra or different physical adjoint is not selected by the result.
+
+## 7. Lean interface pilot (2026-12-08; process only)
+
+**ESTABLISHED at generic algebraic scope:** the [Lean interface lemmas](../Lean/GUFormalization/StateInterface.lean) make the two kernel directions executable. Let E,V be real vector spaces, H a supplied real inner-product space, h:E→H and r:E→V linear, N=ker h, and P(x,y)=⟨h(x),h(y)⟩. Then:
+
+1. A linear R:E/N→V with R∘q=r exists iff N⊆ker r (`quotient_descent_iff`).
+2. That quotient realization is injective iff ker r=N (`faithful_quotient_iff`).
+3. P is independent of representatives in im r iff ker r⊆N (`pairing_descent_iff`).
+4. Thus quotient descent and inherited pairing together are equivalent to ker r=N (`combined_descent_iff`). In that case the transferred form on im r is positive definite: a zero squared norm means h(x)=0, hence r(x)=0. This positive-definiteness consequence is mathematical reasoning from the checked kernel equality; the pilot does not construct an inner-product-space instance on im r.
+
+The supplied H and h are hypotheses, **not** a derived GU positive state or a construction of complex GNS. The zero-space case is allowed and cannot count as a nontrivial physical state. No Hilbert completion, closability, PDE-domain invariance, conservation, branch membership or boundary realization follows from these statements alone. The earlier connection-sharp exclusion remains unchanged.
+
+Two further reusable lemmas compose domain guarantees and transport an invariant subspace **given** intertwining and invariance. They do not assert trajectory existence, nonempty domains for every parameter, or native John preservation.
+
+### Fixed controls and reuse boundary
+
+The [replay harness](../tests/program-focus/state_interface_lean_pilot.py) implements exact rational fixtures, frozen before evaluation:
+
+| Fixture | Descent | Faithful pairing transfer | Boundary isotropy | Image invariant |
+|---|---|---|---|---|
+| r(x,y)=(x,0), h(x,y)=x; zero generator | pass | pass | pass | pass |
+| h=r=0 (zero-space control) | pass | pass, vacuously | pass | pass |
+| r=0 with the same h | pass | fail | pass | pass |
+| r(x,y)=(y,0) with the same h | fail | fail | pass | pass |
+| r=h=identity, standard symplectic plane | pass | pass | fail | pass |
+| Faithful line, generator swaps coordinates | pass | pass | pass | fail |
+| Faithful line, identity generator | pass | pass | pass | pass, but pairing not conserved |
+| Equivalent scaling r(x,y)=(2x,0) | pass | pass | pass | pass |
+
+For the scaling control the inherited form changes to one-quarter of the ambient Euclidean form on the line; blindly retaining the latter would test a different pairing. The growth control has KᵀP+PK=2P≠0 despite invariance and intertwining. These are illustrative finite counterexamples, not exclusions of native GU constructions. Isotropy is not maximal/Lagrangian status; a further dimension/radical check and branch test remain required.
+
+The [evidence record](../lab/process/state-interface-lean-pilot.json) binds the exact Lean source, checker, contract document, toolchain and dependency manifest. Replay recompiles all seven declarations and checks their axiom reports; it rejects changed source or weakened contract fingerprints. It rechecks input hashes after compilation to reject mid-run drift. This prevents accidental stale reuse, not malicious rewriting of both code and evidence or an independent audit of cached Mathlib binaries. The allowed dependencies are propext, Classical.choice and Quot.sound; no additional axiom or sorry is admitted.
+
+```sh
+python tests/program-focus/state_interface_lean_pilot.py --check lab/process/state-interface-lean-pilot.json
+```
+
+Use a Python environment with SymPy and the pinned Lean/mathlib project. An isolated worktree may supply `--lean-project <matching-cached-checkout>`; toolchain and dependency manifest must match. Regeneration is explicit via `--write`, never automatic acceptance of changed evidence. Source review and native mathematical/physical transfer remain separate acceptance obligations.
+
+### Process comparison and disposition
+
+LITERATURE comparator: [FormalGen](https://arxiv.org/abs/2611.41809), [verification implementation](https://github.com/lamm-mit/FormalGen/blob/main/formalgen/verification.py), and [fault-injection benchmark](https://github.com/lamm-mit/FormalGen/blob/main/benchmark/mutation_benchmark.py), inspected 2026-12-08. The pilot is an original implementation using Mathlib; no FormalGen code is imported. It reuses existing quotient theorems rather than adding categorical scaffolding solely to increase proof counts. No measured speedup or new mathematical novelty is claimed.
+
+**UNDETERMINED:** the native common representation and physical positivity/current remain unbuilt. No scientific hypothesis is tested here, so no new forecast, scientific attempt, packet wave or bet credit is recorded. C stays1/3, B3/3, count303; the next regular slot remains LC. SOURCE adjudication, grades, budgets, governance and priorities are unchanged. [Internal review](../lab/process/hostile-reviews/state-interface-lean-pilot-2026-12-08.md).
