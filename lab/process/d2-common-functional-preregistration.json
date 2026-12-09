@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "basis": "12aba7c712c7430f3b094e3fc63396652b6db65a",
+  "registered_at": "2026-12-09T00:41:40.513427+00:00",
+  "candidate_id": "D-candidate-1",
+  "status": "preregistered",
+  "tier": "T2",
+  "program_target": "LB-CLASS physical-state requirements",
+  "claim_ceiling": "conditional local variational construction; no physical adoption or SOURCE transfer",
+  "functional": "S_D=Sw[g,epsilon,varpi]+Re integral_Omega rho0 barChi D[g,varpi]Chi dmu_G; epsilon=1 local gauge; Sw unchanged",
+  "geometry": "G_g=y(dx,dx)+K_y(dy-C(Gamma_g)y dx,dy-C(Gamma_g)y dx), K_y(v,w)=tr(y^-1v y^-1w)-tr(y^-1v)tr(y^-1w)/2; H from Gamma_g; N vertical; split connection PH nablaLC PH+PN nablaLC PN",
+  "fermion_connection": "A_F=spin(nabla_split)+varpi; boson A=A0[g]+varpi, A0=spin(nablaLC). The geometry-dependent offset spin(B_split) is explicit, not a proved source equality.",
+  "fermion_operator": {
+    "NW": "Phi0 d_AF, Phi0=C-1/2 J Gamma C",
+    "NE": "d_AF",
+    "SW": "-delta_AF,f0",
+    "SE": "-11/12 slash_AF"
+  },
+  "density": "f0=1/2 log|det g|-1/2 log|det y|; rho0=exp(f0), fermion term only; dmu_G ambient native volume. barChi is an independent ordinary dual row (not already density-valued).",
+  "reference": "held flat g=eta at y=g, varpi=0 for coefficient authentication only; own-wedge stationary varpi_star(kappa) distinct and not presumed full primitive metric solution",
+  "domain": "Smooth histories on a fixed compact nonnull coordinate regulator, time[0,1], auxiliary normal H6 comparison. All variations compactly supported in its interior. Histories need not have compact support. This is a local variational test core, not a closed generator.",
+  "boundary_preparation": "For the local variational problem all external traces of variations vanish; no boundary counterterm. Initial fermion and independent terminal dual data are free named inputs, not future-selected. A maximal physical boundary trace law and solution map are explicitly unprovided, not replaced by all-zero histories.",
+  "state_representation": "Independent complex coefficient fields, Re bilinear functional; no positive physical state, no physical adjoint or star fixed. E2 must declare star before positivity.",
+  "choices": {
+    "conditional_premises": [
+      "Own-wedge bosonic member retained",
+      "Geometric split offset in fermion connection",
+      "Completed SE=-11/12 and K95 SW sign",
+      "Determinant weight rho0 in fermion term only",
+      "Independent bars with real bilinear density",
+      "Fixed regulator and compact interior variation core"
+    ],
+    "physical_adoptions": 0,
+    "independent_minimum_choice_count": "UNDETERMINED; listed premises not automatically independent",
+    "no_tuning": true,
+    "max_candidates": 1
+  },
+  "fixed_tests": [
+    "Derive all14 raw symbols from exterior contraction, not copying qraw",
+    "Authenticate all shape-lower coefficients at held reference",
+    "Differentiate connection insertion including NW NE SW SE; test same-action mixed variations and scalar-column channel extraction",
+    "Derive metric Frechet differential including density, G/H/Phi/Hodge/Clifford/reference/split offset; check fixed-fibre versus moving-section determinant derivatives",
+    "Retain formal independent-dual Green identity and boundary flux; do not demand sharp selfadjointness",
+    "Track varpi_star versus varpi0 and perturbative response order before any coupled spectrum"
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Full declared coupled model satisfies D original descent, boundary maximality, branch, second-order and current obligations",
+    "RULED OUT": "Explicit failing identity for this candidate only, requires T1 acceptance for kill",
+    "UNDETERMINED": "Partial local identities supplied but exact remaining joint realization or background/domain input named"
+  },
+  "stability_outcomes": "ESTABLISHED=persistent instability with native backreaction and controlled remainder; RULED OUT=certified stabilization in class; UNDETERMINED=not supplied or uncomputed coupled spectrum",
+  "spectral_target": "Reuse Packet D [.01,.1], t[0,1], full harmonics/lower terms and contour/resolvent criterion. No spectrum computed without common closed realization.",
+  "stage_accounting": "One new D2 scientific attempt, not D1 rescore; D2/3 after result; E1/2 and D3 unrun",
+  "reuse": [
+    "docs/gu-action-reconstruction-2026-12-03.md",
+    "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+    "explorations/conditional-build/metric-vertex-2026-12-04.md",
+    "explorations/conditional-build/metric-response-bilinear-2026-12-04.md"
+  ],
+  "timing_note": "Analytic setup and read-only specialist choice review precede this registration; no candidate probe outcomes computed."
+}

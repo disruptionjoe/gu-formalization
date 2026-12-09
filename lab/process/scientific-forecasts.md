@@ -2,7 +2,7 @@
 
 Process only. No scientific grade, source verdict or posterior probability of GU follows. JSON is the sole editable ledger; regenerate this view.
 
-Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
+Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
 
 | Requirement | Historical report attempts | New registered attempts | Total including undocumented/older attempts |
 |---|---:|---:|---|
@@ -29,7 +29,7 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |scalaron-comparator|0|1|UNDETERMINED|
 |physical-state-constraint-analogue|0|1|UNDETERMINED|
 |physical-observable-detection|0|3|UNDETERMINED|
-|quantitative-coefficient-readout|0|1|UNDETERMINED|
+|quantitative-coefficient-readout|0|2|UNDETERMINED|
 |boundary-admission-boundary-rank|0|1|UNDETERMINED|
 |boundary-admission-principal-graph|0|1|UNDETERMINED|
 |boundary-admission-lower-transfer|0|1|UNDETERMINED|
@@ -44,6 +44,22 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |selection-music|0|1|UNDETERMINED|
 |mass-gap-lattice-growth|0|1|UNDETERMINED|
 |john-omitted-order|0|1|UNDETERMINED|
+|native-forced-descriptor-domain|0|5|UNDETERMINED|
+|cw-packet-domain-transfer|0|2|UNDETERMINED|
+|cw-section-budget|0|2|UNDETERMINED|
+|cw-time-budget|0|2|UNDETERMINED|
+|source-selection-rule|1|1|UNDETERMINED|
+|printed-lattice-forcing|1|1|UNDETERMINED|
+|native-full-spectrum-transfer|1|1|UNDETERMINED|
+|state-trace-representation|1|1|UNDETERMINED|
+|native-john-periodic-profile|1|1|UNDETERMINED|
+|connection-sharp-observable-state|1|1|UNDETERMINED|
+|coupled-common-model|0|2|UNDETERMINED|
+|coupled-backreaction-stability|0|1|UNDETERMINED|
+|action-derived-observable-algebra|0|1|UNDETERMINED|
+|external-datum-cost-aid|0|1|UNDETERMINED|
+|cosmology-tensor-taylor|0|1|UNDETERMINED|
+|stationary-coefficient-probability|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -111,6 +127,38 @@ Historical inventory: **51 committed report attempts**, December1–3 at `7dfd60
 |john-feedback-certification-2026-12-05|prospective_exploratory|UNDETERMINED / 0.5|ESTABLISHED|0.555000|
 |john-finite-coupling-2026-12-05|prospective_exploratory|UNDETERMINED / 0.45|UNDETERMINED|0.485000|
 |john-omitted-order-2026-12-05|prospective_exploratory|UNDETERMINED / 0.75|UNDETERMINED|0.095000|
+|john-transfer-domain-2026-12-07|prospective_exploratory|ESTABLISHED / 0.65|ESTABLISHED|0.195000|
+|cosmology-tensor-error-2026-12-07|prospective_exploratory|ESTABLISHED / 0.65|ESTABLISHED|0.195000|
+|john-transfer-bounds-2026-12-07|prospective_exploratory|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
+|john-transfer-growth-2026-12-07|prospective_exploratory|ESTABLISHED / 0.6|ESTABLISHED|0.260000|
+|record-horizon-2026-12-07|prospective_exploratory|RULED OUT / 0.65|RULED OUT|0.185000|
+|lattice-evolution-2026-12-07|prospective_exploratory|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
+|forced-descriptor-2026-12-07|prospective_exploratory|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
+|forced-descriptor-2026-12-07-source|prospective_exploratory|ESTABLISHED / 0.5|ESTABLISHED|0.375000|
+|source-image-2026-12-08|prospective_exploratory|ESTABLISHED / 0.6|RULED OUT|0.860000|
+|mean-source-2026-12-08|prospective_exploratory|ESTABLISHED / 0.8|ESTABLISHED|0.065000|
+|mean-source-2026-12-08-jet|prospective_exploratory|ESTABLISHED / 0.6|ESTABLISHED|0.245000|
+|cw-finite-window-2026-12-08|prospective_exploratory|ESTABLISHED / 0.8|ESTABLISHED|0.065000|
+|cw-packet-transfer-2026-12-08|prospective_exploratory|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
+|cw-packet-transfer-2026-12-08-cost|prospective_exploratory|ESTABLISHED / 0.9|ESTABLISHED|0.016800|
+|cw-section-budget-2026-12-08|prospective_exploratory|ESTABLISHED / 0.85|ESTABLISHED|0.037800|
+|cw-section-budget-2026-12-08-regularity|prospective_exploratory|ESTABLISHED / 0.95|ESTABLISHED|0.004200|
+|cw-time-budget-2026-12-08|prospective_exploratory|ESTABLISHED / 0.8|pending|unscored|
+|cw-time-budget-2026-12-08-regularity|prospective_exploratory|ESTABLISHED / 0.85|pending|unscored|
+|source-selection-rule-2026-12-08|prospective_exploratory|ESTABLISHED / 0.6|UNDETERMINED|0.720000|
+|bet-mass-gap-forced-lattice-2026-12-08|prospective_exploratory|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
+|finite-strength-stability-dispatch-2026-12-08|prospective_exploratory|ESTABLISHED / 0.45|UNDETERMINED|0.585000|
+|state-trace-domain-dispatch-2026-12-08|prospective_exploratory|ESTABLISHED / 0.6|UNDETERMINED|0.860000|
+|john-profile-validation-2026-12-08|prospective_exploratory|UNDETERMINED / 0.55|UNDETERMINED|0.365000|
+|connection-sharp-state-2026-12-08|prospective_exploratory|RULED OUT / 0.94|RULED OUT|0.006200|
+|packet-d-common-model-2026-12-08|prospective_dispatch|UNDETERMINED / 0.75|UNDETERMINED|0.095000|
+|packet-d-backreaction-stability-2026-12-08|prospective_dispatch|UNDETERMINED / 0.45|UNDETERMINED|0.485000|
+|packet-e-derived-algebra-2026-12-08|prospective_dispatch|UNDETERMINED / 0.65|UNDETERMINED|0.185000|
+|packet-f-datum-table-2026-12-08|prospective_process|ESTABLISHED / 0.7|ESTABLISHED|0.180000|
+|cosmology-tensor-taylor-2026-12-08|prospective|ESTABLISHED / 0.7|ESTABLISHED|0.155000|
+|invariant-measure-2026-12-08|prospective|RULED OUT / 0.85|RULED OUT|0.035000|
+|d2-common-model-2026-12-08|prospective|UNDETERMINED / 0.75|pending|unscored|
+|d2-coupled-stability-2026-12-08|prospective|UNDETERMINED / 0.45|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

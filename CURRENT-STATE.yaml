@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: bfc88678ca03da6f3effe4c53edfb1f4e6fbd30e
+revision_basis: 12aba7c712c7430f3b094e3fc63396652b6db65a
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
