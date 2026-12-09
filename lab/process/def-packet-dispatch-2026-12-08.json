@@ -81,7 +81,7 @@
   "current_continuation": {
     "authority": "joe_direct_chat_2026_12_08_scoped_DE_exception_go",
     "basis": "bfc88678ca03da6f3effe4c53edfb1f4e6fbd30e",
-    "status": "authorized_not_instantiated",
+    "status": "D2_local_instantiated_full_realization_undetermined",
     "order": [
       "D2",
       "E2",
@@ -90,6 +90,18 @@
     "max_candidates": 1,
     "candidate_family": "S_w + S_F as declared in Packet D",
     "control_owner": "CURRENT-STATE.yaml#program_focus.conditional_construction_exception",
-    "note": "Prior dispatch/protected fields above are historical snapshots, unchanged. Current scientific counter305; no scientific or packet credit for this process amendment. F complete; budgets and paused main schedules unchanged."
+    "note": "D1/protected fields remain historical snapshots. D2/3 now used, E1/2 unchanged; counter306. Next E2, then conditionalD3. No cap reset, physical adoption or automation change."
+  },
+  "D2": {
+    "outcome": "UNDETERMINED",
+    "stability": "UNDETERMINED",
+    "logical_stages_used": 2,
+    "cap": 3,
+    "computational_waves": 1,
+    "candidate": "D-candidate-1",
+    "report": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+    "local_results": "operator, sources and inherited stationary branch ESTABLISHED; raw leading scalar correction -55/kappa",
+    "gap": "UNDETERMINED; physical state/star and maximal boundary/closed evolution domain unprovided",
+    "next": "E2 on exactly this functional; D3 only after compatible state/domain realization"
   }
 }

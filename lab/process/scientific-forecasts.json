@@ -4869,12 +4869,12 @@
       "attempt_id": "d2-common-functional-2026-12-08",
       "source": "lab/process/d2-common-functional-preregistration.json",
       "recorded_at": "2026-12-09T00:41:40.513427+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.095,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_scoped_local_progress",
       "attempt_count_at_registration": 2,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
       "statement": "One declared D-candidate-1 meets full common model compatibility",
       "condition": "Single frozen completion; no post-result changes; local core not a physical boundary law.",
       "forecast": {
@@ -4900,7 +4900,7 @@
       "registered_at": "2026-12-09T00:41:40.513427+00:00",
       "attempt_count": 2,
       "attempt_scope": "Second D logical stage, new scientific attempt; two correlated forecasts of same construction. Historical broader cumulative total UNDETERMINED.",
-      "resolution_scope": "Model and coupled stability distinct; local variational passes alone do not resolve either."
+      "resolution_scope": "D2 local action and sources established; full model and backreacted stability U. No D1 rescore; no GU posterior update."
     },
     {
       "id": "d2-coupled-stability-2026-12-08",
@@ -4909,12 +4909,12 @@
       "attempt_id": "d2-common-functional-2026-12-08",
       "source": "lab/process/d2-common-functional-preregistration.json",
       "recorded_at": "2026-12-09T00:41:40.513427+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.4850000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_scoped_local_progress",
       "attempt_count_at_registration": 2,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
       "statement": "Instability persists with backreaction in declared D-candidate-1",
       "condition": "Single frozen completion; no post-result changes; local core not a physical boundary law.",
       "forecast": {
@@ -4940,7 +4940,7 @@
       "registered_at": "2026-12-09T00:41:40.513427+00:00",
       "attempt_count": 2,
       "attempt_scope": "Second D logical stage, new scientific attempt; two correlated forecasts of same construction. Historical broader cumulative total UNDETERMINED.",
-      "resolution_scope": "Model and coupled stability distinct; local variational passes alone do not resolve either."
+      "resolution_scope": "D2 local action and sources established; full model and backreacted stability U. No D1 rescore; no GU posterior update."
     }
   ],
   "abandoned_attempts": [],

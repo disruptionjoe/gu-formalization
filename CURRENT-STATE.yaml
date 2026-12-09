@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 12aba7c712c7430f3b094e3fc63396652b6db65a
+revision_basis: 08052db4cbf8cbf06e650743bbdac57d66894f72
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -35,11 +35,11 @@ program_focus:
   priority_packet_selection:
     slots: B-lane slots only; run_selection rules 1 and 2 remain prior.
     order: >-
-      Joe2026-12-08 scoped D/E construction Go: next D2 same-action functional,
-      held-operator and feedback compatibility; then E2 derived observable
-      algebra/star and positive-state descent; then D3 finite-strength coupled
+      Joe2026-12-08 scoped D/E construction Go: D2 local functional/operator and
+      source test completed, full realization UNDETERMINED (d2-common-functional).
+      Next E2 derived observable algebra/star and positive-state descent; then D3 finite-strength coupled
       stability only if the preceding interfaces pass and its named gap is
-      supplied. D1/3 and E1/2 remain used; F1/1 complete, reference only.
+      supplied. D2/3 and E1/2 now used; F1/1 complete, reference only.
       Bank work alongside never ahead. Tier1 completion and LC precedence remain
       unchanged. A2/2 and B3/3 stay exhausted; C1/3 unchanged, no double counting.
       Use conditional_construction_exception for one declared GU* candidate;
@@ -83,7 +83,7 @@ program_focus:
     categories, path-integral or anomaly-inflow arguments) or move to another cell.
   conditional_construction_exception:
     authority: joe_direct_chat_2026_12_08_scoped_DE_exception_go
-    status: authorized_not_instantiated
+    status: instantiated_local_D2_full_realization_undetermined
     scope: D/E only, LB-CLASS physical-state requirements, held GU* K95
     candidate_family: S_w[q] + S_F[q,barChi,Chi] from docs/gu-action-reconstruction-2026-12-03.md section 2
     max_candidates: 1

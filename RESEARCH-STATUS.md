@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — D2 local common functional and branch insertion
+
+[D2 result](explorations/conditional-build/d2-common-functional-2026-12-08.md): ESTABLISHED local declared Sw+SF, all14 principal/lower authentication and same-action source maps; inherited local large-|kappa| zero-matter branch survives with raw scalar correction -55/kappa+O(kappa^-2). Full physical model and coupled stability UNDETERMINED. Exact exterior/Clifford and variational controls, independent internal T2 review. Compact interior variations are not a maximal Lagrangian boundary law; no frozen spectrum is relabeled backreacted. D2/3 used, E1/2 unchanged, counter305→306 and LB184→185. Forecasts U,.095/.485 (one new D2 attempt, two correlated forecasts). SOURCE/ledger grades/pillars/physical adoption, bets and schedules unchanged. Requirements(i)–(iii) remain separate.
+
 ## 2026-12-08 — Due LC Taylor remainder and stationary-measure diagnostic
 
 [LC result](explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md): ESTABLISHED uniform full second-order waveform error2275/8 |epsilon|³+9000001/3200000 epsilon⁴ on the owned leading-model interval. Tensor truncation is quartic; the inherited cubic background error dominates. No full14D or physical cosmology claim.

@@ -9289,6 +9289,36 @@
       "reopen_condition_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "No SOURCE/cell/ledger promotion; physical action/state/current bridge remains unbuilt."
+    },
+    {
+      "id": "d2-common-functional-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "tested_statement": "ESTABLISHED local declared Sw+SF, all14 principal/lower authentication and same-action source maps; inherited local large-|kappa| zero-matter branch survives with raw scalar correction -55/kappa+O(kappa^-2). Full physical model and coupled stability UNDETERMINED.",
+      "signature": {
+        "object": "D-candidate-1 local common functional",
+        "carrier": "K95 E1920 plus primitive g,varpi; independent bars",
+        "convention": "Split offset, determinant fermion weight, own-wedge unchanged",
+        "class": "Fixed nonnull product regulator, compact variations; inherited large-|kappa| stationary branch",
+        "premises": [
+          "lab/process/d2-common-functional-preregistration.json",
+          "docs/gu-action-reconstruction-2026-12-03.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/d2-common-functional.json",
+      "source_bridge_ref": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/d2-common-functional-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_common_functional_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "Conditional local functional; no closed physical state/boundary or backreacted stability."
     }
   ]
 }

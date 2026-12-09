@@ -157,8 +157,8 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |packet-f-datum-table-2026-12-08|prospective_process|ESTABLISHED / 0.7|ESTABLISHED|0.180000|
 |cosmology-tensor-taylor-2026-12-08|prospective|ESTABLISHED / 0.7|ESTABLISHED|0.155000|
 |invariant-measure-2026-12-08|prospective|RULED OUT / 0.85|RULED OUT|0.035000|
-|d2-common-model-2026-12-08|prospective|UNDETERMINED / 0.75|pending|unscored|
-|d2-coupled-stability-2026-12-08|prospective|UNDETERMINED / 0.45|pending|unscored|
+|d2-common-model-2026-12-08|prospective|UNDETERMINED / 0.75|UNDETERMINED|0.095000|
+|d2-coupled-stability-2026-12-08|prospective|UNDETERMINED / 0.45|UNDETERMINED|0.485000|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

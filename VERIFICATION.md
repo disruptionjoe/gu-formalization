@@ -17,6 +17,12 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — D2 local common functional and branch insertion
+
+[D2 result](explorations/conditional-build/d2-common-functional-2026-12-08.md): ESTABLISHED local declared Sw+SF, all14 principal/lower authentication and same-action source maps; inherited local large-|kappa| zero-matter branch survives with raw scalar correction -55/kappa+O(kappa^-2). Full physical model and coupled stability UNDETERMINED. Exact exterior/Clifford and variational controls, independent internal T2 review. Compact interior variations are not a maximal Lagrangian boundary law; no frozen spectrum is relabeled backreacted. D2/3 used, E1/2 unchanged, counter305→306 and LB184→185. Forecasts U,.095/.485 (one new D2 attempt, two correlated forecasts). SOURCE/ledger grades/pillars/physical adoption, bets and schedules unchanged. Requirements(i)–(iii) remain separate.
+
+Verification: 72 grouped exact checks pass, including all 1,274 bivector connection channels and the full-carrier branch insertion. Internal T2 specialist review accepted the scoped result. Program-focus, conditional-evidence, routing-link, public-path, frontmatter and whitespace checks pass. The global typed-carrier audit retains four unchanged inherited errors; source routing retains five inherited unclassified items. The two new forecasts validate; four historical requirement IDs remain unregistered. No fully green repository claim is made. The protected frontmatter population is refreshed for the two new role-typed notes only.
+
 ## 2026-12-08 — Due LC Taylor remainder and stationary-measure diagnostic
 
 [LC result](explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md): ESTABLISHED uniform full second-order waveform error2275/8 |epsilon|³+9000001/3200000 epsilon⁴ on the owned leading-model interval. Tensor truncation is quartic; the inherited cubic background error dominates. No full14D or physical cosmology claim.
