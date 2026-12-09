@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-08 — Coupled local graph tangency and boundary repair limit
+
+[Result](explorations/conditional-build/coupled-local-tangency-2026-12-08.md): RULED OUT smooth pointwise full-carrier positive-current graphs through zero matter retaining unrestricted interior first jets. Native negative squares obstruct tangency; smooth sourced feedback and external boundary terms retaining those jets cannot repair the linear condition. Constrained/nonlocal realization and backreacted stability remain UNDETERMINED. 53 exact checks and scoped Lean core pass; two specialist reviews and hostile review accept after C1/C2 amplitude regularity clarification. Forecast RULED OUT, Brier .035, coupled-local-positive-graph attempt1. Counter310→311; LB188→189. Next ordinary LC slot remains due; D2/3, E2/2 and all caps unchanged. No physical adoption or priority change.
+
 ## 2026-12-08 — Faithful reduction class and uniform positive control
 
 [Result](explorations/conditional-build/faithful-reduction-2026-12-08.md): ESTABLISHED all-real-linear finite graph classification: invariant bulk faithfulness iff skew part invertible; same full graph Lagrangian iff skew part zero, so their joint class is RULED OUT. Finite positive faithful controls survive with separate endpoint data; transported positivity does not bound growth without uniform coercivity. Native coupled realization UNDETERMINED. All-m proof with27 exact controls and scoped Lean scalar core, two specialist reviews and hostile review. Corrected Hamiltonian sign and fixed-versus-moving embedding scope before acceptance. Counter309→310; LB187→188. Forecast E,.065, registered variational-faithfulness attempt2; no GU posterior or native-realization score. D2/3 and E2/2 unchanged; SOURCE/grades/priority/physical choices unchanged.

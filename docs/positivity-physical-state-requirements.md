@@ -9,6 +9,12 @@ created: '2026-12-03'
 
 Living owner synthesis, not a new ledger. K95 conditional-build evidence; SOURCE and K77 remain separate. Factory [positivity intake](https://github.com/disruptionjoe/drafting-factory/blob/2c1763b601d97618c91c1c1c6f2dd0c615b75ec1/production/gu-positivity-requirements/INTAKE.md) may reuse this with its precise scopes. No physical rule adopted.
 
+## 2026-12-08 — Local coupled state graphs require a restricted domain
+
+[Coupled tangency](../explorations/conditional-build/coupled-local-tangency-2026-12-08.md) is RULED OUT for smooth pointwise full-carrier state graphs through zero matter with positive-definite quadratic current and unrestricted interior fermion tangent jets on unchanged D2. The necessary principal intertwining forces a positive symmetrizer, contradicting native tilt/trace negative squares. Smooth sourced backreaction and external boundary corrections retaining those jets cannot cancel this linear obstruction. This is a coupled applicability result for the existing symbol theorem, not a new independent instability result.
+
+Constrained jets, derivative/nonlocal state relations, degenerate quadratic currents and different backgrounds remain UNDETERMINED. The next informative object is a specified admitted domain that removes the offending jets and survives the same coupled evolution. Full boundary realization, physical adjoint and finite-strength backreacted stability are not supplied by this result. Requirements(i)–(iii), D/E caps and physical-choice budget remain unchanged.
+
 ## 2026-12-08 — Bulk reduction, endpoint polarization and uniform control
 
 [Real-linear classification](../explorations/conditional-build/faithful-reduction-2026-12-08.md) proves an exact empty intersection for one full invariant graph used both as faithful bulk phase space and Lagrangian endpoint polarization. It does not exclude separate endpoint data on a symplectic bulk reduction. Stable finite positive faithful controls exist; moving positive conserved forms also exist for unstable finite flows, but cannot maintain a uniform lower coercivity bound when evolution is unbounded. These are coefficient-level statements, not physical energy or a second native candidate.

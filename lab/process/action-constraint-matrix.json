@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 188,
+      "runs": 189,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 310,
+    "count": 311,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4668,6 +4668,17 @@
       "selection": "New class-level variational successor; no due LC, D3 gated and E exhausted. No cap reset or physical adoption.",
       "actual_delta": "ESTABLISHED all-real-linear finite graph classification: invariant bulk faithfulness iff skew part invertible; same full graph Lagrangian iff skew part zero, so their joint class is RULED OUT. Finite positive faithful controls survive with separate endpoint data; transported positivity does not bound growth without uniform coercivity. Native coupled realization UNDETERMINED.",
       "effect": "One scientific attempt, three linked finite classification arcs; no scientific cell/SOURCE/grade/priority/bet change."
+    },
+    {
+      "date": "2026-12-08",
+      "authority": "joe_direct_chat_go_after_faithful_reduction",
+      "item": "coupled-local-tangency-2026-12-08",
+      "counter_before": 310,
+      "counter_after": 311,
+      "lane": "LB-CLASS",
+      "selection": "Bounded coupled tangency successor on unchanged D2; no due LC displaced, D3 gated and E exhausted.",
+      "actual_delta": "RULED OUT smooth pointwise full-carrier positive-current graphs through zero matter retaining unrestricted interior first jets. Native negative squares obstruct tangency; smooth sourced feedback and external boundary terms retaining those jets cannot repair the linear condition. Constrained/nonlocal realization and backreacted stability remain UNDETERMINED.",
+      "effect": "One scientific attempt; no scientific cell, SOURCE, grade, priority, bet, cap or physical adoption change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

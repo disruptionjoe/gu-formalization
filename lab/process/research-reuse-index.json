@@ -9441,6 +9441,36 @@
       "reopen_condition_ref": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "Same full real-linear invariant graph only; separate endpoint laws and physical PDE reductions not excluded. No second D candidate."
+    },
+    {
+      "id": "coupled-local-tangency-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "tested_statement": "RULED OUT smooth pointwise full-carrier positive-current graphs through zero matter retaining unrestricted interior first jets. Native negative squares obstruct tangency; smooth sourced feedback and external boundary terms retaining those jets cannot repair the linear condition. Constrained/nonlocal realization and backreacted stability remain UNDETERMINED.",
+      "signature": {
+        "object": "Coupled local positive-current graph tangency",
+        "carrier": "Realification of commuting E1920 plus independent dual and unchanged D2 bosons",
+        "convention": "Normalized primal/dual PDE; H=symmetric part of D_x F at zero matter",
+        "class": "C2 pointwise graph, F(q,0)=0, H positive definite; unrestricted interior fermion tangent jets",
+        "premises": [
+          "lab/process/coupled-local-tangency-preregistration.json",
+          "explorations/conditional-build/d2-common-functional-2026-12-08.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/coupled-local-tangency-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/coupled-local-tangency-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/coupled_local_tangency_probe.py",
+        "Lean/GUFormalization/CoupledLocalTangency.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "Smooth pointwise graph with nondegenerate positive quadratic current and unrestricted interior first jets only. Reuses symbol obstruction; new nonlinear coupled applicability and boundary placement, not spectral instability."
     }
   ]
 }
