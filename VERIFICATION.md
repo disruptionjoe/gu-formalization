@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-09 — Owned John kernel: domain failure, interaction survivor
+
+[Result](explorations/conditional-build/kernel-preservation-2026-12-09.md): RULED OUT unrestricted ambient preservation and nonzero ambient Lebesgue-L2 persistence of the fixed owned John kernel K: exact leakage forces k6=k7=0. ESTABLISHED preservation with nonzero internal action under all three owned quadratic corrections. Surviving tilt/trace principal squares still exclude a positive local symmetrizer; physical domain/current remains UNDETERMINED. Exact native replay and five limited Lean cores pass; internal T1 review distinguishes tempered Fourier distributions from arbitrary distributions. First-order annihilation does not extend to zero quadratic internal action. The base-only model is not excluded. Forecast RULED OUT scores .135, first registered full-ambient/quadratic test of this K. Counter314→315; LB191→192; LC is next under unchanged cadence. D/E, bets, SOURCE, grades, priorities and physical choices unchanged.
+
 ## 2026-12-08 — Native John support-orbit exclusion
 
 [Result](explorations/conditional-build/john-support-orbits-2026-12-08.md): RULED OUT nonzero fixed full-polarization ambient Fourier support inside the real-principal cone invariant under two declared native John shifts. Individually strict-CW modes have nonzero vertices and combined spatial square-12; polarized/moving/joint-selected domains and physical backreaction remain UNDETERMINED.35 exact native/algebra controls and five limited Lean cores pass; two specialists and hostile review accept. Primary-minus reality is freshly checked for both modes. Support iteration is not a claim that one trajectory excites its entire orbit; the base-only projection has square+4. Forecast RULED OUT scores .035, first registered support-orbit attempt. Counter313→314; LB190→191. Bets, D/E caps, SOURCE/grades/priorities and physical choices unchanged.

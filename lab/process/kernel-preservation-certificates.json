@@ -1,0 +1,459 @@
+{
+  "status": "PASS",
+  "checks": [
+    "JK identity",
+    "only directions6,7 leak",
+    "full lower annihilates K",
+    "slot0 exact leakage",
+    "slot0 square positive away from origin",
+    "compressed principal formula 1",
+    "reduced principal square 1",
+    "compressed principal formula 2",
+    "reduced principal square 2",
+    "compressed principal formula 3",
+    "reduced principal square 3",
+    "compressed principal formula 4",
+    "reduced principal square 4",
+    "compressed principal formula 5",
+    "reduced principal square 5",
+    "compressed principal formula 8",
+    "reduced principal square 8",
+    "compressed principal formula 9",
+    "reduced principal square 9",
+    "compressed principal formula 10",
+    "reduced principal square 10",
+    "compressed principal formula 11",
+    "reduced principal square 11",
+    "compressed principal formula 12",
+    "reduced principal square 12",
+    "compressed principal formula 13",
+    "reduced principal square 13",
+    "K is F invisible",
+    "previous fixed momentum invariant",
+    "previous D squared minus11",
+    "actual quadratic residual 0",
+    "actual quadratic residual 1",
+    "actual quadratic residual 2",
+    "actual vertex preserves K first_real",
+    "actual vertex F response zero first_real",
+    "first annihilates or quadratic acts first_real",
+    "actual vertex preserves K first_imag",
+    "actual vertex F response zero first_imag",
+    "first annihilates or quadratic acts first_imag",
+    "actual vertex preserves K quadratic_0_real",
+    "actual vertex F response zero quadratic_0_real",
+    "first annihilates or quadratic acts quadratic_0_real",
+    "actual vertex preserves K quadratic_0_imag",
+    "actual vertex F response zero quadratic_0_imag",
+    "first annihilates or quadratic acts quadratic_0_imag",
+    "actual vertex preserves K quadratic_1_real",
+    "actual vertex F response zero quadratic_1_real",
+    "first annihilates or quadratic acts quadratic_1_real",
+    "actual vertex preserves K quadratic_1_imag",
+    "actual vertex F response zero quadratic_1_imag",
+    "first annihilates or quadratic acts quadratic_1_imag",
+    "actual vertex preserves K quadratic_2_real",
+    "actual vertex F response zero quadratic_2_real",
+    "first annihilates or quadratic acts quadratic_2_real",
+    "actual vertex preserves K quadratic_2_imag",
+    "actual vertex F response zero quadratic_2_imag",
+    "first annihilates or quadratic acts quadratic_2_imag",
+    "fresh supportmode residual 0",
+    "oneform adapter (64, 128)",
+    "oneform adapter (128, 64)",
+    "oneform adapter (128, 65)",
+    "oneform adapter (64, 129)",
+    "oneform adapter (128, 66)",
+    "oneform adapter (64, 130)",
+    "oneform adapter (128, 68)",
+    "oneform adapter (64, 132)",
+    "oneform adapter (128, 1088)",
+    "oneform adapter (64, 1152)",
+    "oneform adapter (128, 80)",
+    "oneform adapter (64, 144)",
+    "fresh signed supportmode annihilates K (0, 1)",
+    "oneform adapter (64, 128)",
+    "oneform adapter (128, 64)",
+    "oneform adapter (128, 65)",
+    "oneform adapter (64, 129)",
+    "oneform adapter (128, 66)",
+    "oneform adapter (64, 130)",
+    "oneform adapter (128, 68)",
+    "oneform adapter (64, 132)",
+    "oneform adapter (128, 1088)",
+    "oneform adapter (64, 1152)",
+    "oneform adapter (128, 80)",
+    "oneform adapter (64, 144)",
+    "fresh signed supportmode annihilates K (0, -1)",
+    "fresh supportmode residual 1",
+    "oneform adapter (64, 128)",
+    "oneform adapter (128, 64)",
+    "oneform adapter (128, 65)",
+    "oneform adapter (64, 129)",
+    "oneform adapter (128, 66)",
+    "oneform adapter (64, 130)",
+    "oneform adapter (128, 68)",
+    "oneform adapter (64, 132)",
+    "oneform adapter (128, 1088)",
+    "oneform adapter (64, 1152)",
+    "oneform adapter (128, 80)",
+    "oneform adapter (64, 144)",
+    "fresh signed supportmode annihilates K (1, 1)",
+    "oneform adapter (64, 128)",
+    "oneform adapter (128, 64)",
+    "oneform adapter (128, 65)",
+    "oneform adapter (64, 129)",
+    "oneform adapter (128, 66)",
+    "oneform adapter (64, 130)",
+    "oneform adapter (128, 68)",
+    "oneform adapter (64, 132)",
+    "oneform adapter (128, 1088)",
+    "oneform adapter (64, 1152)",
+    "oneform adapter (128, 80)",
+    "oneform adapter (64, 144)",
+    "fresh signed supportmode annihilates K (1, -1)",
+    "independent leakage scalar square"
+  ],
+  "free_leakage": {
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {
+      "(0, 0)": {
+        "64": "1/24"
+      },
+      "(1, 0)": {
+        "67": "1/24"
+      },
+      "(2, 0)": {
+        "69": "1/24"
+      },
+      "(3, 0)": {
+        "73": "1/24"
+      },
+      "(4, 0)": {
+        "81": "1/24"
+      },
+      "(5, 0)": {
+        "97": "1/24"
+      },
+      "(6, 0)": {
+        "1": "-11/6"
+      },
+      "(8, 0)": {
+        "321": "-1/24"
+      },
+      "(9, 0)": {
+        "577": "-1/24"
+      },
+      "(10, 0)": {
+        "1089": "-1/24"
+      },
+      "(11, 0)": {
+        "2113": "-1/24"
+      },
+      "(12, 0)": {
+        "4161": "-1/24"
+      },
+      "(13, 0)": {
+        "8257": "-1/24"
+      },
+      "(14, 0)": {
+        "65": "1/2"
+      }
+    },
+    "7": {
+      "(0, 0)": {
+        "128": "-1/24"
+      },
+      "(1, 0)": {
+        "131": "-1/24"
+      },
+      "(2, 0)": {
+        "133": "-1/24"
+      },
+      "(3, 0)": {
+        "137": "-1/24"
+      },
+      "(4, 0)": {
+        "145": "-1/24"
+      },
+      "(5, 0)": {
+        "161": "-1/24"
+      },
+      "(6, 0)": {
+        "193": "11/12"
+      },
+      "(8, 0)": {
+        "385": "1/24"
+      },
+      "(9, 0)": {
+        "641": "1/24"
+      },
+      "(10, 0)": {
+        "1153": "1/24"
+      },
+      "(11, 0)": {
+        "2177": "1/24"
+      },
+      "(12, 0)": {
+        "4225": "1/24"
+      },
+      "(13, 0)": {
+        "8321": "1/24"
+      },
+      "(14, 0)": {
+        "129": "-1/2"
+      }
+    },
+    "8": {},
+    "9": {},
+    "10": {},
+    "11": {},
+    "12": {},
+    "13": {},
+    "L": {}
+  },
+  "vertices": {
+    "first_real": {
+      "annihilates": true,
+      "preserves": true,
+      "VK": {},
+      "leak": {},
+      "FVK": {},
+      "reduced": {}
+    },
+    "first_imag": {
+      "annihilates": true,
+      "preserves": true,
+      "VK": {},
+      "leak": {},
+      "FVK": {},
+      "reduced": {}
+    },
+    "quadratic_0_real": {
+      "annihilates": false,
+      "preserves": true,
+      "VK": {
+        "(6, 0)": {
+          "65": "-87640/411"
+        },
+        "(7, 0)": {
+          "129": "87640/411"
+        }
+      },
+      "leak": {},
+      "FVK": {},
+      "reduced": {
+        "(0, 0)": {
+          "1": "-87640/411"
+        }
+      }
+    },
+    "quadratic_0_imag": {
+      "annihilates": false,
+      "preserves": true,
+      "VK": {
+        "(6, 0)": {
+          "64": "3640/411",
+          "69": "1820/411",
+          "81": "3640*sqrt(2)/137",
+          "1089": "910*sqrt(2)/411"
+        },
+        "(7, 0)": {
+          "128": "-3640/411",
+          "133": "-1820/411",
+          "145": "-3640*sqrt(2)/137",
+          "1153": "-910*sqrt(2)/411"
+        }
+      },
+      "leak": {},
+      "FVK": {},
+      "reduced": {
+        "(0, 0)": {
+          "0": "-3640/411",
+          "5": "-1820/411",
+          "17": "-3640*sqrt(2)/137",
+          "1025": "910*sqrt(2)/411"
+        }
+      }
+    },
+    "quadratic_1_real": {
+      "annihilates": false,
+      "preserves": true,
+      "VK": {
+        "(6, 0)": {
+          "65": "-2247824/10005"
+        },
+        "(7, 0)": {
+          "129": "2247824/10005"
+        }
+      },
+      "leak": {},
+      "FVK": {},
+      "reduced": {
+        "(0, 0)": {
+          "1": "-2247824/10005"
+        }
+      }
+    },
+    "quadratic_1_imag": {
+      "annihilates": false,
+      "preserves": true,
+      "VK": {
+        "(6, 0)": {
+          "67": "91168/10005",
+          "81": "91168*sqrt(2)/3335",
+          "1089": "22792*sqrt(2)/10005",
+          "69": "45584/10005"
+        },
+        "(7, 0)": {
+          "131": "-91168/10005",
+          "133": "-45584/10005",
+          "145": "-91168*sqrt(2)/3335",
+          "1153": "-22792*sqrt(2)/10005"
+        }
+      },
+      "leak": {},
+      "FVK": {},
+      "reduced": {
+        "(0, 0)": {
+          "3": "-91168/10005",
+          "5": "-45584/10005",
+          "17": "-91168*sqrt(2)/3335",
+          "1025": "22792*sqrt(2)/10005"
+        }
+      }
+    },
+    "quadratic_2_real": {
+      "annihilates": false,
+      "preserves": true,
+      "VK": {
+        "(6, 0)": {
+          "65": "-87640/411"
+        },
+        "(7, 0)": {
+          "129": "87640/411"
+        }
+      },
+      "leak": {},
+      "FVK": {},
+      "reduced": {
+        "(0, 0)": {
+          "1": "-87640/411"
+        }
+      }
+    },
+    "quadratic_2_imag": {
+      "annihilates": false,
+      "preserves": true,
+      "VK": {
+        "(6, 0)": {
+          "64": "3640/411",
+          "69": "-1820/411",
+          "81": "3640*sqrt(2)/137",
+          "1089": "-910*sqrt(2)/411"
+        },
+        "(7, 0)": {
+          "128": "-3640/411",
+          "133": "1820/411",
+          "145": "-3640*sqrt(2)/137",
+          "1153": "910*sqrt(2)/411"
+        }
+      },
+      "leak": {},
+      "FVK": {},
+      "reduced": {
+        "(0, 0)": {
+          "0": "-3640/411",
+          "5": "1820/411",
+          "17": "-3640*sqrt(2)/137",
+          "1025": "-910*sqrt(2)/411"
+        }
+      }
+    }
+  },
+  "compressed_principals": {
+    "1": {
+      "(0, 0)": {
+        "3": "1"
+      }
+    },
+    "2": {
+      "(0, 0)": {
+        "5": "1"
+      }
+    },
+    "3": {
+      "(0, 0)": {
+        "9": "1"
+      }
+    },
+    "4": {
+      "(0, 0)": {
+        "17": "1/2"
+      }
+    },
+    "5": {
+      "(0, 0)": {
+        "33": "1/2"
+      }
+    },
+    "6": {
+      "(0, 0)": {
+        "65": "11/24"
+      }
+    },
+    "7": {
+      "(0, 0)": {
+        "129": "-11/24"
+      }
+    },
+    "8": {
+      "(0, 0)": {
+        "257": "1/6"
+      }
+    },
+    "9": {
+      "(0, 0)": {
+        "513": "1/12"
+      }
+    },
+    "10": {
+      "(0, 0)": {
+        "1025": "-1/2"
+      }
+    },
+    "11": {
+      "(0, 0)": {
+        "2049": "-1/2"
+      }
+    },
+    "12": {
+      "(0, 0)": {
+        "4097": "-1/2"
+      }
+    },
+    "13": {
+      "(0, 0)": {
+        "8193": "-1/4"
+      }
+    }
+  },
+  "slot0_symbol": {
+    "(0, 0)": {
+      "64": "sqrt(2)*k6/24",
+      "128": "-sqrt(2)*k7/24"
+    }
+  },
+  "dependencies": {
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/selection_rule_probe.py": "d665a66ed37dc8f09081d13067b39d12940284d215b7ce8e2ccbc952f7badb84",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/joint_record_transfer_probe.py": "19bff814ee8a29681d8456866513397ac3903c5a253fb9612cee87ad69d10026",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d"
+  }
+}

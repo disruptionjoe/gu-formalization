@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 191,
+      "runs": 192,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 314,
+    "count": 315,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4712,6 +4712,17 @@
       "selection": "Native support-orbit interaction discriminator; counter313 ordinary slot, no LC due or D/E cap reset.",
       "actual_delta": "RULED OUT nonzero fixed full-polarization ambient Fourier support inside the real-principal cone invariant under two declared native John shifts. Individually strict-CW modes have nonzero vertices and combined spatial square-12; polarized/moving/joint-selected domains and physical backreaction remain UNDETERMINED.",
       "effect": "LB190->191; no scientific cell, SOURCE, grade, priority, bet, cap or physical adoption change."
+    },
+    {
+      "date": "2026-12-09",
+      "authority": "joe_direct_chat_go_after_john_support_orbits",
+      "item": "kernel-preservation-2026-12-09",
+      "counter_before": 314,
+      "counter_after": 315,
+      "lane": "LB-CLASS",
+      "selection": "Existing polarized candidate left open by support-orbit theorem; no due LC or D/E dispatch.",
+      "actual_delta": "RULED OUT unrestricted ambient preservation and nonzero ambient Lebesgue-L2 persistence of the fixed owned John kernel K: exact leakage forces k6=k7=0. ESTABLISHED preservation with nonzero internal action under all three owned quadratic corrections. Surviving tilt/trace principal squares still exclude a positive local symmetrizer; physical domain/current remains UNDETERMINED.",
+      "effect": "LB191->192; LC due next315. No cell, SOURCE, grade, priority, bet, cap or physical adoption change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

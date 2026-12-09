@@ -9564,6 +9564,37 @@
       "reopen_condition_ref": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "Fixed full-polarization measurable ambient L2 support, two prescribed native linear John directions; no actual orbit excitation, coupled solution, physical spectrum or base-only exclusion."
+    },
+    {
+      "id": "kernel-preservation-2026-12-09",
+      "kind": "result",
+      "path": "explorations/conditional-build/kernel-preservation-2026-12-09.md",
+      "tested_statement": "RULED OUT unrestricted ambient preservation and nonzero ambient Lebesgue-L2 persistence of the fixed owned John kernel K: exact leakage forces k6=k7=0. ESTABLISHED preservation with nonzero internal action under all three owned quadratic corrections. Surviving tilt/trace principal squares still exclude a positive local symmetrizer; physical domain/current remains UNDETERMINED.",
+      "signature": {
+        "object": "Owned John vertex kernel propagation and quadratic preservation",
+        "carrier": "imK isomorphic to S128 in E1920",
+        "convention": "Kslot6=-gamma6,Kslot7=gamma7; K95 raw Clifford weights; orthonormal Fourier covectors",
+        "class": "Fixed K, full lower ambient propagation, named native John corrections through quadratic order; ambient Lebesgue L2 compared with singular and base-only classes",
+        "premises": [
+          "lab/process/kernel-preservation-preregistration.json",
+          "explorations/conditional-build/selection-rule-2026-12-04.md",
+          "explorations/conditional-build/native-graph-preservation-2026-12-01.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/kernel-preservation-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/kernel-preservation-2026-12-09.md",
+      "certificate_refs": [
+        "lab/process/kernel-preservation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/kernel_preservation_probe.py",
+        "Lean/GUFormalization/KernelPreservation.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/kernel-preservation-2026-12-09.md",
+      "reopen_condition_ref": "explorations/conditional-build/kernel-preservation-2026-12-09.md",
+      "superseded_by": null,
+      "scope_note": "Fixed K full ambient versus base-only domain; named quadratic corrections only. No global physical state, all-readout invisibility, new support-pair quadratic completion or backreacted spectrum."
     }
   ]
 }
