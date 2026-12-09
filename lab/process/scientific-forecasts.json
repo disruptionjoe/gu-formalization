@@ -5038,10 +5038,10 @@
       "source": "lab/process/positive-graph-variation-preregistration.json",
       "recorded_at": "2026-12-09T02:00:58.897644+00:00",
       "registered_at": "2026-12-09T02:00:58.897644+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.03500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_structural_requirement",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
       "statement": "ESTABLISHED structural obstruction if a universal action-pullback identity and explicit off-shell stationary restricted history show bulk variational equivalence fails, with correct boundary-only survivor.",
@@ -5066,7 +5066,8 @@
         "timing": "pre-execution",
         "odds_scope": "Unit placeholders mean no GU posterior update."
       },
-      "attempt_scope": "New structural interface, not additional E wave or physical-state attempt."
+      "attempt_scope": "New structural interface, not additional E wave or physical-state attempt.",
+      "resolution_scope": "Proof of the preregistered structural variational-loss proposition, not positive-state existence. All-time substitution alone excluded; no E2 or SOURCE kill."
     }
   ],
   "abandoned_attempts": [],

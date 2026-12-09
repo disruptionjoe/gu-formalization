@@ -9380,6 +9380,37 @@
       "reopen_condition_ref": "explorations/conditional-build/lc-record-current-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "Fixed record plus independent dual only; physical admitted class and moving-record alternatives untested. Lane-C nonabsorbed."
+    },
+    {
+      "id": "positive-graph-variation-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
+      "tested_statement": "ESTABLISHED generic real-action pullback identity: an all-time transported Hermitian graph leaves only an endpoint action and loses the original first-order Euler equation under restricted variation. Boundary-only polarization and varying first survive; physical realization UNDETERMINED.",
+      "signature": {
+        "object": "Real independent-dual action restricted to a Hermitian graph",
+        "carrier": "Finite complex n>=1 plus independent dual, real phase4n; n1920 conditional application",
+        "convention": "Re p(udot-Lu), p=udagger P, P Hermitian, prescribed background",
+        "class": "Every smooth finite L,P in fixed grammar; compactly supported variations",
+        "premises": [
+          "lab/process/positive-graph-variation-preregistration.json",
+          "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+          "explorations/conditional-build/d2-common-functional-2026-12-08.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/positive-graph-variation-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/positive-graph-variation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/positive_graph_variation_probe.py",
+        "Lean/GUFormalization/PositiveGraphVariation.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "All-time pre-variation graph substitution only; endpoint polarization, varying first and different constrained/quantized theories not excluded."
     }
   ]
 }

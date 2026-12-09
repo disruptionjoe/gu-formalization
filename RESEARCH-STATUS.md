@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — Positive boundary graph versus bulk variation
+
+[Result](explorations/conditional-build/positive-graph-variation-2026-12-08.md): ESTABLISHED generic real-action pullback identity: an all-time transported Hermitian graph leaves only an endpoint action and loses the original first-order Euler equation under restricted variation. Boundary-only polarization and varying first survive; physical realization UNDETERMINED. General-n proof plus30 exact symbolic checks, finite Lean core and T1 internal review. Stable rotation supplies an off-shell stationary history after graph substitution; the effect is not caused by instability. Counter308→309, LB186→187; no bet or D/E credit. Forecast E,.035, attempt1 on variational faithfulness; no GU posterior. SOURCE/grades/priority/adoption unchanged; D3 still gated.
+
 ## 2026-12-08 — LC current descent through the joint record
 
 [Result](explorations/conditional-build/lc-record-current-2026-12-08.md): ESTABLISHED temporal and base principal current-density descent to (eta,Ou) under independent-dual pullback; RULED OUT full fixed O384 cotangent descent on unrestricted E1920 by eight normal fluxes, full lower and actual first/quadratic John defects. Physical admitted-state descent UNDETERMINED. Fixed record plus independent dual, not a physical detector. Exact75-check certificate, generic Lean factorization proof and T1 internal review. Counter307→308; BET-2PLUS1 runs20→21/24, LB counters unchanged. Forecast R,.185, first current-descent attempt. No bet-wide kill, matrix-cell absorption, SOURCE/grade/pillar/adoption or priority change. D3 remains gated on common state/boundary realization; E cap remains exhausted.

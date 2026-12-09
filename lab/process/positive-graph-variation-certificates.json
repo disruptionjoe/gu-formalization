@@ -1,0 +1,68 @@
+{
+  "status": "ESTABLISHED",
+  "claim": "Structural variational-loss theorem for declared real commuting finite coefficient graph substitution; no physical-state exclusion",
+  "checks": 30,
+  "check_names": [
+    "general n2 action identity",
+    "transport residual Hermitian",
+    "Euler equals algebraic residual gradient",
+    "Euler has no velocities",
+    "Euler is realification of minus R u",
+    "real graph canonical potential exact",
+    "real graph symplectic pullback zero",
+    "independent bar yields original primal equation",
+    "independent primal yields original dual equation",
+    "rotation graph transported",
+    "rotation control original off shell",
+    "rotation control restricted density endpoint",
+    "rotation variation fixes both endpoints",
+    "rotation offshell family action constant",
+    "rotation endpoint action nonzero finite",
+    "review control same endpoints as zero solution",
+    "review control off shell despite same endpoints",
+    "review control endpoint action zero",
+    "hyperbolic positive transported graph",
+    "hyperbolic offshell history",
+    "hyperbolic restricted action endpoint",
+    "fixed positive nontransported graph algebraic residual",
+    "compensated joint pullback is bosonic form",
+    "joint symplectic rank2",
+    "fermionic tangent radical 2",
+    "fermionic tangent radical 3",
+    "fermionic tangent radical 4",
+    "fermionic tangent radical 5",
+    "total derivative Euler zero",
+    "full carrier dimension arithmetic"
+  ],
+  "identity": "L_graph = d_t(udagger P u/2) - udagger (Pdot+Ldagger P+P L)u/2",
+  "restricted_equation": "(Pdot+Ldagger P+P L)u=0, no udot",
+  "dimensions": {
+    "n": 1920,
+    "real_full_fermion_phase": 7680,
+    "real_graph": 3840,
+    "graph_symplectic_rank": 0,
+    "graph_radical_dimension": 3840
+  },
+  "control_residuals": {
+    "rotation": [
+      "1",
+      "-t"
+    ],
+    "hyperbolic_constant_history": [
+      "-1",
+      "0"
+    ]
+  },
+  "dependencies": {
+    "tests/program-focus/positive_graph_variation_probe.py": "cd849ef4fa1ba36147c7b43d973b3031925fc0e2243d7b42b9ebe4e938dab7ef",
+    "Lean/GUFormalization/PositiveGraphVariation.lean": "a9e4c45cac695efda50ec66dc4d9864a6942d794a01cc67b23bd60dec0f8a2fe",
+    "lab/process/positive-graph-variation-preregistration.json": "340e1f55da13502ffdab653a3d11b562386dbdbe78fb9c817743936eec5689f5",
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md": "5916f4d106549fc1d50e938e143b42ee08f17a5a1e63a4fa97c3f51f384131e3"
+  },
+  "limits": [
+    "Finite commuting coefficients, not Grassmann/CAR quantization.",
+    "Prescribed background only; coupled q equation and full PDE remain separate.",
+    "Only substitution before variation is excluded as equivalent; endpoint polarization and varying first survive."
+  ]
+}
