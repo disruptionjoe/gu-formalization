@@ -409,8 +409,8 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
-      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -523,7 +523,7 @@
         "adjoint-current"
       ],
       "recorded_expected_delta": "Derive the existing first-order action under the same transported state/bar maps and test whether its correction can be removed by record coordinates.",
-      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -606,7 +606,7 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "Decide whether Q1–Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
+      "recorded_expected_delta": "Decide whether Q1\u2013Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
       "recorded_actual_delta": "Deleting tilt and trace derivatives admits a common principal symmetrizer, but slot deletion is not a quotient and is visible; a native John partner breaks the derivative restriction. No derived proper cone is available. Bending scales the defect; mean-zero bending still has a defect. Dirac priority retained.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
@@ -3310,7 +3310,7 @@
       "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/full-john-preservation-2026-12-04.md",
-      "statement": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+      "statement": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
       "condition": "Wave1 full graph, same real A1 connection, actual quadratic printed equation, central coordinate identity.",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
@@ -3324,7 +3324,7 @@
           "RULED OUT": 1.0,
           "UNDETERMINED": 1.0
         },
-        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
         "provenance": {
           "type": "Lead operational forecast before computation; not GU evidence.",
           "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
@@ -5068,6 +5068,45 @@
       },
       "attempt_scope": "New structural interface, not additional E wave or physical-state attempt.",
       "resolution_scope": "Proof of the preregistered structural variational-loss proposition, not positive-state existence. All-time substitution alone excluded; no E2 or SOURCE kill."
+    },
+    {
+      "id": "faithful-reduction-2026-12-08",
+      "kind": "prospective",
+      "requirement": "positive-graph-variational-faithfulness",
+      "attempt_id": "faithful-reduction-2026-12-08",
+      "source": "lab/process/faithful-reduction-preregistration.json",
+      "recorded_at": "2026-12-09T02:29:15.781964+00:00",
+      "registered_at": "2026-12-09T02:29:15.781964+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "statement": "ESTABLISHED if necessary/sufficient finite graph identities and rank conditions plus exact controls classify faithful invariant graphs and separate boundary polarization from bulk reduction; positive-current control and D2 applicability separately scoped.",
+      "condition": "All finite real m>=1 independent-dual actions integral y^T(xdot-A(t)x), arbitrary smooth real A and real-linear graphs y=B(t)x. Unrestricted coefficient histories, no chosen native physical domain. For K95 reference m=3840 is only a conditional realification.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Bulk variational faithfulness is an extra obligation beyond positive boundary polarization",
+        "provenance": {
+          "type": "Analytic expectation before formal verification; uncalibrated",
+          "ref": "lab/process/faithful-reduction-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "Second registered variational-faithfulness attempt: arbitrary real-linear graphs and uniform-control classification, not repeat of Hermitian-only theorem.",
+      "resolution_scope": "Operational class-classification resolution; analytic expectations informed the design, not a blind test or GU probability."
     }
   ],
   "abandoned_attempts": [],

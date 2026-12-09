@@ -1,0 +1,39 @@
+{
+  "id": "faithful-reduction-2026-12-08",
+  "registered_at": "2026-12-09T02:29:15.781964+00:00",
+  "basis_revision": "b2545eaaf48fdedb53722164bcaf442a4f88e042",
+  "program_target": "LB-CLASS physical-state requirements",
+  "tier": "T1",
+  "class_covered": "All finite real m>=1 independent-dual actions integral y^T(xdot-A(t)x), arbitrary smooth real A and real-linear graphs y=B(t)x. Unrestricted coefficient histories, no chosen native physical domain. For K95 reference m=3840 is only a conditional realification.",
+  "typed_objects": {
+    "carrier": "R^m plus independent dual, phase dimension2m",
+    "action": "unchanged generic real independent-dual first-order grammar",
+    "graph": "all real m by m B=H+K, H symmetric, K skew, not fitted; includes complex Hermitian subfamily",
+    "current": "x^T H x as coefficient pairing, not physical energy",
+    "boundary": "fixed-time canonical form dy wedge dx; endpoint graph versus all-time bulk restriction",
+    "target": "variational faithfulness and joint finite compatibility, not positive physical state"
+  },
+  "owners": [
+    "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md"
+  ],
+  "tests": [
+    "Derive graph Euler equations and symplectic pullback for arbitrary B and its transport residual; classify faithfulness when the graph is invariant, including singular and zero skew part.",
+    "Test whether the same graph can be both a Lagrangian endpoint subspace and a faithful nondegenerate bulk reduction. Compare endpoint-only, vary-first subsidiary selection, constraint quotient and nonlocal prescriptions with explicit missing objects.",
+    "Classify positive conserved quadratic current on stationary and moving graphs; quantify uniform coercivity versus growing evolution. Count free initial matrix data, not minimum physical choice count.",
+    "Use exact generic m2 matrices and m4 rank controls, stable rotation, real hyperbolic pair, nilpotent Jordan control; stable/unstable transported non-Hermitian graphs fixed before testing.",
+    "Type a finite simultaneous witness versus the unchanged D2 coupled field/domain/flux requirements. Derive mixed-coordinate pullback if needed; no new action or physical datum."
+  ],
+  "success": "ESTABLISHED if necessary/sufficient finite graph identities and rank conditions plus exact controls classify faithful invariant graphs and separate boundary polarization from bulk reduction; positive-current control and D2 applicability separately scoped.",
+  "failure": "RULED OUT a proposed class claim only on an exact counterexample within fixed hypotheses; no all-GU implication.",
+  "undetermined": "UNDETERMINED for any unresolved proof or native transfer; name unprovided object once.",
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_scope": "Operational class-classification resolution; analytic expectations informed the design, not a blind test or GU probability.",
+  "packet_effect": "New authorized structural successor; no D/E cap reset, no physical adoption.",
+  "choice_budget_change": 0
+}
