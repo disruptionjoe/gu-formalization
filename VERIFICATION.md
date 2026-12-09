@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — Tensor fate along nonlinear cosmological roll
+
+[Result](explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md): ESTABLISHED invariant growing shear cone on exact nonlinear upper-roll backgrounds, with universal limiting exponent/Hinf=(sqrt273-3)/2 across the owned positive-moment leading action. Scalar rolling does not restore unrestricted linear tensor stability; nonlinear anisotropic and14D fate remain UNDETERMINED. 23 exact identity/control checks and five scoped Lean cores pass; two specialists and hostile review check variational normalization, cone invariance and Riccati trapping. Constant torus anisotropy remains a zero-Weyl control, not automatically pure gauge. Forecast ESTABLISHED scores .065, first registered nonlinear-roll tensor attempt. Counter311→312; COSMOLOGY21→22/24,2remaining; other bets and LB counters unchanged. No D/E wave, SOURCE/grade/priority or physical adoption.
+
 ## 2026-12-08 — Coupled local graph tangency and boundary repair limit
 
 [Result](explorations/conditional-build/coupled-local-tangency-2026-12-08.md): RULED OUT smooth pointwise full-carrier positive-current graphs through zero matter retaining unrestricted interior first jets. Native negative squares obstruct tangency; smooth sourced feedback and external boundary terms retaining those jets cannot repair the linear condition. Constrained/nonlocal realization and backreacted stability remain UNDETERMINED. 53 exact checks and scoped Lean core pass; two specialist reviews and hostile review accept after C1/C2 amplitude regularity clarification. Forecast RULED OUT, Brier .035, coupled-local-positive-graph attempt1. Counter310→311; LB188→189. Next ordinary LC slot remains due; D2/3, E2/2 and all caps unchanged. No physical adoption or priority change.

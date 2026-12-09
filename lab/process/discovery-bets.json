@@ -799,25 +799,27 @@
       "start_pointer": "CANON.md, theta-field-flrw-dark-energy-eos.md row (corrections DARK-ENERGY-02 to -06)",
       "kill_criterion": "Within the time box, every variant tried is either excluded at theta-star calibration (delta chi^2 >= +10 against DESI DR2 BAO) or has |w0 + 1| < 0.1 everywhere it is allowed.",
       "status": "active",
-      "runs_used": 21,
+      "runs_used": 22,
       "zero_delta_streak": 0,
       "result": {
-        "status": "accepted_internal_T2",
-        "actual_delta": "ESTABLISHED full second-order tensor waveform bound2275/8 |epsilon|^3+9000001/3200000 epsilon^4 in same leading fixed interval.",
+        "status": "accepted_internal_T1",
+        "actual_delta": "ESTABLISHED invariant growing shear cone on exact nonlinear upper-roll backgrounds, with universal limiting exponent/Hinf=(sqrt273-3)/2 across the owned positive-moment leading action. Scalar rolling does not restore unrestricted linear tensor stability; nonlinear anisotropic and14D fate remain UNDETERMINED.",
         "source_bridge": {
           "status": "conditional",
-          "reason": "Leading reduced action, fixed interval/initial-data norm; no full14D or physical detector transfer."
+          "reason": "Existing leading positive-moment K95 metric action and exact homogeneous background; no14D error or SOURCE state/observable transfer."
         },
         "evidence": [
-          "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
-          "lab/process/cosmology-tensor-taylor-certificates.json"
+          "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+          "lab/process/cosmology-roll-tensor-preregistration.json",
+          "lab/process/cosmology-roll-tensor-certificates.json"
         ],
-        "remaining_runs": 3,
+        "remaining_runs": 2,
         "new_action_variants_this_run": 0,
-        "bet_wide_verdict": "none; no CMB/DESI or viability verdict",
+        "bet_wide_verdict": "none; no empirical CMB/DESI result",
         "last_run_date": "2026-12-08",
-        "scientific_matrix_or_ledger_effect": "none",
-        "next": "Omitted14D remainder or justified longer-time domain; no repeated short-time coefficient census.",
+        "scientific_matrix_or_ledger_effect": "none; LC not absorbed",
+        "next": "Regular selection resumes at312. Further long-time physical transfer needs omitted14D/higher-order control or a justified tensor admission; no repeat of scalar endpoints, frozen roots or short-time amplitudes.",
+        "previous_result_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
         "prior_result": {
           "status": "accepted_internal_T2",
           "actual_delta": "ESTABLISHED2275/8 |epsilon|\u00b3 tensor propagation error from the owned background bound; same leading model and fixed interval.",

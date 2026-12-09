@@ -9471,6 +9471,37 @@
       "reopen_condition_ref": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "Smooth pointwise graph with nondegenerate positive quadratic current and unrestricted interior first jets only. Reuses symbol obstruction; new nonlinear coupled applicability and boundary placement, not spectral instability."
+    },
+    {
+      "id": "cosmology-roll-tensor-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+      "tested_statement": "ESTABLISHED invariant growing shear cone on exact nonlinear upper-roll backgrounds, with universal limiting exponent/Hinf=(sqrt273-3)/2 across the owned positive-moment leading action. Scalar rolling does not restore unrestricted linear tensor stability; nonlinear anisotropic and14D fate remain UNDETERMINED.",
+      "signature": {
+        "object": "Tensor fate on nonlinear upper scalar roll",
+        "carrier": "Homogeneous traceless metric jets on FLRW T3",
+        "convention": "Einstein cosmic time, gii=A\u00b2 exp(2delta hi), sum hi=0",
+        "class": "Positive moments, alpha>0, b=17alpha/6; exact upper-roll F>Fstar, Fref>0; unrestricted tensor initial jets",
+        "premises": [
+          "lab/process/cosmology-roll-tensor-preregistration.json",
+          "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+          "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/cosmology-roll-tensor-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/cosmology-roll-tensor-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/cosmology_roll_tensor_probe.py",
+        "Lean/GUFormalization/CosmologyRollTensor.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "Linear homogeneous tensors on exact nonlinear leading4D scalar backgrounds; no nonlinear tensor/14D stability or physical timescale claim. Scalar endpoints reused."
     }
   ]
 }
