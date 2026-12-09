@@ -1,0 +1,32 @@
+{
+  "id": "error-trace-2026-12-09",
+  "registered_at": "2026-12-09T17:27:41.733153+00:00",
+  "basis_revision": "231cdd9e4a4a566aad2c33ecb87e6d046ffe9dfb",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T2",
+  "class_covered": "General constant singular descriptors and their smooth initial traces; native illustration is frozen printed K95 kappa12, original p/m data, complete owned two-term ansatz. Test zero full cubic-error trace, not a physical preparation. No new trace is selected.",
+  "tests": [
+    "Derive left-annihilator compatibility T eprime+A e=-R3, with all algebraic and nilpotent rows retained.",
+    "Reconstruct R3 at original signed input labels, use exact native temporal range annihilator, and exhibit any failure of zero e3(0). Check conjugation and compatible source controls.",
+    "For arbitrary h, state the affine compatibility relation and any further derivative obligation. If zero trace fails, stop the zero-trace feedback transfer; do not tune a replacement.",
+    "Only if compatible and uniquely typed, evaluate finite-frequency return into rate6 and compare with complete retained residual. Otherwise identify the missing trace/domain once."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Zero full cubic-error trace is compatible and an unambiguous owned correction permits the same-order return calculation.",
+    "RULED OUT": "An exact initial descriptor identity excludes zero full cubic-error trace for at least one owned input label; scope only this preparation.",
+    "UNDETERMINED": "No exclusion, but a necessary trace, range or evolution identity remains uncomputed or unowned."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.3,
+    "RULED OUT": 0.5,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_scope": "Zero full cubic-error trace compatibility, not nonlinear instability or GU odds.",
+  "owners": [
+    "explorations/conditional-build/mean-residual-2026-12-09.md",
+    "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+    "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md"
+  ],
+  "accounting": "One regular LB-CLASS run at317; no bet or D/E wave",
+  "choice_budget_change": 0
+}

@@ -1494,6 +1494,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First complete two-term mean residual weighted-moment test; isolated-source result reused as control."
+    },
+    "descriptor-error-trace-compatibility": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First initial-trace compatibility test of the cubic error for this complete two-term approximation; no global preparation exclusion."
     }
   },
   "entries": [
@@ -5415,6 +5420,45 @@
       },
       "attempt_scope": "First complete two-term mean residual weighted-moment test; isolated-source result reused as control.",
       "resolution_scope": "Complete owned two-term residual, not full PDE instability or GU odds."
+    },
+    {
+      "id": "error-trace-2026-12-09",
+      "kind": "prospective",
+      "requirement": "descriptor-error-trace-compatibility",
+      "attempt_id": "error-trace-2026-12-09",
+      "source": "lab/process/error-trace-preregistration.json",
+      "recorded_at": "2026-12-09T17:27:41.733153+00:00",
+      "registered_at": "2026-12-09T17:27:41.733153+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "statement": "Zero full cubic-error trace permits an owned same-order mean-return calculation.",
+      "condition": "General constant singular descriptors and their smooth initial traces; native illustration is frozen printed K95 kappa12, original p/m data, complete owned two-term ansatz. Test zero full cubic-error trace, not a physical preparation. No new trace is selected.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.3,
+          "RULED OUT": 0.5,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Zero full cubic-error trace permits an owned same-order mean-return calculation.",
+        "provenance": {
+          "type": "Prospective judgment before native trace computation",
+          "ref": "lab/process/error-trace-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First initial-trace compatibility test of the cubic error for this complete two-term approximation; no global preparation exclusion.",
+      "resolution_scope": "Zero full cubic-error trace compatibility, not nonlinear instability or GU odds."
     }
   ],
   "abandoned_attempts": [],
