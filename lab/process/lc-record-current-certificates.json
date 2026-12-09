@@ -1,0 +1,1231 @@
+{
+  "status": "RULED OUT",
+  "scope": "Fixed O384 cotangent current descent only; physical admitted class UNDETERMINED",
+  "checks": 75,
+  "check_names": [
+    "charge cotangent pullback",
+    "canonical potential pullback a",
+    "canonical potential pullback b",
+    "canonical potential pullback c",
+    "canonical potential pullback d",
+    "canonical potential pullback e",
+    "canonical potential pullback f",
+    "O384 right inverse",
+    "kernel projector OP0",
+    "kernel projector square",
+    "owned W has zero record",
+    "actual John quadratic equation 0",
+    "actual John quadratic equation 1",
+    "actual John quadratic equation 2",
+    "factorization identity time_identity",
+    "W projects to itself time_identity",
+    "factorization identity flux_1",
+    "W projects to itself flux_1",
+    "factorization identity flux_2",
+    "W projects to itself flux_2",
+    "factorization identity flux_3",
+    "W projects to itself flux_3",
+    "factorization identity flux_4",
+    "W projects to itself flux_4",
+    "factorization identity flux_5",
+    "W projects to itself flux_5",
+    "factorization identity flux_6",
+    "W projects to itself flux_6",
+    "factorization identity flux_7",
+    "W projects to itself flux_7",
+    "factorization identity flux_8",
+    "W projects to itself flux_8",
+    "factorization identity flux_9",
+    "W projects to itself flux_9",
+    "factorization identity flux_10",
+    "W projects to itself flux_10",
+    "factorization identity flux_11",
+    "W projects to itself flux_11",
+    "factorization identity flux_12",
+    "W projects to itself flux_12",
+    "factorization identity flux_13",
+    "W projects to itself flux_13",
+    "factorization identity full_lower",
+    "W projects to itself full_lower",
+    "factorization identity first_real",
+    "W projects to itself first_real",
+    "factorization identity first_imag",
+    "W projects to itself first_imag",
+    "factorization identity quadratic_0_real",
+    "W projects to itself quadratic_0_real",
+    "factorization identity quadratic_0_imag",
+    "W projects to itself quadratic_0_imag",
+    "factorization identity quadratic_1_real",
+    "W projects to itself quadratic_1_real",
+    "factorization identity quadratic_1_imag",
+    "W projects to itself quadratic_1_imag",
+    "factorization identity quadratic_2_real",
+    "W projects to itself quadratic_2_real",
+    "factorization identity quadratic_2_imag",
+    "W projects to itself quadratic_2_imag",
+    "factorization identity off_shell_C4",
+    "W projects to itself off_shell_C4",
+    "factorization identity off_shell_C5",
+    "W projects to itself off_shell_C5",
+    "factorization identity off_shell_C6",
+    "W projects to itself off_shell_C6",
+    "known C4 preserved",
+    "known C5 preserved",
+    "known C6 not preserved",
+    "known response witness",
+    "time charge descends",
+    "explicit normal flux witness",
+    "explicit actual first real witness",
+    "negative factorization control",
+    "positive factorization control"
+  ],
+  "dimensions_complex": {
+    "carrier": 1920,
+    "record": 384,
+    "kernel": 1536
+  },
+  "O_sha256": "b4ff84ee5bb7bca86865b30c39c85e1db232d0eae24eeedcc187111ddc402b81",
+  "J_sha256": "2552bcc9541f39d17a8f2b8b806060cffe9674b3d936111d751c360c02af1731",
+  "operators": {
+    "time_identity": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "99196a2bdb7e7de40d9178382e82d4fc3e0e6b765ec645564f9ee34fc1a814bb",
+      "compressed_sha256": "423bb2ac7a3935533cd605471ff3d11c5274ccab28796e40fa5b1fa0367570a0",
+      "owned_W_defect": []
+    },
+    "flux_1": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "f9320d5c73268ead81fe6952bb4a8dd11852ff81b104141ae3de43d033b75689",
+      "compressed_sha256": "57412a28b26c13959103caa79744aed90eeb2237c15cae44821948f1db49dffe",
+      "owned_W_defect": []
+    },
+    "flux_2": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "799a8d9250c35420ccf2a65a55b581fe3de3bbe7c0de1a5e86b62a71408283c7",
+      "compressed_sha256": "3adf033c227b164962dbacedd419fcc15f89a777001c46eed2cfb3fe10e17831",
+      "owned_W_defect": []
+    },
+    "flux_3": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "b506c618a0185b4ae882f9985b10ef8394aee6904b41da84ae1371261ebcb08f",
+      "compressed_sha256": "7656565a931c52f2c431d5e636f3e2734b1703e72d495aa0aba7a11d0470696b",
+      "owned_W_defect": []
+    },
+    "flux_4": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "34caef17a2469a585d9069a6d718610a1c24ada676ff1e9ce710bd4c1ba2f957",
+      "compressed_sha256": "4efca95e6962dd58a0769cf6008084336200b2de8178fc442d70cc2cc9517d10",
+      "owned_W_defect": []
+    },
+    "flux_5": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "af666b31f5b6936a7b276845ef327535d88f867ee4fd009c215ed31d1ba2ec1d",
+      "compressed_sha256": "4ed488b0506cb3606a9b0185859f4a2573b0c2b60eebfcebc9eb8c129cbb7614",
+      "owned_W_defect": []
+    },
+    "flux_6": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "17bbab6ee3fa2047af4cb6d9f0cad6685966f1f8df96ae455431b84cbd2b94f9",
+      "operator_sha256": "29e1039bead146785ed4896f659bcb65b6f9aee56a255ec1b082181d07743a50",
+      "compressed_sha256": "377e53bbcc379302f23f43d24992095222266f6a792ed9e35543e5db0dc0eb60",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              81,
+              "3/4"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              64,
+              "3/4"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              112,
+              "-3/8"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 81,
+        "coefficient": "3/4",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "flux_7": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "6ee04f843caf3ac3e8cfd18dbaf7a9dc176eb5922d6a2a909aea4a55f429c9a9",
+      "operator_sha256": "d4b3e7edf8425d5a3e0d19256ba3dce86eebc758e7dc2b67578c0d60f6ef4b03",
+      "compressed_sha256": "9a4ce54d7a86de17d45edbac7680c8c2581b476705942f22fba158b4cfc42afa",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              145,
+              "3/4"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              128,
+              "3/4"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              176,
+              "-3/8"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 145,
+        "coefficient": "3/4",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "flux_8": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "471159edc3b67f8c88cd2b7f526e9c2c3cee5719a5983049ace60805f013865f",
+      "operator_sha256": "5e71b3605f6d932adec458d71da71a4270efa875a773e161286b72a1875c9634",
+      "compressed_sha256": "0d76b92b39225776e8690652fad2667d00d185216ec08d5012d80208cdba4643",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              273,
+              "1/4"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              256,
+              "1/4"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              304,
+              "-1/8"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 273,
+        "coefficient": "1/4",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "flux_9": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "7f5b487de817430fa15d9706d9874a8e8f06cc551fed1290b62870ce51dfa720",
+      "operator_sha256": "a88cb0ac19188cbc566d8f3111bd584036ff6e73dd551b282e88892cf043d85c",
+      "compressed_sha256": "b227b2d135a96271275cfda8e0a43032955b50c0eda1441c598d6ce14b53ae9a",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              529,
+              "1/8"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              512,
+              "1/8"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              560,
+              "-1/16"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 529,
+        "coefficient": "1/8",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "flux_10": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "e0b173ddf1aa406695f9839ed7698b8a9aec3fb9fe12543c8f2f99ccedb5a223",
+      "operator_sha256": "b81ba0300eef8351322bdbc0c19d7571c67a2191ae3d4955f5cffde9bf81aa49",
+      "compressed_sha256": "55624c14f073b7e503874437b91f165c594c9301bf6b8e304f8ad09206f3ed3c",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              1041,
+              "-3/4"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              1024,
+              "-3/4"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              1072,
+              "3/8"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 1041,
+        "coefficient": "-3/4",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "flux_11": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "00d08771dc17e5b258742b78e5ffaee9b6c7c3b02fdd9382cb77b77ac8b0e568",
+      "operator_sha256": "faf7733377591a61fbf9098e777467609e95e30edb31fe1c824d930b0551ec84",
+      "compressed_sha256": "1d5aa6535fd32e8cdf1428645667b678aac3af93ac0d80c825d78f603acf0520",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              2065,
+              "-3/4"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              2048,
+              "-3/4"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              2096,
+              "3/8"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 2065,
+        "coefficient": "-3/4",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "flux_12": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "05fd574f2ba29eccefa5f683da85c141d8bf3bafa77b09bdbf26c87aafb0c097",
+      "operator_sha256": "e53a557b9aaadfa6b60605cf1f912c3ddd630098a431bb436a40a92f8034b829",
+      "compressed_sha256": "dc3349c677f076cdb8e7facb80322f2ecfa98468077faf174f9b50b073d69882",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              4113,
+              "-3/4"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              4096,
+              "-3/4"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              4144,
+              "3/8"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 4113,
+        "coefficient": "-3/4",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "flux_13": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "8f2e9524db3d7a76debad006fe9da041963b595be5b657ed05e89a781432b774",
+      "operator_sha256": "a1a3ba7ed0208135a756e0161f57ddd3b7f15864be25514e666f419c48539221",
+      "compressed_sha256": "c8970816245b3fe170241be88a313c4e07c7f8f883e0ed551f80e4c43a85e100",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              8209,
+              "-3/8"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              8192,
+              "-3/8"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              8240,
+              "3/16"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 8209,
+        "coefficient": "-3/8",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "full_lower": {
+      "descends": false,
+      "defect_blocks": 8,
+      "defect_sha256": "5e6f13dc8f11d3f6644845788b1777dfc91ed8c80050c0de62825c75e9a90552",
+      "operator_sha256": "24bd86e9aba97ecb5cb7932dd10b2ed2b1975e4d4cb798bdbee6f10b11c2204f",
+      "compressed_sha256": "b215f042b76199fee482c6b337a1d03da83d4f7ec11353e13b83828211dc733b",
+      "owned_W_defect": [],
+      "first_exact_witness": {
+        "record_block": 1,
+        "input_slot": 1,
+        "clifford_mask": 4,
+        "coefficient": "-3/4",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "first_real": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "c9480c6b4362392283fe74c228d68297d8f6ff0d7d3ff1a8f706d4ccfa4d69de",
+      "operator_sha256": "b8642864c40fc050ed88b67090e6d26440d7e6c20b2052e3ece832ae82df70f9",
+      "compressed_sha256": "35d9f30e61e40f945965e13add92a0792bee73cedc8e30f3850e1e6966c88508",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              209,
+              "-18"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              192,
+              "-18"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              240,
+              "9"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 209,
+        "coefficient": "-18",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "first_imag": {
+      "descends": false,
+      "defect_blocks": 39,
+      "defect_sha256": "490ba830045a221a66bfab78e899999dbab3844d918da134450907fbe8214cf4",
+      "operator_sha256": "681a443a528183b15b3618508d5d0f0fe8144ecf0ce0c3c2f0c277fc49cc8fc2",
+      "compressed_sha256": "c6a77e819c50e4787ad3ae584fa5a8f198167e5fd1016714448befc790f17200",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              208,
+              "3"
+            ],
+            [
+              211,
+              "3"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              193,
+              "3"
+            ],
+            [
+              194,
+              "-3"
+            ],
+            [
+              208,
+              "9*sqrt(2)"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              224,
+              "-9*sqrt(2)"
+            ],
+            [
+              241,
+              "-3/2"
+            ],
+            [
+              242,
+              "3/2"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 208,
+        "coefficient": "3",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "quadratic_0_real": {
+      "descends": false,
+      "defect_blocks": 42,
+      "defect_sha256": "a50a2991032c90aeadf6a5aa17caf40c24725dd80dea5583c67d6ab763b581fc",
+      "operator_sha256": "18bc79b845347875a8ee93e4aa7bd82729c93fbe7285d6ff052293c5d1f531ac",
+      "compressed_sha256": "1650208ab6cfde9b4f58fb58a91719cddb04a59c98ae110ca7f150ac31dab4bd",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              17,
+              "307405/1507"
+            ],
+            [
+              1040,
+              "-2975*sqrt(2)/1507"
+            ],
+            [
+              1045,
+              "-2975*sqrt(2)/3014"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              0,
+              "-131915/1507"
+            ],
+            [
+              17,
+              "35700*sqrt(2)/1507"
+            ],
+            [
+              20,
+              "-17850*sqrt(2)/1507"
+            ],
+            [
+              1025,
+              "-2975*sqrt(2)/1507"
+            ],
+            [
+              1028,
+              "2975*sqrt(2)/3014"
+            ],
+            [
+              1040,
+              "-17850/1507"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              33,
+              "-35700*sqrt(2)/1507"
+            ],
+            [
+              36,
+              "17850*sqrt(2)/1507"
+            ],
+            [
+              48,
+              "131915/3014"
+            ],
+            [
+              1056,
+              "17850/1507"
+            ],
+            [
+              1073,
+              "2975*sqrt(2)/3014"
+            ],
+            [
+              1076,
+              "-2975*sqrt(2)/6028"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 1,
+        "clifford_mask": 3,
+        "coefficient": "47600/1507",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "quadratic_0_imag": {
+      "descends": false,
+      "defect_blocks": 42,
+      "defect_sha256": "adbf08498d6371f31c37a1892ac5c35b540e131e21abbce5088f9a4046f99c7d",
+      "operator_sha256": "31900f6100a0afdb3897bc5c81828c91dcac51547097f857cb8e9acb882adf39",
+      "compressed_sha256": "1d56bc6a3cd0b7b72208f2f40d80f2260f42d703f9048d8b8b974bd7eb2e50d9",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              16,
+              "-39340/1507"
+            ],
+            [
+              21,
+              "-19670/1507"
+            ],
+            [
+              1041,
+              "-10290*sqrt(2)/1507"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              1,
+              "-42980/1507"
+            ],
+            [
+              4,
+              "21490/1507"
+            ],
+            [
+              16,
+              "-107100*sqrt(2)/1507"
+            ],
+            [
+              1024,
+              "-11200*sqrt(2)/1507"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              32,
+              "107100*sqrt(2)/1507"
+            ],
+            [
+              49,
+              "21490/1507"
+            ],
+            [
+              52,
+              "-10745/1507"
+            ],
+            [
+              1072,
+              "5600*sqrt(2)/1507"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 1,
+        "clifford_mask": 2,
+        "coefficient": "-14560/1507",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "quadratic_1_real": {
+      "descends": false,
+      "defect_blocks": 39,
+      "defect_sha256": "98a77853b3fc0e7199570a3340698d0f644d0c702d480a70a1c8ba8645ecc373",
+      "operator_sha256": "2ad6e3af08e1793843e7a08b057d76d3ea62f34708ba07d3f9e977f45b6047d3",
+      "compressed_sha256": "7dc0207a4099253bd78fce63937f10d7b7eba9c99b80f9e4fb157d65624766b1",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              17,
+              "679838/3335"
+            ],
+            [
+              1043,
+              "-6586*sqrt(2)/3335"
+            ],
+            [
+              1045,
+              "-3293*sqrt(2)/3335"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              0,
+              "-58682/667"
+            ],
+            [
+              18,
+              "-79032*sqrt(2)/3335"
+            ],
+            [
+              20,
+              "-39516*sqrt(2)/3335"
+            ],
+            [
+              1026,
+              "6586*sqrt(2)/3335"
+            ],
+            [
+              1028,
+              "3293*sqrt(2)/3335"
+            ],
+            [
+              1040,
+              "-39516/3335"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              34,
+              "79032*sqrt(2)/3335"
+            ],
+            [
+              36,
+              "39516*sqrt(2)/3335"
+            ],
+            [
+              48,
+              "29341/667"
+            ],
+            [
+              1056,
+              "39516/3335"
+            ],
+            [
+              1074,
+              "-3293*sqrt(2)/3335"
+            ],
+            [
+              1076,
+              "-3293*sqrt(2)/6670"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 1,
+        "clifford_mask": 3,
+        "coefficient": "105376/3335",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "quadratic_1_imag": {
+      "descends": false,
+      "defect_blocks": 39,
+      "defect_sha256": "f24c4795693afd71a8aeecc6eba16d6bb7801089ec02c69fc6fc7dcd6dd40c55",
+      "operator_sha256": "6c3a4e54cb83e57a065d0489a243a4758e1536cc43c518c4faea2f84b43941d7",
+      "compressed_sha256": "17563374e9bf0af31b8d2668032dce4da6a813a9f2407542de98e2eddf9ec919",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              19,
+              "-17464/667"
+            ],
+            [
+              21,
+              "-8732/667"
+            ],
+            [
+              1041,
+              "-22866*sqrt(2)/3335"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              2,
+              "95608/3335"
+            ],
+            [
+              4,
+              "47804/3335"
+            ],
+            [
+              16,
+              "-237096*sqrt(2)/3335"
+            ],
+            [
+              1024,
+              "-24938*sqrt(2)/3335"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              32,
+              "237096*sqrt(2)/3335"
+            ],
+            [
+              50,
+              "-47804/3335"
+            ],
+            [
+              52,
+              "-23902/3335"
+            ],
+            [
+              1072,
+              "12469*sqrt(2)/3335"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 1,
+        "clifford_mask": 1,
+        "coefficient": "33152/3335",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "quadratic_2_real": {
+      "descends": false,
+      "defect_blocks": 42,
+      "defect_sha256": "75ef778d70de84c5c27d695a08a75f196539b71440f42fbd41798c3437b3f460",
+      "operator_sha256": "a152b4ff25b52f24084ef564779bbe7945f4f80cbee09eec51f79e0a102a3c98",
+      "compressed_sha256": "40cb0f5da1a7e28310ff9867d868779b1a56154274de26ccf8a620ca85d0d12d",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              17,
+              "307405/1507"
+            ],
+            [
+              1040,
+              "2975*sqrt(2)/1507"
+            ],
+            [
+              1045,
+              "-2975*sqrt(2)/3014"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              0,
+              "-131915/1507"
+            ],
+            [
+              17,
+              "35700*sqrt(2)/1507"
+            ],
+            [
+              20,
+              "17850*sqrt(2)/1507"
+            ],
+            [
+              1025,
+              "2975*sqrt(2)/1507"
+            ],
+            [
+              1028,
+              "2975*sqrt(2)/3014"
+            ],
+            [
+              1040,
+              "17850/1507"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              33,
+              "-35700*sqrt(2)/1507"
+            ],
+            [
+              36,
+              "-17850*sqrt(2)/1507"
+            ],
+            [
+              48,
+              "131915/3014"
+            ],
+            [
+              1056,
+              "-17850/1507"
+            ],
+            [
+              1073,
+              "-2975*sqrt(2)/3014"
+            ],
+            [
+              1076,
+              "-2975*sqrt(2)/6028"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 1,
+        "clifford_mask": 3,
+        "coefficient": "47600/1507",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "quadratic_2_imag": {
+      "descends": false,
+      "defect_blocks": 42,
+      "defect_sha256": "783d1e4c2761881024691edbfe83d53b2e8cacaa23c72b0c4f5c5b5e0f44c826",
+      "operator_sha256": "29e0b68a2f1cd3872840332941abdbea36bb7131254050a50445017d88dbd6fb",
+      "compressed_sha256": "720f1c667e816b2f63dca24edd01e0e3961b22ed3ba9470f2de68ef466bdaad0",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              16,
+              "-39340/1507"
+            ],
+            [
+              21,
+              "19670/1507"
+            ],
+            [
+              1041,
+              "10290*sqrt(2)/1507"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              1,
+              "-42980/1507"
+            ],
+            [
+              4,
+              "-21490/1507"
+            ],
+            [
+              16,
+              "-107100*sqrt(2)/1507"
+            ],
+            [
+              1024,
+              "11200*sqrt(2)/1507"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              32,
+              "107100*sqrt(2)/1507"
+            ],
+            [
+              49,
+              "21490/1507"
+            ],
+            [
+              52,
+              "10745/1507"
+            ],
+            [
+              1072,
+              "-5600*sqrt(2)/1507"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 1,
+        "clifford_mask": 2,
+        "coefficient": "-14560/1507",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    },
+    "off_shell_C4": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "bbab9f2321726128b6667688f9352829a61fe3879061887713cf0c6f9c1dab84",
+      "compressed_sha256": "35ce487439d5f5096023e69a98d17ad60aba6de4a7d40510f8c8beb8278ebb22",
+      "owned_W_defect": []
+    },
+    "off_shell_C5": {
+      "descends": true,
+      "defect_blocks": 0,
+      "defect_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "operator_sha256": "4bd1aed85d0a7cbbc70d1cf502efad8959fabb2e47f706652851e22048dfc63b",
+      "compressed_sha256": "69f84d4c216438a55ea3ec228edb01a5e0b266e2193edbaa9a95ee92d8e2495f",
+      "owned_W_defect": []
+    },
+    "off_shell_C6": {
+      "descends": false,
+      "defect_blocks": 33,
+      "defect_sha256": "1d4dd44584e2add293a35c385b1fdbe60ee8cbc640e0d3f19fedcfd535c15e00",
+      "operator_sha256": "b102c6c9e426b0b85f1f459da8a5a08cba34d2e6eb6495a20eda66036cbda946",
+      "compressed_sha256": "6d479a43e5bd7e19fc964c67cb2cc097b4467fa5ee050fe458343fd8ec3502f2",
+      "owned_W_defect": [
+        [
+          0,
+          0,
+          [
+            [
+              97,
+              "3/8"
+            ]
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            [
+              112,
+              "3/16"
+            ]
+          ]
+        ],
+        [
+          2,
+          0,
+          [
+            [
+              64,
+              "3/8"
+            ]
+          ]
+        ]
+      ],
+      "first_exact_witness": {
+        "record_block": 0,
+        "input_slot": 4,
+        "clifford_mask": 97,
+        "coefficient": "3/8",
+        "input": "(I-JO) applied to a spinor in the named input slot; O input=0; nonzero block has a nonzero matrix entry in the faithful complex Clifford representation"
+      }
+    }
+  },
+  "dependencies": {
+    "tests/program-focus/lc_record_current_probe.py": "55ba9f5b5c7e6bb0218e67884488a5509d01bfe53d6a25f4912ed50d73cb3fc8",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/joint_admission_defects_probe.py": "9150add181a56023ae366596c9bf9980f0b854da268393a6b454325ad7795e46",
+    "tests/program-focus/john_view_transfer_probe.py": "b58d741f43d0d810b598f4f3e9f27d7d99715614a2462261651c4197c495ee52",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/source_action_deep_geometry.py": "7cdfe5f7609300c1ab4fb482f309cfafa52d0aa66cf353ef8b1f9c8be07e52df",
+    "lab/process/lc-record-current-preregistration.json": "945f53aa547634d5f93d17c132e16959eb59f7483b2b8123bc2aee09af6d718b",
+    "lab/process/d2-common-functional-certificates.json": "fe84f0f9ea46aed84727c9649142c56c66b80ae03307cbb4cdbe4f68a1bf6205",
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md": "5916f4d106549fc1d50e938e143b42ee08f17a5a1e63a4fa97c3f51f384131e3",
+    "Lean/GUFormalization/RecordCurrentDescent.lean": "ac14cb0637534cbd03d29d4c58a7d6210f757e21d2bb2a63438b3a11ca8e59cd"
+  }
+}

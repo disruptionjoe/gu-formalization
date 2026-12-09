@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-08 — LC current descent through the joint record
+
+[Result](explorations/conditional-build/lc-record-current-2026-12-08.md): ESTABLISHED temporal and base principal current-density descent to (eta,Ou) under independent-dual pullback; RULED OUT full fixed O384 cotangent descent on unrestricted E1920 by eight normal fluxes, full lower and actual first/quadratic John defects. Physical admitted-state descent UNDETERMINED. Fixed record plus independent dual, not a physical detector. Exact75-check certificate, generic Lean factorization proof and T1 internal review. Counter307→308; BET-2PLUS1 runs20→21/24, LB counters unchanged. Forecast R,.185, first current-descent attempt. No bet-wide kill, matrix-cell absorption, SOURCE/grade/pillar/adoption or priority change. D3 remains gated on common state/boundary realization; E cap remains exhausted.
+
 ## 2026-12-08 — E2 dual current and positive fermion boundary graphs
 
 [E2 result](explorations/conditional-build/e2-action-adjoint-2026-12-08.md): ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED. Fifty exact symbolic/native controls and internal T2 review. A time-dependent positive form is not automatically a uniform growth bound; fermion graph isotropy is not the full bosonic boundary law. E2/2 exhausted, D2/3 unchanged, D3 gated. Counter306→307 and LB185→186; next LC under unchanged cadence. Forecast U,.185, second registered E attempt; no E1 rescore. SOURCE/grades/pillars/physical adoption, bets and schedules unchanged.

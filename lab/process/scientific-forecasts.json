@@ -4994,10 +4994,10 @@
       "source": "lab/process/lc-record-current-preregistration.json",
       "recorded_at": "2026-12-09T01:46:12.369453+00:00",
       "registered_at": "2026-12-09T01:46:12.369453+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.185,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_candidate_specific_exclusion",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/lc-record-current-2026-12-08.md",
       "statement": "ESTABLISHED if the fixed record candidate carries all principal current fluxes and its cotangent constraint is preserved by all declared lower/John coefficients. Temporal charge alone is not success.",
@@ -5022,7 +5022,8 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; unit multipliers are no-update placeholders."
       },
-      "attempt_scope": "First current-descent test on new D2/E2 owner; old record tasks are controls, not repeated attempts."
+      "attempt_scope": "First current-descent test on new D2/E2 owner; old record tasks are controls, not repeated attempts.",
+      "resolution_scope": "Fixed O384 cotangent candidate on unrestricted coefficient carrier only; no physical or SOURCE verdict."
     }
   ],
   "abandoned_attempts": [],
