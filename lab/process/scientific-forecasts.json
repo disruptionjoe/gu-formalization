@@ -1469,6 +1469,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First registered exact nonlinear-upper-roll tensor asymptotic attempt; scalar endpoints, constant-deSitter spectrum and short-time Taylor bounds reused."
+    },
+    "support-only-local-positive-graph": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First support-only domain applicability attempt; inherited local full-jet obstruction reused, no new bar search."
     }
   },
   "entries": [
@@ -5195,6 +5200,45 @@
       },
       "attempt_scope": "First registered exact nonlinear-upper-roll tensor asymptotic attempt; scalar endpoints, constant-deSitter spectrum and short-time Taylor bounds reused.",
       "resolution_scope": "Analytic expectation after reuse search, before exact computation; no GU-wide posterior."
+    },
+    {
+      "id": "admission-local-jets-2026-12-08",
+      "kind": "prospective",
+      "requirement": "support-only-local-positive-graph",
+      "attempt_id": "admission-local-jets-2026-12-08",
+      "source": "lab/process/admission-local-jets-preregistration.json",
+      "recorded_at": "2026-12-09T03:54:38.099035+00:00",
+      "registered_at": "2026-12-09T03:54:38.099035+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+      "statement": "A smooth pointwise positive-current graph exists on a full-polarization open-support admitted tangent domain.",
+      "condition": "C2 pointwise independent-dual state graphs through zero matter with positive quadratic temporal current, unchanged D2 ambient principal symbol, q1=0 allowed. Fermion tangent data contain all inverse Fourier transforms of Cc-infinity full-carrier amplitudes in some nonempty open spatial support; real data use conjugate-paired support. No polarization, frequency-dependent bar or physical domain is selected.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.8,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A smooth pointwise positive-current graph exists on a full-polarization open-support admitted tangent domain.",
+        "provenance": {
+          "type": "Analytic expectation before exact computation; scalar endpoints reused",
+          "ref": "lab/process/admission-local-jets-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First support-only domain applicability attempt; inherited local full-jet obstruction reused, no new bar search.",
+      "resolution_scope": "Forecast of local positive graph route under declared support-only tangent class; not global positivity or GU odds."
     }
   ],
   "abandoned_attempts": [],

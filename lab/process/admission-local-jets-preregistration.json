@@ -1,0 +1,31 @@
+{
+  "id": "admission-local-jets-2026-12-08",
+  "registered_at": "2026-12-09T03:54:38.099035+00:00",
+  "basis_revision": "4760992d5bec57d495e23748d89d2e4c4a578d8e",
+  "program_target": "LB-CLASS physical-state requirements",
+  "tier": "T1",
+  "class_covered": "C2 pointwise independent-dual state graphs through zero matter with positive quadratic temporal current, unchanged D2 ambient principal symbol, q1=0 allowed. Fermion tangent data contain all inverse Fourier transforms of Cc-infinity full-carrier amplitudes in some nonempty open spatial support; real data use conjugate-paired support. No polarization, frequency-dependent bar or physical domain is selected.",
+  "tests": [
+    "Prove finite-jet surjectivity on any open full-polarization Fourier patch and derive polarized annihilator criterion.",
+    "Apply inherited negative principal square to local graph tangency on such data; test whether finite bandwidth or fixed norm budget changes infinitesimal premise.",
+    "Exact centered-box moment controls in spatial dimensions8 and13, lower-dimensional support and fixed-polarization controls.",
+    "Fixed two-coordinate system N1=diag(1,-1), N2=[[0,1],[-1,0]] on abs(k2/k1)<=rho<1: frequency-dependent G=I+(k2/k1)*offdiag(1,1). Check positive conserved nonlocal norm and local no-go simultaneously."
+  ],
+  "success": "ESTABLISHED finite-jet fullness and scoped applicability proof; RULED OUT local positive graph on this class.",
+  "failure": "Counterexample to surjectivity or tangency transfer stops the claimed exclusion.",
+  "undetermined": "Exact native admitted polarization or common-domain transfer not supplied remains UNDETERMINED; do not infer physical admission.",
+  "forecast": {
+    "ESTABLISHED": 0.1,
+    "RULED OUT": 0.8,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Forecast of local positive graph route under declared support-only tangent class; not global positivity or GU odds.",
+  "owners": [
+    "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+    "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+    "explorations/conditional-build/k2255-local-constraint-stability-2026-10-29.md",
+    "explorations/conditional-build/cw-packet-transfer-2026-12-08.md"
+  ],
+  "packet_effect": "One LB-CLASS structural successor, no D/E, LC or bet wave",
+  "choice_budget_change": 0
+}

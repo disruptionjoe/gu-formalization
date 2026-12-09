@@ -64,6 +64,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |positive-graph-variational-faithfulness|0|2|UNDETERMINED|
 |coupled-local-positive-graph|0|1|UNDETERMINED|
 |cosmology-nonlinear-roll-tensor|0|1|UNDETERMINED|
+|support-only-local-positive-graph|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -169,6 +170,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |faithful-reduction-2026-12-08|prospective|ESTABLISHED / 0.8|ESTABLISHED|0.065000|
 |coupled-local-tangency-2026-12-08|prospective|RULED OUT / 0.85|RULED OUT|0.035000|
 |cosmology-roll-tensor-2026-12-08|prospective|ESTABLISHED / 0.8|ESTABLISHED|0.065000|
+|admission-local-jets-2026-12-08|prospective|RULED OUT / 0.8|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
