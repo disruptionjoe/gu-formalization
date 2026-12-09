@@ -1,0 +1,33 @@
+{
+  "id": "coupled-local-tangency-2026-12-08",
+  "registered_at": "2026-12-09T02:41:29.065451+00:00",
+  "basis_revision": "7c5ab3cb4a50e8b5536be5ab8d98bc8c0bf2b53f",
+  "program_target": "LB-CLASS physical-state requirements",
+  "tier": "T1",
+  "candidate": "Unchanged D-candidate-1; no physical datum",
+  "class_covered": "C2 pointwise real state graphs y=F(z,q,x), F(z,q,0)=0, no fermion derivatives or history, positive-definite symmetric part of B=D_x F at a zero-matter branch point; q may include finitely many bosonic jets. Admissible linearized interior fermion first jets unrestricted, independent q1=0 allowed, separate endpoint/side boundary laws retain this freedom. Native completed K95 principal grammar, all lower terms kept.",
+  "tests": [
+    "Derive real normalized PDE primal/dual and graph principal/lower residual for arbitrary variable B,N,L and density already absorbed in y.",
+    "Expand nonlinear graph and sourced q=q0+O(epsilon^2), x=epsilon v, track which order can affect tangency; no solve or assumption of full q2 inverse.",
+    "Reuse and independently recompute full14 and toy9 normalized negative squares at declared same-metric reference; connection displacement is lower order, branch has same principal type.",
+    "Derive leading conormal current and field-space boundary two-form with fixed q, then place mixed q terms at their amplitude orders; test compact-core boundary irrelevance versus restricted-jet escape.",
+    "Exact2x2 real generic tangency/Green controls, negative-square contradiction, positive symmetric-hyperbolic control, homogeneous-history escape; scoped Lean and T1 review."
+  ],
+  "success": "ESTABLISHED if an explicit smooth local graph with nondegenerate positive quadratic current satisfies coupled tangency and boundary compatibility on this unrestricted tangent class.",
+  "failure": "RULED OUT for this class if its first-jet tangency forces a positive symmetrizer impossible by an exact native negative square; demonstrate why smooth nonlinear feedback and separate boundary laws retaining compact-core freedom cannot repair this order.",
+  "undetermined": "UNDETERMINED if native applicability or proof fails; constrained, nonlocal, singular or different-realization classes remain separate.",
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.85,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Operational conditional local-graph feasibility; analytic expectation based on reused linear symbol theorem, not a new blind discovery or GU posterior.",
+  "owners": [
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+    "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+    "explorations/conditional-build/local-positive-descent-2026-12-03.md"
+  ],
+  "packet_effect": "New bounded structural successor, no D3 or E wave, no cap reset",
+  "choice_budget_change": 0
+}

@@ -1459,6 +1459,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "All-time positive real graph substitution versus original independent-dual variational equations; first registered attempt."
+    },
+    "coupled-local-positive-graph": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Smooth pointwise positive-current state-graph tangency on unchanged D2 with unrestricted interior first jets; first registered explicit nonlinear transfer attempt, prior linear symbol proofs reused."
     }
   },
   "entries": [
@@ -5107,6 +5112,45 @@
       },
       "attempt_scope": "Second registered variational-faithfulness attempt: arbitrary real-linear graphs and uniform-control classification, not repeat of Hermitian-only theorem.",
       "resolution_scope": "Operational class-classification resolution; analytic expectations informed the design, not a blind test or GU probability."
+    },
+    {
+      "id": "coupled-local-tangency-2026-12-08",
+      "kind": "prospective",
+      "requirement": "coupled-local-positive-graph",
+      "attempt_id": "coupled-local-tangency-2026-12-08",
+      "source": "lab/process/coupled-local-tangency-preregistration.json",
+      "recorded_at": "2026-12-09T02:41:29.065451+00:00",
+      "registered_at": "2026-12-09T02:41:29.065451+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "statement": "A smooth local positive-current graph satisfies native coupled tangency and separate boundary compatibility in the declared unrestricted tangent class.",
+      "condition": "C2 pointwise real state graphs y=F(z,q,x), F(z,q,0)=0, no fermion derivatives or history, positive-definite symmetric part of B=D_x F at a zero-matter branch point; q may include finitely many bosonic jets. Admissible linearized interior fermion first jets unrestricted, independent q1=0 allowed, separate endpoint/side boundary laws retain this freedom. Native completed K95 principal grammar, all lower terms kept.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A smooth local positive-current graph satisfies native coupled tangency and separate boundary compatibility in the declared unrestricted tangent class.",
+        "provenance": {
+          "type": "Analytic expectation; known linear obstruction reused, nonlinear applicability prospective",
+          "ref": "lab/process/coupled-local-tangency-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered nonlinear/coupled applicability test; prior positivity-gate and local-descent obstructions explicitly reused.",
+      "resolution_scope": "Operational conditional local-graph feasibility; analytic expectation based on reused linear symbol theorem, not a new blind discovery or GU posterior."
     }
   ],
   "abandoned_attempts": [],
