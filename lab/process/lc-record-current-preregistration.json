@@ -1,0 +1,37 @@
+{
+  "id": "lc-record-current-2026-12-08",
+  "registered_at": "2026-12-09T01:46:12.369453+00:00",
+  "basis_revision": "1f4d907cac8289134b324265a25f55ae83a6a495",
+  "tier": "T1",
+  "program_target": "BET-2PLUS1",
+  "class_covered": "K95 full E1920 complex coefficient carrier, fixed surjective O384 with owned right inverse J, classical independent complex dual. Held split-reference principal and full lower operator; actual finite-mode John coefficient vertices through quadratic order. Not a coupled PDE domain or physical detector.",
+  "typed_objects": {
+    "action": "D2 unchanged local action; E2 current j^a=w barChi A^a Chi",
+    "momentum": "p=w barChi A0; A0 invertible, u=Chi",
+    "record": "O=(F,FN4,FN5):E1920->C384, OJ=I",
+    "candidate": "r=Ou, p=eta O, eta arbitrary independent dual record. Fixed O, no null-state or positive-form selection.",
+    "flux": "j0=eta O u; ja=eta O Na u, Na=A0^-1 Aa, a=1..13",
+    "evolution": "u prime=L u,p prime=-pL on fixed coefficient background; plus actual John vertices. Spatially varying PDE dual includes derivatives and remains separate.",
+    "star": "none selected; real part of complex current matches real action"
+  },
+  "tests": [
+    "Prove temporal current/canonical-potential pullback and universal factor criterion O A (I-JO)=0",
+    "Evaluate all13 non-time fluxes and full held lower L, preserving all15 slots and native Clifford coefficients",
+    "Evaluate first real/imag and six quadratic actual John vertices, check their owned forcing residuals",
+    "Known primitive C4/C5 preserve and C6 fails are controls only, not native solution substitutions",
+    "Record a deterministic lexicographically first exact nonzero Clifford block witness for each failure. Where an owned W kernel witness suffices, compute it without fitting.",
+    "Prove generic same-record/different-task obstruction in Lean; native matrices checked separately; two specialists and hostile review"
+  ],
+  "success": "ESTABLISHED if the fixed record candidate carries all principal current fluxes and its cotangent constraint is preserved by all declared lower/John coefficients. Temporal charge alone is not success.",
+  "failure": "RULED OUT only this fixed-record cotangent candidate if any exact obstruction survives. No bet-wide kill, no SOURCE or physical-state exclusion.",
+  "undetermined": "UNDETERMINED if the maps cannot be typed or certified; no fitting an alternative record.",
+  "power": "Exact coefficient kernel identities decide universal finite carrier descent; do not decide on an unprovided admitted history class or physical readout.",
+  "forecast": {
+    "ESTABLISHED": 0.15,
+    "RULED OUT": 0.65,
+    "UNDETERMINED": 0.2
+  },
+  "attempt_count": 1,
+  "choice_budget_change": 0,
+  "revival": "Derived admitted class or owned moving-record/dual law that changes the exact current-factorization test; no repeat static kernel census."
+}

@@ -1449,6 +1449,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Invariant finite-second-moment probability with positive-definite covariance on the whole declared frozen coefficient carrier."
+    },
+    "record-current-descent": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Action-derived current descent through a specified coefficient record; first registered attempt, broader prior record history retained."
     }
   },
   "entries": [
@@ -4980,6 +4985,44 @@
       },
       "attempt_scope": "Second registered E attempt; original E1 score retained. Broader historical positivity total UNDETERMINED.",
       "resolution_scope": "Action-level conditional graph/current identities, no selected physical state or full C descent. E1 unchanged; no GU posterior."
+    },
+    {
+      "id": "lc-record-current-2026-12-08",
+      "kind": "prospective",
+      "requirement": "record-current-descent",
+      "attempt_id": "lc-record-current-2026-12-08",
+      "source": "lab/process/lc-record-current-preregistration.json",
+      "recorded_at": "2026-12-09T01:46:12.369453+00:00",
+      "registered_at": "2026-12-09T01:46:12.369453+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-record-current-2026-12-08.md",
+      "statement": "ESTABLISHED if the fixed record candidate carries all principal current fluxes and its cotangent constraint is preserved by all declared lower/John coefficients. Temporal charge alone is not success.",
+      "condition": "K95 full E1920 complex coefficient carrier, fixed surjective O384 with owned right inverse J, classical independent complex dual. Held split-reference principal and full lower operator; actual finite-mode John coefficient vertices through quadratic order. Not a coupled PDE domain or physical detector.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.65,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Fixed joint record carries the action-derived current and preserved cotangent constraint",
+        "provenance": {
+          "type": "Agent judgment; uncalibrated, no GU posterior",
+          "ref": "lab/process/lc-record-current-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; unit multipliers are no-update placeholders."
+      },
+      "attempt_scope": "First current-descent test on new D2/E2 owner; old record tasks are controls, not repeated attempts."
     }
   ],
   "abandoned_attempts": [],
