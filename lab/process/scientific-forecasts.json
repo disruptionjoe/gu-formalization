@@ -4950,10 +4950,10 @@
       "source": "lab/process/e2-action-adjoint-preregistration.json",
       "recorded_at": "2026-12-09T01:23:57.994675+00:00",
       "registered_at": "2026-12-09T01:23:57.994675+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.185,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_scoped_interface_progress",
       "attempt_count_at_registration": 2,
       "result_ref": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
       "statement": "At least one declared E route on unchanged D2 supplies a derived positive state and full C descent; R if all candidates excluded, otherwise U.",
@@ -4978,7 +4978,8 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior update;1 means no update, not a measured likelihood."
       },
-      "attempt_scope": "Second registered E attempt; original E1 score retained. Broader historical positivity total UNDETERMINED."
+      "attempt_scope": "Second registered E attempt; original E1 score retained. Broader historical positivity total UNDETERMINED.",
+      "resolution_scope": "Action-level conditional graph/current identities, no selected physical state or full C descent. E1 unchanged; no GU posterior."
     }
   ],
   "abandoned_attempts": [],

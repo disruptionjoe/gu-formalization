@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — E2 dual current and positive fermion boundary graphs
+
+[E2 result](explorations/conditional-build/e2-action-adjoint-2026-12-08.md): ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED. Fifty exact symbolic/native controls and internal T2 review. A time-dependent positive form is not automatically a uniform growth bound; fermion graph isotropy is not the full bosonic boundary law. E2/2 exhausted, D2/3 unchanged, D3 gated. Counter306→307 and LB185→186; next LC under unchanged cadence. Forecast U,.185, second registered E attempt; no E1 rescore. SOURCE/grades/pillars/physical adoption, bets and schedules unchanged.
+
 ## 2026-12-08 — D2 local common functional and branch insertion
 
 [D2 result](explorations/conditional-build/d2-common-functional-2026-12-08.md): ESTABLISHED local declared Sw+SF, all14 principal/lower authentication and same-action source maps; inherited local large-|kappa| zero-matter branch survives with raw scalar correction -55/kappa+O(kappa^-2). Full physical model and coupled stability UNDETERMINED. Exact exterior/Clifford and variational controls, independent internal T2 review. Compact interior variations are not a maximal Lagrangian boundary law; no frozen spectrum is relabeled backreacted. D2/3 used, E1/2 unchanged, counter305→306 and LB184→185. Forecasts U,.095/.485 (one new D2 attempt, two correlated forecasts). SOURCE/ledger grades/pillars/physical adoption, bets and schedules unchanged. Requirements(i)–(iii) remain separate.

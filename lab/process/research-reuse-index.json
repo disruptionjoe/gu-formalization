@@ -9319,6 +9319,36 @@
       "reopen_condition_ref": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "Conditional local functional; no closed physical state/boundary or backreacted stability."
+    },
+    {
+      "id": "e2-action-adjoint-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "tested_statement": "ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED.",
+      "signature": {
+        "object": "D2 reciprocal action invariants and independent dual graph",
+        "carrier": "K95 E1920 plus independent complex dual, underlying real fermion trace",
+        "convention": "Re(p du), p=w barChi A0, graph p=u-dagger P, no selected P",
+        "class": "Local classical coefficients, fixed-background graph and conditional invertible transport; mixed metric term retained",
+        "premises": [
+          "lab/process/e2-action-adjoint-preregistration.json",
+          "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+          "docs/packet-c-common-representation.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/e2-action-adjoint.json",
+      "source_bridge_ref": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/e2-action-adjoint-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/e2_action_adjoint_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "Conditional fixed-background fermion positive graph; full common state/boundary remains UNDETERMINED."
     }
   ]
 }

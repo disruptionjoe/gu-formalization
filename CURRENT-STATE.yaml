@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 08052db4cbf8cbf06e650743bbdac57d66894f72
+revision_basis: a8a0fcec2cd565357b75858ba6735ebafbb85567
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -35,19 +35,18 @@ program_focus:
   priority_packet_selection:
     slots: B-lane slots only; run_selection rules 1 and 2 remain prior.
     order: >-
-      Joe2026-12-08 scoped D/E construction Go: D2 local functional/operator and
-      source test completed, full realization UNDETERMINED (d2-common-functional).
-      Next E2 derived observable algebra/star and positive-state descent; then D3 finite-strength coupled
-      stability only if the preceding interfaces pass and its named gap is
-      supplied. D2/3 and E1/2 now used; F1/1 complete, reference only.
-      Bank work alongside never ahead. Tier1 completion and LC precedence remain
-      unchanged. A2/2 and B3/3 stay exhausted; C1/3 unchanged, no double counting.
-      Use conditional_construction_exception for one declared GU* candidate;
-      other construction defaults remain in force. Existing deprioritized routes
-      retain their named revival triggers. No repeated gap census, new panel,
-      forecast rescore, source promotion or budget reset. Panel votes are not evidence;
-      NGUYEN-FOREST and grades are unchanged. See the current
-      continuation in lab/process/priority-reconciliation-post-panel-2026-12-08.md.
+      Joe2026-12-08 scoped D/E construction Go: D2 local functional/source and E2
+      action-derived current/graph tests completed. Full physical realization
+      remains UNDETERMINED (d2-common-functional; e2-action-adjoint).
+      E2/2 is exhausted; D2/3 used, D3 unused and gated on a supplied common
+      state/boundary realization. Next slot follows run_selection: LC due at
+      counter modulo4=3. No repeated E gap census or replacement candidate.
+      Revival requires a changed owned discriminator or explicit bounded authority
+      under conditional_construction_exception. F1/1 remains reference only;
+      bank alongside never ahead. A2/2 and B3/3 exhausted, C1/3 unchanged.
+      Tier1 completion and LC precedence remain unchanged. No cap reset,
+      physical adoption, SOURCE promotion, forecast rescore or priority change.
+      Panel votes are not evidence; NGUYEN-FOREST and grades unchanged.
     tie_first: lab/process/work-packets/observed-hidden-index-split-2026-11-20.md
     terminal_handling: Skip packets done or killed and steps blocked by explicit dependencies; record
       supporting evidence. Do not infer a packet kill from an unbuilt object or unresolved hypothesis.
@@ -83,7 +82,7 @@ program_focus:
     categories, path-integral or anomaly-inflow arguments) or move to another cell.
   conditional_construction_exception:
     authority: joe_direct_chat_2026_12_08_scoped_DE_exception_go
-    status: instantiated_local_D2_full_realization_undetermined
+    status: E2_cap_closed_full_realization_undetermined
     scope: D/E only, LB-CLASS physical-state requirements, held GU* K95
     candidate_family: S_w[q] + S_F[q,barChi,Chi] from docs/gu-action-reconstruction-2026-12-03.md section 2
     max_candidates: 1

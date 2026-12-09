@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 185,
+      "runs": 186,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 306,
+    "count": 307,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4625,6 +4625,16 @@
       "lane": "LB-CLASS",
       "selection": "D2 one candidate local construction; LC not due; E2 next dependency, D3 conditional.",
       "actual_delta": "ESTABLISHED local declared Sw+SF, all14 principal/lower authentication and same-action source maps; inherited local large-|kappa| zero-matter branch survives with raw scalar correction -55/kappa+O(kappa^-2). Full physical model and coupled stability UNDETERMINED."
+    },
+    {
+      "date": "2026-12-08",
+      "authority": "joe_direct_chat_go_E2_after_D2",
+      "item": "e2_action_adjoint_2026_12_08",
+      "counter_before": 306,
+      "counter_after": 307,
+      "lane": "LB-CLASS",
+      "selection": "E2 fixed D2 action; LC not due at306, next at307. D3 remains gated.",
+      "actual_delta": "ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
@@ -9777,5 +9787,10 @@
     "evidence": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
     "actual_delta": "ESTABLISHED local declared Sw+SF, all14 principal/lower authentication and same-action source maps; inherited local large-|kappa| zero-matter branch survives with raw scalar correction -55/kappa+O(kappa^-2). Full physical model and coupled stability UNDETERMINED.",
     "effect": "T2 scoped conditional local construction; no cell/SOURCE/ledger-grade/pillar/physical-choice change; D2/3 used, E1/2 unchanged."
+  },
+  "e2_action_adjoint_2026_12_08": {
+    "evidence": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+    "actual_delta": "ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED.",
+    "effect": "E2/2 cap reached, D2/3 unchanged; no cell/SOURCE/grade/pillar/physical-choice effect."
   }
 }

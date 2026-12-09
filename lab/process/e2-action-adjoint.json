@@ -1,0 +1,37 @@
+{
+  "basis_revision": "845e780f0d64da2368bbdc4f7afdb904af24a6e7",
+  "criteria_commit": "a8a0fcec2",
+  "status": "completed",
+  "target": "LB-CLASS",
+  "tier": "T2",
+  "report": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+  "criteria_ref": "lab/process/e2-action-adjoint-preregistration.json",
+  "outcome": "UNDETERMINED",
+  "actual_delta": "ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED.",
+  "counter_before": 306,
+  "counter_after": 307,
+  "D_used": 2,
+  "D_cap": 3,
+  "E_used": 2,
+  "E_cap": 2,
+  "candidate_id": "D-candidate-1 unchanged",
+  "physical_adoptions": 0,
+  "route_results": {
+    "E-small": "ESTABLISHED reciprocal invariant function algebra; physical reduction/state descent UNDETERMINED",
+    "E-adjoint": "ESTABLISHED signed dual current/neutral polarization; positive physical adjoint UNDETERMINED",
+    "E-bar": "ESTABLISHED conditional positive real graph/Lagrangian and transport identities; selected P and full coupled boundary UNDETERMINED"
+  },
+  "graph_dimensions": {
+    "complex_primal": 1920,
+    "real_fermion_phase": 7680,
+    "real_graph": 3840,
+    "finite_initial_Hermitian_family": 3686400,
+    "minimality": "UNDETERMINED; not a minimum joint choice count"
+  },
+  "missing_object": "Selected physical state/realization and closed coupled boundary/domain compatible with graph transport and quadratic mixed term",
+  "next": "Due LC at307; D3 remains unused/gated, E cap exhausted. Revival requires supplied common state/boundary discriminator or new explicit bounded authorization.",
+  "review": "lab/process/hostile-reviews/e2-action-adjoint-2026-12-08.md",
+  "certificate": "lab/process/e2-action-adjoint-certificates.json",
+  "new_candidate_kill": false,
+  "requirements_count": "Three still unclosed; conditional fermion positivity/trace link only"
+}

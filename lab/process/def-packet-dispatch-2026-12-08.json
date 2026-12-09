@@ -81,7 +81,7 @@
   "current_continuation": {
     "authority": "joe_direct_chat_2026_12_08_scoped_DE_exception_go",
     "basis": "bfc88678ca03da6f3effe4c53edfb1f4e6fbd30e",
-    "status": "D2_local_instantiated_full_realization_undetermined",
+    "status": "E2_cap_closed_physical_realization_undetermined",
     "order": [
       "D2",
       "E2",
@@ -90,7 +90,7 @@
     "max_candidates": 1,
     "candidate_family": "S_w + S_F as declared in Packet D",
     "control_owner": "CURRENT-STATE.yaml#program_focus.conditional_construction_exception",
-    "note": "D1/protected fields remain historical snapshots. D2/3 now used, E1/2 unchanged; counter306. Next E2, then conditionalD3. No cap reset, physical adoption or automation change."
+    "note": "D1/E1/protected fields are historical snapshots. D2/3 used; E2/2 exhausted, conditional identities established but no common physical realization. Counter307: LC next. D3 unused and gated; no second candidate, cap reset or physical adoption."
   },
   "D2": {
     "outcome": "UNDETERMINED",
@@ -103,5 +103,17 @@
     "local_results": "operator, sources and inherited stationary branch ESTABLISHED; raw leading scalar correction -55/kappa",
     "gap": "UNDETERMINED; physical state/star and maximal boundary/closed evolution domain unprovided",
     "next": "E2 on exactly this functional; D3 only after compatible state/domain realization"
+  },
+  "E2": {
+    "outcome": "UNDETERMINED",
+    "logical_stages_used": 2,
+    "cap": 2,
+    "computational_waves": 1,
+    "candidate": "D-candidate-1 unchanged",
+    "report": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+    "local_results": "ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED.",
+    "D_algebra_star_changed": false,
+    "gap": "Selected physical state/realization and closed coupled boundary/domain compatible with graph transport and quadratic mixed term",
+    "next": "Due LC at307; D3 remains unused/gated, E cap exhausted. Revival requires supplied common state/boundary discriminator or new explicit bounded authorization."
   }
 }
