@@ -1,0 +1,30 @@
+{
+  "id": "kernel-preservation-2026-12-09",
+  "registered_at": "2026-12-09T13:25:55.163030+00:00",
+  "basis_revision": "0021bb9b3f8561e23f6cbf6a1e3f82552b52402c",
+  "program_target": "LB-CLASS physical-state requirements",
+  "tier": "T1",
+  "class_covered": "Fixed owned polarization imK in E1920, Kslot6=-gamma6,Kslot7=gamma7, with full frozen K95 ambient generator and existing actual John corrections. Ambient spatial Fourier L2 Lebesgue class versus base-only/singular support controls. No fitted restriction or physical adoption.",
+  "tests": [
+    "Compute (I-KJ)N_aK for a1..13 and (I-KJ)LK; derive exact frequency leakage, no sampled stability inference.",
+    "Recover owned k4=-6,k10=5 oscillatory invariant control.",
+    "Check K against original John pair, the two preregistered john-support-orbits modes, and all three actual quadratic John corrections in native_graph_preservation_probe.",
+    "If full-column-rank polynomial leakage witness exists, prove ambient L2 persistence exclusion. Otherwise state exact remaining domain/polarization problem. Keep base-only and singular support as separate classes."
+  ],
+  "success": "ESTABLISHED if fixed K is preserved by full ambient generator and named interactions through owned quadratic order; no positivity inference.",
+  "failure": "RULED OUT for this fixed candidate if a native propagation or interaction leakage identity fails; no replacement polarization or shifted test modes.",
+  "undetermined": "Exact ambient adapter or actual quadratic vertex not supplied; name once. No coupled spectrum inference.",
+  "forecast": {
+    "ESTABLISHED": 0.15,
+    "RULED OUT": 0.7,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_scope": "Fixed owned K preservation, not all polarizations or GU posterior.",
+  "owners": [
+    "explorations/conditional-build/selection-rule-2026-12-04.md",
+    "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+    "explorations/conditional-build/john-support-orbits-2026-12-08.md"
+  ],
+  "packet_effect": "One LB-CLASS discriminator; no D/E, LC or bet wave",
+  "choice_budget_change": 0
+}

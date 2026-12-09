@@ -1479,6 +1479,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First fixed support-orbit invariance attempt; actual John family reused."
+    },
+    "owned-john-kernel-preservation": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First full-ambient and quadratic preservation test of owned K; prior fixed-frequency kernel check reused."
     }
   },
   "entries": [
@@ -5283,6 +5288,45 @@
       },
       "attempt_scope": "First fixed support-orbit invariance attempt; actual John family reused.",
       "resolution_scope": "Fixed support-only invariant-domain claim; not positivity of every nonlocal norm or a GU posterior."
+    },
+    {
+      "id": "kernel-preservation-2026-12-09",
+      "kind": "prospective",
+      "requirement": "owned-john-kernel-preservation",
+      "attempt_id": "kernel-preservation-2026-12-09",
+      "source": "lab/process/kernel-preservation-preregistration.json",
+      "recorded_at": "2026-12-09T13:25:55.163030+00:00",
+      "registered_at": "2026-12-09T13:25:55.163030+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/kernel-preservation-2026-12-09.md",
+      "statement": "The existing 128-dimensional John vertex kernel is preserved by full ambient propagation and the declared actual John interactions through quadratic order.",
+      "condition": "Fixed owned polarization imK in E1920, Kslot6=-gamma6,Kslot7=gamma7, with full frozen K95 ambient generator and existing actual John corrections. Ambient spatial Fourier L2 Lebesgue class versus base-only/singular support controls. No fitted restriction or physical adoption.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.7,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The existing 128-dimensional John vertex kernel is preserved by full ambient propagation and the declared actual John interactions through quadratic order.",
+        "provenance": {
+          "type": "Prospective judgment before exact computation; fixed-frequency kernel ownership does not imply full-domain preservation",
+          "ref": "lab/process/kernel-preservation-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First full-ambient and quadratic preservation test of owned K; prior fixed-frequency kernel check reused.",
+      "resolution_scope": "Fixed owned K preservation, not all polarizations or GU posterior."
     }
   ],
   "abandoned_attempts": [],
