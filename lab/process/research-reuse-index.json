@@ -9595,6 +9595,37 @@
       "reopen_condition_ref": "explorations/conditional-build/kernel-preservation-2026-12-09.md",
       "superseded_by": null,
       "scope_note": "Fixed K full ambient versus base-only domain; named quadratic corrections only. No global physical state, all-readout invisibility, new support-pair quadratic completion or backreacted spectrum."
+    },
+    {
+      "id": "mean-preparation-2026-12-09",
+      "kind": "result",
+      "path": "explorations/conditional-build/mean-preparation-2026-12-09.md",
+      "tested_statement": "ESTABLISHED actual mean-source and second-jet coupling to rate-sqrt3 growing temporal sector; owned quadratic preparation removes constant forcing but leaves a controlled epsilon4 exponential response in the prescribed leading-flow mean problem. Full nonlinear feedback/cancellation and quantum mass gap remain UNDETERMINED.",
+      "signature": {
+        "object": "Actual growing mean projection after quadratic preparation",
+        "carrier": "K95 printed full connection time symbol at zero spatial output; complete leading resonant sequence source",
+        "convention": "kappa12, nonlinear term moved right as -epsilon2 Q, coefficient l1 norm",
+        "class": "Original p,m initial data, actual complete local leading flow, fixed zero/quadratic initial mean controls",
+        "premises": [
+          "lab/process/mean-preparation-preregistration.json",
+          "explorations/conditional-build/mean-source-2026-12-08.md",
+          "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/mean-preparation-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/mean-preparation-2026-12-09.md",
+      "certificate_refs": [
+        "lab/process/mean-preparation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mean_preparation_probe.py",
+        "Lean/GUFormalization/MeanPreparation.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/mean-preparation-2026-12-09.md",
+      "reopen_condition_ref": "explorations/conditional-build/mean-preparation-2026-12-09.md",
+      "superseded_by": null,
+      "scope_note": "Prescribed actual leading-flow mean source; zero and owned quadratic initial traces. No full nonlinear PDE, arbitrary finite-order preparation exclusion, source physical state or quantum mass-gap result."
     }
   ]
 }

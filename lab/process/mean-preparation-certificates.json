@@ -1,0 +1,743 @@
+{
+  "status": "PASS",
+  "checks": [
+    "actual full leading-flow second jet replay",
+    "fixed initial mode p",
+    "fixed initial mode m",
+    "Q0 squared sector 1",
+    "Q0 squared sector 12",
+    "Q0 squared sector 22",
+    "Q0 squared sector 30",
+    "Q0 squared sector 36",
+    "Q0 squared sector 40",
+    "Q0 squared sector 42",
+    "Q0 squared sector -1",
+    "Q0 growing eigenspace -1",
+    "Q0 temporal native row -1",
+    "Q0 squared sector -2",
+    "Q0 growing eigenspace -2",
+    "Q0 temporal native row -2",
+    "Q0 squared sector -3",
+    "Q0 growing eigenspace -3",
+    "Q0 temporal native row -3",
+    "Q0 squared sector -4",
+    "Q0 growing eigenspace -4",
+    "Q0 temporal native row -4",
+    "Q0 squared sector -5",
+    "Q0 growing eigenspace -5",
+    "Q0 temporal native row -5",
+    "Q0 squared sector -6",
+    "Q0 growing eigenspace -6",
+    "Q0 temporal native row -6",
+    "Q0 squared sector -7",
+    "Q0 growing eigenspace -7",
+    "Q0 temporal native row -7",
+    "Q0 squared sector -8",
+    "Q0 growing eigenspace -8",
+    "Q0 temporal native row -8",
+    "Q0 squared sector -9",
+    "Q0 growing eigenspace -9",
+    "Q0 temporal native row -9",
+    "Q0 squared sector -10",
+    "Q0 growing eigenspace -10",
+    "Q0 temporal native row -10",
+    "Q0 squared sector -11",
+    "Q0 growing eigenspace -11",
+    "Q0 temporal native row -11",
+    "Q0 squared sector -12",
+    "Q0 growing eigenspace -12",
+    "Q0 temporal native row -12",
+    "Q0 complete sector sum",
+    "Q2 squared sector 1",
+    "Q2 squared sector 12",
+    "Q2 squared sector 22",
+    "Q2 squared sector 30",
+    "Q2 squared sector 36",
+    "Q2 squared sector 40",
+    "Q2 squared sector 42",
+    "Q2 squared sector -1",
+    "Q2 growing eigenspace -1",
+    "Q2 temporal native row -1",
+    "Q2 squared sector -2",
+    "Q2 growing eigenspace -2",
+    "Q2 temporal native row -2",
+    "Q2 squared sector -3",
+    "Q2 growing eigenspace -3",
+    "Q2 temporal native row -3",
+    "Q2 squared sector -4",
+    "Q2 growing eigenspace -4",
+    "Q2 temporal native row -4",
+    "Q2 squared sector -5",
+    "Q2 growing eigenspace -5",
+    "Q2 temporal native row -5",
+    "Q2 squared sector -6",
+    "Q2 growing eigenspace -6",
+    "Q2 temporal native row -6",
+    "Q2 squared sector -7",
+    "Q2 growing eigenspace -7",
+    "Q2 temporal native row -7",
+    "Q2 squared sector -8",
+    "Q2 growing eigenspace -8",
+    "Q2 temporal native row -8",
+    "Q2 squared sector -9",
+    "Q2 growing eigenspace -9",
+    "Q2 temporal native row -9",
+    "Q2 squared sector -10",
+    "Q2 growing eigenspace -10",
+    "Q2 temporal native row -10",
+    "Q2 squared sector -11",
+    "Q2 growing eigenspace -11",
+    "Q2 temporal native row -11",
+    "Q2 squared sector -12",
+    "Q2 growing eigenspace -12",
+    "Q2 temporal native row -12",
+    "Q2 complete sector sum",
+    "native trace pair forward",
+    "native trace pair backward",
+    "Q0 growing exact trace witness",
+    "Q2 growing exact trace witness",
+    "prepared quadratic-time source exact",
+    "owned quadratic initial preparation",
+    "zero initial adds known homogeneous mismatch",
+    "remainder convolution second moment",
+    "three-derivative quadratic chain coefficient",
+    "exact initial perturbation propagation",
+    "constant-source prepared control",
+    "scalar CRT 1",
+    "scalar CRT 12",
+    "scalar CRT 22",
+    "scalar CRT 30",
+    "scalar CRT 36",
+    "scalar CRT 40",
+    "scalar CRT 42",
+    "scalar CRT -1",
+    "scalar CRT -2",
+    "scalar CRT -3",
+    "scalar CRT -4",
+    "scalar CRT -5",
+    "scalar CRT -6",
+    "scalar CRT -7",
+    "scalar CRT -8",
+    "scalar CRT -9",
+    "scalar CRT -10",
+    "scalar CRT -11",
+    "scalar CRT -12"
+  ],
+  "Q0": [
+    [
+      1,
+      1,
+      "-12096"
+    ],
+    [
+      1,
+      16,
+      "1728"
+    ],
+    [
+      1,
+      32,
+      "6912"
+    ],
+    [
+      4,
+      4,
+      "-4608"
+    ],
+    [
+      8,
+      8,
+      "-6912"
+    ],
+    [
+      16,
+      1,
+      "-1728"
+    ],
+    [
+      16,
+      16,
+      "-6336"
+    ],
+    [
+      16,
+      32,
+      "2304"
+    ],
+    [
+      32,
+      1,
+      "-6912"
+    ],
+    [
+      32,
+      16,
+      "2304"
+    ],
+    [
+      32,
+      32,
+      "2304"
+    ],
+    [
+      64,
+      64,
+      "-6912"
+    ],
+    [
+      128,
+      128,
+      "-6912"
+    ],
+    [
+      256,
+      256,
+      "-6912"
+    ],
+    [
+      512,
+      512,
+      "-6912"
+    ],
+    [
+      1024,
+      1024,
+      "-6912"
+    ],
+    [
+      2048,
+      2048,
+      "-6912"
+    ],
+    [
+      4096,
+      4096,
+      "-6912"
+    ],
+    [
+      8192,
+      8192,
+      "-6912"
+    ]
+  ],
+  "Q2": [
+    [
+      1,
+      1,
+      "61440"
+    ],
+    [
+      1,
+      16,
+      "276480"
+    ],
+    [
+      1,
+      32,
+      "-138240"
+    ],
+    [
+      4,
+      4,
+      "184320"
+    ],
+    [
+      8,
+      8,
+      "61440"
+    ],
+    [
+      16,
+      1,
+      "-276480"
+    ],
+    [
+      16,
+      16,
+      "245760"
+    ],
+    [
+      16,
+      32,
+      "322560"
+    ],
+    [
+      32,
+      1,
+      "138240"
+    ],
+    [
+      32,
+      16,
+      "322560"
+    ],
+    [
+      32,
+      32,
+      "-307200"
+    ],
+    [
+      64,
+      64,
+      "61440"
+    ],
+    [
+      128,
+      128,
+      "61440"
+    ],
+    [
+      256,
+      256,
+      "61440"
+    ],
+    [
+      512,
+      512,
+      "61440"
+    ],
+    [
+      1024,
+      1024,
+      "61440"
+    ],
+    [
+      2048,
+      2048,
+      "61440"
+    ],
+    [
+      4096,
+      4096,
+      "61440"
+    ],
+    [
+      8192,
+      8192,
+      "61440"
+    ]
+  ],
+  "growing_projections": {
+    "Q0": {
+      "-1": {
+        "rate": "6",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-2": {
+        "rate": "3*sqrt(2)",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-3": {
+        "rate": "2*sqrt(3)",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-4": {
+        "rate": "3",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-5": {
+        "rate": "6*sqrt(5)/5",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-6": {
+        "rate": "sqrt(6)",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-7": {
+        "rate": "6*sqrt(7)/7",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-8": {
+        "rate": "3*sqrt(2)/2",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-9": {
+        "rate": "2",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-10": {
+        "rate": "3*sqrt(10)/5",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-11": {
+        "rate": "6*sqrt(11)/11",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-12": {
+        "rate": "sqrt(3)",
+        "nonzero": true,
+        "projection": [
+          [
+            2,
+            2,
+            "-35424/13"
+          ],
+          [
+            2,
+            3,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            4,
+            4,
+            "-35424/13"
+          ],
+          [
+            4,
+            5,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            8,
+            8,
+            "-35424/13"
+          ],
+          [
+            8,
+            9,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            16,
+            16,
+            "-35424/13"
+          ],
+          [
+            16,
+            17,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            32,
+            32,
+            "-35424/13"
+          ],
+          [
+            32,
+            33,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            64,
+            64,
+            "-35424/13"
+          ],
+          [
+            64,
+            65,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            128,
+            128,
+            "-35424/13"
+          ],
+          [
+            128,
+            129,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            256,
+            256,
+            "-35424/13"
+          ],
+          [
+            256,
+            257,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            512,
+            512,
+            "-35424/13"
+          ],
+          [
+            512,
+            513,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            1024,
+            1024,
+            "-35424/13"
+          ],
+          [
+            1024,
+            1025,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            2048,
+            2048,
+            "-35424/13"
+          ],
+          [
+            2048,
+            2049,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            4096,
+            4096,
+            "-35424/13"
+          ],
+          [
+            4096,
+            4097,
+            "5904*sqrt(3)/13"
+          ],
+          [
+            8192,
+            8192,
+            "-35424/13"
+          ],
+          [
+            8192,
+            8193,
+            "5904*sqrt(3)/13"
+          ]
+        ],
+        "coefficient_l1": "5904*sqrt(3) + 35424"
+      }
+    },
+    "Q2": {
+      "-1": {
+        "rate": "6",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-2": {
+        "rate": "3*sqrt(2)",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-3": {
+        "rate": "2*sqrt(3)",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-4": {
+        "rate": "3",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-5": {
+        "rate": "6*sqrt(5)/5",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-6": {
+        "rate": "sqrt(6)",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-7": {
+        "rate": "6*sqrt(7)/7",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-8": {
+        "rate": "3*sqrt(2)/2",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-9": {
+        "rate": "2",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-10": {
+        "rate": "3*sqrt(10)/5",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-11": {
+        "rate": "6*sqrt(11)/11",
+        "nonzero": false,
+        "projection": [],
+        "coefficient_l1": "0"
+      },
+      "-12": {
+        "rate": "sqrt(3)",
+        "nonzero": true,
+        "projection": [
+          [
+            2,
+            2,
+            "337920/13"
+          ],
+          [
+            2,
+            3,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            4,
+            4,
+            "337920/13"
+          ],
+          [
+            4,
+            5,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            8,
+            8,
+            "337920/13"
+          ],
+          [
+            8,
+            9,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            16,
+            16,
+            "337920/13"
+          ],
+          [
+            16,
+            17,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            32,
+            32,
+            "337920/13"
+          ],
+          [
+            32,
+            33,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            64,
+            64,
+            "337920/13"
+          ],
+          [
+            64,
+            65,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            128,
+            128,
+            "337920/13"
+          ],
+          [
+            128,
+            129,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            256,
+            256,
+            "337920/13"
+          ],
+          [
+            256,
+            257,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            512,
+            512,
+            "337920/13"
+          ],
+          [
+            512,
+            513,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            1024,
+            1024,
+            "337920/13"
+          ],
+          [
+            1024,
+            1025,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            2048,
+            2048,
+            "337920/13"
+          ],
+          [
+            2048,
+            2049,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            4096,
+            4096,
+            "337920/13"
+          ],
+          [
+            4096,
+            4097,
+            "-56320*sqrt(3)/13"
+          ],
+          [
+            8192,
+            8192,
+            "337920/13"
+          ],
+          [
+            8192,
+            8193,
+            "-56320*sqrt(3)/13"
+          ]
+        ],
+        "coefficient_l1": "56320*sqrt(3) + 337920"
+      }
+    }
+  },
+  "scope": "Prescribed zero-spatial source from actual complete leading amplitude flow; zero and owned quadratic initial preparation, not full nonlinear PDE or physical energy.",
+  "dependencies": {
+    "lab/process/mean-source-certificates.json": "a633317513cbb430b35be151d31a1001a45a3044aab50d2a17821086c3db4997",
+    "tests/program-focus/mean_source_probe.py": "3b32103d87fbf8332b1f2637b08b6035ca10fae4960caa2f543f17ee81df2d7d",
+    "lab/process/mass-gap-resonant-lattice-certificates.json": "7e1dfd00b807648f3f9a0a1e8f50641cda8d0577e89f6ac7a8905233397fb87c",
+    "lab/process/mass-gap-resonant-feedback-certificates.json": "42bdc862af7497cf501ec98211921a0d4cd18ce61aef5c57cf3a6f366929bbe3",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md": "8cbeb414c3cd8bfc5b99874a2d3abc1e721c24e5e83d0d60f075a701c3b9bbab"
+  }
+}

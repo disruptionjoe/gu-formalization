@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 315,
+    "count": 316,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4723,6 +4723,17 @@
       "selection": "Existing polarized candidate left open by support-orbit theorem; no due LC or D/E dispatch.",
       "actual_delta": "RULED OUT unrestricted ambient preservation and nonzero ambient Lebesgue-L2 persistence of the fixed owned John kernel K: exact leakage forces k6=k7=0. ESTABLISHED preservation with nonzero internal action under all three owned quadratic corrections. Surviving tilt/trace principal squares still exclude a positive local symmetrizer; physical domain/current remains UNDETERMINED.",
       "effect": "LB191->192; LC due next315. No cell, SOURCE, grade, priority, bet, cap or physical adoption change."
+    },
+    {
+      "date": "2026-12-09",
+      "authority": "joe_direct_chat_go_after_kernel_preservation",
+      "item": "mean-preparation-2026-12-09",
+      "counter_before": 315,
+      "counter_after": 316,
+      "lane": "LC-BETS",
+      "selection": "Due LC, MASS and2PLUS1 tied3remaining; executable nonlinear mean-preparation discriminator. COS2remaining.",
+      "actual_delta": "ESTABLISHED actual mean-source and second-jet coupling to rate-sqrt3 growing temporal sector; owned quadratic preparation removes constant forcing but leaves a controlled epsilon4 exponential response in the prescribed leading-flow mean problem. Full nonlinear feedback/cancellation and quantum mass gap remain UNDETERMINED.",
+      "effect": "MASS21->22/24 only. LB, other bets, D/E caps, SOURCE, grades, priorities and physical choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
