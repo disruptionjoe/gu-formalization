@@ -1,0 +1,41 @@
+{
+  "id": "positive-graph-variation-2026-12-08",
+  "registered_at": "2026-12-09T02:00:58.897644+00:00",
+  "basis_revision": "1fe22a569b3e3d06829a97420937233e168d6615",
+  "program_target": "LB-CLASS physical-state requirements",
+  "tier": "T1",
+  "class_covered": "Every finite n>=1 commuting complex coefficient action S=Re integral p(udot-L(t)u) dt with independent complex row p, arbitrary smooth L, and declared all-time real graph p=u-dagger P(t), P Hermitian. Fixed or prescribed bosonic background; conditional first-order grammar, not all action class C.",
+  "owners": [
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md"
+  ],
+  "typed_objects": {
+    "carrier": "E=C^n with independent E*; real phase dimension4n; n1920 is conditional full-carrier instance",
+    "graph": "Whole unselected Hermitian P family; P>0 only for positivity interpretation",
+    "variation": "Compare independent variation then graph restriction versus graph substitution before variation, compactly supported variations/fixed endpoints",
+    "pairing": "Re(pu); real canonical potential Re(p du), no new phase/adjoint adopted",
+    "background": "L(t),P(t) prescribed; coupled q(t) only a separate canonical pullback control, not solved backreaction"
+  },
+  "tests": [
+    "Derive restricted real density with all time derivatives and general L retained; compare its Euler equations to udot=L u",
+    "Test graph-transport condition Pdot+Ldagger P+P L=0 and whether it makes the restricted action an endpoint term",
+    "Compute canonical symplectic pullback/rank for general Hermitian P; distinguish isotropic boundary from dynamical phase reduction",
+    "Exact controls: n2 fully symbolic complex L and Hermitian P/Pdot; rotation L=[[0,-1],[1,0]],P=I with off-shell u=(t,0); growth L=diag(1,-1),P=diag(exp(-2t),exp(2t)); nontransport P=I with same growth L",
+    "Mixed control P(q)=diag(1+q,2),q>-1, bosonic canonical momentum shifted by one-half udagger P_q u; determine remaining symplectic rank",
+    "Independent-bar and endpoint-only controls retain original bulk equations; no alternative action is adopted",
+    "Universal proof and fulln1920 dimension consequence, exact CAS and Lean scalar/quadratic core, T1 reviews"
+  ],
+  "success": "ESTABLISHED structural obstruction if a universal action-pullback identity and explicit off-shell stationary restricted history show bulk variational equivalence fails, with correct boundary-only survivor.",
+  "failure": "RULED OUT proposed universal obstruction only if a counterexample within this fixed family gives equivalent nontrivial Euler dynamics after all-time substitution.",
+  "undetermined": "UNDETERMINED if hypotheses or proof cannot be closed; name exact gap, no post-result family tuning.",
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Operational theorem outcome, not probability GU or a positive state exists",
+  "attempt_count": 1,
+  "choice_budget_change": 0,
+  "packet_effect": "none; generic LB structural theorem, no E revival/D3 wave",
+  "revival": "New bulk variational/constraint prescription retaining physical dynamics; no repeat positive-norm search."
+}
