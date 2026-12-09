@@ -1,12 +1,12 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 7140c45c2aa246376b962828e66608ed4a8bd2e1
+revision_basis: bfc88678ca03da6f3effe4c53edfb1f4e6fbd30e
 program_focus:
-  # Metadata refresh only: Joe direct chat 2026-12-08 governance currency audit;
-  # priority authority is already recorded in priority_packet_selection.order.
-  version: 2026-12-08-v1
-  authority: joe_direct_chat_2026_11_29_observer_summary_continuity; joe_direct_chat_2026_12_08_post_e9d7edbf_priority_reconciliation; joe_direct_chat_2026_12_08_governance_currency_metadata_only
+  # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
+  # The explicit one-candidate exception below leaves other construction defaults intact.
+  version: 2026-12-08-v2
+  authority: joe_direct_chat_2026_11_29_observer_summary_continuity; joe_direct_chat_2026_12_08_post_e9d7edbf_priority_reconciliation; joe_direct_chat_2026_12_08_governance_currency_metadata_only; joe_direct_chat_2026_12_08_scoped_DE_exception_go
   priority_packets:
   - lab/process/work-packets/common-coupled-model-2026-12-08.md
   - lab/process/work-packets/derived-observable-algebra-2026-12-08.md
@@ -35,17 +35,19 @@ program_focus:
   priority_packet_selection:
     slots: B-lane slots only; run_selection rules 1 and 2 remain prior.
     order: >-
-      Joe2026-12-08 post-e9d7edbf directive: P1 common coupled model (D cap3),
-      P2 action-derived observable algebra/adjoint (E cap2), P3 datum cost aid
-      (F cap1 process), P4 independent bank alongside never ahead. Publish D1/E1
-      criteria before computation; F may run alongside; D/E interleave under
-      unchanged Tier1 and LC precedence. A2/2 and B3/3 remain exhausted; C1/3
-      retained with no double counting into D/E. Untypable dispatch records exact
-      gap once and moves to next eligible item. Existing deprioritized CW,
-      finite-window/conditioning, music and unrestricted F-kernel routes revive
-      only on new owned domain/detector or changed discriminating object. See
-      lab/process/priority-reconciliation-post-panel-2026-12-08.md. Panel votes
-      are not evidence; NGUYEN-FOREST, grades and physical choice budget unchanged.
+      Joe2026-12-08 scoped D/E construction Go: next D2 same-action functional,
+      held-operator and feedback compatibility; then E2 derived observable
+      algebra/star and positive-state descent; then D3 finite-strength coupled
+      stability only if the preceding interfaces pass and its named gap is
+      supplied. D1/3 and E1/2 remain used; F1/1 complete, reference only.
+      Bank work alongside never ahead. Tier1 completion and LC precedence remain
+      unchanged. A2/2 and B3/3 stay exhausted; C1/3 unchanged, no double counting.
+      Use conditional_construction_exception for one declared GU* candidate;
+      other construction defaults remain in force. Existing deprioritized routes
+      retain their named revival triggers. No repeated gap census, new panel,
+      forecast rescore, source promotion or budget reset. Panel votes are not evidence;
+      NGUYEN-FOREST and grades are unchanged. See the current
+      continuation in lab/process/priority-reconciliation-post-panel-2026-12-08.md.
     tie_first: lab/process/work-packets/observed-hidden-index-split-2026-11-20.md
     terminal_handling: Skip packets done or killed and steps blocked by explicit dependencies; record
       supporting evidence. Do not infer a packet kill from an unbuilt object or unresolved hypothesis.
@@ -72,13 +74,54 @@ program_focus:
   split:
     lane_B_constraint_matrix: 0.75
     lane_C_discovery_bets: 0.25
-  structure_not_specifics: Work at the level of structure, never of a specific action. A lane-B result
+  structure_not_specifics: Except for conditional_construction_exception, work at the level of structure, never of a specific action. A lane-B result
     must hold for every action in class C, or for a subfamily of C defined by a structural property (a
     symmetry, a representation, an index or anomaly class, a topological type, a grading). Never write
     down, enumerate, fit or search for a specific action, coefficient set or Lagrangian in lane B. A gated
     cell is never worked by building the object it waits on; restate it through LB-LADDER (index theory,
     cobordism/anomaly classification, branching rules, KO/K-theory, Z/24 torsion arithmetic, representation
     categories, path-integral or anomaly-inflow arguments) or move to another cell.
+  conditional_construction_exception:
+    authority: joe_direct_chat_2026_12_08_scoped_DE_exception_go
+    status: authorized_not_instantiated
+    scope: D/E only, LB-CLASS physical-state requirements, held GU* K95
+    candidate_family: S_w[q] + S_F[q,barChi,Chi] from docs/gu-action-reconstruction-2026-12-03.md section 2
+    max_candidates: 1
+    stage_order: [D2, E2, D3]
+    packet_caps: {D: 3, E: 2}
+    fixed_before_computation: >-
+      Publish the one functional, completion, density, reference, independent bars,
+      domain and boundary/preparation prescription; label owned and supplied slots
+      with source/precedent reasons, explicit assumptions, cost and forecasts.
+      Freeze the product/star before positivity testing. Auxiliary H^s trace control
+      is not a physical-state law; no identity of different operators is presumed.
+    permissions: >-
+      For this candidate only, construct/fix the common functional and missing
+      realization as conditional test data in the existing D/E stages. This
+      overrides structure_not_specifics, run_selection step4 and the specific-action
+      and gated-object bans only where they would prevent this named construction.
+      It does not require D2's compatibility properties already to be proved before
+      dispatch; D2 tests them. No general action search is authorized.
+    tuning_allowed: false
+    physical_adoption: false
+    budget_reset: false
+    acceptance: >-
+      Keep the existing D/E success and failure obligations. First compare exact
+      variations with the held operator and compute bosonic/metric feedback from
+      that same functional. A failed identity binds this declared candidate.
+      E2 tests its derived algebra/adjoint and descent; D3 tests backreaction and
+      controlled stability only on the supplied compatible realization. Native
+      review tiers and SOURCE bridge rules remain unchanged.
+    stop_and_revival: >-
+      Stop this candidate on its first decisive failing identity or exhausted D/E
+      cap; name any remaining unowned object once. No post-result repair, second
+      candidate or cap reset under this exception. Revival requires a changed owned
+      discriminator under existing rules or explicit new bounded authorization.
+    accounting: >-
+      Record supplied premises and their applicable cost under existing choice
+      rules before computation; bundling is not independence or minimality.
+      This process amendment instantiates no action/datum, changes no grade and
+      consumes no scientific, LC, bet, D/E or C wave.
   run_selection:
   - 1. If a Tier-1 item is open (started, not yet validated), finish it.
   - '2. Lane LC-BETS runs when constraint_matrix.program_run_counter.count % 4 == 3: advance the active
@@ -148,9 +191,9 @@ program_focus:
     keys
   - the phrase "a narrower route failed" for a matrix kill
   - writing down, enumerating, fitting or searching for a specific action, coefficient set or Lagrangian
-    outside lane C
+    outside lane C except the named conditional_construction_exception
   - building a gated cell's missing object (source action, stabilized RS action, K3-fibered family, boundary
-    connection) as a way to unblock it
+    connection) as a way to unblock it except the named conditional_construction_exception
   - more than 3 guessed action variants in one lane-C run, or tuning a guessed action's coefficients
   falsification_relevance: 'State class_covered, the choices quantified or fixed, and linked premises.
     Distinguish source-fixed, source-constrained and repository assumptions; unresolved source content

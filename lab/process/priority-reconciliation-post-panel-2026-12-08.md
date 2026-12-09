@@ -9,6 +9,61 @@ claim_effect: none
 
 # Priority reconciliation at e9d7edbf
 
+## Current continuation — scoped construction Go, 2026-12-08
+
+Authority: Joe direct chat **Go** accepting the recommendation to authorize one
+preregistered conditional D/E candidate and use remaining stages D2 → E2 →
+conditional D3. This supersedes the supplied-object-only interpretation for that
+one candidate. The original registration and dispatch outcomes below remain history.
+No new council, packet, candidate selected, physical adoption or scientific result.
+
+| Next | Work and discriminator | Existing budget |
+|---|---|---|
+| D2 | Instantiate one source-motivated member of the already-declared S_w+S_F family; fix all supplied slots before computation. Compare its exact variations with the held fermion operator and obtain the connection/metric response from the same functional. Then apply the existing compatibility checklist. | D1/3 used; D2 next |
+| E2 | On that candidate, declare the action-derived observable product/star, domain and candidate realization before testing positivity, sharp-witness membership and C descent. Any change to D's star is recorded before testing D compatibility with it. | E1/2 used; E2 next after the D2 action/interface stage |
+| D3, conditional | With the preceding interfaces supplied and passing, evaluate actual backreaction and the named remainder/resolvent gap. Report persistent/stabilized/UNDETERMINED separately. | Final existing D stage; no B restart |
+| F / bank | F is complete and supplies the cost checklist; bank work stays alongside, never ahead. | F1/1 complete; unchanged bank lifecycle |
+
+This is permission to build a falsifiable conditional candidate, not an assertion
+that a complete functional or state representation already exists. D2 need not wait
+for its own compatibility theorem; that is what it tests. Choose a boundary or
+preparation prescription for an independent source/precedent reason before results,
+never by fitting away a known obstruction. No coefficient tuning, post-failure
+replacement, deletion of growing sectors or claimed physical energy from an auxiliary
+norm. All supplied choices remain visible under existing accounting; none is made
+by this process edit. SOURCE/NGUYEN-FOREST adjudication and native review tiers remain
+separate and unchanged. A failed candidate binds only its declared class.
+
+The exception in CURRENT-STATE.program_focus is limited to this family and the
+remaining D/E stages. Generic B-lane restrictions continue elsewhere. The step4
+structural restatement default cannot silently cancel this explicit exception.
+Stop the candidate on a decisive failed identity or cap; preserve the result and
+exact changed-object/new-authorization revival requirement. Do not repeat D1/E1's
+gap inventories or rescore their forecasts as new physics.
+
+Basis bfc88678: counter305; D1/3, E1/2, C1/3, F1/1, A2/2 and B3/3.
+This process run leaves all counters and scientific outcomes unchanged. LC and
+unfinished Tier1 work keep their existing precedence; counter305 is not an LC-due
+slot. The dated303/LC-due statements below describe the old registration. Existing
+CW, conditioning, music and unrestricted F-kernel revival triggers remain unchanged.
+Main research schedules stay paused; the separate side-track portfolio has no
+main-track write or priority authority.
+
+### Scope and validation
+
+ESTABLISHED at process scope: one-candidate construction authority and the remaining
+stage order are explicit. Common coupled realization, physical positivity and
+backreacted stability remain UNDETERMINED. Native program-focus, frontmatter,
+reader/link and whitespace checks validate this edit; no scientific certificate is
+rerun or upgraded. The gate tests the size/limits of the exception, not its physics.
+Validation: program-focus baseline and18/18 planted regressions pass; frontmatter
+zero failures; reader20/20, current routing links1/1 and public-path hygiene4/4
+pass. Protected science/counter/forecast files and the prior D/E result bodies
+are byte-identical to bfc88678; unrelated focus keys are structurally equal.
+`git diff --check` passes.
+
+## Original registration (retained)
+
 Joe's complete directive installs D→E→F with bank alongside. The 70-lens three-cycle panel is correlated idea generation, not scientific evidence or authority. SOURCE/NGUYEN-FOREST stays separate; K95 held. No canon/ledger/pillar/choice change.
 
 | Priority | Packet cap and status at registration | Scope |

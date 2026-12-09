@@ -11,6 +11,20 @@ claim_effect: none
 
 # Packet E — derived observable algebra and adjoint
 
+## Current authority amendment — Joe Go, 2026-12-08
+
+Use the [one-candidate D/E exception](../priority-reconciliation-post-panel-2026-12-08.md#current-continuation--scoped-construction-go-2026-12-08).
+After D2's functional/operator/response stage, E2 may derive and test the three
+already-declared algebra/adjoint routes on that same conditional model. Declare
+product, star and domain before positive-state testing, keep the sharp obstruction
+as a control, and test the existing C descent requirements. This is no permission
+to fit a smaller algebra by deleting the obstruction. A changed D algebra/star is
+recorded before testing compatibility with it, never as a retrospective repair.
+
+E1's UNDETERMINED outcomes remain historical evidence; E remains1/2 used, one stage
+left. This authority update consumes no scientific stage or forecast outcome and
+selects no physical datum. D3 stability remains conditional on passing interfaces.
+
 Frozen basis `e9d7edbf0496ba0e7dd0757184f4359293e105d5`. Criteria and forecasts are published before execution.
 
 **GU-COMPARATOR-ROUTING:** INTERNAL_STRUCTURAL_ONLY; [source-native routing](../../methods/source-native-comparator-routing.md). SOURCE K77 and held GU* K95 remain distinct. No physical adoption, SOURCE/ledger/pillar grade or choice-budget change. Panel perspectives are correlated idea generation, never evidence. No norm below is called physical energy.

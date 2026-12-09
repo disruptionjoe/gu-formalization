@@ -77,5 +77,19 @@
       "last_commit": "8f2948209c0112863061639cf5b11baf7a53fd2f"
     }
   ],
-  "review": "lab/process/hostile-reviews/def-packet-typing-2026-12-08.md"
+  "review": "lab/process/hostile-reviews/def-packet-typing-2026-12-08.md",
+  "current_continuation": {
+    "authority": "joe_direct_chat_2026_12_08_scoped_DE_exception_go",
+    "basis": "bfc88678ca03da6f3effe4c53edfb1f4e6fbd30e",
+    "status": "authorized_not_instantiated",
+    "order": [
+      "D2",
+      "E2",
+      "D3 conditional on passing interfaces"
+    ],
+    "max_candidates": 1,
+    "candidate_family": "S_w + S_F as declared in Packet D",
+    "control_owner": "CURRENT-STATE.yaml#program_focus.conditional_construction_exception",
+    "note": "Prior dispatch/protected fields above are historical snapshots, unchanged. Current scientific counter305; no scientific or packet credit for this process amendment. F complete; budgets and paused main schedules unchanged."
+  }
 }

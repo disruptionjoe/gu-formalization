@@ -11,6 +11,26 @@ claim_effect: none
 
 # Packet D — common coupled model
 
+## Current authority amendment — Joe Go, 2026-12-08
+
+The [current reconciliation](../priority-reconciliation-post-panel-2026-12-08.md#current-continuation--scoped-construction-go-2026-12-08)
+now permits construction of **one** conditional member of this already-declared
+S_w+S_F family inside D2. Authenticate/fix the functional, completion, density,
+reference, independent bars, common domain and boundary/preparation choice before
+computing, with provenance, supplied-premise cost and forecast registration. This
+permission replaces the D1 supplied-object-only dispatch stop for that candidate;
+it does not reverse its UNDETERMINED outcome or claim the missing maps are supplied.
+
+D2 first tests exact action-to-held-operator agreement and derives the same-action
+bosonic/metric feedback. Retain all original descent, boundary, graph/current and
+spectral obligations. E2 follows the action/interface stage; freeze any E-induced
+star change before the affected D compatibility calculation. Finite-strength
+backreacted stability is the conditional D3 successor only if the preceding
+interfaces pass and a controlled realization is supplied. A failed identity closes
+this candidate, not all GU* constructions. No tuning or second candidate. D remains
+1/3 used until scientific execution, with two stages left; A/B/C budgets unchanged.
+No datum is adopted as physics by this amendment. Original evidence below is retained.
+
 Frozen basis `e9d7edbf0496ba0e7dd0757184f4359293e105d5`. Criteria and forecasts are published before execution.
 
 **GU-COMPARATOR-ROUTING:** INTERNAL_STRUCTURAL_ONLY; [source-native routing](../../methods/source-native-comparator-routing.md). SOURCE K77 and held GU* K95 remain distinct. No physical adoption, SOURCE/ledger/pillar grade or choice-budget change. Panel perspectives are correlated idea generation, never evidence. No norm below is called physical energy.

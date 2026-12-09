@@ -49,12 +49,36 @@ LANES = {"LB-MATRIX", "LB-CLASS", "LB-LADDER"}
 FOCUS_KEYS = {
     "version", "authority", "read_first", "goal", "files", "split", "run_selection",
     "preflight_required", "postflight_required", "zero_delta_reroute", "review_tiers", "forbidden",
-    "structure_not_specifics",
+    "structure_not_specifics", "conditional_construction_exception",
     "falsification_relevance", "continuation_priority", "source_relevance_schema",
 }
 RESET_DATE = "2026-11-09"
 KITEM_DIR = Path("explorations/conditional-build")
 KITEM_FIELDS = ("program_target:", "tier:", "expected_delta:", "actual_delta:")
+
+
+def construction_exception_errors(focus: dict) -> list[str]:
+    """Joe2026-12-08 one-candidate exception: mechanical scope, not physics."""
+    rule = focus.get("conditional_construction_exception", {})
+    if not isinstance(rule, dict):
+        return ["conditional construction exception must be a mapping"]
+    expected = {
+        "authority": "joe_direct_chat_2026_12_08_scoped_DE_exception_go",
+        "max_candidates": 1,
+        "stage_order": ["D2", "E2", "D3"],
+        "packet_caps": {"D": 3, "E": 2},
+        "tuning_allowed": False,
+        "physical_adoption": False,
+        "budget_reset": False,
+    }
+    errors = []
+    for key, value in expected.items():
+        if rule.get(key) != value or type(rule.get(key)) is not type(value):
+            errors.append(f"one-candidate D/E exception changed {key}")
+    for key in ("scope", "candidate_family", "fixed_before_computation", "permissions", "acceptance", "stop_and_revival", "accounting"):
+        if not isinstance(rule.get(key), str) or not rule[key].strip():
+            errors.append(f"one-candidate D/E exception lacks {key}")
+    return errors
 
 
 def relevance_errors(metadata: dict) -> list[str]:
@@ -121,6 +145,7 @@ def audit(root: Path) -> list[str]:
     missing = FOCUS_KEYS - set(focus)
     if missing:
         errors.append(f"program_focus lacks {sorted(missing)}")
+    errors.extend(construction_exception_errors(focus))
     legacy_relevance, baseline_errors = relevance_baseline(focus)
     errors.extend(baseline_errors)
     for key in ("falsification_relevance", "continuation_priority"):
@@ -324,6 +349,10 @@ def selftest() -> int:
             return 1
 
     plants: list[tuple[str, Callable[[Path], None]]] = [
+        ("construction exception permits two candidates", lambda r: replace_text(r, "current", "max_candidates: 1", "max_candidates: 2")),
+        ("construction exception permits tuning", lambda r: replace_text(r, "current", "tuning_allowed: false", "tuning_allowed: true")),
+        ("construction exception resets budgets", lambda r: replace_text(r, "current", "budget_reset: false", "budget_reset: true")),
+        ("construction exception moves stability first", lambda r: replace_text(r, "current", "stage_order: [D2, E2, D3]", "stage_order: [D3, D2, E2]")),
         ("program_focus renamed", lambda r: replace_text(r, "current", "program_focus:\n", "retired_focus:\n")),
         ("external-review ban removed", lambda r: replace_text(r, "current", "proposing, planning for, or waiting on external review", "skipping review")),
         ("entry view stops printing program_focus", lambda r: replace_text(r, "reader", '"program_focus": state.get("program_focus"),', "")),
