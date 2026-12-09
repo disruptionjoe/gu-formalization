@@ -1,0 +1,42 @@
+{
+  "status": "ESTABLISHED",
+  "scope": "Exact finite controls and supporting identities, not native physical realization",
+  "checks": 27,
+  "check_names": [
+    "general Euler identity",
+    "canonical dtheta pullback",
+    "Euler velocity coefficient",
+    "symmetric transport split",
+    "skew transport split",
+    "current derivative identity",
+    "stable witness positive H",
+    "stable witness transport",
+    "stable witness symplectic",
+    "stable witness not boundary Lagrangian",
+    "hyperbolic transport",
+    "hyperbolic skew nondegenerate",
+    "hyperbolic H positive",
+    "hyperbolic growing solution constant pairing",
+    "hyperbolic metric loses uniform lower bound",
+    "hyperbolic coordinate grows",
+    "hyperbolic stationary H forces diagonal zero",
+    "Jordan stationary H forces h00 zero",
+    "partial skew rank2",
+    "singular invariant graph admits extra velocities",
+    "Hermitian-real special case rank0",
+    "mixed symmetric compensation retains skew form",
+    "mixed control rank4",
+    "transport reconstructs initial B",
+    "transport preserves skew rank",
+    "transport preserves positive symmetric minors",
+    "moving witness Euler retains prescribed equation"
+  ],
+  "Euler": "2K(xdot-Ax)+(Bdot+A^T B+B A)x=0",
+  "pullback": "dtheta(v,w)=-2v^T K w",
+  "free_initial_data_dimension": "m^2 real entries before equivalences/symmetries; not minimum physical cost",
+  "dependencies": {
+    "tests/program-focus/faithful_reduction_probe.py": "9a8aa9230692a2cc8b5a6eef9b44119e3761222943d89ada056b2f03222402fc",
+    "Lean/GUFormalization/FaithfulReduction.lean": "1bb3a1daf453e5e6d3f504dc8d4b17f93f51876208ec76108e1e29598e674a60",
+    "lab/process/faithful-reduction-preregistration.json": "6a45d723acdec22c12f5848e7c97fac5b7e614a0e81931f7ec5224656ce9c1da"
+  }
+}

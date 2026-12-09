@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 187,
+      "runs": 188,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 309,
+    "count": 310,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4657,6 +4657,17 @@
       "selection": "Generic structural variational-faithfulness test; no due LC, D3 gated, E exhausted. No packet continuation or cap reset.",
       "actual_delta": "ESTABLISHED generic real-action pullback identity: an all-time transported Hermitian graph leaves only an endpoint action and loses the original first-order Euler equation under restricted variation. Boundary-only polarization and varying first survive; physical realization UNDETERMINED.",
       "effect": "Requirements clarification only; no matrix-cell/SOURCE/grade/priority/adoption change."
+    },
+    {
+      "date": "2026-12-08",
+      "authority": "joe_direct_chat_go_after_200_run_retrospective",
+      "item": "faithful-reduction-2026-12-08",
+      "counter_before": 309,
+      "counter_after": 310,
+      "lane": "LB-CLASS",
+      "selection": "New class-level variational successor; no due LC, D3 gated and E exhausted. No cap reset or physical adoption.",
+      "actual_delta": "ESTABLISHED all-real-linear finite graph classification: invariant bulk faithfulness iff skew part invertible; same full graph Lagrangian iff skew part zero, so their joint class is RULED OUT. Finite positive faithful controls survive with separate endpoint data; transported positivity does not bound growth without uniform coercivity. Native coupled realization UNDETERMINED.",
+      "effect": "One scientific attempt, three linked finite classification arcs; no scientific cell/SOURCE/grade/priority/bet change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

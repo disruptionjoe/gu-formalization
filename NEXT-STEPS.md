@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-08 — Faithful reduction class and uniform positive control
+
+[Result](explorations/conditional-build/faithful-reduction-2026-12-08.md): ESTABLISHED all-real-linear finite graph classification: invariant bulk faithfulness iff skew part invertible; same full graph Lagrangian iff skew part zero, so their joint class is RULED OUT. Finite positive faithful controls survive with separate endpoint data; transported positivity does not bound growth without uniform coercivity. Native coupled realization UNDETERMINED. All-m proof with27 exact controls and scoped Lean scalar core, two specialist reviews and hostile review. Corrected Hamiltonian sign and fixed-versus-moving embedding scope before acceptance. Counter309→310; LB187→188. Forecast E,.065, registered variational-faithfulness attempt2; no GU posterior or native-realization score. D2/3 and E2/2 unchanged; SOURCE/grades/priority/physical choices unchanged.
+
 ## 2026-12-08 — Positive boundary graph versus bulk variation
 
 [Result](explorations/conditional-build/positive-graph-variation-2026-12-08.md): ESTABLISHED generic real-action pullback identity: an all-time transported Hermitian graph leaves only an endpoint action and loses the original first-order Euler equation under restricted variation. Boundary-only polarization and varying first survive; physical realization UNDETERMINED. General-n proof plus30 exact symbolic checks, finite Lean core and T1 internal review. Stable rotation supplies an off-shell stationary history after graph substitution; the effect is not caused by instability. Counter308→309, LB186→187; no bet or D/E credit. Forecast E,.035, attempt1 on variational faithfulness; no GU posterior. SOURCE/grades/priority/adoption unchanged; D3 still gated.

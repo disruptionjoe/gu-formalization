@@ -9,6 +9,12 @@ created: '2026-12-03'
 
 Living owner synthesis, not a new ledger. K95 conditional-build evidence; SOURCE and K77 remain separate. Factory [positivity intake](https://github.com/disruptionjoe/drafting-factory/blob/2c1763b601d97618c91c1c1c6f2dd0c615b75ec1/production/gu-positivity-requirements/INTAKE.md) may reuse this with its precise scopes. No physical rule adopted.
 
+## 2026-12-08 — Bulk reduction, endpoint polarization and uniform control
+
+[Real-linear classification](../explorations/conditional-build/faithful-reduction-2026-12-08.md) proves an exact empty intersection for one full invariant graph used both as faithful bulk phase space and Lagrangian endpoint polarization. It does not exclude separate endpoint data on a symplectic bulk reduction. Stable finite positive faithful controls exist; moving positive conserved forms also exist for unstable finite flows, but cannot maintain a uniform lower coercivity bound when evolution is unbounded. These are coefficient-level statements, not physical energy or a second native candidate.
+
+The simultaneous D2 action/state/domain/boundary/evolution/readout realization remains UNDETERMINED. Requirements(i)–(iii) stay distinct. A surviving prescription must specify its variational order and separate boundary role, satisfy coupled tangency and flux, and prove the required domain and control bounds. No packet cap or physical choice changes; no repeated graph-family census follows automatically.
+
 ## 2026-12-08 — Statistical positivity is a separate typed route
 
 [Invariant-measure diagnostic](../explorations/conditional-build/invariant-measure-2026-12-08.md) rules out the declared nondegenerate finite-covariance stationary law on the frozen full coefficient carrier. Exact real second trace320 is the obstruction; the free output alone admits a computational Gaussian, and real volume is invariant but infinite. A time-dependent positive ensemble remains possible. No conclusion on a measure over physical sections or the simultaneously backreacted flow follows.

@@ -9411,6 +9411,36 @@
       "reopen_condition_ref": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "All-time pre-variation graph substitution only; endpoint polarization, varying first and different constrained/quantized theories not excluded."
+    },
+    {
+      "id": "faithful-reduction-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "tested_statement": "ESTABLISHED all-real-linear finite graph classification: invariant bulk faithfulness iff skew part invertible; same full graph Lagrangian iff skew part zero, so their joint class is RULED OUT. Finite positive faithful controls survive with separate endpoint data; transported positivity does not bound growth without uniform coercivity. Native coupled realization UNDETERMINED.",
+      "signature": {
+        "object": "Faithful bulk versus endpoint roles for real-linear independent-dual graph",
+        "carrier": "R^m plus independent dual; m arbitrary finite",
+        "convention": "S=integral y^T(xdot-Ax); y=Bx; H symmetric,K skew",
+        "class": "Prescribed smooth A,B; unrestricted commuting coefficients, invariant graph",
+        "premises": [
+          "lab/process/faithful-reduction-preregistration.json",
+          "explorations/conditional-build/positive-graph-variation-2026-12-08.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/faithful-reduction-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/faithful-reduction-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/faithful_reduction_probe.py",
+        "Lean/GUFormalization/FaithfulReduction.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "Same full real-linear invariant graph only; separate endpoint laws and physical PDE reductions not excluded. No second D candidate."
     }
   ]
 }
