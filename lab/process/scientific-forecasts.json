@@ -1464,6 +1464,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "Smooth pointwise positive-current state-graph tangency on unchanged D2 with unrestricted interior first jets; first registered explicit nonlinear transfer attempt, prior linear symbol proofs reused."
+    },
+    "cosmology-nonlinear-roll-tensor": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered exact nonlinear-upper-roll tensor asymptotic attempt; scalar endpoints, constant-deSitter spectrum and short-time Taylor bounds reused."
     }
   },
   "entries": [
@@ -5151,6 +5156,45 @@
       },
       "attempt_scope": "First registered nonlinear/coupled applicability test; prior positivity-gate and local-descent obstructions explicitly reused.",
       "resolution_scope": "Operational conditional local-graph feasibility; analytic expectation based on reused linear symbol theorem, not a new blind discovery or GU posterior."
+    },
+    {
+      "id": "cosmology-roll-tensor-2026-12-08",
+      "kind": "prospective",
+      "requirement": "cosmology-nonlinear-roll-tensor",
+      "attempt_id": "cosmology-roll-tensor-2026-12-08",
+      "source": "lab/process/cosmology-roll-tensor-preregistration.json",
+      "recorded_at": "2026-12-09T02:56:28.890985+00:00",
+      "registered_at": "2026-12-09T02:56:28.890985+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+      "statement": "The complete tensor equation on exact upper-roll backgrounds admits geometrically nontrivial growing shear with a rigorous class-wide asymptotic rate.",
+      "condition": "Existing leading positive-moment wedge4D action, alpha>0 b=17alpha/6, positive constant Einstein reference Fref, exact upper-roll vacuum FLRW backgrounds F>Fstar with outward velocity, real homogeneous traceless metric perturbations on T3; no state restriction or full14D remainder assumed. Fixed g1/2 Fref=Hstar=1 small positive initial family is an additional control, not a new action.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The complete tensor equation on exact upper-roll backgrounds admits geometrically nontrivial growing shear with a rigorous class-wide asymptotic rate.",
+        "provenance": {
+          "type": "Analytic expectation before exact computation; scalar endpoints reused",
+          "ref": "lab/process/cosmology-roll-tensor-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered exact nonlinear-upper-roll tensor asymptotic attempt; scalar endpoints, constant-deSitter spectrum and short-time Taylor bounds reused.",
+      "resolution_scope": "Analytic expectation after reuse search, before exact computation; no GU-wide posterior."
     }
   ],
   "abandoned_attempts": [],

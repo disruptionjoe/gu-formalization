@@ -1,0 +1,30 @@
+{
+  "id": "cosmology-roll-tensor-2026-12-08",
+  "registered_at": "2026-12-09T02:56:28.890985+00:00",
+  "basis_revision": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+  "program_target": "BET-COSMOLOGY",
+  "tier": "T1",
+  "class_covered": "Existing leading positive-moment wedge4D action, alpha>0 b=17alpha/6, positive constant Einstein reference Fref, exact upper-roll vacuum FLRW backgrounds F>Fstar with outward velocity, real homogeneous traceless metric perturbations on T3; no state restriction or full14D remainder assumed. Fixed g1/2 Fref=Hstar=1 small positive initial family is an additional control, not a new action.",
+  "tests": [
+    "Reuse owned global upper-roll endpoint; derive full homogeneous tensor row in Einstein cosmic time and its conserved conformal integration constant.",
+    "Test existence of an invariant growing shear cone on the exact nonlinear background, with a nonzero geometric Weyl response.",
+    "Determine limiting tensor growth rate across the positive moment class using b=17alpha/6 and prove asymptotic growth rather than reading off frozen eigenvalues alone.",
+    "Keep constant waveform, constant-H factor and derivative-term omission controls. Scope all conclusions to linear tensors on exact leading-model nonlinear backgrounds."
+  ],
+  "success": "ESTABLISHED if a rigorously admitted homogeneous tensor family grows along the exact upper roll with a controlled asymptotic or comparison rate, and the class-wide ratio is proved.",
+  "failure": "RULED OUT for this claim if the full tensor row or constraint compatibility prevents the proposed growing family or the rate identity fails; no entire-theory verdict.",
+  "undetermined": "UNDETERMINED if the exact background/tensor map or long-time estimate cannot be completed.",
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_scope": "Analytic expectation after reuse search, before exact computation; no GU-wide posterior.",
+  "owners": [
+    "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
+    "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
+    "explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md"
+  ],
+  "packet_effect": "One due LC cosmology run, no D/E or other packet wave",
+  "choice_budget_change": 0
+}
