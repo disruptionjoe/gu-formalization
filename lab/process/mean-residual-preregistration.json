@@ -1,0 +1,32 @@
+{
+  "id": "mean-residual-2026-12-09",
+  "registered_at": "2026-12-09T16:51:18.846744+00:00",
+  "basis_revision": "c4bed40fb3800bd2fee648f6875090d135ee1eb2",
+  "program_target": "LB-CLASS residual-to-state requirements",
+  "tier": "T2",
+  "class_covered": "General constant growing temporal block with slowly varying cubic/quartic residual, illustrated on frozen K95 kappa12 full printed equation and owned two-term resonant approximation epsilonU+epsilon2V. Fixed original p/m initial data, full complementary V including time derivative. No nonlinear error feedback or physical state adopted.",
+  "tests": [
+    "Compute native complete mean R3(0), derivative R3(0), R4(0) with R3=T Vprime+B(U,V), R4=H(V,V). Use all needed Fourier labels at this exact jet; no invariant truncation asserted.",
+    "Use full native inverse/reduced inverse and original forward-complement witness; verify all solved coefficient rows and resonant source solvability.",
+    "Project all growing temporal branches and evaluate R3(0) and R3prime(0)+lambda R4(0), deriving the frozen-response moment criterion and remainder conditions.",
+    "Keep actual error-feedback B(epsilonU+epsilon2V,error)+H(error,error) explicit; no full nonlinear growth conclusion."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Some growing mean response survives in the complete owned two-term residual at the tested jet order, with exact coefficient and structural transfer criterion.",
+    "RULED OUT": "All growing R3 initial values and weighted next coefficients vanish; the isolated-source inference fails for this complete residual at tested order.",
+    "UNDETERMINED": "A required native coefficient jet, solvability or remainder/domain object is missing; name once."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.55,
+    "RULED OUT": 0.25,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_scope": "Complete owned two-term residual, not full PDE instability or GU odds.",
+  "owners": [
+    "explorations/conditional-build/mean-preparation-2026-12-09.md",
+    "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+    "explorations/conditional-build/mean-source-2026-12-08.md"
+  ],
+  "accounting": "One regular LB-CLASS run at316; no bet or D/E wave",
+  "choice_budget_change": 0
+}

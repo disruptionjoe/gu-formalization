@@ -1489,6 +1489,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First actual growing mean-source preparation test; prior nilpotent source control reused."
+    },
+    "complete-mean-residual-moment": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First complete two-term mean residual weighted-moment test; isolated-source result reused as control."
     }
   },
   "entries": [
@@ -5371,6 +5376,45 @@
       },
       "attempt_scope": "First actual growing mean-source preparation test; prior nilpotent source control reused.",
       "resolution_scope": "Native prescribed mean-source preparation diagnostic, not full PDE instability or quantum mass gap."
+    },
+    {
+      "id": "mean-residual-2026-12-09",
+      "kind": "prospective",
+      "requirement": "complete-mean-residual-moment",
+      "attempt_id": "mean-residual-2026-12-09",
+      "source": "lab/process/mean-residual-preregistration.json",
+      "recorded_at": "2026-12-09T16:51:18.846744+00:00",
+      "registered_at": "2026-12-09T16:51:18.846744+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/mean-residual-2026-12-09.md",
+      "statement": "A growing response remains after every owned two-term mean residual contribution is included at the tested jet order.",
+      "condition": "General constant growing temporal block with slowly varying cubic/quartic residual, illustrated on frozen K95 kappa12 full printed equation and owned two-term resonant approximation epsilonU+epsilon2V. Fixed original p/m initial data, full complementary V including time derivative. No nonlinear error feedback or physical state adopted.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.55,
+          "RULED OUT": 0.25,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A growing response remains after every owned two-term mean residual contribution is included at the tested jet order.",
+        "provenance": {
+          "type": "Prospective judgment; unknown native same-order cancellations",
+          "ref": "lab/process/mean-residual-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First complete two-term mean residual weighted-moment test; isolated-source result reused as control.",
+      "resolution_scope": "Complete owned two-term residual, not full PDE instability or GU odds."
     }
   ],
   "abandoned_attempts": [],
