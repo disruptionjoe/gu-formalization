@@ -9665,6 +9665,50 @@
           "owner_ref": "explorations/conditional-build/mean-residual-2026-12-09.md"
         }
       ]
+    },
+    {
+      "id": "error-trace-2026-12-09",
+      "kind": "result",
+      "path": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "tested_statement": "RULED OUT zero full cubic-error trace and exact two-term initialization at nonzero amplitude in the frozen printed class: the native minus-input source violates a temporal range constraint. ESTABLISHED affine first-jet requirement; compatible propagated preparation and nonlinear mean return remain UNDETERMINED.",
+      "signature": {
+        "object": "Temporal range obstruction to two-term initial trace",
+        "carrier": "Complex E229376; original signed input Fourier labels",
+        "convention": "kappa12, T=P(dt), Z generalized-zero projector, L=TZ; coefficient conjugation only",
+        "class": "Finite constant descriptors; frozen printed K95 two-term initial datum at every nonzero epsilon",
+        "premises": [
+          "lab/process/error-trace-preregistration.json",
+          "explorations/conditional-build/mean-residual-2026-12-09.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/error-trace-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "certificate_refs": [
+        "lab/process/error-trace-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/error_trace_probe.py",
+        "Lean/GUFormalization/ErrorTrace.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "reopen_condition_ref": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "superseded_by": null,
+      "scope_note": "C1 zero-full-error trace excluded in the frozen printed class; first-jet family is not a propagated solution space or physical freedom count.",
+      "owner_ref": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "exclusions": [
+        {
+          "statement": "Zero full initial error cannot be reused for this native approximation; projected mean zero data are not the same premise.",
+          "owner_ref": "explorations/conditional-build/error-trace-2026-12-09.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Prepared traces satisfying all descriptor constraints and their preservation, on a common boundary/domain realization.",
+          "owner_ref": "explorations/conditional-build/error-trace-2026-12-09.md"
+        }
+      ]
     }
   ]
 }

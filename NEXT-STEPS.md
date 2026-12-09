@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-09 — Initial descriptor constraint precedes mean feedback
+
+[Result](explorations/conditional-build/error-trace-2026-12-09.md): RULED OUT zero full cubic-error trace and exact two-term initialization at nonzero amplitude in the frozen printed class: the native minus-input source violates a temporal range constraint. ESTABLISHED affine first-jet requirement; compatible propagated preparation and nonlinear mean return remain UNDETERMINED. The exact witness is TZ R3,m=theta0[128364 i gamma1-(4461476460/4619)gamma01]; quartic parity prevents cancellation at the same input label. The first-jet-compatible family has complex dimension122864/codimension106512 per input label, not a physical count or full consistency theorem. Native47 checks, four limited Lean cores and internal T2 review pass. Forecast RULED OUT scores .38, attempt1. Counter317→318; LB193→194; LC due319. No budget, SOURCE, grade, priority or physical-choice change.
+
 ## 2026-12-09 — Complete retained mean residual reaches a faster branch
 
 [Result](explorations/conditional-build/mean-residual-2026-12-09.md): ESTABLISHED complete two-term mean residual has nonzero weighted growing moments at rates6 and sqrt3. The retained cross-couplings and correction self-coupling do not cancel; full nonlinear error feedback at the same order remains UNDETERMINED. The structural moment is R3prime(0)+lambda R4(0), not either term alone. The exact rate6 component is 750068928/4619; its frozen-response coefficient is 10417624/4619. A same-order error return could still alter it. Native replay112 checks and four limited Lean cores pass; internal T2 specialist review applies only to the stated residual theorem. Forecast ESTABLISHED scores .305, attempt1. Counter316→317; LB192→193; LC due319. Bets, D/E, SOURCE, grades, priorities and choices unchanged.
