@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-08 — Open-support admission and local current graphs
+
+[Result](explorations/conditional-build/admission-local-jets-2026-12-08.md): ESTABLISHED finite-jet fullness for open full-polarization Fourier support and a polarized annihilator criterion; RULED OUT smooth pointwise positive-current graphs on the stated support-only tangent domains. Positive nonlocal norm control survives; native common-domain transfer remains UNDETERMINED.31 exact finite controls and five limited Lean cores pass; two specialists and hostile review check Fourier surjectivity, polarized constraints and scope. The stable-cone control has a positive nonlocal conserved coefficient norm. Forecast RULED OUT scores .06, first registered support-only local-graph attempt. Counter312→313; LB189→190. Bets, D/E caps, SOURCE/grade/priority and physical choices unchanged.
+
 ## 2026-12-08 — Tensor fate along nonlinear cosmological roll
 
 [Result](explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md): ESTABLISHED invariant growing shear cone on exact nonlinear upper-roll backgrounds, with universal limiting exponent/Hinf=(sqrt273-3)/2 across the owned positive-moment leading action. Scalar rolling does not restore unrestricted linear tensor stability; nonlinear anisotropic and14D fate remain UNDETERMINED. 23 exact identity/control checks and five scoped Lean cores pass; two specialists and hostile review check variational normalization, cone invariance and Riccati trapping. Constant torus anisotropy remains a zero-Weyl control, not automatically pure gauge. Forecast ESTABLISHED scores .065, first registered nonlinear-roll tensor attempt. Counter311→312; COSMOLOGY21→22/24,2remaining; other bets and LB counters unchanged. No D/E wave, SOURCE/grade/priority or physical adoption.

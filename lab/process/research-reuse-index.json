@@ -9502,6 +9502,37 @@
       "reopen_condition_ref": "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "Linear homogeneous tensors on exact nonlinear leading4D scalar backgrounds; no nonlinear tensor/14D stability or physical timescale claim. Scalar endpoints reused."
+    },
+    {
+      "id": "admission-local-jets-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+      "tested_statement": "ESTABLISHED finite-jet fullness for open full-polarization Fourier support and a polarized annihilator criterion; RULED OUT smooth pointwise positive-current graphs on the stated support-only tangent domains. Positive nonlocal norm control survives; native common-domain transfer remains UNDETERMINED.",
+      "signature": {
+        "object": "Open-support admission and local graph tangency",
+        "carrier": "Full coefficient spatial Fourier tangent fields",
+        "convention": "Real paired support, pointwise independent-dual current",
+        "class": "Any open full-polarization Fourier patch, unchanged D2 principal, positive current graph, q1=0 allowed",
+        "premises": [
+          "lab/process/admission-local-jets-preregistration.json",
+          "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+          "explorations/conditional-build/local-positive-descent-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/admission-local-jets-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/admission-local-jets-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/admission_local_jets_probe.py",
+        "Lean/GUFormalization/AdmissionLocalJets.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "Full-polarization open-support tangent class only; Fourier theorem not new instability or actual native domain admission."
     }
   ]
 }

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 189,
+      "runs": 190,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 312,
+    "count": 313,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4690,6 +4690,17 @@
       "selection": "Due LC311, all bets3remaining; existing cosmology tie preference. Exact nonlinear-background tensor successor, no new action.",
       "actual_delta": "ESTABLISHED invariant growing shear cone on exact nonlinear upper-roll backgrounds, with universal limiting exponent/Hinf=(sqrt273-3)/2 across the owned positive-moment leading action. Scalar rolling does not restore unrestricted linear tensor stability; nonlinear anisotropic and14D fate remain UNDETERMINED.",
       "effect": "BET-COSMOLOGY21->22/24; no scientific matrix/ledger absorption, LB counter, SOURCE, grade, priority, packet cap or adoption change."
+    },
+    {
+      "date": "2026-12-08",
+      "authority": "joe_direct_chat_go_main_track_after_LC",
+      "item": "admission-local-jets-2026-12-08",
+      "counter_before": 312,
+      "counter_after": 313,
+      "lane": "LB-CLASS",
+      "selection": "Counter312 regular slot; structural domain-applicability successor to local graph theorem. No packet cap reset.",
+      "actual_delta": "ESTABLISHED finite-jet fullness for open full-polarization Fourier support and a polarized annihilator criterion; RULED OUT smooth pointwise positive-current graphs on the stated support-only tangent domains. Positive nonlocal norm control survives; native common-domain transfer remains UNDETERMINED.",
+      "effect": "LB189->190; no scientific cell, ledger, SOURCE, grade, priority, bet, packet cap or adoption change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

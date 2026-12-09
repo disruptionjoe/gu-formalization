@@ -5209,10 +5209,10 @@
       "source": "lab/process/admission-local-jets-preregistration.json",
       "recorded_at": "2026-12-09T03:54:38.099035+00:00",
       "registered_at": "2026-12-09T03:54:38.099035+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.06,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_structural_classification",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
       "statement": "A smooth pointwise positive-current graph exists on a full-polarization open-support admitted tangent domain.",
@@ -5231,7 +5231,7 @@
         },
         "target_hypothesis": "A smooth pointwise positive-current graph exists on a full-polarization open-support admitted tangent domain.",
         "provenance": {
-          "type": "Analytic expectation before exact computation; scalar endpoints reused",
+          "type": "Analytic expectation before exact computation; inherited local graph obstruction reused. Closeout corrects copied scalar-endpoint provenance wording only; probabilities and registration unchanged.",
           "ref": "lab/process/admission-local-jets-preregistration.json"
         },
         "timing": "pre-execution",
