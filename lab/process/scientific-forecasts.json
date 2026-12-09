@@ -1484,6 +1484,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First full-ambient and quadratic preservation test of owned K; prior fixed-frequency kernel check reused."
+    },
+    "resonant-mean-growing-preparation": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First actual growing mean-source preparation test; prior nilpotent source control reused."
     }
   },
   "entries": [
@@ -5327,6 +5332,45 @@
       },
       "attempt_scope": "First full-ambient and quadratic preservation test of owned K; prior fixed-frequency kernel check reused.",
       "resolution_scope": "Fixed owned K preservation, not all polarizations or GU posterior."
+    },
+    {
+      "id": "mean-preparation-2026-12-09",
+      "kind": "prospective",
+      "requirement": "resonant-mean-growing-preparation",
+      "attempt_id": "mean-preparation-2026-12-09",
+      "source": "lab/process/mean-preparation-preregistration.json",
+      "recorded_at": "2026-12-09T15:27:12.427597+00:00",
+      "registered_at": "2026-12-09T15:27:12.427597+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/mean-preparation-2026-12-09.md",
+      "statement": "The fixed actual mean-source flow activates a growing temporal sector despite quadratic-order preparation, with a controlled forced-response consequence.",
+      "condition": "Owned frozen complex K95 kappa12 printed connection at zero output spatial frequency, forced by actual complete leading resonant amplitude flow at fixed two-mode initial data. Auxiliary coefficient norm; two diagnostic initial traces: zero and owned quadratic corrector. No nonlinear PDE approximation or physical preparation adopted.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The fixed actual mean-source flow activates a growing temporal sector despite quadratic-order preparation, with a controlled forced-response consequence.",
+        "provenance": {
+          "type": "Prospective judgment from owned nonlinear mean jets; no growing-sector calculation yet",
+          "ref": "lab/process/mean-preparation-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First actual growing mean-source preparation test; prior nilpotent source control reused.",
+      "resolution_scope": "Native prescribed mean-source preparation diagnostic, not full PDE instability or quantum mass gap."
     }
   ],
   "abandoned_attempts": [],

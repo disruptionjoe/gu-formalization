@@ -1,0 +1,31 @@
+{
+  "id": "mean-preparation-2026-12-09",
+  "registered_at": "2026-12-09T15:27:12.427597+00:00",
+  "basis_revision": "37e53aa8099d30d3b4413d4201ac860ac7deb7a3",
+  "program_target": "BET-MASS-GAP",
+  "tier": "T1",
+  "class_covered": "Owned frozen complex K95 kappa12 printed connection at zero output spatial frequency, forced by actual complete leading resonant amplitude flow at fixed two-mode initial data. Auxiliary coefficient norm; two diagnostic initial traces: zero and owned quadratic corrector. No nonlinear PDE approximation or physical preparation adopted.",
+  "tests": [
+    "Compute all growing temporal projectors on actual Q0(0) and Q0_second(0), retaining the full time symbol and all19 factors; check equations and original mean source jet.",
+    "Derive exact unstable forced response and controlled small-epsilon logarithmic-time asymptotics for zero and quadratic-corrector initial traces, using the owned local Banach flow.",
+    "State finite-horizon preparation identity, sensitivity and remaining full nonlinear feedback gap. No new input pair or fitted state after results."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Actual changing mean source reaches a growing sector and a controlled prepared response/initial-data sensitivity is proved at the prescribed leading-flow forcing scope.",
+    "RULED OUT": "All growing projections of both fixed source jets vanish, defeating this declared excitation discriminator; no universal stability claim.",
+    "UNDETERMINED": "Exact source/projector or remainder bridge cannot be supplied; name once."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_scope": "Native prescribed mean-source preparation diagnostic, not full PDE instability or quantum mass gap.",
+  "owners": [
+    "explorations/conditional-build/mean-source-2026-12-08.md",
+    "explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md",
+    "explorations/conditional-build/bet-mass-gap-corrector-2026-12-03.md"
+  ],
+  "accounting": "LC315, MASS21->22 of24 only after completion; no LB or packet wave",
+  "choice_budget_change": 0
+}
