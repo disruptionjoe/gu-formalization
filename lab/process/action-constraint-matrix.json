@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 192,
+      "runs": 193,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 316,
+    "count": 317,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4734,6 +4734,17 @@
       "selection": "Due LC, MASS and2PLUS1 tied3remaining; executable nonlinear mean-preparation discriminator. COS2remaining.",
       "actual_delta": "ESTABLISHED actual mean-source and second-jet coupling to rate-sqrt3 growing temporal sector; owned quadratic preparation removes constant forcing but leaves a controlled epsilon4 exponential response in the prescribed leading-flow mean problem. Full nonlinear feedback/cancellation and quantum mass gap remain UNDETERMINED.",
       "effect": "MASS21->22/24 only. LB, other bets, D/E caps, SOURCE, grades, priorities and physical choices unchanged."
+    },
+    {
+      "date": "2026-12-09",
+      "authority": "joe_direct_chat_go_after_mean_preparation",
+      "item": "mean-residual-2026-12-09",
+      "counter_before": 316,
+      "counter_after": 317,
+      "lane": "LB-CLASS",
+      "selection": "General residual-moment criterion with complete owned two-term native illustration; no LC due or D/E gate changed.",
+      "actual_delta": "ESTABLISHED complete two-term mean residual has nonzero weighted growing moments at rates6 and sqrt3. The retained cross-couplings and correction self-coupling do not cancel; full nonlinear error feedback at the same order remains UNDETERMINED.",
+      "effect": "LB192->193; all bet and packet budgets, SOURCE, grades, priorities and physical choices unchanged. LC due319."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

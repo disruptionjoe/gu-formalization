@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-09 — Complete retained mean residual reaches a faster branch
+
+[Result](explorations/conditional-build/mean-residual-2026-12-09.md): ESTABLISHED complete two-term mean residual has nonzero weighted growing moments at rates6 and sqrt3. The retained cross-couplings and correction self-coupling do not cancel; full nonlinear error feedback at the same order remains UNDETERMINED. The structural moment is R3prime(0)+lambda R4(0), not either term alone. The exact rate6 component is 750068928/4619; its frozen-response coefficient is 10417624/4619. A same-order error return could still alter it. Native replay112 checks and four limited Lean cores pass; internal T2 specialist review applies only to the stated residual theorem. Forecast ESTABLISHED scores .305, attempt1. Counter316→317; LB192→193; LC due319. Bets, D/E, SOURCE, grades, priorities and choices unchanged.
+
 ## 2026-12-09 — LC mean preparation and changing-source growth
 
 [Result](explorations/conditional-build/mean-preparation-2026-12-09.md): ESTABLISHED actual mean-source and second-jet coupling to rate-sqrt3 growing temporal sector; owned quadratic preparation removes constant forcing but leaves a controlled epsilon4 exponential response in the prescribed leading-flow mean problem. Full nonlinear feedback/cancellation and quantum mass gap remain UNDETERMINED. The local Banach-flow derivative bound controls the logarithmic-time remainder; finite-horizon preparation is exponentially sensitive in the auxiliary norm. Omitted same-order mean forcing can change the coefficient and is the next eligible bet discriminator. Exact replay, five limited Lean cores and internal T1 review pass. Forecast ESTABLISHED scores .095, attempt1. Counter315→316; MASS21→22/24; LB, other bets, D/E, SOURCE, grades, priorities and physical choices unchanged.

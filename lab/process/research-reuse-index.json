@@ -9626,6 +9626,45 @@
       "reopen_condition_ref": "explorations/conditional-build/mean-preparation-2026-12-09.md",
       "superseded_by": null,
       "scope_note": "Prescribed actual leading-flow mean source; zero and owned quadratic initial traces. No full nonlinear PDE, arbitrary finite-order preparation exclusion, source physical state or quantum mass-gap result."
+    },
+    {
+      "id": "mean-residual-2026-12-09",
+      "kind": "result",
+      "path": "explorations/conditional-build/mean-residual-2026-12-09.md",
+      "tested_statement": "ESTABLISHED complete two-term mean residual has nonzero weighted growing moments at rates6 and sqrt3. The retained cross-couplings and correction self-coupling do not cancel; full nonlinear error feedback at the same order remains UNDETERMINED.",
+      "signature": {
+        "object": "Growing residual moment and full retained mean residual",
+        "carrier": "K95 full printed connection temporal symbol and original resonant p/m leading-flow jets",
+        "convention": "kappa12, T=P(dt), coefficient auxiliary norm, zero initial frozen correction",
+        "class": "Complete epsilonU+epsilon2V residual and its first slow cubic jet and initial quartic value; local smooth leading flow",
+        "premises": [
+          "lab/process/mean-residual-preregistration.json",
+          "explorations/conditional-build/mean-preparation-2026-12-09.md",
+          "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/mean-residual-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/mean-residual-2026-12-09.md",
+      "certificate_refs": [
+        "lab/process/mean-residual-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mean_residual_probe.py",
+        "Lean/GUFormalization/MeanResidual.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/mean-residual-2026-12-09.md",
+      "reopen_condition_ref": "explorations/conditional-build/mean-residual-2026-12-09.md",
+      "superseded_by": null,
+      "scope_note": "Complete retained two-term residual at fixed native initial data; frozen correction only, not a full nonlinear instability or quantum mass-gap result.",
+      "owner_ref": "explorations/conditional-build/mean-residual-2026-12-09.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-order nonlinear error return and compatible third-order trace remain uncomputed.",
+          "owner_ref": "explorations/conditional-build/mean-residual-2026-12-09.md"
+        }
+      ]
     }
   ]
 }
