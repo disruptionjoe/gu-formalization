@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "count": 35,
+  "checks": [
+    "mode0 native equation",
+    "mode0 spacetime square",
+    "mode0 strict CW spatial margin",
+    "mode0 all19 temporal squares",
+    "mode0 conjugate mode",
+    "mode0 conjugate equation",
+    "mode0 real part grade1",
+    "mode0 imaginary part grade2",
+    "mode0 primary-minus Fourier reality",
+    "mode0 full vertex nonzero",
+    "mode0 conjugate vertex nonzero",
+    "mode0 real quadrature fixed",
+    "mode0 named receiver witnesses vertex",
+    "mode1 native equation",
+    "mode1 spacetime square",
+    "mode1 strict CW spatial margin",
+    "mode1 all19 temporal squares",
+    "mode1 conjugate mode",
+    "mode1 conjugate equation",
+    "mode1 real part grade1",
+    "mode1 imaginary part grade2",
+    "mode1 primary-minus Fourier reality",
+    "mode1 full vertex nonzero",
+    "mode1 conjugate vertex nonzero",
+    "mode1 real quadrature fixed",
+    "mode1 named receiver witnesses vertex",
+    "combined spatial shift square",
+    "native full-carrier sum symbol square",
+    "orbit quadratic leading coefficient",
+    "orbit linear coefficient",
+    "base-only shift square positive",
+    "nonzero vertex can annihilate polarized data",
+    "zero vertex imposes no shift",
+    "nonzero nilpotent shift control",
+    "independent rational square"
+  ],
+  "modes": [
+    {
+      "xi": {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "10": 2,
+        "4": 6
+      },
+      "q": "36",
+      "spatial_square": "37",
+      "vertex_blocks": 211,
+      "vertex_witness": {
+        "block": [
+          0,
+          1
+        ],
+        "blade": 192,
+        "coefficient": "-11*I/6"
+      }
+    },
+    {
+      "xi": {
+        "0": 1,
+        "1": 1,
+        "2": -2,
+        "10": 2,
+        "4": -6
+      },
+      "q": "36",
+      "spatial_square": "37",
+      "vertex_blocks": 211,
+      "vertex_witness": {
+        "block": [
+          0,
+          1
+        ],
+        "blade": 192,
+        "coefficient": "-11*I/6"
+      }
+    }
+  ],
+  "combined_spatial_shift": {
+    "1": 2,
+    "10": 4
+  },
+  "combined_square": "-12",
+  "scope": "Exact native coefficient/shift controls plus written measurable-domain theorem; no coupled backreaction spectrum, physical norm, full nonlinear John solution or actual orbit-excitation claim.",
+  "dependencies": {
+    "explorations/conditional-build/native-john-real-form-2026-12-03.md": "013e0e85b8cfd8fa9efa883669f20bf1dfc4ab47ed7019f137487d7f742dfbe3",
+    "tests/program-focus/john_view_transfer_probe.py": "b58d741f43d0d810b598f4f3e9f27d7d99715614a2462261651c4197c495ee52",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d",
+    "tests/program-focus/joint_record_transfer_probe.py": "19bff814ee8a29681d8456866513397ac3903c5a253fb9612cee87ad69d10026",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598"
+  }
+}

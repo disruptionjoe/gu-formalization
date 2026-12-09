@@ -9533,6 +9533,37 @@
       "reopen_condition_ref": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
       "superseded_by": null,
       "scope_note": "Full-polarization open-support tangent class only; Fourier theorem not new instability or actual native domain admission."
+    },
+    {
+      "id": "john-support-orbits-2026-12-08",
+      "kind": "result",
+      "path": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+      "tested_statement": "RULED OUT nonzero fixed full-polarization ambient Fourier support inside the real-principal cone invariant under two declared native John shifts. Individually strict-CW modes have nonzero vertices and combined spatial square-12; polarized/moving/joint-selected domains and physical backreaction remain UNDETERMINED.",
+      "signature": {
+        "object": "Native John shift support invariance",
+        "carrier": "Full E1920 spatial Fourier L2 on R13",
+        "convention": "Orthonormal K95 spatial metric; raw-to-orthonormal Clifford adapter retained",
+        "class": "Fixed H_S with full polarizations, S in q_sp>=0, invariant under declared two John multiplier maps and conjugates",
+        "premises": [
+          "lab/process/john-support-orbits-preregistration.json",
+          "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+          "explorations/conditional-build/native-john-real-form-2026-12-03.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/john-support-orbits-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+      "certificate_refs": [
+        "lab/process/john-support-orbits-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/john_support_orbits_probe.py",
+        "Lean/GUFormalization/JohnSupportOrbits.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+      "reopen_condition_ref": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+      "superseded_by": null,
+      "scope_note": "Fixed full-polarization measurable ambient L2 support, two prescribed native linear John directions; no actual orbit excitation, coupled solution, physical spectrum or base-only exclusion."
     }
   ]
 }

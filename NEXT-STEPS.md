@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-08 — Native John support-orbit exclusion
+
+[Result](explorations/conditional-build/john-support-orbits-2026-12-08.md): RULED OUT nonzero fixed full-polarization ambient Fourier support inside the real-principal cone invariant under two declared native John shifts. Individually strict-CW modes have nonzero vertices and combined spatial square-12; polarized/moving/joint-selected domains and physical backreaction remain UNDETERMINED.35 exact native/algebra controls and five limited Lean cores pass; two specialists and hostile review accept. Primary-minus reality is freshly checked for both modes. Support iteration is not a claim that one trajectory excites its entire orbit; the base-only projection has square+4. Forecast RULED OUT scores .035, first registered support-orbit attempt. Counter313→314; LB190→191. Bets, D/E caps, SOURCE/grades/priorities and physical choices unchanged.
+
 ## 2026-12-08 — Open-support admission and local current graphs
 
 [Result](explorations/conditional-build/admission-local-jets-2026-12-08.md): ESTABLISHED finite-jet fullness for open full-polarization Fourier support and a polarized annihilator criterion; RULED OUT smooth pointwise positive-current graphs on the stated support-only tangent domains. Positive nonlocal norm control survives; native common-domain transfer remains UNDETERMINED.31 exact finite controls and five limited Lean cores pass; two specialists and hostile review check Fourier surjectivity, polarized constraints and scope. The stable-cone control has a positive nonlocal conserved coefficient norm. Forecast RULED OUT scores .06, first registered support-only local-graph attempt. Counter312→313; LB189→190. Bets, D/E caps, SOURCE/grade/priority and physical choices unchanged.
