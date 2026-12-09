@@ -1,0 +1,30 @@
+{
+  "id": "john-support-orbits-2026-12-08",
+  "registered_at": "2026-12-09T04:06:53.380696+00:00",
+  "basis_revision": "d76b9ec074a30de22dd127f015420548e5f95afd",
+  "program_target": "LB-CLASS physical-state requirements",
+  "tier": "T1",
+  "class_covered": "Fixed full-polarization spatial Fourier domains H_S=L2(S;E1920) in frozen ambient K95; S measurable, positive measure, contained in real-principal cone q_sp>=0; invariant under actual first-order John multiplier maps from the declared two-mode family and conjugates. Prescribed connection control, not backreacted joint solution.",
+  "tests": [
+    "Use the owned family T=(12-P(i xi))b0 with xiA=(1,1,2,2,6) and xiB=(1,1,-2,2,-6) on legs0,1,2,10,4. Verify exact free residual, all19 strict CW margin and nonzero full-carrier vertex for both conjugate-paired modes.",
+    "Prove necessary and sufficient measurable support inclusion for a nonzero constant matrix times a Fourier shift on a full-polarization L2 support space.",
+    "Test whether translation orbits of these spatial shifts can remain in q_sp>=0; no finite-frequency sweep substitutes for orbit proof.",
+    "Retain zero-vertex, annihilated-polarization and base-only-projection controls. State why an orbit argument does not prove one physical trajectory excites its full orbit."
+  ],
+  "success": "ESTABLISHED if a nontrivial fixed stable-cone support domain invariant under the named maps is constructed; RULED OUT if the exact support/vertex identities exclude all such domains.",
+  "failure": "A failed mode residual, zero vertex or nonnegative shift span defeats the proposed exclusion; do not replace modes after observing results.",
+  "undetermined": "UNDETERMINED if the exact vertex/coordinate or domain bridge cannot be typed. No inference of full coupled finite-strength instability.",
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.85,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Fixed support-only invariant-domain claim; not positivity of every nonlocal norm or a GU posterior.",
+  "owners": [
+    "explorations/conditional-build/john-view-transfer-2026-11-30.md",
+    "explorations/conditional-build/native-graph-preservation-2026-12-01.md",
+    "explorations/conditional-build/admission-local-jets-2026-12-08.md"
+  ],
+  "packet_effect": "One LB-CLASS structural discriminator, no D/E, LC or bet wave",
+  "choice_budget_change": 0
+}

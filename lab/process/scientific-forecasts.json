@@ -1474,6 +1474,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First support-only domain applicability attempt; inherited local full-jet obstruction reused, no new bar search."
+    },
+    "john-invariant-stable-support": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First fixed support-orbit invariance attempt; actual John family reused."
     }
   },
   "entries": [
@@ -5239,6 +5244,45 @@
       },
       "attempt_scope": "First support-only domain applicability attempt; inherited local full-jet obstruction reused, no new bar search.",
       "resolution_scope": "Forecast of local positive graph route under declared support-only tangent class; not global positivity or GU odds."
+    },
+    {
+      "id": "john-support-orbits-2026-12-08",
+      "kind": "prospective",
+      "requirement": "john-invariant-stable-support",
+      "attempt_id": "john-support-orbits-2026-12-08",
+      "source": "lab/process/john-support-orbits-preregistration.json",
+      "recorded_at": "2026-12-09T04:06:53.380696+00:00",
+      "registered_at": "2026-12-09T04:06:53.380696+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+      "statement": "A nonzero full-polarization Fourier domain confined to the stable principal cone is invariant under the two declared native John shifts.",
+      "condition": "Fixed full-polarization spatial Fourier domains H_S=L2(S;E1920) in frozen ambient K95; S measurable, positive measure, contained in real-principal cone q_sp>=0; invariant under actual first-order John multiplier maps from the declared two-mode family and conjugates. Prescribed connection control, not backreacted joint solution.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A nonzero full-polarization Fourier domain confined to the stable principal cone is invariant under the two declared native John shifts.",
+        "provenance": {
+          "type": "Analytic expectation before exact computation; native John family and frozen ambient principal identity reused",
+          "ref": "lab/process/john-support-orbits-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First fixed support-orbit invariance attempt; actual John family reused.",
+      "resolution_scope": "Fixed support-only invariant-domain claim; not positivity of every nonlocal norm or a GU posterior."
     }
   ],
   "abandoned_attempts": [],
