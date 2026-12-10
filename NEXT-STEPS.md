@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-10 — Full-time mean source nullness fails at the fourth derivative
+
+[Result](explorations/conditional-build/mean-output-null-2026-12-10.md): RULED OUT full-time growing mean-source nullness in the unchanged16-parameter bank: derivative4 gives rank9 versus augmented10. Prefix through derivative3 remains feasible; bounded response and physical preparation remain UNDETERMINED. 936 exact assertions and internal T2 review. Regular322->323; LB197->198; all bets22/24 unchanged; LC next323. No packet cap, priority, grade, SOURCE or physical-choice change. Next: due LC323; then distinguish source nullness from bounded response using the exact42-state realization.
+
 ## 2026-12-10 — Complete-trace mean feedback and preparation dependence
 
 [Result](explorations/conditional-build/mean-trace-map-2026-12-10.md): ESTABLISHED complete-trace finite-time affine transfer; preparation affects the initial growing mean source. The fixed bank cancels both source jets (rank4,60 equations,16 real parameters). Full-time cancellation and physical stability remain UNDETERMINED. 450 exact assertions and internal T2 review. Regular321->322; LB196->197; all bets22/24 unchanged; LC next323. No packet cap, priority, grade, SOURCE or physical-choice change. Next: output-nulling of the same frozen bank under the full finite descriptor, not another arbitrary preparation.

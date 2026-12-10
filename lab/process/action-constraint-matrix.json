@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 197,
+      "runs": 198,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 322,
+    "count": 323,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4800,6 +4800,17 @@
       "selection": "User-approved native mean feedback on full consistent cubic traces, scoped by geometry-versus-physics routing",
       "actual_delta": "ESTABLISHED complete-trace finite-time affine transfer; preparation affects the initial growing mean source. The fixed bank cancels both source jets (rank4,60 equations,16 real parameters). Full-time cancellation and physical stability remain UNDETERMINED.",
       "effect": "Regular321->322; LB196->197; all bets22/24 unchanged; LC next323. D/E, SOURCE, grades, priorities and choices unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "authority": "joe_direct_chat_go_same_bank_full_time_nullness",
+      "item": "mean-output-null-2026-12-10",
+      "counter_before": 322,
+      "counter_after": 323,
+      "lane": "LB-CLASS",
+      "selection": "User-approved full-time source-nullness in the unchanged compatible-trace bank",
+      "actual_delta": "RULED OUT full-time growing mean-source nullness in the unchanged16-parameter bank: derivative4 gives rank9 versus augmented10. Prefix through derivative3 remains feasible; bounded response and physical preparation remain UNDETERMINED.",
+      "effect": "Regular322->323; LB197->198; all bets22/24 unchanged; LC next323. D/E, SOURCE, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

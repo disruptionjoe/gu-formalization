@@ -9861,6 +9861,42 @@
           "owner_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md"
         }
       ]
+    },
+    {
+      "id": "mean-output-null-2026-12-10",
+      "kind": "result",
+      "path": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+      "tested_statement": "RULED OUT full-time growing mean-source nullness in the unchanged16-parameter bank: derivative4 gives rank9 versus augmented10. Prefix through derivative3 remains feasible; bounded response and physical preparation remain UNDETERMINED.",
+      "signature": {
+        "object": "Full-time source-nullness in fixed consistent-trace bank",
+        "carrier": "K95 printed E229376 at original signed p/m and mean labels",
+        "convention": "Fixed-time epsilon expansion; auxiliary coefficient maps, no physical energy",
+        "class": "Full-time growing quartic mean-source nullness in unchanged16-real-parameter bank of complete consistent cubic traces; formal constant-coefficient hierarchy only. Not all preparations, nonlinear stability or physical state selection.",
+        "premises": [
+          "lab/process/mean-output-null-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/mean-output-null-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+      "certificate_refs": [
+        "lab/process/mean-output-null-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mean_output_null_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+      "reopen_condition_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+      "superseded_by": null,
+      "scope_note": "Full-time growing quartic mean-source nullness in unchanged16-real-parameter bank of complete consistent cubic traces; formal constant-coefficient hierarchy only. Not all preparations, nonlinear stability or physical state selection.",
+      "owner_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Bounded response, larger preparation classes, nonlinear small-error regime and physical state remain unresolved.",
+          "owner_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md"
+        }
+      ]
     }
   ]
 }
