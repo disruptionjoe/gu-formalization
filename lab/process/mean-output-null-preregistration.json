@@ -1,0 +1,29 @@
+{
+  "id": "mean-output-null-2026-12-10",
+  "registered_at": "2026-12-10T19:07:36.654677+00:00",
+  "basis_revision": "c340b1f838d3f0e5dde797cfb779f6864277b917",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T2",
+  "class_covered": "Frozen K95 printed kappa12 constant descriptor, fixed-time coefficient hierarchy through epsilon4; same16 real trace parameters as mean-trace-map, all12 growing mean blocks.",
+  "statement": "Does the unchanged source-generated consistent-trace bank null the complete growing quartic mean source for all time?",
+  "criteria": {
+    "ESTABLISHED": "An exact witness and invariant augmented-state Krylov closure prove F_a(t)=0 for all t in the constant finite descriptor.",
+    "RULED OUT": "An exact derivative row separator proves no trace in this unchanged bank nulls F_a(t) on any interval containing0. Only this bank is excluded.",
+    "UNDETERMINED": "No incompatibility or exact closure obtained by derivative24, or a native identity/computation remains unresolved."
+  },
+  "bank": "Exactly mean-trace-map-preregistration: Pi_k times U,f,Tf,Sf at k=p,m, real/imaginary quadratures, conjugate opposite labels;16 real parameters, no new seeds.",
+  "tests": [
+    "Reproduce initial two source jets from predecessor certificate.",
+    "Compute successive source derivatives under G=-D0 A-i omega, retaining b=-D0 f, R40, R31 and compulsory h_alg. Test exact affine rank at every step.",
+    "Stop on first augmented-rank increase above matrix rank and certify a dual separator; retain an exact previous-order feasible witness.",
+    "If no inconsistency, prove invariant augmented-state closure including constant and time coordinates before claiming all-time cancellation. Hard cap derivative24.",
+    "Run small exact controls for misleading early cancellation and true invariant output-nullness. No actual nonlinear or physical-stability conclusion."
+  ],
+  "forecast": {
+    "ESTABLISHED": 0.2,
+    "RULED OUT": 0.65,
+    "UNDETERMINED": 0.15
+  },
+  "choice_budget_change": 0,
+  "accounting": "Regular322->323; LB197->198; nextLC323, no packet or bet change"
+}

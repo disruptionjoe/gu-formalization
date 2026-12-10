@@ -74,6 +74,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |moving-principal-current-jet|0|1|UNDETERMINED|
 |inverse-kappa-analytic-selection|0|1|UNDETERMINED|
 |consistent-trace-mean-feedback|0|1|UNDETERMINED|
+|same-bank-full-time-mean-cancellation|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -189,6 +190,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |lc-moving-flux-2026-12-10|prospective|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
 |analytic-preparation-2026-12-10|prospective|ESTABLISHED / 0.65|ESTABLISHED|0.195000|
 |mean-trace-map-2026-12-10|prospective|ESTABLISHED / 0.65|ESTABLISHED|0.195000|
+|mean-output-null-2026-12-10|prospective|RULED OUT / 0.65|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

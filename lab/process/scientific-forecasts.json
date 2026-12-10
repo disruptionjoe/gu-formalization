@@ -1519,6 +1519,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First registered full compulsory-trace mean-feedback diagnostic."
+    },
+    "same-bank-full-time-mean-cancellation": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered full-time test of the unchanged bank; predecessor tested two source jets only."
     }
   },
   "entries": [
@@ -5635,6 +5640,45 @@
       },
       "attempt_scope": "First registered full compulsory-trace mean-feedback diagnostic.",
       "resolution_scope": "Local mean-source diagnostic, no physical preparation, stability or GU posterior."
+    },
+    {
+      "id": "mean-output-null-2026-12-10",
+      "kind": "prospective",
+      "requirement": "same-bank-full-time-mean-cancellation",
+      "attempt_id": "mean-output-null-2026-12-10",
+      "source": "lab/process/mean-output-null-preregistration.json",
+      "recorded_at": "2026-12-10T19:07:36.654677+00:00",
+      "registered_at": "2026-12-10T19:07:36.654677+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+      "statement": "Does the unchanged source-generated consistent-trace bank null the complete growing quartic mean source for all time?",
+      "condition": "Frozen K95 printed kappa12 constant descriptor, fixed-time coefficient hierarchy through epsilon4; same16 real trace parameters as mean-trace-map, all12 growing mean blocks.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.2,
+          "RULED OUT": 0.65,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the unchanged source-generated consistent-trace bank null the complete growing quartic mean source for all time?",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/mean-output-null-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered full-time test of the unchanged bank; predecessor tested two source jets only.",
+      "resolution_scope": "Frozen-bank coefficient output-nulling only; no physical preparation or GU posterior."
     }
   ],
   "abandoned_attempts": [],
