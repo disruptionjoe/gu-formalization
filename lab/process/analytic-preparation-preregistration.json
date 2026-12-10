@@ -1,0 +1,27 @@
+{
+  "id": "analytic-preparation-2026-12-10",
+  "registered_at": "2026-12-10T17:57:52.161951+00:00",
+  "basis_revision": "bc04ab497057972c2f2cd3a8b83c565f10c7276a",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T2",
+  "class_covered": "Fixed constant printed coefficient T,S, C1([0,T0],E)-valued convergent power series in h=1/kappa at0, prescribed forcing analytic in h; native homogeneous mode and fixed cubic Fourier forcing controls. Distinguish epsilon and fast coordinates.",
+  "statement": "Analyticity in h determines at most one fixed-forcing history germ, but its existence and transfer to the owned John class need separate conditions.",
+  "tests": [
+    "Prove analytic uniqueness by coefficient recurrence and construct finite-frequency forcing solution with geometric-series remainder in a declared auxiliary induced norm.",
+    "Check native eigenmode scaling, original on-shell John modes at fixed physical time versus fast time, and kernel exclusion.",
+    "Evaluate resonant projection of original signed p/m cubic forcing at h=1/12 using exact owned polynomial projector; report poles and limit of transfer.",
+    "Compare with divergent formal-series control; actual nonlinear invariant family remains UNDETERMINED unless a common domain/convergence/branch-preservation proof is supplied."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Analyticity in h determines at most one fixed-forcing history germ, but its existence and transfer to the owned John class need separate conditions.",
+    "RULED OUT": "An exact countercontrol contradicts the stated diagnostic in its declared class.",
+    "UNDETERMINED": "A required owned operator, domain or exact computation is unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.25
+  },
+  "choice_budget_change": 0,
+  "accounting": "LC319 first then regular320; no packet-cap reset"
+}

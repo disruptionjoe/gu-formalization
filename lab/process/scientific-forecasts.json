@@ -1504,6 +1504,16 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First complete descriptor consistent-trace/selection audit; prior initial-range test is not this preservation theorem."
+    },
+    "moving-principal-current-jet": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered test of Held K95 E1920 O384; unchanged D2/E2 principal insertion N_a and owned free lower L; first derivative of transported kernel, arbitrary independent dual, no physical norm."
+    },
+    "inverse-kappa-analytic-selection": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered test of Fixed constant printed coefficient T,S, C1([0,T0],E)-valued convergent power series in h=1/kappa at0, prescribed forcing analytic in h; native homogeneous mode and fixed cubic Fourier forcing controls. Distinguish epsilon and fast coordinates."
     }
   },
   "entries": [
@@ -5503,6 +5513,84 @@
       },
       "attempt_scope": "First complete descriptor consistent-trace/selection audit; prior initial-range test is not this preservation theorem.",
       "resolution_scope": "Fixed linear descriptor consistency and selection audit; not full nonlinear instability, physical admissibility or GU odds."
+    },
+    {
+      "id": "lc-moving-flux-2026-12-10",
+      "kind": "prospective",
+      "requirement": "moving-principal-current-jet",
+      "attempt_id": "lc-moving-flux-2026-12-10",
+      "source": "lab/process/lc-moving-flux-preregistration.json",
+      "recorded_at": "2026-12-10T17:57:52.161951+00:00",
+      "registered_at": "2026-12-10T17:57:52.161951+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md",
+      "statement": "The existing transported record does not retain all initially descended base principal currents.",
+      "condition": "Held K95 E1920 O384; unchanged D2/E2 principal insertion N_a and owned free lower L; first derivative of transported kernel, arbitrary independent dual, no physical norm.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The existing transported record does not retain all initially descended base principal currents.",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/lc-moving-flux-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered test of Held K95 E1920 O384; unchanged D2/E2 principal insertion N_a and owned free lower L; first derivative of transported kernel, arbitrary independent dual, no physical norm.",
+      "resolution_scope": "Scoped diagnostic only; no physical preparation or GU posterior."
+    },
+    {
+      "id": "analytic-preparation-2026-12-10",
+      "kind": "prospective",
+      "requirement": "inverse-kappa-analytic-selection",
+      "attempt_id": "analytic-preparation-2026-12-10",
+      "source": "lab/process/analytic-preparation-preregistration.json",
+      "recorded_at": "2026-12-10T17:57:52.161951+00:00",
+      "registered_at": "2026-12-10T17:57:52.161951+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "statement": "Analyticity in h determines at most one fixed-forcing history germ, but its existence and transfer to the owned John class need separate conditions.",
+      "condition": "Fixed constant printed coefficient T,S, C1([0,T0],E)-valued convergent power series in h=1/kappa at0, prescribed forcing analytic in h; native homogeneous mode and fixed cubic Fourier forcing controls. Distinguish epsilon and fast coordinates.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Analyticity in h determines at most one fixed-forcing history germ, but its existence and transfer to the owned John class need separate conditions.",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/analytic-preparation-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered test of Fixed constant printed coefficient T,S, C1([0,T0],E)-valued convergent power series in h=1/kappa at0, prescribed forcing analytic in h; native homogeneous mode and fixed cubic Fourier forcing controls. Distinguish epsilon and fast coordinates.",
+      "resolution_scope": "Scoped diagnostic only; no physical preparation or GU posterior."
     }
   ],
   "abandoned_attempts": [],

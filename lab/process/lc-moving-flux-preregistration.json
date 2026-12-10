@@ -1,0 +1,25 @@
+{
+  "id": "lc-moving-flux-2026-12-10",
+  "registered_at": "2026-12-10T17:57:52.161951+00:00",
+  "basis_revision": "bc04ab497057972c2f2cd3a8b83c565f10c7276a",
+  "program_target": "BET-2PLUS1",
+  "tier": "T2",
+  "class_covered": "Held K95 E1920 O384; unchanged D2/E2 principal insertion N_a and owned free lower L; first derivative of transported kernel, arbitrary independent dual, no physical norm.",
+  "statement": "The existing transported record does not retain all initially descended base principal currents.",
+  "tests": [
+    "Compute O[N_a,L]P for initially descended a=1..5, plus identity and old C4 controls.",
+    "State temporal density versus spatial current, output-basis independence and finite-coefficient versus physical scope."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "The existing transported record does not retain all initially descended base principal currents.",
+    "RULED OUT": "An exact countercontrol contradicts the stated diagnostic in its declared class.",
+    "UNDETERMINED": "A required owned operator, domain or exact computation is unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.2
+  },
+  "choice_budget_change": 0,
+  "accounting": "LC319 first then regular320; no packet-cap reset"
+}
