@@ -176,3 +176,7 @@ Equivalent recursive `rg` search found92 matching lines in48 files. Hits are a d
 ## 7. Acceptance and effect boundary
 
 T3 read-only evidence comparison; no new scientific probe. Checks passed: all36 IDs unique and required object groups represented; owner links resolve; cited literature locators reviewed; search counts reproduced against frozen tracked Markdown; preregistration precedes results; no protected scientific/status/forecast/budget files modified; frontmatter population (zero failures), program-focus, public-path (four checks) and whitespace gates passed. The frozen search reproduced92 lines across48 files. The frontmatter-population file is generated bookkeeping only. No SOURCE, GU claim, grade, verdict, forecast outcome, priority, LC/bet/packet count or physical choice-budget change. Forecasts remain the preregistered predictions, not evidence.
+
+## Related consideration (2026-12-10)
+
+[Invariant-pocket disposition](invariant-pocket-consider-2026-12-10.md): vocabulary only; distinguishes invariant reachable dynamics from an invariant admitted output-null set, and incorporates the completed fixed-bank result. No new test or priority.
