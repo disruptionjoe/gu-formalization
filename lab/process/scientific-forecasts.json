@@ -1514,6 +1514,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First registered test of Fixed constant printed coefficient T,S, C1([0,T0],E)-valued convergent power series in h=1/kappa at0, prescribed forcing analytic in h; native homogeneous mode and fixed cubic Fourier forcing controls. Distinguish epsilon and fast coordinates."
+    },
+    "consistent-trace-mean-feedback": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered full compulsory-trace mean-feedback diagnostic."
     }
   },
   "entries": [
@@ -5591,6 +5596,45 @@
       },
       "attempt_scope": "First registered test of Fixed constant printed coefficient T,S, C1([0,T0],E)-valued convergent power series in h=1/kappa at0, prescribed forcing analytic in h; native homogeneous mode and fixed cubic Fourier forcing controls. Distinguish epsilon and fast coordinates.",
       "resolution_scope": "Scoped diagnostic only; no physical preparation or GU posterior."
+    },
+    {
+      "id": "mean-trace-map-2026-12-10",
+      "kind": "prospective",
+      "requirement": "consistent-trace-mean-feedback",
+      "attempt_id": "mean-trace-map-2026-12-10",
+      "source": "lab/process/mean-trace-map-preregistration.json",
+      "recorded_at": "2026-12-10T18:41:24.872425+00:00",
+      "registered_at": "2026-12-10T18:41:24.872425+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md",
+      "statement": "The full compulsory cubic correction plus free consistent traces gives an explicit affine finite-time quartic mean response; its first two growing-source jets depend nontrivially on preparation.",
+      "condition": "Frozen K95 printed kappa12 coefficient descriptor at signed original p/m labels, epsilon expansion at fixed physical time; no own-wedge Euler or physical instability claim.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The full compulsory cubic correction plus free consistent traces gives an explicit affine finite-time quartic mean response; its first two growing-source jets depend nontrivially on preparation.",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/mean-trace-map-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered full compulsory-trace mean-feedback diagnostic.",
+      "resolution_scope": "Local mean-source diagnostic, no physical preparation, stability or GU posterior."
     }
   ],
   "abandoned_attempts": [],

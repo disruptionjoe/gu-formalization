@@ -1,0 +1,47 @@
+{
+  "id": "mean-trace-map-2026-12-10",
+  "registered_at": "2026-12-10T18:41:24.872425+00:00",
+  "basis_revision": "d91aafb725432fc4c32fbfb9ea2491e2bccb9da6",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T2",
+  "class_covered": "Frozen K95 printed kappa12 coefficient descriptor at signed original p/m labels, epsilon expansion at fixed physical time; no own-wedge Euler or physical instability claim.",
+  "statement": "The full compulsory cubic correction plus free consistent traces gives an explicit affine finite-time quartic mean response; its first two growing-source jets depend nontrivially on preparation.",
+  "criteria": {
+    "ESTABLISHED": "The full compulsory cubic correction plus free consistent traces gives an explicit affine finite-time quartic mean response; its first two growing-source jets depend nontrivially on preparation.",
+    "RULED OUT": "An exact identity shows the proposed transfer is invalid or all free consistent traces leave both source jets unchanged.",
+    "UNDETERMINED": "A required descriptor coefficient or exact feedback calculation is unresolved."
+  },
+  "bank": {
+    "labels": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "seeds": [
+      "U_k",
+      "f_k=R3,k(0)",
+      "T f_k",
+      "S_k f_k"
+    ],
+    "directions": "Pi_k seed and i Pi_k seed with opposite label conjugation; sixteen real parameters before dependence",
+    "no_extension": "No seed, rank target or subspace may be adjusted after outcomes."
+  },
+  "tests": [
+    "Derive D0 from second Laurent projector jet; check left/right resolvent and descriptor identities.",
+    "Demodulate e3 to h_alg+v, vprime=(-D0 A-i omega)v-D0 f on im Pi. Derive finite-time affine Duhamel map for each mean growing block, keeping initial free mean trace explicit.",
+    "Compute F_a(0) and F_a_prime(0), for all twelve growing temporal blocks, including compulsory h_alg and b=-D0 f.",
+    "Solve the stacked two-jet affine system in the frozen bank. Exact feasibility witness or rank/augmented-rank mismatch applies only to this bank; initial jets are not long-time exponential amplitudes."
+  ],
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.25
+  },
+  "choice_budget_change": 0,
+  "accounting": "Regular321->322; LB196->197; LC next323; packet/bet budgets unchanged"
+}
