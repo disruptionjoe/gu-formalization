@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-10 — LC moving principal-current jets
+
+[Result](explorations/conditional-build/lc-moving-flux-2026-12-10.md): ESTABLISHED nonzero moving-kernel jets for all three base and two initially descended normal principal currents; temporal density retains descent. Physical current/observer remains UNDETERMINED. 26 exact checks and internal T2 review. LC319->320; BET-2PLUS1 21->22/24; LB unchanged. No packet cap, priority, grade, SOURCE or physical-choice change.
+
 ## 2026-12-09 — Full consistent traces: forced algebraic part, free growth
 
 [Result](explorations/conditional-build/consistent-trace-2026-12-09.md): ESTABLISHED complete fixed-frequency linear consistent-trace family:114660 complex free coordinates,114716 forced algebraic coordinates,8204 additional constraints beyond first-jet compatibility. The native cubic algebraic component is derived; the free mean sector retains rate6 growth. Physical preparation and nonlinear stability remain UNDETERMINED. The polynomial resolvent derives h_alg=-C0 f(0)-C1 fprime(0); no free trace is chosen. Dimensions are per complex Fourier label, not physical degrees or a minimum datum cost. Native48 checks and four limited Lean cores pass, with internal T2 review. Forecast ESTABLISHED scores .195, attempt1. Counter318→319; LB194→195. LC is next under unchanged cadence; bets, D/E, SOURCE, grades, priorities and choices unchanged.

@@ -9753,6 +9753,42 @@
           "owner_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md"
         }
       ]
+    },
+    {
+      "id": "lc-moving-flux-2026-12-10",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-moving-flux-2026-12-10.md",
+      "tested_statement": "ESTABLISHED nonzero moving-kernel jets for all three base and two initially descended normal principal currents; temporal density retains descent. Physical current/observer remains UNDETERMINED.",
+      "signature": {
+        "object": "Moving principal-current first jet",
+        "carrier": "K95 E1920 and O384",
+        "convention": "Owned independent-dual current, no physical norm",
+        "class": "First moving jet of unchanged coefficient currents; no physical observer, positive norm or full PDE claim.",
+        "premises": [
+          "lab/process/lc-moving-flux-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/lc-moving-flux-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md",
+      "certificate_refs": [
+        "lab/process/lc-moving-flux-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_moving_flux_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md",
+      "superseded_by": null,
+      "scope_note": "First moving jet of unchanged coefficient currents; no physical observer, positive norm or full PDE claim.",
+      "owner_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Physical common state/domain/current and nonlinear preparation remain unresolved.",
+          "owner_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md"
+        }
+      ]
     }
   ]
 }

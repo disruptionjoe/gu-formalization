@@ -1,0 +1,253 @@
+{
+  "outcome": "ESTABLISHED",
+  "checks": [
+    "OP=0",
+    "P squared",
+    "initial descent time",
+    "product derivative time",
+    "initial descent N1",
+    "product derivative N1",
+    "initial descent N2",
+    "product derivative N2",
+    "initial descent N3",
+    "product derivative N3",
+    "initial descent N4",
+    "product derivative N4",
+    "initial descent N5",
+    "product derivative N5",
+    "time density remains descended",
+    "nonzero native spatial jet N1",
+    "nonzero native spatial jet N2",
+    "nonzero native spatial jet N3",
+    "nonzero native spatial jet N4",
+    "nonzero native spatial jet N5",
+    "old compact C4 initial descent",
+    "old compact C4 moving leak control",
+    "toy transported evolution",
+    "toy current leak",
+    "toy changed insertion restores descent",
+    "toy commuting control"
+  ],
+  "native": {
+    "time": {
+      "jet_zero": true,
+      "blocks": 0,
+      "jet_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "first_block": []
+    },
+    "N1": {
+      "jet_zero": false,
+      "blocks": 28,
+      "jet_sha256": "c2589e095327e10e7336eeb1618d9f2f0de87b00a488f6c43920bd4eb717858d",
+      "first_block": [
+        [
+          1,
+          1,
+          [
+            [
+              7,
+              "3/2"
+            ],
+            [
+              59,
+              "-3/4"
+            ],
+            [
+              2068,
+              "3/4"
+            ],
+            [
+              4120,
+              "3/4"
+            ]
+          ]
+        ]
+      ]
+    },
+    "N2": {
+      "jet_zero": false,
+      "blocks": 28,
+      "jet_sha256": "02fc94f83f814c6ad794309494c23ff230b1f8adc9e0d3d2bf361a96dcdcf046",
+      "first_block": [
+        [
+          1,
+          1,
+          [
+            [
+              61,
+              "-3/4"
+            ],
+            [
+              151,
+              "3/4"
+            ],
+            [
+              279,
+              "1/4"
+            ],
+            [
+              535,
+              "1/8"
+            ],
+            [
+              1044,
+              "-3/4"
+            ],
+            [
+              4126,
+              "-3/4"
+            ],
+            [
+              8215,
+              "-5/16"
+            ]
+          ]
+        ]
+      ]
+    },
+    "N3": {
+      "jet_zero": false,
+      "blocks": 28,
+      "jet_sha256": "635355319493eb28c94e522ec16d5b79f3f6ab700e09c4f3d8e12d632629f0bb",
+      "first_block": [
+        [
+          1,
+          1,
+          [
+            [
+              13,
+              "-3/2"
+            ],
+            [
+              155,
+              "3/4"
+            ],
+            [
+              283,
+              "1/4"
+            ],
+            [
+              539,
+              "1/8"
+            ],
+            [
+              1048,
+              "-3/4"
+            ],
+            [
+              2078,
+              "3/4"
+            ],
+            [
+              8219,
+              "-5/16"
+            ]
+          ]
+        ]
+      ]
+    },
+    "N4": {
+      "jet_zero": false,
+      "blocks": 32,
+      "jet_sha256": "026c7ba7701a67d0350fdcc8510b9ed61ed7ae745592b2bdc6c0de49ef9af13e",
+      "first_block": [
+        [
+          0,
+          1,
+          [
+            [
+              4,
+              "-3/4"
+            ],
+            [
+              56,
+              "3/8"
+            ],
+            [
+              146,
+              "3/8"
+            ],
+            [
+              274,
+              "1/8"
+            ],
+            [
+              530,
+              "1/4"
+            ],
+            [
+              1041,
+              "3/4"
+            ],
+            [
+              2071,
+              "-3/8"
+            ],
+            [
+              4123,
+              "-3/8"
+            ]
+          ]
+        ]
+      ]
+    },
+    "N5": {
+      "jet_zero": false,
+      "blocks": 32,
+      "jet_sha256": "c9165f648e5e587e39d4eded8f54a8d56712386824d9481f27aaf479067dd93e",
+      "first_block": [
+        [
+          0,
+          1,
+          [
+            [
+              8,
+              "-3/4"
+            ],
+            [
+              52,
+              "-3/8"
+            ],
+            [
+              162,
+              "3/8"
+            ],
+            [
+              290,
+              "1/8"
+            ],
+            [
+              546,
+              "1/4"
+            ],
+            [
+              1057,
+              "3/4"
+            ],
+            [
+              2087,
+              "-3/8"
+            ],
+            [
+              4139,
+              "-3/8"
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "dependencies": {
+    "tests/program-focus/lc_moving_flux_probe.py": "a884dd6b6460558e24276a0fe633a6db131c40bcb9198b6646bd779027d303e8",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/joint_admission_defects_probe.py": "9150add181a56023ae366596c9bf9980f0b854da268393a6b454325ad7795e46",
+    "tests/program-focus/john_view_transfer_probe.py": "b58d741f43d0d810b598f4f3e9f27d7d99715614a2462261651c4197c495ee52",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e",
+    "lab/process/lc-record-current-certificates.json": "dbd4cd8654ce416aec368bc7de1a2fc8bb947452421d6e13c2bc175ac55e3c64",
+    "lab/process/lc-moving-flux-preregistration.json": "6229d64dccc75f6d4e77d4b2db3ba4d8236cec7d4dda1effc597ebe367cfadea"
+  },
+  "scope": "First moving jet of unchanged coefficient currents; no physical observer, positive norm or full PDE claim."
+}

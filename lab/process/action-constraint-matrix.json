@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 319,
+    "count": 320,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4767,6 +4767,17 @@
       "selection": "Full descriptor consistency and forced-versus-free selection audit; no new embedding or preparation.",
       "actual_delta": "ESTABLISHED complete fixed-frequency linear consistent-trace family:114660 complex free coordinates,114716 forced algebraic coordinates,8204 additional constraints beyond first-jet compatibility. The native cubic algebraic component is derived; the free mean sector retains rate6 growth. Physical preparation and nonlinear stability remain UNDETERMINED.",
       "effect": "LB194->195; LC due next319. Bets, D/E caps, SOURCE, grades, priorities and choices unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "authority": "joe_direct_chat_go_analytic_preparation_after_LC",
+      "item": "lc-moving-flux-2026-12-10",
+      "counter_before": 319,
+      "counter_after": 320,
+      "lane": "LC-BETS",
+      "selection": "Due bet with most remaining timebox",
+      "actual_delta": "ESTABLISHED nonzero moving-kernel jets for all three base and two initially descended normal principal currents; temporal density retains descent. Physical current/observer remains UNDETERMINED.",
+      "effect": "LC319->320; BET-2PLUS1 21->22/24; LB unchanged. D/E, SOURCE, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
