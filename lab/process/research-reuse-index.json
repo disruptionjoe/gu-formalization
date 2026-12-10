@@ -9789,6 +9789,42 @@
           "owner_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md"
         }
       ]
+    },
+    {
+      "id": "analytic-preparation-2026-12-10",
+      "kind": "result",
+      "path": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "tested_statement": "ESTABLISHED fixed-domain analytic uniqueness and finite-frequency existence/remainder, with exact native parameter and cubic-residue tests. An actual nonlinear John-preserving analytic preparation remains UNDETERMINED.",
+      "signature": {
+        "object": "Fixed-domain inverse-kappa analytic history germ",
+        "carrier": "K95 printed E229376 and fixed finite-frequency coefficient histories",
+        "convention": "h=1/kappa at fixed physical coordinates, C1([0,T0],E) analytic germ",
+        "class": "Fixed physical-time analytic germs and prescribed forcing. Full nonlinear branch, physical state/current and parameter-dependent source transfer UNDETERMINED.",
+        "premises": [
+          "lab/process/analytic-preparation-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/analytic-preparation-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "certificate_refs": [
+        "lab/process/analytic-preparation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/analytic_preparation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "reopen_condition_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "superseded_by": null,
+      "scope_note": "Fixed physical-time analytic germs and prescribed forcing. Full nonlinear branch, physical state/current and parameter-dependent source transfer UNDETERMINED.",
+      "owner_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Physical common state/domain/current and nonlinear preparation remain unresolved.",
+          "owner_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md"
+        }
+      ]
     }
   ]
 }
