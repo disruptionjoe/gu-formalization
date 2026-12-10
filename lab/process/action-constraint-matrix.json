@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 194,
+      "runs": 195,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 318,
+    "count": 319,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4756,6 +4756,17 @@
       "selection": "Descriptor trace prerequisite for the next same-order mean feedback; general range theorem and native illustration. No LC due or D/E gate changed.",
       "actual_delta": "RULED OUT zero full cubic-error trace and exact two-term initialization at nonzero amplitude in the frozen printed class: the native minus-input source violates a temporal range constraint. ESTABLISHED affine first-jet requirement; compatible propagated preparation and nonlinear mean return remain UNDETERMINED.",
       "effect": "LB193->194; all bets and D/E caps, SOURCE, grades, priorities and choices unchanged. LC due319."
+    },
+    {
+      "date": "2026-12-09",
+      "authority": "joe_direct_chat_go_selection_audit",
+      "item": "consistent-trace-2026-12-09",
+      "counter_before": 318,
+      "counter_after": 319,
+      "lane": "LB-CLASS",
+      "selection": "Full descriptor consistency and forced-versus-free selection audit; no new embedding or preparation.",
+      "actual_delta": "ESTABLISHED complete fixed-frequency linear consistent-trace family:114660 complex free coordinates,114716 forced algebraic coordinates,8204 additional constraints beyond first-jet compatibility. The native cubic algebraic component is derived; the free mean sector retains rate6 growth. Physical preparation and nonlinear stability remain UNDETERMINED.",
+      "effect": "LB194->195; LC due next319. Bets, D/E caps, SOURCE, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-09 — Full consistent traces: forced algebraic part, free growth
+
+[Result](explorations/conditional-build/consistent-trace-2026-12-09.md): ESTABLISHED complete fixed-frequency linear consistent-trace family:114660 complex free coordinates,114716 forced algebraic coordinates,8204 additional constraints beyond first-jet compatibility. The native cubic algebraic component is derived; the free mean sector retains rate6 growth. Physical preparation and nonlinear stability remain UNDETERMINED. The polynomial resolvent derives h_alg=-C0 f(0)-C1 fprime(0); no free trace is chosen. Dimensions are per complex Fourier label, not physical degrees or a minimum datum cost. Native48 checks and four limited Lean cores pass, with internal T2 review. Forecast ESTABLISHED scores .195, attempt1. Counter318→319; LB194→195. LC is next under unchanged cadence; bets, D/E, SOURCE, grades, priorities and choices unchanged.
+
 ## 2026-12-09 — Initial descriptor constraint precedes mean feedback
 
 [Result](explorations/conditional-build/error-trace-2026-12-09.md): RULED OUT zero full cubic-error trace and exact two-term initialization at nonzero amplitude in the frozen printed class: the native minus-input source violates a temporal range constraint. ESTABLISHED affine first-jet requirement; compatible propagated preparation and nonlinear mean return remain UNDETERMINED. The exact witness is TZ R3,m=theta0[128364 i gamma1-(4461476460/4619)gamma01]; quartic parity prevents cancellation at the same input label. The first-jet-compatible family has complex dimension122864/codimension106512 per input label, not a physical count or full consistency theorem. Native47 checks, four limited Lean cores and internal T2 review pass. Forecast RULED OUT scores .38, attempt1. Counter317→318; LB193→194; LC due319. No budget, SOURCE, grade, priority or physical-choice change.

@@ -9709,6 +9709,50 @@
           "owner_ref": "explorations/conditional-build/error-trace-2026-12-09.md"
         }
       ]
+    },
+    {
+      "id": "consistent-trace-2026-12-09",
+      "kind": "result",
+      "path": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "tested_statement": "ESTABLISHED complete fixed-frequency linear consistent-trace family:114660 complex free coordinates,114716 forced algebraic coordinates,8204 additional constraints beyond first-jet compatibility. The native cubic algebraic component is derived; the free mean sector retains rate6 growth. Physical preparation and nonlinear stability remain UNDETERMINED.",
+      "signature": {
+        "object": "Complete affine consistent traces from polynomial resolvent part",
+        "carrier": "Complex E229376 at fixed original signed p/m spatial frequencies and zero spatial control",
+        "convention": "kappa12; J=C0A derived at infinity, arbitrary free dynamical data, no positive pairing",
+        "class": "Regular constant descriptor with invertible A and nilpotent index at most2; prescribed C2 forcing",
+        "premises": [
+          "lab/process/consistent-trace-preregistration.json",
+          "explorations/conditional-build/error-trace-2026-12-09.md",
+          "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/consistent-trace-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "certificate_refs": [
+        "lab/process/consistent-trace-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/consistent_trace_probe.py",
+        "Lean/GUFormalization/ConsistentTrace.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "reopen_condition_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "superseded_by": null,
+      "scope_note": "Complete C2-forced linear descriptor at fixed native spatial frequencies; not full nonlinear initial manifold, physical state or real physical degree count.",
+      "owner_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "exclusions": [
+        {
+          "statement": "Linear descriptor constraint elimination alone does not remove the owned mean growing mode.",
+          "owner_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Common nonlinear constraint manifold, physically selected preparation, and same-order mean-return dependence on free consistent data.",
+          "owner_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md"
+        }
+      ]
     }
   ]
 }
