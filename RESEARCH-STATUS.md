@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-10 — Complete-trace mean feedback and preparation dependence
+
+[Result](explorations/conditional-build/mean-trace-map-2026-12-10.md): ESTABLISHED complete-trace finite-time affine transfer; preparation affects the initial growing mean source. The fixed bank cancels both source jets (rank4,60 equations,16 real parameters). Full-time cancellation and physical stability remain UNDETERMINED. 450 exact assertions and internal T2 review. Regular321->322; LB196->197; all bets22/24 unchanged; LC next323. No packet cap, priority, grade, SOURCE or physical-choice change. Next: output-nulling of the same frozen bank under the full finite descriptor, not another arbitrary preparation.
+
 ## 2026-12-10 — LC moving principal-current jets
 
 [Result](explorations/conditional-build/lc-moving-flux-2026-12-10.md): ESTABLISHED nonzero moving-kernel jets for all three base and two initially descended normal principal currents; temporal density retains descent. Physical current/observer remains UNDETERMINED. 26 exact checks and internal T2 review. LC319->320; BET-2PLUS1 21->22/24; LB unchanged. No packet cap, priority, grade, SOURCE or physical-choice change.

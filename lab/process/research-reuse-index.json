@@ -9825,6 +9825,42 @@
           "owner_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md"
         }
       ]
+    },
+    {
+      "id": "mean-trace-map-2026-12-10",
+      "kind": "result",
+      "path": "explorations/conditional-build/mean-trace-map-2026-12-10.md",
+      "tested_statement": "ESTABLISHED complete-trace finite-time affine transfer; preparation affects the initial growing mean source. The fixed bank cancels both source jets (rank4,60 equations,16 real parameters). Full-time cancellation and physical stability remain UNDETERMINED.",
+      "signature": {
+        "object": "Complete consistent cubic traces to quartic growing mean source",
+        "carrier": "K95 printed E229376 at original signed p/m and mean labels",
+        "convention": "Fixed-time epsilon expansion; auxiliary coefficient maps, no physical energy",
+        "class": "Fixed-time order-epsilon4 mean-source value and derivative with complete consistent cubic traces; sixteen-real-parameter source-generated bank. Finite-time affine transfer formula, no long-time cancellation, physical preparation, full nonlinear error bound or action-backreaction claim.",
+        "premises": [
+          "lab/process/mean-trace-map-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/mean-trace-map-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md",
+      "certificate_refs": [
+        "lab/process/mean-trace-map-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mean_trace_map_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md",
+      "reopen_condition_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md",
+      "superseded_by": null,
+      "scope_note": "Fixed-time order-epsilon4 mean-source value and derivative with complete consistent cubic traces; sixteen-real-parameter source-generated bank. Finite-time affine transfer formula, no long-time cancellation, physical preparation, full nonlinear error bound or action-backreaction claim.",
+      "owner_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Full-time cancellation, nonlinear small-error regime and physical preparation remain unresolved.",
+          "owner_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md"
+        }
+      ]
     }
   ]
 }

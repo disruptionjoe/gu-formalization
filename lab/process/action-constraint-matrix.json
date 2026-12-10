@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 196,
+      "runs": 197,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 321,
+    "count": 322,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4789,6 +4789,17 @@
       "selection": "User-approved fixed-domain inverse-kappa analytic selection diagnostic",
       "actual_delta": "ESTABLISHED fixed-domain analytic uniqueness and finite-frequency existence/remainder, with exact native parameter and cubic-residue tests. An actual nonlinear John-preserving analytic preparation remains UNDETERMINED.",
       "effect": "Regular320->321; LB195->196; all bets unchanged. D/E, SOURCE, grades, priorities and choices unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "authority": "joe_direct_chat_go_geometry_versus_physics_first",
+      "item": "mean-trace-map-2026-12-10",
+      "counter_before": 321,
+      "counter_after": 322,
+      "lane": "LB-CLASS",
+      "selection": "User-approved native mean feedback on full consistent cubic traces, scoped by geometry-versus-physics routing",
+      "actual_delta": "ESTABLISHED complete-trace finite-time affine transfer; preparation affects the initial growing mean source. The fixed bank cancels both source jets (rank4,60 equations,16 real parameters). Full-time cancellation and physical stability remain UNDETERMINED.",
+      "effect": "Regular321->322; LB196->197; all bets22/24 unchanged; LC next323. D/E, SOURCE, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
