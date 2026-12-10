@@ -1,0 +1,32 @@
+{
+  "id": "consistent-trace-2026-12-09",
+  "registered_at": "2026-12-10T04:25:38.853647+00:00",
+  "basis_revision": "675780ec9adf116f6bd7b028fbe2ae834e5d360a",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T2",
+  "class_covered": "Finite regular constant descriptor pencils with invertible lower A, full smooth forcing; frozen K95 kappa12 printed equation at original signed p/m spatial frequencies and zero spatial control. No free dynamical datum, physical norm or stable subspace selected.",
+  "tests": [
+    "Derive nilpotent polynomial resolvent part and complete consistent-trace family, including preservation and exact domain/smoothness.",
+    "Use owned full symbol scalarizer to bound infinity degree and compute polynomial coefficients on native cubic source. Verify native projector and descriptor identities.",
+    "Count full consistent trace versus first-jet dimension with stated complex scope.",
+    "Test free consistent mean data against owned rate6 growing vector; audit invertible representation changes and distinguish supplied preparation from forced constraints."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Complete consistent-trace family is derived and retains a growing homogeneous branch; algebraic constraints do not select its amplitude.",
+    "RULED OUT": "The declared derived consistent class excludes the growing control, with an exact identity.",
+    "UNDETERMINED": "Required polynomial part, descriptor identity or full consistency bridge remains uncomputed or invalid."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.25
+  },
+  "forecast_scope": "Fixed linear descriptor consistency and selection audit; not full nonlinear instability, physical admissibility or GU odds.",
+  "owners": [
+    "explorations/conditional-build/error-trace-2026-12-09.md",
+    "explorations/conditional-build/mean-residual-2026-12-09.md",
+    "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md"
+  ],
+  "accounting": "One regular LB-CLASS run318; LC due319, no bet or D/E wave",
+  "choice_budget_change": 0
+}

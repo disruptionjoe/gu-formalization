@@ -1499,6 +1499,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First initial-trace compatibility test of the cubic error for this complete two-term approximation; no global preparation exclusion."
+    },
+    "consistent-trace-selection-audit": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First complete descriptor consistent-trace/selection audit; prior initial-range test is not this preservation theorem."
     }
   },
   "entries": [
@@ -5459,6 +5464,45 @@
       },
       "attempt_scope": "First initial-trace compatibility test of the cubic error for this complete two-term approximation; no global preparation exclusion.",
       "resolution_scope": "Zero full cubic-error trace compatibility, not nonlinear instability or GU odds."
+    },
+    {
+      "id": "consistent-trace-2026-12-09",
+      "kind": "prospective",
+      "requirement": "consistent-trace-selection-audit",
+      "attempt_id": "consistent-trace-2026-12-09",
+      "source": "lab/process/consistent-trace-preregistration.json",
+      "recorded_at": "2026-12-10T04:25:38.853647+00:00",
+      "registered_at": "2026-12-10T04:25:38.853647+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "statement": "Derived consistent traces retain free growing homogeneous data.",
+      "condition": "Finite regular constant descriptor pencils with invertible lower A, full smooth forcing; frozen K95 kappa12 printed equation at original signed p/m spatial frequencies and zero spatial control. No free dynamical datum, physical norm or stable subspace selected.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Derived consistent traces retain free growing homogeneous data.",
+        "provenance": {
+          "type": "Prospective judgment before native consistent-trace calculation",
+          "ref": "lab/process/consistent-trace-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First complete descriptor consistent-trace/selection audit; prior initial-range test is not this preservation theorem.",
+      "resolution_scope": "Fixed linear descriptor consistency and selection audit; not full nonlinear instability, physical admissibility or GU odds."
     }
   ],
   "abandoned_attempts": [],
