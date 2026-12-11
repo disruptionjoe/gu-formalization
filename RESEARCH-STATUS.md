@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-11 — D2 exterior normalization and moving corner
+
+[Result](explorations/conditional-build/d2-exterior-normalization-2026-12-11.md): ESTABLISHED homogeneous bosonic exterior, branch-relative fixed-domain equivalence and a nonzero moving-corner normalization shift; full exterior generators and tilt/trace classification UNDETERMINED. 41 exact checks, full replay and internal T2 review. Overall forecast UNDETERMINED (Brier 0.06). Same boundary construction wave 2/3; no completed generator classification or D3 consumption. Regular 338→339; LB 209→210. Next ordinary slot is LC under existing cadence; no automatic third wave. Next construction obligation: full metric/current asymptotics and specified corner improvement, allowing nonzero basic metric variations. SOURCE, grades, ledger verdicts, priorities, bets and D/E caps unchanged.
+
 ## 2026-12-11 — Stationary postfold continuation
 
 [Result](explorations/conditional-build/stationary-postfold-2026-12-11.md): ESTABLISHED certified regular postfold segment with positive tracked constraint factors and nonzero printed receiver; next event/root connection UNDETERMINED at the fixed step cap. Independent internalT2 review and native checks; forecast target U. One bounded PartB run; no new branch, action, norm or complex-radius conclusion. Regular337->338; LB208->209; bets, SOURCE, grades, ledger verdicts and priorities unchanged.
