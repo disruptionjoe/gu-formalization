@@ -10083,6 +10083,42 @@
           "owner_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "stationary-radius-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/stationary-radius-2026-12-11.md",
+      "tested_statement": "Instantiated exact native majorant and Taylor coefficients; lower radius certified, nearest singularity and placement of1/12 or1 not inferred from scouts.",
+      "signature": {
+        "object": "Native stationary analytic radius bound and exact series",
+        "carrier": "W2 K95 invariant59 family inside216 full invariant displacement",
+        "convention": "Fixed unweighted coordinate norm; complex Taylor disk, no physical state",
+        "class": "Fixed W2 K95 stationary analytic germ in existing symmetry59 family, native unweighted sup norm; complex Taylor disk, not physical energy or forced John resolvent.",
+        "premises": [
+          "lab/process/stationary-radius-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/stationary-radius-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/stationary-radius-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/stationary_radius_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Fixed W2 K95 stationary analytic germ in existing symmetry59 family, native unweighted sup norm; complex Taylor disk, not physical energy or forced John resolvent.",
+      "owner_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual complex radius, certified singularity and real-axis germ-to-root continuation remain unresolved.",
+          "owner_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md"
+        }
+      ]
     }
   ]
 }

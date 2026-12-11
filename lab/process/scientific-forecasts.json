@@ -5903,10 +5903,10 @@
       "source": "lab/process/stationary-radius-preregistration.json",
       "recorded_at": "2026-12-11T08:44:19.158796+00:00",
       "registered_at": "2026-12-11T08:44:19.158796+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0288,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed_scoped_diagnostic",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md",
       "statement": "Specialize the owned analytic-majorant certificate to the fixed W2 symmetry59 polynomial and separate rigorous radius information from finite-series scouts.",
@@ -5940,8 +5940,8 @@
           "taylor_branch_analytic_on_unit_disk_certified": 0.08,
           "other_undetermined": 0.12
         },
-        "actual_outcome": null,
-        "brier_score": null
+        "actual_outcome": "lower_bound_only",
+        "brier_score": 0.5408
       }
     }
   ],

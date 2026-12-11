@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — Stationary radius: conservative certified lower bound, no upper certificate
+
+[Result](explorations/conditional-build/stationary-radius-2026-12-11.md): Instantiated exact native majorant and Taylor coefficients; lower radius certified, nearest singularity and placement of1/12 or1 not inferred from scouts. 15 exact checks and internal T2 review. R>=1/(1061/3+2sqrt((21/4)*873435976024)), approximately2.3347423e-7. Order32 ratio scouts near0.0144 are not certificates; placement of1/12 and1 remains UNDETERMINED. Regular328->329; LB201->202; LC next331; all bets and packet caps unchanged. No SOURCE, grade, choice or priority change.
+
 ## 2026-12-11 — LC local mean graphs: existence does not select preparation
 
 [Result](explorations/conditional-build/lc-mean-graph-2026-12-11.md): ESTABLISHED local exact invariant mean graphs parametrized by arbitrary transverse trace functions. They are normally repelling in every retained growing sector; existence does not select preparation or establish nonlinear PDE stability. 56 exact checks and internal T2 review. LC327->328; BET-MASS-GAP22->23/24; LB201, 2PLUS1 22/24, COSMOLOGY23/24 and packet caps unchanged. No grade, SOURCE, class-C, priority or physical-choice change; no LC absorption. Distinct exact graphs share finite-order epsilon asymptotic coefficients on interior strips.

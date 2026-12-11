@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 201,
+      "runs": 202,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 328,
+    "count": 329,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4866,6 +4866,17 @@
       "selection": "BET-MASS-GAP wins eligible two-slot tie on local graph/preparation discriminator",
       "actual_delta": "ESTABLISHED local exact invariant mean graphs parametrized by arbitrary transverse trace functions. They are normally repelling in every retained growing sector; existence does not select preparation or establish nonlinear PDE stability.",
       "effect": "LC327->328; BET-MASS-GAP22->23/24; LB201, 2PLUS1 22/24, COSMOLOGY23/24 and packet caps unchanged. No scientific matrix/ledger absorption, SOURCE, grades, priorities or choices."
+    },
+    {
+      "date": "2026-12-11",
+      "authority": "joe_direct_chat_consider_radius_wave_adapted",
+      "item": "stationary-radius-2026-12-11",
+      "counter_before": 328,
+      "counter_after": 329,
+      "lane": "LB-CLASS",
+      "selection": "Quantitative convergence bound and exact Taylor scouts on existing stationary polynomial",
+      "actual_delta": "Instantiated exact native majorant and Taylor coefficients; lower radius certified, nearest singularity and placement of1/12 or1 not inferred from scouts.",
+      "effect": "Regular328->329; LB201->202; LC next331; all bets and packet caps unchanged. SOURCE, ledger, action-class, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
