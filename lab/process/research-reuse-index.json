@@ -10623,6 +10623,42 @@
           "owner_ref": "explorations/conditional-build/primitive-radial-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "lc-feedback-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "tested_statement": "ESTABLISHED conditional graph-normal derivative criterion and exact countercontrols; native coupled stability and physical mass gap remain UNDETERMINED.",
+      "signature": {
+        "object": "effective graph-normal derivative",
+        "carrier": "Conditional C1 amplitude and finite normal factors; rates from printed K95",
+        "convention": "Fixed auxiliary coordinates, no physical norm or native PDE adopted",
+        "class": "Invariant graph on convex normal tube with bounded effective normal derivative",
+        "premises": [
+          "lab/process/lc-feedback-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/lc-feedback-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_feedback_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "ESTABLISHED conditional graph-normal derivative criterion and exact countercontrols; native coupled stability and physical mass gap remain UNDETERMINED.",
+      "owner_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain native nonlinear feedback and invariant graph with derivative and residency/remainder bounds",
+          "owner_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md"
+        }
+      ]
     }
   ]
 }

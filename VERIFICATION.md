@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — LC coupled normal-feedback criterion
+
+[Result](explorations/conditional-build/lc-feedback-2026-12-11.md): ESTABLISHED conditional graph-normal derivative criterion and exact countercontrols; native coupled stability and physical mass gap remain UNDETERMINED. 37 exact generation/replay checks and internal T2 review; structural forecast ESTABLISHED, Brier0.065, attempt1. Regular343→344; LB213 unchanged; BET-MASS-GAP23→24, time box exhausted with original target UNDETERMINED. All discovery bets now at their recorded caps; no new bet or cap reset. Next selection uses existing ordinary route. D2 exterior followup2/2 stays exhausted. No SOURCE, ledger verdict, grade, priority or physical adoption change.
+
 ## 2026-12-11 — Primitive current radial structure
 
 [Result](explorations/conditional-build/primitive-radial-2026-12-11.md): ESTABLISHED finite radial weights of original local current coefficients and exact natural-tangent controls; coupled amplitude/current/domain bound UNDETERMINED. 177 exact component controls, replay and internal T2 review; forecast U, Brier0.095. Counter342→343/LB212→213; remaining exterior followup2/2 used for current prerequisite, no generator classification. Original boundary history and D/E/bet caps retained; physical adoption0. Next cadenceLC. No SOURCE, grade, ledger verdict or priority change.

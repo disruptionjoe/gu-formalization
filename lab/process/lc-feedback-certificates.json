@@ -1,0 +1,99 @@
+{
+  "id": "lc-feedback-2026-12-11",
+  "basis_commit": "e0a19f3f0b329f364e7672aef5ec23f84e31b8e1",
+  "preregistration_commit": "cf99b725a",
+  "outcome": "ESTABLISHED",
+  "native_coupled_stability": "UNDETERMINED",
+  "class": "Conditional C1 coupled finite-normal graph system; chosen auxiliary product Euclidean normal coordinates, no native domain or physical norm adopted.",
+  "normal_identity": "z_dot=d(a)+[Lambda+integral_0^1 (partial_u g-Dh partial_u f)(a,h+theta z)dtheta]z",
+  "sufficient_bound": "sup ||partial_u g-Dh partial_u f|| <= eta < sqrt(3) implies ||z(t)|| >= exp((sqrt(3)-eta)t)||z(0)|| while the invariant tube contains the solution",
+  "controls": [
+    {
+      "degree": 1,
+      "defect": "a**4 + 2*a**3 + a**2*lam - 3*a**2 + a*lam - 2*a",
+      "normal_correction": "2*a**2 + a - 1"
+    },
+    {
+      "degree": 2,
+      "defect": "a**6 + a**5 - 2*a**4 - a**3 + a**2*lam - 2*a**2 + a*lam - a",
+      "normal_correction": "a - 2*(2*a + 1)*(a**2 + a) + 3*(a**2 + a)**2"
+    },
+    {
+      "degree": 3,
+      "defect": "a**8 + 2*a**7 - a**6 - 5*a**5 - 4*a**4 + a**3 + a**2*lam - a**2 + a*lam - a",
+      "normal_correction": "a - 3*(2*a + 1)*(a**2 + a)**2 + 4*(a**2 + a)**3"
+    },
+    {
+      "degree": 4,
+      "defect": "a**10 + 3*a**9 + a**8 - 6*a**7 - 9*a**6 - 5*a**5 - a**4 + 2*a**3 + a**2*lam - a**2 + a*lam - a",
+      "normal_correction": "a - 4*(2*a + 1)*(a**2 + a)**3 + 5*(a**2 + a)**4"
+    }
+  ],
+  "normal_rates": [
+    "6",
+    "3*sqrt(2)",
+    "2*sqrt(3)",
+    "3",
+    "6*sqrt(5)/5",
+    "sqrt(6)",
+    "6*sqrt(7)/7",
+    "3*sqrt(2)/2",
+    "2",
+    "3*sqrt(10)/5",
+    "6*sqrt(11)/11",
+    "sqrt(3)"
+  ],
+  "sharp_countercontrols": [
+    "Scalar correction crosses zero at c=lambda",
+    "Sloped invariant graph can be attracting with partial_u g=0",
+    "Arbitrarily small feedback values can reverse the local normal rate",
+    "Small graph residual admits a stationary offset"
+  ],
+  "missing_object": "Same-domain coupled amplitude/mean evolution and invariant graph with an effective normal derivative bound and controlled residency/remainder",
+  "checks": [
+    "exact normal identity degree 1",
+    "normal linearization degree 1",
+    "exact normal identity degree 2",
+    "normal linearization degree 2",
+    "exact normal identity degree 3",
+    "normal linearization degree 3",
+    "exact normal identity degree 4",
+    "normal linearization degree 4",
+    "sharp threshold 1/2",
+    "sharp threshold 1",
+    "sharp threshold 2",
+    "sloped graph invariant",
+    "sloped graph effective normal",
+    "sloped graph determinant",
+    "sloped graph transverse eigenvalue",
+    "ignoring graph slope gives wrong sign",
+    "small value feedback derivative",
+    "small value feedback reverses local rate",
+    "feedback vanishes on graph",
+    "small residual has stationary offset",
+    "forced lower comparison ode",
+    "forced lower comparison initial",
+    "sufficient epsilon budget algebra",
+    "rate list inherited exactly",
+    "rate lower bound 1",
+    "rate lower bound 2",
+    "rate lower bound 3",
+    "rate lower bound 4",
+    "rate lower bound 5",
+    "rate lower bound 6",
+    "rate lower bound 7",
+    "rate lower bound 8",
+    "rate lower bound 9",
+    "rate lower bound 10",
+    "rate lower bound 11",
+    "rate lower bound 12",
+    "minimum achieved at twelfth"
+  ],
+  "exact_assertions": 37,
+  "dependencies": {
+    "lab/process/lc-mean-graph-certificates.json": "ff7bc6b0cfbd1d4604a9fcd76927fda524361d95ccb2986aa05b8beacf9a3968",
+    "lab/process/secular-modulation-certificates.json": "0d6325fcb8c19d7c853c5bce88869f5cc289141ff45a854eaf35c8d92edb1ad7",
+    "explorations/conditional-build/mean-residual-2026-12-09.md": "b642fc16b7caf19a91e09e9abd4038ec1e05f17651ce6784fecc48fbfdf42293",
+    "explorations/conditional-build/lc-mean-graph-2026-12-11.md": "ef893d013e488001bb4128ea23697c8936f76f198b83b6ca3f7953d22f3eb1ed"
+  }
+}
