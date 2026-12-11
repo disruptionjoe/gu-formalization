@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-11 — Interpretive ideas triage
+
+[Assessment](lab/process/interpretive-ideas-triage-2026-12-11.md): reuse PL4/H-OBS-SETTINGS clock/frame controls, attach existing Gram-completion typing to BET-POSITIVE-MERGE, and defer D2 solution-interface work at its unchanged cap. Physical interpretations UNDETERMINED; no new bet/test/forecast or priority. The two unstarted bet result containers corrected from null to empty dictionaries for the existing context reader; no outcome recorded. Counter344/LB213, old budgets, SOURCE, grades and ledger verdicts unchanged.
+
 ## 2026-12-11 — LC refill and main-lane drift reconciliation
 
 [Reconciliation](lab/process/priority-reconciliation-refill-2026-12-11.md): two new SPECULATIVE bets, BET-JOINT-WITNESS and BET-POSITIVE-MERGE, registered at 0/24 under Joe’s retained authorization; third allowance unused. Audit: 66 B slots since December 4, 40 construction-specific, 18 structural with scoped applications, five documentary, three comparator; only eight directly D2-related. No audited matrix-cell/intersection edit. Ordinary B selection should seek an uncovered eligible class-level bridge under existing rules. Exact/finite-coupling and branch-identity preferences recorded; no new gate. Counter 344/LB 213, old caps, scientific forecasts, SOURCE, grades, ledger verdicts and physical-choice budget unchanged. Evidence-only ledger refresh due, retained as separate already-authorized maintenance. Native process checks and exact scope checks recorded in the Runtime receipt.

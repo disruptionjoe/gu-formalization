@@ -688,6 +688,10 @@
     {
       "path": "explorations/conditional-build/lc-feedback-2026-12-11.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "lab/process/interpretive-ideas-triage-2026-12-11.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
