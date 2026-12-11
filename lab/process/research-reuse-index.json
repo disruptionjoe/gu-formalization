@@ -10191,6 +10191,42 @@
           "owner_ref": "explorations/conditional-build/stationary-event-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "lc-current-frame-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "tested_statement": "ESTABLISHED exact one-coordinate separator for the372-coordinate insertion-only tensor-symbol tangent at fixed L. Actual same-action geometric current response and physical descent remain UNDETERMINED.",
+      "signature": {
+        "object": "Joint current insertion-image membership",
+        "carrier": "Held K95 E1920 and O384",
+        "convention": "Exact rational Clifford basis, common formal tensor-symbol tangent, unchanged L and canonical Q transport",
+        "class": "Insertion-only372-coordinate family, not passive frame transformation, full U(64,64) or actual D2 metric variation",
+        "premises": [
+          "lab/process/lc-current-frame-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/lc-current-frame-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/lc-current-frame-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_current_frame_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Insertion-only372-coordinate family, not passive frame transformation, full U(64,64) or actual D2 metric variation",
+      "owner_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-action metric/current response and derived admitted hidden tangents remain UNDETERMINED.",
+          "owner_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md"
+        }
+      ]
     }
   ]
 }

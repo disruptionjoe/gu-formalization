@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — LC simultaneous current-insertion diagnostic
+
+[Result](explorations/conditional-build/lc-current-frame-2026-12-11.md): ESTABLISHED exact one-coordinate separator for the372-coordinate insertion-only tensor-symbol tangent at fixed L. Actual same-action geometric current response and physical descent remain UNDETERMINED. One coefficient has required correction−3/2 and zero response from every declared column.24 exact checks and full replay pass, with internal T2 review. Not an all-frame or physical-current exclusion. LC331->332; BET-2PLUS1 22->23/24, LB and packet caps unchanged. No SOURCE, grades, ledger verdict, priority or choice change.
+
 ## 2026-12-11 — Connected stationary fold and finite Taylor-radius cap
 
 [Result](explorations/conditional-build/stationary-event-2026-12-11.md): ESTABLISHED simple stationary59 fold near h=0.1264210409214484 connected to the germ, with rigorous Taylor-radius cap R<0.126422. First-event ordering UNDETERMINED; no full-constraint or physical conclusion. Exact augmented root, eleven new connected fixed-h tubes, uncertainty-ball chart bridges and thirty child enclosures. Existing lower majorant plus R<0.126422 brackets the Taylor radius; no nearest-complex location or no-continuation claim. Regular330->331/LB203->204; next ordinary run LC. No SOURCE, grade, ledger verdict, priority, packet or choice change.

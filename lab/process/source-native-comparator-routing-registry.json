@@ -632,6 +632,10 @@
     {
       "path": "lab/process/elimination-interface-assessment-2026-12-11.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
