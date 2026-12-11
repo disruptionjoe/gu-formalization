@@ -1,0 +1,18 @@
+{
+  "id": "quick-win-sweep-2026-12-11",
+  "basis_revision": "0393890cbe8e71c594d03006eef0b31935d38092",
+  "registered_at": "2026-12-11T09:12:51.822008+00:00",
+  "tier": "T3",
+  "kind": "documentary_completeness_tally",
+  "target": "LB-CLASS requirement(i) scope",
+  "criteria": [
+    "Distinguish action C from realization tuples and requirement(i) from P1/P2/P3.",
+    "State exact universal quantifier and coverage bridge needed for an empty-class conclusion; do not invent a new physical norm or action membership.",
+    "List existing scoped exclusions, overlapping premises and surviving/uncomputed alternatives; counts are coverage bookkeeping, not probabilities.",
+    "Dispose all four seeds and up to3 nominations with decision impact and one-run readiness; no second pass.",
+    "One-page handoff chooses a single expensive question with exact input/acceptance/gap; do not begin that computation."
+  ],
+  "forecasts": "Typing-only completeness check, no prospective scientific forecast or outcome scoring.",
+  "stop": "After documentary table and recommendation; missing owners are named once, no extended search.",
+  "accounting": "Second and final executed sweep Run; first is known-answer scalar replay. Prior transfer audit reused, not counted again. No science/cadence/packet/choice changes."
+}
