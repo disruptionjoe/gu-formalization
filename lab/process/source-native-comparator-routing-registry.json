@@ -680,6 +680,10 @@
     {
       "path": "explorations/conditional-build/exterior-corner-completion-2026-12-11.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/primitive-radial-2026-12-11.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

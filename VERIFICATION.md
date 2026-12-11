@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — Primitive current radial structure
+
+[Result](explorations/conditional-build/primitive-radial-2026-12-11.md): ESTABLISHED finite radial weights of original local current coefficients and exact natural-tangent controls; coupled amplitude/current/domain bound UNDETERMINED. 177 exact component controls, replay and internal T2 review; forecast U, Brier0.095. Counter342→343/LB212→213; remaining exterior followup2/2 used for current prerequisite, no generator classification. Original boundary history and D/E/bet caps retained; physical adoption0. Next cadenceLC. No SOURCE, grade, ledger verdict or priority change.
+
 ## 2026-12-11 — exterior-corner-completion-2026-12-11
 
 [Result](explorations/conditional-build/exterior-corner-completion-2026-12-11.md): ESTABLISHED radial-chart cancellation of subtraction curl and formal metric-current divergent tail; exact primitive exterior domain UNDETERMINED. Exact replay and internal T2 review; forecast UNDETERMINED. Regular341→342; One bounded LB-CLASS wave; bets unchanged. No SOURCE, ledger verdict, grade, priority or physical adoption change.
