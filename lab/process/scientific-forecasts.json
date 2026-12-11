@@ -1534,6 +1534,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First registered diagnostic with this exact question; prior source-nullness/leading-growth attempts remain separate."
+    },
+    "full-consistent-trace-secular-invariance": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First full-consistent-trace secular-invariance attempt; earlier bank source-nullness and bounded-response tests are distinct documented predecessors."
     }
   },
   "entries": [
@@ -5767,6 +5772,45 @@
       },
       "attempt_scope": "First registered diagnostic with this exact question; prior source-nullness/leading-growth attempts remain separate.",
       "resolution_scope": "Conditional coefficient/model diagnostic; no physical preparation, energy or GU posterior."
+    },
+    {
+      "id": "full-trace-secular-2026-12-11",
+      "kind": "prospective",
+      "requirement": "full-consistent-trace-secular-invariance",
+      "attempt_id": "full-trace-secular-2026-12-11",
+      "source": "lab/process/full-trace-secular-preregistration.json",
+      "recorded_at": "2026-12-11T07:36:22.974400+00:00",
+      "registered_at": "2026-12-11T07:36:22.974400+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "statement": "The secular quartic growing mean-source slope is invariant under every owned consistent cubic trace at the original signed p/m frequencies, so bounded mean coefficient response is excluded in that full preparation class.",
+      "condition": "Frozen printed K95 kappa12 formal epsilon hierarchy through4, fixed owned first/second-order inputs and cubic forcing; full imPi at signed p/m with conjugate reality and arbitrary quartic mean trace. No change to lower-order history, frequency pair, equation or physical-state law.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The secular quartic growing mean-source slope is invariant under every owned consistent cubic trace at the original signed p/m frequencies, so bounded mean coefficient response is excluded in that full preparation class.",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/full-trace-secular-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First full-consistent-trace secular-invariance attempt; earlier bank source-nullness and bounded-response tests are distinct documented predecessors.",
+      "resolution_scope": "Full consistent-trace formal coefficient class only; no SOURCE or GU posterior."
     }
   ],
   "abandoned_attempts": [],

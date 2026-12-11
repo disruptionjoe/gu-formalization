@@ -1,0 +1,28 @@
+{
+  "id": "full-trace-secular-2026-12-11",
+  "registered_at": "2026-12-11T07:36:22.974400+00:00",
+  "basis_revision": "9a1f1bf33f2f13836c41ef9740bbdcf90f9245d7",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T1",
+  "statement": "The secular quartic growing mean-source slope is invariant under every owned consistent cubic trace at the original signed p/m frequencies, so bounded mean coefficient response is excluded in that full preparation class.",
+  "class_covered": "Frozen printed K95 kappa12 formal epsilon hierarchy through4, fixed owned first/second-order inputs and cubic forcing; full imPi at signed p/m with conjugate reality and arbitrary quartic mean trace. No change to lower-order history, frequency pair, equation or physical-state law.",
+  "tests": [
+    "Use owned full-symbol inverse and complete-trace decomposition to bound pole orders at every finite zero of the massive pencil, including apparent q=0 singularities. Determinant alone is insufficient.",
+    "Check all19 scalar shell factors at r\u00b2=585/4 and45, distinctness, nonzero frequencies, simple poles and spatial A invertibility. Distinguish homogeneous finite generator from forced augmented Jordan block.",
+    "If homogeneous variations are bounded, prove their bilinear mean output difference is bounded, hence preserves the baseline secular slope. Reuse and authenticate the exact42-state slope certificate, not a new sparse bank.",
+    "Show arbitrary mean trace can remove exponentials but not the nonzero linear coefficient. Bound only formal coefficient histories, not uniform nonlinear solutions.",
+    "Controls: nilpotent Jordan block defeats an eigenvalue-only boundedness argument; below-threshold spatial data defeats the imaginary-spectrum premise. Limited Lean bounded-change/secular core; two specialist and one hostile review."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "The full-resolvent proof and exact controls establish preparation-independent nonzero secular slope in this declared full consistent-trace class.",
+    "RULED OUT": "An owned consistent homogeneous trace changes or cancels the secular slope, or an exact pole/Jordan counterexample refutes the proposed invariance in the declared class.",
+    "UNDETERMINED": "The full-space pole-order, consistent-domain, output or inherited-slope bridge is unproved; name the precise gap."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.15,
+    "UNDETERMINED": 0.2
+  },
+  "choice_budget_change": 0,
+  "accounting": "Regular325->326; LB199->200; bets and packet caps unchanged"
+}
