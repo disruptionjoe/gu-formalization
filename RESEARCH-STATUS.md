@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-10 — LC shear growth: a conditional remainder budget
+
+[Result](explorations/conditional-build/lc-shear-remainder-2026-12-10.md): ESTABLISHED conditional shear cone robustness for eta<40/63 and quadratic-residual validity-exit bound; native14D remainder estimate UNDETERMINED. 15 exact assertions and internal T2 review. LC323->324; BET-COSMOLOGY22->23/24; LB198 unchanged. No packet cap, priority, grade, SOURCE or physical-choice change.
+
 ## 2026-12-10 — Full-time mean source nullness fails at the fourth derivative
 
 [Result](explorations/conditional-build/mean-output-null-2026-12-10.md): RULED OUT full-time growing mean-source nullness in the unchanged16-parameter bank: derivative4 gives rank9 versus augmented10. Prefix through derivative3 remains feasible; bounded response and physical preparation remain UNDETERMINED. 936 exact assertions and internal T2 review. Regular322->323; LB197->198; all bets22/24 unchanged; LC next323. No packet cap, priority, grade, SOURCE or physical-choice change. Next: due LC323; then distinguish source nullness from bounded response using the exact42-state realization.

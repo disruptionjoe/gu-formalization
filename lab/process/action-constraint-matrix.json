@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 323,
+    "count": 324,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4811,6 +4811,17 @@
       "selection": "User-approved full-time source-nullness in the unchanged compatible-trace bank",
       "actual_delta": "RULED OUT full-time growing mean-source nullness in the unchanged16-parameter bank: derivative4 gives rank9 versus augmented10. Prefix through derivative3 remains feasible; bounded response and physical preparation remain UNDETERMINED.",
       "effect": "Regular322->323; LB197->198; all bets22/24 unchanged; LC next323. D/E, SOURCE, grades, priorities and choices unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "authority": "joe_direct_chat_gogo_after_pocket_disposition",
+      "item": "lc-shear-remainder-2026-12-10",
+      "counter_before": 323,
+      "counter_after": 324,
+      "lane": "LC-BETS",
+      "selection": "Due cosmology bet by existing most-remaining tie preference",
+      "actual_delta": "ESTABLISHED conditional shear cone robustness for eta<40/63 and quadratic-residual validity-exit bound; native14D remainder estimate UNDETERMINED.",
+      "effect": "LC323->324; BET-COSMOLOGY22->23/24; LB198 unchanged. D/E, SOURCE, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "lc-shear-remainder-2026-12-10",
+  "basis_commit": "ec64fcf5c14ee83462fa048d80d7e3427c046887",
+  "preregistration_commit": "89cc8233f",
+  "owner_certificate_sha256": "59a469aa597b4c9f62073f5365acffc358f8df4d88b5daaa91d9fee0460160f2",
+  "outcome": "ESTABLISHED",
+  "scope": "Conditional relative-remainder cone certificate on leading4D upper-roll rectangle; no native14D remainder estimate",
+  "eta_strict_sufficient": "40/63",
+  "quadratic_radius_strict_sufficient": "40/(63 K)",
+  "loose_exit_bound": "(6 Hi)^(-1) log(r/u(T))",
+  "controls": {
+    "eta=1/2": "17/18",
+    "eta=1": "-23/9"
+  },
+  "checks": [
+    "full w equation",
+    "margin expression",
+    "decreasing in H on positive rectangle",
+    "native rectangle minimum",
+    "relative residual boundary",
+    "eta threshold",
+    "interior adverse residual lower bound",
+    "quadratic residual effective eta",
+    "radius threshold",
+    "control below threshold",
+    "control above threshold outward",
+    "threshold tangent",
+    "growth comparison derivative",
+    "loose exit time equality",
+    "u boundary inward"
+  ],
+  "exact_assertions": 15,
+  "native_remainder_bound": "UNDETERMINED"
+}

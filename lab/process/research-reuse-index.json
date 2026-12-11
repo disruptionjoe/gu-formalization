@@ -9897,6 +9897,42 @@
           "owner_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md"
         }
       ]
+    },
+    {
+      "id": "lc-shear-remainder-2026-12-10",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+      "tested_statement": "ESTABLISHED conditional shear cone robustness for eta<40/63 and quadratic-residual validity-exit bound; native14D remainder estimate UNDETERMINED.",
+      "signature": {
+        "object": "Conditional shear remainder budget",
+        "carrier": "Leading4D metric-action shear jets",
+        "convention": "Auxiliary jet size, not energy",
+        "class": "Conditional relative-remainder cone certificate on leading4D upper-roll rectangle; no native14D remainder estimate",
+        "premises": [
+          "lab/process/lc-shear-remainder-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/lc-shear-remainder-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+      "certificate_refs": [
+        "lab/process/lc-shear-remainder-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_shear_remainder_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+      "superseded_by": null,
+      "scope_note": "Conditional relative-remainder cone certificate on leading4D upper-roll rectangle; no native14D remainder estimate",
+      "owner_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native common action/state/domain/boundary evolution and nonlinear physical fate remain unresolved.",
+          "owner_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md"
+        }
+      ]
     }
   ]
 }
