@@ -13,7 +13,24 @@
     "winner_rule": "A bet that moves a ledger row or a matrix cell (after lane-B re-derivation) receives the next freed time box.",
     "kill_rule": "A bet whose kill criterion is met, or whose time box runs out without a delta, is closed and recorded; it is never silently extended.",
     "reroute_rule": "Three consecutive zero-delta runs reroute the lane to the next active bet within the same Big Wave.",
-    "guess_budget": "At most 3 guessed action variants per lane-C run, each chosen as a structural ansatz (a symmetry or representation family), never by tuning coefficients. A bet that needs more variants to make progress is killed by its time box, not extended."
+    "guess_budget": "At most 3 guessed action variants per lane-C run, each chosen as a structural ansatz (a symmetry or representation family), never by tuning coefficients. A bet that needs more variants to make progress is killed by its time box, not extended.",
+    "empty_active_set_refill": {
+      "authority": "joe_direct_chat_2026_12_11_LC_empty_set_refill_rule",
+      "supersedes": "Proposed fallback in lab/process/drift-followup-2026-12-11.md section4c; ratified by Joe direct chat 2026-12-11.",
+      "when": "Only when an LC slot is due and no discovery bet is active.",
+      "action": "Open the three next best eligible bets before running the slot, then select one by the existing most-remaining-time-box rule.",
+      "selection": "Agent judgment of information per run and readiness, from the registry, parked hypotheses, deferred candidates and own nominations; record reasons for each selection and runners-up.",
+      "bet_requirements": "Each is a distinct question with a standard 24-run time box, preregistered question and kill criterion, SPECULATIVE labeling, and a stated lane-B re-derivation route.",
+      "unchanged_rules": "Winner, kill, reroute and guess-budget rules remain unchanged; no lane-C result enters the matrix or ledger without lane-B re-derivation.",
+      "guards": [
+        "Do not restart a closed or exhausted bet without a named changed owned discriminator.",
+        "Do not relabel capped main-lane work, including packets, D2 exterior or exhausted follow-ups, as a bet.",
+        "No bet requiring an adopted physical datum or a new boundary realization without separate Joe authorization."
+      ],
+      "shortfall": "If fewer than three candidates qualify, open only those that do. If none qualifies, take the due slot as an ordinary B slot. Report the shortfall and reason to Joe; never invent a bet to fill the count.",
+      "report": "Report every refill to Joe: selected bets, why each was chosen, and what was passed over.",
+      "current_scope": "While BET-JOINT-WITNESS and BET-POSITIVE-MERGE are active, nothing changes. The third authorized slot from 2026-12-11 stays as recorded."
+    }
   },
   "bets": [
     {
