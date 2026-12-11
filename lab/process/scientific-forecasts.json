@@ -1586,6 +1586,10 @@
     "current-insertion-compatibility": {
       "description": "Simultaneous principal-current insertion compatibility with canonical moving record; coefficient scope only.",
       "reported_attempt_ids": []
+    },
+    "music-resonance-arithmetic": {
+      "description": "Exact primitive forms, fundamental proper automorphs and finite shell orbit representatives; distinguish covariance, fixed-clock admission and dynamics.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6164,6 +6168,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; exact certificate target only"
+      }
+    },
+    {
+      "id": "resonance-arithmetic-2026-12-11",
+      "kind": "prospective",
+      "requirement": "music-resonance-arithmetic",
+      "attempt_id": "resonance-arithmetic-2026-12-11",
+      "source": "lab/process/resonance-arithmetic-preregistration.json",
+      "recorded_at": "2026-12-11T12:06:37.653636+00:00",
+      "registered_at": "2026-12-11T12:06:37.653636+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
+      "statement": "Exact primitive forms, fundamental proper automorphs and finite shell orbit representatives; distinguish covariance, fixed-clock admission and dynamics.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Exact primitive forms, fundamental proper automorphs and finite shell orbit representatives; distinguish covariance, fixed-clock admission and dynamics.",
+        "provenance": {
+          "type": "agent pre-execution operational forecast",
+          "ref": "lab/process/resonance-arithmetic-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; comparator arithmetic only"
       }
     }
   ],

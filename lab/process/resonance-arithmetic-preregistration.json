@@ -1,0 +1,42 @@
+{
+  "id": "resonance-arithmetic-2026-12-11",
+  "basis_revision": "8a076cc2282d7f0b397b853f2c5d065275d6f910",
+  "registered_at": "2026-12-11T12:06:37.653636+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T3",
+  "class_covered": "Reviewed owned real seed pairs of frozen K95 printed kappa12 symbol and John modes; no new lattice inputs or physical hierarchy.",
+  "expected_delta": "Exact primitive forms, fundamental proper automorphs and finite shell orbit representatives; distinguish covariance, fixed-clock admission and dynamics.",
+  "kill_condition": "No GU exclusion; Fibonacci universality already RULED OUT. Missing corpus/flow bridge stays UNDETERMINED.",
+  "catalog": [
+    "Fibonacci p,m",
+    "CW trace n=3 and its owned boost",
+    "CW trace n=4",
+    "Three native_graph_preservation quadratic John pairs",
+    "Full John p,-p rank one",
+    "Generic owned trace family: symbolic form and algorithm only"
+  ],
+  "method": [
+    "Normalize rational form by positive content; retain native scale.",
+    "Minimal Pell solution certified by continued fractions or exhaustive small u plus maximal-order unit/congruence proof for large u.",
+    "For indefinite D, x=2an+bl,y=l,K=4am,z=x+y sqrtD; choose z>0 and |K|/epsilon <= z^2 < |K| epsilon. Enumerate |y|<=ceil sqrt(|K|t/D) exactly; all sqrt comparisons by integer squares.",
+    "Exact determinant, Gram preservation, ambient isometry and shell checks; definite forms finite enumeration; rank-one quotient separately.",
+    "CW inequality omega^2+q>36 applied to orbit points; never assumed invariant.",
+    "Dynamics relation requires matched owned evolution, amplitudes, readout and norm; arithmetic alone does not count."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Complete arithmetic for catalog and explicit coverage limits; no physical inference.",
+    "RULED OUT": "Not used for global packet; candidate arithmetic counterclaims only.",
+    "UNDETERMINED": "Exact arithmetic or source coverage gap named."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.25
+  },
+  "additional_forecasts": {
+    "CW_claim_confirmed": 0.9,
+    "two_main_pairs_complete_orbits": 0.7,
+    "demonstrated_dynamics_link": 0.15
+  },
+  "choice_budget_change": 0
+}
