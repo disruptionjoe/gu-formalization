@@ -156,19 +156,31 @@ may never be summarised as evidence for or against Weinstein's claims, and a
 kill it contains is an internal-target kill under the kill-target gate's
 vocabulary.
 
-**Registration discipline (2026-08-17).** A registry row is added only for a
-file that is (a) already committed — a row naming an uncommitted path breaks
-every fresh clone — and (b) inside the audit's derived scope: check the
-artifact's `doc_type` against the audit's scope exclusions BEFORE registering,
-not after. Both mistakes were made in one week by the same integrator, each
-turning the gate red in a different direction; the audit catches both, but
-only after the fact.
+## Registration scope (Joe direction, 2026-12-11)
 
-The registry and audit stamp every current high-risk working artifact. Canon,
-published papers, primary-source transcripts and archives are not rewritten to
-retrofit this method; `AGENTS.md` applies this boundary whenever an agent reads,
-cites or reuses those historical surfaces. Any new work derived from them must
-carry the notice and classification.
+The notice and semantic boundary above are unchanged. The following resolves
+registration mechanically without assigning a scientific classification:
+
+| Artifact kind | Notice | Registry entry | Automatic discovery | Validator |
+|---|---|---|---|---|
+| Live high-risk artifact under the audit's existing directory/name conventions | Required | Required, with author-declared classification | Yes; existing exemptions and historical gap ratchet retained | `source_native_comparator_routing_audit.py` |
+| New/materially revised live comparator artifact outside those conventions, including a process assessment | Required | Required as an explicit `artifacts` row | Included through that explicit row, not filename inference | Same audit validates path, notice and declared classification |
+| Index/stewardship record containing pointers only, no comparator inference | Not required | Not required; do not classify it solely for a link | Existing document-type exclusions apply | Local link/frontmatter checks |
+| Canon, published paper, primary-source transcript or archive | No retrofit | No new main-registry row for a historical source | No expansion to historical populations | Existing owner/source checks; new derivative work follows the rows above |
+| Existing out-of-scope context note | Preserve as written | Existing supplemental metadata remains historical; no automatic migration | Not automatically enrolled | Its existing custody check; register explicitly if materially revised into comparator work |
+
+An explicit row must name a real repository-relative Markdown artifact under
+`lab/`, `explorations/` or `docs/`, outside primary-source/archive surfaces and
+excluded pointer-only document types. It must carry its own declared notice
+and classification. Commit a new file and its registry row together; a staged
+tracked file is acceptable for pre-commit validation. No uncommitted-only path
+may be left in a published row. This replaces the former “already committed”
+restriction, which unnecessarily split one coherent change across commits.
+
+The audit discovers convention-scoped artifacts plus explicit valid rows. It
+never infers a classification, enrolls all old comparator text, or rewrites
+historical notes. Out-of-scope omission is not proof a note has no comparator;
+contributors remain responsible for explicit registration under this table.
 
 ## Bridge burden
 

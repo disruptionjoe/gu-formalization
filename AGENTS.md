@@ -28,8 +28,10 @@ source records, papers, and branch-relative current state.
    hypothesis vote or
    become the default successor, and may be reused only after an explicit
    typed bridge is proved. New or materially revised comparator artifacts must
-   carry the routing notice required by that method and be registered in
-   `lab/process/source-native-comparator-routing-registry.json`.
+   carry the routing notice required by that method. Its “Registration scope”
+   table states when `lab/process/source-native-comparator-routing-registry.json`
+   registration is required, including explicit entries outside automatic discovery
+   (Joe direct chat 2026-12-11 process-efficiency directive).
 3. Read `CURRENT-STATE.yaml` for the branch-relative result, evidence, exact
    next condition, contribution path, and `what_needs_joe`. Start from
    `python scripts/research_context.py` or the top-level keys you need; the

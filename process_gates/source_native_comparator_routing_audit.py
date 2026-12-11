@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import hashlib
 import re
+import subprocess
 from pathlib import Path
 import unittest
 
@@ -33,6 +34,25 @@ def classification_pattern(classification: str) -> str:
     verbatim inside backticks, so a WRONG classification still fails.
     """
     return r"Classification:\s*[*_]{0,2}`" + re.escape(classification) + r"`"
+
+
+def explicit_artifacts(entries, root):
+    """Validate explicit enrollment; never infer scope/classification from prose."""
+    result = set()
+    for entry in entries:
+        rel = entry.get("path", "")
+        path = Path(rel)
+        if (path.is_absolute() or ".." in path.parts or path.suffix != ".md"
+                or not path.parts or path.parts[0] not in {"lab", "explorations", "docs"}
+                or any(part in {"archive", "archives", "sources"} for part in path.parts)
+                or not (root / path).resolve().is_relative_to(root.resolve())
+                or not (root / path).is_file()):
+            raise ValueError(f"Invalid explicit comparator artifact: {rel}")
+        head = (root / path).read_text(encoding="utf-8").split("\n---", 2)[0]
+        if any(f"doc_type: {kind}" in head for kind in NON_ARTIFACT_DOC_TYPES):
+            raise ValueError(f"Pointer-only artifact cannot be explicitly classified: {rel}")
+        result.add(rel)
+    return result
 
 
 def candidate_artifacts() -> set[str]:
@@ -71,6 +91,7 @@ def candidate_artifacts() -> set[str]:
         "explorations/vertical-vev-chirality-bridge-2026-07-29.md",
     )
     result.update(path for path in explicit if (ROOT / path).exists())
+    result.update(explicit_artifacts(json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))["artifacts"], ROOT))
     return result
 
 
@@ -217,6 +238,12 @@ class SourceNativeComparatorRoutingAudit(unittest.TestCase):
             len(gap), UNCLASSIFIED_BASELINE,
             "new unclassified comparator-scope artifact; classify it in the "
             "registry or narrow the derived scope deliberately")
+
+    def test_registered_artifacts_are_tracked_or_staged(self) -> None:
+        tracked = set(subprocess.check_output(
+            ["git", "ls-files"], cwd=ROOT, text=True).splitlines())
+        self.assertEqual({entry["path"] for entry in self.entries} - tracked, set(),
+                         "stage the new artifact and registration together")
 
     def test_every_registered_artifact_repeats_the_routing_notice(self) -> None:
         for entry in self.entries:
