@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-11 — First stationary59 event certified
+
+[Result](explorations/conditional-build/stationary-first-event-2026-12-11.md): ESTABLISHED first stationary59 fold on the owned W2 K95 germ continuation: centered verified solves bound hsecond strictly between-1.62 and-1.15 over the whole prior chart. Full216, canonical constraints and physical state remain UNDETERMINED. No further subdivision or new norm required. Existing event value near h=0.1264210409214484 now has certified first-event ordering; no nearest-complex or physical assertion. Regular332->333/LB204->205; SOURCE, grades, ledger verdicts, bets, packet caps, priority and choice budget unchanged.
+
 ## 2026-12-11 — LC simultaneous current-insertion diagnostic
 
 [Result](explorations/conditional-build/lc-current-frame-2026-12-11.md): ESTABLISHED exact one-coordinate separator for the372-coordinate insertion-only tensor-symbol tangent at fixed L. Actual same-action geometric current response and physical descent remain UNDETERMINED. One coefficient has required correction−3/2 and zero response from every declared column.24 exact checks and full replay pass, with internal T2 review. Not an all-frame or physical-current exclusion. LC331->332; BET-2PLUS1 22->23/24, LB and packet caps unchanged. No SOURCE, grades, ledger verdict, priority or choice change.

@@ -10227,6 +10227,42 @@
           "owner_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "stationary-first-event-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/stationary-first-event-2026-12-11.md",
+      "tested_statement": "ESTABLISHED first stationary59 fold on the owned W2 K95 germ continuation: centered verified solves bound hsecond strictly between-1.62 and-1.15 over the whole prior chart. Full216, canonical constraints and physical state remain UNDETERMINED.",
+      "signature": {
+        "object": "First stationary59 fold ordering",
+        "carrier": "W2 K95 invariant59 family inside216 full invariant displacement",
+        "convention": "Exact midpoint preconditioner with outward interval residual contractions on complete actual-root chart",
+        "class": "Existing W2 K95 stationary59 germ; full216, canonical constraints and physical state not inferred.",
+        "premises": [
+          "lab/process/stationary-first-event-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/stationary-first-event-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/stationary-first-event-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/stationary_first_event_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Existing W2 K95 stationary59 germ; full216, canonical constraints and physical state not inferred.",
+      "owner_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Connection beyond fold to kappa1 roots, nearest complex singularity, full216/constraint and physical state remain UNDETERMINED.",
+          "owner_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md"
+        }
+      ]
     }
   ]
 }
