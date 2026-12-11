@@ -1594,6 +1594,11 @@
     "music-slice-cocycle": {
       "description": "Identify slice-density cocycle, classify coboundary in declared class, relate correction to owned leading stationary residual and test closed-loop product.",
       "reported_attempt_ids": []
+    },
+    "cosmology-nonlinear-shear-residual": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered exact fully nonlinear diagonal shear residual in the owned leading4D action; linear roll and arbitrary residual margin reused."
     }
   },
   "entries": [
@@ -6244,6 +6249,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; density comparator only"
+      }
+    },
+    {
+      "id": "lc-nonlinear-shear-2026-12-11",
+      "kind": "prospective",
+      "requirement": "cosmology-nonlinear-shear-residual",
+      "attempt_id": "lc-nonlinear-shear-2026-12-11",
+      "source": "lab/process/lc-nonlinear-shear-preregistration.json",
+      "recorded_at": "2026-12-11T13:11:00.849484+00:00",
+      "registered_at": "2026-12-11T13:11:00.849484+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md",
+      "statement": "The exact reduced nonlinear shear residual and lapse/scale/scalar coupling can be derived consistently from the owned leading action, with a constraint-propagation identity and a scoped comparison to the earlier residual budget.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The exact reduced nonlinear shear residual and lapse/scale/scalar coupling can be derived consistently from the owned leading action, with a constraint-propagation identity and a scoped comparison to the earlier residual budget.",
+        "provenance": {
+          "type": "Analytic expectation after action/reuse inspection, before CAS; candidate curvature algebra anticipated, not a blind forecast of a new instability.",
+          "ref": "lab/process/lc-nonlinear-shear-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; LC equation diagnostic only"
       }
     }
   ],

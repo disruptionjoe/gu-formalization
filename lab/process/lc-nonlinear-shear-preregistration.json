@@ -1,0 +1,33 @@
+{
+  "id": "lc-nonlinear-shear-2026-12-11",
+  "registered_at": "2026-12-11T13:11:00.849484+00:00",
+  "basis_revision": "51fb46b9934731090c86781581ad1eb4d652828b",
+  "program_target": "BET-COSMOLOGY",
+  "tier": "T2",
+  "class_covered": "Same owned leading4D Einstein-frame action Fref R+alpha C^2/2-(dpsi)^2/2-V, positive constant Fref,alpha; real diagonal homogeneous BianchiI on T3, sum beta_i=0, positive conformal lapse N and scale A, F>0 scalar chart. All higher-derivative shear initial data retained; fixed endpoint variations for local Euler identities. No14D transfer.",
+  "statement": "The exact reduced nonlinear shear residual and lapse/scale/scalar coupling can be derived consistently from the owned leading action, with a constraint-propagation identity and a scoped comparison to the earlier residual budget.",
+  "tests": [
+    "Derive Weyl square from homogeneous Riemann/Ricci invariants and independently electric Weyl components. Retain endpoint derivatives and lapse variation.",
+    "Derive shear first integrals and cosmic-time residual for both independent diagonal polarizations, not a fitted axis.",
+    "Derive lapse constraint plus scale/scalar equations, and verify its differential consequence on the same equations.",
+    "Compare actual shear self-term with the old conditional residual bound; do not assume unchanged H inequalities on nonlinear solutions.",
+    "Controls: isotropic and axial limits, linear rolling equation recovery, wrong quartic sign and omitted lapse-derivative mutations."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Exact nonlinear residual and coupled constraint identities derived and independently reviewed in the declared leading4D class.",
+    "RULED OUT": "An exact identity failure invalidates this proposed reduction/diagnostic in class.",
+    "UNDETERMINED": "Named derivation, field or domain obligation unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_provenance": "Analytic expectation after action/reuse inspection, before CAS; candidate curvature algebra anticipated, not a blind forecast of a new instability.",
+  "owners": [
+    "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+    "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+    "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md"
+  ],
+  "accounting": "One due LC335->336, COSMOLOGY23->24/24; original empirical bet remains separate; no extension, new action, datum or physical-choice change."
+}
