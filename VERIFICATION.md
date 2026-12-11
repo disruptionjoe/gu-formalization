@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — slice-cocycle
+
+[Result](explorations/conditional-build/slice-cocycle-2026-12-11.md): ESTABLISHED exact temporal density coboundary in positive smooth local multipliers; native branch cost retained and closed slice-loop product trivial. Physical gauge and MG3 general claim UNDETERMINED. Explicit T3 comparator; regular334->335/LB206->207; no SOURCE, grade, ledger verdict, bet, packet cap, priority or physical-choice change.
+
 ## 2026-12-11 — resonance-arithmetic
 
 [Result](explorations/conditional-build/resonance-arithmetic-2026-12-11.md): ESTABLISHED exact automorphs and complete shell orbits for eight catalogued owned pairs, including the large CW Pell unit; dynamics and exhaustive whole-repo coverage UNDETERMINED. Explicit T3 comparator; regular333->334/LB205->206; no SOURCE, grade, ledger verdict, bet, packet cap, priority or physical-choice change.

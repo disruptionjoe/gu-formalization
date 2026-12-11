@@ -10299,6 +10299,42 @@
           "owner_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "slice-cocycle-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "tested_statement": "ESTABLISHED exact temporal density coboundary in positive smooth local multipliers; native branch cost retained and closed slice-loop product trivial. Physical gauge and MG3 general claim UNDETERMINED.",
+      "signature": {
+        "object": "slice-cocycle",
+        "carrier": "W2 K95 invariant59 family inside216 full invariant displacement",
+        "convention": "Exact comparator arithmetic, no physical adoption",
+        "class": "K95 owned coefficient objects only; no SOURCE transfer",
+        "premises": [
+          "lab/process/slice-cocycle-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/slice-cocycle-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/slice-cocycle-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/slice_cocycle_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "K95 owned coefficient objects only; no SOURCE transfer",
+      "owner_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Physical interpretation remains UNDETERMINED; see owner exact bridge obligation.",
+          "owner_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md"
+        }
+      ]
     }
   ]
 }
