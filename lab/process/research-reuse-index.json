@@ -10271,14 +10271,14 @@
       "tested_statement": "ESTABLISHED exact automorphs and complete shell orbits for eight catalogued owned pairs, including the large CW Pell unit; dynamics and exhaustive whole-repo coverage UNDETERMINED.",
       "signature": {
         "object": "resonance-arithmetic",
-        "carrier": "W2 K95 invariant59 family inside216 full invariant displacement",
+        "carrier": "Reviewed real seed-pair frequency lattices in frozen printed K95 coefficient space",
         "convention": "Exact comparator arithmetic, no physical adoption",
         "class": "K95 owned coefficient objects only; no SOURCE transfer",
         "premises": [
           "lab/process/resonance-arithmetic-preregistration.json"
         ]
       },
-      "attributed_status": "accepted_internal_T2",
+      "attributed_status": "accepted_internal_T3",
       "status_ref": "lab/process/resonance-arithmetic-certificates.json",
       "source_bridge_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
       "certificate_refs": [
@@ -10307,14 +10307,14 @@
       "tested_statement": "ESTABLISHED exact temporal density coboundary in positive smooth local multipliers; native branch cost retained and closed slice-loop product trivial. Physical gauge and MG3 general claim UNDETERMINED.",
       "signature": {
         "object": "slice-cocycle",
-        "carrier": "W2 K95 invariant59 family inside216 full invariant displacement",
+        "carrier": "Nondegenerate Lorentz metric fibre under fixed-base temporal congruence, K95 own-wedge witness geometry",
         "convention": "Exact comparator arithmetic, no physical adoption",
         "class": "K95 owned coefficient objects only; no SOURCE transfer",
         "premises": [
           "lab/process/slice-cocycle-preregistration.json"
         ]
       },
-      "attributed_status": "accepted_internal_T2",
+      "attributed_status": "accepted_internal_T3",
       "status_ref": "lab/process/slice-cocycle-certificates.json",
       "source_bridge_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
       "certificate_refs": [
