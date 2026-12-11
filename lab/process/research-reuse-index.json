@@ -9969,6 +9969,48 @@
           "owner_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md"
         }
       ]
+    },
+    {
+      "id": "full-trace-secular-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "tested_statement": "ESTABLISHED preparation-independent nonzero secular slope on the full consistent cubic-trace family at original signed p/m. Bounded quartic growing mean response RULED OUT in this fixed lower-order class; actual nonlinear fate UNDETERMINED.",
+      "signature": {
+        "object": "Preparation-independent secular slope in full consistent cubic-trace class",
+        "carrier": "K95 printed E229376 at signed p/m and mean; full imPi input tangents",
+        "convention": "Fixed-time epsilon4 coefficient hierarchy; no physical energy or detector",
+        "class": "Frozen printed K95 kappa12, fixed owned lower-order John inputs/forcing, arbitrary full consistent cubic traces at signed p/m and arbitrary quartic mean trace; formal epsilon4 coefficient histories only.",
+        "premises": [
+          "lab/process/full-trace-secular-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "lab/process/full-trace-secular-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/full-trace-secular-certificates.json",
+        "Lean/GUFormalization/FullTraceSecular.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/full_trace_secular_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Frozen printed K95 kappa12, fixed owned lower-order John inputs/forcing, arbitrary full consistent cubic traces at signed p/m and arbitrary quartic mean trace; formal epsilon4 coefficient histories only.",
+      "owner_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "exclusions": [
+        {
+          "statement": "Bounded quartic growing mean response by changing only complete consistent cubic traces with fixed lower-order profiles/forcing.",
+          "owner_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Changed lower-order histories, nonlinear modulation and a uniform nonlinear/physical realization remain unresolved.",
+          "owner_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md"
+        }
+      ]
     }
   ]
 }
