@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-11 — LC local mean graphs: existence does not select preparation
+
+[Result](explorations/conditional-build/lc-mean-graph-2026-12-11.md): ESTABLISHED local exact invariant mean graphs parametrized by arbitrary transverse trace functions. They are normally repelling in every retained growing sector; existence does not select preparation or establish nonlinear PDE stability. 56 exact checks and internal T2 review. LC327->328; BET-MASS-GAP22->23/24; LB201, 2PLUS1 22/24, COSMOLOGY23/24 and packet caps unchanged. No grade, SOURCE, class-C, priority or physical-choice change; no LC absorption. Distinct exact graphs share finite-order epsilon asymptotic coefficients on interior strips.
+
 ## 2026-12-11 — Secular drift has an exact native slow-corrector decomposition
 
 [Result](explorations/conditional-build/secular-modulation-2026-12-11.md): ESTABLISHED exact formal decomposition of the secular mean slope into slow mean-corrector and resonant amplitude-graph tangent jets. Genuine two-phase resummation and controlled nonlinear remainder remain UNDETERMINED. 55 exact checks, internal T2 specialist review. Regular326->327; LB200->201; LC next327; all bets and packet caps unchanged. No grade, SOURCE, class-C, priority or physical-choice change. The formal jet match does not establish a genuine two-phase family or uniform nonlinear remainder.

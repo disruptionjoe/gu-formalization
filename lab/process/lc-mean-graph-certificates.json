@@ -1,0 +1,525 @@
+{
+  "id": "lc-mean-graph-2026-12-11",
+  "basis_commit": "bf06cda643ce79dd4171524309db4fa9bdf434e5",
+  "preregistration_commit": "b91fe5fed",
+  "outcome": "ESTABLISHED",
+  "scope": "Local C1 graphs of owned leading triangular amplitude/mean lift for fixed epsilon>0; no full nonlinear PDE transfer.",
+  "actual_delta": "ESTABLISHED local exact invariant mean graphs parametrized by arbitrary transverse trace functions. They are normally repelling in every retained growing sector; existence does not select preparation or establish nonlinear PDE stability.",
+  "native_flow_coordinate": {
+    "generated_label": [
+      1,
+      1
+    ],
+    "pivot": [
+      1,
+      4
+    ],
+    "derivative": "-180*I",
+    "functional": "J_o(v)=conjugate(v_1), o=-k_1; ell(v)=Re(J_o(v)[pivot]/derivative); ell(F(a0))=1"
+  },
+  "q0": [
+    [
+      2,
+      2,
+      "-35424/13"
+    ],
+    [
+      2,
+      3,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      4,
+      4,
+      "-35424/13"
+    ],
+    [
+      4,
+      5,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      8,
+      8,
+      "-35424/13"
+    ],
+    [
+      8,
+      9,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      16,
+      16,
+      "-35424/13"
+    ],
+    [
+      16,
+      17,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      32,
+      32,
+      "-35424/13"
+    ],
+    [
+      32,
+      33,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      64,
+      64,
+      "-35424/13"
+    ],
+    [
+      64,
+      65,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      128,
+      128,
+      "-35424/13"
+    ],
+    [
+      128,
+      129,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      256,
+      256,
+      "-35424/13"
+    ],
+    [
+      256,
+      257,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      512,
+      512,
+      "-35424/13"
+    ],
+    [
+      512,
+      513,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      1024,
+      1024,
+      "-35424/13"
+    ],
+    [
+      1024,
+      1025,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      2048,
+      2048,
+      "-35424/13"
+    ],
+    [
+      2048,
+      2049,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      4096,
+      4096,
+      "-35424/13"
+    ],
+    [
+      4096,
+      4097,
+      "5904*sqrt(3)/13"
+    ],
+    [
+      8192,
+      8192,
+      "-35424/13"
+    ],
+    [
+      8192,
+      8193,
+      "5904*sqrt(3)/13"
+    ]
+  ],
+  "q2": [
+    [
+      2,
+      2,
+      "337920/13"
+    ],
+    [
+      2,
+      3,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      4,
+      4,
+      "337920/13"
+    ],
+    [
+      4,
+      5,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      8,
+      8,
+      "337920/13"
+    ],
+    [
+      8,
+      9,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      16,
+      16,
+      "337920/13"
+    ],
+    [
+      16,
+      17,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      32,
+      32,
+      "337920/13"
+    ],
+    [
+      32,
+      33,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      64,
+      64,
+      "337920/13"
+    ],
+    [
+      64,
+      65,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      128,
+      128,
+      "337920/13"
+    ],
+    [
+      128,
+      129,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      256,
+      256,
+      "337920/13"
+    ],
+    [
+      256,
+      257,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      512,
+      512,
+      "337920/13"
+    ],
+    [
+      512,
+      513,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      1024,
+      1024,
+      "337920/13"
+    ],
+    [
+      1024,
+      1025,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      2048,
+      2048,
+      "337920/13"
+    ],
+    [
+      2048,
+      2049,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      4096,
+      4096,
+      "337920/13"
+    ],
+    [
+      4096,
+      4097,
+      "-56320*sqrt(3)/13"
+    ],
+    [
+      8192,
+      8192,
+      "337920/13"
+    ],
+    [
+      8192,
+      8193,
+      "-56320*sqrt(3)/13"
+    ]
+  ],
+  "quartic_preparation_coefficient": [
+    [
+      2,
+      2,
+      "-28160/39"
+    ],
+    [
+      2,
+      3,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      4,
+      4,
+      "-28160/39"
+    ],
+    [
+      4,
+      5,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      8,
+      8,
+      "-28160/39"
+    ],
+    [
+      8,
+      9,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      16,
+      16,
+      "-28160/39"
+    ],
+    [
+      16,
+      17,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      32,
+      32,
+      "-28160/39"
+    ],
+    [
+      32,
+      33,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      64,
+      64,
+      "-28160/39"
+    ],
+    [
+      64,
+      65,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      128,
+      128,
+      "-28160/39"
+    ],
+    [
+      128,
+      129,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      256,
+      256,
+      "-28160/39"
+    ],
+    [
+      256,
+      257,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      512,
+      512,
+      "-28160/39"
+    ],
+    [
+      512,
+      513,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      1024,
+      1024,
+      "-28160/39"
+    ],
+    [
+      1024,
+      1025,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      2048,
+      2048,
+      "-28160/39"
+    ],
+    [
+      2048,
+      2049,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      4096,
+      4096,
+      "-28160/39"
+    ],
+    [
+      4096,
+      4097,
+      "14080*sqrt(3)/117"
+    ],
+    [
+      8192,
+      8192,
+      "-28160/39"
+    ],
+    [
+      8192,
+      8193,
+      "14080*sqrt(3)/117"
+    ]
+  ],
+  "graph_formula": "h(Phi_s b)=exp(-lambda(L-s)/epsilon)c(b) -(lambda epsilon/12) integral_s^L exp(-lambda(v-s)/epsilon)q(Phi_v b)dv",
+  "trace_freedom": "arbitrary C1 functions on an infinite-dimensional codimension-one amplitude transversal, valued in native finite-dimensional growing mean sector; no minimum physical choice count",
+  "normal_rates": [
+    "6/sqrt(1)",
+    "6/sqrt(2)",
+    "6/sqrt(3)",
+    "6/sqrt(4)",
+    "6/sqrt(5)",
+    "6/sqrt(6)",
+    "6/sqrt(7)",
+    "6/sqrt(8)",
+    "6/sqrt(9)",
+    "6/sqrt(10)",
+    "6/sqrt(11)",
+    "6/sqrt(12)"
+  ],
+  "uniform_value_bound": "||c||<=B epsilon^2 and ||q||<=M imply ||h||<=epsilon^2 max(B,M/12) componentwise in each eigenspace",
+  "formal_defect": "epsilon L_F h_N-lambda h_N-lambda epsilon^2 q/12 = -epsilon^(N+3) L_F^(N+1)q/(12 lambda^N)",
+  "polynomial_controls": [
+    {
+      "degree": 0,
+      "particular": "-eps**2/24"
+    },
+    {
+      "degree": 1,
+      "particular": "-eps**2*(2*eps/(3*lam) + 2*s/3 + 1/2)/12"
+    },
+    {
+      "degree": 2,
+      "particular": "-eps**2*(3*eps**2/(2*lam**2) + eps*(3*s/2 + 2/3)/lam + 3*s**2/4 + 2*s/3 + 1/2)/12"
+    },
+    {
+      "degree": 3,
+      "particular": "-eps**2*(24*eps**3/(5*lam**3) + 3*eps**2*(16*s + 5)/(10*lam**2) + eps*(12*s**2/5 + 3*s/2 + 2/3)/lam + 4*s**3/5 + 3*s**2/4 + 2*s/3 + 1/2)/12"
+    },
+    {
+      "degree": 4,
+      "particular": "-eps**2*(20*eps**4/lam**4 + 4*eps**3*(5*s + 6/5)/lam**3 + eps**2*(10*s**2 + 24*s/5 + 3/2)/lam**2 + eps*(10*s**3/3 + 12*s**2/5 + 3*s/2 + 2/3)/lam + 5*s**4/6 + 4*s**3/5 + 3*s**2/4 + 2*s/3 + 1/2)/12"
+    }
+  ],
+  "checks": [
+    "actual generated-mode tangent nonzero",
+    "bounded real coordinate normalizes flow",
+    "signed o reconstructs positive representative",
+    "native growing trace equation q0",
+    "native nonzero q0",
+    "native growing trace equation q2",
+    "native nonzero q2",
+    "preparation signs retained",
+    "native quartic graph coefficient",
+    "arbitrary-source characteristic identity",
+    "terminal trace identity",
+    "wrong source sign detected",
+    "polynomial exact graph 0",
+    "polynomial endpoint 0",
+    "characteristic composition 0",
+    "polynomial exact graph 1",
+    "polynomial endpoint 1",
+    "characteristic composition 1",
+    "polynomial exact graph 2",
+    "polynomial endpoint 2",
+    "characteristic composition 2",
+    "polynomial exact graph 3",
+    "polynomial endpoint 3",
+    "characteristic composition 3",
+    "polynomial exact graph 4",
+    "polynomial endpoint 4",
+    "characteristic composition 4",
+    "formal recurrence and last defect 0",
+    "formal recurrence and last defect 1",
+    "formal recurrence and last defect 2",
+    "formal recurrence and last defect 3",
+    "formal recurrence and last defect 4",
+    "formal recurrence and last defect 5",
+    "exact remainder identity 0",
+    "exact remainder identity 1",
+    "exact remainder identity 2",
+    "exact remainder identity 3",
+    "exact remainder identity 4",
+    "exact remainder identity 5",
+    "normal dynamics independent of graph choice",
+    "normal propagation",
+    "distinct transverse traces give distinct graphs",
+    "positive kernel total mass",
+    "native normal rate -1",
+    "native normal rate -2",
+    "native normal rate -3",
+    "native normal rate -4",
+    "native normal rate -5",
+    "native normal rate -6",
+    "native normal rate -7",
+    "native normal rate -8",
+    "native normal rate -9",
+    "native normal rate -10",
+    "native normal rate -11",
+    "native normal rate -12",
+    "slow-interval tolerance identity"
+  ],
+  "exact_assertions": 56,
+  "dependencies": {
+    "lab/process/mass-gap-resonant-feedback-certificates.json": "42bdc862af7497cf501ec98211921a0d4cd18ce61aef5c57cf3a6f366929bbe3",
+    "lab/process/mean-preparation-certificates.json": "0ebf8cf0fc5f847286c34532be0e09bfc6b92f106c3bf8917d8f0f877e098dc2",
+    "lab/process/mean-source-certificates.json": "a633317513cbb430b35be151d31a1001a45a3044aab50d2a17821086c3db4997",
+    "lab/process/secular-modulation-certificates.json": "0d6325fcb8c19d7c853c5bce88869f5cc289141ff45a854eaf35c8d92edb1ad7",
+    "explorations/conditional-build/mean-source-2026-12-08.md": "e24e0baac3240a778087bd5b6a1af4dd0813bacb5a6b97edb32946c8035a2610",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d"
+  }
+}

@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 327,
+    "count": 328,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4855,6 +4855,17 @@
       "selection": "Native resonant modulation and slow mean-corrector jet comparison",
       "actual_delta": "ESTABLISHED exact formal decomposition of the secular mean slope into slow mean-corrector and resonant amplitude-graph tangent jets. Genuine two-phase resummation and controlled nonlinear remainder remain UNDETERMINED.",
       "effect": "Regular326->327; LB200->201; LC next327; all bets and packet caps unchanged. SOURCE, ledger, action-class, grades, priorities and choices unchanged."
+    },
+    {
+      "date": "2026-12-11",
+      "authority": "joe_direct_chat_go_after_secular_modulation",
+      "item": "lc-mean-graph-2026-12-11",
+      "counter_before": 327,
+      "counter_after": 328,
+      "lane": "LC-BETS",
+      "selection": "BET-MASS-GAP wins eligible two-slot tie on local graph/preparation discriminator",
+      "actual_delta": "ESTABLISHED local exact invariant mean graphs parametrized by arbitrary transverse trace functions. They are normally repelling in every retained growing sector; existence does not select preparation or establish nonlinear PDE stability.",
+      "effect": "LC327->328; BET-MASS-GAP22->23/24; LB201, 2PLUS1 22/24, COSMOLOGY23/24 and packet caps unchanged. No scientific matrix/ledger absorption, SOURCE, grades, priorities or choices."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

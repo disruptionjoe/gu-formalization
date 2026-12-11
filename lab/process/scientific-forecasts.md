@@ -199,7 +199,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |mean-bounded-response-2026-12-10|prospective|RULED OUT / 0.5|RULED OUT|0.375000|
 |full-trace-secular-2026-12-11|prospective|ESTABLISHED / 0.65|ESTABLISHED|0.185000|
 |secular-modulation-2026-12-11|prospective|ESTABLISHED / 0.7|ESTABLISHED|0.140000|
-|lc-mean-graph-2026-12-11|prospective|ESTABLISHED / 0.75|pending|unscored|
+|lc-mean-graph-2026-12-11|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.095000|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

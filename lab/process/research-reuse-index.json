@@ -10047,6 +10047,42 @@
           "owner_ref": "explorations/conditional-build/secular-modulation-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "lc-mean-graph-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-mean-graph-2026-12-11.md",
+      "tested_statement": "ESTABLISHED local exact invariant mean graphs parametrized by arbitrary transverse trace functions. They are normally repelling in every retained growing sector; existence does not select preparation or establish nonlinear PDE stability.",
+      "signature": {
+        "object": "Local invariant mean graphs of leading triangular lift",
+        "carrier": "Owned X_rho* full-polarization amplitude flow and native growing mean eigenspaces",
+        "convention": "Fixed epsilon>0 local tube; auxiliary norms, arbitrary transverse trace, no adoption",
+        "class": "Local C1 graphs of owned leading triangular amplitude/mean lift for fixed epsilon>0; no full nonlinear PDE transfer.",
+        "premises": [
+          "lab/process/lc-mean-graph-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/lc-mean-graph-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/lc-mean-graph-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_mean_graph_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Local C1 graphs of owned leading triangular amplitude/mean lift for fixed epsilon>0; no full nonlinear PDE transfer.",
+      "owner_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Feedback-coupled invariant graph, selected physical preparation and positive form remain unresolved.",
+          "owner_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md"
+        }
+      ]
     }
   ]
 }
