@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "document_type": "documentary-custody-manifest",
+  "basis_commit": "f9c55f27e0f2082d46ed7504a10dbaaaf54d3e79",
+  "note": "lab/process/elimination-interface-assessment-2026-12-11.md",
+  "note_sha256": "89e5626ebdd359de1d97cf696b7a737fc991786e1551c658636cd650ea41f13f",
+  "scientific_claim_effect": "none",
+  "scientific_computation": false,
+  "forecast_scoring": "not applicable; documentary reuse; chat estimates unscored",
+  "inputs": [
+    {
+      "path": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69",
+      "last_changed_commit": "2b881a6a633b350aa6f33db22283076c15ebc894"
+    },
+    {
+      "path": "docs/positivity-physical-state-requirements.md",
+      "sha256": "0e3fa3da76e7a66e433fcf4cc1828304e01e56800120b0b040b832a0fdc657db",
+      "last_changed_commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af"
+    },
+    {
+      "path": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "sha256": "fe12629dda9cd620a89d9d293d0bf0cc42bb58c55eaf1e9c3793fb0e3934ac85",
+      "last_changed_commit": "633f92565556709c2bf2a100fef02124404cb23a"
+    },
+    {
+      "path": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "sha256": "61ae24695d8fc536e42d12cd73f4b80e653c7c3da6b283d1f5da222e57939197",
+      "last_changed_commit": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3"
+    },
+    {
+      "path": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "sha256": "397cf4b97f66d251ed1644e562de96ae3b5df222b94c3eb3a1d3c8658c312c7b",
+      "last_changed_commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af"
+    },
+    {
+      "path": "explorations/conditional-build/dilation-presymplectic-2026-12-03.md",
+      "sha256": "c694d1db193e78acf3aa6c7de67b9b7e93cec429c6f54fc72a6184b669bb24c6",
+      "last_changed_commit": "d4b8a129ff400cec1e409ac468c92f056b907b2f"
+    },
+    {
+      "path": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+      "sha256": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+      "last_changed_commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb"
+    },
+    {
+      "path": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+      "sha256": "d95b7ef500e34bc37fd14079d24dfd2785a2e4bd968f517be8e02fdb1347d23a",
+      "last_changed_commit": "c435b0da2ea5af2aee825c65be5ca3450d3a3d2d"
+    },
+    {
+      "path": "explorations/conditional-build/native-joint-current-2026-12-01.md",
+      "sha256": "f5f8137bab736f8014185d15899ebc9c6ca11a55e46517706f6cb1b635fa4f60",
+      "last_changed_commit": "ff106297d5a82d9190910d570a0b5213523fdd6f"
+    },
+    {
+      "path": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "sha256": "79d116d051fbb1084412d29f0f90958df53117c7d9963cf68a0f0a15fe11183b",
+      "last_changed_commit": "404c8b4f0255db1415dcd1672cbe6dca2f4d4e73"
+    },
+    {
+      "path": "explorations/conditional-build/oa2-record-update-2026-12-04.md",
+      "sha256": "5016a61ba2609eded51ab7ded749c2a610807e2112c03a0b1b9c63674d9f0e7d",
+      "last_changed_commit": "0b88f7d2656c8c3bc586594345c0e967eed79fb9"
+    },
+    {
+      "path": "explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+      "sha256": "91828992ffc7688e4b7d62405fdf8eeb96347c428f32d0d96b05489b666faa98",
+      "last_changed_commit": "df66c5b86310cbcd6e1798363f4c11a62333fceb"
+    },
+    {
+      "path": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "sha256": "96ea79dabb9f7ab5b3746607b3c052fe287dd21f64e2703c34b1b29cb5283d40",
+      "last_changed_commit": "89e509cb955ce2fea5db2535e49e0f26dc34f956"
+    },
+    {
+      "path": "explorations/conditional-build/selected-k77-coupled-green-domain-2026-08-11.md",
+      "sha256": "fe2e50e647785421900937b8f17cdb3125eac124d5210fb52e040761513570cd",
+      "last_changed_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85"
+    },
+    {
+      "path": "explorations/conditional-build/source-moving-repair-2026-11-13.md",
+      "sha256": "92264ce0c05e8d6787b47b51b52500df392a9bd2d74f1fb18a16cf261e10c733",
+      "last_changed_commit": "0804d73bdb1d19d8d589684d718db45b571a75cf"
+    },
+    {
+      "path": "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+      "sha256": "f642bea1e6935d2780df3e38c88c30a6cd30fcc572a8a2503c91fd00fa1f6031",
+      "last_changed_commit": "2b828f49bd1dae5823ef62f2418564883c9ccbf7"
+    },
+    {
+      "path": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8a3adc831b05872b736aeac6394271472b8c717ead56a7a64bfa4e5be4a6e13a",
+      "last_changed_commit": "5a17622fa28b3f8881cd57cb9d7989bcd466eb1d"
+    }
+  ],
+  "verbatim_custody_anchors": [
+    {
+      "source": "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+      "exact_text": "the Schur term E M^-1 D is order"
+    },
+    {
+      "source": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+      "exact_text": "eigenvalues are7/4,7/4,−1/2"
+    },
+    {
+      "source": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "exact_text": "delayed-copy control does not exclude it"
+    },
+    {
+      "source": "explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+      "exact_text": "owned computation unfinished"
+    },
+    {
+      "source": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "exact_text": "interior/worldline-type"
+    },
+    {
+      "source": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "exact_text": "1,886,484,600 per boundary point."
+    },
+    {
+      "source": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "exact_text": "Restricted jets, nonlocal bars/domains, singular current at vacuum"
+    }
+  ],
+  "local_links_checked": [
+    "../methods/source-native-comparator-routing.md",
+    "../../GEOMETER-VS-PHYSICS-OBJECTS.md",
+    "elimination-interface-assessment-2026-12-11.json",
+    "../../explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+    "../../explorations/conditional-build/requirements-native-chain-2026-12-03.md",
+    "../../explorations/conditional-build/local-positive-descent-2026-12-03.md",
+    "../../explorations/conditional-build/observer-agreement-triage-2026-12-03.md",
+    "../../explorations/conditional-build/source-moving-repair-2026-11-13.md",
+    "../../explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+    "../../explorations/conditional-build/oa2-nested-2026-12-04.md",
+    "../../explorations/conditional-build/oa2-record-update-2026-12-04.md",
+    "../../explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+    "../../explorations/conditional-build/selected-k77-coupled-green-domain-2026-08-11.md",
+    "../../docs/positivity-physical-state-requirements.md",
+    "../../explorations/conditional-build/joint-view-cover-2026-11-29.md",
+    "../../explorations/conditional-build/dilation-presymplectic-2026-12-03.md",
+    "../../explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+    "../../explorations/conditional-build/native-joint-current-2026-12-01.md"
+  ],
+  "coverage": "Named owners and bounded keyword search, not an exhaustive file census or a theorem of nonexistence. Published paper passages checked for trace and interface provenance.",
+  "questions": {
+    "A1": "covered with owner, scope and disposition",
+    "A2": "covered with owner, scope and disposition",
+    "A3": "covered with owner, scope and disposition",
+    "A4": "covered with owner, scope and disposition",
+    "B1": "covered with owner, scope and disposition",
+    "B2": "covered with owner, scope and disposition",
+    "B3": "covered with owner, scope and disposition"
+  },
+  "unresolved_objects": [
+    {
+      "object": "same-action hidden-field inverse with domain, homogeneous data and reconstructed current/readout",
+      "situation": "required realization not supplied by reviewed owners",
+      "next_action": "Specify that construction before a faithful positivity test; no new model adopted."
+    },
+    {
+      "object": "native A21/B2/B1/B0 contractions and subsequent preservation",
+      "situation": "owned equations uncomputed in named chain owner",
+      "next_action": "Compute under the existing authorized selection route, not substitute covector inertia."
+    },
+    {
+      "object": "causal record interface, write/transfer/merge and compatible solution-trace map",
+      "situation": "required object not supplied in reviewed OA2/interface owners",
+      "next_action": "Require a native instrument and same-system Green domain before a Cauchy-data claim."
+    }
+  ],
+  "decision": "Stop after documentary Wave1; duplicate principal-sign and gluing controls not recomputed. First-event recommendation unchanged.",
+  "validation_limit": "Checks reproduce provenance and quoted stored facts, not inherited mathematical certificates or physical interfaces.",
+  "validation": [
+    "17 owner hashes and last-change commits; 18 local links; seven exact custody excerpts checked.",
+    "Focus, frontmatter population/mutation/validity, routing, public path hygiene, roadmap and whitespace checks.",
+    "Routing first caught a missing literal method path despite a working relative link; corrected the link label and reran. Five inherited unclassified entries unchanged.",
+    "Exact four-process-file footprint; scientific files, forecasts, priorities and ledgers unchanged."
+  ]
+}
