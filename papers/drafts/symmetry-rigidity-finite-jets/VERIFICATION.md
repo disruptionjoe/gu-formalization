@@ -46,3 +46,7 @@ Final output:10 pages, searchable text, no undefined citations/references, no ov
 ## Repository checks
 
 Required checks: unchanged scientific verdicts, choice snapshot and program_focus; exact admitted footprint; draft lifecycle retained; frontmatter population; relevant native program-focus/typed-carrier/claim/source-routing/Lean-inventory/currency gates; local links; LaTeX labels/citations; diff whitespace; final publication attestation. These validate custody and packaging, not the analytic mathematics.
+
+## Independent finite path added 2026-12-11
+
+[Independent check](INDEPENDENT-CHECK.md) and [certificate](independent-check.json):139 exact assertions pass on production and fresh replay using only Python standard-library rational arithmetic, with no imports from the original probes. Selected fixed-space, trace-conormal, Jacobian and counting outputs agree; deliberate oracle mutations are rejected. TeX and build-script hashes match the unchanged premise ledger. This is not fresh execution of the original306/488-check suites or Lean proofs, and no PDF rendering claim is refreshed. Analytic/physical scope and draft-only lifecycle remain unchanged.

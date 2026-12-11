@@ -49,3 +49,7 @@ bash papers/drafts/symmetry-rigidity-finite-jets/build.sh
 ```
 
 The script uses cached Tectonic resources and writes intermediates under `_local/`. See verification for first-use font resources and the formalization boundary.
+
+## Independent finite verification (2026-12-11)
+
+A [separate standard-library implementation](INDEPENDENT-CHECK.md) reproduces selected finite representation, conormal, Jacobian and counting certificates with139 exact checks. Run `python3 papers/drafts/symmetry-rigidity-finite-jets/independent_check.py --verify` from the repository root. This adds reproducibility, not a new theorem, full analytic formalization or publication-status change.

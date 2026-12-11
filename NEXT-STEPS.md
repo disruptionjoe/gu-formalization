@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-11 — Independent finite checks for the symmetry-rigidity draft
+
+[Bank verification](papers/drafts/symmetry-rigidity-finite-jets/INDEPENDENT-CHECK.md):139 standard-library rational checks agree with the existing fixed-space, trace-conormal, invariant-Jacobian and weighted-count certificates. No original probe imported; fresh replay and three mutation controls pass. Analytic proofs, physical applicability and publication readiness are outside this check. Draft lifecycle, manuscript and premise ledger unchanged. Process-only: counter344/LB213, all bet and packet caps, forecasts, SOURCE, grades and priorities unchanged.
+
 ## 2026-12-11 — LC coupled normal-feedback criterion
 
 [Result](explorations/conditional-build/lc-feedback-2026-12-11.md): ESTABLISHED conditional graph-normal derivative criterion and exact countercontrols; native coupled stability and physical mass gap remain UNDETERMINED. 37 exact generation/replay checks and internal T2 review; structural forecast ESTABLISHED, Brier0.065, attempt1. Regular343→344; LB213 unchanged; BET-MASS-GAP23→24, time box exhausted with original target UNDETERMINED. All discovery bets now at their recorded caps; no new bet or cap reset. Next selection uses existing ordinary route. D2 exterior followup2/2 stays exhausted. No SOURCE, ledger verdict, grade, priority or physical adoption change.
