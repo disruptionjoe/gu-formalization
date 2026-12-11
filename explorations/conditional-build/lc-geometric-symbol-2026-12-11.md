@@ -1,0 +1,77 @@
+---
+title: D2 geometric principal tangents lie in the tested insertion family
+status: exploration
+doc_type: structural-result
+created: '2026-12-11'
+program_target: BET-2PLUS1
+tier: T2
+expected_delta: Identify which actual geometric principal variations the existing insertion separator covers
+actual_delta: ESTABLISHED pointwise metric-principal tangent containment; simultaneous lower and moving-readout compensation remains UNDETERMINED
+class_covered: Same D2 completed K95 operator, pointwise smooth metric variations in coherent tensor-spin frames; evolution and readout held fixed only for insertion comparison
+premises:
+- explorations/conditional-build/d2-common-functional-2026-12-08.md
+- explorations/conditional-build/lc-current-frame-2026-12-11.md
+- lab/process/returning-exterior-preregistration.json
+source_bridge:
+  status: conditional
+  reason: Repository D2 coefficient current; no source-selected physical observer or family-count map
+kill_condition: None; no full coupled geometric-current exclusion
+classification: INTERNAL_STRUCTURAL_ONLY
+target_claim: NONE-NOT-A-KILL
+---
+
+# An actual geometric tangent, with the missing terms kept separate
+
+program_target: BET-2PLUS1
+tier: T2
+expected_delta: Identify which actual geometric principal variations the existing insertion separator covers
+actual_delta: ESTABLISHED pointwise metric-principal tangent containment; simultaneous lower and moving-readout compensation remains UNDETERMINED
+
+**GU-COMPARATOR-ROUTING:** Classification: `INTERNAL_STRUCTURAL_ONLY`; [method](../../lab/methods/source-native-comparator-routing.md). No SOURCE or physical family-count inference.
+
+```gu-typed-objects
+result: principal tangent inclusion in existing insertion image
+carrier: same completed K95 E1920 and O384 record LAYER=ambient CHIRALITY=S-FULL-DIRAC
+pairing: independent dual coefficient current ON=pointwise-symbol
+real_structure: real metric variations and complex spin coefficients, independent duals
+grading: differential order and form/scalar slots
+action_owner: repository-construction -- unchanged D2 Sw plus SF
+target: actual principal differential versus fixed-evolution insertion image MAP-TYPE=linear
+```
+
+Basis aa1eb3b92; criteria and forecasts published at8482ef862 before computation. LC was due at339. Both active bets had one remaining run; this ownership bridge was selected over an unowned full-feedback mean system. Passive covariance itself was already proved and is not the result here. No new action variant, physical state or adopted frame law.
+
+## Naturality proof
+
+The D2 principal symbol is
+
+```
+sigma(D)(xi)(zeta,nu) = (Phi0(xi wedge zeta)+xi nu,
+                        contraction(xi-sharp,zeta)−(11/12)c(xi)nu).
+```
+
+Phi0 uses only Clifford contraction and gamma trace. The shape, split connection and derivative of the determinant weight occur at lower differential order. At a fixed point a smooth orthonormal coframe identifies these algebraic maps with their fixed reference maps. Changing metric/frame gives
+
+```
+delta A^a = S_out A^a − A^a S_in + sum_b c_ba A^b.
+```
+
+The domain identification S_in is a one-form slot matrix plus common spin-frame bivector, with the scalar slot transformed by the same spin representation (an extra scalar scaling is allowed in the containing family). Actual parameters are tied by geometry; allowing independent entries only enlarges the image. No arbitrary endomorphism or one-form/scalar mixing is inserted.
+
+For N_a=(A^0)^−1 A^a, direct differentiation cancels S_out completely:
+
+```
+delta N_a = [S_in,N_a]+sum_b c_ba N_b−sum_b c_b0 N_b N_a.
+```
+
+A common scalar density multiplying every A also cancels. Thus every pointwise metric-principal tangent in this coherent identification belongs to the already-tested372-coordinate image. This includes dependence of the horizontal lift through the ambient coframe; it does not put the lower split/shape connection into the principal symbol.
+
+The [existing certificate](../../lab/process/lc-current-frame-certificates.json) annihilates that entire containing image at (a1, record1, input1, blade7), while the required fixed-L,Q correction has value−3/2. Reusing that certificate establishes that the principal metric insertion **alone, with L and Q held fixed for this comparison**, cannot supply the correction. It does not settle the full geometric response: delta L, moving section/evaluation, independent dual transport and restrictions on histories are additional terms. In particular a passive re-expression changes all terms and preserves the defect; that older identity is not new evidence.
+
+## Verification and continuation
+
+[Probe](../../tests/program-focus/lc_geometric_symbol_probe.py), [certificate](../../lab/process/lc-geometric-symbol-certificates.json):11 exact controls, including independent input/output frame maps, density cancellation and noncommuting normalization order. The native separator is reused with hashes, not regenerated by a new census. The naturality proof above is written mathematics, not Lean certification. [Internal review](../../lab/process/hostile-reviews/returning-exterior-2026-12-11.md).
+
+Forecast ESTABLISHED, Brier0.105, first registered attempt for this exact bridge. LC339→340; BET-2PLUS1 23→24 and time box closes with original physical target UNDETERMINED. No scientific kill, matrix absorption, grade, SOURCE or priority change. Next original bet discriminator requires simultaneous same-action lower/readout and admitted-history response; no automatic further principal-frame variants. User PartA proceeds next.
+
+Plain English: actual metric changes of the principal symbol cannot, by themselves, repair the known current-response defect. The missing compensation must involve the coupled lower dynamics, moving observation or admitted histories. This is a narrower and better-typed statement than saying geometry cannot help.

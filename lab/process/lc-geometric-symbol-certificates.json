@@ -1,0 +1,24 @@
+{
+  "outcome": "ESTABLISHED",
+  "checks": [
+    "n3 normalized derivative 1",
+    "n3 reversed product rejected 1",
+    "n3 normalized derivative 2",
+    "n3 reversed product rejected 2",
+    "n3 scalar density cancels",
+    "n4 normalized derivative 1",
+    "n4 reversed product rejected 1",
+    "n4 normalized derivative 2",
+    "n4 reversed product rejected 2",
+    "n4 scalar density cancels",
+    "native372 separator referenced unchanged"
+  ],
+  "dependencies": {
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "lab/process/lc-current-frame-certificates.json": "83f203d0f0b0d891bd5c100040234e30effe97371ae73735b89aac447b55a80f",
+    "tests/program-focus/lc_current_frame_probe.py": "a92c4158c6a0360dec170f557723426cfdeb42fd811caf8cf787fbf38abf2d4a",
+    "lab/process/returning-exterior-preregistration.json": "fda4a51a1193e3f526bc14687ca5f9e8443cc34b6d5c521eb397e4f13e3696b5",
+    "tests/program-focus/lc_geometric_symbol_probe.py": "635518271b11784cd9994cf6b2d792459813521b4e7b346e16abe043a60bbbd4"
+  },
+  "scope": "pointwise geometric principal tangent containment; fixed evolution and readout insertion comparison only; written naturality argument supplies ownership bridge, not machine formalized"
+}

@@ -227,7 +227,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |d2-boundary-realization-2026-12-11|prospective|UNDETERMINED / 0.8|UNDETERMINED|0.065000|
 |stationary-postfold-2026-12-11|prospective|UNDETERMINED / 0.55|UNDETERMINED|0.405000|
 |d2-exterior-normalization-2026-12-11|prospective|UNDETERMINED / 0.8|UNDETERMINED|0.060000|
-|lc-geometric-symbol-2026-12-11|prospective|ESTABLISHED / 0.75|pending|unscored|
+|lc-geometric-symbol-2026-12-11|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
 |returning-sheet-2026-12-11|prospective|ESTABLISHED / 0.6|pending|unscored|
 |exterior-corner-completion-2026-12-11|prospective|UNDETERMINED / 0.75|pending|unscored|
 
