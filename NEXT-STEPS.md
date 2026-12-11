@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-11 — Stationary postfold continuation
+
+[Result](explorations/conditional-build/stationary-postfold-2026-12-11.md): ESTABLISHED certified regular postfold segment with positive tracked constraint factors and nonzero printed receiver; next event/root connection UNDETERMINED at the fixed step cap. Independent internalT2 review and native checks; forecast target U. One bounded PartB run; no new branch, action, norm or complex-radius conclusion. Regular337->338; LB208->209; bets, SOURCE, grades, ledger verdicts and priorities unchanged.
+
 ## 2026-12-11 — D2 boundary transmission attempt
 
 [Result](explorations/conditional-build/d2-boundary-realization-2026-12-11.md): Conditional internal transmission flux cancellation ESTABLISHED; full D2 boundary realization, generators and reduced signature UNDETERMINED pending exterior completion. Independent internalT2 review and native checks; forecast target U. One conditional boundary-construction wave used, no completed generator classification; remaining waves not consumed by repeating the gap. D/E caps unchanged. Regular336->337; LB207->208; bets, SOURCE, grades, ledger verdicts and priorities unchanged.

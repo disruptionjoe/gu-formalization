@@ -10407,6 +10407,42 @@
           "owner_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "stationary-postfold-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "tested_statement": "ESTABLISHED certified regular postfold segment with positive tracked constraint factors and nonzero printed receiver; next event/root connection UNDETERMINED at the fixed step cap.",
+      "signature": {
+        "object": "stationary-postfold-2026-12-11",
+        "carrier": "W2 real59 stationary polynomial",
+        "convention": "Held K95; no physical adoption",
+        "class": "One fixed rational pseudoarclength chart",
+        "premises": [
+          "lab/process/d2-boundary-postfold-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "source_bridge_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/stationary-postfold-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/stationary_postfold_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "ESTABLISHED certified regular postfold segment with positive tracked constraint factors and nonzero printed receiver; next event/root connection UNDETERMINED at the fixed step cap.",
+      "owner_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Continuation to next event/kappa1 root unclosed",
+          "owner_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md"
+        }
+      ]
     }
   ]
 }
