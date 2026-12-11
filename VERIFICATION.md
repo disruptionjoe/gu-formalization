@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — Theta/package identification follow-up
+
+[Audit](lab/process/theta-package-identification-2026-12-11.md): ESTABLISHED documentary separation of scalar section ansatz, comparator operator domains, crossed-end prescription and December common package. July corrections already block counting theta as one established bit or inferring no Krein self-adjointness from null spectral halves. Same-datum/minimum-cost conclusion UNDETERMINED pending common operator/trace/representation maps. No scientific/bet credit or status changes; due LC335, LB207, priorities and caps unchanged.
+
 ## 2026-12-11 — Back-burner documentary sweep
 
 [Audit](lab/process/back-burner-sweep-2026-12-11.md) and dated registry annotations compare six parked groups plus five nominations with their original triggers. No hypothesis or LT-GR4 status changes. July8% is a sampled ray statistic; boundary chart size is not a joint bit minimum; classical scalar mass is not the native quantum-running trigger. Process-only: counter335/LB207/bets unchanged; no priority, cap, SOURCE, grade, verdict or physical-choice change. Three recommendations are for Joe only.
