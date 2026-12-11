@@ -9933,6 +9933,42 @@
           "owner_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md"
         }
       ]
+    },
+    {
+      "id": "mean-bounded-response-2026-12-10",
+      "kind": "result",
+      "path": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+      "tested_statement": "RULED OUT bounded quartic growing-block mean response in the unchanged16-parameter bank, even with arbitrary free mean trace: all30 output coordinates have a nonzero bank-independent secular slope. Exponential cancellation remains possible; actual nonlinear fate UNDETERMINED.",
+      "signature": {
+        "object": "Bounded mean coefficient response in fixed consistent-trace bank",
+        "carrier": "Exact42-state reduced printed K95 coefficient realization",
+        "convention": "Fixed-time epsilon hierarchy; coefficient boundedness, not energy",
+        "class": "Fixed16-real-parameter cubic trace bank plus arbitrary growing mean trace; frozen K95 printed kappa12 formal epsilon4 response for t>=0. No uniform nonlinear stability or physical-state result.",
+        "premises": [
+          "lab/process/mean-bounded-response-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/mean-bounded-response-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+      "certificate_refs": [
+        "lab/process/mean-bounded-response-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/mean_bounded_response_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+      "reopen_condition_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+      "superseded_by": null,
+      "scope_note": "Fixed16-real-parameter cubic trace bank plus arbitrary growing mean trace; frozen K95 printed kappa12 formal epsilon4 response for t>=0. No uniform nonlinear stability or physical-state result.",
+      "owner_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native common action/state/domain/boundary evolution and nonlinear physical fate remain unresolved.",
+          "owner_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md"
+        }
+      ]
     }
   ]
 }

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 198,
+      "runs": 199,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 324,
+    "count": 325,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4822,6 +4822,17 @@
       "selection": "Due cosmology bet by existing most-remaining tie preference",
       "actual_delta": "ESTABLISHED conditional shear cone robustness for eta<40/63 and quadratic-residual validity-exit bound; native14D remainder estimate UNDETERMINED.",
       "effect": "LC323->324; BET-COSMOLOGY22->23/24; LB198 unchanged. D/E, SOURCE, grades, priorities and choices unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "authority": "joe_direct_chat_gogo_after_pocket_disposition",
+      "item": "mean-bounded-response-2026-12-10",
+      "counter_before": 324,
+      "counter_after": 325,
+      "lane": "LB-CLASS",
+      "selection": "Preregistered bounded mean response, distinct from source nullness",
+      "actual_delta": "RULED OUT bounded quartic growing-block mean response in the unchanged16-parameter bank, even with arbitrary free mean trace: all30 output coordinates have a nonzero bank-independent secular slope. Exponential cancellation remains possible; actual nonlinear fate UNDETERMINED.",
+      "effect": "Regular324->325; LB198->199; bets unchanged. D/E, SOURCE, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

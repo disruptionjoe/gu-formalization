@@ -21,6 +21,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/lc-shear-remainder-2026-12-10.md): ESTABLISHED conditional shear cone robustness for eta<40/63 and quadratic-residual validity-exit bound; native14D remainder estimate UNDETERMINED. 15 exact assertions and internal T2 review. LC323->324; BET-COSMOLOGY22->23/24; LB198 unchanged. No packet cap, priority, grade, SOURCE or physical-choice change.
 
+## 2026-12-10 — Bounded mean response after failed source nullness
+
+[Result](explorations/conditional-build/mean-bounded-response-2026-12-10.md): RULED OUT bounded quartic growing-block mean response in the unchanged16-parameter bank, even with arbitrary free mean trace: all30 output coordinates have a nonzero bank-independent secular slope. Exponential cancellation remains possible; actual nonlinear fate UNDETERMINED. 40 exact assertions and internal T2 review. Regular324->325; LB198->199; bets unchanged. No packet cap, priority, grade, SOURCE or physical-choice change.
+
 ## 2026-12-10 — Full-time mean source nullness fails at the fourth derivative
 
 [Result](explorations/conditional-build/mean-output-null-2026-12-10.md): RULED OUT full-time growing mean-source nullness in the unchanged16-parameter bank: derivative4 gives rank9 versus augmented10. Prefix through derivative3 remains feasible; bounded response and physical preparation remain UNDETERMINED. 936 exact assertions and internal T2 review. Regular322->323; LB197->198; all bets22/24 unchanged; LC next323. No packet cap, priority, grade, SOURCE or physical-choice change. Next: due LC323; then distinguish source nullness from bounded response using the exact42-state realization.
