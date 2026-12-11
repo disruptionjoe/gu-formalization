@@ -92,6 +92,8 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |music-slice-cocycle|0|1|UNDETERMINED|
 |cosmology-nonlinear-shear-residual|0|1|UNDETERMINED|
 |D2-boundary-realization|0|3|UNDETERMINED|
+|2PLUS1-geometric-current-tangent|0|1|UNDETERMINED|
+|stationary-returning-crossing|0|1|UNDETERMINED|
 
 ## Forecasts
 
