@@ -1,0 +1,38 @@
+{
+  "id": "primitive-radial-2026-12-11",
+  "registered_at": "2026-12-11T14:30:18.538084+00:00",
+  "basis_revision": "8262bef865be713c5178a1cac8714e2192c0d655",
+  "authority": "Joe Go to closeout next full finite-kappa primitive-current calculation, same transmission",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "wave": "remaining bounded exterior-followup run2of2; classification remains gated; prior history not reset",
+  "class": "Original D2 finite-jet local primitive current on own-wedge homogeneous zero-matter branch at small nonzero h; fixed Schur chart and natural transported tensor-spin frame; exact natural-lift tangent family and existing embedding. Not W2 stationary59 or effective metric action.",
+  "test": [
+    "Audit primitive current operations for finite Laurent radial weights with coefficients analytic in h up to finite explicit poles; distinguish finite local operators from inverse operators and solutions.",
+    "Compute exact base vector-field jets for constant lapse and affine spatial-scale variations, their natural metric-fibre lift and compensated embeddings. Use naturality of the same action, not truncated connection elimination.",
+    "Prove what the pullback functional says about simultaneous field/domain relabeling and current kernel; do not call this a physical first-class classification.",
+    "Identify whether old formal-h metric tail is a coefficient of the exact coupled primitive injection; no transfer by matching g jets alone.",
+    "If full noncompact coupled current bound is not obtained, name the solution-domain bound and do not repeat coefficient expansion."
+  ],
+  "cost": "No new action, density, state or edge dynamics. Schur chart and moving embedding are existing; auxiliary jet controls do not select an admitted physical domain.",
+  "forecast": {
+    "ESTABLISHED": 0.15,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.75
+  },
+  "forecast_provenance": "Lead judgment after owner and specialist planning, before exact tests",
+  "outcomes": {
+    "ESTABLISHED": "Full same-realization exterior with finite integrable generators and preserved domain",
+    "RULED OUT": "Exact primitive on-shell incompatibility in declared domain class",
+    "UNDETERMINED": "Only local coefficient/tangent/control results; noncompact coupled solution domain still unproved"
+  },
+  "controls": [
+    "Schur congruence and inverse weights; tensor-jet derivative closure",
+    "finite Laurent integrability threshold and nonuniform countercontrol outside class",
+    "exact lapse/scale Lie derivatives with vanishing mixed metric jets",
+    "natural lift as representation preserving fibre determinant character",
+    "compensated pullback chain rule and sign mutation",
+    "inherited owners and source hashes"
+  ],
+  "stop": "One bounded current-prerequisite run, no further family, second realization or automatic classification. The new object must change coefficient-vs-solution distinction, not repeat formal tail."
+}

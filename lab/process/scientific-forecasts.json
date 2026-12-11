@@ -6519,6 +6519,42 @@
         "timing": "pre-execution",
         "odds_scope": "Same conditional class only; no GU posterior"
       }
+    },
+    {
+      "id": "primitive-radial-2026-12-11",
+      "kind": "prospective",
+      "requirement": "D2-boundary-realization",
+      "attempt_id": "primitive-radial-2026-12-11",
+      "source": "lab/process/primitive-radial-preregistration.json",
+      "recorded_at": "2026-12-11T14:30:18.538084+00:00",
+      "registered_at": "2026-12-11T14:30:18.538084+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 4,
+      "result_ref": "explorations/conditional-build/primitive-radial-2026-12-11.md",
+      "statement": "Full same-realization exterior with finite integrable generators and preserved domain",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.75
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Full same-realization exterior with finite integrable generators and preserved domain",
+        "provenance": {
+          "type": "Lead judgment after owner and specialist planning, before exact tests",
+          "ref": "lab/process/primitive-radial-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; this same conditional boundary realization"
+      }
     }
   ],
   "abandoned_attempts": [],
