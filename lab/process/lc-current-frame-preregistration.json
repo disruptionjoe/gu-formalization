@@ -1,0 +1,45 @@
+{
+  "id": "lc-current-frame-2026-12-11",
+  "registered_at": "2026-12-11T11:42:24.793671+00:00",
+  "basis_revision": "2005553b2ec047ba3847ddbb06b5f19090b97c78",
+  "program_target": "BET-2PLUS1",
+  "tier": "T2",
+  "class_covered": "Held K95 full E1920 at split reference, O384,J,P=I-JO and unchanged lower L; insertion-only formal tensor-symbol first jets for N1..N5. No passive frame equivalence, actual metric evolution or physical current claim.",
+  "expected_delta": "Measure whether an enlarged formal insertion tangent can cancel the five owned moving-current jets simultaneously.",
+  "kill_condition": "No SOURCE or bet-wide kill. A nonzero exact separator binds only the declared insertion tangent at this reference.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "D2/E2 coefficient current, no physical observer/state or source-native family-count bridge."
+  },
+  "observer_readout_premise": "Q=V O U^-1, Uprime=LU, V invertible; independent dual eta Q; full hidden kernel, no positive pairing or restricted domain.",
+  "fixed_class": {
+    "notation": "N0=I; comm(X,Y)=XY-YX; P=I-JO.",
+    "insertion_jet": "delta Na=[S,Na]+sum(b=0..13)c_ba Nb-sum(b=0..13)c_b0 Nb Na, a=1..5.",
+    "S": "arbitrary scalar14x14 form-slot generator, independent scalar-slot scale, common spin bivector diag15(K), K=sum(i<j)kij gamma_i gamma_j.197+91 formal coordinates; no oneform/scalar mixing.",
+    "c": "independent14x6 covector columns0..5:84 coordinates.372 total, redundant coordinates allowed, no claim of372 independent physical choices.",
+    "equation": "O(delta Na+[Na,L])P=0 jointly for a1..5, exact coefficient identity.",
+    "scope": "L and canonical readout transport fixed; this is NOT a passive frame transformation. Actual passive changes also change L,Q and cannot erase a covariant defect. The formal tangent is not proved to cover all actual g/current variations.",
+    "no_fit": "Solve existence over the whole declared linear family; never select/adopt a successful jet as a physical law. No extension after results."
+  },
+  "method": "Exact rational Clifford blocks, sparse linear elimination. Inconsistency requires verified left-null witness with nonzero target pairing; consistency requires explicit joint rational solution and direct residual check. No floating rank.",
+  "resource_cap": "1200seconds producer; one declared basis, then U if not certified.",
+  "controls": [
+    "Previous native first jets reproduced",
+    "Explicit arbitrary commutator transport deltaN=[L,N] cancels as algebraic control only",
+    "Passive-frame covariance exact2x2 example",
+    "Synthetic solvable/inconsistent linear systems and corrupted witness rejection"
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Nonzero certified residual outside declared insertion tangent; actual geometric response remains U.",
+    "RULED OUT": "Claim of nonzero formal residual contradicted by exact solution, tangent only; no physical rescue.",
+    "UNDETERMINED": "Neither alternative certified at budget or exact owner unavailable."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.2,
+    "UNDETERMINED": 0.15
+  },
+  "attempt": 1,
+  "accounting": "LC331->332; BET-2PLUS1 22->23/24; LB unchanged; no D/E wave or physical choice.",
+  "next_condition": "Actual same-action geometry/current response or derived admitted tangents; no further enlargement of formal insertion family under this run."
+}

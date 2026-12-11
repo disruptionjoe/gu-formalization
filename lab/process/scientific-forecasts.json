@@ -1582,6 +1582,10 @@
     "stationary-real-continuation": {
       "description": "Certified connected real continuation and first event of existing W2 stationary59 germ; distinct from complex Taylor radius.",
       "reported_attempt_ids": []
+    },
+    "current-insertion-compatibility": {
+      "description": "Simultaneous principal-current insertion compatibility with canonical moving record; coefficient scope only.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6088,6 +6092,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; numerical certificate target only"
+      }
+    },
+    {
+      "id": "lc-current-frame-2026-12-11",
+      "kind": "prospective",
+      "requirement": "current-insertion-compatibility",
+      "attempt_id": "lc-current-frame-2026-12-11",
+      "source": "lab/process/lc-current-frame-preregistration.json",
+      "recorded_at": "2026-12-11T11:42:24.793671+00:00",
+      "registered_at": "2026-12-11T11:42:24.793671+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "statement": "Measure whether an enlarged formal insertion tangent can cancel the five owned moving-current jets simultaneously.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.2,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Native moving-current correction has nonzero class-relative insertion residual",
+        "provenance": {
+          "type": "agent pre-execution operational forecast",
+          "ref": "lab/process/lc-current-frame-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; coefficient diagnostic only"
       }
     }
   ],
