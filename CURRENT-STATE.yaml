@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: a8a0fcec2cd565357b75858ba6735ebafbb85567
+revision_basis: 44b994d5bf2d6df5d7a95be5ba74b1b25f4ee894
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -262,8 +262,8 @@ program_focus:
     if none, name the non-cell construction obligation supplied. Reuse the common-object sub-obligations
     and readiness boundaries in lab/process/drift-followup-2026-12-11.md section4 and
     docs/positivity-physical-state-requirements.md; no all-class theorem dispatch without a named inhabited
-    subfamily, exclusion premises and hosting bridge. Next eligible bank/process run after this retrospective,
-    before more optional documentary triage: already-authorized December4–11 ledger evidence mapping,
+    subfamily, exclusion premises and hosting bridge. The already-authorized December4–11 ledger evidence mapping is complete at the declared coverage
+    in explorations/conditional-build/conditional-physics-ledger-v0.266.md; resume existing selection
     with Tier1 and due LC precedence. Joe final documentary follow-up 2026-12-11; no new selection gate.
     Dated chain/impact assessment: lab/process/scoreboard-path-assessment-2026-12-11.md (basis b232f167b);
     distinguish named stages from unknown proof depth and evidence appends from class decisions.
@@ -40050,3 +40050,10 @@ dilation_local_packet_2026_12_03:
   evidence: lab/process/dilation-local.json
   requirements: docs/positivity-physical-state-requirements.md
   source_ledger_pillar_choice_effect: none
+
+physics_ledger_currency_2026_12_11:
+  ledger_ref: lab/process/conditional-physics-ledger-v0.266.json
+  human_ref: explorations/conditional-build/conditional-physics-ledger-v0.266.md
+  audit_ref: lab/process/ledger-currency-audit-2026-12-11.json
+  actual_delta: Five evidence-only row appends; all91 headlines and88-active meter unchanged.
+  continuation: Due evidence maintenance completed at declared coverage; semantic matrix bridges remain separate.

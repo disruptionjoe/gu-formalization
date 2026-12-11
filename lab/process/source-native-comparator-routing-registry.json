@@ -696,6 +696,10 @@
     {
       "path": "lab/process/scoreboard-path-assessment-2026-12-11.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/conditional-physics-ledger-v0.266.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

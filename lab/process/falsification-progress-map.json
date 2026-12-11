@@ -3688,5 +3688,12 @@
     ],
     "status": "Headlines/pillar grades unchanged; scoped established and ruled-out results do not settle the physical targets.",
     "remaining": "Full Omega/chi/boundary chain, physical state/current/adjoint, source bridge and LC B-rederivation remain UNDETERMINED."
+  },
+  "ledger_currency_2026_12_11": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.266.json",
+    "human_ref": "explorations/conditional-build/conditional-physics-ledger-v0.266.md",
+    "audit_ref": "lab/process/ledger-currency-audit-2026-12-11.json",
+    "actual_delta": "Evidence currency only; pillar and layer grades unchanged.",
+    "source_ceiling": "No SOURCE or physical-state completion."
   }
 }

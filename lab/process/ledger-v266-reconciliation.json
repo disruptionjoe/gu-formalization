@@ -1,0 +1,163 @@
+{
+  "artifact": "LEDGER_V266_RECONCILIATION",
+  "status": "reviewed_documentary_release",
+  "date": "2026-12-11",
+  "basis_revision": "44b994d5bf2d6df5d7a95be5ba74b1b25f4ee894",
+  "authority": "joe-direct-chat#Go-after-scoreboard-assessment-and-due-maintenance",
+  "ledger_ref": "lab/process/conditional-physics-ledger-v0.266.json",
+  "base_ref": "lab/process/conditional-physics-ledger-v0.265.json",
+  "base_sha256": "514bd13e5da4950fd769c719c6828c0d0b9bf93d951d2525b7d8dcfa30b1fd2a",
+  "proposal_ref": "lab/process/ledger-v266-row-proposals.json",
+  "proposal_sha256": "5de5755c67dbcd03241ea27519c92cecb07613221090e1b18091f5ca6abdf18c",
+  "audit_ref": "lab/process/ledger-currency-audit-2026-12-11.json",
+  "review_ref": "lab/process/hostile-reviews/2026-12-11-ledger-currency-documentary-review.md",
+  "changes": [
+    {
+      "row_id": "LT-GR1",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Exact scoped append; every protected field unchanged"
+    },
+    {
+      "row_id": "LT-GR5",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Exact scoped append; every protected field unchanged"
+    },
+    {
+      "row_id": "LT-GR6b",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Exact scoped append; every protected field unchanged"
+    },
+    {
+      "row_id": "LT-SM3",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Exact scoped append; every protected field unchanged"
+    },
+    {
+      "row_id": "LT-SM8",
+      "fields": [
+        "evidence"
+      ],
+      "effect": "Exact scoped append; every protected field unchanged"
+    }
+  ],
+  "inventory_count": 87,
+  "selected_owners": 16,
+  "metadata_only_nonselected": 49,
+  "LC_nonupdates": 22,
+  "row_count": 91,
+  "active_targets": 88,
+  "verdict_counts": {
+    "SAME": 33,
+    "DIFFERS": 22,
+    "NEEDS": 31,
+    "OVER_DETERMINED": 2
+  },
+  "gates": [
+    {
+      "command": "python3 tests/program-focus/ledger_v266_reconciliation_probe.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 scripts/scientific_forecasts.py --check",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 scripts/rule_layer_view.py --check",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/program_focus_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/conditional_evidence_delta_gate.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/mint_context_projection_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/kill_target_claim_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/current_state_absolute_currency_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/canonical_currency_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/frontmatter_status_schema_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/canon_docs_frontmatter_validity_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/source_native_comparator_routing_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/changed_public_path_hygiene_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "python3 process_gates/roadmap_current_routing_links_audit.py",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "git diff --check",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "v0.2 ledger JSON schema validation",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "new probe direct lint_text",
+      "returncode": 0,
+      "disposition": "PASS"
+    },
+    {
+      "command": "repository-wide probe_authorship_lint.py",
+      "returncode": 1,
+      "disposition": "INHERITED_IDENTICAL_210_FINDINGS",
+      "basis_output_sha256": "2f3abecbbed73530a4d72de261783a5a875657f6b57b7bb6d841dae4f768e380",
+      "final_output_sha256": "2f3abecbbed73530a4d72de261783a5a875657f6b57b7bb6d841dae4f768e380"
+    }
+  ],
+  "corrections": [
+    "Currency gate initially found revision_basis98 commits stale; refreshed metadata to reviewed basis, without scientific change.",
+    "New probe uses explicit mutation selection and passes direct lint."
+  ],
+  "coverage_limit": "All91 heads and87 dated-owner metadata inventory;16 selected owners at cited result/scope passages. Not all December theorems or other directories re-reviewed.",
+  "scientific_credit": 0
+}

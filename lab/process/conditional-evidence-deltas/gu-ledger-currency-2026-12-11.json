@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "delta_id": "GU-LEDGER-CURRENCY-20261211",
+  "status": "integrated",
+  "base": {
+    "ledger_ref": "lab/process/conditional-physics-ledger-v0.265.json",
+    "ledger_sha256": "514bd13e5da4950fd769c719c6828c0d0b9bf93d951d2525b7d8dcfa30b1fd2a"
+  },
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR5",
+    "LT-GR6b",
+    "LT-SM3",
+    "LT-SM8"
+  ],
+  "result_refs": [
+    "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+    "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+    "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+    "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+    "explorations/conditional-build/d2-exterior-normalization-2026-12-11.md",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+    "explorations/conditional-build/exterior-corner-completion-2026-12-11.md",
+    "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+    "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+    "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+    "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+    "explorations/conditional-build/metric-vertex-2026-12-04.md",
+    "explorations/conditional-build/primitive-radial-2026-12-11.md",
+    "explorations/conditional-build/returning-sheet-2026-12-11.md",
+    "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+    "lab/process/ledger-currency-audit-2026-12-11.json"
+  ],
+  "source_disposition": "All new scientific citations retain their original GUstar K95 class and conditional source bridge. No SOURCE polarity/adherence or source-required premise is established by this documentary integration. LC-only and process candidates are inventory-only.",
+  "claim_ceiling": "Documentary evidence currency only; no new theorem, ledger verdict/reason/grade/target/trigger, physical quotient, observed GR, probability, source falsification or choice.",
+  "proposed_effect": {
+    "summary": "Five exact append-only documentary annotations; no headline changes.",
+    "requested_row_changes": [
+      "Append scoped evidence to LT-GR1; retain every scientific headline field.",
+      "Append scoped evidence to LT-GR5; retain every scientific headline field.",
+      "Append scoped evidence to LT-GR6b; retain every scientific headline field.",
+      "Append scoped evidence to LT-SM3; retain every scientific headline field.",
+      "Append scoped evidence to LT-SM8; retain every scientific headline field."
+    ]
+  },
+  "conflict_keys": [
+    "LT-GR1:evidence-currency",
+    "LT-GR5:evidence-currency",
+    "LT-GR6b:evidence-currency",
+    "LT-SM3:evidence-currency",
+    "LT-SM8:evidence-currency"
+  ],
+  "integration": {
+    "disposition": "incorporated",
+    "canonical_ledger_ref": "lab/process/conditional-physics-ledger-v0.266.json",
+    "reason": "Evidence-only successor; older pending cursor unchanged."
+  }
+}

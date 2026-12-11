@@ -14402,3 +14402,8 @@ The Nguyen synthesis document has been updated with §3.1 RESOLVED, §3.2 reclas
 ## 2026-12-11 — Scoreboard path assessment (process only)
 
 ESTABLISHED documentary coverage of 18 cells and four intersections: [dependency, impact and difficulty assessment](lab/process/scoreboard-path-assessment-2026-12-11.md). Named stages are not run counts; full completion depth remains UNDETERMINED. Eight possible evidence mappings retain their exact missing bridges; no scientific matrix, ledger, cap, counter or priority change. Reuse completed D2/E2 local objects. Existing ledger evidence maintenance remains next eligible bank/process work; any primitive-order calculation needs its own typed dispatch.
+
+
+## 2026-12-11 — Ledger v0.266 evidence currency
+
+ESTABLISHED documentary integration: [five evidence-only row annotations](explorations/conditional-build/conditional-physics-ledger-v0.266.md),91 records/88 active demands, every headline unchanged. All87 dated owners inventoried with explicit review limits and LC non-absorption. Due maintenance is complete at declared coverage; eight matrix bridges remain UNDETERMINED. No scientific counter, forecast, grade, SOURCE, cap or priority change. Resume normal eligible selection; D2 primitive-order question needs a separate typed dispatch.

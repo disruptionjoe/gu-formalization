@@ -266,6 +266,11 @@
       "delta_id": "GU-LEDGER-CURRENCY-20261203",
       "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-03.json",
       "status": "integrated"
+    },
+    {
+      "delta_id": "GU-LEDGER-CURRENCY-20261211",
+      "path": "lab/process/conditional-evidence-deltas/gu-ledger-currency-2026-12-11.json",
+      "status": "integrated"
     }
   ]
 }

@@ -1,0 +1,2175 @@
+{
+  "basis_revision": "44b994d5bf2d6df5d7a95be5ba74b1b25f4ee894",
+  "base_ref": "lab/process/conditional-physics-ledger-v0.265.json",
+  "base_sha256": "514bd13e5da4950fd769c719c6828c0d0b9bf93d951d2525b7d8dcfa30b1fd2a",
+  "successor_ref": "lab/process/conditional-physics-ledger-v0.266.json",
+  "scope": "All91 row heads; all87 date-named Dec4-11 conditional-build owners inventoried at metadata scope;16 selected result owners cited at specific result/scope passages. Not a full reread or new review of every theorem, other directories, or all modified historical owners.",
+  "records": [
+    {
+      "result_ref": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+      "commit": "d76b9ec074a30de22dd127f015420548e5f95afd",
+      "sha256": "2889979874ff178e415c39bd2f182a389fba9ecdb563f6d3f01122b57adb66ae",
+      "program_target": "LB-CLASS physical-state requirements",
+      "tier": "T1",
+      "class_covered": "C2 pointwise independent-dual state graphs through zero matter, positive-definite quadratic temporal current, unchanged D2 ambient principal symbol, independent q1=0 allowed. Fermion tangent contains full-carrier smooth compact Fourier amplitudes in a nonempty open spatial patch; conjugate-paired support for real data. No constrained polarization or physical admission is inferred.",
+      "actual_delta": "ESTABLISHED finite-jet fullness and polarized annihilator criterion; RULED OUT positive pointwise current graphs on the stated support-only tangent class. Nonlocal positive norms and genuinely constrained domains remain open.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The D2 completion and full-polarization Fourier tangent domain are conditional objects; SOURCE does not select this physical fermion domain or its bar."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "commit": "d91aafb725432fc4c32fbfb9ea2491e2bccb9da6",
+      "sha256": "c9315d06ac08eb88930c8808aec2ac363a11ad3bd32d571ca6f171c1fef5456e",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Fixed finite constant printed coefficient descriptor, C1 fixed-time histories analytic at h=1/kappa=0, fixed finite real time-Fourier forcing; native K95 frozen reference and fixed signed p/m cubic source controls. No varying nonlinear-background theorem.",
+      "actual_delta": "ESTABLISHED analytic uniqueness and finite-frequency existence with a controlled remainder; fixed native cubic forcing has a nonzero pole at h=1/12. Strict physical-coordinate analyticity excludes homothetically scaled oscillatory John modes as well as growing modes. Nonlinear physical selection remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The printed coefficient family and analyticity condition do not supply a SOURCE physical-state/current or coupled branch and domain."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "commit": "6d1f78a21725cf9ca743499e0c3d9729427830df",
+      "sha256": "ec911b6c42ff7d3041d3d27ef24800e33af897ba0e865088796e7b74914a0ea4",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "Common-state linear records on held K95 E1920 and existing histories; owned q+/q- and all-normal covers. Physical all-observer category not supplied.",
+      "actual_delta": "Literal common-state record gluing adds no state restriction. Fixed-cover smallness passes; negative principal modes remain; broad derived physical pairing and full physical OA are UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "GU* K95 working premise; coefficient task maps have no proved physical observer/record identification."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md",
+      "commit": "e44d3cea9b5b1ee6748d235df05dc141fd4f4fe7",
+      "sha256": "2586ea5cd7c49147b642e3604621afa1c26f0700d7c71fdd29836d3d2381cdcc",
+      "program_target": "BET-2PLUS1",
+      "tier": "T2",
+      "class_covered": "Finite regular commuting coefficient residual-square control with continuous K(t), fixed nonsingular Hermitian H, fixed initial state and prescribed full-row-rank terminal record Mpsi(T). No native fermion/physical boundary law.",
+      "actual_delta": "ESTABLISHED partial-record conormal condition and positive-Gram selection criterion; an indefinite null residual can preserve the same terminal record as the first-order shell.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Own-wedge and total-residual extension are repository constructions; source layering is not an operator identity or selected physical domain."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+      "commit": "d77c675e7132d467f638d2a24f51955a6aef0194",
+      "sha256": "77933de7a8318fb3807a2a45b6a197f8b38d358d2c2c7475bec28ea467a66507",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T2",
+      "class_covered": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a²>0, F>0.",
+      "actual_delta": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "GU* K95 repository constructions and explicitly declared reduced metric/action controls; no source-selected state, current, boundary or detector."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md",
+      "commit": "2bb93d83c8ac06a734120e290bd67ae268a1d3d2",
+      "sha256": "166dc8b5ac74c8534dfd9bb8a23a30d80bf11110b06eaf27172b55de82f35e7c",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T2",
+      "class_covered": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon² on compact conformal-time intervals.",
+      "actual_delta": "ESTABLISHED exact nonzero retarded transfer from the decaying homogeneous tensor seed to the extra growing tensor mode under scalaron backreaction, with a regular g=1/2 limit and protected constant-waveform control.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Owned leading reduced action; no selected SOURCE one-form cosmology, native14D domain or physical detector transfer."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md",
+      "commit": "f31165ffec99a5213f070d0b8ec79a8aa5175dde",
+      "sha256": "4f74518471479c6b861106b3576dcfa68ef1cf6da63cf097161bd59b423100d7",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T2",
+      "class_covered": "Owned leading homogeneous Einstein-frame background and linear homogeneous tensor IVP, fixed g1/2 reference.",
+      "actual_delta": "ESTABLISHED a2275/8 |epsilon|³ bound for tensor propagation on exact versus approximate backgrounds in the same leading reduced model.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository constructions; no common coupled source action, physical adjoint/state, boundary or calibrated detector."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
+      "commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "9998760d3e27e797f44986a8a0fec02e98d49fc25b72858d4bcddd0a3f51aa36",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T2",
+      "class_covered": "Same leading homogeneous K95 Einstein-frame model at g=1/2, fixed conformal-jet initial data, absolute epsilon at most .001, cosmic time 0 to .25.",
+      "actual_delta": "Explicit cubic-plus-quartic uniform error on the fixed reduced interval.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Leading reduced action and auxiliary norm; omitted14D terms and physical detector/current not supplied."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
+      "commit": "82597cfa537ed1d851b3676b79a8a0e6dddc0d48",
+      "sha256": "39e04b3a7a1c164520714a5b0e3cccba915337e5b7d02e497ae317ed40e1713e",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T2",
+      "class_covered": "Owned leading reduced homogeneous Einstein-variable model at g1/2, normalized F0=H0=P=1, fixed small amplitude and finite interval.",
+      "actual_delta": "ESTABLISHED a35/4 times |epsilon|³ finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Owned leading reduced homogeneous action; no omitted14D remainder or physical normalization supplied."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-mass-gap-forced-lattice-2026-12-08.md",
+      "commit": "87d613ab425ace16a1458eb72b0b28f6fd4552d9",
+      "sha256": "ec7da31a364b8a5d7311c575e8a8dac11386fd70756b3d6af7089c6637c95f95",
+      "program_target": "BET-MASS-GAP",
+      "tier": "T2",
+      "class_covered": "GU* K95 frozen printed connection lattice; separately prescribed John/completed fermion phase evolution and unselected state-boundary maps.",
+      "actual_delta": "ESTABLISHED sufficient38-spatial-derivative residue budget with one-time-derivative descriptor contact term for prescribed forcing; nonlinear error transfer remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository constructions; no common source-selected physical domain/current transfer."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-mass-gap-lattice-evolution-2026-12-07.md",
+      "commit": "f01ba77ce798c1e514bfd5cd8282df57fb4dd235",
+      "sha256": "6a44179387be14785db4336dd4ff2bdfc3ecf589fcf87b53780dc22e0316a256",
+      "program_target": "BET-MASS-GAP",
+      "tier": "T2",
+      "class_covered": "Frozen complex K95 printed connection equation at kappa12 on the owned rank-two spatial lattice, full229376 coefficient carrier, homogeneous linear equation only.",
+      "actual_delta": "ESTABLISHED a complete temporal-branch domain with group bound exp(6 abs(t)), preserving native symbol constraints; finite initial-jet cost is explicit.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Frozen repository realization, analytical branch norm and augmented time-jet data; no source-selected physical state, energy, adjoint or quantum mass observable."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-mass-gap-lattice-growth-2026-12-05.md",
+      "commit": "29468566eb19e30090fde738cf1ff24977414fbe",
+      "sha256": "4933401df9eefc2ffd405ece04a1cf1454caf55454c2096276b09a1325cd254f",
+      "program_target": "BET-MASS-GAP",
+      "tier": "T2",
+      "class_covered": "Frozen complex K95 printed connection operator 12+P, full229376 carrier; integer spatial labels from the owned two-phase pair, independent temporal exponent.",
+      "actual_delta": "ESTABLISHED: on the owned integer spatial lattice, every nonzero-label temporal exponential mode is oscillatory; only the homogeneous label grows, with sharp maximal rate6. Uniform evolution and nonlinear approximation remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Frozen K95 repository operators; no common physical action, state, current or detector map."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/bet-mass-gap-resonant-complement-2026-12-04.md",
+      "commit": "7870f04897ac4acf9d55837bcbf6e694e307825c",
+      "sha256": "fa97093d47279ee4fbe95a7a3f86e64ba61d770a2893d058b848596a0bd37292",
+      "program_target": "BET-MASS-GAP",
+      "tier": "T2",
+      "class_covered": "Frozen complex K95 low-Phi printed connection equation at kappa12; owned two-phase integer lattice, Q=+-1 shells and prior off-shell inverse; weighted coefficient spaces, auxiliary only.",
+      "actual_delta": "ESTABLISHED: a full-carrier reduced resolvent with loss at most39 completes the quadratic correction on the owned two-phase lattice; the slow-time derivative complement is nonzero and required. Full residual is O(epsilon^3), not a solution-error theorem.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "GU* K95 repository realization; no source-selected state, physical adjoint, metric response or quantum observable."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "commit": "633f92565556709c2bf2a100fef02124404cb23a",
+      "sha256": "fe12629dda9cd620a89d9d293d0bf0cc42bb58c55eaf1e9c3793fb0e3934ac85",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "Real observed Lorentzian metric and declared timelike probe curves; fixed-metric D1 coefficient histories separate from leading positive-reference FLRW metric solutions. No detector, matter calibration or native all-field reduction.",
+      "actual_delta": "ESTABLISHED proper-time functional and nonzero first-order reduced scalaron response. Physical visibility of D1 coefficient growth remains UNDETERMINED without a coupled metric-response map.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "GU* K95 repository constructions and explicitly declared reduced metric/action controls; no source-selected state, current, boundary or detector."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
+      "commit": "71595fff5ec40a9776825065decf12fff9d1151a",
+      "sha256": "797e84d65e076eb492ca06ab1c3a98e2ee71c3cb7076d070bd68d99d29c298ea",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Owned K95 inserted-transgression action and external-datum inventory; primary-literature comparison, not classification of every possible GU extension.",
+      "actual_delta": "ESTABLISHED partial algebraic comparators; a native simplicity/state-selection map remains UNDETERMINED. No new axiom candidate meets the typed-map gate.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "GU* K95 repository constructions and explicitly declared reduced metric/action controls; no source-selected state, current, boundary or detector."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "commit": "0c308868e07a7ad5f78298a5f0794fb66b6b86d8",
+      "sha256": "a14fdb3a56daff100d074e9612828a8d9e7ba82a214e6eee78a0e18f95151cb9",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "K95 held completed fermion/printed operators and owned leading positive-reference reduced action. Finite constant-F homogeneous isotropic (FLRW) backgrounds in F>0; no new nonlinear fermion action or condensate supplied.",
+      "actual_delta": "ESTABLISHED symbol/lower/background distinction and finite FLRW potential classification; stabilizing finite scalar vacuum RULED OUT in the searched class. A stabilizing coupled fermion background remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "GU* K95 repository constructions and explicitly declared reduced metric/action controls; no source-selected state, current, boundary or detector."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "commit": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3",
+      "sha256": "61ae24695d8fc536e42d12cd73f4b80e653c7c3da6b283d1f5da222e57939197",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Fixed-geometry nonnull K95 connection boundary traces and a prescribed actual John A1 harmonic on the completed E1920 coefficient system; first interaction order.",
+      "actual_delta": "ESTABLISHED native boundary rank122850 and explicit principal John graphs; unchanged full-lower transfer has a nonzero residual. Physical boundary and admitted-state selection remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Distinct own-wedge boundary and prescribed printed-connection/completed-fermion constructions; no common coupled source background or physical selection."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+      "commit": "8f2948209c0112863061639cf5b11baf7a53fd2f",
+      "sha256": "288e23c482df2656447e3538b96552aa3ca2ef21818a3af76f5f2bbfffd43050",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "Unital complex K95 Clifford coefficient algebra with primary-minus sharp, and its full even subalgebra.",
+      "actual_delta": "Normalized positive state excluded on the declared full and full even K95 coefficient algebras; physical observable algebra and boundary realization remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Connection sharp is owned; identifying it with the physical observable star is the candidate being tested, not a SOURCE assertion."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-SM3",
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "commit": "bc04ab497057972c2f2cd3a8b83c565f10c7276a",
+      "sha256": "2a711efa121ccf1f56d525802444fb3abbd4137a4a58d52f8597d666faecfe1a",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Finite regular constant descriptor pencils with invertible lower A and nilpotent index at most2; frozen K95 kappa12 printed equation at original signed p/m spatial frequencies and zero spatial control, with C2 forcing. No nonlinear constraint-manifold or physical-state selection theorem.",
+      "actual_delta": "ESTABLISHED complete linear forced descriptor reduction leaves114660 complex free coordinates and retains rate6 growth; the compulsory cubic algebraic trace is derived. Physical preparation and nonlinear stability remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The frozen printed equation and coefficient preparation are not a common SOURCE-selected action, physical state, current and boundary realization."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md",
+      "commit": "4760992d5bec57d495e23748d89d2e4c4a578d8e",
+      "sha256": "83cb335935faa816c7d885e1840565a04f1f5b454e7676cd12af99c6311f000d",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T1",
+      "class_covered": "Existing leading local4D wedge action with positive constant moments, alpha positive and b=17alpha/6; exact expanding upper-roll FLRW solutions in F>0 and real homogeneous traceless tensor perturbations on T3. Full fourth-order tensor initial data retained; no imposed future condition.",
+      "actual_delta": "ESTABLISHED an invariant growing shear cone on every owned positive-moment upper-roll background, with asymptotic exponent Hinf times (sqrt273 minus3)/2. Nonlinear scalar roll does not make these unrestricted linear tensor sectors stable; full14D and nonlinear anisotropic fate remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Leading K95 repository metric reduction and mathematical Einstein variables; no source-selected state, omitted14D remainder or calibrated observable transfer."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+      "sha256": "397cf4b97f66d251ed1644e562de96ae3b5df222b94c3eb3a1d3c8658c312c7b",
+      "program_target": "LB-CLASS physical-state requirements",
+      "tier": "T1",
+      "class_covered": "C2 pointwise real state graph y=F(z,q,x), F(z,q,0)=0, symmetric part of D_x F positive definite at a zero-matter branch point. No fermion derivatives/history; finite bosonic jets allowed. Unrestricted linearized interior fermion first jets, independent q1=0 allowed. Unchanged local D2 K95 operator and independent dual; no claim on every physical state or constrained domain.",
+      "actual_delta": "RULED OUT smooth pointwise full-carrier state graphs through zero matter with a positive-definite quadratic fermion current and unrestricted interior first jets. Native negative principal squares obstruct first-order tangency; quadratic sourced feedback and boundary terms retaining interior freedom cannot cancel it. Restricted or nonlocal simultaneous realizations remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "D2 is a declared GU* completion; its coefficient realification and local full-jet graph are not a SOURCE-selected physical state/domain."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/cw-finite-window-2026-12-08.md",
+      "commit": "4c558592b16d769d112ad4489c6e73f76adf7512",
+      "sha256": "495f7d04a592d8ba9c127b33718542135b11d11471646cbe9dac309a7a97b770",
+      "program_target": "BET-2PLUS1",
+      "tier": "T2",
+      "class_covered": "K95 completed tangential O8 record, actual homogeneous generalized CW-shell coefficient at kappa1, held normal-jet completion and lower L, k=+/-1, baseline rank8 growing cluster and coefficient amplitude abs(epsilon)<=1.",
+      "actual_delta": "Explicit short-window rank8 coefficient readout bound and waveform tolerance under the actual complete CW-shell interaction; physical and spatial-packet transfer remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The source vertex grammar does not supply the held completion, common coupled domain, physical detector or positive state/current; this is coefficient-level response only."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+      "commit": "25012273461a466ceed162d0db44634d021593c3",
+      "sha256": "881b589d64394d304d62d418d847abd08000a419b5988747d36d114566aeeace",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Constant positive-Clifford base principal matrices with bounded smooth lower multipliers and a smooth linear shell-packet family; specialization to full completed K95 E1920 over observed R3 and linear all19 CW connection packets over spatial R13.",
+      "actual_delta": "Local finite-horizon readout survives strict-CW spatial-L2 packets in the held completed base PDE; narrowing at fixed amplitude costs squared coefficient norm h^-13.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Frozen completed base fermion evolution and printed linear connection shell are held constructions; no joint nonlinear ambient domain, physical state, current or detector is supplied."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/cw-section-budget-2026-12-08.md",
+      "commit": "f815e0408b6117fce07130fa4794c317b0f986ae",
+      "sha256": "48bb625ffc93df38afa92f8b799466e3778647913c459ce2cb208a0d54afcd6f",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "Globally frozen K95 constant-section linear printed connection A1 shell at kappa1, smooth compact spatial-frequency packets and full completed fermion spinor-only vertex.",
+      "actual_delta": "Actual massive strict-CW packets exclude a bulk-L2 bound on native equal-time section drive; auxiliary trace threshold is s>5.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Source does not select the auxiliary bulk Sobolev budget, global frozen realization or physical detector map."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "commit": "bf7f5c028205ea984b6840e5a1041b8ea0df3235",
+      "sha256": "1974da097c3ea4489a3e86c9611436b3ca5eb7ba918e2e921def0a32dd25cf8e",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "One transported full-jet interface for the unchanged D2 K95 action; smooth local two-sided fields, independent bars, no new state law or density",
+      "actual_delta": "Conditional internal transmission cancels local flux; a complete boundary phase space and tilt/trace classification remain UNDETERMINED because exterior completion is not supplied",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Joe-authorized GU* boundary test, not a source-selected prescription or a physical adoption"
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR6b"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "commit": "845e780f0d64da2368bbdc4f7afdb904af24a6e7",
+      "sha256": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+      "program_target": "LB-CLASS physical-state requirements",
+      "tier": "T2",
+      "class_covered": "One conditional own-wedge plus independent-bar geometric completion on a fixed compact nonnull K95 chart, smooth histories and compact interior variations; reference coefficients at zero displacement. Not a closed interacting physical domain or a SOURCE action identification.",
+      "actual_delta": "A declared geometry-dependent local functional reproduces all14 held principal coefficients, the reference lower term and leading John insertions; its connection source and full metric differential are specified. The inherited large-|kappa| zero-matter stationary branch survives locally; its leading fermion insertion is nonzero. Maximal boundary law, positive-state descent and coupled stability remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Source independent-bar and augmented-connection grammar motivates the candidate; K95 completion, split offset and determinant weight are declared GU* premises, not SOURCE selections."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR1",
+        "LT-GR5",
+        "LT-SM3"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/d2-exterior-normalization-2026-12-11.md",
+      "commit": "aa1eb3b92812dccb05b8d47254d0de0514641753",
+      "sha256": "a441e799cb062ca32f79cfdc553261e8e030195c41ff5d58d1b6551c14e561cd",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Same D2 K95 action and identity transmission, bosonic homogeneous cover at sufficiently small positive inverse kappa, finite regulators before exterior limits, independent bars and natural-lift embeddings",
+      "actual_delta": "Homogeneous zero-matter exterior and fixed-domain branch subtraction are typed; an exact nonzero translation-dilation corner shift prevents identifying fixed-domain equivalence with a completed moving phase space",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Same single GU* action and conditional transmission attempt; no source-selected global spinor or physical boundary state"
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR6b"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "commit": "1f4d907cac8289134b324265a25f55ae83a6a495",
+      "sha256": "5916f4d106549fc1d50e938e143b42ee08f17a5a1e63a4fa97c3f51f384131e3",
+      "program_target": "LB-CLASS physical-state requirements",
+      "tier": "T2",
+      "class_covered": "Unchanged D-candidate-1 on its local K95 classical coefficient core; real finite fermion trace space and conditional fixed-background evolution, including held E1920 coefficient identities through owned quadratic John insertions. No quantized algebra, closed PDE domain or physical boundary adoption.",
+      "actual_delta": "Reciprocal action invariants and a signed dual current are specified; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces and obey an exact transport equation. Their coupled metric boundary term is quadratic. Physical state, common boundary and full descent remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Tests the one declared GU* K95 D2 functional, not a SOURCE K77 action or selected physical-state law."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR5",
+        "LT-SM3",
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "commit": "675780ec9adf116f6bd7b028fbe2ae834e5d360a",
+      "sha256": "b0535edaa3fb61e5e5a1bfbcc84ce42f170fa5128bfc1a394d3bc7381031fbec",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Constant finite complex descriptors with a range annihilator, illustrated on the frozen K95 kappa12 printed equation and the owned original p/m two-term resonant approximation. No alternative trace, physical state or action is chosen.",
+      "actual_delta": "RULED OUT zero full cubic-error trace at the original minus input and exact two-term initialization at nonzero epsilon. Compatible propagated preparation and actual nonlinear mean return remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The selected printed coefficient equation and auxiliary prepared approximation are not the source-selected physical action, state or boundary realization."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/exterior-corner-completion-2026-12-11.md",
+      "commit": "8262bef865be713c5178a1cac8714e2192c0d655",
+      "sha256": "6db540de4806a51cd384cae29b69632acfa7c35f4312b2350c2d109158f2f66f",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Same D2 identity transmission and native density; local Schur chart, full primitive target and separately typed formal order-h effective metric diagnostic",
+      "actual_delta": "ESTABLISHED local radial transgression cancellation and divergent formal metric-current coefficient; finite-h primitive domain UNDETERMINED",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Same single reconstructed D2 action and conditional transmission; no source-selected asymptotic state or corner law"
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR6b"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/factorial-2026-12-04.md",
+      "commit": "a40e3046586f437ef2f44c7ef044318b6a79b86e",
+      "sha256": "221879e2e40b873b95fa836420f09eede0034f56867124790b6e2bc6585ecd27",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Lorentzian base n3, six-dimensional metric fibre, lambda0/half, relative sign±1, shape-lower C0/native, southeast principal coefficient c0/-6/7; faithful real Clifford regular module, ten slots, dimension5120. Auxiliary Gaussian lower ensemble, not physical states.",
+      "actual_delta": "ESTABLISHED in 16 declared 9D controls: the negative principal witness persists; the shape Green defect persists when the southeast arrow is deleted, but then has an exact bivector connection repair. The completed arrow retains the repair separator. Physical repair, independent lower-completion factor and F4 action transfer remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "SE0 is a source-motivated grammar control, not transfer of a full source action. Held K95 completion and signature remain distinct from SOURCE."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "commit": "7c5ab3cb4a50e8b5536be5ab8d98bc8c0bf2b53f",
+      "sha256": "bfae1c938d49c3d78a80b3f5e9efee764165d74741ddbf1bb86af85aa262288c",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "Real finite commuting independent-dual action integral y-transpose(xdot-A(t)x), arbitrary smooth prescribed A and real-linear B(t), unrestricted coefficient histories. No physical PDE domain, quantum algebra or coupled GU completion claimed.",
+      "actual_delta": "ESTABLISHED finite real-linear graph classification; the same full graph cannot be both Lagrangian endpoint polarization and faithful invariant bulk phase reduction. Positive faithful moving graphs exist as controls but do not supply uniform stability or the native coupled boundary realization.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Generic local grammar applies to the realification of D2 coefficients; state selection, coupled tangency, spatial domains and physical boundary/readout are not supplied by this finite theorem."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/finite-readout-2026-12-04.md",
+      "commit": "e4fe823a4f3117a6c468ac40cde088d660781a09",
+      "sha256": "de3080c761841580a342ca608ca53ee34e66462310f8257b8507dac86b85f550",
+      "program_target": "LC-BETS",
+      "tier": "T2",
+      "class_covered": "Frozen K95 O8, spinor-only off-shell C4(T45), axis1 k=+1/-1, one four-dimensional complex cluster in a512 auxiliary block per sign. Real coupling |epsilon|<=1e-9; auxiliary Euclidean cluster-coordinate and128-output norms.",
+      "actual_delta": "ESTABLISHED: on the owned four-dimensional growing clusters, finite-time F readout has two-sided bounds proportional to epsilon squared. Exact weak-coupling visibility has no coupling-uniform absolute finite-time lower bound; physical/on-shell detection remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "C4(T45) control is off-shell. F is a coefficient task map; no physical detector, norm, clock or actual John-history transfer supplied."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
+      "commit": "a87ac8dee10d775fbf260ce44be46f079134f579",
+      "sha256": "9f3e9eb6fc8c09c2f0827b9b26c02395e8b2a16d32476353c37c63082926ca82",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Constant-coefficient pencils obeying the declared full-symbol polynomial with nonzero scalar lower term; quantitative specialization to frozen complex K95 kappa12 and the owned spatial lattice.",
+      "actual_delta": "ESTABLISHED a finite-loss retarded inverse; the owned quadratic zero-mode source avoids derivative feedthrough and has a stronger C0-in-time estimate.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Structural operator theorem and checked frozen repository specialization; retarded preparation, physical state, current and nonlinear domain are not source-selected."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/full-john-closure-2026-12-04.md",
+      "commit": "82597cfa537ed1d851b3676b79a8a0e6dddc0d48",
+      "sha256": "e967da61fdc10e7f42955d46a176e537c7fd90db81fa1247803d4d2fcb6a8cc6",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+      "actual_delta": "ESTABLISHED unique full-lower forced graph in each prescribed harmonic; output reachability is all1920. Physical selection remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Prescribed frozen printed John connection and completed fermion coefficient evolution; no common coupled source action or physical selection."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/full-john-preservation-2026-12-04.md",
+      "commit": "82597cfa537ed1d851b3676b79a8a0e6dddc0d48",
+      "sha256": "cd5facf10d08829649dd287d6835c9407b4f0f7441fb8d27458f488e02e0f584",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+      "actual_delta": "ESTABLISHED formal continuation through second interaction order with equation-determined central feedback. Stable physical-state selection remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Prescribed frozen printed John connection and completed fermion coefficient evolution; no common coupled source action or physical selection."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/full-john-stability-2026-12-04.md",
+      "commit": "82597cfa537ed1d851b3676b79a8a0e6dddc0d48",
+      "sha256": "cec0ce8dab0b20ec436a038c9bb1b45347383e425ddcf01ab6d8605f1014b133",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
+      "actual_delta": "ESTABLISHED growing and decaying input/output spectra and an unbounded initial-zero output for some input. Particular graph-output boundedness remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Prescribed frozen printed John connection and completed fermion coefficient evolution; no common coupled source action or physical selection."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "commit": "9ac60292735cf3f3888150124e9f1b3661f11b73",
+      "sha256": "80241b2b4876edb131e1cf1566d9d3de49fe05263905a8c512dead55a4c99777",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T1",
+      "class_covered": "Frozen K95 printed kappa12, fixed owned first/second-order John profiles and cubic forcing, arbitrary complete consistent cubic traces at signed p/m with conjugate reality, arbitrary quartic growing mean trace; formal fixed-time epsilon4 hierarchy. No varied lower-order history, full nonlinear solution or SOURCE necessity claim.",
+      "actual_delta": "ESTABLISHED preparation-independent nonzero secular mean-source slope at the original signed p/m frequencies. Bounded quartic mean response is RULED OUT in this full consistent cubic-trace class with fixed lower-order inputs; actual nonlinear fate remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Owned printed coefficient equations do not establish common action/state/boundary dynamics, a uniform nonlinear remainder or a source-required bounded-coefficient preparation."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+      "commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+      "sha256": "d096203db856cf09630e5ddb3fc9c700e716ad3ba1588a9d188a7d1a3005f5ca",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "Realification of frozen free K95 E1920 homogeneous L at c=-11/12 and O8 k=plus-or-minus1, zero insertion.",
+      "actual_delta": "Exclusion of nondegenerate finite-covariance stationary laws; free F output Gaussian survives.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Coefficient flow is not an owned section-space flow or a physical state/current representation."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/john-feedback-certification-2026-12-05.md",
+      "commit": "29468566eb19e30090fde738cf1ff24977414fbe",
+      "sha256": "6d619cdf0e1ae33a6ddf6fa5ac5f5d3df2bce2a5d0ab7f6508c5015bba01cf93",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Full complex K95 E1920, all owned lower terms; fixed native A,B±,V± and second-order G2 from actual John harmonics, rho=epsilon².",
+      "actual_delta": "ESTABLISHED: native G2 is nonzero on a certified simple growing input; its eigenvalue branch in A+rho G2 has negative real derivative in [-0.906,-0.903] at rho=0. Finite-coupling stabilization and physical positivity remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Frozen K95 repository operators; no common physical action, state, current or detector map."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "commit": "b0854d65cd40678e961d425792caaa1da2c924cf",
+      "sha256": "8a0003f038843d09fdbc73a51c88bbc152437d363ed6e8e43ec4769296139b35",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Full complex K95 E1920, fixed actual paired John harmonics and all owned lower terms; exact reduced generator A+rho G2, rho=epsilon squared.",
+      "actual_delta": "ESTABLISHED a quantitative small-coupling damping window for one simple growing branch, a full implicit-G2 enclosure, and growing eigenvalues at epsilon .01 and .1. Continued-branch identity at those samples and full native higher-order transfer remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository coefficient construction; no common physical action, state, adjoint, boundary or detector transfer."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "commit": "007f99c3edb1b5de858a3cc12c99af83e9a05cbd",
+      "sha256": "9f526d85061268249d4b47746edb169ad9abb4ef0b23612283d7f26ebf8cb0da",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "GU* K95 selected frozen printed8D John closure and its exact6D cubic reduction; reversible2pi-periodic profiles with fixed Fourier amplitude, prescribed into completed fermion evolution.",
+      "actual_delta": "ESTABLISHED two native periodic endpoint profiles with validated infinite Fourier tails and insertion bounds. Connected interval continuation and full finite-strength fermion spectral transfer remain UNDETERMINED; Packet B closes at cap3.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Source does not select the frozen printed completion, periodic-profile class, physical amplitude, state or common backreaction/current."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+      "commit": "0021bb9b3f8561e23f6cbf6a1e3f82552b52402c",
+      "sha256": "7f6b4ff8c376b252539adcc8385c433fae1a86af6add679c5aea2f3de5b2039e",
+      "program_target": "LB-CLASS physical-state requirements",
+      "tier": "T1",
+      "class_covered": "Frozen ambient K95 coefficient Fourier spaces H_S=L2(S;E1920), S measurable with positive Lebesgue measure, all polarizations at each allowed frequency, S contained almost everywhere in q_sp>=0. Fixed domain invariant under the two declared first-order John multiplier maps and conjugates. Prescribed connection coefficients, not a simultaneously backreacted physical solution or a completed base-only PDE.",
+      "actual_delta": "RULED OUT fixed full-polarization stable-cone ambient support invariant under the declared native John shifts; exact negative spatial orbit and primary-minus reality verified. No coupled spectral verdict.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The frozen ambient completion, full-polarization Fourier domain and permission of both independently prescribed John directions are not a SOURCE-selected common state/action/boundary realization."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/john-transfer-bounds-2026-12-07.md",
+      "commit": "f31165ffec99a5213f070d0b8ec79a8aa5175dde",
+      "sha256": "5fc711a5bc9e404c1cdc67fb5c9f8b5599e0b27bc22846183cbf31f99e54ac88",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "K95 frozen printed nonlinear John connection prescribed into the full completed fermion coefficient operator; single-phase Bloch/Wiener class.",
+      "actual_delta": "ESTABLISHED explicit computational operator and insertion bounds for the full phase evolution; a numerical amplitude-to-profile radius remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository constructions; no common coupled source action, physical adjoint/state, boundary or calibrated detector."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/john-transfer-domain-2026-12-07.md",
+      "commit": "f31165ffec99a5213f070d0b8ec79a8aa5175dde",
+      "sha256": "587e6baca3a0c54640e3abb781c4f2b87ce585b06eafacee8224da042279507f",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "K95 frozen printed nonlinear John connection prescribed into the full completed fermion coefficient operator; single-phase Bloch/Wiener class.",
+      "actual_delta": "ESTABLISHED an exact infinite-harmonic evolution and common generator domain on the existing single-phase class; unrestricted ambient well-posedness remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository constructions; no common coupled source action, physical adjoint/state, boundary or calibrated detector."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/john-transfer-growth-2026-12-07.md",
+      "commit": "f31165ffec99a5213f070d0b8ec79a8aa5175dde",
+      "sha256": "7690a1af31dc621ebcbb4d14bac5c491cca857a2a309d88641bf47b705db45e0",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "K95 frozen printed nonlinear John connection prescribed into the full completed fermion coefficient operator; single-phase Bloch/Wiener class.",
+      "actual_delta": "ESTABLISHED fixed-finite-time coefficient amplification along sufficiently small exact nonlinear John histories; all-time spectral instability and second-order damping transfer remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository constructions; no common coupled source action, physical adjoint/state, boundary or calibrated detector."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/kernel-preservation-2026-12-09.md",
+      "commit": "37e53aa8099d30d3b4413d4201ac860ac7deb7a3",
+      "sha256": "aff360c1352162726491e22200cee5c65779a6bc47cf082c71d99e71ce72ce32",
+      "program_target": "LB-CLASS physical-state requirements",
+      "tier": "T1",
+      "class_covered": "Fixed polarization imK of frozen K95 E1920, Kslot6=-gamma6 and Kslot7=gamma7, full lower L retained; ambient spatial R13 Lebesgue L2 versus functions independent of coordinates6,7 and the owned base-space model. Prescribed native John corrections through quadratic order, not a common backreacted solution.",
+      "actual_delta": "RULED OUT unrestricted ambient K preservation and nonzero ambient L2 persistence; ESTABLISHED preservation by the three owned quadratic vertices with nonzero internal action. Tilt/trace negative squares remain.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "This fixed coefficient polarization and ambient Lebesgue L2 domain are repository candidates, not a SOURCE-derived physical state space. No common action, boundary and physical current is identified."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-current-frame-2026-12-11.md",
+      "commit": "9d650156b1df490bb8950c9858e04f5c6c05d20b",
+      "sha256": "6be4768729119d30795070240c788030c8ba1582e204738481ffa51ba2504ff7",
+      "program_target": "BET-2PLUS1",
+      "tier": "T2",
+      "class_covered": "Held K95 E1920 split-reference coefficients, O384 canonical moving record, unchanged lower L; insertion-only tensor-symbol tangent with block-diagonal form/scalar slot changes, common spin bivectors and independent covector mixing.",
+      "actual_delta": "ESTABLISHED an exact coefficient separator for the declared 372-coordinate insertion tangent; action-derived geometric compensation remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Local completed-coefficient current, not a SOURCE-selected physical observer, admitted state or family-count map."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "commit": "94f1d55cea7a4b962b6907d248f2fc1901cd803e",
+      "sha256": "326a98e4fdd30c7904a1a923cb40ef5fd0cfbc9e8b3d821c62123d345fc385e4",
+      "program_target": "BET-MASS-GAP",
+      "tier": "T2",
+      "class_covered": "C1 coupled amplitude and finite growing-mean equations in a fixed auxiliary product Euclidean normal chart, with the twelve owned leading rates. No native PDE domain or physical norm adopted.",
+      "actual_delta": "ESTABLISHED conditional graph-normal identity and expansion criterion; small feedback values or graph invariance alone do not settle expansion. Native coupled stability and the quantum mass gap remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The leading printed K95 rate blocks are owned; a common coupled amplitude/mean domain and invariant graph with these estimates are not supplied."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-geometric-symbol-2026-12-11.md",
+      "commit": "ba637748d137af3b080053c3c485df0bf0639393",
+      "sha256": "bc4dade90f698a5578de67908f7db17b8b424577f85591640ab695d87da8b33d",
+      "program_target": "BET-2PLUS1",
+      "tier": "T2",
+      "class_covered": "Same D2 completed K95 operator, pointwise smooth metric variations in coherent tensor-spin frames; evolution and readout held fixed only for insertion comparison",
+      "actual_delta": "ESTABLISHED pointwise metric-principal tangent containment; simultaneous lower and moving-readout compensation remains UNDETERMINED",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository D2 coefficient current; no source-selected physical observer or family-count map"
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md",
+      "commit": "4fea11c3e5282222b4096c72e94b4f5d84de58e6",
+      "sha256": "ef893d013e488001bb4128ea23697c8936f76f198b83b6ca3f7953d22f3eb1ed",
+      "program_target": "BET-MASS-GAP",
+      "tier": "T2",
+      "class_covered": "Owned full-polarization quadratic Banach resonant flow on X_rho*, original p/m seed, native mean source and all twelve growing temporal sectors, frozen printed K95 kappa12. Fixed epsilon>0, local flow-tube residence; not full nonlinear PDE.",
+      "actual_delta": "ESTABLISHED local exact mean graphs parametrized by arbitrary transverse trace functions; every retained growing normal sector is repelling. Full nonlinear PDE transfer remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The leading resonant flow and projected mean equations are owned coefficient constructions, not a common backreacted action/state/domain or physical observer."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-moving-flux-2026-12-10.md",
+      "commit": "7bab0bd17ce320acc14d81ec191609d542a79aeb",
+      "sha256": "937f638a01aa2e2b6711e707cd260ad2b8dac253a733a9e10e3738a12551a551",
+      "program_target": "BET-2PLUS1",
+      "tier": "T2",
+      "class_covered": "Held K95 E1920 coefficient evolution uprime=Lu, independent dual p, differentiable moving O384 through the owned O, unchanged principal insertions N1 through N5; no physical admitted domain.",
+      "actual_delta": "ESTABLISHED nonzero first moving jets for all three base spatial and two initially descended normal currents; temporal density retains descent. Physical current remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The completed K95 coefficient dynamics and independent-dual current are not a SOURCE-selected physical observer and state."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md",
+      "commit": "1cd54cf547b4f584286273f7a496432242927fe6",
+      "sha256": "43473f66df7b3c5b12229cd4f1e08d61bafc40b186a8d63b1bf9dd2eee66d9f2",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T2",
+      "class_covered": "Positive-reference leading4D Einstein-frame metric/scalar action, real diagonal BianchiI on rectangular T3, positive lapse and scale, F-positive scalar chart; compactly supported time variations, full shear higher jets subject to the lapse constraint.",
+      "actual_delta": "ESTABLISHED radial cubic shear self-term and coupled lapse/scale/scalar identities in the leading4D model; nonlinear fate and native14D remainder UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository leading4D action only; omitted14D terms, source-selected state and cosmological observation map not supplied."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-record-current-2026-12-08.md",
+      "commit": "1fe22a569b3e3d06829a97420937233e168d6615",
+      "sha256": "1745a4c3f957712459b2ead134b5d2d8e3f31e6620e617f7a5c6d71f1e33c098",
+      "program_target": "BET-2PLUS1",
+      "tier": "T1",
+      "class_covered": "GU* K95 fixed split reference, complex E1920, fixed O384, independent dual p=eta O; full native principal/lower coefficients and actual John vertices through quadratic order.",
+      "actual_delta": "ESTABLISHED temporal/base principal current descent; RULED OUT full fixed-record cotangent descent on unrestricted E1920, with fibre-flux and actual-interaction witnesses. Physical admitted-state descent UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository K95 coefficient construction and declared D2 action; no SOURCE K77 physical-state or family-count bridge."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+      "commit": "4d2c8d022a487d72788c8171f1ac7c699293431d",
+      "sha256": "e6ac5aa674847c525f8f0f12b8e2eb733d056bddc6baa3896da16b5178f129f9",
+      "program_target": "BET-COSMOLOGY",
+      "tier": "T2",
+      "class_covered": "Leading4D metric-action upper roll with Hi>0, H/Hi in [1,4/3], Hdot<=0, retained shear integration constant j>=0, and a declared relative residual bound; no full14D transfer.",
+      "actual_delta": "ESTABLISHED conditional cone robustness for eta below 40/63 and a finite-radius exit implication for quadratic residuals. The native14D remainder bound remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Leading metric action and a conditional residual bound do not supply the full14D dynamics or a native remainder estimate."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+      "commit": "9a1f1bf33f2f13836c41ef9740bbdcf90f9245d7",
+      "sha256": "e1959a3efe72529f8bd55106e68e597b6789e743d92742b796af21da001b0644",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Frozen K95 printed kappa12 formal fixed-time epsilon hierarchy through order4; unchanged16 real cubic trace parameters and arbitrary independent growing mean trace; exact42-state realization and coefficient boundedness for t>=0. No all-preparation or physical-stability verdict.",
+      "actual_delta": "RULED OUT bounded quartic growing-block mean response in the unchanged16-parameter bank, even with arbitrary free mean trace: an exact bank-independent secular slope survives exponential cancellation. Actual nonlinear fate remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The printed formal coefficient hierarchy does not supply a common nonlinear action, physical state, boundary law or uniform epsilon remainder."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+      "commit": "03bf44e1bf6834a8b0cb4853f2ebd949ace8f915",
+      "sha256": "d3c43f09e5badfe56ee9dfdcd95e9ddaa3f809d7901858ee793bffe598f8d7ee",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Frozen K95 printed kappa12 constant coefficient descriptor; formal fixed-time epsilon hierarchy through order 4; unchanged 16 real source-generated consistent-trace parameters; all 12 growing temporal mean blocks. No all-preparation or physical-stability result.",
+      "actual_delta": "RULED OUT full-time growing-source nullness in the unchanged 16-real-parameter bank: first incompatible derivative 4, matrix rank 9 versus augmented 10. Bounded response, larger preparations and physical stability remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Printed coefficient equation and finite trace bank do not supply an action-owned nonlinear realization or physical state, current and boundary law."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/mean-preparation-2026-12-09.md",
+      "commit": "c4bed40fb3800bd2fee648f6875090d135ee1eb2",
+      "sha256": "64c8aae57f384ae51f46ba254bb7457de8eea982d156f5ff8ba507d07d266b36",
+      "program_target": "BET-MASS-GAP",
+      "tier": "T1",
+      "class_covered": "Frozen complex K95 printed connection at kappa12, zero output spatial frequency, prescribed forcing from the complete owned leading resonant amplitude flow at the fixed two-mode initial datum. Auxiliary coefficient l1 and transported sequence norm only. Zero and owned quadratic mean initial traces; no physical preparation adopted.",
+      "actual_delta": "ESTABLISHED growing projection of actual mean and second source jet, with controlled response after quadratic preparation. Full nonlinear PDE remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Frozen printed K95 and leading resonant approximation are repository constructions. No common physical state/current, backreacted solution or quantum mass observable is established."
+      },
+      "disposition": "NOT_UPDATED_LC_NONABSORPTION",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "LC-only result not absorbed without a separate lane-B derivation."
+    },
+    {
+      "result_ref": "explorations/conditional-build/mean-residual-2026-12-09.md",
+      "commit": "231cdd9e4a4a566aad2c33ecb87e6d046ffe9dfb",
+      "sha256": "b642fc16b7caf19a91e09e9abd4038ec1e05f17651ce6784fecc48fbfdf42293",
+      "program_target": "LB-CLASS residual-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Constant growing descriptor blocks with slowly varying cubic/quartic residual; frozen K95 kappa12 printed specialization at original p/m resonant data, complete owned epsilonU+epsilon2V approximation and zero initial frozen correction. No full nonlinear error estimate or physical state selected.",
+      "actual_delta": "ESTABLISHED complete retained mean residual has nonzero weighted moments at rates6 and sqrt3. Full nonlinear error feedback remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The frozen printed K95, resonant approximation and auxiliary norm are not a common SOURCE-selected physical realization. The structural residual lemma does not supply the missing nonlinear error estimate."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/mean-source-2026-12-08.md",
+      "commit": "0b5486f8a4cfbf637a74f0d71c771f67b3bc98fe",
+      "sha256": "e24e0baac3240a778087bd5b6a1af4dd0813bacb5a6b97edb32946c8035a2610",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Quadratic Banach flows with a continuous bilinear source map; checked specialization to frozen complex K95 kappa12 leading resonant lattice at declared weight rho=half log(frame bound), zero output spatial frequency.",
+      "actual_delta": "ESTABLISHED a locally bounded epsilon-cubed nilpotent correction; the owned second jet is nonzero and changes receiver direction.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The leading resonant coefficient flow is owned; its nonlinear PDE approximation, physical pairing and preparation remain unproved."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/mean-trace-map-2026-12-10.md",
+      "commit": "c340b1f838d3f0e5dde797cfb779f6864277b917",
+      "sha256": "c8485379a21b7d51a79fd3340b27fad097f793a76cea1158cb5171cf3518f5c8",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Frozen K95 low-Phi printed kappa12 equation; fixed-time epsilon expansion through order4; original signed p/m cubic traces and a declared sixteen-real-parameter source-generated bank. Initial mean-source jets, not long-time stability.",
+      "actual_delta": "ESTABLISHED affine finite-time transfer and nonautomatic preparation dependence; the frozen bank cancels both initial growing-source jets with rank4 in60 equations. Full-time cancellation and physical stability remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Printed coefficient equation is not the own-wedge Euler equation or a supplied SOURCE physical state, current and boundary realization."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "commit": "1f8baffbe7612f84bdd2af63e23bd8d4a9ea9e44",
+      "sha256": "c0f01494582dffbe1bb26d07cda822d1a8086cdb2fb4e3c8b000c3c61dce87d0",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "GU* K95 owned completed fermion generator and independent-bar grammar at zero fermions; conditional common-action variation; finite two-mode exact diagnostic, not an adopted stress tensor.",
+      "actual_delta": "ESTABLISHED at algebraic scope: zero-background fermion-induced metric response starts at quadratic order, and independent-dual sources evolve by conjugation, with difference rather than automatic doubled growth rates. Native D1 proper-time visibility remains UNDETERMINED without a common metric vertex, bar/state prescription and coupled domain.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "GU* K95 repository realization; no source-selected state, physical adjoint, metric response or quantum observable."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR1"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "commit": "8c647c728191ab054f4ae8ef7aca98ba36b2161e",
+      "sha256": "30f4f20cf5688802f14c5b7e5001b8124686b4b681cf7aab56e29500b0a3d202",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Source eq9.16 displayed branch as operator grammar; smooth fixed-signature Hodge variation; conditional first-order density-dual operator on a common Green domain. Finite Lorentz3/4 and four-dimensional algebra controls, not native physical stress.",
+      "actual_delta": "ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "The source specifies candidate signed blocks, not their unique density-dual metric family or transfer to the held E1920 completion."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR1",
+        "LT-GR5"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+      "commit": "f392f135d1c141a93e80f639e5a089efe26657d9",
+      "sha256": "a0da0c7283291069b09ba9491fcb84557abef8888762bc3e798a0fb56858d232",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "GU* K95 fixed full-lower E1920 coefficient system and separately owned boundary trace geometry; no common physical realization.",
+      "actual_delta": "ESTABLISHED failure of the fixed Fibonacci index map on the actual full-lower John phase pair; prior Lorentz covariance retained. MG1–MG5 remain UNDETERMINED as physical comparators, with explicit revival tests.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository-owned finite coefficient operators; boundary and positive-state transfer not supplied."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
+      "commit": "e7e45336af65596842ce7d30cf88c96832e93cd4",
+      "sha256": "816fbd7653b7db917666d90e327f84e2a7caac46bad4e8aaca7a52c6aed438de",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Owned K95 completed free generator and O8 clusters, principal normal13 Fourier control, owned record maps and separately labeled compact/John insertion tasks.",
+      "actual_delta": "ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Coefficient task maps are not physical detectors; no common coupled CW/record instrument or selected adjoint."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "commit": "837b7ab19256693e7f6e1fa898949e245aaff137",
+      "sha256": "c66c3162be5d446e0c3fc1caef0415fea41608c23058231b70fb23dd38ea4e3b",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "K95 completed finite free coefficients as diagnostic, connection-only CW product-tangent conditional, owned CTP coefficient functional and own-wedge bosonic boundary potential/charge component; no common physical phase space.",
+      "actual_delta": "UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Coefficient task maps are not physical detectors; no common coupled CW/record instrument or selected adjoint."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "commit": "404c8b4f0255db1415dcd1672cbe6dca2f4d4e73",
+      "sha256": "79d116d051fbb1084412d29f0f90958df53117c7d9963cf68a0f0a15fe11183b",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "Owned q±/O/F/M/J coefficient maps and transfer identities; abstract delayed-copy control on the onto joint record. No owned independent causal-region record instrument.",
+      "actual_delta": "UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Coefficient task maps are not physical detectors; no common coupled CW/record instrument or selected adjoint."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/oa2-record-update-2026-12-04.md",
+      "commit": "0b88f7d2656c8c3bc586594345c0e967eed79fb9",
+      "sha256": "5016a61ba2609eded51ab7ded749c2a610807e2112c03a0b1b9c63674d9f0e7d",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "Owned K95 finite coefficient records and native leading/quadratic John response tasks; inherited finite kernel-factorization tests, not a new local PDE or physical observer model.",
+      "actual_delta": "UNDETERMINED: no owned causal local-input/update/overlap instrument supplies U_i or the arrival-order merge. Existing fixed-record task obstructions and positive co-transport controls do not select OA2 histories.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Coefficient task maps are not physical detectors; no common coupled CW/record instrument or selected adjoint."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+      "commit": "87d613ab425ace16a1458eb72b0b28f6fd4552d9",
+      "sha256": "206891bb1e873af6a689a667943a7e6da967b479f03b04e060ebc58b56289bb4",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "GU* K95 frozen printed connection lattice; separately prescribed John/completed fermion phase evolution and unselected state-boundary maps.",
+      "actual_delta": "ESTABLISHED globally polynomial John algebraic elimination in the owned8D closure; finite-strength spectral transfer and joint state-boundary selection remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository constructions; no common source-selected physical domain/current transfer."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
+      "commit": "b2545eaaf48fdedb53722164bcaf442a4f88e042",
+      "sha256": "ceb0e6b40c7c3c7ee8f41a149e98f202c49f4b7282168e650b66e22b06b9c01e",
+      "program_target": "LB-CLASS physical-state requirements",
+      "tier": "T1",
+      "class_covered": "Finite commuting complex coefficients, arbitrary n>=1, real independent-dual action Re integral p(udot-Lu), prescribed smooth L(t), all-time graph p=u-dagger P(t) with P Hermitian. Conditional local grammar, not all action class C.",
+      "actual_delta": "ESTABLISHED universal real-action pullback identity; an invariant Hermitian graph makes the restricted action an endpoint term. RULED OUT equivalent bulk variation by this substitution alone. Boundary-only polarization and varying first remain distinct survivors.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "D2/E2 supplies this local commuting-coefficient grammar; no SOURCE physical bar, quantization or complete coupled domain is identified."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/primitive-radial-2026-12-11.md",
+      "commit": "e0a19f3f0b329f364e7672aef5ec23f84e31b8e1",
+      "sha256": "2278eae5be8612904371bbfa4da4300809384408232ca4aa6719553d363886bc",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Original D2 local finite-jet current on homogeneous own-wedge K95 branch in fixed natural Schur tensor-spin frame; nonzero sufficiently small h, compact spectator patch",
+      "actual_delta": "ESTABLISHED finite Laurent radial coefficient structure and exact natural-tangent controls; full exterior realization UNDETERMINED",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Same single GU* D2 action and transmission; no source-selected physical state/domain or adjoint"
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR6b",
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "commit": "e46ad315909cfd50ec84e376999ae475a0e33bdb",
+      "sha256": "ab16c976ddc89910866dc2b36695bb868dc51bbf79a21eca6cd04e1906487113",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "Free frozen K95 completed O8 record at k=+-1, zero insertion, arbitrary nondegenerate real Gaussian initial coefficients; connection-CW independent finite packet comparator only.",
+      "actual_delta": "In the declared finite O8 Gaussian class, a growing component is excited almost surely while the zero-insertion F readout is bounded. Connection-only CW product conditioning does not change that law. Full coupled random-data typicality remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "No source-selected probability, physical adjoint or common coupled CW/fermion domain; finite coefficient diagnostic only."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
+      "commit": "14624bd07914ddefd09671086632c604e27d8628",
+      "sha256": "02fe04ab9c1809ccbe639fff829831025431df3831917d9b867f90b40de9048e",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "Frozen 9D (5,4) completed coefficient toy, existing M and F, fixed first-block projection P; free lower L and all principal Nj. Unrestricted carrier, not a new physical admitted domain.",
+      "actual_delta": "ESTABLISHED autonomous F evolution for free base propagation; RULED OUT extension to all native toy principal directions by an exact normal-slot witness. Physical scale interpretation UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Coefficient task maps, no physical scale variable or common coupled CW domain. No toy John vertex invented."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/record-horizon-2026-12-07.md",
+      "commit": "33b5b268f9eda1ed25f764feae697c9f00801abd",
+      "sha256": "2ccc584d5cb9940768944ad2567b64a2fb5dd803e4632a647012ea865baa2b16",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "K95 frozen printed nonlinear John connection prescribed into full complex E1920 fermion coefficients on the single-phase Wiener class.",
+      "actual_delta": "RULED OUT a positive uniform F prediction horizon on the stated unit-difference class; ESTABLISHED a sufficient horizon under a declared derivative bound.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Coefficient task record and prescribed connection, not a common coupled physical action or calibrated detector."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
+      "commit": "bcc272465f93bb4d983685013ad2cb9d18de0e9c",
+      "sha256": "36786ddbf15f535f27e5f7515877fdfa90510167953e04543aee0fa060a235b4",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "Reviewed real seed pairs of frozen K95 printed kappa12 tensor equation, not action Euler or physical hierarchy",
+      "actual_delta": "ESTABLISHED exact arithmetic for eight catalogued pairs; dynamics relation UNDETERMINED",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Printed K95 coefficient equation; no SOURCE identification"
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/returning-sheet-2026-12-11.md",
+      "commit": "8262bef865be713c5178a1cac8714e2192c0d655",
+      "sha256": "f87ae159ba87608fcebc102c3f1eb22183f8853599ca9c4aca58fb28ef1783e3",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Unchanged reconstructed W2 K95 real59 stationary polynomial, inherited rational chart and dyadic coordinate norm; not full216 or physical vacua",
+      "actual_delta": "ESTABLISHED two distinct regular stationary59 solutions at h1/12 connected through the certified fold",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Reconstructed W2 action and held dictionary; printed endpoint is a distinct equation and remains violated"
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-GR1"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/secular-modulation-2026-12-11.md",
+      "commit": "bf06cda643ce79dd4171524309db4fa9bdf434e5",
+      "sha256": "b2e72d9fcb767ebac83d504081c8939af22633135c3967366bcb29fcbb113d86",
+      "program_target": "LB-CLASS descriptor-to-state requirements",
+      "tier": "T2",
+      "class_covered": "Frozen printed K95 kappa12 original signed p/m inputs and owned lower-order jets, cubic resonant residues and formal mean graph through epsilon4; no new phase, action, bank or physical state.",
+      "actual_delta": "ESTABLISHED exact formal slow-corrector plus resonant amplitude-graph decomposition. The amplitude correction vanishes in the a=-12 growing block and contributes in a=-1; both contributions reproduce the measured drift. Genuine two-phase resummation with a uniform nonlinear remainder remains UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Formal printed-equation jets and a leading amplitude flow are not a common nonlinear two-phase solution, physical preparation or action-owned current/domain."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "commit": "f392f135d1c141a93e80f639e5a089efe26657d9",
+      "sha256": "690287ec13746929b068c41563ce66a8f34812fe7b19ac242f52323e45859f38",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "GU* K95 fixed full-lower E1920 coefficient system and separately owned boundary trace geometry; no common physical realization.",
+      "actual_delta": "ESTABLISHED exact common John vertex kernel of dimension128 with oscillatory internal dynamics, and visibility of every growing input eigenvector in both graph outputs. Joint positive selection, minimal external datum and certified growing-sector feedback remain UNDETERMINED.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Repository-owned finite coefficient operators; boundary and positive-state transfer not supplied."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
+      "commit": "deb92459f226f13aff6a4b6d40005fa7872f66d0",
+      "sha256": "ebf86983e575a03b75a43f0f2f0196f6a6dcc5abb4c703e76a8157eea88315c3",
+      "program_target": "LB-CLASS",
+      "tier": "T1",
+      "class_covered": "GU-independent set maps with fixed decoded self-code; finite two-state and rational linear controls. No universal valuation enumeration or bounded observer capacity assumed.",
+      "actual_delta": "RULED OUT the representation-only universal blind-kernel claim: a complete injective record can contain a code for its own map. OVST excludes universal valuation enumeration, not injective state records.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Abstract record maps, not a source-GU observer or physical measurement instrument."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "commit": "6574aec6fdb9cd6069d53a8e28702d9aa032c6fe",
+      "sha256": "3b24642216322c7abae632596d2712928a3e2fd8702e50bf6d5051a7f1826c69",
+      "program_target": "LB-CLASS",
+      "tier": "T3",
+      "class_covered": "Fixed-base temporal congruence on the nondegenerate Lorentz metric fibre; positive smooth local density multipliers, no physical adoption",
+      "actual_delta": "ESTABLISHED trivial cocycle for positive smooth local densities; unchanged native branch still fails after determinant compensation",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Fixed-base geometric measure and own-wedge coefficient branch; no physical quotient or SOURCE identification"
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/source-image-2026-12-08.md",
+      "commit": "6a14a76666e11a0faae0a9ffe4d6a6f19df774ef",
+      "sha256": "3edfd93659883a8c7ee54635925bdaf6640b1d88a08994f83194fd6e53cc716d",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Structural nilpotent descriptor criterion for every constant time matrix with zero Jordan order at most2, specialized to the complexified frozen K95 printed curvature map at kappa12 and zero output spatial frequency.",
+      "actual_delta": "ESTABLISHED feedthrough image dimension8203 and an actual owned second-mode receiver; universal cancellation RULED OUT in the frozen coefficient class.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Exact printed-algebra specialization; physical reality, source-selected state and nonlinear history preparation are not supplied by this calculation."
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+      "commit": "0142ad0b3d5549e055719a93cb0053335287b690",
+      "sha256": "996233359a658b8c97deecd38a9fd226fabeeace96d1bdedd017d9e92db60d05",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Official April2021 draft and the exact owned textual corpus indexed in source-selection-rule-search.json; K95 transfer only.",
+      "actual_delta": "Source ingredients are located, but no complete K95 boundary/preparation/positive-state transfer is established.",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "K77 source algebra and formal action grammar do not identify the held K95 domain, state and physical adjoint."
+      },
+      "disposition": "SCOPED_EVIDENCE_ONLY",
+      "evidence_added_to": [
+        "LT-SM8"
+      ],
+      "review_depth": "specific cited result and scope passages; inherited mathematics reused, not re-proved",
+      "reason": "Exact scoped evidence on the named existing demand; headline unchanged."
+    },
+    {
+      "result_ref": "explorations/conditional-build/stationary-continuation-2026-12-11.md",
+      "commit": "237d77f141862361d6455e58627e0a2671491807",
+      "sha256": "21663d7a741baf3f62b73138c19c90dcf1ed8c1b1d572143943fffc5c384d2b7",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Existing W2 K95 homogeneous stationary symmetry59 germ inside invariant216; real parameter continuation of the unchanged polynomial, no physical boundary realization",
+      "actual_delta": "Connected regular59 branch through h=1/12 to16570257/131072000; first event UNDETERMINED at minimum-step enclosure stop",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Reconstructed W2 action and stated product variation class; printed-endpoint mismatch remains, no SOURCE transfer"
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/stationary-event-2026-12-11.md",
+      "commit": "2005553b2ec047ba3847ddbb06b5f19090b97c78",
+      "sha256": "9f4d2abfba542d6cdc4b7b54592a3c88f6bd7b995e7525ee384b0addbe6e1c2d",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Existing W2 K95 homogeneous stationary symmetry59 germ inside invariant216, unchanged polynomial and dyadic coordinate scaling; real analytic curve, no physical boundary or state realization",
+      "actual_delta": "Connected simple fold certified near h=0.1264210409214484; Taylor radius capped below0.126422; first-event ordering remains UNDETERMINED",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Fixed reconstructed W2 action; printed-endpoint mismatch persists and neither action selection nor physical state is source-authenticated"
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md",
+      "commit": "8a076cc2282d7f0b397b853f2c5d065275d6f910",
+      "sha256": "51f30b2d85bc5d09efb2adf811da6943e2f71f8a535854e371c8ebdf048c8559",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Unchanged W2 K95 stationary59 real germ and pivot18 chart inside invariant216; existing dyadic sup norm, no canonical constraint or physical state conclusion",
+      "actual_delta": "ESTABLISHED strictly negative curvature over the whole certified chart, hence unique stationary59 Jacobian zero there and first fold on the germ continuation",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Existing reconstructed W2 candidate; printed endpoint mismatch remains and no physical state or source action identification follows"
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "commit": "f6a583ffecc6fdf96ca929cebcea248a6f1c48cd",
+      "sha256": "45fffc516b2078cd93d3964443f2fa01135a21aabcb192158a75fcf693683898",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Unchanged W2 K95 real59 stationary polynomial inside invariant216, dyadic coefficient sup norm, real pseudoarclength chart",
+      "actual_delta": "ESTABLISHED regular connected postfold continuation to a terminal h enclosure inside (0.1046602,0.1046726); next event or kappa1 root connection remains UNDETERMINED at the160-tube cap",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Reconstructed W2 stationary system; no SOURCE identification, physical state, or equality with printed endpoint"
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    },
+    {
+      "result_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md",
+      "commit": "d114cc4e76baf2a18034e57abea1e123d465c56e",
+      "sha256": "78d74280252ad2e78cd7810a5765f1bf5557690fefd4fd5f5c6b80afbf14dbf1",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "class_covered": "Existing W2 K95 homogeneous stationary germ in the complete symmetry-fixed59-coordinate family, complexified for Taylor convergence; native unweighted coordinate sup norm, no new action or physical preparation",
+      "actual_delta": "Explicit native sup-norm convergence bound and exact Taylor coefficients through order32; upper singularity, actual radius and placement of1/12 or1 remain UNDETERMINED",
+      "source_bridge": {
+        "status": "conditional",
+        "reason": "Existing reconstructed W2 action and product variation class; held printed-endpoint transfer already fails, no source-selected physical state or action identified"
+      },
+      "disposition": "NOT_SELECTED_FOR_APPEND",
+      "evidence_added_to": [],
+      "review_depth": "frontmatter scope triage only; no new scientific disposition",
+      "reason": "Not selected for evidence in this bounded five-row integration; metadata triage does not establish irrelevance or absence of other mappings."
+    }
+  ],
+  "row_dispositions": [
+    {
+      "row_id": "RA-A1",
+      "summary": "one selected SU(3)_C factor",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-A2",
+      "summary": "selected SU(2)_L doublet factor",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-A3",
+      "summary": "compact quantized U(1)_Y",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-A4",
+      "summary": "The declared conditional internal adjoint contains an extra U(1) singlet direction; its physical pole is unconstructed",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-A5",
+      "summary": "The declared spin-adjoint arena contains 33 extra internal directions within 73 total non-SM ambient directions; physical propagation is open",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-A6",
+      "summary": "The global geometric SM quotient by mu6 is constructed for the declared reduction; source-selected physical realization remains open",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-A7",
+      "summary": "Lorentz action commuting with gauge symmetry",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-A8",
+      "summary": "gauge group is the vacuum stabilizer",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Gauge-factor/selected vacuum or normalization demand is not discharged by local state/domain or W2 stationary existence; W2 roots are not physical stabilizer selection."
+    },
+    {
+      "row_id": "RA-B1",
+      "summary": "Q_L representation and hypercharge",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B2",
+      "summary": "u^c representation and hypercharge",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B3",
+      "summary": "d^c representation and hypercharge",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B4",
+      "summary": "L_L representation and hypercharge",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B5",
+      "summary": "e^c representation and hypercharge",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B6",
+      "summary": "A neutral singlet is present in the declared normal16; its physical right-handed-neutrino realization and spectrum remain open",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B7",
+      "summary": "fermions are spinor/fundamental type rather than adjoint",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B8",
+      "summary": "one family has exactly one copy of each SM irrep",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-B9",
+      "summary": "one family forms a single irreducible 16",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Conditional representation/head scope unchanged; selected evidence supplies no physical family representation or spectrum."
+    },
+    {
+      "row_id": "RA-C1",
+      "summary": "all six hypercharges arise from one line",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Hypercharge-line algebra is not recomputed or normalized by this evidence."
+    },
+    {
+      "row_id": "RA-D2",
+      "summary": "Specific fixed-carrier mass and trace-q realizations of effective chirality fail; the source effective mechanism remains open",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Effective chirality/mirror demand is distinct from the scoped positive-state and current controls; no observed weak-current bridge supplied here."
+    },
+    {
+      "row_id": "RA-D3",
+      "summary": "charged same-chirality Majorana scalar masses are absent",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Effective chirality/mirror demand is distinct from the scoped positive-state and current controls; no observed weak-current bridge supplied here."
+    },
+    {
+      "row_id": "RA-D4",
+      "summary": "no light mirror partners",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Effective chirality/mirror demand is distinct from the scoped positive-state and current controls; no observed weak-current bridge supplied here."
+    },
+    {
+      "row_id": "RA-E1",
+      "summary": "a color-singlet weak Higgs doublet is selected",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Observed scalar, breaking, photon and Yukawa targets are not supplied by the reviewed boundary/state package."
+    },
+    {
+      "row_id": "RA-E2",
+      "summary": "The required observed Higgs-like Lorentz-scalar realization is unconstructed; a vertical one-form leg is not that realization",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Observed scalar, breaking, photon and Yukawa targets are not supplied by the reviewed boundary/state package."
+    },
+    {
+      "row_id": "RA-E3",
+      "summary": "The declared rank-two internal tensor comparator has no weak-doublet weights; the source one-form and observed scalar realization remain separate",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Observed scalar, breaking, photon and Yukawa targets are not supplied by the reviewed boundary/state package."
+    },
+    {
+      "row_id": "RA-E4",
+      "summary": "Representation content permits additional Higgs-like states; an observed multi-doublet scalar spectrum is not established",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Observed scalar, breaking, photon and Yukawa targets are not supplied by the reviewed boundary/state package."
+    },
+    {
+      "row_id": "RA-E5",
+      "summary": "The declared conditional10 contains weak-doublet and color-triplet weights in one irrep; observed particles and their splitting remain open",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Observed scalar, breaking, photon and Yukawa targets are not supplied by the reviewed boundary/state package."
+    },
+    {
+      "row_id": "RA-E6",
+      "summary": "electroweak breaking leaves one massless photon",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Observed scalar, breaking, photon and Yukawa targets are not supplied by the reviewed boundary/state package."
+    },
+    {
+      "row_id": "RA-E7",
+      "summary": "the 16·16·H Yukawa channel is realized",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Observed scalar, breaking, photon and Yukawa targets are not supplied by the reviewed boundary/state package."
+    },
+    {
+      "row_id": "RA-F1",
+      "summary": "exactly three observed generations",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No native observed generation/count map is supplied; records and coefficient multiplicities are not physical count."
+    },
+    {
+      "row_id": "RA-F2",
+      "summary": "Low-energy representation replication is conditional; the source fundamental2+1 construction is not simple triplication",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No native observed generation/count map is supplied; records and coefficient multiplicities are not physical count."
+    },
+    {
+      "row_id": "RA-F3",
+      "summary": "three kinematic blocks are three observed generations",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No native observed generation/count map is supplied; records and coefficient multiplicities are not physical count."
+    },
+    {
+      "row_id": "RA-G1",
+      "summary": "Ambient RS-shaped sectors occur; their physical observed spin-3/2 spectrum is unresolved",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No physical RS/mirror/neutral pole or selected physical gauge spectrum follows from the reviewed local coefficient results."
+    },
+    {
+      "row_id": "RA-G2",
+      "summary": "Mirror and partner content requires a source-native effective-decoupling and physical-current realization",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No physical RS/mirror/neutral pole or selected physical gauge spectrum follows from the reviewed local coefficient results."
+    },
+    {
+      "row_id": "RA-G3",
+      "summary": "right-neutrino Majorana scale from an odd-form singlet",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No physical RS/mirror/neutral pole or selected physical gauge spectrum follows from the reviewed local coefficient results."
+    },
+    {
+      "row_id": "RA-G4",
+      "summary": "the extra U(1) is not light",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No physical RS/mirror/neutral pole or selected physical gauge spectrum follows from the reviewed local coefficient results."
+    },
+    {
+      "row_id": "LT-GR1",
+      "summary": "Einstein-Hilbert dynamics from the declared defect geometry remains to be realized on the observed base",
+      "verdict": "NEEDS",
+      "disposition": "SCOPED_EVIDENCE_APPEND",
+      "reason": "Append exact scoped evidence from selected owners; every headline, condition and trigger retained."
+    },
+    {
+      "row_id": "LT-GR1b",
+      "summary": "The selected post-Shiab ambient-curvature factorization cannot recover its observed Einstein receiver",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR2",
+      "summary": "positive cosmological-term sign",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Historical superseded record retained byte-for-byte; no evidence reminted onto this predecessor."
+    },
+    {
+      "row_id": "LT-GR2a",
+      "summary": "literal constant Lambda g is the standard comparator, not GU's intended dark-energy object",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR2b",
+      "summary": "the olive/varpi connection distortion supplies a movable equivariant dark-energy field with a possible VEV",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR2c",
+      "summary": "an independent curvature-side field equation covaries with the movable dark-energy field and reduces two unexplained field values to one",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR2d",
+      "summary": "the dark-energy VEV sign, magnitude and normalization are selected and remain stable under vacuum-energy shifts",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR2e",
+      "summary": "the built dynamic dark-energy sector yields an action-owned effective w(z) and cosmological observables",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR3",
+      "summary": "Weyl/Bach curvature-squared sector accompanies gravity",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR4",
+      "summary": "R^2 scalaron is stable",
+      "verdict": "OVER_DETERMINED",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "No trigger adjudication in this maintenance. December leading4D scalaron and cosmology statements require an exact action/sign/realization bridge to this FORK_ARTIFACT row; LC results are not absorbed. Existing back-burner assessment remains separately scoped."
+    },
+    {
+      "row_id": "LT-GR5",
+      "summary": "augmented torsion terms extend ordinary GR",
+      "verdict": "DIFFERS",
+      "disposition": "SCOPED_EVIDENCE_APPEND",
+      "reason": "Append exact scoped evidence from selected owners; every headline, condition and trigger retained."
+    },
+    {
+      "row_id": "LT-GR6",
+      "summary": "Einstein equation includes Q(B) and fermion Euler terms",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR6b",
+      "summary": "the complete bulk-plus-defect first variation closes to a ghost-free Euler system on the observed four-dimensional base",
+      "verdict": "NEEDS",
+      "disposition": "SCOPED_EVIDENCE_APPEND",
+      "reason": "Append exact scoped evidence from selected owners; every headline, condition and trigger retained."
+    },
+    {
+      "row_id": "LT-GR7",
+      "summary": "Newton scale is fixed",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR8",
+      "summary": "the selected observed gravitational theory reproduces the appropriate scoped semiclassical horizon-entropy and first-law benchmark",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR9",
+      "summary": "the selected observed gravitational theory reproduces scoped strong-field Schwarzschild/Kerr phenomenology at tested accuracy",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR10",
+      "summary": "the selected observed gravitational theory reproduces the GR PPN signature within the recorded solar-system bounds",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-GR11",
+      "summary": "the selected gravitational functional is consistent with the recorded rotation-curve functional-form benchmark",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed current/boundary/branch evidence does not supply this particular observed gravitational target or its native sign/normalization bridge."
+    },
+    {
+      "row_id": "LT-SM1",
+      "summary": "Yang-Mills kinetic term and relative normalization",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Historical superseded record retained byte-for-byte; no evidence reminted onto this predecessor."
+    },
+    {
+      "row_id": "LT-SM1a",
+      "summary": "Yang-Mills kinetic term: fundamental versus induced (the zeta_F horn)",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM1b",
+      "summary": "relative normalization of the Yang-Mills kinetic term (g_A^{-2}) and the 1-to-3 branching",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM2",
+      "summary": "gauge couplings and unification normalization",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM3",
+      "summary": "fermion kinetic vertex includes the gamma-traceless cure",
+      "verdict": "DIFFERS",
+      "disposition": "SCOPED_EVIDENCE_APPEND",
+      "reason": "Append exact scoped evidence from selected owners; every headline, condition and trigger retained."
+    },
+    {
+      "row_id": "LT-SM3b",
+      "summary": "canon spinor Shiab reconstruction and constraint-preserving T3 treated as Eric's one written Shiab",
+      "verdict": "OVER_DETERMINED",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM4",
+      "summary": "The older constructed constrained RS-type operator has a scale-relative mass coefficient; a physical spin-3/2 pole is unconstructed",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM5",
+      "summary": "Yukawa channel arises from allowed form bilinears",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM6",
+      "summary": "Higgs kinetics potential and breaking are curvature components",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM7",
+      "summary": "QCD theta and topological terms are fixed or suppressed",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Reviewed local fermion/state results do not resolve this kinetic normalization, physical pole, Yukawa, scalar or topological target."
+    },
+    {
+      "row_id": "LT-SM8",
+      "summary": "BV/BRST quotient yields a positive physical space",
+      "verdict": "NEEDS",
+      "disposition": "SCOPED_EVIDENCE_APPEND",
+      "reason": "Append exact scoped evidence from selected owners; every headline, condition and trigger retained."
+    },
+    {
+      "row_id": "AC-A1",
+      "summary": "14D degree-16 local anomaly polynomial vanishes",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-A2",
+      "summary": "irreducible order-8 gauge anomaly cancels",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-A3",
+      "summary": "mixed gauge-gravitational degree-16 terms cancel",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-A4",
+      "summary": "14D anomaly cancellation forces net bulk chirality zero",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-A5",
+      "summary": "Net bulk chirality zero does not by itself cancel the local anomaly polynomial in the declared15-content system",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-A6",
+      "summary": "no Green-Schwarz repair is needed on the kernel or available off it",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-A7",
+      "summary": "admissible content lattice has seven antisymmetric and three symmetric directions",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-B1",
+      "summary": "untwisted degree-15 spin-bordism obstruction vanishes",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-B2",
+      "summary": "gauge-twisted degree-15 bordism vanishes on the settled real horn",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-B4",
+      "summary": "KO/KSp degree-15 anomaly slots vanish",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-B5",
+      "summary": "mod-2 eta refinement has no surviving obstruction",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-C1",
+      "summary": "14D Witten-type SU(2) anomaly is absent",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-C2",
+      "summary": "4D SU(2)_L doublet count is even",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-D1",
+      "summary": "4D SU(3)^3 anomaly cancels",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-D2",
+      "summary": "4D SU(2)^2 U(1) anomaly cancels",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-D3",
+      "summary": "4D SU(3)^2 U(1) anomaly cancels",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-D4",
+      "summary": "4D U(1)_Y^3 anomaly cancels",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-D5",
+      "summary": "4D mixed gravitational-U(1) anomaly cancels",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-E1",
+      "summary": "4D global SM bordism constraints are saturated",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-F1",
+      "summary": "observed four-dimensional chirality emerges from a balanced bulk",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-F2",
+      "summary": "each native RS block is perturbatively anomaly-balanced",
+      "verdict": "SAME",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-F3",
+      "summary": "bulk anomaly inflow carries the 3-primary generation count",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-F4",
+      "summary": "spin-bordism torsion can carry a 3-primary count",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-F5",
+      "summary": "a framed/String receptacle realizes the odd count",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-G1",
+      "summary": "the Sp(64) replacement defuses the anomaly pincer on the settled horn",
+      "verdict": "OVER_DETERMINED",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Historical superseded record retained byte-for-byte; no evidence reminted onto this predecessor."
+    },
+    {
+      "row_id": "AC-G1a",
+      "summary": "the Cl(9,5) Sp(64) horn removes Nguyen's original U(128) pincer, while the Cl(7,7) split-native complex carrier is exact but its operative anomaly group and global receptacle remain unconstructed",
+      "verdict": "NEEDS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    },
+    {
+      "row_id": "AC-G2",
+      "summary": "the old gauge-octic premise is needed for the local conclusion",
+      "verdict": "DIFFERS",
+      "disposition": "UNCHANGED_IN_REVIEWED_SCOPE",
+      "reason": "Anomaly polynomial, bordism, gauge group and physical-count bridges are not computed in this currency pass; existing scoped facts and triggers retained."
+    }
+  ],
+  "affected_rows": [
+    "LT-GR1",
+    "LT-GR5",
+    "LT-GR6b",
+    "LT-SM3",
+    "LT-SM8"
+  ],
+  "matrix_mapping_status": "Eight candidates remain UNDETERMINED as required matrix updates. This ledger uses broad physical demands, not a proved P1/P2/P3 hosting bridge.",
+  "unintegrated_pending_delta_policy": "Retain prior integration cursor and every earlier pending/deferred/conflicting disposition."
+}
