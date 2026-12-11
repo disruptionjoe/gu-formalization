@@ -1,0 +1,74 @@
+{
+  "basis_revision": "aa1eb3b92812dccb05b8d47254d0de0514641753",
+  "registered_at": "2026-12-11T14:11:56.746091+00:00",
+  "authority": "Joe direct chat 2026-12-11 returning sheet and same D2 exterior",
+  "order": "due LC, then A, then B1; B2 only on supplied domain",
+  "units": [
+    {
+      "id": "lc-geometric-symbol-2026-12-11",
+      "requirement": "2PLUS1-geometric-current-tangent",
+      "program_target": "BET-2PLUS1",
+      "tier": "T2",
+      "forecast": {
+        "ESTABLISHED": 0.75,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.2
+      },
+      "statement": "Actual pointwise D2 metric principal differential is contained in the existing372 insertion tangent in coherent tensor-spin trivialization; full dynamical compensation not tested",
+      "criteria": "Derive raw and normalized symbol differential, certify noncommutative normalization and reuse exact native separator with dependencies. No shape/lower or moving-readout term called principal. Failure binds containment only.",
+      "limits": "one due LC run, no new action; completes existing24-run timebox"
+    },
+    {
+      "id": "returning-sheet-2026-12-11",
+      "requirement": "stationary-returning-crossing",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "forecast": {
+        "ESTABLISHED": 0.6,
+        "RULED OUT": 0.0,
+        "UNDETERMINED": 0.4
+      },
+      "statement": "Two disjoint certified stationary59 roots at h=1/12 connected through the owned fold",
+      "criteria": "Same bank, scales, tau and terminal center. Exact contraction tubes; fixed-h root certificate plus containment in returning tube; first-sheet root in original fixed-h tube; exact coordinate separation. Next event or root1 connection reported separately if certified, otherwise U against two-solution target.",
+      "limits": {
+        "additional_tubes": 240,
+        "trials": 600,
+        "producer_seconds": 1200,
+        "initial_step": "1/10000",
+        "max_step": "1/100",
+        "min_step": "1/1073741824",
+        "replay": "separate full replay, no producer extension",
+        "stops": [
+          "certified returning h1/12 crossing",
+          "certified next fold/constraint event",
+          "certified h1 owned root-box connection",
+          "cap or failed enclosure"
+        ],
+        "scout": "floating centers only; exact bounds are evidence"
+      }
+    },
+    {
+      "id": "exterior-corner-completion-2026-12-11",
+      "requirement": "D2-boundary-realization",
+      "program_target": "LB-CLASS",
+      "tier": "T2",
+      "forecast": {
+        "ESTABLISHED": 0.1,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.75
+      },
+      "statement": "Same D2 exterior admits a completed preserved perturbation domain with finite integrable natural-lift generators",
+      "criteria": "Full primitive fields and independent bars; background same transported homogeneous bosonic branch. Test subtraction via beta=-r rho dt wedge spectators, d beta=mu, extended potential transgression including corner; no new density. Evaluate owned complete formal order-h F2/F4/F6 concomitant on constant-lapse/affine-scale jets and Schur open tube radial tail. Distinguish formal eliminated h coefficient from exact finite-h primitive current; no nonuniform limit exchange. Full domain only E if actual full current, finiteness, integrability and preservation proved. Otherwise U with exact current/remainder object; R only if exact full obstruction proved in declared class.",
+      "limits": "New authorization PartB cap2, wave1 only initially, no reset prior2waves. Wave2 only on domain. Keep all compact-base-supported basic metric variations; no ambient-compact metric shortcut; connection/fermion test-core variations compact on finite charts, unrestricted transmitted common jets. No unproved falloff, positivity or second realization."
+    }
+  ],
+  "controls": [
+    "raw/normalized derivative finite noncommuting matrices",
+    "prior native separator pinned",
+    "scalar fold two roots, shifted containment/insufficient separation rejection",
+    "parent terminal/tau/hash/radius corruption and derivative sign controls",
+    "full F2/F4/F6 derivative-order control",
+    "corner orientation and transgression curl"
+  ],
+  "cost": "Same action and transmission realization; radial potential is representative of already-subtracted exact density, no additional physical datum. Auxiliary continuation norm unchanged; no physical adoption."
+}

@@ -6399,6 +6399,114 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; this same conditional boundary realization"
       }
+    },
+    {
+      "id": "lc-geometric-symbol-2026-12-11",
+      "kind": "prospective",
+      "requirement": "2PLUS1-geometric-current-tangent",
+      "attempt_id": "lc-geometric-symbol-2026-12-11",
+      "source": "lab/process/returning-exterior-preregistration.json",
+      "recorded_at": "2026-12-11T14:11:56.746091+00:00",
+      "registered_at": "2026-12-11T14:11:56.746091+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-geometric-symbol-2026-12-11.md",
+      "statement": "Actual pointwise D2 metric principal differential is contained in the existing372 insertion tangent in coherent tensor-spin trivialization; full dynamical compensation not tested",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Actual pointwise D2 metric principal differential is contained in the existing372 insertion tangent in coherent tensor-spin trivialization; full dynamical compensation not tested",
+        "provenance": {
+          "type": "lead prospective judgment after owner inspection, before exact checks",
+          "ref": "lab/process/returning-exterior-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same conditional class only; no GU posterior"
+      }
+    },
+    {
+      "id": "returning-sheet-2026-12-11",
+      "kind": "prospective",
+      "requirement": "stationary-returning-crossing",
+      "attempt_id": "returning-sheet-2026-12-11",
+      "source": "lab/process/returning-exterior-preregistration.json",
+      "recorded_at": "2026-12-11T14:11:56.746091+00:00",
+      "registered_at": "2026-12-11T14:11:56.746091+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/returning-sheet-2026-12-11.md",
+      "statement": "Two disjoint certified stationary59 roots at h=1/12 connected through the owned fold",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Two disjoint certified stationary59 roots at h=1/12 connected through the owned fold",
+        "provenance": {
+          "type": "lead prospective judgment after owner inspection, before exact checks",
+          "ref": "lab/process/returning-exterior-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same conditional class only; no GU posterior"
+      }
+    },
+    {
+      "id": "exterior-corner-completion-2026-12-11",
+      "kind": "prospective",
+      "requirement": "D2-boundary-realization",
+      "attempt_id": "exterior-corner-completion-2026-12-11",
+      "source": "lab/process/returning-exterior-preregistration.json",
+      "recorded_at": "2026-12-11T14:11:56.746091+00:00",
+      "registered_at": "2026-12-11T14:11:56.746091+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 3,
+      "result_ref": "explorations/conditional-build/exterior-corner-completion-2026-12-11.md",
+      "statement": "Same D2 exterior admits a completed preserved perturbation domain with finite integrable natural-lift generators",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.75
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Same D2 exterior admits a completed preserved perturbation domain with finite integrable natural-lift generators",
+        "provenance": {
+          "type": "lead prospective judgment after owner inspection, before exact checks",
+          "ref": "lab/process/returning-exterior-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same conditional class only; no GU posterior"
+      }
     }
   ],
   "abandoned_attempts": [],
