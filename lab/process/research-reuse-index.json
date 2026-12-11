@@ -10371,6 +10371,42 @@
           "owner_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "d2-boundary-realization-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "tested_statement": "Conditional internal transmission flux cancellation ESTABLISHED; full D2 boundary realization, generators and reduced signature UNDETERMINED pending exterior completion.",
+      "signature": {
+        "object": "d2-boundary-realization-2026-12-11",
+        "carrier": "D2 full primitive interface traces",
+        "convention": "Held K95; no physical adoption",
+        "class": "One transported transmission attempt",
+        "premises": [
+          "lab/process/d2-boundary-postfold-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/d2-boundary-postfold-preregistration.json"
+      ],
+      "control_refs": [
+        "explorations/conditional-build/d2-boundary-realization-2026-12-11.md"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Conditional internal transmission flux cancellation ESTABLISHED; full D2 boundary realization, generators and reduced signature UNDETERMINED pending exterior completion.",
+      "owner_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Exterior completion unprovided",
+          "owner_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md"
+        }
+      ]
     }
   ]
 }

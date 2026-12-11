@@ -91,7 +91,9 @@ program_focus:
       physical_adoption: false
       criteria_and_cost: lab/process/d2-boundary-postfold-preregistration.json
       result: explorations/conditional-build/d2-boundary-realization-2026-12-11.md
-      status: registered_single_transmission_attempt
+      status: transmission_attempt_exterior_completion_undetermined
+      boundary_construction_waves_used: 1
+      completed_generator_classifications: 0
     status: E2_cap_closed_full_realization_undetermined
     scope: D/E only, LB-CLASS physical-state requirements, held GU* K95
     candidate_family: S_w[q] + S_F[q,barChi,Chi] from docs/gu-action-reconstruction-2026-12-03.md section 2
