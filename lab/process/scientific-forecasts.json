@@ -1601,9 +1601,27 @@
       "scope": "First registered exact fully nonlinear diagonal shear residual in the owned leading4D action; linear roll and arbitrary residual margin reused."
     },
     "D2-boundary-realization": {
-      "reported_attempt_ids": [],
+      "reported_attempt_ids": [
+        "exterior-corner-completion-2026-12-11"
+      ],
       "historical_total": null,
       "scope": "Registered attempts at declared conditional boundary realization; no physical choice count."
+    },
+    "2PLUS1-geometric-current-tangent": {
+      "reported_attempt_ids": [
+        "lc-geometric-symbol-2026-12-11"
+      ],
+      "historical_total": null,
+      "count_ceiling": "reported registered attempts only",
+      "missingness": "No undocumented historical attempts inferred."
+    },
+    "stationary-returning-crossing": {
+      "reported_attempt_ids": [
+        "returning-sheet-2026-12-11"
+      ],
+      "historical_total": null,
+      "count_ceiling": "reported registered attempts only",
+      "missingness": "No undocumented historical attempts inferred."
     }
   },
   "entries": [
