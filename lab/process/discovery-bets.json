@@ -1474,6 +1474,79 @@
         "scientific_credit": 0,
         "criteria_change": "none; existing question, first discriminator and kill retained"
       }
+    },
+    {
+      "id": "BET-TWO-SHEET-FERMION",
+      "question": "At the two certified W2 K95 real59 stationary solutions at h=1/12, does the full same-frame frozen fermion time generator have different certified exponentially growing sectors, and can changing between these two backgrounds remove finite-rate exponential growth in this declared frozen class?",
+      "target_row": "X-P1-P2-P3",
+      "start_pointer": "explorations/conditional-build/returning-sheet-2026-12-11.md",
+      "owned_inputs": [
+        "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md",
+        "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md",
+        "explorations/conditional-build/source-action-dynamics-and-continuation-2026-11-25.md",
+        "lab/process/source-action-deep-coefficients.json",
+        "lab/process/returning-sheet-certificates.json",
+        "tests/program-focus/source_action_deep_geometry.py",
+        "tests/program-focus/source_action_deep_algebra.py",
+        "tests/program-focus/source_action_homogeneous_probe.py"
+      ],
+      "declared_class": "SPECULATIVE diagnostic of the existing W2 SE=-1/2 full-U K95 fermion operator on the two fixed h=1/12 root boxes. Full15x128 complex coefficient carrier; inherited rational frame at p=(0,eta), fixed observed timelike covector eta-dual to the inherited horizontal time axis. Freeze coefficients in that same frame and set non-time derivative covectors to zero. No new background, time-axis scan, projection, state law, boundary law or norm. This frozen ODE is a comparator, not a demonstrated invariant sector of the curved PDE.",
+      "first_discriminator": "Authenticate both root-box/basis maps and the rational-to-orthonormal frame transport using existing owners. Assemble the entire D_rep at each root, including B on spinor and one-form indices and the complete linear V(T), not merely gamma^a T_a or the leading T1 term. Form A0*d_t chi+C_i*chi=0 and L_i=-A0^{-1}C_i in the original variables. If F/R are used, retain the lower remainder and compare normalized time generators by the proved field similarity, never raw left/right operator spectra. Publish assembly, root-uncertainty propagation, spectral criteria and forecast before computation; stop if a needed map cannot be authenticated.",
+      "success_criteria": "ESTABLISHED only for certified eigenvalue enclosures or exact invariant-block arguments valid over each entire root box. Count positive-real-part eigenvalues with algebraic multiplicity and report unresolved imaginary-axis cases. A spectrum without positive real parts establishes only no exponential growth in this frozen class; boundedness additionally needs certified semisimplicity of imaginary-axis eigenvalues. No decimal eigensolver output alone is a certificate.",
+      "kill_criterion": "The hypothesis that switching between these two backgrounds removes frozen finite-rate exponential growth is RULED OUT in this class if a positive-real-part eigenvalue is certified on each root box. If neither grows, close the presumed-growth premise for this class; do not invent another sector. If only one grows, record background dependence at this frozen scope and stop the comparison. An unauthenticated operator/frame map or unresolved spectral enclosure is UNDETERMINED, with the missing object named; no alternative frame, completion or third background chosen after results.",
+      "lane_B_rederivation": "Prove the same W2 operator/background map and a domain on which the frozen calculation transfers to actual coupled solution evolution, including metric/connection backreaction, conserved current and boundary control; then quantify a structural C95 subfamily and its P1/P2/P3 hosting bridge under normal B review. No frozen rate, stationary Jacobian or coefficient readout moves a matrix or ledger row by itself.",
+      "why_lane_C": "Background dependence of lower-order growth is a mechanism hypothesis on an existing conditional candidate. The full frozen comparison is not a necessity theorem for class C or a physical stability test.",
+      "speculative_scope": "SPECULATIVE; zero adopted physical choices. Structural negative principal directions are a separate obstruction and are not removed by a favorable lower-order frozen spectrum. The earlier rate about0.735 belongs to its own operator/background and is not transplanted here. W2 is not D2 or the printed equation.",
+      "status": "active",
+      "runs_used": 0,
+      "zero_delta_streak": 0,
+      "time_box_runs": 24,
+      "authorized_by": "joe_direct_chat_2026_12_11_yes_fill_third_slot_preserve_active_bets; remaining third slot from Joe2026-12-11 LC-refill authorization",
+      "registration_ref": "lab/process/discovery-bets.json#BET-TWO-SHEET-FERMION",
+      "result": {},
+      "forecast_timing": "Registration is process only, not a scientific test or scored forecast. Register each actual test and its criteria before assembly or spectral computation.",
+      "routing_note": "SPECULATIVE lane C; source-native comparator routing applies. No SOURCE claim, no lane-B absorption without re-derivation, no cap reset and no reopening of stationary continuation or D2 exterior.",
+      "selection_record": {
+        "date": "2026-12-11",
+        "basis_commit": "09cd074d306d517764c1b6d25712ce5f3daea9fe",
+        "reason": "Two certified disjoint roots plus the owned general connection-to-fermion map provide a fixed finite comparison with useful outcomes. A surviving growing mode on both rejects this background-switch mechanism in its frozen class; a difference directs attention to lower-order background dependence. Assembly and certification are uncomputed, not pre-certified cheap. This sharpens the previously deferred second-solution idea without the already-defeated identical-diagnostics kill.",
+        "changed_discriminator": "The returning h=1/12 root box and connection through the fold permit a same-coupling two-background test. This is a new question, not a restart of an exhausted bet or further continuation.",
+        "readiness_limit": "Owned operator grammar, full V(a) formula, basis and root boxes are available. Full1920 assembly, convention transport and certified spectra remain work; no promised one-run completion or physical-domain ownership.",
+        "runners_up": [
+          {
+            "candidate": "Two-ended preparation versus binding",
+            "disposition": "defer",
+            "reason": "Fixed-past moment-kernel controls already owned; a new native admitted intervention/selector map is not supplied. Avoid endpoint variants that repeat them."
+          },
+          {
+            "candidate": "Resonance arithmetic to dynamics",
+            "disposition": "defer",
+            "reason": "No fixed normalized comparison isolates orbit spacing from polarization, amplitude and forcing; arithmetic alone cannot establish a dynamical hierarchy."
+          },
+          {
+            "candidate": "Two-time compatibility",
+            "disposition": "defer",
+            "reason": "Prior triage names the missing second evolution law and common data domain; no new owner supplies them."
+          },
+          {
+            "candidate": "Finite-coupling D2 exterior",
+            "disposition": "exclude",
+            "reason": "Capped main-lane work cannot be relabeled as a bet; separate existing authority is not spent here."
+          },
+          {
+            "candidate": "Stationary59 Morse/Hessian comparison",
+            "disposition": "decline",
+            "reason": "Stationary Jacobian is not a variational Hessian; the owned invariant trace divergence already warns against differentiating a restricted constant action density."
+          },
+          {
+            "candidate": "Joint witness and positive amalgamation",
+            "disposition": "retain existing",
+            "reason": "Already active, distinct and unchanged; do not duplicate them."
+          }
+        ],
+        "duplicate_check": "Read prior reconciliation, drift followup, interpretive triage, returning-sheet and full operator owners; searched discovery registry and December11 process/result notes for this two-sheet fermion comparison. No matching registered test found in that reviewed scope; not an exhaustive corpus absence claim.",
+        "selection_effect": "Third previously authorized slot now filled; three active bets at0/24. Existing most-remaining-time-box rule and readiness tie judgment unchanged. No scientific or LC slot run, no automatic priority for this bet."
+      }
     }
   ],
   "closed_bets": [
