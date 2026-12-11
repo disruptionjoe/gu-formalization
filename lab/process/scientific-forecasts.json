@@ -6363,6 +6363,42 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; scoped construction/continuation diagnostic"
       }
+    },
+    {
+      "id": "d2-exterior-normalization-2026-12-11",
+      "kind": "prospective",
+      "requirement": "D2-boundary-realization",
+      "attempt_id": "d2-exterior-normalization-2026-12-11",
+      "source": "lab/process/d2-exterior-preregistration.json",
+      "recorded_at": "2026-12-11T13:51:11.495057+00:00",
+      "registered_at": "2026-12-11T13:51:11.495057+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/d2-exterior-normalization-2026-12-11.md",
+      "statement": "Exterior completion with finite differentiable full-field phase space/generators on stated class",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.8
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Exterior completion with finite differentiable full-field phase space/generators on stated class",
+        "provenance": {
+          "type": "Analytic planning and owner inspection before exact probe; not a blind forecast of inherited volume or coefficient facts.",
+          "ref": "lab/process/d2-exterior-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; this same conditional boundary realization"
+      }
     }
   ],
   "abandoned_attempts": [],

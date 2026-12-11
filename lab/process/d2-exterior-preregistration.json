@@ -1,0 +1,38 @@
+{
+  "id": "d2-exterior-normalization-2026-12-11",
+  "registered_at": "2026-12-11T13:51:11.495057+00:00",
+  "basis_revision": "f6a583ffecc6fdf96ca929cebcea248a6f1c48cd",
+  "authority": "Joe Go continuing exterior of the single Dec11 D2 transmission realization",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "wave": "boundary-construction2/3, not D3 or a new action",
+  "class": "Same normalized own-wedge+independent-bar D2; flat base stationary branch at sufficiently small positive h=1/kappa, homogeneous associated cover for bosonic tensors, same native density and natural-lift embeddings. Zero matter branch does not assert global nonzero spinor domain.",
+  "test": [
+    "Transport inherited own-wedge homogeneous branch through identical interfaces; preserve original branch/action distinctions.",
+    "Use exact native density and owned leading ell(h)=2115h/16+O(h3) to test absolute full-fibre integral. Do not infer no phase space from divergence.",
+    "Test additive Lrel=L_D-ell(h)mu on finite regulators: all primitive variations, natural transport, boundary and corners; no determinant multiplier or fitted coefficient.",
+    "Check corner variation for time translation and temporal dilation using their exact natural lifts and full measure invariance.",
+    "State convergence obligations for basic metric perturbations; compact support in base is not ambient compact support. No metric deletion or guessed decay."
+  ],
+  "cost": "Exterior specification of same identity transmission; branch scalar normalization is fixed by owned branch, not independent fitted number. No physical adoption. No falloff/countercharge or new state law selected by this test.",
+  "forecast": {
+    "ESTABLISHED": 0.1,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.8
+  },
+  "forecast_provenance": "Analytic planning and owner inspection before exact probe; not a blind forecast of inherited volume or coefficient facts.",
+  "outcomes": {
+    "ESTABLISHED": "Exterior completion with finite differentiable full-field phase space/generators on stated class",
+    "RULED OUT": "Explicit incompatibility of this selected exterior completion in the declared class, not merely infinite background action",
+    "UNDETERMINED": "Only normalization/interface/asymptotic pieces obtained; exact missing current/domain estimate named"
+  },
+  "controls": [
+    "native n3/n4 congruence Jacobian vs determinant weight",
+    "full natural lift divergence including base",
+    "fixed-domain field-independent subtraction vs field-dependent/multiplicative mutations",
+    "moving embedding Maurer-Cartan and oriented corner sign",
+    "two-dimensional orbit chart direct calculation, trivial commuting-translation control",
+    "owned source hashes and exact native scalar arithmetic"
+  ],
+  "stop": "One bounded wave; preserve actual equations and new corner term, no repeated residue census or unauthorized alternative. Full primitive Hessian convergence, if not computed, is explicitly owned-uncomputed."
+}
