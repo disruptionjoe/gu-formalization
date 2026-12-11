@@ -3,8 +3,8 @@ title: "Session-agent card: one-screen quickstart. GUIDANCE, NOT OBLIGATIONS."
 status: process
 doc_type: context-card
 created: 2026-08-10
-updated: 2026-12-08
-refresh_authority: "Joe direct chat 2026-12-08 governance currency audit; pointers/history labels only"
+updated: 2026-12-11
+refresh_authority: "Joe direct chat 2026-12-11 process-efficiency directive; forward guidance pointer"
 maintenance: "Keep under ~70 lines. Guidance voice ('worth doing'), never requirement voice ('must'),
   except where a rule is ratified elsewhere — this card only points at those. Posture ratified by Joe
   (direct chat 2026-08-10): prefer in-path guidance over hard requirements; hard-require only what a
@@ -31,6 +31,8 @@ Everything below is **useful next-step guidance, not obligation**. Start with `A
   novelty** (exact-match missed paraphrased prior art once); read the hits and say what is new relative to them
 - Homonym table: `lab/process/NAMES.md` — ten seconds there beats collision #9
 - Correction index (machine-readable): `lab/process/correction-registry.yaml`
+
+For unresolved work, the existing [operational dependency guidance](../methods/research-reuse-and-calibration.md#operational-dependency-wording-joe-direction-2026-12-11) separates owned-but-uncomputed terms, missing bridges, unselected data and scoped execution limits without changing scientific outcomes.
 
 ## Typed handoff — when one wave consumes another
 

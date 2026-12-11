@@ -169,3 +169,30 @@ Lens/persona panels, including50-lens simulations and Condorcet rankings, are co
 Load-bearing results state dependence on kappa, branch, witness, regulator and tested domain, and whether the actual diagnostic could detect the proposed effect. Exact nullity has no sampling-power claim; uncomputed terms have no detection power. Publication-bound certificates require an independently written implementation or different CAS for named key checks. Declare shared equations/data, implementation independence, coverage gaps and agreement; do not call reused producer code independent. No outside review is a resolution path.
 
 Validation/view: `python3 scripts/scientific_forecasts.py --check` and `--write-view`. Changes to science remain governed by normal tiers; this process adds no scientific counter credit.
+
+
+## Operational dependency wording (Joe direction, 2026-12-11)
+
+Keep scientific ESTABLISHED / RULED OUT / UNDETERMINED unchanged. In existing
+missing-object, dependency, next-condition or continuation fields, describe the
+actual situation and next action in plain text. These are explanations, not new
+statuses, permission, priority or automatic stop predicates. Apply to new work;
+do not rewrite historical results.
+
+| Situation actually supported by evidence | Next action within existing authority |
+|---|---|
+| Owned equation or contraction, not yet computed | Compute the named term. |
+| Two owned constructions, bridge not proved | Test the specified bridge. |
+| Candidate datum not selected | Resolve the required choice through the existing authorized route; a candidate is not an adoption. |
+| Required object not supplied | Specify the construction obligation and its owner. |
+| Packet cap exhausted | Preserve its outcome and use the existing selection route; do not reset the cap. |
+| Proved exact write-footprint overlap | Serialize or isolate that footprint; continue separable work. |
+
+If more than one applies, name each affected obligation. If the situation is
+unclear, say what must be read or established; do not classify by keywords.
+Use an explicit `missing_object` field or table column when that accurately
+names a missing object. A repeated mention is not a causal-blocker count.
+For a resumed comparison, keep the previous comparison pointer, what changed,
+the conclusion that change could affect, and whether the incumbent still wins
+(or why that judgment remains unresolved) in the existing continuation record.
+Reuse unchanged evidence; retain the existing divergence/convergence and cadence.
