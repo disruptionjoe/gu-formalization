@@ -16,6 +16,14 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-11 — exterior-corner-completion-2026-12-11
+
+[Result](explorations/conditional-build/exterior-corner-completion-2026-12-11.md): ESTABLISHED radial-chart cancellation of subtraction curl and formal metric-current divergent tail; exact primitive exterior domain UNDETERMINED. Exact replay and internal T2 review; forecast UNDETERMINED. Regular341→342; One bounded LB-CLASS wave; bets unchanged. No SOURCE, ledger verdict, grade, priority or physical adoption change.
+
+## 2026-12-11 — returning-sheet-2026-12-11
+
+[Result](explorations/conditional-build/returning-sheet-2026-12-11.md): Returning-sheet fixed-h root and connected nonuniqueness tested with exact tubes; scope W2 real59 only. Exact replay and internal T2 review; forecast ESTABLISHED. Regular340→341; One bounded LB-CLASS wave; bets unchanged. No SOURCE, ledger verdict, grade, priority or physical adoption change.
+
 ## 2026-12-11 — lc-geometric-symbol-2026-12-11
 
 [Result](explorations/conditional-build/lc-geometric-symbol-2026-12-11.md): ESTABLISHED actual D2 metric principal tangent containment in existing insertion image; full coupled response UNDETERMINED. Exact replay and internal T2 review; forecast ESTABLISHED. Regular339→340; BET-2PLUS1 23→24, time box closed without physical verdict; LB unchanged. No SOURCE, ledger verdict, grade, priority or physical adoption change.

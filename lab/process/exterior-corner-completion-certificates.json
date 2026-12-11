@@ -1,0 +1,29 @@
+{
+  "outcome": "UNDETERMINED",
+  "checks": [
+    "primitive_density",
+    "translation_transgression_cancels",
+    "dilation_transgression_cancels",
+    "corner_curl_opposite",
+    "omitted_corner_nonzero",
+    "higher_derivative_current_zero_order2",
+    "higher_derivative_current_zero_order3",
+    "full_Schur_inverse",
+    "tail_linear_coefficient",
+    "spectator_S_positive_definite",
+    "spectator_inverse_diagonal_margin",
+    "open_tube_lower_bound_arithmetic",
+    "nonuniform_h_countercontrol"
+  ],
+  "dependencies": {
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "explorations/conditional-build/d2-exterior-normalization-2026-12-11.md": "a441e799cb062ca32f79cfdc553261e8e030195c41ff5d58d1b6551c14e561cd",
+    "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md": "ec041ce7259a111946f96a59267aa80e82a7115f6ca08f677dd0ed4caf5f4eac",
+    "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md": "8d97b959ddc11303378bf367acbe3ff971e6fffdc94e8dca40e1b0216cd2cc39",
+    "lab/process/returning-exterior-preregistration.json": "fda4a51a1193e3f526bc14687ca5f9e8443cc34b6d5c521eb397e4f13e3696b5",
+    "tests/program-focus/exterior_corner_completion_probe.py": "08e12bd68ed29988508ef0e43f3298cc1e6b4d311b527a6743d16b9052e30303"
+  },
+  "corner": "existing subtraction admits zero-curl radial-chart transgression; not unique global corner law",
+  "formal_tail": "omega_h=99h rho/4*(Sinv_ii+(wTSinvw-1)/r^2); integral grows linearly",
+  "ceiling": "Full primitive finite-h current/remainder, on-shell tangent domain and global corner patching uncomputed; no phase-space exclusion"
+}
