@@ -1,0 +1,46 @@
+{
+  "id": "stationary-radius-2026-12-11",
+  "registered_at": "2026-12-11T08:44:19.158796+00:00",
+  "basis_revision": "85cde4df3ae62f6f1613e5c0a59ee34c8fcf735a",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "authority": "Joe consider note 2026-12-11 Option A adapted, one diagnostic wave; no order or caps changed",
+  "statement": "Specialize the owned analytic-majorant certificate to the fixed W2 symmetry59 polynomial and separate rigorous radius information from finite-series scouts.",
+  "class_covered": "Existing W2 K95 invariant stationary germ t+hS+hKt+hN(t,t)=0, t(0)=0; exact source-action-deep-coefficients.json; native coefficient sup norm and its complexification; no new action, boundary or state.",
+  "fixed_choices": {
+    "norm": "unweighted coordinate l-infinity on the existing59 rational basis; auxiliary, not energy",
+    "series_order": 32,
+    "series_wall_seconds_per_pass": 120,
+    "scout": "same-parity sup-coefficient ratios; any extrapolation labeled non-certificate",
+    "upper_bound_attempt": "Exact scalar/invariant subsystem or sign/singularity certificate if supplied by frozen polynomial; no new branch census or fitted coordinate weights",
+    "stop": "one wave at certified bracket, obstruction, or exact named missing upper-bound certificate"
+  },
+  "tests": [
+    "Compute exact s=max|S|, k=max output absolute row sum K, n=max output absolute symmetric coefficient sum N. Apply existing majorant radius.",
+    "Generate exact Taylor coefficients t1=-S and tr=-K t(r-1)-sum N(ta,tb) with a+b=r-1 through32; independently verify polynomial convolution and controls.",
+    "Report coefficient scouts without inferring finite radius; attempt exact invariant subsystem/sign certificate only.",
+    "Place h=1/12 and1 only when a certificate permits; no transfer from forced John pole.",
+    "Distinguish finite Taylor disk from real-axis continuation and source-endpoint mismatch."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Rigorous instantiated lower bound; any upper certificate, unit-disk coverage and continuation are separately stated.",
+    "RULED OUT": "Only a separately certified tested-class real-axis continuation obstruction, requiring T1 acceptance before promotion.",
+    "UNDETERMINED": "Unable to certify even the quantitative lower bound from frozen owner."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.88,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.12
+  },
+  "forecast_mapping": "Operational three-state aggregation of Joe four-way certificate outcomes; not a probability that the theory or physical branch exists. Upper obstruction has separate acceptance.",
+  "joe_four_way_forecast": {
+    "certified_singularity_modulus_less_than_one": 0.4,
+    "lower_bound_only": 0.4,
+    "taylor_branch_analytic_on_unit_disk_certified": 0.08,
+    "other_undetermined": 0.12
+  },
+  "forecast_interpretation": "Disjoint operational categories: certified singularity first; else certified unit-disk coverage; else lower bound only; else U. This clarifies analytic-through1 as unit-disk coverage for the radius question, not arbitrary path continuation.",
+  "choice_budget_change": 0,
+  "accounting": "Regular328->329; LB201->202; bets and all packet caps unchanged.",
+  "reuse": "Existing majorant theorem and216->59 closure, no reproof/replay; new output concrete bounds and exact high-order series. Related analytic-forced problem is different."
+}

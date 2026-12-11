@@ -5894,6 +5894,55 @@
       },
       "attempt_scope": "First local state-space graph classification for this triangular lift; mean-preparation trajectory formula and formal modulation are separate prior attempts.",
       "resolution_scope": "Leading triangular coefficient model only; no physical/SOURCE posterior."
+    },
+    {
+      "id": "stationary-radius-2026-12-11",
+      "kind": "prospective",
+      "requirement": "stationary-analytic-radius",
+      "attempt_id": "stationary-radius-2026-12-11",
+      "source": "lab/process/stationary-radius-preregistration.json",
+      "recorded_at": "2026-12-11T08:44:19.158796+00:00",
+      "registered_at": "2026-12-11T08:44:19.158796+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/stationary-radius-2026-12-11.md",
+      "statement": "Specialize the owned analytic-majorant certificate to the fixed W2 symmetry59 polynomial and separate rigorous radius information from finite-series scouts.",
+      "condition": "Existing W2 K95 invariant stationary germ t+hS+hKt+hN(t,t)=0, t(0)=0; exact source-action-deep-coefficients.json; native coefficient sup norm and its complexification; no new action, boundary or state.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.88,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.12
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Specialize the owned analytic-majorant certificate to the fixed W2 symmetry59 polynomial and separate rigorous radius information from finite-series scouts.",
+        "provenance": {
+          "type": "Joe rough panel estimates, pre-execution; operational aggregation and categories clarified in preregistration",
+          "ref": "lab/process/stationary-radius-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First quantitative-radius diagnostic for this germ; existing local-existence and numerical-continuation attempts are acknowledged separately, not reset.",
+      "resolution_scope": "Fixed W2 stationary polynomial only, no SOURCE/physics posterior.",
+      "subforecast": {
+        "probabilities": {
+          "certified_singularity_modulus_less_than_one": 0.4,
+          "lower_bound_only": 0.4,
+          "taylor_branch_analytic_on_unit_disk_certified": 0.08,
+          "other_undetermined": 0.12
+        },
+        "actual_outcome": null,
+        "brier_score": null
+      }
     }
   ],
   "abandoned_attempts": [],
