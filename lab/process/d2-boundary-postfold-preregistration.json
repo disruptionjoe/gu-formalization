@@ -1,0 +1,66 @@
+{
+  "id": "d2-boundary-postfold-2026-12-11",
+  "basis_revision": "1cd54cf547b4f584286273f7a496432242927fe6",
+  "registered_at": "2026-12-11T13:25:01.900953+00:00",
+  "authority": "joe_direct_chat_2026_12_11_D2_boundary_realization_and_postfold_go",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "A": {
+    "criteria_order": [
+      "Differentiable full natural-lift generators",
+      "Fewest/smallest supplied choices",
+      "No generator deletion or zero-trace shortcut",
+      "Stationary branch control",
+      "No positivity presupposed"
+    ],
+    "candidate_comparison": "Moving material fixed traces vs moving full transmission vs compensating edge phase space. Transmission is selected for a single conditional attempt: local common nonzero traces and identical D2 density on both sides; completeness must be tested, not presumed. No second realization authorized.",
+    "selected": "Natural-lift transported interface, identical finite jets of all D2 primitives on each side, opposite normals and corner orientations. No replacement measure. At the outside of the paired patches no boundary law is silently supplied.",
+    "cost": "One conditional realization with embedding transport, full-jet matching and oriented corner convention as specification groups. Exterior completion remains an explicit construction obligation. Functional data, no proved minimum or independent count; old 1886484600 chart dimension not transferred. No physical adoption, no new action/state/norm.",
+    "epsilon": "Literal existing SF has no independent epsilon argument. No epsilon dressing is added; bosonic epsilon variation retained; no coupled epsilon Ward identity presumed.",
+    "forecast": {
+      "ESTABLISHED": 0.15,
+      "RULED OUT": 0.05,
+      "UNDETERMINED": 0.8
+    },
+    "outcomes": {
+      "ESTABLISHED": "Complete differentiable realization and full tilt/trace classification with reduced form in declared class",
+      "RULED OUT": "Explicit incompatible identity in this one realization only",
+      "UNDETERMINED": "Exact required realization or canonical object cannot yet be built; retain any local cancellation and name gap"
+    },
+    "stop": "If interface cancellation leaves exterior completion unprovided, stop there, no invented closure/second realization or free-trace shortcut. Up to3 waves, no D/E cap reset."
+  },
+  "B": {
+    "class": "Same W2 K95 real59 germ inside invariant216, exact S/K/N tensors and existing dyadic sup norm; real curve not complex radius, not physical Hamiltonian constraint chain.",
+    "method": "Rational pseudoarclength hyperplanes. Start inside existing certified postfold chart; tangent covector from exact chart derivative rounded to rational, normalized by max component, fixed per bounded chart. Augmented60x60 contraction tubes with transverse sup radius; overlap containment/identity at fixed hyperplane. Track h derivative with outward Arb solve; isolated augmented stationary fold allowed if connected and distinct from prior fold.",
+    "bounds": {
+      "producer_seconds": 1200,
+      "max_accepted": 160,
+      "max_trials": 400,
+      "initial_step": "1/10000",
+      "max_step": "1/100",
+      "min_step": "1/1073741824",
+      "max_newton": 8,
+      "decimal_rounding": 40,
+      "interval_bits": 256
+    },
+    "stop": "Next certified stationary event/constraint-factor zero or certified h1 root connection; otherwise partial connected segment plus named failed enclosure at fixed budget. No census of other branches.",
+    "diagnostics": "D_tF via hprime and chart invertibility; two owned scalar constraint factors (not full M_N); exact stored printed receiver polynomial with rigorous interval range.",
+    "forecast": {
+      "ESTABLISHED": 0.45,
+      "RULED OUT": 0.0,
+      "UNDETERMINED": 0.55
+    },
+    "outcomes": {
+      "ESTABLISHED": "New event connected to prior germ with coverage, or certified connection to owned kappa1 root box.",
+      "RULED OUT": "Not used in this T2 continuation diagnostic",
+      "UNDETERMINED": "No target certified within bounded run; preserve certified partial path and exact failed estimate."
+    },
+    "controls": [
+      "Scalar fold and positive/negative continuation",
+      "Exact Jacobian finite differences",
+      "Shared-slice overlap and corrupted certificate rejection",
+      "Native source hashes",
+      "Interval receiver and constraint diagnostics"
+    ]
+  }
+}

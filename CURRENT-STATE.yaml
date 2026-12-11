@@ -82,6 +82,16 @@ program_focus:
     categories, path-integral or anomaly-inflow arguments) or move to another cell.
   conditional_construction_exception:
     authority: joe_direct_chat_2026_12_08_scoped_DE_exception_go
+    boundary_realization_extension:
+      authority: joe_direct_chat_2026_12_11_D2_boundary_realization_and_postfold_go
+      scope: One conditional differentiable boundary realization of the existing D2 candidate; no second action, state law or norm.
+      max_realizations: 1
+      generator_wave_cap: 3
+      existing_caps_reset: false
+      physical_adoption: false
+      criteria_and_cost: lab/process/d2-boundary-postfold-preregistration.json
+      result: explorations/conditional-build/d2-boundary-realization-2026-12-11.md
+      status: registered_single_transmission_attempt
     status: E2_cap_closed_full_realization_undetermined
     scope: D/E only, LB-CLASS physical-state requirements, held GU* K95
     candidate_family: S_w[q] + S_F[q,barChi,Chi] from docs/gu-action-reconstruction-2026-12-03.md section 2

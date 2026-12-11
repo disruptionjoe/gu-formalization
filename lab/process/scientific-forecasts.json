@@ -1599,6 +1599,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First registered exact fully nonlinear diagonal shear residual in the owned leading4D action; linear roll and arbitrary residual margin reused."
+    },
+    "D2-boundary-realization": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "Registered attempts at declared conditional boundary realization; no physical choice count."
     }
   },
   "entries": [
@@ -6285,6 +6290,78 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; LC equation diagnostic only"
+      }
+    },
+    {
+      "id": "d2-boundary-realization-2026-12-11",
+      "kind": "prospective",
+      "requirement": "D2-boundary-realization",
+      "attempt_id": "d2-boundary-realization-2026-12-11",
+      "source": "lab/process/d2-boundary-postfold-preregistration.json",
+      "recorded_at": "2026-12-11T13:25:01.900953+00:00",
+      "registered_at": "2026-12-11T13:25:01.900953+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "statement": "Complete differentiable realization and full tilt/trace classification with reduced form in declared class",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.8
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Complete differentiable realization and full tilt/trace classification with reduced form in declared class",
+        "provenance": {
+          "type": "prospective before computation; owner and candidate inspection only",
+          "ref": "lab/process/d2-boundary-postfold-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; scoped construction/continuation diagnostic"
+      }
+    },
+    {
+      "id": "stationary-postfold-2026-12-11",
+      "kind": "prospective",
+      "requirement": "stationary-real-continuation",
+      "attempt_id": "stationary-postfold-2026-12-11",
+      "source": "lab/process/d2-boundary-postfold-preregistration.json",
+      "recorded_at": "2026-12-11T13:25:01.900953+00:00",
+      "registered_at": "2026-12-11T13:25:01.900953+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 4,
+      "result_ref": "explorations/conditional-build/stationary-postfold-2026-12-11.md",
+      "statement": "New event connected to prior germ with coverage, or certified connection to owned kappa1 root box.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.55
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "New event connected to prior germ with coverage, or certified connection to owned kappa1 root box.",
+        "provenance": {
+          "type": "prospective before computation; owner and candidate inspection only",
+          "ref": "lab/process/d2-boundary-postfold-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; scoped construction/continuation diagnostic"
       }
     }
   ],

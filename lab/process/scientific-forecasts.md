@@ -86,11 +86,12 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |printed-lattice-evolution-domain|0|1|UNDETERMINED|
 |stationary-analytic-radius|0|1|UNDETERMINED|
 |uniform-record-predictability|0|1|UNDETERMINED|
-|stationary-real-continuation|0|3|UNDETERMINED|
+|stationary-real-continuation|0|4|UNDETERMINED|
 |current-insertion-compatibility|0|1|UNDETERMINED|
 |music-resonance-arithmetic|0|1|UNDETERMINED|
 |music-slice-cocycle|0|1|UNDETERMINED|
 |cosmology-nonlinear-shear-residual|0|1|UNDETERMINED|
+|D2-boundary-realization|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -221,6 +222,8 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |resonance-arithmetic-2026-12-11|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.125000|
 |slice-cocycle-2026-12-11|prospective|ESTABLISHED / 0.9|ESTABLISHED|0.020000|
 |lc-nonlinear-shear-2026-12-11|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
+|d2-boundary-realization-2026-12-11|prospective|UNDETERMINED / 0.8|pending|unscored|
+|stationary-postfold-2026-12-11|prospective|UNDETERMINED / 0.55|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
