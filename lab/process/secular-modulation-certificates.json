@@ -1,0 +1,507 @@
+{
+  "id": "secular-modulation-2026-12-11",
+  "basis_commit": "9ac60292735cf3f3888150124e9f1b3661f11b73",
+  "preregistration_commit": "32c90d603",
+  "outcome": "ESTABLISHED",
+  "scope": "Native resonant and mean graph jets at original two inputs, frozen printed kappa12 formal epsilon4 hierarchy; no genuine two-phase family or uniform nonlinear remainder.",
+  "actual_delta": "ESTABLISHED exact formal decomposition of the secular mean slope into slow mean-corrector and resonant amplitude-graph tangent jets. Genuine two-phase resummation and controlled nonlinear remainder remain UNDETERMINED.",
+  "native": {
+    "(1, 0)": {
+      "omega": "27/2",
+      "resonant_cubic_jet": [
+        [
+          2,
+          4,
+          "-4899728744*I/124713"
+        ],
+        [
+          2,
+          5,
+          "-1224932186/13857"
+        ],
+        [
+          2,
+          20,
+          "-8574525302/124713"
+        ],
+        [
+          2,
+          36,
+          "-4899728744/124713"
+        ],
+        [
+          4,
+          2,
+          "-4899728744*I/124713"
+        ],
+        [
+          4,
+          3,
+          "-1224932186/13857"
+        ],
+        [
+          4,
+          18,
+          "-8574525302/124713"
+        ],
+        [
+          4,
+          34,
+          "-4899728744/124713"
+        ]
+      ],
+      "complex_parallel_to_U": true,
+      "candidate_ratio": "-1224932186*I/374139",
+      "nonparallel_witness": [],
+      "mean_tangent_source": []
+    },
+    "(0, 1)": {
+      "omega": "-9",
+      "resonant_cubic_jet": [
+        [
+          1,
+          2,
+          "411387504*I/4619"
+        ],
+        [
+          1,
+          3,
+          "-617081256/4619"
+        ],
+        [
+          1,
+          18,
+          "-205693752/4619"
+        ],
+        [
+          1,
+          34,
+          "-411387504/4619"
+        ],
+        [
+          2,
+          1,
+          "-411387504*I/4619"
+        ],
+        [
+          2,
+          16,
+          "411325396*I/13857"
+        ],
+        [
+          2,
+          17,
+          "31054/4619"
+        ],
+        [
+          2,
+          32,
+          "1645581070*I/13857"
+        ],
+        [
+          2,
+          33,
+          "-411403031/4619"
+        ],
+        [
+          2,
+          48,
+          "89081/3"
+        ],
+        [
+          16,
+          2,
+          "411325396*I/13857"
+        ],
+        [
+          16,
+          3,
+          "-205662698/4619"
+        ],
+        [
+          16,
+          18,
+          "-205662698/13857"
+        ],
+        [
+          16,
+          34,
+          "-411325396/13857"
+        ],
+        [
+          32,
+          2,
+          "1645581070*I/13857"
+        ],
+        [
+          32,
+          3,
+          "-822790535/4619"
+        ],
+        [
+          32,
+          18,
+          "-822790535/13857"
+        ],
+        [
+          32,
+          34,
+          "-1645581070/13857"
+        ]
+      ],
+      "complex_parallel_to_U": false,
+      "candidate_ratio": "68564584*I/13857",
+      "nonparallel_witness": [
+        [
+          2,
+          16,
+          "-62108*I/13857"
+        ],
+        [
+          2,
+          17,
+          "31054/4619"
+        ],
+        [
+          2,
+          32,
+          "31054*I/13857"
+        ]
+      ],
+      "mean_tangent_source": [
+        [
+          1,
+          17,
+          "8943552/4619"
+        ],
+        [
+          1,
+          33,
+          "-4471776/4619"
+        ],
+        [
+          1,
+          48,
+          "13415328/4619"
+        ],
+        [
+          16,
+          17,
+          "2981184/4619"
+        ],
+        [
+          16,
+          33,
+          "-1490592/4619"
+        ],
+        [
+          16,
+          48,
+          "4471776/4619"
+        ],
+        [
+          32,
+          17,
+          "5962368/4619"
+        ],
+        [
+          32,
+          33,
+          "-2981184/4619"
+        ],
+        [
+          32,
+          48,
+          "8943552/4619"
+        ]
+      ]
+    }
+  },
+  "mean_source_parts": {
+    "slow": [
+      [
+        1,
+        17,
+        "34560"
+      ],
+      [
+        1,
+        33,
+        "-7637760/31"
+      ],
+      [
+        1,
+        48,
+        "6082560/31"
+      ],
+      [
+        2,
+        3,
+        "1831680/29"
+      ],
+      [
+        2,
+        18,
+        "873216/29"
+      ],
+      [
+        2,
+        34,
+        "3094272/29"
+      ],
+      [
+        4,
+        5,
+        "178588416/899"
+      ],
+      [
+        4,
+        20,
+        "90125568/899"
+      ],
+      [
+        4,
+        36,
+        "169537536/899"
+      ],
+      [
+        8,
+        9,
+        "-10240"
+      ],
+      [
+        16,
+        17,
+        "62720"
+      ],
+      [
+        16,
+        33,
+        "-5820672/31"
+      ],
+      [
+        16,
+        48,
+        "4506624/31"
+      ],
+      [
+        32,
+        17,
+        "-19200"
+      ],
+      [
+        32,
+        33,
+        "-3593344/31"
+      ],
+      [
+        32,
+        48,
+        "3708288/31"
+      ],
+      [
+        64,
+        65,
+        "-10240"
+      ],
+      [
+        128,
+        129,
+        "-10240"
+      ],
+      [
+        256,
+        257,
+        "-10240"
+      ],
+      [
+        512,
+        513,
+        "-10240"
+      ],
+      [
+        1024,
+        1025,
+        "-10240"
+      ],
+      [
+        2048,
+        2049,
+        "-10240"
+      ],
+      [
+        4096,
+        4097,
+        "-10240"
+      ],
+      [
+        8192,
+        8193,
+        "-10240"
+      ]
+    ],
+    "amplitude": [
+      [
+        1,
+        17,
+        "8943552/4619"
+      ],
+      [
+        1,
+        33,
+        "-4471776/4619"
+      ],
+      [
+        1,
+        48,
+        "13415328/4619"
+      ],
+      [
+        16,
+        17,
+        "2981184/4619"
+      ],
+      [
+        16,
+        33,
+        "-1490592/4619"
+      ],
+      [
+        16,
+        48,
+        "4471776/4619"
+      ],
+      [
+        32,
+        17,
+        "5962368/4619"
+      ],
+      [
+        32,
+        33,
+        "-2981184/4619"
+      ],
+      [
+        32,
+        48,
+        "8943552/4619"
+      ]
+    ]
+  },
+  "named_output": {
+    "key": [
+      -12,
+      2,
+      3
+    ],
+    "slow_source_slope": "1805120/403",
+    "amplitude_source_slope": "0",
+    "total_source_slope": "1805120/403",
+    "response_slope": "-451280/1209"
+  },
+  "amplitude_growing_mean_projection": [
+    [
+      [
+        -1,
+        16,
+        32
+      ],
+      "-1863240/4619"
+    ],
+    [
+      [
+        -1,
+        16,
+        33
+      ],
+      "-1863240/4619"
+    ],
+    [
+      [
+        -1,
+        32,
+        16
+      ],
+      "1863240/4619"
+    ],
+    [
+      [
+        -1,
+        32,
+        17
+      ],
+      "1863240/4619"
+    ]
+  ],
+  "phase_rank": 2,
+  "single_phase_family_transfer": "RULED OUT as direct containment of these two independent leading phases",
+  "nonlinear_resummation": "UNDETERMINED",
+  "missing_object": "Common two-phase nonlinear solution family/graph with uniform residual and propagator bounds controlling the growing mean sectors on a nonzero slow-time interval",
+  "checks": [
+    "simple resonant root (1, 0)",
+    "input on shell (1, 0)",
+    "residue on shell (1, 0)",
+    "resonant forcing compatibility (1, 0)",
+    "projector residue derivative (1, 0)",
+    "simple resonant root (0, 1)",
+    "input on shell (0, 1)",
+    "residue on shell (0, 1)",
+    "resonant forcing compatibility (0, 1)",
+    "projector residue derivative (0, 1)",
+    "growing projection 10",
+    "growing projection 11",
+    "growing projection 12",
+    "growing projection 13",
+    "growing projection 14",
+    "growing projection 15",
+    "growing projection 16",
+    "growing projection 17",
+    "growing projection 18",
+    "growing projection 19",
+    "growing projection 20",
+    "growing projection 21",
+    "growing projection 22",
+    "growing projection 23",
+    "growing projection 24",
+    "growing projection 25",
+    "growing projection 26",
+    "growing projection 27",
+    "growing projection 28",
+    "growing projection 29",
+    "growing projection 30",
+    "growing projection 31",
+    "growing projection 32",
+    "growing projection 33",
+    "growing projection 34",
+    "growing projection 35",
+    "growing projection 36",
+    "growing projection 37",
+    "growing projection 38",
+    "growing projection 39",
+    "growing projection 40",
+    "growing projection 41",
+    "growing projection 42",
+    "growing projection 43",
+    "growing projection 44",
+    "growing projection 45",
+    "all coordinates secular slope match",
+    "linearity slow plus amplitude",
+    "resonant amplitude named minus12 projection zero",
+    "p correction is phase only",
+    "m correction changes polarization",
+    "response slope tangent sum",
+    "two independent phases",
+    "explicit two phase minor",
+    "quadratic graph tangent identity"
+  ],
+  "exact_assertions": 55,
+  "dependencies": {
+    "lab/process/error-trace-certificates.json": "45bcdf759a810b1b00568bb7bfa7c31e018e4705703d6e38645fd853a909c785",
+    "lab/process/mean-trace-map-certificates.json": "c9778747665b945bb81e969a1e46f978f376c86d6fdc2e8734be066ced430619",
+    "lab/process/mean-residual-certificates.json": "8770a0095b6d29cf1ae61683c78bd73f832a26dea3e99cc35459163570987391",
+    "lab/process/mean-bounded-response-certificates.json": "27904dbac59689e9e7ead820b8cbfe7362588f18943e71195b0d958e3965b746",
+    "tests/program-focus/source_action_deep_algebra.py": "4e3800131049e2b397bbce6106bfc5766d2f5fbf996319c50942f3b805d65598",
+    "tests/program-focus/printed_equation_jets_symbol_probe.py": "e43da867d17cf985bfac8c014657e8cbf18c94e80013350ca69eee804a4ebeb8",
+    "tests/program-focus/cw_fullsystem_domain_probe.py": "705acae3569fb46445ecb8c7562baddce793a3eb482e5477848c20ee9900cc1d"
+  }
+}

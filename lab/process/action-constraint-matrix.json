@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 200,
+      "runs": 201,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 326,
+    "count": 327,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4844,6 +4844,17 @@
       "selection": "Full owned consistent-trace secular functional, avoiding a fitted bank extension",
       "actual_delta": "ESTABLISHED preparation-independent nonzero secular slope on the full consistent cubic-trace family at original signed p/m. Bounded quartic growing mean response RULED OUT in this fixed lower-order class; actual nonlinear fate UNDETERMINED.",
       "effect": "Regular325->326; LB199->200; all bets and packet caps unchanged. SOURCE, ledger, action-class, grades, priorities and choices unchanged."
+    },
+    {
+      "date": "2026-12-11",
+      "authority": "joe_direct_chat_go_secular_modulation",
+      "item": "secular-modulation-2026-12-11",
+      "counter_before": 326,
+      "counter_after": 327,
+      "lane": "LB-CLASS",
+      "selection": "Native resonant modulation and slow mean-corrector jet comparison",
+      "actual_delta": "ESTABLISHED exact formal decomposition of the secular mean slope into slow mean-corrector and resonant amplitude-graph tangent jets. Genuine two-phase resummation and controlled nonlinear remainder remain UNDETERMINED.",
+      "effect": "Regular326->327; LB200->201; LC next327; all bets and packet caps unchanged. SOURCE, ledger, action-class, grades, priorities and choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

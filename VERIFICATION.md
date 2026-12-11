@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — Secular drift has an exact native slow-corrector decomposition
+
+[Result](explorations/conditional-build/secular-modulation-2026-12-11.md): ESTABLISHED exact formal decomposition of the secular mean slope into slow mean-corrector and resonant amplitude-graph tangent jets. Genuine two-phase resummation and controlled nonlinear remainder remain UNDETERMINED. 55 exact checks, internal T2 specialist review. Regular326->327; LB200->201; LC next327; all bets and packet caps unchanged. No grade, SOURCE, class-C, priority or physical-choice change. The formal jet match does not establish a genuine two-phase family or uniform nonlinear remainder.
+
 ## 2026-12-11 — Full consistent-trace class cannot alter the secular mean slope
 
 [Result](explorations/conditional-build/full-trace-secular-2026-12-11.md): ESTABLISHED preparation-independent nonzero secular slope on the full consistent cubic-trace family at original signed p/m. Bounded quartic growing mean response RULED OUT in this fixed lower-order class; actual nonlinear fate UNDETERMINED. 101 exact checks, two specialists plus hostile review and a limited Lean scalar core. Regular325->326; LB199->200; all bets and packet caps unchanged. No grade, SOURCE, class-C, priority or physical-choice change. A changed lower-order family or controlled nonlinear continuation is a new discriminator; a larger cubic trace bank under the same forcing is covered by this theorem.
