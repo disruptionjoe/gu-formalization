@@ -1539,6 +1539,11 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First full-consistent-trace secular-invariance attempt; earlier bank source-nullness and bounded-response tests are distinct documented predecessors."
+    },
+    "secular-modulation-jet-decomposition": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First native modulation-jet decomposition attempt; prior full-trace exclusion fixes the drift but does not resum it."
     }
   },
   "entries": [
@@ -5811,6 +5816,45 @@
       },
       "attempt_scope": "First full-consistent-trace secular-invariance attempt; earlier bank source-nullness and bounded-response tests are distinct documented predecessors.",
       "resolution_scope": "Full consistent-trace formal coefficient class only; no SOURCE or GU posterior."
+    },
+    {
+      "id": "secular-modulation-2026-12-11",
+      "kind": "prospective",
+      "requirement": "secular-modulation-jet-decomposition",
+      "attempt_id": "secular-modulation-2026-12-11",
+      "source": "lab/process/secular-modulation-preregistration.json",
+      "recorded_at": "2026-12-11T07:57:42.473455+00:00",
+      "registered_at": "2026-12-11T07:57:42.473455+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/secular-modulation-2026-12-11.md",
+      "statement": "The owned secular mean slope equals the sum of the slow mean-corrector jet and the quadratic mean-graph tangent induced by the native resonant cubic amplitude jet; this is a formal modulation decomposition, not nonlinear resummation.",
+      "condition": "Frozen printed K95 kappa12 formal epsilon hierarchy through4, fixed owned first/second-order inputs and cubic forcing; full imPi at signed p/m with conjugate reality and arbitrary quartic mean trace. No change to lower-order history, frequency pair, equation or physical-state law.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "The owned secular mean slope equals the sum of the slow mean-corrector jet and the quadratic mean-graph tangent induced by the native resonant cubic amplitude jet; this is a formal modulation decomposition, not nonlinear resummation.",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/secular-modulation-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First native modulation-jet decomposition attempt; prior full-trace exclusion fixes the drift but does not resum it.",
+      "resolution_scope": "Formal native modulation jets only; no nonlinear stability or SOURCE posterior."
     }
   ],
   "abandoned_attempts": [],

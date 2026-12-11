@@ -78,6 +78,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |cosmology-shear-relative-remainder|0|1|UNDETERMINED|
 |same-bank-bounded-mean-response|0|1|UNDETERMINED|
 |full-consistent-trace-secular-invariance|0|1|UNDETERMINED|
+|secular-modulation-jet-decomposition|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -197,6 +198,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |lc-shear-remainder-2026-12-10|prospective|ESTABLISHED / 0.8|ESTABLISHED|0.065000|
 |mean-bounded-response-2026-12-10|prospective|RULED OUT / 0.5|RULED OUT|0.375000|
 |full-trace-secular-2026-12-11|prospective|ESTABLISHED / 0.65|ESTABLISHED|0.185000|
+|secular-modulation-2026-12-11|prospective|ESTABLISHED / 0.7|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

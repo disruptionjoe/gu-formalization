@@ -1,0 +1,28 @@
+{
+  "id": "secular-modulation-2026-12-11",
+  "registered_at": "2026-12-11T07:57:42.473455+00:00",
+  "basis_revision": "9ac60292735cf3f3888150124e9f1b3661f11b73",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T2",
+  "statement": "The owned secular mean slope equals the sum of the slow mean-corrector jet and the quadratic mean-graph tangent induced by the native resonant cubic amplitude jet; this is a formal modulation decomposition, not nonlinear resummation.",
+  "class_covered": "Frozen printed K95 kappa12 formal epsilon hierarchy through4, fixed owned first/second-order inputs and cubic forcing; full imPi at signed p/m with conjugate reality and arbitrary quartic mean trace. No change to lower-order history, frequency pair, equation or physical-state law.",
+  "tests": [
+    "Compute a_k=-Res_(z=i omega_k)(A_k+zT)^(-1) f_k from owned cubic source and full pencil; verify on-shell kernel and forced resonant compatibility.",
+    "Compute B(U,a) mean and compare growing projection of R31+B(U,a) to all inherited secular slope coordinates. No free frequency shift or new bank.",
+    "Mean graph V0=-Q0/12 has tangent -B(U,a)/12. Compare with formal cubic mean-corrector derivative -R31/12. Report equality or failure, and whether a is pure phase, amplitude or new polarization.",
+    "Check whether the owned exact single-phase8D family contains the two independent input phases. Do not manufacture a new family.",
+    "Require a common nonlinear solution family plus residual and propagator bounds on a nonzero slow-time interval in one domain before claiming uniform resummation. Reuse owned bounds only where their hypotheses match; missing bridge gives UNDETERMINED."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "The exact native resonant/mean jet decomposition reproduces the measured secular drift in the fixed class; separately type the genuine family and remainder status.",
+    "RULED OUT": "An exact failing identity refutes that decomposition in the declared class.",
+    "UNDETERMINED": "The resonant coefficient, mean output or exact comparison cannot be established; name the missing object."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.2
+  },
+  "choice_budget_change": 0,
+  "accounting": "Regular326->327; LB200->201; LC next327; bets and packet caps unchanged"
+}
