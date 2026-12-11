@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "document_type": "documentary-custody-manifest",
+  "basis_commit": "aa2a3a5ca042d1f0053e7371ca831552acd0362f",
+  "note": "lab/process/action-printed-mismatch-assessment-2026-12-11.md",
+  "note_sha256": "a54076a404c9f5f6c8d521c95b2fef5d14459726edccb5e6c78ec70db2251681",
+  "scientific_claim_effect": "none",
+  "scientific_computation": false,
+  "forecast_scoring": "not applicable; documentary reuse only",
+  "scope": "Named owner notes, certificates, source register and WGS01 extraction; bounded related-owner search, not exhaustive repository or source-literature survey.",
+  "inputs": [
+    {
+      "path": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "sha256": "752ac949f5e61418816e283aa6ece6630ce256f8186dc7815f7de0704e2e3e69",
+      "last_changed_commit": "2b881a6a633b350aa6f33db22283076c15ebc894"
+    },
+    {
+      "path": "explorations/conditional-build/printed-endpoint-analytic-branch-2026-11-27.md",
+      "sha256": "f2d9b188a94474355e046edf3299f84dc749ba11f281752ce9b4d395757505f3",
+      "last_changed_commit": "cb77c122924f6615574011bffc99b81193ffe58a"
+    },
+    {
+      "path": "explorations/conditional-build/printed-shiab-endpoint-audit-2026-11-27.md",
+      "sha256": "829ca664f19a84943bbb28394c146ec1298554144aaa7764c589de35153fb792",
+      "last_changed_commit": "b48a1fbdb1237450d355ccb5b502e4b02f0f3856"
+    },
+    {
+      "path": "explorations/conditional-build/riemann-realform-transfer-2026-11-27.md",
+      "sha256": "39f6ad6678ac9524f1ab68a24e65ab3a577003c6ef500344b5bf84445366b222",
+      "last_changed_commit": "d0eb3cb7eb169901311a2f62b8f56363bef44f10"
+    },
+    {
+      "path": "explorations/conditional-build/source-action-endpoint-cubic-2026-11-27.md",
+      "sha256": "33853b618671c40e50feab71802973ce4a577d8c7c8d70e7a109bc037f6e30da",
+      "last_changed_commit": "862183e9ed9019dc6bb777ba4666a70d5864da01"
+    },
+    {
+      "path": "explorations/conditional-build/source-action-endpoint-onshell-2026-11-27.md",
+      "sha256": "ba93125116d41439c106ffab6df8919fa8272466e071bba8bc4fdf8a8f41b030",
+      "last_changed_commit": "6b73849704b5f49c0ea22411cba32a67661c6cee"
+    },
+    {
+      "path": "explorations/conditional-build/source-action-theta-divergence-2026-11-27.md",
+      "sha256": "db8e440623173743596a83bef6f9db53e702246332bf59e299dea2e394f7dcdf",
+      "last_changed_commit": "1422c19446712d11028c1fd9ed93c961b9eaf529"
+    },
+    {
+      "path": "explorations/nguyen-forest-verdict-preregistration-2026-08-12.md",
+      "sha256": "0bacaa47629898d5928a6b4c6bec59555bcc4c1db82aedacc79db03bbf7c674f",
+      "last_changed_commit": "717736e8bfc732bef1d5f9128eb635bf5317c8d6"
+    },
+    {
+      "path": "explorations/resolver-wave-k77b-source-bracket-displayed-shiab-b1-variation-2026-08-04.md",
+      "sha256": "d164d5f1bfcd9cee61474d9da8dcf48fe96fd00e075f7b6e133dd9d28110f081",
+      "last_changed_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85"
+    },
+    {
+      "path": "lab/methods/source-native-comparator-routing.md",
+      "sha256": "8f2c47bc7d6d576da45895cb435f2124e47de30949890337a183e7ca66ec2c3a",
+      "last_changed_commit": "f93cbe6b7db56ec3891dbe68c35ede2d15bb6197"
+    },
+    {
+      "path": "lab/process/k77-context-pointers-2026-12-11.md",
+      "sha256": "d78fb6524d4cea1bfe4dd236d7f89a564d39efe1ffbe05ccfe0b14c329de086d",
+      "last_changed_commit": "0946029d9fc0a746d19d203b216ab862c2b18263"
+    },
+    {
+      "path": "lab/process/printed-endpoint-analytic-branch-certificates.json",
+      "sha256": "06114d56717239ab1aa90ac5b74779f5d63673ee2bcac36ecf3deca8540854a9",
+      "last_changed_commit": "cb77c122924f6615574011bffc99b81193ffe58a"
+    },
+    {
+      "path": "lab/process/source-action-endpoint-cubic-certificates.json",
+      "sha256": "344335a28bdd73ddba506cc54870dfacb7398df5809d5b56a7251dd64d3ea90c",
+      "last_changed_commit": "862183e9ed9019dc6bb777ba4666a70d5864da01"
+    },
+    {
+      "path": "lab/sources/gu-eddy-augmented-torsion-euler-functor-source-reinspection-2026-08-05.md",
+      "sha256": "c125a62d7f7ca08ed4491e0df02b3c0864ad88b814f6d690892a6ea36ba14a5a",
+      "last_changed_commit": "7c30b1ac159012ccdbc4e958611cea33773a3077"
+    },
+    {
+      "path": "lab/sources/source-claim-register.yaml",
+      "sha256": "45e6d5a31abdc75f0ebe9c360303725e8525cda1d9c1dee54b4860353f24f927",
+      "last_changed_commit": "0946029d9fc0a746d19d203b216ab862c2b18263"
+    },
+    {
+      "path": "lab/sources/weinstein-gu-primary-source-pack-2026-07-30.md",
+      "sha256": "7b37925b0342c9495dc1706a39c0f2e9569e64a1352a3221814a2b0c9b9c2999",
+      "last_changed_commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85"
+    }
+  ],
+  "registered_quotes": [
+    {
+      "source": "lab/sources/source-claim-register.yaml",
+      "id": "SC-ACT-01",
+      "field": "claim",
+      "exact_text": "The purely bosonic first-order action I^B_1 on G x MET(X^{1,3}) pairs the augmented torsion against the Shiab-contracted curvature with Chern-Simons-like completion plus a kappa_1 torsion term.",
+      "polarity": "ASSERTS",
+      "core": "hard-core",
+      "locus": {
+        "source": "draft-2021",
+        "page": 44,
+        "eq": "(9.4)",
+        "extraction": "newly-extracted"
+      }
+    },
+    {
+      "source": "lab/sources/source-claim-register.yaml",
+      "id": "SC-ACT-02",
+      "field": "claim",
+      "exact_text": "The first-order field equation is stated as Swervature equals Displasion, with an annotated recovery sketch of Einstein-like terms placing Lambda g_munu on the displaced-torsion side.",
+      "polarity": "ASSERTS",
+      "core": "hard-core",
+      "locus": {
+        "source": "draft-2021",
+        "page": 45,
+        "eq": "(9.8)",
+        "extraction": "newly-extracted"
+      }
+    },
+    {
+      "source": "lab/sources/source-claim-register.yaml",
+      "id": "SC-ACT-06",
+      "field": "verbatim",
+      "exact_text": "Upsilon = 0 carries an elliptic deformation complex in Euclidean signature",
+      "locus": {
+        "source": "draft-2021",
+        "page": 65,
+        "eq": null,
+        "extraction": "newly-extracted"
+      }
+    }
+  ],
+  "inherited_receiver_metadata": {
+    "Clifford_mask": 33,
+    "active_quadratic_entries": [
+      {
+        "Qij": "4/3",
+        "indices": [
+          0,
+          4
+        ]
+      },
+      {
+        "Qij": "2/3",
+        "indices": [
+          1,
+          4
+        ]
+      },
+      {
+        "Qij": "16/3",
+        "indices": [
+          2,
+          4
+        ]
+      }
+    ],
+    "coefficient_h3": "183/8",
+    "dual_form": [
+      [
+        33,
+        1,
+        "2"
+      ]
+    ],
+    "exterior_mask": 1,
+    "four_dimensional_index_raise": "1",
+    "id": "KS_pivot_4",
+    "linear_row_zero": true,
+    "literal_flat_section_survives": true,
+    "name": "coefficient of theta0 gamma05",
+    "weight": "8"
+  },
+  "completeness_checks": [
+    "all local note links resolve",
+    "SC-ACT01/02 quoted claims exact",
+    "SC-ACT06 excerpt exact",
+    "receiver metadata matches existing certificate",
+    "reverse fourth-coefficient identity is in owner",
+    "theta=T dictionary already owned"
+  ],
+  "unresolved_objects": [
+    {
+      "question": "finer single source-vertex attribution",
+      "object": "separate product-node contributions in a declared basis",
+      "decision_effect": "No new equation compatibility discriminator identified."
+    },
+    {
+      "question": "genuine weaker relation",
+      "object": "source-located changed tangent/domain/field map with its full Euler transport",
+      "decision_effect": "Not a ready computation; no candidate chosen."
+    },
+    {
+      "question": "K77 value183/8",
+      "object": "matched K77 action/branch/receiver real-form adapter",
+      "decision_effect": "Not needed for the already-covered fixed-Shiab exact-variation question."
+    }
+  ],
+  "decision": "No new computation; recommend existing first-event discriminator without starting it or changing priority.",
+  "validation_limit": "Custody checks verify text, files and stored data. They do not re-prove inherited mathematics or validate editorial completeness beyond the stated search."
+}
