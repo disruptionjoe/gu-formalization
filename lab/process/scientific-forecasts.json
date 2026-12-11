@@ -6129,6 +6129,42 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; coefficient diagnostic only"
       }
+    },
+    {
+      "id": "stationary-first-event-2026-12-11",
+      "kind": "prospective",
+      "requirement": "stationary-real-continuation",
+      "attempt_id": "stationary-first-event-2026-12-11",
+      "source": "lab/process/stationary-first-event-preregistration.json",
+      "recorded_at": "2026-12-11T11:53:53.808219+00:00",
+      "registered_at": "2026-12-11T11:53:53.808219+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 3,
+      "result_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md",
+      "statement": "Determine whether the connected certified simple fold is the first stationary59 Jacobian event along the owned germ continuation.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.55,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.45
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "First stationary59 event ordering on the existing connected real germ",
+        "provenance": {
+          "type": "agent pre-execution operational forecast",
+          "ref": "lab/process/stationary-first-event-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; exact certificate target only"
+      }
     }
   ],
   "abandoned_attempts": [],

@@ -1,0 +1,53 @@
+{
+  "id": "stationary-first-event-2026-12-11",
+  "basis_revision": "9d650156b1df490bb8950c9858e04f5c6c05d20b",
+  "registered_at": "2026-12-11T11:53:53.808219+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "class_covered": "Existing W2 K95 stationary59 germ and fixed pivot18 chart certified by stationary-event; unchanged action/polynomial/dyadic sup norm. No full216/constraint/physical statement.",
+  "expected_delta": "Determine whether the connected certified simple fold is the first stationary59 Jacobian event along the owned germ continuation.",
+  "kill_condition": "None; no physical or class-C exclusion. Failed derivative bounds retain U.",
+  "observer_readout_premise": "Not applicable: stationary coefficient curve, no physical detector or state selected.",
+  "source_bridge": {
+    "status": "conditional",
+    "reason": "Existing reconstructed W2 action; printed endpoint transfer remains failed in held dictionary."
+  },
+  "method": {
+    "inputs": "Reuse stationary-event certificate and exact bank, original regular tubes, parent chart and augmented event. No new scout, pivot, norm, branch or field reduction.",
+    "linear_solve": "R=exact inverse of midpoint chart Jacobian. Interval M=I-RA, require sup row normq<1. For pointw0, d=R(b-Aw0) gives true solution in w0+[-e/(1-q),e/(1-q)] with e>=normd. Tighten at most20times by intersecting with w0+d+M(X-w0).",
+    "derivatives": "Solve A w1=-J_pivot with yp_pivot=1. Then solve A w2=-(2hprime B yp+2h N(yp,yp)); final component is hsecond. Every coefficient encloses actual root box, not endpoint line only.",
+    "refinements": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "coverage": "Reuse prior children where count<=16. Otherwise same parent linear guesses, exact chart Newton correction and same contraction checker. Complete exact parameter partition and each child contained in parent required.",
+    "sign": "Uniform strict negative or positive hsecond on whole parent certifies at most one stationary-J zero. Owned fold guarantees one. Earlier fixed-h tubes and overlap then establish first event. Different signs or zero-containing intervals do not prove extra roots.",
+    "controls": [
+      "Known scalar simple fold and opposite curvature",
+      "Exact rational derivative check",
+      "Uncertain/singular linear solve rejected",
+      "Corrupted certificate and coverage rejected"
+    ],
+    "resource_cap": "1200seconds total producer; retain partial certificates then U; replay independent of producer elapsed.",
+    "stop": "First complete same-sign covering, max128 subdivisions or1200seconds. No automatic follow-on scan."
+  },
+  "outcomes": {
+    "ESTABLISHED": "Uniform signed curvature with complete chart coverage and inherited regular connection proves first stationary59 event.",
+    "RULED OUT": "Not used; no all-class or physical kill and no additional-root search.",
+    "UNDETERMINED": "Signed derivative/coverage certificate incomplete at bound; prior connected fold remains established."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.55,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.45
+  },
+  "attempt": 3,
+  "choice_budget_change": 0,
+  "accounting": "Regular332->333; LB204->205; all bets and scientific packet caps unchanged."
+}
