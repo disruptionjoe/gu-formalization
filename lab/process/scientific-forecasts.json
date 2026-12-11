@@ -1616,6 +1616,10 @@
       "historical_total": null,
       "count_ceiling": "reported registered attempts only",
       "missingness": "No undocumented historical attempts inferred."
+    },
+    "coupled-mean-normal-control": {
+      "description": "Effective graph-normal derivative control for coupled mean evolution",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6554,6 +6558,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; this same conditional boundary realization"
+      }
+    },
+    {
+      "id": "lc-feedback-2026-12-11",
+      "kind": "prospective",
+      "requirement": "coupled-mean-normal-control",
+      "attempt_id": "lc-feedback-2026-12-11",
+      "source": "lab/process/lc-feedback-preregistration.json",
+      "recorded_at": "2026-12-11T14:40:49.607497+00:00",
+      "registered_at": "2026-12-11T14:40:49.607497+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md",
+      "statement": "Exact graph-normal identity, sufficient derivative bound, sharp countercontrols and explicit native-transfer inventory all established in declared conditional class.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Exact graph-normal identity, sufficient derivative bound, sharp countercontrols and explicit native-transfer inventory all established in declared conditional class.",
+        "provenance": {
+          "type": "Lead judgment before exact computation",
+          "ref": "lab/process/lc-feedback-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Conditional normal-control theorem only; no GU odds"
       }
     }
   ],

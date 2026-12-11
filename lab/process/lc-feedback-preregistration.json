@@ -1,0 +1,29 @@
+{
+  "id": "lc-feedback-2026-12-11",
+  "registered_at": "2026-12-11T14:40:49.607497+00:00",
+  "basis_revision": "e0a19f3f0b329f364e7672aef5ec23f84e31b8e1",
+  "program_target": "BET-MASS-GAP",
+  "tier": "T2",
+  "class": "Conditional C1 coupled amplitude/finite growing-mean system in the existing graph coordinates, fixed auxiliary Euclidean normal coordinates with Lambda blocks6/sqrt(j),j1..12; no claim that native PDE supplies this system/domain.",
+  "criteria": {
+    "ESTABLISHED": "Exact graph-normal identity, sufficient derivative bound, sharp countercontrols and explicit native-transfer inventory all established in declared conditional class.",
+    "RULED OUT": "A counterexample refutes the proposed sufficient bound in that class.",
+    "UNDETERMINED": "Identity/bound cannot be proved or required exact controls cannot be verified."
+  },
+  "proposed_test": "For a_dot=f(a,u), u_dot=Lambda u+b(a)+g(a,u), z=u-h(a), derive defect d=Lambda h+b+g(a,h)-Dh f(a,h), normal correction C=partial_u g-Dh partial_u f. Test uniform ||C||<sqrt3 implies expansion while in tube for d=0. Test value/residual smallness and graph-invariance alone are insufficient.",
+  "controls": [
+    "Scalar correction -c z across c=lambda",
+    "Small-valued high-derivative sine feedback",
+    "Exact sloped graph with coupling contribution -Dh partial_u f",
+    "Approximate graph residual forcing changes a lower-bound conclusion",
+    "All twelve owned normal rates and dependency hashes"
+  ],
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "native_transfer": "UNDETERMINED unless same-domain coupled equations, invariant graph and effective normal derivative bound are supplied; not the forecasted structural test.",
+  "stop": "One last LC run; no numerical parameter fitting, new PDE domain, state rule, graph family census or bet extension.",
+  "observer_readout_premise": "Auxiliary growing mean coefficients only, not a physical detector or energy."
+}
