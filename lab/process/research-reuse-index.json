@@ -1850,7 +1850,7 @@
       "signature": {
         "object": "Geometric normal SM quotient associated bundles and central cover",
         "carrier": "Closed spin Lorentz section, trace-reversedN=P6+Q4, optionalSU3,2",
-        "convention": "p1(E_R)=c1²−2c2; f(A,B,z)=(z²A,z^-3B); base orientation fixed",
+        "convention": "p1(E_R)=c1\u00b2\u22122c2; f(A,B,z)=(z\u00b2A,z^-3B); base orientation fixed",
         "class": "All compatible reductions; some-lift theorem allows freeJ with fixed totalSpin",
         "premises": [
           "explorations/conditional-build/global-normal-complex-reduction-2026-11-24.md",
@@ -2300,7 +2300,7 @@
       "id": "printed-nonlinear-transfer-2026-11-27",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/printed-nonlinear-transfer-2026-11-27.md",
-      "tested_statement": "The actual printed quadratic term admits an exact real frozen nonlinear growing null-hook sector, but its literal native continuation has receiver1/2+O(h²). The actual analytic branch first obstructs the fixed-leading order38 scalarizer correction at h5 with cokernel receiver1296; the protected h1–h4 pattern does not extend. Two stable printed modes have a nonzero mixed vertex outside the stable support band, excluding the strict all-field cutoff that admits both.",
+      "tested_statement": "The actual printed quadratic term admits an exact real frozen nonlinear growing null-hook sector, but its literal native continuation has receiver1/2+O(h\u00b2). The actual analytic branch first obstructs the fixed-leading order38 scalarizer correction at h5 with cokernel receiver1296; the protected h1\u2013h4 pattern does not extend. Two stable printed modes have a nonzero mixed vertex outside the stable support band, excluding the strict all-field cutoff that admits both.",
       "signature": {
         "object": "Selected printedQ nonlinear transfer and actualbranch Jacobian",
         "carrier": "Full complex adjoint oneforms; authenticated primary-minus real grade1/2 frozen sector and nativegrades5/10/14 receivers",
@@ -2358,7 +2358,7 @@
       "id": "printed-state-completion-2026-11-27",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/printed-state-completion-2026-11-27.md",
-      "tested_statement": "The actual printed quadratic interaction has a full massive left-null receiver104448 at the tested resonance, scaling as(2176/3)kappa². This excludes the declared regular equivariant slaving graphs. Nonresonant and compatible forcing have exact stationary responses; the resonant forcing has an exact polynomial-time response with an unavoidable secular functional. No nonlinear ill-posedness or physical ghost follows.",
+      "tested_statement": "The actual printed quadratic interaction has a full massive left-null receiver104448 at the tested resonance, scaling as(2176/3)kappa\u00b2. This excludes the declared regular equivariant slaving graphs. Nonresonant and compatible forcing have exact stationary responses; the resonant forcing has an exact polynomial-time response with an unavoidable secular functional. No nonlinear ill-posedness or physical ghost follows.",
       "signature": {
         "object": "Selected printed nonlinear state/auxiliary completion",
         "carrier": "Full complex adjoint oneforms with primary-minus real trace quadratures; full massive hook receiver",
@@ -2474,11 +2474,11 @@
       "id": "cw-fullsystem-domain-2026-11-27",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
-      "tested_statement": "The full frozen printed system has complete compatible linear Cauchy evolution on r²>kappa²/4, with conserved auxiliary modal norm and compact-patch L2 equivalence. Actual admitted Schwartz packets defeat strict nonlinear cutoff closure; a boosted actual resonant pair has frequencies inside the stable region and defeats the already specified character/smooth-kernel regular slaving class. Same-domain Schwartz solutions retain finite-initial-section-jet nonautonomy. The resonant temporal threshold has Jordan length2 and an invariant forced quadratic coefficient; actual antilinear symmetry preserves the nonzero forcing.",
+      "tested_statement": "The full frozen printed system has complete compatible linear Cauchy evolution on r\u00b2>kappa\u00b2/4, with conserved auxiliary modal norm and compact-patch L2 equivalence. Actual admitted Schwartz packets defeat strict nonlinear cutoff closure; a boosted actual resonant pair has frequencies inside the stable region and defeats the already specified character/smooth-kernel regular slaving class. Same-domain Schwartz solutions retain finite-initial-section-jet nonautonomy. The resonant temporal threshold has Jordan length2 and an invariant forced quadratic coefficient; actual antilinear symmetry preserves the nonzero forcing.",
       "signature": {
         "object": "Selected printed fullsystemCW domain and actualnonlinear/observation tests",
         "carrier": "Complex adjoint oneforms; real primaryminus trace witnesses",
-        "convention": "FrozenlowPhi K95, timeτ,commonstable spatialcutoff",
+        "convention": "FrozenlowPhi K95, time\u03c4,commonstable spatialcutoff",
         "class": "Compatiblelinear modes;regular nonlinear cutofffamilies;finiteinitialsectionjets",
         "premises": [
           "explorations/conditional-build/printed-differential-solvability-2026-11-27.md",
@@ -2810,7 +2810,7 @@
       "id": "bet-cosmology-wedge-growth-2026-11-27",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
-      "tested_statement": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s²|/H²=(13068/3995)m1²/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
+      "tested_statement": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s\u00b2|/H\u00b2=(13068/3995)m1\u00b2/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
       "signature": {
         "object": "Dimensionlessleadingwedge scalar growth andreferenceprescriptioncomparison",
         "carrier": "Declaredlocal4Dconstantmoment metricmodel; separateconformalray momentfunctionals",
@@ -2966,7 +2966,7 @@
       "id": "sibling-import-adjudication-2026-11-27",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/sibling-import-adjudication-2026-11-27.md",
-      "tested_statement": "Ordered bb1–10 applicability pass complete after cc July reconciliation. Retained ray-level quaternionic involution, causal/records and completion controls; reused mirror/measure results; no DU dark-energy or physical issuance identification. Sharpened W159/W130, contour and sibling-debt scope without changing verdicts.",
+      "tested_statement": "Ordered bb1\u201310 applicability pass complete after cc July reconciliation. Retained ray-level quaternionic involution, causal/records and completion controls; reused mirror/measure results; no DU dark-energy or physical issuance identification. Sharpened W159/W130, contour and sibling-debt scope without changing verdicts.",
       "signature": {
         "object": "Typed sibling-to-GU imports",
         "carrier": "Distinct reduction, complex-ray, finite record/causal/task objects",
@@ -3018,7 +3018,7 @@
       "id": "bet-mass-gap-cw-symmetry-domain-2026-11-27",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
-      "tested_statement": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa²/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
+      "tested_statement": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa\u00b2/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
       "signature": {
         "object": "Actual CW time-symmetry/domain and quadratic threshold history",
         "carrier": "Full selected frozen K95 complex bosonic descriptor; primary-minus real trace packets",
@@ -3240,7 +3240,7 @@
       "id": "bet-cosmology-nonlinear-roll-2026-11-28",
       "kind": "result",
       "owner_ref": "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
-      "tested_statement": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t→a/(36b), RJ/t²→a²/(108b²), and w_kin→−1 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
+      "tested_statement": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t\u2192a/(36b), RJ/t\u00b2\u2192a\u00b2/(108b\u00b2), and w_kin\u2192\u22121 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
       "signature": {
         "object": "Nonlinear scalar growing-mode endpoint",
         "carrier": "Leading positive-reference4D own-wedge metric, flat vacuum FLRW",
@@ -3638,7 +3638,7 @@
       "signature": {
         "object": "Causal bounded curvature response to independent compact conserved sources",
         "carrier": "Linearized real 4D quadratic metric equations on expanding flat de Sitter",
-        "convention": "Lorentz(-+++), b!=0, m_s²<0, C!=0; source tau=D zeta; zero-past differences",
+        "convention": "Lorentz(-+++), b!=0, m_s\u00b2<0, C!=0; source tau=D zeta; zero-past differences",
         "class": "Linearized constant-coefficient 4D quadratic real metric equations on expanding flat de Sitter; b!=0, A/(6b)<0, C=4Lambda+A/(2b)!=0; ordinary smooth full-row responses and independently varied tau=D zeta for all compact smooth zeta. Leading positive finite covariantly moving reference wedge subclass.",
         "premises": [
           "lab/sources/source-claim-register.yaml",
@@ -3700,7 +3700,7 @@
         "object": "Joint deSitter scalar/tensor linear stability at fixed curvature ratio",
         "carrier": "Real local4D metric Euler equations, ordinary anisotropic and scalar modes",
         "convention": "Lorentz(-+++),alpha!=0,beta=5alpha/2,Lambda>0; local not R3L2",
-        "class": "Linearized unrestricted real local4D metric Euler equations with constant alpha!=0,beta=5alpha/2,A,c and Lambda=3H²>0 solving A Lambda+c/2=0; full fourth-order ordinary smooth local modes admitted.",
+        "class": "Linearized unrestricted real local4D metric Euler equations with constant alpha!=0,beta=5alpha/2,A,c and Lambda=3H\u00b2>0 solving A Lambda+c/2=0; full fourth-order ordinary smooth local modes admitted.",
         "premises": [
           "lab/sources/source-claim-register.yaml",
           "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
@@ -3823,7 +3823,7 @@
         "object": "Causal and bounded full-metric response to localized conserved sources",
         "carrier": "Linearized4D deSitter quadratic metric equations, fullrho,S curvature data",
         "convention": "Lorentz(-+++),alpha!=0,beta=5alpha/2; arbitrarycompact conserved diagnostic stress, ordinary retarded PDE",
-        "class": "Linearized constant real4D metric Euler equations A R+alpha Ric²+beta R²+c, alpha!=0,beta=5alpha/2,Lambda=3H²>0,A Lambda+c/2=0; ordinary smooth full fourth-order response to all compact conserved diagnostic stresses; past equality of full rho,S and future uniform bounds on rho,orthonormal S.",
+        "class": "Linearized constant real4D metric Euler equations A R+alpha Ric\u00b2+beta R\u00b2+c, alpha!=0,beta=5alpha/2,Lambda=3H\u00b2>0,A Lambda+c/2=0; ordinary smooth full fourth-order response to all compact conserved diagnostic stresses; past equality of full rho,S and future uniform bounds on rho,orthonormal S.",
         "premises": [
           "lab/sources/source-claim-register.yaml",
           "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
@@ -3884,7 +3884,7 @@
         "object": "Matched full reference current on the accepted resonant normal gamma kernel.",
         "carrier": "Full Dirac K95 normal one-form + scalar; independent bars.",
         "convention": "Kminus primary/Kplus comparator, normal versus H central varpi, full NW+NE on the common free branch.",
-        "class": "Existing completed K95 flat-section F=U=0,b=H weighted wedge/reciprocal SE reference; nonzero constant chiral weights, full complex Dirac carrier and independent bars; declared nondegenerate tensor K± forms; source full-parent central primitive varpi. Free constant-coefficient band-limited column/dual solutions, with an external primitive probe at first bilinear order.",
+        "class": "Existing completed K95 flat-section F=U=0,b=H weighted wedge/reciprocal SE reference; nonzero constant chiral weights, full complex Dirac carrier and independent bars; declared nondegenerate tensor K\u00b1 forms; source full-parent central primitive varpi. Free constant-coefficient band-limited column/dual solutions, with an external primitive probe at first bilinear order.",
         "premises": [
           "lab/sources/source-claim-register.yaml",
           "lab/sources/gu-2021-draft-s9-fermionic-operator-extraction-2026-08-04.md",
@@ -4845,8 +4845,8 @@
       "signature": {
         "object": "All-H matter-like expansion duration",
         "carrier": "FlatFLRW and conserved total NEC perfect fluid",
-        "convention": "Fixed Jordan clock, fR=bR²-aR+c, a,b,c,kappa>0; no F-sign restriction",
-        "class": "Spatially flat expanding classical FLRW solutions of the fixed-clock leading reduction f(R)=bR²-aR+c with a,b,c,kappa positive, conserved perfect-fluid stress and rho+p nonnegative",
+        "convention": "Fixed Jordan clock, fR=bR\u00b2-aR+c, a,b,c,kappa>0; no F-sign restriction",
+        "class": "Spatially flat expanding classical FLRW solutions of the fixed-clock leading reduction f(R)=bR\u00b2-aR+c with a,b,c,kappa positive, conserved perfect-fluid stress and rho+p nonnegative",
         "premises": [
           "lab/sources/source-claim-register.yaml",
           "GEOMETER-VS-PHYSICS-OBJECTS.md",
@@ -4971,7 +4971,7 @@
       "signature": {
         "object": "Analytic joint constraint/readout on actual A1 continuum plus nonlinear scalar-filter closure",
         "carrier": "Frozen K95 common-CW shell; ordinary modal L2 and local packets",
-        "convention": "Physical q=-kappa²/(4a), Q=-Box; section contraction and primary-minus reality",
+        "convention": "Physical q=-kappa\u00b2/(4a), Q=-Box; section contraction and primary-minus reality",
         "class": "Connected frozen K95 A1 common-CW shell, finite analytic Fourier-local constraints and readout, modal L2 with measure equivalent to Lebesgue and localized kernel-section packet admission; separate constant-coefficient scalar-selector closure test on the same printed system",
         "premises": [
           "lab/sources/source-claim-register.yaml",
@@ -5229,7 +5229,7 @@
       "signature": {
         "object": "Regular nonlinear completion of whole-A1 modal deletion",
         "carrier": "Selected frozen K95 printed equation; retained H1 characters in strict common CW core",
-        "convention": "Physical q=-kappa²/(4a), zeta=i xi; primary-minus real quadratures",
+        "convention": "Physical q=-kappa\u00b2/(4a), zeta=i xi; primary-minus real quadratures",
         "class": "Selected frozen low-Phi K95 printed equation; branch-saturated eighteen-branch linear base on the strict common-CW core; instantaneous space-translation-equivariant C2 graphs admitting the displayed characters, or smooth bilinear Fourier graph kernels at their triad",
         "premises": [
           "lab/sources/source-claim-register.yaml",
@@ -6459,7 +6459,7 @@
         "object": "Property-layer and physical-status synthesis; proposed interacting quotient",
         "carrier": "Separate held K95 owners; no common assembled physical theory",
         "convention": "Auxiliary/physical and local/shared are separate axes",
-        "class": "Attributed November26–29 conditional-build chain",
+        "class": "Attributed November26\u201329 conditional-build chain",
         "premises": [
           "explorations/conditional-build/source-action-current-receiver-2026-11-26.md",
           "explorations/conditional-build/source-action-normal-normal-consistency-2026-11-26.md",
@@ -6668,7 +6668,7 @@
       "signature": {
         "object": "Hidden baseline growth, coupling visibility, finite memory and observability",
         "carrier": "Completed K95 E1920 via O8 toS128; certified invariant graphs inO8",
-        "convention": "Actual lowerL, V=-N4T45, heldF, k±1, unrestricted coefficients",
+        "convention": "Actual lowerL, V=-N4T45, heldF, k\u00b11, unrestricted coefficients",
         "class": "Frozen K95 completed fermion O8 record, actual lower L, fixed spinor-only C4(T45), tangential axis1 k=+/-1, unrestricted coefficients and held F. Uniform small real coupling interval, not all strengths or a physical state domain.",
         "premises": [
           "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md",
@@ -6733,7 +6733,7 @@
       "signature": {
         "object": "CW driven completed fermion closure, sidebands and weak periodic observed growth",
         "carrier": "Completed E1920 through exact O8 to F, with held normal-jet completion",
-        "convention": "K95 full A1 quadratures; observed-spatial homogeneous generalized control; k±1 and kappa1",
+        "convention": "K95 full A1 quadratures; observed-spatial homogeneous generalized control; k\u00b11 and kappa1",
         "class": "K95 completed tangential fermion reference with held normal-jet completion and actual lower L, full spinor-only connection vertex, held F, k=+/-1; generalized homogeneous CW-shell control, not a joint physical domain or global spatial-L2 connection history.",
         "premises": [
           "explorations/conditional-build/bet-2plus1-cw-admission-2026-11-29.md",
@@ -7069,7 +7069,7 @@
       "id": "native-graph-variation-2026-12-01",
       "kind": "result",
       "path": "explorations/conditional-build/native-graph-variation-2026-12-01.md",
-      "tested_statement": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+      "tested_statement": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
       "signature": {
         "object": "native-graph-variation",
         "carrier": "GUstar K95 completed base-space member, actual first John quadrature histories, the existing imJ seed and E=P M U^-1 dual extension; short uniform graph interval. Not all bar extensions or joint source actions.",
@@ -7316,7 +7316,7 @@
       "id": "fermion-lower-decomposition-2026-12-03",
       "kind": "result",
       "path": "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md",
-      "tested_statement": "Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c²/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.",
+      "tested_statement": "Exact split-torsion shape decomposition and Tr(L(c)^2)/128=359/384+3c\u00b2/8 with Tr L(c)=0 exclude homogeneous frozen stabilization by the real SE coefficient alone at fixed C; full covariant Lichnerowicz identification remains open.",
       "signature": {
         "object": "native split-torsion lower operator and real SE coefficient family",
         "carrier": "GU* K95 E1920 completed coefficient member; same-metric split/density fixed; only real SE coefficient varies, unrestricted homogeneous frozen complex coefficient space. Shape deletions are algebraic controls, not admitted backgrounds.",
@@ -7346,11 +7346,11 @@
       "id": "bet-cosmology-onshell-massive-2026-12-03",
       "kind": "result",
       "path": "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
-      "tested_statement": "The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.",
+      "tested_statement": "The Q=12/tau\u00b2 massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a\u00b2/(56alpha)>0 realizes it algebraically but is not source-supplied.",
       "signature": {
         "object": "on-shell realization of Q12 massive tensor control",
         "carrier": "Leading K95 wedge with finite positive reference moments; regular flat FLRW, F>0, vacuum or nonnegative dust/radiation, unchanged h. Extra vacuum fluid is a diagnostic countercontrol.",
-        "convention": "Q=ell²F/alpha; positive moments; same metric h.",
+        "convention": "Q=ell\u00b2F/alpha; positive moments; same metric h.",
         "class": "Leading K95 wedge with finite positive reference moments; regular flat FLRW, F>0, vacuum or nonnegative dust/radiation, unchanged h. Extra vacuum fluid is a diagnostic countercontrol.",
         "premises": [
           "explorations/conditional-build/bet-cosmology-canonical-rule-2026-11-28.md",
@@ -7376,7 +7376,7 @@
       "id": "music-geometry-probes-2026-12-03",
       "kind": "result",
       "path": "explorations/conditional-build/music-geometry-probes-2026-12-03.md",
-      "tested_statement": "MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi² is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.",
+      "tested_statement": "MG1-MG5 preserved as UNDETERMINED comparators. Fixed-kappa uniform dilation controls fail; owned phi\u00b2 is Lorentz equation covariance, not trace zoom, with pair-specific integer action. Other owned CW trace pair fails that lattice map; ambient boost need not preserve fixed-clock CW support. P2 gated by unresolved first-class/transfer objects.",
       "signature": {
         "object": "fixed-scale dilation, boost/lattice/domain distinction and first-class readout gate",
         "carrier": "K95 frozen printed and completed operators kept separate; constant positive uniform dilation, base-only witness, owned two-step Lorentz map and two owned input pairs, fixed-clock all19 CW support.",
@@ -7593,12 +7593,12 @@
       "id": "bet-cosmology-admission-roll-2026-12-03",
       "kind": "result",
       "path": "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
-      "tested_statement": "Both specified de Sitter local broadband factors B=D²+pD+k²+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g²+19g−22)<−12/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
+      "tested_statement": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
       "signature": {
         "object": "Scalaron backreaction obstructs two de Sitter tensor-factor continuations",
-        "carrier": "Leading K95 positive-reference own-wedge vacuum flat FLRW with F positive; local regular small-amplitude growing homogeneous scalaron families about expanding de Sitter, first-order Einstein-frame metric fixed to zero. Unchanged TT waveform, a common positive wavenumber band, real local mode-independent factors B=D²+pD+k²+r, twice amplitude-differentiable into C² of conformal time around either owned de Sitter factor.",
+        "carrier": "Leading K95 positive-reference own-wedge vacuum flat FLRW with F positive; local regular small-amplitude growing homogeneous scalaron families about expanding de Sitter, first-order Einstein-frame metric fixed to zero. Unchanged TT waveform, a common positive wavenumber band, real local mode-independent factors B=D\u00b2+pD+k\u00b2+r, twice amplitude-differentiable into C\u00b2 of conformal time around either owned de Sitter factor.",
         "convention": "Fixed conformal coordinate, common TT waveform, first-order Einstein metric zero; all smooth p,r variations retained.",
-        "class": "Leading K95 positive-reference own-wedge vacuum flat FLRW with F positive; local regular small-amplitude growing homogeneous scalaron families about expanding de Sitter, first-order Einstein-frame metric fixed to zero. Unchanged TT waveform, a common positive wavenumber band, real local mode-independent factors B=D²+pD+k²+r, twice amplitude-differentiable into C² of conformal time around either owned de Sitter factor.",
+        "class": "Leading K95 positive-reference own-wedge vacuum flat FLRW with F positive; local regular small-amplitude growing homogeneous scalaron families about expanding de Sitter, first-order Einstein-frame metric fixed to zero. Unchanged TT waveform, a common positive wavenumber band, real local mode-independent factors B=D\u00b2+pD+k\u00b2+r, twice amplitude-differentiable into C\u00b2 of conformal time around either owned de Sitter factor.",
         "premises": [
           "explorations/conditional-build/bet-cosmology-gr-sector-2026-12-03.md",
           "explorations/conditional-build/bet-cosmology-onshell-massive-2026-12-03.md",
@@ -7778,7 +7778,7 @@
       "id": "matter-admission-interaction-2026-12-03",
       "kind": "result",
       "path": "explorations/conditional-build/matter-admission-interaction-2026-12-03.md",
-      "tested_statement": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "tested_statement": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
       "signature": {
         "object": "A positive principal spectral norm survives, but an admitted John interaction exits its domain",
         "carrier": "Frozen K95 completed fermion principal equation; full q>0 coefficient support with both temporal signs; actual owned on-shell A1 connection at kappa12 composed with native spinor-only vertex; first interaction order, product tangent data. Not a common coupled source background.",
@@ -8424,9 +8424,9 @@
       "tested_statement": "ESTABLISHED exact nonzero retarded transfer from the decaying homogeneous tensor seed to the extra growing tensor mode under scalaron backreaction, with a regular g=1/2 limit and protected constant-waveform control.",
       "signature": {
         "object": "Retarded tensor transfer under homogeneous scalaron roll",
-        "carrier": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon² on compact conformal-time intervals.",
-        "convention": "Normalized u(1)=0, h0=x³, fixed four tensor initial data; scalar order2, tensor linear.",
-        "class": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon² on compact conformal-time intervals.",
+        "carrier": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon\u00b2 on compact conformal-time intervals.",
+        "convention": "Normalized u(1)=0, h0=x\u00b3, fixed four tensor initial data; scalar order2, tensor linear.",
+        "class": "Leading K95 positive-reference four-dimensional action, F>0 Einstein-frame flat FLRW; homogeneous scalar growing at order epsilon, linear homogeneous traceless tensor, scalar backreaction through epsilon\u00b2 on compact conformal-time intervals.",
         "premises": [
           "explorations/conditional-build/bet-cosmology-admission-roll-2026-12-03.md",
           "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
@@ -8451,7 +8451,7 @@
       "id": "oa2-detectability-2026-12-04",
       "kind": "result",
       "path": "explorations/conditional-build/oa2-detectability-2026-12-04.md",
-      "tested_statement": "ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=±1. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory.",
+      "tested_statement": "ESTABLISHED full completed-free coefficient observability from M or Oall plus one time derivative at k=\u00b11. Principal-only growing data have residual blind spaces; no physical interface readout identified in the named inventory.",
       "signature": {
         "object": "OA2 wave1: growing-state visibility across owned records",
         "carrier": "Owned K95 completed free generator and O8 clusters, principal normal13 Fourier control, owned record maps and separately labeled compact/John insertion tasks.",
@@ -8580,9 +8580,9 @@
       "tested_statement": "UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control.",
       "signature": {
         "object": "OA2-N: nested causal-record instantiation",
-        "carrier": "Owned q±/O/F/M/J coefficient maps and transfer identities; abstract delayed-copy control on the onto joint record. No owned independent causal-region record instrument.",
+        "carrier": "Owned q\u00b1/O/F/M/J coefficient maps and transfer identities; abstract delayed-copy control on the onto joint record. No owned independent causal-region record instrument.",
         "convention": "Declared finite controls, owned maps; no causal instrument or physical state invented.",
-        "class": "Owned q±/O/F/M/J coefficient maps and transfer identities; abstract delayed-copy control on the onto joint record. No owned independent causal-region record instrument.",
+        "class": "Owned q\u00b1/O/F/M/J coefficient maps and transfer identities; abstract delayed-copy control on the onto joint record. No owned independent causal-region record instrument.",
         "premises": [
           "explorations/conditional-build/oa2-record-update-2026-12-04.md",
           "explorations/conditional-build/oa2-detectability-2026-12-04.md",
@@ -8672,9 +8672,9 @@
       "tested_statement": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
       "signature": {
         "object": "Curved FLRW slices do not supply a different constant-scalar vacuum",
-        "carrier": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a²>0, F>0.",
+        "carrier": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a\u00b2>0, F>0.",
         "convention": "Declared metric/action controls and typed maps; no new physical state law.",
-        "class": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a²>0, F>0.",
+        "class": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a\u00b2>0, F>0.",
         "premises": [
           "lab/process/blind-spot-packet.json",
           "explorations/conditional-build/wedge-scalaron-tensor-coupling-2026-11-28.md",
@@ -8890,9 +8890,9 @@
       "tested_statement": "ESTABLISHED in 16 declared 9D controls: the negative principal witness persists; the shape Green defect persists when the southeast arrow is deleted, but then has an exact bivector connection repair. The completed arrow retains the repair separator. Physical repair, independent lower-completion factor and F4 action transfer remain UNDETERMINED.",
       "signature": {
         "object": "Factorial separation of principal, shape and completion obstructions",
-        "carrier": "Lorentzian base n3, six-dimensional metric fibre, lambda0/half, relative sign±1, shape-lower C0/native, southeast principal coefficient c0/-6/7; faithful real Clifford regular module, ten slots, dimension5120. Auxiliary Gaussian lower ensemble, not physical states.",
+        "carrier": "Lorentzian base n3, six-dimensional metric fibre, lambda0/half, relative sign\u00b11, shape-lower C0/native, southeast principal coefficient c0/-6/7; faithful real Clifford regular module, ten slots, dimension5120. Auxiliary Gaussian lower ensemble, not physical states.",
         "convention": "SE coefficient0/-6/7 changes principal grammar; Cshape0/native separate. Primary-minus bar; faithful regular representation.",
-        "class": "Lorentzian base n3, six-dimensional metric fibre, lambda0/half, relative sign±1, shape-lower C0/native, southeast principal coefficient c0/-6/7; faithful real Clifford regular module, ten slots, dimension5120. Auxiliary Gaussian lower ensemble, not physical states.",
+        "class": "Lorentzian base n3, six-dimensional metric fibre, lambda0/half, relative sign\u00b11, shape-lower C0/native, southeast principal coefficient c0/-6/7; faithful real Clifford regular module, ten slots, dimension5120. Auxiliary Gaussian lower ensemble, not physical states.",
         "premises": [
           "tests/program-focus/positivity_defect_harness.py",
           "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
@@ -9037,7 +9037,7 @@
       "id": "cosmology-validity-2026-12-04",
       "kind": "result",
       "path": "explorations/conditional-build/bet-cosmology-validity-2026-12-04.md",
-      "tested_statement": "ESTABLISHED a35/4 times |epsilon|³ finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
+      "tested_statement": "ESTABLISHED a35/4 times |epsilon|\u00b3 finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
       "signature": {
         "object": "Certified local validity of the reduced scalaron trajectory",
         "carrier": "Owned leading reduced homogeneous Einstein-variable model at g1/2, normalized F0=H0=P=1, fixed small amplitude and finite interval.",
@@ -9125,7 +9125,7 @@
       "id": "music-geometry-reassessment-2026-12-04",
       "kind": "result",
       "path": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
-      "tested_statement": "ESTABLISHED failure of the fixed Fibonacci index map on the actual full-lower John phase pair; prior Lorentz covariance retained. MG1–MG5 remain UNDETERMINED as physical comparators, with explicit revival tests.",
+      "tested_statement": "ESTABLISHED failure of the fixed Fibonacci index map on the actual full-lower John phase pair; prior Lorentz covariance retained. MG1\u2013MG5 remain UNDETERMINED as physical comparators, with explicit revival tests.",
       "signature": {
         "object": "Music comparator reassessment",
         "carrier": "Fixed K95 E1920 coefficient system, all lower terms retained, prescribed actual linearized A1 plus/minus harmonics; no coupled source solution.",
@@ -9480,7 +9480,7 @@
       "signature": {
         "object": "Tensor fate on nonlinear upper scalar roll",
         "carrier": "Homogeneous traceless metric jets on FLRW T3",
-        "convention": "Einstein cosmic time, gii=A² exp(2delta hi), sum hi=0",
+        "convention": "Einstein cosmic time, gii=A\u00b2 exp(2delta hi), sum hi=0",
         "class": "Positive moments, alpha>0, b=17alpha/6; exact upper-roll F>Fstar, Fref>0; unrestricted tensor initial jets",
         "premises": [
           "lab/process/cosmology-roll-tensor-preregistration.json",
