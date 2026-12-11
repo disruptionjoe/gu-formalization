@@ -1590,6 +1590,10 @@
     "music-resonance-arithmetic": {
       "description": "Exact primitive forms, fundamental proper automorphs and finite shell orbit representatives; distinguish covariance, fixed-clock admission and dynamics.",
       "reported_attempt_ids": []
+    },
+    "music-slice-cocycle": {
+      "description": "Identify slice-density cocycle, classify coboundary in declared class, relate correction to owned leading stationary residual and test closed-loop product.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6204,6 +6208,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; comparator arithmetic only"
+      }
+    },
+    {
+      "id": "slice-cocycle-2026-12-11",
+      "kind": "prospective",
+      "requirement": "music-slice-cocycle",
+      "attempt_id": "slice-cocycle-2026-12-11",
+      "source": "lab/process/slice-cocycle-preregistration.json",
+      "recorded_at": "2026-12-11T12:13:56.081492+00:00",
+      "registered_at": "2026-12-11T12:13:56.081492+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "statement": "Identify slice-density cocycle, classify coboundary in declared class, relate correction to owned leading stationary residual and test closed-loop product.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Identify slice-density cocycle, classify coboundary in declared class, relate correction to owned leading stationary residual and test closed-loop product.",
+        "provenance": {
+          "type": "agent pre-execution operational forecast",
+          "ref": "lab/process/slice-cocycle-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; density comparator only"
       }
     }
   ],

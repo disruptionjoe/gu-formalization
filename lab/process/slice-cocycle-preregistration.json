@@ -1,0 +1,33 @@
+{
+  "id": "slice-cocycle-2026-12-11",
+  "basis_revision": "bcc272465f93bb4d983685013ad2cb9d18de0e9c",
+  "registered_at": "2026-12-11T12:13:56.081492+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T3",
+  "class_covered": "Fixed-base temporal congruence on nondegenerate Lorentz metric fibre; all positive smooth local multipliers f(y), and separately orbit-basic multipliers only.",
+  "expected_delta": "Identify slice-density cocycle, classify coboundary in declared class, relate correction to owned leading stationary residual and test closed-loop product.",
+  "kill_condition": "No physics exclusion; nontriviality hypothesis is class-specific.",
+  "criteria": {
+    "ESTABLISHED": "Exact ratio/composition/correction identity or proved obstruction in stated multiplier class; existing action cost authenticated.",
+    "RULED OUT": "Not packet outcome; no general gauge or physical claim.",
+    "UNDETERMINED": "Missing group action, density or residual bridge."
+  },
+  "method": [
+    "Phi_t determinant scales exp(2t); use owned native density character.",
+    "Compute c(t+s,y)=c(t,Phi_s y)c(s,y), mu_det/mu_lapse, and reweighted character f(Phi_t y)c(t,y)/f(y).",
+    "Candidate from owned determinant coordinate f=abs(det y)^(-1/2), not fitted; compare all solutions with invariant factor F.",
+    "Check triple-slice telescoping and distinguish open path mismatch from closed holonomy.",
+    "Authenticate prior coefficient residual -99/-102 and weighted first-order Euler factor1/2; no new weighted branch."
+  ],
+  "forecast": {
+    "ESTABLISHED": 0.9,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.1
+  },
+  "additional_forecasts": {
+    "nontrivial_in_all_positive_smooth_local_densities": 0.05,
+    "trivial": 0.9,
+    "undetermined": 0.05
+  },
+  "choice_budget_change": 0
+}
