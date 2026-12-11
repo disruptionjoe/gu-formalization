@@ -1548,6 +1548,36 @@
     "secular-inference-calibration": {
       "description": "Known-answer inference controls, not native drift or GU hypotheses",
       "reported_attempt_ids": []
+    },
+    "cosmology-tensor-transfer": {
+      "description": "Existing registered requirement ID; registry referential-integrity repair only. Owner entries retain their original statements and outcomes.",
+      "reported_attempt_ids": [],
+      "registry_repair": "2026-12-11 secular-inference control validation; no historical attempt count imputed"
+    },
+    "local-leading-mean-graph-classification": {
+      "description": "Existing registered requirement ID; registry referential-integrity repair only. Owner entries retain their original statements and outcomes.",
+      "reported_attempt_ids": [],
+      "registry_repair": "2026-12-11 secular-inference control validation; no historical attempt count imputed"
+    },
+    "native-full-evolution-transfer": {
+      "description": "Existing registered requirement ID; registry referential-integrity repair only. Owner entries retain their original statements and outcomes.",
+      "reported_attempt_ids": [],
+      "registry_repair": "2026-12-11 secular-inference control validation; no historical attempt count imputed"
+    },
+    "printed-lattice-evolution-domain": {
+      "description": "Existing registered requirement ID; registry referential-integrity repair only. Owner entries retain their original statements and outcomes.",
+      "reported_attempt_ids": [],
+      "registry_repair": "2026-12-11 secular-inference control validation; no historical attempt count imputed"
+    },
+    "stationary-analytic-radius": {
+      "description": "Existing registered requirement ID; registry referential-integrity repair only. Owner entries retain their original statements and outcomes.",
+      "reported_attempt_ids": [],
+      "registry_repair": "2026-12-11 secular-inference control validation; no historical attempt count imputed"
+    },
+    "uniform-record-predictability": {
+      "description": "Existing registered requirement ID; registry referential-integrity repair only. Owner entries retain their original statements and outcomes.",
+      "reported_attempt_ids": [],
+      "registry_repair": "2026-12-11 secular-inference control validation; no historical attempt count imputed"
     }
   },
   "entries": [
