@@ -14397,3 +14397,8 @@ The Nguyen synthesis document has been updated with §3.1 RESOLVED, §3.2 reclas
 | PC2 bundle formalization | **STUB COMPLETE** | w_2 Gysin computation and branching rules s*(S) still open |
 
 `DERIVATION-PROGRESS.md` updated with Phase 1 Results and Phase 2 Status sections. `NEXT-STEPS.md` updated with N1/N2 marked resolved, three new tasks N4/N5/N6 added. Paper v3 filed at `papers/drafts/what-geometric-unity-needs-to-do-next-v3.md`.
+
+
+## 2026-12-11 — Scoreboard path assessment (process only)
+
+ESTABLISHED documentary coverage of 18 cells and four intersections: [dependency, impact and difficulty assessment](lab/process/scoreboard-path-assessment-2026-12-11.md). Named stages are not run counts; full completion depth remains UNDETERMINED. Eight possible evidence mappings retain their exact missing bridges; no scientific matrix, ledger, cap, counter or priority change. Reuse completed D2/E2 local objects. Existing ledger evidence maintenance remains next eligible bank/process work; any primitive-order calculation needs its own typed dispatch.
