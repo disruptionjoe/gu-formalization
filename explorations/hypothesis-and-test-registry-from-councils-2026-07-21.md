@@ -760,3 +760,54 @@ Hypothesis: a native lapse/trace constraint ties rate to action-derived local en
 
 - **M4 weak-field limit — UNDETERMINED, preserved, not run.** Trigger: an owned stable background and a physical observable. Then compare the same reduced theory's Poisson equation, light bending and perihelion with GR, keeping normalization and matter coupling explicit. No weak-field success inferred from a metric functional alone.
 - **M5 quantization — UNDETERMINED, comparator only, not run in this packet.** A declared Pais–Uhlenbeck/PT quantization might change the acceptable state/inner-product class. Trigger: an i/ii merge-test result or a stalled axiom program; the present stalled program makes this eligible for future ranking, not authorized adoption or an extra wave. Need a specified quantum algebra, adjoint, measure and domain; classical growing coefficients alone settle none of them.
+
+
+## Back-burner evidence annotations — 2026-12-11
+
+Authority: Joe direct chat2026-12-11. Documentary T3, basis `d6b4fb577`. These are dated relation annotations, not hypothesis status changes, priority revivals or new evidence. Original entries and triggers above remain unchanged. [Full sweep, typed distinctions and owner revisions](../lab/process/back-burner-sweep-2026-12-11.md). Scientific identifications not proved there remain UNDETERMINED.
+
+### 2026-12-11 annotation — H-G1 / T-G1 / T-G3
+
+Original: 2026-07-21, §G: external sigma+tau+theta_ext budget ≤4 independent bits; fifth necessary independent datum or irreducibly continuous oracle defeats it. Relation: **POSSIBLY THE SAME OBJECT**. Bearing owners: [F](../lab/process/work-packets/datum-cost-table-2026-12-08.md), [BA](../explorations/conditional-build/boundary-admission-wave-2026-12-04.md), [P0](../explorations/oracle-relative-prong0-measure-lemma-2026-07-21.md). Cheapest settling test: Type a map between old q<0 prescription and a common December package, then prove necessity and independence after equivalences. Inputs: Partial: component families owned; common realization/map and minimum information not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — H-D1 / H-D2 / T-D2 / T-D3
+
+Original: 2026-07-21, §D: q<0 spectral-cut failure, claimed ~8% end fraction, proposed equality with concurrency. Relation: **IN TENSION**. Bearing owners: [P0](../explorations/oracle-relative-prong0-measure-lemma-2026-07-21.md), [P0-code](../tests/channel-swings/oracle_relative_prong0_measure_lemma_probe.py), [PIN](../explorations/pin-smith-class-realization-ultimatum-2026-07-22.md), [BA](../explorations/conditional-build/boundary-admission-wave-2026-12-04.md), [RE](../explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md). Cheapest settling test: First supply a measure-preserving operator/end adapter; only then compare sets/fractions. Do not equate null with radical. Inputs: Local K95 symbol and sample code owned; held end-domain, ray probability and concurrency map not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — H-H1 / T-H1
+
+Original: 2026-07-21, §H: contested initial-plus-final cosmological condition and future-conditioned statistical bias. Relation: **POSSIBLY THE SAME OBJECT**. Bearing owners: [F](../lab/process/work-packets/datum-cost-table-2026-12-08.md), [CF](../explorations/conditional-build/counterfactual-five-2026-12-03.md), [RE](../explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md), [SEC](../explorations/conditional-build/full-trace-secular-2026-12-11.md), [RT](../explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md). Cheapest settling test: For a declared two-ended selector, test earlier named responses under every admitted same-past future intervention. Inputs: Finite endpoint/CTP controls owned; native joint selector and physical readout not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — NI1
+
+Original: 2026-12-03: intrinsic scalar clock from section mean curvature; monotonicity/degeneracy test. Relation: **TRIGGER NOT MET**. Bearing owners: [NI](../lab/process/protocol-layer-mechanisms-2026-12-03.md), [CF](../explorations/conditional-build/counterfactual-five-2026-12-03.md), [CLOCK](../explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md), [TD](../lab/process/tilt-trace-dispatch-2026-12-11.md). Cheapest settling test: Specify scalar T and test {T,C} of fixed nonzero sign on a declared constrained chart; solve its clock momentum without changing the class. Inputs: Homogeneous clock control owned; native trace scalar, full constraint/domain bridge not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — PL3
+
+Original: 2026-12-03: invariant nonnegative quantity; separately ordered native merge satisfying join laws. Relation: **IN TENSION**. Bearing owners: [JV](../explorations/conditional-build/joint-view-cover-2026-11-29.md), [OA](../explorations/conditional-build/axiom-agreement-2026-12-04.md), [OA2](../explorations/conditional-build/oa2-record-update-2026-12-04.md), [OAN](../explorations/conditional-build/oa2-nested-2026-12-04.md). Cheapest settling test: Check a proposed merge on its declared order, and separately test positivity of its full extension. Inputs: Positive-extension controls owned; native merge/order and admitted transitions not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — LT-GR4
+
+Original: 2026-08-05 CB-B:GR-4; standing v0.265 (2026-12-03): OVER_DETERMINED/FORK_ARTIFACT, opposite native running-sign trigger. Relation: **TRIGGER NOT MET**. Bearing owners: [LEDGER](../lab/process/conditional-physics-ledger-v0.265.json), [CB](../explorations/conditional-build/cb-b-lagrangian-terms-2026-08-05.md), [W123](../explorations/W123-native-r2-running-sign-convention-audit-2026-07-13.md), [ER](../explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md), [CLOCK](../explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md), [ROLL](../explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md). Cheapest settling test: Derive native R² running on the same induced action with its convention/domain bridge; compare physical mass sign. Inputs: Conditional classical coefficients owned; native quantum running/adapter not supplied. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — PL1 — nomination
+
+Original: 2026-12-03: binding same-past selection; kill is earlier named response changed by an admitted future intervention. Relation: **STRENGTHENED**. Bearing owners: [CF](../explorations/conditional-build/counterfactual-five-2026-12-03.md), [F](../lab/process/work-packets/datum-cost-table-2026-12-08.md), [RE](../explorations/conditional-build/bet-2plus1-record-endpoint-2026-12-04.md). Cheapest settling test: Test selector-plus-response rather than causal propagator alone; quotient harmless hidden changes by readout kernel. Inputs: Finite control owned; native intervention/selector map not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — PL4 — nomination
+
+Original: 2026-12-03: causal-order-only admission instead of clock-slice admission. Relation: **TRIGGER NOT MET**. Bearing owners: [EVE](../explorations/conditional-build/eve-causal-ab-2026-12-03.md), [AR](../explorations/conditional-build/resonance-arithmetic-2026-12-11.md). Cheapest settling test: Prove a proposed causal-cut predicate equivalent to a stated admitted domain under clock changes. Inputs: Boost/support witnesses owned; causal-cut predicate not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — NI6 — nomination
+
+Original: 2026-12-03: regional clock holonomy with an independent physical stress/decoder map. Relation: **TRIGGER NOT MET**. Bearing owners: [SC](../explorations/conditional-build/slice-cocycle-2026-12-11.md), [Q](../explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md). Cheapest settling test: Require a nontrivial native closed-loop transport and stress map before another comma test. Inputs: Density transport owned and its loop trivial; clock/stress bridge not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — H-C2 — nomination
+
+Original: 2026-07-21, §C: third-person well-definedness iff causal confluence iff H¹(finality sheaf)=0. Relation: **IN TENSION**. Bearing owners: [JV](../explorations/conditional-build/joint-view-cover-2026-11-29.md), [OA](../explorations/conditional-build/axiom-agreement-2026-12-04.md), [OAN](../explorations/conditional-build/oa2-nested-2026-12-04.md). Cheapest settling test: Define the actual record sheaf and updates; compare state gluing, positive-form extension and confluence in that same category. Inputs: Linear fibre-product cover owned; finality sheaf/event model not owned. No status change or trigger-based revival taken.
+
+### 2026-12-11 annotation — H-H2 / T-H2 — nomination
+
+Original: 2026-07-21, §H: discrete sector sign implies exactly w=-1 and forbids smooth physical interpolation. Relation: **IN TENSION**. Bearing owners: [ER](../explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md), [ROLL](../explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md), [RT](../explorations/conditional-build/bet-cosmology-retarded-transfer-2026-12-04.md). Cheapest settling test: Construct the sigma-sector to stress/equation-of-state adapter before comparing rolling solutions with the claim. Inputs: Conditional rolling metrics owned; source sigma-to-physical-stress adapter not owned. No status change or trigger-based revival taken.
+
+Specific safeguards: the boundary chart is not a minimum joint bit count; the July8% is the documented finite sample, not a certified invariant probability; null spectral vectors, a boundary radical and indefinite null residuals are distinct. PL3 has no native fixed-order merge to kill. LT-GR4 requires native quantum running, not merely a classical tachyonic mass. Existing H-INTERFACE/OA2 disposition and new MG3/MG4/NI8 owners are reused rather than rerun.

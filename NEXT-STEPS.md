@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-11 — Back-burner documentary sweep
+
+[Audit](lab/process/back-burner-sweep-2026-12-11.md) and dated registry annotations compare six parked groups plus five nominations with their original triggers. No hypothesis or LT-GR4 status changes. July8% is a sampled ray statistic; boundary chart size is not a joint bit minimum; classical scalar mass is not the native quantum-running trigger. Process-only: counter335/LB207/bets unchanged; no priority, cap, SOURCE, grade, verdict or physical-choice change. Three recommendations are for Joe only.
+
 ## 2026-12-11 — slice-cocycle
 
 [Result](explorations/conditional-build/slice-cocycle-2026-12-11.md): ESTABLISHED exact temporal density coboundary in positive smooth local multipliers; native branch cost retained and closed slice-loop product trivial. Physical gauge and MG3 general claim UNDETERMINED. Explicit T3 comparator; regular334->335/LB206->207; no SOURCE, grade, ledger verdict, bet, packet cap, priority or physical-choice change.
