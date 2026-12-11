@@ -1,0 +1,26 @@
+{
+  "kind": "known_answer_replication",
+  "owner": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+  "owner_sha256": "77933de7a8318fb3807a2a45b6a197f8b38d358d2c2c7475bec28ea467a66507",
+  "checks": {
+    "ode": true,
+    "initial": true,
+    "rational_ode": true,
+    "rational_initial": true,
+    "bound_gap": true,
+    "rational_formula": true,
+    "secular_coefficient": true,
+    "series": true,
+    "recursive_series_residual": true,
+    "bound_first_derivative": true,
+    "tanh_derivative": true,
+    "constant_drift_plant_residual": true,
+    "wrong_nonlinear_sign_rejected": true,
+    "constant_drift_history_rejected": true,
+    "owned_formula_present": true
+  },
+  "series": "2*e**6*t**5/15 - e**4*t**3/3 + e**2*t",
+  "auxiliary_bound": "0 <= H(e,t) < e for e>0,t>=0",
+  "remainder": "0 <= e^2*t-H(e,t) <= e^4*t^3/3 for e>0,t>=0",
+  "proof_scope": "Symbolic identities checked; inequalities proved in note using positive exponential and elementary integral. No native nonlinear remainder inferred."
+}
