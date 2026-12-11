@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-11 — Drift follow-up: baseline and evidence backlog
+
+[Report](lab/process/drift-followup-2026-12-11.md): zero cell/intersection edits in both equal88-slot windows; of18 structural results, eight no direct cell effect, two no direct row and eight candidate mappings UNDETERMINED pending normal review. No missed status change established. Blind ten-run check agrees8/10; original history labels retained. Three broad class-level suggestions not ready as stated; bounded existing-D2 order/membership audit is a proposed LB-CLASS alternative, unrun. Ledger evidence mapping is next eligible bank/process run with Tier1/LC precedence. Selector fallback proposed only per Joe's final note; earlier finite-h exterior authority preserved unspent. Counter344/LB213, scientific forecasts, bets/caps, SOURCE, grades and ledger verdicts unchanged.
+
 ## 2026-12-11 — Interpretive ideas triage
 
 [Assessment](lab/process/interpretive-ideas-triage-2026-12-11.md): reuse PL4/H-OBS-SETTINGS clock/frame controls, attach existing Gram-completion typing to BET-POSITIVE-MERGE, and defer D2 solution-interface work at its unchanged cap. Physical interpretations UNDETERMINED; no new bet/test/forecast or priority. The two unstarted bet result containers corrected from null to empty dictionaries for the existing context reader; no outcome recorded. Counter344/LB213, old budgets, SOURCE, grades and ledger verdicts unchanged.

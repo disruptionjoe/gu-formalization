@@ -141,7 +141,7 @@ program_focus:
   run_selection:
   - 1. If a Tier-1 item is open (started, not yet validated), finish it.
   - '2. Lane LC-BETS runs when constraint_matrix.program_run_counter.count % 4 == 3: advance the active
-    bet in discovery_bets with the most time box left.'
+    bet in discovery_bets with the most time box left. Empty-active-set gap and unadopted ordinary-B fallback proposal: lab/process/drift-followup-2026-12-11.md section4c (Joe final documentary note, 2026-12-11).'
   - 3a. If a matrix cell or intersection has a packet field, take the earliest-listed ready packet step
     first.
   - '3. Otherwise lane LB-MATRIX: pick the constraint-matrix cell or intersection with the highest expected
@@ -257,7 +257,14 @@ program_focus:
     at comparable cost; a formal-order result states its finite-coupling limits. For results on either
     certified stationary solution, name the branch and whether branch dependence is proved, expected
     or UNDETERMINED; do not transfer diagnostics across constructions. These are selection/reporting
-    preferences under Joe direct chat 2026-12-11 LC-refill and drift directive, not extra acceptance gates.'
+    preferences under Joe direct chat 2026-12-11 LC-refill and drift directive, not extra acceptance gates.
+    For the next selection, name the prospective cell/status or evidence change and its decisive result;
+    if none, name the non-cell construction obligation supplied. Reuse the common-object sub-obligations
+    and readiness boundaries in lab/process/drift-followup-2026-12-11.md section4 and
+    docs/positivity-physical-state-requirements.md; no all-class theorem dispatch without a named inhabited
+    subfamily, exclusion premises and hosting bridge. Next eligible bank/process run after this retrospective,
+    before more optional documentary triage: already-authorized December4–11 ledger evidence mapping,
+    with Tier1 and due LC precedence. Joe final documentary follow-up 2026-12-11; no new selection gate.'
   research_efficiency:
     method: lab/methods/research-reuse-and-calibration.md
     index: lab/process/research-reuse-index.json

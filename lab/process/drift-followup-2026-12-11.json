@@ -1,0 +1,1055 @@
+{
+  "basis_commit": "845fd2b12259b73479c2bceb35910e8b4ad581ea",
+  "scope": "One T3 documentary retrospective; no scientific adjudication",
+  "method": "Fixed previous88 counter slots168..255 versus256..343; modulo4 dispatch slots, not wall-clock effort. Original December labels retained.",
+  "rules": {
+    "status": "decided_for_C requires every action in C; constrained requires a derived row-linked requirement with evidence",
+    "postflight": "update matrix or bet includes existing scoped history/counters, not mandatory cell promotion",
+    "review": "T2 for new constrained-cell evidence mapping; T1 for decided/empty/ledger/kill",
+    "shrinkage": "append shrinkage_log when cell/intersection moved; no numeric shrinkage inferred from theorem count"
+  },
+  "windows": [
+    {
+      "counter_start": 168,
+      "counter_end_exclusive": 256,
+      "start_commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79",
+      "end_commit": "353e4bc85d6b8dccbba842ba2610c4a2f7b64c3d",
+      "all_commits_scanned": 108,
+      "cell_or_intersection_edits": []
+    },
+    {
+      "counter_start": 256,
+      "counter_end_exclusive": 344,
+      "start_commit": "e46ad315909cfd50ec84e376999ae475a0e33bdb",
+      "end_commit": "94f1d55cea7a4b962b6907d248f2fc1901cd803e",
+      "all_commits_scanned": 195,
+      "cell_or_intersection_edits": []
+    }
+  ],
+  "structural_results": [
+    {
+      "counter": 258,
+      "commit": "21f1b052514125269252cf23fa471a66ec942ee4",
+      "owner": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "candidate_target": "none directly",
+      "required_update": "no",
+      "category": "no_row",
+      "reason": "Common-state gluing is vacuous, but no observed P1/P2/P3 hosting map is proved; record-selection hypothesis has no dedicated row.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 265,
+      "commit": "deb92459f226f13aff6a4b6d40005fa7872f66d0",
+      "owner": "explorations/conditional-build/self-record-blindspot-2026-12-04.md",
+      "candidate_target": "none",
+      "required_update": "no",
+      "category": "no_row",
+      "reason": "GU-independent self-code counterexample has no action/observed-chirality/index premise.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 273,
+      "commit": "8c647c728191ab054f4ae8ef7aca98ba36b2161e",
+      "owner": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "candidate_target": "P1xvariational / P2xvariational",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Metric-vertex equivalence on a common Green domain may refine variational evidence; source operator grammar is not yet the same physical block/phase.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 292,
+      "commit": "a87ac8dee10d775fbf260ce44be46f079134f579",
+      "owner": "explorations/conditional-build/forced-descriptor-2026-12-07.md",
+      "candidate_target": "X-P1-P2-P3, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "Retarded inverse for printed constant pencils supplies a tool; no C membership or P-row hosting consequence.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 293,
+      "commit": "409fdfd1e5a54b7633c744c0114dcfbf66b291ab",
+      "owner": "explorations/conditional-build/source-image-2026-12-08.md",
+      "candidate_target": "X-P1-P2-P3, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "Nilpotent image criterion and native receiver do not require a chiral selector or index; distinct from observed P1 readout.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 294,
+      "commit": "0b5486f8a4cfbf637a74f0d71c771f67b3bc98fe",
+      "owner": "explorations/conditional-build/mean-source-2026-12-08.md",
+      "candidate_target": "X-P1-P2-P3, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "Banach-flow mean correction is not a P-row requirement or common physical realization.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 296,
+      "commit": "25012273461a466ceed162d0db44634d021593c3",
+      "owner": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+      "candidate_target": "P1xdomain_boundary / P1xorder_locality",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Finite-horizon packet transfer may refine domain evidence; its coefficient readout and auxiliary norm are not authenticated observed graded P1 data.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 302,
+      "commit": "8f2948209c0112863061639cf5b11baf7a53fd2f",
+      "owner": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+      "candidate_target": "P1/P2 domain_boundary; X-P1-P2-P3",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Sharp algebra candidate is excluded; connection sharp as physical star is not forced by the rows. Map as scoped candidate evidence only after review.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 308,
+      "commit": "b2545eaaf48fdedb53722164bcaf442a4f88e042",
+      "owner": "explorations/conditional-build/positive-graph-variation-2026-12-08.md",
+      "candidate_target": "P1xvariational",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Invariant graph substitution makes an endpoint action; could refine existing descent caveat, but its independent-dual graph is not the cell Hermitian quotient.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 309,
+      "commit": "7c5ab3cb4a50e8b5536be5ab8d98bc8c0bf2b53f",
+      "owner": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "candidate_target": "P1xvariational / P1xdomain_boundary",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Faithful bulk graph versus endpoint polarization is a quantified compatibility condition; same observed phase-space/quotient bridge needs review.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 310,
+      "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+      "owner": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "candidate_target": "P1xdomain_boundary; X-P1-P2-P3",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Action-owned D2 pointwise full-jet graph exclusion is strong, but neither the exhaustive realization cover nor C/P hosting necessity follows.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 312,
+      "commit": "d76b9ec074a30de22dd127f015420548e5f95afd",
+      "owner": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+      "candidate_target": "P1xdomain_boundary / P1xorder_locality",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Support-only admission preserves full jets; requires the actual P1 readout/domain identification for a cell-level requirement.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 313,
+      "commit": "0021bb9b3f8561e23f6cbf6a1e3f82552b52402c",
+      "owner": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+      "candidate_target": "P1xorder_locality / P1xdomain_boundary",
+      "required_update": "not determinable",
+      "category": "mapping_review",
+      "reason": "Fixed full-polarization support fails under prescribed John shifts; observed grading/current and coupled-solution transfer remain separate.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": "T2 semantic/evidence mapping; T1 only if proposed status decided_for_C/empty, ledger move or new kill"
+    },
+    {
+      "counter": 317,
+      "commit": "675780ec9adf116f6bd7b028fbe2ae834e5d360a",
+      "owner": "explorations/conditional-build/error-trace-2026-12-09.md",
+      "candidate_target": "X-P1-P2-P3, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "Printed cubic error-trace obstruction constrains a fixed preparation, not all actions or row-hosting states.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 318,
+      "commit": "bc04ab497057972c2f2cd3a8b83c565f10c7276a",
+      "owner": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+      "candidate_target": "X-P1-P2-P3, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "General descriptor consistency leaves free data, but does not identify the required physical preparation or observed index.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 320,
+      "commit": "d91aafb725432fc4c32fbfb9ea2491e2bccb9da6",
+      "owner": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+      "candidate_target": "X-P1-P2-P3, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "Analytic preparation theorem and pole apply to fixed printed descriptors; source/action hosting does not require this preparation.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 325,
+      "commit": "9ac60292735cf3f3888150124e9f1b3661f11b73",
+      "owner": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+      "candidate_target": "X-P1-P2-P3, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "Formal secular slope survives a fixed full-trace family; neither finite nonlinear fate nor P-row necessity follows.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    },
+    {
+      "counter": 334,
+      "commit": "6574aec6fdb9cd6069d53a8e28702d9aa032c6fe",
+      "owner": "explorations/conditional-build/slice-cocycle-2026-12-11.md",
+      "candidate_target": "P2xvariational / X-P1-P2, contextual only",
+      "required_update": "no",
+      "category": "no_direct_effect",
+      "reason": "Density cocycle correction changes the native stationary equation; it is not a proved P2 phase operation or physical measure requirement.",
+      "rule_refs": [
+        "matrix.purpose/rows/cell_status_values",
+        "program_focus.postflight_required",
+        "program_focus.review_tiers",
+        "action-class.width_test"
+      ],
+      "status_change_supported": false,
+      "backlog_tier": null
+    }
+  ],
+  "totals": {
+    "required_yes": 0,
+    "required_no": 10,
+    "not_determinable": 8,
+    "no_direct_effect": 8,
+    "no_row": 2,
+    "confirmed_missed_update": 0,
+    "candidate_mapping_review": 8,
+    "status_change_supported": 0
+  },
+  "baseline_categories": {
+    "S": 20,
+    "C": 39,
+    "T": 7
+  },
+  "baseline_runs": [
+    {
+      "counter": 168,
+      "commit": "211ee1129db1f3dcc8d0201e0de32020bb467a79",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/source-layer-state-closure-2026-11-28.md",
+        "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md"
+      ]
+    },
+    {
+      "counter": 169,
+      "commit": "f626e4813e4523624cfca8881b83ad90231c7f61",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/compact-invariant-state-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 170,
+      "commit": "2cbf6836be7357d67c46b81a05771ebf2055fe0f",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/slow-mode-current-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 172,
+      "commit": "890c42115b7fb5dcc6496312b0c08e946a9abc39",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/partial-view-transfer-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 173,
+      "commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/joint-view-cover-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 174,
+      "commit": "b9a0e526aa208452877af563474775eb4f3602ff",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/joint-record-transfer-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 176,
+      "commit": "269065556152b1cc3a8803140b1a1a592cf4ea96",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/bet-mass-gap-singular-response-2026-11-29.md",
+        "explorations/conditional-build/k2-john-range-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 177,
+      "commit": "b9bdf8152eef00bd07bb995a1cbd22a112149009",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/observer-polarization-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 178,
+      "commit": "d558c7821f3aa214e8a337e3f5a18103c9f7ba07",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/shiab-classification-formalization-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 180,
+      "commit": "11d2fa883aaa861a7f78df4c54d1b26041139d2a",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/moving-view-current-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 181,
+      "commit": "21d7cd5591aac385462bf74c008744d0ebdad00a",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dirac-quotient-deformation-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 182,
+      "commit": "62309165d7d926e09bbfd65342c24b652ec7157e",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dirac-quotient-null-plane-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 184,
+      "commit": "c39f7baa75a9c03fc5b56f1852fdc9f9573cb9c0",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dirac-dressed-quotient-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 185,
+      "commit": "f2a15bf39826628f619f12b8213b47a264bd684a",
+      "category": "T",
+      "owners": [
+        "explorations/conditional-build/ph04-constraint-map-feasibility-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 186,
+      "commit": "8437fd0eaba55a435aae35cfe643ae1acd311905",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dirac-threshold-memory-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 188,
+      "commit": "cc23731b21d61b8104f7a536c4e02b84324e918d",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/cw-driven-fermion-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 189,
+      "commit": "8f618ab87cc7cf7e902b176a856ea16d014c15f1",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/fermion-instability-origin-2026-11-29.md"
+      ]
+    },
+    {
+      "counter": 190,
+      "commit": "89e6f40871609bd9363cd5de4d63ccab52e30682",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/structural-wave-2026-11-30.md"
+      ]
+    },
+    {
+      "counter": 192,
+      "commit": "ecfd87d3b1161d0a33da63019686d42a08266478",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/bet-mass-gap-packet-response-2026-11-30.md",
+        "explorations/conditional-build/john-packet-deformation-2026-11-30.md"
+      ]
+    },
+    {
+      "counter": 193,
+      "commit": "ffb3262ec80b8bbf61457fd3ee7d1783a823d0f4",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/john-view-transfer-2026-11-30.md"
+      ]
+    },
+    {
+      "counter": 194,
+      "commit": "99ebe1ea46d416a21f749f652c907d8222e6cf62",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/joint-admission-defects-2026-11-30.md"
+      ]
+    },
+    {
+      "counter": 196,
+      "commit": "f2ef793840d072836d24136b6e6a4f2d8bddd4da",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+        "explorations/conditional-build/native-graph-current-2026-12-01.md",
+        "explorations/conditional-build/native-graph-preservation-2026-12-01.md"
+      ]
+    },
+    {
+      "counter": 197,
+      "commit": "f2ef793840d072836d24136b6e6a4f2d8bddd4da",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/bet-cosmology-uniform-envelope-2026-12-01.md",
+        "explorations/conditional-build/native-graph-current-2026-12-01.md",
+        "explorations/conditional-build/native-graph-preservation-2026-12-01.md"
+      ]
+    },
+    {
+      "counter": 198,
+      "commit": "29dc9a072d1bc1d3bba66ec0aab1122fc2787450",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/bet-2plus1-graph-current-reality-2026-12-01.md",
+        "explorations/conditional-build/native-graph-variation-2026-12-01.md"
+      ]
+    },
+    {
+      "counter": 200,
+      "commit": "2e0ecfd0c91ea7c50d55d29ef19b71ccbaf23ebf",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+        "explorations/conditional-build/native-boundary-current-2026-12-01.md"
+      ]
+    },
+    {
+      "counter": 201,
+      "commit": "2e0ecfd0c91ea7c50d55d29ef19b71ccbaf23ebf",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/native-boundary-causality-2026-12-01.md",
+        "explorations/conditional-build/native-boundary-current-2026-12-01.md"
+      ]
+    },
+    {
+      "counter": 202,
+      "commit": "50bc4e22a3be24bb5caf3fc4b9831e9eb55a44e2",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/native-joint-current-2026-12-01.md"
+      ]
+    },
+    {
+      "counter": 204,
+      "commit": "a41c6669a1558fd49c57ea5b14adee437e4aeccc",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/native-graph-variation-2026-12-01.md",
+        "explorations/conditional-build/native-john-preparation-kernel-2026-12-02.md",
+        "explorations/conditional-build/native-john-real-form-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 205,
+      "commit": "306982db537ffa3861e4ab42ad3bad66a64a4641",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+        "explorations/conditional-build/native-john-real-form-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 206,
+      "commit": "bd06e55bcdf466d04c2edc94fc53fb328a68bef8",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/native-ambient-green-2026-12-03.md",
+        "explorations/conditional-build/positivity-gate-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 208,
+      "commit": "ddc0c80f2ba0036045d4dbf8ddd28dd147581be9",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/native-repair-response-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 209,
+      "commit": "52584eb8e245e9004718b945834a3de429c30c0f",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/john-cubic-continuation-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 210,
+      "commit": "32b9ed2156848e6ebd796e0db8d64a5bd4da179e",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/john-nonlinear-family-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 212,
+      "commit": "1e426a88d9c20c66fb0415ebbc723ca72f112a04",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/physical-state-constraints-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 213,
+      "commit": "df66c5b86310cbcd6e1798363f4c11a62333fceb",
+      "category": "T",
+      "owners": [
+        "explorations/conditional-build/observer-agreement-triage-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 214,
+      "commit": "d9a19f49ee2647c0aa83b27d37dbd4abb1cf78bc",
+      "category": "T",
+      "owners": [
+        "explorations/conditional-build/eve-causal-ab-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 216,
+      "commit": "9e7b040c8c0c74ae3ff446ad9d6efb131a48de6b",
+      "category": "T",
+      "owners": [
+        "explorations/conditional-build/eve-causal-cd-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 217,
+      "commit": "36288804a69b4a034d947c212663153ab1c7e954",
+      "category": "T",
+      "owners": [
+        "explorations/conditional-build/counterfactual-five-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 218,
+      "commit": "c638ffc61d6695fd190424e62660631e4d11dc3f",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/record-interference-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 220,
+      "commit": "87f68ee9a2970196ac1ac77c7de0f76f79c7442c",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dirac-integrated-chain-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 221,
+      "commit": "724087fab200182a2803202268978e4b38c53c22",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dirac-residual-boundary-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 222,
+      "commit": "8935e8cf93ce1c2fe69048b8b304dcb9ca016945",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/fermion-lower-decomposition-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 224,
+      "commit": "69ef8dae190267b8d8322c4c34474024387c15b4",
+      "category": "T",
+      "owners": [
+        "explorations/conditional-build/music-geometry-probes-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 225,
+      "commit": "23c0b83dad2489934ff7dc95e7e9888157a24cbd",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/boundary-closed-base-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 226,
+      "commit": "389bcaef1e668e6d5971fc3b189af6ea6443cc75",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/boundary-regulator-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 228,
+      "commit": "1d10e9f74b2eabfe1582a25d4428e77d401072d4",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/boundary-phase-space-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 229,
+      "commit": "89b22e4189194d06e2584a29f562032451e57c15",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 230,
+      "commit": "09b7bab9bdc66fb745b1b6dad94adb3a7a5214cc",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/causal-admission-interventions-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 232,
+      "commit": "c71c0a6efe478a8bb7de142f3c5db8955c8082e1",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 233,
+      "commit": "a6ec2f09190a035d08893e076a010f826f966d63",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/learning-geometry-universality-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 234,
+      "commit": "c02657256c775d41645a5d936c4ea075ea033691",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/learning-boundary-brackets-2026-12-03.md",
+        "explorations/conditional-build/learning-geometry-universality-2026-12-03.md",
+        "explorations/conditional-build/learning-operator-universality-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 236,
+      "commit": "c435b0da2ea5af2aee825c65be5ca3450d3a3d2d",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/local-positive-descent-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 237,
+      "commit": "b2e553f9b27d260548da3faac3303e905e3c6e64",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/matter-admission-interaction-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 238,
+      "commit": "89e509cb955ce2fea5db2535e49e0f26dc34f956",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/requirements-native-chain-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 240,
+      "commit": "e8ec1090745db216f51fb19c4c767f9f1ebea081",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/requirements-john-range-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 241,
+      "commit": "0ed3d09423905d25ef4b91f1f006b3a24a38bfe5",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/requirements-boundary-traces-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 242,
+      "commit": "7dfd60b98f95008d22ebd8f13bb558a60a03c5f1",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md",
+        "explorations/conditional-build/metric-bundle-prior-art-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 244,
+      "commit": "d4b8a129ff400cec1e409ac468c92f056b907b2f",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dilation-presymplectic-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 245,
+      "commit": "5c717ea74c7b94b56f0d5b5ae0d102e154622ebb",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dilation-charge-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 246,
+      "commit": "bc2ea88b415d0f3cf2fbccf96628d0a52b2c6f99",
+      "category": "T",
+      "owners": [
+        "explorations/conditional-build/dilation-measure-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 248,
+      "commit": "4c7da06e3bc20243bbca7e4c227346c34fb990aa",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dilation-local-identity-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 249,
+      "commit": "3a2459404c899764f24c5417b557b0332c29fd41",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/dilation-reduction-control-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 250,
+      "commit": "79bc3d53b352cbc479f88b357f3c8d2a25a57753",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+        "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+        "explorations/conditional-build/dilation-metric-concomitant-2026-12-03.md",
+        "explorations/conditional-build/dilation-reduction-control-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 252,
+      "commit": "717736e8bfc732bef1d5f9128eb635bf5317c8d6",
+      "category": "S",
+      "owners": [
+        "explorations/conditional-build/action-transgression-2026-12-03.md",
+        "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 253,
+      "commit": "f7db08e9028413459b7c536b887db9f5ef5807e8",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/metric-tangent-locality-2026-12-03.md"
+      ]
+    },
+    {
+      "counter": 254,
+      "commit": "2bda55d9edde3264000449a930948e43f8f6a55f",
+      "category": "C",
+      "owners": [
+        "explorations/conditional-build/metric-quadratic-completion-2026-12-03.md"
+      ]
+    }
+  ],
+  "december_categories": {
+    "C": 40,
+    "D": 5,
+    "S": 18,
+    "T": 3
+  },
+  "blind_check": {
+    "seed": "Joe-drift-followup-2026-12-11|845fd2b12259b73479c2bceb35910e8b4ad581ea",
+    "method": "first10 by SHA256(seed|counter), no replacement, fixed before inspection",
+    "draw": [
+      {
+        "counter": 257,
+        "commit": "c0a0f3b1be4da7cfe24ddde6f104971ac288c5f3",
+        "owners": [
+          "explorations/conditional-build/axiom-agreement-2026-12-04.md"
+        ],
+        "selected_owner": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+        "original_label": "D",
+        "checker_label": "D",
+        "checker_reason": "Typing and lift-freedom accounting; C plausible for native cover calculations."
+      },
+      {
+        "counter": 266,
+        "commit": "14624bd07914ddefd09671086632c604e27d8628",
+        "owners": [
+          "explorations/conditional-build/record-coarse-graining-2026-12-04.md"
+        ],
+        "selected_owner": "explorations/conditional-build/record-coarse-graining-2026-12-04.md",
+        "original_label": "C",
+        "checker_label": "T",
+        "checker_reason": "One-step toy application of existing criterion; C plausible for native diagnostic."
+      },
+      {
+        "counter": 325,
+        "commit": "9ac60292735cf3f3888150124e9f1b3661f11b73",
+        "owners": [
+          "explorations/conditional-build/full-trace-secular-2026-12-11.md"
+        ],
+        "selected_owner": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+        "original_label": "S",
+        "checker_label": "S",
+        "checker_reason": "Quantified preparation-family invariant with scoped native resolvent; C plausible for fixed inputs."
+      },
+      {
+        "counter": 341,
+        "commit": "8262bef865be713c5178a1cac8714e2192c0d655",
+        "owners": [
+          "explorations/conditional-build/exterior-corner-completion-2026-12-11.md",
+          "explorations/conditional-build/returning-sheet-2026-12-11.md"
+        ],
+        "selected_owner": "explorations/conditional-build/exterior-corner-completion-2026-12-11.md",
+        "original_label": "C",
+        "checker_label": "C",
+        "checker_reason": "Specific D2 corner and formal tail."
+      },
+      {
+        "counter": 322,
+        "commit": "03bf44e1bf6834a8b0cb4853f2ebd949ace8f915",
+        "owners": [
+          "explorations/conditional-build/mean-output-null-2026-12-10.md"
+        ],
+        "selected_owner": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+        "original_label": "C",
+        "checker_label": "C",
+        "checker_reason": "Fixed16-parameter bank; general closure criterion supports diagnostic."
+      },
+      {
+        "counter": 296,
+        "commit": "25012273461a466ceed162d0db44634d021593c3",
+        "owners": [
+          "explorations/conditional-build/cw-packet-transfer-2026-12-08.md"
+        ],
+        "selected_owner": "explorations/conditional-build/cw-packet-transfer-2026-12-08.md",
+        "original_label": "S",
+        "checker_label": "S",
+        "checker_reason": "Class theorem for positive-Clifford base systems and reusable support bound."
+      },
+      {
+        "counter": 306,
+        "commit": "1f4d907cac8289134b324265a25f55ae83a6a495",
+        "owners": [
+          "explorations/conditional-build/e2-action-adjoint-2026-12-08.md"
+        ],
+        "selected_owner": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+        "original_label": "C",
+        "checker_label": "S",
+        "checker_reason": "Reusable Hermitian-graph identities and preservation/boundary criterion; mixed native/structural."
+      },
+      {
+        "counter": 282,
+        "commit": "f392f135d1c141a93e80f639e5a089efe26657d9",
+        "owners": [
+          "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+          "explorations/conditional-build/selection-rule-2026-12-04.md"
+        ],
+        "selected_owner": "explorations/conditional-build/music-geometry-reassessment-2026-12-04.md",
+        "original_label": "T",
+        "checker_label": "T",
+        "checker_reason": "Music comparator reassessment."
+      },
+      {
+        "counter": 289,
+        "commit": "f31165ffec99a5213f070d0b8ec79a8aa5175dde",
+        "owners": [
+          "explorations/conditional-build/bet-cosmology-tensor-error-2026-12-07.md",
+          "explorations/conditional-build/john-transfer-bounds-2026-12-07.md",
+          "explorations/conditional-build/john-transfer-domain-2026-12-07.md",
+          "explorations/conditional-build/john-transfer-growth-2026-12-07.md"
+        ],
+        "selected_owner": "explorations/conditional-build/john-transfer-growth-2026-12-07.md",
+        "original_label": "C",
+        "checker_label": "C",
+        "checker_reason": "Specified nonlinear John family with inherited bounds."
+      },
+      {
+        "counter": 324,
+        "commit": "9a1f1bf33f2f13836c41ef9740bbdcf90f9245d7",
+        "owners": [
+          "explorations/conditional-build/mean-bounded-response-2026-12-10.md"
+        ],
+        "selected_owner": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+        "original_label": "C",
+        "checker_label": "C",
+        "checker_reason": "Frozen42-state spectrum and bank-independent slope, generic tools only."
+      }
+    ]
+  },
+  "blind_check_summary": {
+    "agreement": 8,
+    "sample": 10,
+    "original_S": 2,
+    "checker_S": 3,
+    "disagreements": [
+      266,
+      306
+    ],
+    "whole_population_relabelled": false
+  },
+  "input_hashes": {
+    "CURRENT-STATE.yaml": "a749e6667a3cd10cebb4e5926bc5b78f76880b2c792e6d1e749c13117e8625b1",
+    "lab/process/action-constraint-matrix.json": "219b52c8e4074f2a1a79d9abb705511a908686efe89e2462f575c70f46f9a66a",
+    "lab/process/action-class.json": "9296ba96061d3ac0f45274a6e5916024886606a3300f510d0c6d387805facd20",
+    "lab/process/discovery-bets.json": "0c72fe6ad830e55cb032be16f22e225c854d66b9bc2421a0cc183e1799d79a8b",
+    "lab/process/weekly-metrics.json": "59c142bbebd563d3a69a82f33a338f9dfec4bccd8f8b1329f722472483d66a2e"
+  },
+  "category_definitions": {
+    "C": "construction-specific",
+    "S": "structural theorem/criterion with scoped application; mixed general/native S if stated deliverable includes reusable quantified class criterion",
+    "D": "documentary/typing",
+    "T": "comparator/probe",
+    "limits": "Mutually exclusive editorial labels, not all-C credit or effort measures"
+  }
+}

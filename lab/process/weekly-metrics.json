@@ -118,6 +118,50 @@
         "lab/process/action-constraint-matrix.json#manual_run_accounting"
       ],
       "included_owner_wave": "lab/process/source-relevance-wave.json (scientific evidence; execution provenance retained by its owner)"
+    },
+    {
+      "week_ending": "2026-12-11",
+      "window_start": "2026-12-04",
+      "as_of_revision": "845fd2b12259b73479c2bceb35910e8b4ad581ea",
+      "as_of_program_counter": 344,
+      "coverage": "Directed retrospective counters256..343, compared with168..255; cadence slots, not effort or bet-result count. Full original labels retained.",
+      "runs": {
+        "scientific_total": 88,
+        "by_lane": {
+          "B_cadence_slots": 66,
+          "LC_cadence_slots": 22
+        },
+        "manual_accounted": 88,
+        "unclassified_counter_increments": 0
+      },
+      "matrix_cells_changed": 0,
+      "intersections_changed": 0,
+      "ledger_rows_moved": null,
+      "summary_for_joe": "Zero cell/intersection edits in both equal windows; no justified missed status change;8 candidate evidence mappings need review. No new scientific outcome. Ledger movement not re-audited here.",
+      "scope_and_bridge": {
+        "audit": "lab/process/drift-followup-2026-12-11.md",
+        "data": "lab/process/drift-followup-2026-12-11.json",
+        "December_C_S_D_T": {
+          "C": 40,
+          "S": 18,
+          "D": 5,
+          "T": 3
+        },
+        "baseline_C_S_D_T": {
+          "C": 39,
+          "S": 20,
+          "D": 0,
+          "T": 7
+        },
+        "any_cell_or_intersection_edits": 0,
+        "backlog": {
+          "confirmed_missed": 0,
+          "not_determinable_mapping": 8,
+          "no_direct_effect": 8,
+          "no_direct_row": 2
+        },
+        "blind_agreement": "8/10; sample S original2, checker3; no population relabeling"
+      }
     }
   ],
   "research_efficiency_review": {
