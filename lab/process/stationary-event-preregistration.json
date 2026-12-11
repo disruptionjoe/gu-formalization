@@ -1,0 +1,44 @@
+{
+  "id": "stationary-event-2026-12-11",
+  "registered_at": "2026-12-11T11:13:25.332560+00:00",
+  "basis_revision": "c73a8f02a0a76c7540851c1c5c5395f89fd82684",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "class_covered": "Unchanged W2 K95 stationary59 polynomial F=t+hS+hKt+hN(t,t), same real germ and dyadic Gram scaling; no physical state/boundary, no full216 Jacobian claim.",
+  "authority": "Joe Go after c73a8f02a continuation closeout; one bounded successor",
+  "expected_delta": "Distinguish last enclosure failure from a certified singular stationary point and connect any event to the owned germ.",
+  "kill_condition": "None: no class-C, physical or SOURCE exclusion; failed enclosure is U.",
+  "observer_readout_premise": "Not applicable; stationary polynomial certificate, no detector or observation descent.",
+  "fixed_method": {
+    "starting_h": "16570257/131072000",
+    "target_h": "3/20",
+    "scout_precision": "double scout followed by rational Newton corrections rounded to40 then70 decimals in fixed order; max8 rational corrections per endpoint and50 numerical iterations",
+    "fixed_h_tubes": "Reuse exact prior polynomial/tube checker, unchanged dyadic norm; initial step1/10000 max1/1000 min2^-35, max500accepted/1200attempts. Endpoint refinement may change center only with a certified containment bridge to prior ball.",
+    "event": "One augmented P=(F,Jv,v_j-1), unknown(y,h,v), j=smallest largest-absolute component of first SVD null scout. No pivot/family scan. Exact rational approximate-root/inverse and uniform polynomial Hessian bound certify a root.",
+    "chart": "Same j may parameterize the stationary curve; solve F for remaining58 y andh. Uniform exact/interval contractions, connect endpoint and event by containment. To call first stationary event require regular preceding path plus exclusion of other Jacobian zeros in chart, e.g. signed curvature. A chart is a parameter choice, no physical field removed.",
+    "scout_interval": "starting_h <= h <=3/20; declared old numerical turn0.1317056 is a seed, not a certificate",
+    "resource_cap": "2000 seconds total producer; serial local execution, no native family census",
+    "proof": "exact rational or rigorous Arb intervals only; floating residuals/SVD/curvature cannot decide.",
+    "stop": "certified connected event; regular continuation past oldturn; or exact named failed enclosure/bound at fixed cap"
+  },
+  "outcomes": {
+    "ESTABLISHED": "A certified stationary-Jacobian event connected to the germ (first-event status separately proved), or regular germ continuation past1317056/10000000. No physical or full-constraint conclusion.",
+    "RULED OUT": "Not used; no T1 nonexistence or class kill in this numerical wave.",
+    "UNDETERMINED": "Neither target certified within frozen scope/budget; retain partial segment or isolated event certificate with explicit missing connection."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.45,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.55
+  },
+  "attempt": 2,
+  "controls": [
+    "Known scalar fold and nonsingular control",
+    "Independently assembled augmented derivatives",
+    "Corrupted certificate rejection",
+    "Bridge containment and source-hash checks"
+  ],
+  "next_condition": "If connected event remainsU, name failed bound once; no automatic repeat.",
+  "choice_budget_change": 0,
+  "accounting": "Regular330->331/LB203->204; next ordinary run LC, no bet/packet reset."
+}

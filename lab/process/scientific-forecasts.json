@@ -6053,6 +6053,42 @@
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; success is a numerical certificate, not positivity or SOURCE transfer."
       }
+    },
+    {
+      "id": "stationary-event-2026-12-11",
+      "kind": "prospective",
+      "requirement": "stationary-real-continuation",
+      "attempt_id": "stationary-event-2026-12-11",
+      "source": "lab/process/stationary-event-preregistration.json",
+      "recorded_at": "2026-12-11T11:13:25.332560+00:00",
+      "registered_at": "2026-12-11T11:13:25.332560+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 2,
+      "result_ref": "explorations/conditional-build/stationary-event-2026-12-11.md",
+      "statement": "Certify stationary59 event connected to germ or regular continuation beyond prior turn; first-event status independently qualified.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.55
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Connected stationary event under fixed polynomial/continuation scope",
+        "provenance": {
+          "type": "agent pre-execution operational forecast",
+          "ref": "lab/process/stationary-event-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; numerical certificate target only"
+      }
     }
   ],
   "abandoned_attempts": [],
