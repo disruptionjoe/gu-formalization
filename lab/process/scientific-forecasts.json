@@ -5855,6 +5855,45 @@
       },
       "attempt_scope": "First native modulation-jet decomposition attempt; prior full-trace exclusion fixes the drift but does not resum it.",
       "resolution_scope": "Formal native modulation jets only; no nonlinear stability or SOURCE posterior."
+    },
+    {
+      "id": "lc-mean-graph-2026-12-11",
+      "kind": "prospective",
+      "requirement": "local-leading-mean-graph-classification",
+      "attempt_id": "lc-mean-graph-2026-12-11",
+      "source": "lab/process/lc-mean-graph-preregistration.json",
+      "recorded_at": "2026-12-11T08:26:04.798873+00:00",
+      "registered_at": "2026-12-11T08:26:04.798873+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-mean-graph-2026-12-11.md",
+      "statement": "Local exact invariant graphs of the owned triangular leading amplitude/growing-mean lift exist near the actual nonstationary two-input seed and are classified by transverse trace data; determine normal tracking and formal-jet limits separately.",
+      "condition": "Owned full-polarization quadratic Banach amplitude flow on X_rho*, original p/m seed, native mean source and all growing temporal sectors of frozen K95 printed kappa12. Fixed epsilon>0, local flow tube inside owned existence interval. No full nonlinear PDE, state law, positive form or physical readout.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Local exact invariant graphs of the owned triangular leading amplitude/growing-mean lift exist near the actual nonstationary two-input seed and are classified by transverse trace data; determine normal tracking and formal-jet limits separately.",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/lc-mean-graph-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First local state-space graph classification for this triangular lift; mean-preparation trajectory formula and formal modulation are separate prior attempts.",
+      "resolution_scope": "Leading triangular coefficient model only; no physical/SOURCE posterior."
     }
   ],
   "abandoned_attempts": [],

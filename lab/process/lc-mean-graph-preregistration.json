@@ -1,0 +1,29 @@
+{
+  "id": "lc-mean-graph-2026-12-11",
+  "registered_at": "2026-12-11T08:26:04.798873+00:00",
+  "basis_revision": "bf06cda643ce79dd4171524309db4fa9bdf434e5",
+  "program_target": "BET-MASS-GAP",
+  "tier": "T2",
+  "statement": "Local exact invariant graphs of the owned triangular leading amplitude/growing-mean lift exist near the actual nonstationary two-input seed and are classified by transverse trace data; determine normal tracking and formal-jet limits separately.",
+  "class_covered": "Owned full-polarization quadratic Banach amplitude flow on X_rho*, original p/m seed, native mean source and all growing temporal sectors of frozen K95 printed kappa12. Fixed epsilon>0, local flow tube inside owned existence interval. No full nonlinear PDE, state law, positive form or physical readout.",
+  "tests": [
+    "Confirm actual generated resonant-mode tangent is nonzero, making a local transverse section available without a new physical clock.",
+    "Construct all C1 local graph solutions by characteristics, with arbitrary transverse trace, and verify graph invariance on tube residence only.",
+    "Test whether graphs attract or repel nearby mean histories. Bound graph values and dependence on terminal/transverse data; no datum selected.",
+    "Derive formal epsilon recurrence and compare its first native source jets with owned q0 and q2. Keep full secular modulation/cubic correction distinct from this leading triangular lift.",
+    "Test sign mutation, constant and polynomial controls and characteristic composition; state exact missing coupled equation/domain for full PDE transfer."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Exact local graph classification with native nonstationary specialization; stability, selection, and full-PDE transfer reported separately.",
+    "RULED OUT": "Explicit obstruction to the stated local graph construction on the declared leading lift.",
+    "UNDETERMINED": "Missing owned flow/source or graph regularity input prevents the stated classification."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.15
+  },
+  "choice_budget_change": 0,
+  "accounting": "LC327->328; MASS-GAP22->23/24 only. LB201, other bets and packet caps unchanged.",
+  "reuse": "mean-preparation already proves trajectory-wise terminal formula/sensitivity; new delta is graph on an open amplitude tube, classification of all transverse data and comparison with formal modulation."
+}
