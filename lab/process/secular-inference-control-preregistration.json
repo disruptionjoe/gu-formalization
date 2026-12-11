@@ -1,0 +1,28 @@
+{
+  "id": "secular-inference-control-2026-12-11",
+  "basis_revision": "c2dcdab24e58d16c28156ec22ac2c4f06e950101",
+  "registered_at": "2026-12-11T09:08:51.573383+00:00",
+  "tier": "T3",
+  "program_target": "LB-CLASS inference calibration",
+  "kind": "known_answer_replication",
+  "authority": "Joe one-time quick-win sweep 2026-12-11, seed3 adapted",
+  "owner": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
+  "fixed_model": "Hdot=e^2-H^2, H(0)=0, e>0, t>=0; H=e tanh(e t); e denotes H_star, not kappa or native John amplitude. Scalar coefficient observable only.",
+  "criteria": [
+    "Authenticate existing owner formula; no new action or GU parameter identification.",
+    "Check exact ODE, initial condition, bound0<=H<e using exp(2e t), and nonzero coefficient e^2 t.",
+    "Obtain one explicit remainder inequality and report its time scale; no nonlinear John or physical-stability conclusion.",
+    "Plant changed nonlinear-sign and constant-slope histories; verify the residual rejects both."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "All declared replay and scope checks pass.",
+    "RULED OUT": "Only the claimed exact control in this fixed scalar equation fails an identity.",
+    "UNDETERMINED": "Owner or exact verification unavailable."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.98,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.01
+  },
+  "accounting": "Known-answer calibration only: no scientific/LC/bet/packet counter; no new hypothesis attempt about GU positivity or native drift. One replay attempt; new ledger entry only, older outcomes immutable."
+}

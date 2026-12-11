@@ -1544,6 +1544,10 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First native modulation-jet decomposition attempt; prior full-trace exclusion fixes the drift but does not resum it."
+    },
+    "secular-inference-calibration": {
+      "description": "Known-answer inference controls, not native drift or GU hypotheses",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -5942,6 +5946,42 @@
         },
         "actual_outcome": "lower_bound_only",
         "brier_score": 0.5408
+      }
+    },
+    {
+      "id": "secular-inference-control-2026-12-11",
+      "kind": "known_answer_replication",
+      "requirement": "secular-inference-calibration",
+      "attempt_id": "secular-inference-control-2026-12-11",
+      "source": "lab/process/secular-inference-control-preregistration.json",
+      "recorded_at": "2026-12-11T09:08:51.573383+00:00",
+      "registered_at": "2026-12-11T09:08:51.573383+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "preregistered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "lab/process/secular-inference-control-2026-12-11.md",
+      "statement": "Replay the owned closed-slicing scalar equation as a bounded exact nonlinear observable with a nonzero secular fixed-time Taylor coefficient; do not infer native nonlinear stability.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.98,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.01
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Replay the owned closed-slicing scalar equation as a bounded exact nonlinear observable with a nonzero secular fixed-time Taylor coefficient; do not infer native nonlinear stability.",
+        "provenance": {
+          "type": "agent pre-execution known-answer operational forecast",
+          "ref": "lab/process/secular-inference-control-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior update; known-answer stratum kept separate."
       }
     }
   ],
