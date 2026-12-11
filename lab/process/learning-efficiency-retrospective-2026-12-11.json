@@ -1,0 +1,1607 @@
+{
+  "schema_version": 1,
+  "status": "process assessment; no scientific claim or forecast change",
+  "basis_commit": "0946029d9fc0a746d19d203b216ab862c2b18263",
+  "inputs_sha256": {
+    "lab/process/scientific-forecasts.json": "f787816978952d5bd31a7b8987dad5b2c1a6789615310d9ffbe966f68b06d4d7",
+    "lab/process/claims.jsonl": "b6165ab0dd552e857c10df4c64b41067b06c13e91773c7df9b74425a6276a872",
+    "lab/process/claims-parse-report.json": "cd5d3b42bbef4dfe75f5b89c1932ecac293bce6ebb7985bef33c0d7bbb70f1f5",
+    "scripts/claims-normalization.json": "42ae36a61c1d8b281aef9ad644849c4c2c0a72a7c0001d8b26232c34378e521e"
+  },
+  "counting_rules": {
+    "unit": "primary forecast entry; owner report counts separately",
+    "favorite": "strict numerical maximum, ties separate; missing prior unknown",
+    "lane": "owner program_target prefix LB; packets secondary overlapping descriptors, not disjoint lane",
+    "month": "registration timestamps and owner-created labels reported separately; no earlier-month outcomes inferred",
+    "categories": "S specified/sharpened missing object; C scoped class/control conclusion; P corrected inference/premise; R previously named gap retained; B partial construction. Editorial nonexclusive labels, not a new scoring rule. S is not proof of global novelty."
+  },
+  "summary": {
+    "entries": 118,
+    "actual_outcomes": {
+      "ESTABLISHED": 62,
+      "RULED OUT": 21,
+      "UNDETERMINED": 31,
+      "None": 4
+    },
+    "u_entries": 31,
+    "u_favorite": 26,
+    "u_tied_favorite": 0,
+    "u_other_favorite": 4,
+    "u_prior_unknown": 1,
+    "u_favorite_unique_owner_files": 21,
+    "u_favorite_dispatch_entries": 3,
+    "u_favorite_non_dispatch_owner_files": 19,
+    "non_dispatch_delivery_counts": {
+      "B": 11,
+      "R": 17,
+      "C": 9,
+      "P": 6,
+      "S": 5
+    },
+    "repeat_only_non_dispatch_owners": [
+      "explorations/conditional-build/oa2-nested-2026-12-04.md"
+    ]
+  },
+  "u_entries": [
+    {
+      "id": "quotient-full-gauge",
+      "kind": "historical_backfill",
+      "attempt_id": "temporal-dilation-quotient",
+      "registered_at": "2026-12-04T03:15:58.214980+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-03",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md",
+      "source_sha256": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "boundary-extra",
+      "primary_probabilities": null,
+      "primary_favorites": [],
+      "u_strict_favorite": false,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": null,
+      "score_exclusion": "No documented full numeric prior and immutable pre-test timing; do not impute.",
+      "forecast_timing": "No directional prior recovered; record objective is not a forecast",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "dilation-T1",
+      "kind": "prospective_exploratory",
+      "attempt_id": "dilation-T1",
+      "registered_at": "2026-12-04T03:29:46.574292+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-03",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/dilation-presymplectic-2026-12-03.md",
+      "source_sha256": "c694d1db193e78acf3aa6c7de67b9b7e93cec429c6f54fc72a6184b669bb24c6",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "dilation-status",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.1,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.85
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.03500000000000001,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": "Operational result only; no physical hypothesis likelihood or grade effect.",
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "dilation-T2",
+      "kind": "prospective_exploratory",
+      "attempt_id": "dilation-T2",
+      "registered_at": "2026-12-04T03:29:46.574292+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-03",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/dilation-charge-2026-12-03.md",
+      "source_sha256": "317ba8965ce0458374d03850d8be4f7d8b9f0f686958929037077ab42ca2e5e7",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "dilation-status",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.05,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.9
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.014999999999999996,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": "Operational result only; no physical hypothesis likelihood or grade effect.",
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "dilation-T3",
+      "kind": "prospective_exploratory",
+      "attempt_id": "dilation-T3",
+      "registered_at": "2026-12-04T03:29:46.574292+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-03",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "source_sha256": "91d6c3b065d26c3da1ee1dc48cd64001cf1a29bbd77c5dfade3f940068093cb3",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "dilation-status",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.1,
+        "RULED OUT": 0.1,
+        "UNDETERMINED": 0.8
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.059999999999999984,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": "Operational result only; no physical hypothesis likelihood or grade effect.",
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "local-W1",
+      "kind": "prospective_exploratory",
+      "attempt_id": "local-W1",
+      "registered_at": "2026-12-04T04:18:07.763375+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-03",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+      "source_sha256": "ff7e80129fc3ced7ac925288720c190c0579a04486f8e4355af01cf96cc0e5df",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "dilation-local",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.25,
+        "RULED OUT": 0.1,
+        "UNDETERMINED": 0.65
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.19499999999999998,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": "Preregistered operational statement only; native dilation remains UNDETERMINED. No physical likelihood update.",
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "random-data-native-transfer",
+      "kind": "prospective_exploratory",
+      "attempt_id": "random-data-feasibility",
+      "registered_at": "2026-12-04T11:13:55.909792+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "source_sha256": "ab16c976ddc89910866dc2b36695bb868dc51bbf79a21eca6cd04e1906487113",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "statistics-B3",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.05,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.9
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.014999999999999996,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": "Operational finite result / transfer availability only; no physical probability update.",
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "axiom-OA-A2",
+      "kind": "prospective_exploratory",
+      "attempt_id": "axiom-OA-fixed",
+      "registered_at": "2026-12-04T11:59:42.472033+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "source_sha256": "ec911b6c42ff7d3041d3d27ef24800e33af897ba0e865088796e7b74914a0ea4",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "axiom-1",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.05,
+        "RULED OUT": 0.1,
+        "UNDETERMINED": 0.85
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.03500000000000001,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": "Broad pairing question U; local obstruction does not count as a broad kill. One fixed OA attempt, two scientific waves plus light A0.",
+      "secondary_or_refined_records": {
+        "packet_disposition_rescore": {
+          "authority": "Joe direct OA2 directive,2026-12-04",
+          "outcome": "RULED OUT",
+          "target": "OA as a nontrivial physical-state selection rule on owned common-state records",
+          "brier_against_original_vector": 1.535,
+          "classification": "requested forecast miss against packet selection disposition; changed-target diagnostic, not comparable same-question calibration",
+          "original_question_and_score_retained": true,
+          "scope_note": "Broad nonlocal/history-dependent pairing remains UNDETERMINED; no nonexistence theorem is substituted."
+        }
+      }
+    },
+    {
+      "id": "oa2-OA2-selection",
+      "kind": "prospective_exploratory",
+      "attempt_id": "axiom-OA2-fixed",
+      "registered_at": "2026-12-04T13:27:13.277929+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/oa2-record-update-2026-12-04.md",
+      "source_sha256": "5016a61ba2609eded51ab7ded749c2a610807e2112c03a0b1b9c63674d9f0e7d",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "axiom-2",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.3,
+        "RULED OUT": 0.2,
+        "UNDETERMINED": 0.5
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.38,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "oa2-D3-bound",
+      "kind": "prospective_exploratory",
+      "attempt_id": "axiom-OA2-fixed",
+      "registered_at": "2026-12-04T13:27:13.277932+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "source_sha256": "c66c3162be5d446e0c3fc1caef0415fea41608c23058231b70fb23dd38ea4e3b",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "axiom-2",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.1,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.75
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.095,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "OA2-N",
+      "kind": "prospective_exploratory",
+      "attempt_id": "axiom-OA2-N-fixed",
+      "registered_at": "2026-12-04T13:48:15.752330+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "source_sha256": "79d116d051fbb1084412d29f0f90958df53117c7d9963cf68a0f0a15fe11183b",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "axiom-2",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.35,
+        "RULED OUT": 0.2,
+        "UNDETERMINED": 0.45
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.465,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "blind-vacuum",
+      "kind": "prospective_exploratory",
+      "attempt_id": "blind-vacuum-fixed",
+      "registered_at": "2026-12-04T14:09:01.307991+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "source_sha256": "a14fdb3a56daff100d074e9612828a8d9e7ba82a214e6eee78a0e18f95151cb9",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "blind-spot",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.35,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.5
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.395,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "blind-topology",
+      "kind": "prospective_exploratory",
+      "attempt_id": "blind-topology-fixed",
+      "registered_at": "2026-12-04T14:09:01.308006+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
+      "source_sha256": "797e84d65e076eb492ca06ab1c3a98e2ee71c3cb7076d070bd68d99d29c298ea",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "blind-spot",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.35,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.5
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.395,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "blind-time",
+      "kind": "prospective_exploratory",
+      "attempt_id": "blind-time-fixed",
+      "registered_at": "2026-12-04T14:09:01.308012+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "source_sha256": "fe12629dda9cd620a89d9d293d0bf0cc42bb58c55eaf1e9c3793fb0e3934ac85",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "blind-spot",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.4,
+        "RULED OUT": 0.1,
+        "UNDETERMINED": 0.5
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.42,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "metric-response-2026-12-04",
+      "kind": "prospective_exploratory",
+      "attempt_id": "metric-response-fixed",
+      "registered_at": "2026-12-04T15:03:52.934301+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "source_sha256": "c0f01494582dffbe1bb26d07cda822d1a8086cdb2fb4e3c8b000c3c61dce87d0",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "metric-response",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.15,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.8
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.065,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "metric-vertex-2026-12-04",
+      "kind": "prospective_exploratory",
+      "attempt_id": "metric-vertex-fixed",
+      "registered_at": "2026-12-04T15:18:35.495104+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "source_sha256": "30f4f20cf5688802f14c5b7e5001b8124686b4b681cf7aab56e29500b0a3d202",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "metric-vertex",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.15,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.8
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.065,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "full-lower-bounded-2026-12-04",
+      "kind": "prospective_exploratory",
+      "attempt_id": "full-lower-bounded-1",
+      "registered_at": "2026-12-04T20:24:02.337011+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/full-john-stability-2026-12-04.md",
+      "source_sha256": "cec0ce8dab0b20ec436a038c9bb1b45347383e425ddcf01ab6d8605f1014b133",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "full-John-stability",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.2,
+        "RULED OUT": 0.6,
+        "UNDETERMINED": 0.2
+      },
+      "primary_favorites": [
+        "RULED OUT"
+      ],
+      "u_strict_favorite": false,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 1.04,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "selection-joint-2026-12-04",
+      "kind": "prospective_exploratory",
+      "attempt_id": "selection-joint-1",
+      "registered_at": "2026-12-04T21:24:03.796431+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "source_sha256": "690287ec13746929b068c41563ce66a8f34812fe7b19ac242f52323e45859f38",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "selection-rule",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.15,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.7
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.135,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "selection-external-2026-12-04",
+      "kind": "prospective_exploratory",
+      "attempt_id": "selection-external-1",
+      "registered_at": "2026-12-04T21:24:03.796503+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "source_sha256": "690287ec13746929b068c41563ce66a8f34812fe7b19ac242f52323e45859f38",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "selection-rule",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.35,
+        "RULED OUT": 0.1,
+        "UNDETERMINED": 0.55
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.33499999999999996,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "selection-feedback-2026-12-04",
+      "kind": "prospective_exploratory",
+      "attempt_id": "selection-feedback-1",
+      "registered_at": "2026-12-04T21:24:03.796527+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-04",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "source_sha256": "690287ec13746929b068c41563ce66a8f34812fe7b19ac242f52323e45859f38",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "selection-rule",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.3,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.55
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.31499999999999995,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "john-finite-coupling-2026-12-05",
+      "kind": "prospective_exploratory",
+      "attempt_id": "selection-feedback-3",
+      "registered_at": "2026-12-05T13:25:47.785125+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-05",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "source_sha256": "8a0003f038843d09fdbc73a51c88bbc152437d363ed6e8e43ec4769296139b35",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "john-finite-coupling",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.4,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.45
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.4850000000000001,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "john-omitted-order-2026-12-05",
+      "kind": "prospective_exploratory",
+      "attempt_id": "john-omitted-order-1",
+      "registered_at": "2026-12-05T13:25:47.785192+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-05",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "source_sha256": "8a0003f038843d09fdbc73a51c88bbc152437d363ed6e8e43ec4769296139b35",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "john-finite-coupling",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.15,
+        "RULED OUT": 0.1,
+        "UNDETERMINED": 0.75
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.095,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": null,
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "source-selection-rule-2026-12-08",
+      "kind": "prospective_exploratory",
+      "attempt_id": "source-selection-rule-2026-12-08",
+      "registered_at": "2026-12-08T16:46:44.576843+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+      "source_sha256": "996233359a658b8c97deecd38a9fd226fabeeace96d1bdedd017d9e92db60d05",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "packet-A",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.6,
+        "RULED OUT": 0.0,
+        "UNDETERMINED": 0.4
+      },
+      "primary_favorites": [
+        "ESTABLISHED"
+      ],
+      "u_strict_favorite": false,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.72,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "UNDETERMINED: source ingredients are located but no complete K77-source to held-K95 boundary/preparation/positive-state transfer is established. This is not an absence-in-theory result.",
+      "score_note": null,
+      "secondary_or_refined_records": {
+        "refined_forecast": {
+          "probabilities": {
+            "transferable_rule": 0.1,
+            "scoped_typed_gap": 0.5,
+            "UNDETERMINED": 0.4
+          },
+          "actual_outcome": "UNDETERMINED",
+          "brier_score": 0.62
+        }
+      }
+    },
+    {
+      "id": "finite-strength-stability-dispatch-2026-12-08",
+      "kind": "prospective_exploratory",
+      "attempt_id": "finite-strength-stability-dispatch-2026-12-08",
+      "registered_at": "2026-12-08T17:07:56.963409+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "source_sha256": "9f526d85061268249d4b47746edb169ad9abb4ef0b23612283d7f26ebf8cb0da",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "packet-B",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.45,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.4
+      },
+      "primary_favorites": [
+        "ESTABLISHED"
+      ],
+      "u_strict_favorite": false,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.585,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "Full native finite-strength spectral target UNDETERMINED at cap3; point profiles do not establish branch/remainder transfer.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "state-trace-domain-dispatch-2026-12-08",
+      "kind": "prospective_exploratory",
+      "attempt_id": "state-trace-domain-dispatch-2026-12-08",
+      "registered_at": "2026-12-08T17:07:56.963409+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+      "source_sha256": "206891bb1e873af6a689a667943a7e6da967b479f03b04e060ebc58b56289bb4",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "packet-C-dispatch",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.6,
+        "RULED OUT": 0.1,
+        "UNDETERMINED": 0.3
+      },
+      "primary_favorites": [
+        "ESTABLISHED"
+      ],
+      "u_strict_favorite": false,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.86,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "Typed dispatch only; no computed native spectrum or state, no wave credit.",
+      "score_note": null,
+      "secondary_or_refined_records": {
+        "refined_forecast": {
+          "probabilities": {
+            "positive_invariant_state": 0.15,
+            "minimal_external_datum": 0.45,
+            "RULED OUT": 0.1,
+            "UNDETERMINED": 0.3
+          },
+          "actual_outcome": "UNDETERMINED",
+          "brier_score": 0.725
+        }
+      }
+    },
+    {
+      "id": "john-profile-validation-2026-12-08",
+      "kind": "prospective_exploratory",
+      "attempt_id": "john-profile-validation-2026-12-08",
+      "registered_at": "2026-12-08T17:22:59.488628+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "source_sha256": "9f526d85061268249d4b47746edb169ad9abb4ef0b23612283d7f26ebf8cb0da",
+      "program_target": "LB-CLASS",
+      "lane": "B",
+      "packet_tag": "packet-B",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.4,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.55
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.365,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "Endpoint subresult established, whole preregistered amplitude interval UNDETERMINED; no retrospective narrowing of forecast.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "packet-d-common-model-2026-12-08",
+      "kind": "prospective_dispatch",
+      "attempt_id": "packet-d-common-model-2026-12-08",
+      "registered_at": "2026-12-08T19:36:31.461579+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
+      "source_sha256": "f0ee3941351c81b20f0b556726247120356617c6efee5b1ee4b262c6425ec29e",
+      "program_target": "LB-CLASS physical-state requirements",
+      "lane": "B",
+      "packet_tag": "packet-D",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.1,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.75
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.095,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "packet-d-backreaction-stability-2026-12-08",
+      "kind": "prospective_dispatch",
+      "attempt_id": "packet-d-backreaction-stability-2026-12-08",
+      "registered_at": "2026-12-08T19:36:31.461579+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
+      "source_sha256": "f0ee3941351c81b20f0b556726247120356617c6efee5b1ee4b262c6425ec29e",
+      "program_target": "LB-CLASS physical-state requirements",
+      "lane": "B",
+      "packet_tag": "packet-D",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.4,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.45
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.485,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "packet-e-derived-algebra-2026-12-08",
+      "kind": "prospective_dispatch",
+      "attempt_id": "packet-e-derived-algebra-2026-12-08",
+      "registered_at": "2026-12-08T19:36:31.461579+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md",
+      "source_sha256": "8b8be11dea9b489c57a3918619fa18a68e736321a98fcdb479b46e5b1ea090af",
+      "program_target": "LB-CLASS physical-state requirements",
+      "lane": "B",
+      "packet_tag": "packet-E",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.2,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.65
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.185,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "No native stability/state experiment executed; score is declared dispatch U or process table completion, not physical evidence.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "d2-common-model-2026-12-08",
+      "kind": "prospective",
+      "attempt_id": "d2-common-functional-2026-12-08",
+      "registered_at": "2026-12-09T00:41:40.513427+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "source_sha256": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+      "program_target": "LB-CLASS physical-state requirements",
+      "lane": "B",
+      "packet_tag": "packet-D",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.1,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.75
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.095,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "D2 local action and sources established; full model and backreacted stability U. No D1 rescore; no GU posterior update.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "d2-coupled-stability-2026-12-08",
+      "kind": "prospective",
+      "attempt_id": "d2-common-functional-2026-12-08",
+      "registered_at": "2026-12-09T00:41:40.513427+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "source_sha256": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+      "program_target": "LB-CLASS physical-state requirements",
+      "lane": "B",
+      "packet_tag": "packet-D",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.4,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.45
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.4850000000000001,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "D2 local action and sources established; full model and backreacted stability U. No D1 rescore; no GU posterior update.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    },
+    {
+      "id": "e2-action-adjoint-2026-12-08",
+      "kind": "prospective",
+      "attempt_id": "e2-action-adjoint-2026-12-08",
+      "registered_at": "2026-12-09T01:23:57.994675+00:00",
+      "registration_month": "2026-12",
+      "owner_created": "2026-12-08",
+      "owner_month": "2026-12",
+      "owner": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "source_sha256": "5916f4d106549fc1d50e938e143b42ee08f17a5a1e63a4fa97c3f51f384131e3",
+      "program_target": "LB-CLASS physical-state requirements",
+      "lane": "B",
+      "packet_tag": "packet-E",
+      "primary_probabilities": {
+        "ESTABLISHED": 0.2,
+        "RULED OUT": 0.15,
+        "UNDETERMINED": 0.65
+      },
+      "primary_favorites": [
+        "UNDETERMINED"
+      ],
+      "u_strict_favorite": true,
+      "u_tied_favorite": false,
+      "actual_outcome": "UNDETERMINED",
+      "score": 0.185,
+      "score_exclusion": null,
+      "forecast_timing": "pre-execution",
+      "resolution_scope": "Action-level conditional graph/current identities, no selected physical state or full C descent. E1 unchanged; no GU posterior.",
+      "score_note": null,
+      "secondary_or_refined_records": {}
+    }
+  ],
+  "delivery_annotations": [
+    {
+      "path": "explorations/conditional-build/dilation-presymplectic-2026-12-03.md",
+      "commit": "d4b8a129ff400cec1e409ac468c92f056b907b2f",
+      "source_sha256": "c694d1db193e78acf3aa6c7de67b9b7e93cec429c6f54fc72a6184b669bb24c6",
+      "packet_tag": "dilation-status",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "dilation-T1"
+      ],
+      "categories": [
+        "B",
+        "R"
+      ],
+      "rationale": "Full potential assembled; fixed-regulator tangency still stops native nullity.",
+      "actual_delta_verbatim": "Explicit full-potential assembly and native tangency obstruction; native bulk/boundary nullity remains UNDETERMINED. Proper-time control and trace-relative-lapse decomposition established.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/dilation-charge-2026-12-03.md",
+      "commit": "5c717ea74c7b94b56f0d5b5ae0d102e154622ebb",
+      "source_sha256": "317ba8965ce0458374d03850d8be4f7d8b9f0f686958929037077ab42ca2e5e7",
+      "packet_tag": "dilation-status",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "dilation-T2"
+      ],
+      "categories": [
+        "B",
+        "R"
+      ],
+      "rationale": "Connection surface charge and bulk remainder extracted; full coupled charge still open.",
+      "actual_delta_verbatim": "Connection surface form extracted with its bulk remainder; full coupled integrable conserved charge remains UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/dilation-measure-2026-12-03.md",
+      "commit": "bc2ea88b415d0f3cf2fbccf96628d0a52b2c6f99",
+      "source_sha256": "91d6c3b065d26c3da1ee1dc48cd64001cf1a29bbd77c5dfade3f940068093cb3",
+      "packet_tag": "dilation-status",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "dilation-T3"
+      ],
+      "categories": [
+        "C",
+        "P",
+        "R"
+      ],
+      "rationale": "Exact determinant cancellation and Hamiltonian counterexample: equal slices do not establish gauge.",
+      "actual_delta_verbatim": "Known second-class determinant cancels its elimination Jacobian; equal orbit-slice measures do not imply gauge. Native full reduced measure and dilation status remain UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/dilation-local-identity-2026-12-03.md",
+      "commit": "79bc3d53b352cbc479f88b357f3c8d2a25a57753",
+      "source_sha256": "ff7e80129fc3ced7ac925288720c190c0579a04486f8e4355af01cf96cc0e5df",
+      "packet_tag": "dilation-local",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "local-W1"
+      ],
+      "categories": [
+        "S",
+        "C",
+        "P"
+      ],
+      "rationale": "Basic metric g(x), integrated Euler ideal and local-current exactness separated; counterexample blocks pointwise inference.",
+      "actual_delta_verbatim": "Arbitrary base-function naturality and branchwise metric-density cancellation identified; full native finite-jet Noether and symplectic exactness remain UNDETERMINED in the actual basic-field category.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/random-data-feasibility-2026-12-04.md",
+      "commit": "e46ad315909cfd50ec84e376999ae475a0e33bdb",
+      "source_sha256": "ab16c976ddc89910866dc2b36695bb868dc51bbf79a21eca6cd04e1906487113",
+      "packet_tag": "statistics-B3",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "random-data-native-transfer"
+      ],
+      "categories": [
+        "C",
+        "B",
+        "R"
+      ],
+      "rationale": "Declared finite Gaussian growth and bounded F coexist; native random-data measure/domain transfer still open.",
+      "actual_delta_verbatim": "In the declared finite O8 Gaussian class, a growing component is excited almost surely while the zero-insertion F readout is bounded. Connection-only CW product conditioning does not change that law. Full coupled random-data typicality remains UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/axiom-agreement-2026-12-04.md",
+      "commit": "6d1f78a21725cf9ca743499e0c3d9729427830df",
+      "source_sha256": "ec911b6c42ff7d3041d3d27ef24800e33af897ba0e865088796e7b74914a0ea4",
+      "packet_tag": "axiom-1",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "axiom-OA-A2"
+      ],
+      "categories": [
+        "C",
+        "P",
+        "R"
+      ],
+      "rationale": "Literal common-state agreement is vacuous; broad pairing U and later OA-selection failure are different targets.",
+      "actual_delta_verbatim": "Literal common-state record gluing adds no state restriction. Fixed-cover smallness passes; negative principal modes remain; broad derived physical pairing and full physical OA are UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/oa2-record-update-2026-12-04.md",
+      "commit": "0b88f7d2656c8c3bc586594345c0e967eed79fb9",
+      "source_sha256": "5016a61ba2609eded51ab7ded749c2a610807e2112c03a0b1b9c63674d9f0e7d",
+      "packet_tag": "axiom-2",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "oa2-OA2-selection"
+      ],
+      "categories": [
+        "S",
+        "R"
+      ],
+      "rationale": "Explicit causal local-input/update/merge owner required; refines previously missing record instrument.",
+      "actual_delta_verbatim": "UNDETERMINED: no owned causal local-input/update/overlap instrument supplies U_i or the arrival-order merge. Existing fixed-record task obstructions and positive co-transport controls do not select OA2 histories.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/oa2-lyapunov-2026-12-04.md",
+      "commit": "837b7ab19256693e7f6e1fa898949e245aaff137",
+      "source_sha256": "c66c3162be5d446e0c3fc1caef0415fea41608c23058231b70fb23dd38ea4e3b",
+      "packet_tag": "axiom-2",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "oa2-D3-bound"
+      ],
+      "categories": [
+        "B",
+        "C",
+        "R"
+      ],
+      "rationale": "Full coefficient observability sharpened; derived bound and charge-spinor/domain still unprovided.",
+      "actual_delta_verbatim": "UNDETERMINED derived physical growth bound and restricted boundary positivity: OA2 has no typed state class, connection-only CW has no owned common fermion domain, and no completed charge-spinor intertwiner is supplied.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/oa2-nested-2026-12-04.md",
+      "commit": "404c8b4f0255db1415dcd1672cbe6dca2f4d4e73",
+      "source_sha256": "79d116d051fbb1084412d29f0f90958df53117c7d9963cf68a0f0a15fe11183b",
+      "packet_tag": "axiom-2",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "OA2-N"
+      ],
+      "categories": [
+        "R"
+      ],
+      "rationale": "Same causal-write/transfer/merge gap persists after nesting; delayed-copy control does not supply it.",
+      "actual_delta_verbatim": "UNDETERMINED OA2-N selection: nested access ordering does not supply the missing causal write/transfer event/merge maps. Delayed common-state copying remains a vacuous control.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/blind-spot-vacuum-2026-12-04.md",
+      "commit": "0c308868e07a7ad5f78298a5f0794fb66b6b86d8",
+      "source_sha256": "a14fdb3a56daff100d074e9612828a8d9e7ba82a214e6eee78a0e18f95151cb9",
+      "packet_tag": "blind-spot",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "blind-vacuum"
+      ],
+      "categories": [
+        "C",
+        "P"
+      ],
+      "rationale": "Structural versus background growth separated; finite scalar stabilizing vacuum excluded only in searched class.",
+      "actual_delta_verbatim": "ESTABLISHED symbol/lower/background distinction and finite FLRW potential classification; stabilizing finite scalar vacuum RULED OUT in the searched class. A stabilizing coupled fermion background remains UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/blind-spot-topological-2026-12-04.md",
+      "commit": "71595fff5ec40a9776825065decf12fff9d1151a",
+      "source_sha256": "797e84d65e076eb492ca06ab1c3a98e2ee71c3cb7076d070bd68d99d29c298ea",
+      "packet_tag": "blind-spot",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "blind-topology"
+      ],
+      "categories": [
+        "S",
+        "R"
+      ],
+      "rationale": "Inventory-level analogue typing; no native simplicity/state map supplied.",
+      "actual_delta_verbatim": "ESTABLISHED partial algebraic comparators; a native simplicity/state-selection map remains UNDETERMINED. No new axiom candidate meets the typed-map gate.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/blind-spot-proper-time-2026-12-04.md",
+      "commit": "633f92565556709c2bf2a100fef02124404cb23a",
+      "source_sha256": "fe12629dda9cd620a89d9d293d0bf0cc42bb58c55eaf1e9c3793fb0e3934ac85",
+      "packet_tag": "blind-spot",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "blind-time"
+      ],
+      "categories": [
+        "B",
+        "R"
+      ],
+      "rationale": "Proper-time functional and reduced scalaron response supplied; coefficient-to-metric map still missing.",
+      "actual_delta_verbatim": "ESTABLISHED proper-time functional and nonzero first-order reduced scalaron response. Physical visibility of D1 coefficient growth remains UNDETERMINED without a coupled metric-response map.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+      "commit": "1f8baffbe7612f84bdd2af63e23bd8d4a9ea9e44",
+      "source_sha256": "c0f01494582dffbe1bb26d07cda822d1a8086cdb2fb4e3c8b000c3c61dce87d0",
+      "packet_tag": "metric-response",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "metric-response-2026-12-04"
+      ],
+      "categories": [
+        "C",
+        "P",
+        "R"
+      ],
+      "rationale": "Quadratic source uses difference rates of primal/dual modes; unbarred growth alone does not fix metric response.",
+      "actual_delta_verbatim": "ESTABLISHED at algebraic scope: zero-background fermion-induced metric response starts at quadratic order, and independent-dual sources evolve by conjugation, with difference rather than automatic doubled growth rates. Native D1 proper-time visibility remains UNDETERMINED without a common metric vertex, bar/state prescription and coupled domain.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/metric-vertex-2026-12-04.md",
+      "commit": "8c647c728191ab054f4ae8ef7aca98ba36b2161e",
+      "source_sha256": "30f4f20cf5688802f14c5b7e5001b8124686b4b681cf7aab56e29500b0a3d202",
+      "packet_tag": "metric-vertex",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "metric-vertex-2026-12-04"
+      ],
+      "categories": [
+        "S",
+        "B",
+        "R"
+      ],
+      "rationale": "Source-block derivative and equation-factor Green control sharpen the missing common intrinsic vertex.",
+      "actual_delta_verbatim": "ESTABLISHED at formal algebra scope: exact source-block first variation and Green-controlled removal of left/right equation-factor terms from bulk on-shell metric insertions. The common intrinsic metric vertex for the held completion remains UNDETERMINED; boundary terms are retained.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/selection-rule-2026-12-04.md",
+      "commit": "f392f135d1c141a93e80f639e5a089efe26657d9",
+      "source_sha256": "690287ec13746929b068c41563ce66a8f34812fe7b19ac242f52323e45859f38",
+      "packet_tag": "selection-rule",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "selection-joint-2026-12-04",
+        "selection-external-2026-12-04",
+        "selection-feedback-2026-12-04"
+      ],
+      "categories": [
+        "C",
+        "B",
+        "R"
+      ],
+      "rationale": "Exact128-dimensional oscillatory kernel and growing-mode output visibility; joint state/boundary selection still open.",
+      "actual_delta_verbatim": "ESTABLISHED exact common John vertex kernel of dimension128 with oscillatory internal dynamics, and visibility of every growing input eigenvector in both graph outputs. Joint positive selection, minimal external datum and certified growing-sector feedback remain UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/john-finite-coupling-2026-12-05.md",
+      "commit": "b0854d65cd40678e961d425792caaa1da2c924cf",
+      "source_sha256": "8a0003f038843d09fdbc73a51c88bbc152437d363ed6e8e43ec4769296139b35",
+      "packet_tag": "john-finite-coupling",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "john-finite-coupling-2026-12-05",
+        "john-omitted-order-2026-12-05"
+      ],
+      "categories": [
+        "C",
+        "B",
+        "R"
+      ],
+      "rationale": "Certified small-coupling damping and endpoint growth; all-order remainder/domain transfer still open.",
+      "actual_delta_verbatim": "ESTABLISHED a quantitative small-coupling damping window for one simple growing branch, a full implicit-G2 enclosure, and growing eigenvalues at epsilon .01 and .1. Continued-branch identity at those samples and full native higher-order transfer remain UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/john-profile-validation-2026-12-08.md",
+      "commit": "007f99c3edb1b5de858a3cc12c99af83e9a05cbd",
+      "source_sha256": "9f526d85061268249d4b47746edb169ad9abb4ef0b23612283d7f26ebf8cb0da",
+      "packet_tag": "packet-B",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "john-profile-validation-2026-12-08"
+      ],
+      "categories": [
+        "B",
+        "R"
+      ],
+      "rationale": "Two infinite-harmonic endpoint profiles and insertion bounds supplied; connected interval and coupled spectrum still open.",
+      "actual_delta_verbatim": "ESTABLISHED two native periodic endpoint profiles with validated infinite Fourier tails and insertion bounds. Connected interval continuation and full finite-strength fermion spectral transfer remain UNDETERMINED; Packet B closes at cap3.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "lab/process/work-packets/common-coupled-model-2026-12-08.md",
+      "commit": "845e780f0d64da2368bbdc4f7afdb904af24a6e7",
+      "source_sha256": "f0ee3941351c81b20f0b556726247120356617c6efee5b1ee4b262c6425ec29e",
+      "packet_tag": "packet-D",
+      "dispatch_only": true,
+      "forecast_ids": [
+        "packet-d-common-model-2026-12-08",
+        "packet-d-backreaction-stability-2026-12-08"
+      ],
+      "categories": [
+        "R"
+      ],
+      "rationale": "Dispatch criteria only for these two forecasts; later D2 results are not credited to D1.",
+      "actual_delta_verbatim": null,
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "lab/process/work-packets/derived-observable-algebra-2026-12-08.md",
+      "commit": "1f4d907cac8289134b324265a25f55ae83a6a495",
+      "source_sha256": "8b8be11dea9b489c57a3918619fa18a68e736321a98fcdb479b46e5b1ea090af",
+      "packet_tag": "packet-E",
+      "dispatch_only": true,
+      "forecast_ids": [
+        "packet-e-derived-algebra-2026-12-08"
+      ],
+      "categories": [
+        "R"
+      ],
+      "rationale": "Dispatch criteria only for this forecast; later E2 results are not credited to E1.",
+      "actual_delta_verbatim": null,
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "commit": "845e780f0d64da2368bbdc4f7afdb904af24a6e7",
+      "source_sha256": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+      "packet_tag": "packet-D",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "d2-common-model-2026-12-08",
+        "d2-coupled-stability-2026-12-08"
+      ],
+      "categories": [
+        "B",
+        "P",
+        "R"
+      ],
+      "rationale": "Same local functional/metric and connection source supplied; inherited branch corrected; full common realization still open.",
+      "actual_delta_verbatim": "A declared geometry-dependent local functional reproduces all14 held principal coefficients, the reference lower term and leading John insertions; its connection source and full metric differential are specified. The inherited large-|kappa| zero-matter stationary branch survives locally; its leading fermion insertion is nonzero. Maximal boundary law, positive-state descent and coupled stability remain UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    },
+    {
+      "path": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "commit": "1f4d907cac8289134b324265a25f55ae83a6a495",
+      "source_sha256": "5916f4d106549fc1d50e938e143b42ee08f17a5a1e63a4fa97c3f51f384131e3",
+      "packet_tag": "packet-E",
+      "dispatch_only": false,
+      "forecast_ids": [
+        "e2-action-adjoint-2026-12-08"
+      ],
+      "categories": [
+        "S",
+        "B",
+        "R"
+      ],
+      "rationale": "Action signed current and graph transport supplied; quadratic coupled boundary term sharpens prior common-realization gap.",
+      "actual_delta_verbatim": "Reciprocal action invariants and a signed dual current are specified; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces and obey an exact transport equation. Their coupled metric boundary term is quadratic. Physical state, common boundary and full descent remain UNDETERMINED.",
+      "novelty_ceiling": "Owner-local delivery interpretation; globally first-ever missing-object count UNDETERMINED. Later revisions of dispatch notes are not credited to original dispatch."
+    }
+  ],
+  "missing_object_coverage": {
+    "index_basis": "44cb2efb82f979a5f807efb2ef247205e825ca1d",
+    "frozen_index_coverage": {
+      "candidate_files": 4463,
+      "attempted": 200,
+      "parsed": 200,
+      "claim_bearing": 114,
+      "claim_count": 524,
+      "ordering": "conditional-build first, filename date descending, then path; dates unknown sort last",
+      "scope": "explorations Markdown only; other roots not covered",
+      "limit": 200,
+      "unattempted_count": 4263,
+      "unattempted_paths_ref": "lab/process/claims.jsonl header coverage.unattempted"
+    },
+    "current_candidate_files": 4487,
+    "current_candidates_not_in_attempted_set": 4287,
+    "stale_input_paths": [
+      "lab/process/scientific-forecasts.json"
+    ],
+    "u_claims": 259,
+    "u_claims_with_explicit_missing_text": 0,
+    "u_claims_with_normalized_mentions": 8,
+    "rows": [
+      {
+        "tag": "common-realization",
+        "aliases": [
+          "common action/state/boundary realization",
+          "common action/domain/representation",
+          "common coupled action/domain/representation",
+          "common history/boundary realization"
+        ],
+        "result_count": 0,
+        "claim_count": 0,
+        "requirement_tags": [],
+        "source_files": [],
+        "claim_ids": [],
+        "most_recent_result": null,
+        "ceiling": "literal alias mentions in UNDETERMINED claims; not proof of dependency or whole-repo blocker count"
+      },
+      {
+        "tag": "physical-adjoint",
+        "aliases": [
+          "physical adjoint",
+          "physical bar / adjoint"
+        ],
+        "result_count": 4,
+        "claim_count": 4,
+        "requirement_tags": [],
+        "source_files": [
+          "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+          "explorations/conditional-build/metric-vertex-2026-12-04.md",
+          "explorations/conditional-build/invariant-measure-2026-12-08.md",
+          "explorations/conditional-build/ctp-initial-dual-current-2026-12-01.md"
+        ],
+        "claim_ids": [
+          "claim-b07e0a0cac5b2d0e45c2",
+          "claim-27a1a0b319a073f839d8",
+          "claim-f06fcdb45badc49d1f39",
+          "claim-eb75a1d11c09152a2a38"
+        ],
+        "most_recent_result": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+        "ceiling": "literal alias mentions in UNDETERMINED claims; not proof of dependency or whole-repo blocker count"
+      },
+      {
+        "tag": "boundary-realization",
+        "aliases": [
+          "boundary realization",
+          "boundary trace law",
+          "boundary/corner law"
+        ],
+        "result_count": 3,
+        "claim_count": 3,
+        "requirement_tags": [],
+        "source_files": [
+          "explorations/conditional-build/metric-response-bilinear-2026-12-04.md",
+          "explorations/conditional-build/dilation-charge-2026-12-03.md",
+          "explorations/conditional-build/connection-sharp-state-2026-12-08.md"
+        ],
+        "claim_ids": [
+          "claim-c1857f67e667e9bbdf4e",
+          "claim-ea29334d62a03017e5a7",
+          "claim-16cb24636a2a559cc0ed"
+        ],
+        "most_recent_result": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+        "ceiling": "literal alias mentions in UNDETERMINED claims; not proof of dependency or whole-repo blocker count"
+      },
+      {
+        "tag": "coupled-backreaction",
+        "aliases": [
+          "simultaneously backreacted",
+          "coupled backreaction"
+        ],
+        "result_count": 1,
+        "claim_count": 1,
+        "requirement_tags": [],
+        "source_files": [
+          "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md"
+        ],
+        "claim_ids": [
+          "claim-dfd11c89ecef533aa17c"
+        ],
+        "most_recent_result": "explorations/conditional-build/packet-bc-dispatch-2026-12-08.md",
+        "ceiling": "literal alias mentions in UNDETERMINED claims; not proof of dependency or whole-repo blocker count"
+      }
+    ],
+    "causal_blocker_counts": "UNDETERMINED: literal alias registry does not encode a dependency graph; zero mentions is not zero blockers."
+  },
+  "month_lane_summary": [
+    {
+      "registration_month": "2026-12",
+      "lane": "B",
+      "u_entries": 31,
+      "u_favorite": 26
+    }
+  ],
+  "packet_summary": [
+    {
+      "tag": "axiom-1",
+      "u_entries": 1,
+      "u_favorite": 1
+    },
+    {
+      "tag": "axiom-2",
+      "u_entries": 3,
+      "u_favorite": 3
+    },
+    {
+      "tag": "blind-spot",
+      "u_entries": 3,
+      "u_favorite": 3
+    },
+    {
+      "tag": "boundary-extra",
+      "u_entries": 1,
+      "u_favorite": 0
+    },
+    {
+      "tag": "dilation-local",
+      "u_entries": 1,
+      "u_favorite": 1
+    },
+    {
+      "tag": "dilation-status",
+      "u_entries": 3,
+      "u_favorite": 3
+    },
+    {
+      "tag": "full-John-stability",
+      "u_entries": 1,
+      "u_favorite": 0
+    },
+    {
+      "tag": "john-finite-coupling",
+      "u_entries": 2,
+      "u_favorite": 2
+    },
+    {
+      "tag": "metric-response",
+      "u_entries": 1,
+      "u_favorite": 1
+    },
+    {
+      "tag": "metric-vertex",
+      "u_entries": 1,
+      "u_favorite": 1
+    },
+    {
+      "tag": "packet-A",
+      "u_entries": 1,
+      "u_favorite": 0
+    },
+    {
+      "tag": "packet-B",
+      "u_entries": 2,
+      "u_favorite": 1
+    },
+    {
+      "tag": "packet-C-dispatch",
+      "u_entries": 1,
+      "u_favorite": 0
+    },
+    {
+      "tag": "packet-D",
+      "u_entries": 4,
+      "u_favorite": 4
+    },
+    {
+      "tag": "packet-E",
+      "u_entries": 2,
+      "u_favorite": 2
+    },
+    {
+      "tag": "selection-rule",
+      "u_entries": 3,
+      "u_favorite": 3
+    },
+    {
+      "tag": "statistics-B3",
+      "u_entries": 1,
+      "u_favorite": 1
+    }
+  ]
+}

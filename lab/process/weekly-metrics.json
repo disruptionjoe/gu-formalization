@@ -246,6 +246,19 @@
         "lab/process/cw-state-lifting.json"
       ],
       "process_credit": 0
+    },
+    {
+      "date": "2026-12-11",
+      "basis_revision": "0946029d9fc0a746d19d203b216ab862c2b18263",
+      "trigger": "Joe considers retrospective after stationary-radius, printed/action and K77 premise corrections;73-U claim not reproduced.",
+      "failure_mode": "Status-word/forecast-entry/report conflation; sparse alias mentions mistaken for a causal dependency ranking; Ward/finite graph controls mistaken for a native positive quotient.",
+      "repair": "31 actualU of118 entries;26 U-favorite,19 distinct non-dispatch owners. Separate partial constructions and repeated obligations; make first unproved same-action constraint/state bridge explicit.",
+      "effect": "Finding for Joe under existing selection_explanation; no rule, queue, forecast or scientific counter change. No toy computation because no single new decisive feature isolated.",
+      "evidence": [
+        "lab/process/learning-efficiency-retrospective-2026-12-11.md",
+        "lab/process/learning-efficiency-retrospective-2026-12-11.json"
+      ],
+      "process_credit": 0
     }
   ]
 }

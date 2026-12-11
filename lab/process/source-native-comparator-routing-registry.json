@@ -629,5 +629,12 @@
       "path": "explorations/conditional-build/fermion-phase-and-majorana-2026-11-28.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
+  ],
+  "supplemental_context_notes": [
+    {
+      "path": "lab/process/learning-efficiency-retrospective-2026-12-11.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY",
+      "scope": "Process retrospective outside candidate_artifacts() derived high-risk gate scope; documented here to meet contributor registration requirement, verified by its bounded replay probe. No gate scope change."
+    }
   ]
 }
