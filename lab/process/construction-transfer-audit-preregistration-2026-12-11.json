@@ -1,0 +1,24 @@
+{
+  "id": "construction-transfer-audit-2026-12-11",
+  "tier": "T3",
+  "type": "documentary_reuse_audit",
+  "basis_revision": "d114cc4e76baf2a18034e57abea1e123d465c56e",
+  "registered_at": "2026-12-11T08:55:01.672883+00:00",
+  "authority": "Joe consider note and K95-main/K77-reuse addendum2026-12-11, adapted",
+  "scope": "Read owners and existing certificates; ledger mechanical counts; no new mathematical transfer, spectrum or current computation.",
+  "criteria": [
+    "Cover all14 named exclusion rows with exact owner commit and typed construction.",
+    "Use TRANSFERS only with an owned identity or an explicit theorem whose premises are authenticated; FAILS TO TRANSFER only for a demonstrated failing bridge or inapplicable premise, not missing work.",
+    "Separate completed fermion from printed bosonic equation; own-wedge and W2 remain distinct actions.",
+    "Treat K77 asserted label and displayed K95 construction separately; no new K77 computation.",
+    "Compare ledger actual counts and evidence timestamps; no v0.266 or row edits.",
+    "Stop after table if default local-tangency discriminator already covered; other unowned bridges are not automatically new packet authority."
+  ],
+  "scientific_forecasts": "Not dispatched or scored: documentary known-owner reuse is not a prospective new science test. Original suggested forecasts retained in chat only; K77-current forecasts not registered under the addendum.",
+  "outcomes": {
+    "ESTABLISHED": "Documentary ownership/transfer inventory supported by cited files; not a new science result.",
+    "UNDETERMINED": "Exact owner or adapter not identified within the documented search.",
+    "RULED OUT": "Only quoted scoped existing owner exclusion; no new exclusion in this audit."
+  },
+  "protected": "No scientific, SOURCE, ledger, grade, forecast-outcome, budget, priority, governance or counter changes."
+}
