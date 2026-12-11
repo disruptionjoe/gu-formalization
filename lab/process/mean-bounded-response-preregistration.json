@@ -1,0 +1,28 @@
+{
+  "id": "mean-bounded-response-2026-12-10",
+  "registered_at": "2026-12-11T03:15:02.449486+00:00",
+  "basis_revision": "ec64fcf5c14ee83462fa048d80d7e3427c046887",
+  "program_target": "LB-CLASS descriptor-to-state requirements",
+  "tier": "T2",
+  "class_covered": "Frozen K95 printed kappa12, fixed-time formal epsilon coefficient hierarchy through order4, exact42-state reduced dynamics from mean-output-null; fixed auxiliary coefficient boundedness, not energy.",
+  "statement": "Does the unchanged16-parameter cubic trace bank, with independent growing mean initial trace, permit bounded quartic mean response for all t>=0?",
+  "tests": [
+    "Freeze exact A,C,Z and output blocks from mean-output-null certificates; no new bank directions, norm, frequency shift or selected stable subspace.",
+    "Factor and verify an exact annihilating polynomial; identify unstable and nonsemisimple zero/imaginary sectors affecting the source.",
+    "Use y_a prime=lambda_a y_a+(lambda_a/12)F_a(t), F=C exp(At) Z(1,c), lambda_a=6/sqrt(-a). Test affine feasibility of canceling every unbounded response coefficient, with independent y_a(0)=xi_a.",
+    "If bounded forcing is feasible and the resolvent exists, construct xi and the bounded particular response. If impossible, certify an explicit unavoidable output or dual separator. Finite-time coefficient hierarchy is not uniform nonlinear evolution.",
+    "Cap exact spectrum/observation analysis at the full42-state polynomial. If required identity or estimate cannot be established, report UNDETERMINED once. No full-carrier recomputation or bank extension."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Does the unchanged16-parameter cubic trace bank, with independent growing mean initial trace, permit bounded quartic mean response for all t>=0?",
+    "RULED OUT": "An exact counteridentity refutes the LC diagnostic, or an exact unbounded-output witness excludes bounded mean response only in the regular frozen bank.",
+    "UNDETERMINED": "A required owned operator, identity, domain or exact computation is unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.25,
+    "RULED OUT": 0.5,
+    "UNDETERMINED": 0.25
+  },
+  "choice_budget_change": 0,
+  "accounting": "LC323 COS22->23 first, then regular324 LB198->199; counter323->325; no packet reset"
+}

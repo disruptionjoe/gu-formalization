@@ -1524,6 +1524,16 @@
       "reported_attempt_ids": [],
       "historical_total": null,
       "scope": "First registered full-time test of the unchanged bank; predecessor tested two source jets only."
+    },
+    "cosmology-shear-relative-remainder": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered diagnostic with this exact question; prior source-nullness/leading-growth attempts remain separate."
+    },
+    "same-bank-bounded-mean-response": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "scope": "First registered diagnostic with this exact question; prior source-nullness/leading-growth attempts remain separate."
     }
   },
   "entries": [
@@ -5679,6 +5689,84 @@
       },
       "attempt_scope": "First registered full-time test of the unchanged bank; predecessor tested two source jets only.",
       "resolution_scope": "Frozen-bank coefficient output-nulling only; no physical preparation or GU posterior."
+    },
+    {
+      "id": "lc-shear-remainder-2026-12-10",
+      "kind": "prospective",
+      "requirement": "cosmology-shear-relative-remainder",
+      "attempt_id": "lc-shear-remainder-2026-12-10",
+      "source": "lab/process/lc-shear-remainder-preregistration.json",
+      "recorded_at": "2026-12-11T03:15:02.449486+00:00",
+      "registered_at": "2026-12-11T03:15:02.449486+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
+      "statement": "A declared relative residual bound preserves the owned upper-roll growing cone until exit from its validity domain.",
+      "condition": "Leading4D metric action upper roll; Hi>0,H/Hi in[1,4/3],Hdot<=0,q=68Hi²,j>=0; u>0,w=uprime-6Hi u>=0. A conditional residual rho, not an estimated14D remainder.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A declared relative residual bound preserves the owned upper-roll growing cone until exit from its validity domain.",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/lc-shear-remainder-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered diagnostic with this exact question; prior source-nullness/leading-growth attempts remain separate.",
+      "resolution_scope": "Conditional coefficient/model diagnostic; no physical preparation, energy or GU posterior."
+    },
+    {
+      "id": "mean-bounded-response-2026-12-10",
+      "kind": "prospective",
+      "requirement": "same-bank-bounded-mean-response",
+      "attempt_id": "mean-bounded-response-2026-12-10",
+      "source": "lab/process/mean-bounded-response-preregistration.json",
+      "recorded_at": "2026-12-11T03:15:02.449486+00:00",
+      "registered_at": "2026-12-11T03:15:02.449486+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/mean-bounded-response-2026-12-10.md",
+      "statement": "Does the unchanged16-parameter cubic trace bank, with independent growing mean initial trace, permit bounded quartic mean response for all t>=0?",
+      "condition": "Frozen K95 printed kappa12, fixed-time formal epsilon coefficient hierarchy through order4, exact42-state reduced dynamics from mean-output-null; fixed auxiliary coefficient boundedness, not energy.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.5,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the unchanged16-parameter cubic trace bank, with independent growing mean initial trace, permit bounded quartic mean response for all t>=0?",
+        "provenance": {
+          "type": "Prospective judgment before computation",
+          "ref": "lab/process/mean-bounded-response-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unit placeholders mean no GU posterior update."
+      },
+      "attempt_scope": "First registered diagnostic with this exact question; prior source-nullness/leading-growth attempts remain separate.",
+      "resolution_scope": "Conditional coefficient/model diagnostic; no physical preparation, energy or GU posterior."
     }
   ],
   "abandoned_attempts": [],

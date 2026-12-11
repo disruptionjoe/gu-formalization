@@ -1,0 +1,27 @@
+{
+  "id": "lc-shear-remainder-2026-12-10",
+  "registered_at": "2026-12-11T03:15:02.449486+00:00",
+  "basis_revision": "ec64fcf5c14ee83462fa048d80d7e3427c046887",
+  "program_target": "BET-COSMOLOGY",
+  "tier": "T2",
+  "class_covered": "Leading4D metric action upper roll; Hi>0,H/Hi in[1,4/3],Hdot<=0,q=68Hi\u00b2,j>=0; u>0,w=uprime-6Hi u>=0. A conditional residual rho, not an estimated14D remainder.",
+  "statement": "A declared relative residual bound preserves the owned upper-roll growing cone until exit from its validity domain.",
+  "tests": [
+    "Derive the exact sufficient eta margin for |rho|<=eta(Hi|uprime|+Hi\u00b2|u|). Preserve all native retained terms.",
+    "For |rho|<=KHi\u00b2(|u|+|uprime|/Hi)\u00b2 on a radius r, derive the sufficient radius and finite-exit bound; assume continuous locally Lipschitz evolution and validity of the bounds until exit.",
+    "Use the adverse-sign residual on the bounding coefficient rectangle as a sharpness control of this certificate, not a solution of the rolling background.",
+    "Native omitted14D remainder magnitude remains UNDETERMINED. No nonlinear blowup, energy or full14D instability conclusion."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "A declared relative residual bound preserves the owned upper-roll growing cone until exit from its validity domain.",
+    "RULED OUT": "An exact counteridentity refutes the LC diagnostic, or an exact unbounded-output witness excludes bounded mean response only in the regular frozen bank.",
+    "UNDETERMINED": "A required owned operator, identity, domain or exact computation is unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "choice_budget_change": 0,
+  "accounting": "LC323 COS22->23 first, then regular324 LB198->199; counter323->325; no packet reset"
+}
