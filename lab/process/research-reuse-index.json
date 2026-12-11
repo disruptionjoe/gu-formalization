@@ -10263,6 +10263,42 @@
           "owner_ref": "explorations/conditional-build/stationary-first-event-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "resonance-arithmetic-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
+      "tested_statement": "ESTABLISHED exact automorphs and complete shell orbits for eight catalogued owned pairs, including the large CW Pell unit; dynamics and exhaustive whole-repo coverage UNDETERMINED.",
+      "signature": {
+        "object": "resonance-arithmetic",
+        "carrier": "W2 K95 invariant59 family inside216 full invariant displacement",
+        "convention": "Exact comparator arithmetic, no physical adoption",
+        "class": "K95 owned coefficient objects only; no SOURCE transfer",
+        "premises": [
+          "lab/process/resonance-arithmetic-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/resonance-arithmetic-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/resonance-arithmetic-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/resonance_arithmetic_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "K95 owned coefficient objects only; no SOURCE transfer",
+      "owner_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Physical interpretation remains UNDETERMINED; see owner exact bridge obligation.",
+          "owner_ref": "explorations/conditional-build/resonance-arithmetic-2026-12-11.md"
+        }
+      ]
     }
   ]
 }

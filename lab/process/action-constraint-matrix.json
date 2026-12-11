@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 205,
+      "runs": 206,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 333,
+    "count": 334,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4921,6 +4921,17 @@
       "selection": "Sharper derivative estimate on the already-owned chart resolves the remaining first-event condition; no generator redispatch.",
       "actual_delta": "ESTABLISHED first stationary59 fold on the owned W2 K95 germ continuation: centered verified solves bound hsecond strictly between-1.62 and-1.15 over the whole prior chart. Full216, canonical constraints and physical state remain UNDETERMINED.",
       "effect": "Regular332->333/LB204->205; bets and packet caps unchanged. No SOURCE, grade, ledger verdict, priority or physical-choice change."
+    },
+    {
+      "date": "2026-12-11",
+      "authority": "joe_direct_two_music_geometry_comparators",
+      "item": "resonance-arithmetic-2026-12-11",
+      "counter_before": 333,
+      "counter_after": 334,
+      "lane": "LB-CLASS",
+      "selection": "Explicit bounded T3 comparator directive; no reprioritization",
+      "actual_delta": "ESTABLISHED exact automorphs and complete shell orbits for eight catalogued owned pairs, including the large CW Pell unit; dynamics and exhaustive whole-repo coverage UNDETERMINED.",
+      "effect": "Regular333->334/LB205->206; no bet/cap/SOURCE/grade/ledger verdict/priority/physical-choice change."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {

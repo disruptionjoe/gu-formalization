@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-11 — resonance-arithmetic
+
+[Result](explorations/conditional-build/resonance-arithmetic-2026-12-11.md): ESTABLISHED exact automorphs and complete shell orbits for eight catalogued owned pairs, including the large CW Pell unit; dynamics and exhaustive whole-repo coverage UNDETERMINED. Explicit T3 comparator; regular333->334/LB205->206; no SOURCE, grade, ledger verdict, bet, packet cap, priority or physical-choice change.
+
 ## 2026-12-11 — First stationary59 event certified
 
 [Result](explorations/conditional-build/stationary-first-event-2026-12-11.md): ESTABLISHED first stationary59 fold on the owned W2 K95 germ continuation: centered verified solves bound hsecond strictly between-1.62 and-1.15 over the whole prior chart. Full216, canonical constraints and physical state remain UNDETERMINED. No further subdivision or new norm required. Existing event value near h=0.1264210409214484 now has certified first-event ordering; no nearest-complex or physical assertion. Regular332->333/LB204->205; SOURCE, grades, ledger verdicts, bets, packet caps, priority and choice budget unchanged.
