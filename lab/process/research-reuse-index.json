@@ -10155,6 +10155,42 @@
           "owner_ref": "explorations/conditional-build/stationary-continuation-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "stationary-event-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/stationary-event-2026-12-11.md",
+      "tested_statement": "ESTABLISHED simple stationary59 fold near h=0.1264210409214484 connected to the germ, with rigorous Taylor-radius cap R<0.126422. First-event ordering UNDETERMINED; no full-constraint or physical conclusion.",
+      "signature": {
+        "object": "Connected stationary59 simple fold and Taylor-radius cap",
+        "carrier": "W2 K95 invariant59 family inside216 full invariant displacement",
+        "convention": "Exact rational augmented root and curve-chart contractions; rigorous Arb curvature bounds preserve U",
+        "class": "Existing W2 K95 stationary59 germ; full216, canonical constraints and physical state not inferred.",
+        "premises": [
+          "lab/process/stationary-event-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/stationary-event-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/stationary-event-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/stationary-event-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/stationary_event_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/stationary-event-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/stationary-event-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Existing W2 K95 stationary59 germ; full216, canonical constraints and physical state not inferred.",
+      "owner_ref": "explorations/conditional-build/stationary-event-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "First stationary event ordering, nearest complex singularity, full constraint regularity and physical reduction remain UNDETERMINED.",
+          "owner_ref": "explorations/conditional-build/stationary-event-2026-12-11.md"
+        }
+      ]
     }
   ]
 }

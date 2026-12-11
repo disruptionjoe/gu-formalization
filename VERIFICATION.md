@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-11 — Connected stationary fold and finite Taylor-radius cap
+
+[Result](explorations/conditional-build/stationary-event-2026-12-11.md): ESTABLISHED simple stationary59 fold near h=0.1264210409214484 connected to the germ, with rigorous Taylor-radius cap R<0.126422. First-event ordering UNDETERMINED; no full-constraint or physical conclusion. Exact augmented root, eleven new connected fixed-h tubes, uncertainty-ball chart bridges and thirty child enclosures. Existing lower majorant plus R<0.126422 brackets the Taylor radius; no nearest-complex location or no-continuation claim. Regular330->331/LB203->204; next ordinary run LC. No SOURCE, grade, ledger verdict, priority, packet or choice change.
+
 ## 2026-12-11 — Generator dispatch and connected real stationary continuation
 
 [Dispatch](lab/process/tilt-trace-dispatch-2026-12-11.md): complete boundary-compatible tilt/trace generators remain UNDETERMINED; D2 local action exists, lower coefficients remain owned-uncomputed. [Authorized fallback result](explorations/conditional-build/stationary-continuation-2026-12-11.md): ESTABLISHED connected regular W2 stationary59 branch through1/12 to16570257/131072000 by149 exact rational tubes; first-event target UNDETERMINED at frozen minimum-step bound. Both isolated constraint factors stay positive; full M_N and physical pairing are not certified. Real continuation through1/12 does not determine the complex Taylor radius or repair the printed mismatch. One regular wave329->330, LB202->203; LCdue331; no packet, SOURCE, grade, ledger verdict or choice change.

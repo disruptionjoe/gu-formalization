@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 203,
+      "runs": 204,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 330,
+    "count": 331,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -4888,6 +4888,17 @@
       "selection": "Generator dispatch boundary realization untyped; execute expressly authorized existing59 continuation fallback",
       "actual_delta": "ESTABLISHED connected regular W2 stationary59 branch through1/12 to16570257/131072000 by149 exact rational tubes; first-event target UNDETERMINED at frozen minimum-step bound.",
       "effect": "Regular329->330; LB202->203; LCdue331; all bets and packet caps unchanged. No SOURCE, grade, ledger verdict or physical-choice change."
+    },
+    {
+      "date": "2026-12-11",
+      "authority": "joe_direct_go_after_stationary_continuation",
+      "item": "stationary-event-2026-12-11",
+      "counter_before": 330,
+      "counter_after": 331,
+      "lane": "LB-CLASS",
+      "selection": "Resolve the owned continuation enclosure by a connected augmented-event certificate, unchanged polynomial and class",
+      "actual_delta": "ESTABLISHED simple stationary59 fold near h=0.1264210409214484 connected to the germ, with rigorous Taylor-radius cap R<0.126422. First-event ordering UNDETERMINED; no full-constraint or physical conclusion.",
+      "effect": "Regular330->331; LB203->204; LC next. Bets, packets, SOURCE, grades, ledger verdicts, priorities and physical choices unchanged."
     }
   ],
   "directed_lc_carry_2026_11_24_b": {
