@@ -7,7 +7,7 @@ from pathlib import Path
 import yaml
 from research_context import references
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='claims-1.1'
+VERSION='claims-1.2'
 MAP='scripts/claims-normalization.json'
 FORECAST='lab/process/scientific-forecasts.json'
 STATES=('ESTABLISHED','RULED OUT','UNDETERMINED')
@@ -66,13 +66,24 @@ def tags(statement,meta,mapping):
  return sorted(found)
 def missing(statement,meta,row,mapping,outcome):
  if outcome!='UNDETERMINED':return None
- raw=row.get('missing object')or row.get('missing_object')or meta.get('missing_object')
- if isinstance(raw,dict):raw=raw.get('text')
+ raw=None;origin=None
+ for key in ('missing object','missing_object','missing input','missing term','remaining obligation'):
+  if isinstance(row.get(key),str) and row[key].strip():raw=row[key];origin='explicit table column: '+key;break
+ if raw is None:
+  raw=meta.get('missing_object');origin='explicit frontmatter field'
+  if isinstance(raw,dict):raw=raw.get('text')
+ if raw is not None and not isinstance(raw,str):raw=None
+ if not raw:
+  # Only an explicitly labeled span in this claim. Never infer from topic words,
+  # other paragraphs, an alias, or a generic "what remains" sentence.
+  match=re.search(r'(?i)\b(?:missing[ _](?:object|input|term)|remaining obligation)\s*\*{0,2}\s*:\s*\*{0,2}\s*([^|\n]+)',statement)
+  if match:raw=match[1].strip();origin='literal labeled span in claim'
  hits=[]
  for item in mapping['missing_objects']:
   for alias in item['aliases']:
    if alias.casefold()in (raw or statement).casefold():hits.append({'tag':item['tag'],'matched_alias':alias})
- return {'text':raw if isinstance(raw,str)else None,'exact_context':statement,'normalizations':hits,'extraction':'explicit field'if isinstance(raw,str)else'alias matches only; exact missing-object span otherwise UNDETERMINED'}
+ return {'text':raw or None,'exact_context':statement,'normalizations':hits,'extraction':origin if raw else 'alias matches only; exact missing-object span otherwise UNDETERMINED'}
+
 def parse_note(path,text,commit,mapping,forecasts):
  meta,body,offset=metadata(text);claims=[];issues=[];candidates=[]
  if meta.get('actual_delta'):candidates.append(('frontmatter:actual_delta',meta['actual_delta'],{}))

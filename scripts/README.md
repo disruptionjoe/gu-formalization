@@ -5,17 +5,20 @@ support reproducibility and review; they do not validate research claims by them
 
 ## Live tools
 
-- [`research_context.py`](research_context.py) - read-only entry view from
-  `CURRENT-STATE.yaml` and the first complete level-two section of
-  `VERIFICATION.md`, including grades and reproduction commands. Run
-  `python3 scripts/research_context.py` from the repository root with
-  `requirements.txt` installed (the reader uses PyYAML). It omits the accumulated
-  summary and all but the lead of `next_condition`, explicitly labeled partial.
-  It writes no files, keeps no cache, and does not select work or certify
-  freshness. Read the full relevant state, remaining verification sections,
-  source-routing rules, and exact artifacts before reusing a claim. The section
-  is shown in file order; the reader does not infer which result is newest or
-  most important.
+- [`research_context.py`](research_context.py) — read-only opening projection from
+  current owner files: authority/scope, obligations, owned construction, changed
+  paths, next action/dependency, then history on demand. Use
+  `python3 scripts/research_context.py --task <owner-note.md> --since <decision-commit>`
+  for a resumed task. Task excerpts are literal, not instructions or a selection.
+  Missing typed blocks, unknown decision bases and changed dependencies require
+  explicit expansion. `--full` retains the legacy complete live projection;
+  `--full --history` includes dated history. Specialized `--target`, `--claim`,
+  reuse and other queries retain their existing source checks. Requires PyYAML;
+  writes no files/cache and does not certify freshness or choose work.
+  Failure: invalid paths, unreadable metadata and unknown revisions fail visibly;
+  incomplete owner prose is not completed by inference. Applicable instructions
+  must still be read before an effect. Acceptance and limits:
+  [`process-efficiency implementation`](../lab/process/process-efficiency-implementation-2026-12-11.md).
 - [`reproduce_all.py`](reproduce_all.py) - one-step Python certificate runner. Quick mode runs
   the tracked `tests/` certificates; full mode also includes paper candidate and draft
   certificates. Use `--tracked-only` for local or scheduled runs that should ignore unrelated
@@ -39,7 +42,12 @@ Queries: `owns positivity`, `undetermined --requirement i`, `ruled-out`, `establ
 
 Failure modes: duplicate/malformed YAML is reported, mixed-status rows are rejected, unstructured prose/SURVIVES/INCOMPLETE is not promoted into three-state claims, unsupported escaped table pipes are reported, missing object/requirement/scope stays untyped. Explicit requirement tags only; thematic membership is never guessed. Unknown aliases stay visible in exact UNDETERMINED contexts. No long log is altered. Coverage gaps warrant a separately authorized metadata cleanup, not automatic repair.
 
-Self-test: `python tests/process-tools/test_claims.py` (PyYAML as in existing research_context). Acceptance sample and manual alias-count comparison live in `lab/process/claims-acceptance.json`. Generated requirement summaries cap output below20KB and disclose omission counts.
+Literal missing-object extraction also accepts explicit table columns and labeled
+spans inside the same UNDETERMINED claim. It keeps the quote, locator and extraction
+origin; no neighboring paragraph, thematic assignment or new alias is inferred.
+The normalizations remain the reviewed reversible mapping.
+
+Self-test: `python tests/process-tools/test_process_efficiency.py` and `python tests/process-tools/test_claims.py` (PyYAML as in existing research_context). Acceptance sample and manual alias-count comparison live in `lab/process/claims-acceptance.json`. Generated requirement summaries cap output below20KB and disclose omission counts.
 
 ## Digest and requirement cards (Tool 2)
 

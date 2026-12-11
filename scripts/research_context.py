@@ -28,7 +28,7 @@ REUSE_CEILING = (
 NOTICE = (
     "PARTIAL READ-ONLY VIEW — local file facts, not a work selector or freshness certificate. "
     "This view does not select work, certify scientific claims, or replace program_focus, "
-    "source-routing rules and exact evidence. Omitted history is not retired; use --history. "
+    "source-routing rules and exact evidence. Omitted history is not retired; use --full --history. "
     "Packet readiness is declared status, not proof of scientific applicability."
 )
 CLAIM_ID = re.compile(r"\bSC-[A-Z]+-\d+\b")
@@ -485,8 +485,99 @@ def progress_projection(data, *, root=None, revision=None):
             "ceiling": "Linked attributed evidence only; no source verdict, semantic ranking, work selection or global completion percentage. Hash equality checks declared file custody only, not scientific applicability, fresh verification or remote synchronization. Missing or changed dependencies require recheck; omitted evidence is not absent knowledge."}
 
 
+
+def task_projection(root, relative):
+    """Literal owner excerpts, never generated instructions or task authorization."""
+    path = repository_ref(root, relative)
+    text = path.read_text(encoding="utf-8")
+    meta = {}
+    body = text
+    if text.startswith("---\n"):
+        parts = text.split("\n---\n", 1)
+        if len(parts) != 2:
+            raise ValueError(f"Unterminated task frontmatter: {relative}")
+        meta = yaml.safe_load(parts[0][4:])
+        if not isinstance(meta, dict):
+            raise ValueError(f"Task frontmatter is not a mapping: {relative}")
+        body = parts[1]
+    intro = re.split(r"(?m)^## ", body, maxsplit=1)[0].strip()
+    intro = re.sub(r"(?ms)^```gu-typed-objects\s*\n.*?^```", "", intro).strip()
+    typed = re.findall(r"(?ms)^```gu-typed-objects\s*\n(.*?)^```", body)
+    paragraphs = re.split(r"\n\s*\n", body)
+    closeouts = [s for s in paragraphs if re.match(r"\*\*Plain-English closeout[.:]", s)]
+    if not closeouts:
+        sections = re.split(r"(?m)^(?=## )", body)
+        closeouts = [s.strip() for s in sections if re.match(r"## (?:Closeout|Next|Handoff|Decision)", s, re.I)]
+    warnings = []
+    if not typed:
+        warnings.append(f"No typed-object block found; expand {relative} before inferring a construction.")
+    if not closeouts:
+        warnings.append(f"No supported closeout/next-action section; expand {relative}, do not infer its successor.")
+    return {"owner_file": relative, "source_sha256": hashlib.sha256(text.encode()).hexdigest(),
+            "metadata": meta, "opening_excerpt": intro, "typed_objects": typed,
+            "continuation_excerpts": closeouts, "dependencies": references(text),
+            "expansion_required": warnings,
+            "ceiling": "Quoted owner evidence; a recommendation is not current task authority. Source scope and historical status are unchanged."}
+
+
+def opening_projection(entry, root, task=None, since=None):
+    """Small entry path; full facts remain explicitly available through --full."""
+    focus = entry.get("program_focus") or {}
+    facts = entry["live_facts"]
+    result = {
+        "snapshot": entry["snapshot"],
+        "authority_and_task_scope": {
+            "owner": "gu-formalization", "recorded_authority": focus.get("authority"),
+            "current_task_authority": "Active authenticated request and applicable ratified instructions; this reader cannot grant or reconstruct it.",
+            "requested_task_file": task,
+        },
+        "applicable_obligations": {
+            "source": "CURRENT-STATE.yaml#program_focus; AGENTS.md",
+            "run_selection": focus.get("run_selection"),
+            "review_tiers": focus.get("review_tiers"),
+            "preflight_required": focus.get("preflight_required"),
+            "postflight_required": focus.get("postflight_required"),
+            "expand_before_effect": ["AGENTS.md", "CURRENT-STATE.yaml#program_focus.forbidden",
+                "CURRENT-STATE.yaml#program_focus.conditional_construction_exception",
+                "GEOMETER-VS-PHYSICS-OBJECTS.md", "lab/methods/source-native-comparator-routing.md"],
+            "not_a_replacement": "Reuse already-loaded unchanged rules by revision; unavailable rules must be expanded. No permission follows from omission here.",
+        },
+        "current_objects_and_construction": {"requested_context": entry.get("requested_context"),
+            "expand": "Use --task <owner-note> or --target/--claim; no construction is inferred from a headline."},
+        "changed_facts_since_decision": {"comparison_basis": since,
+            "meaning": "File changes are retrieval signals, not changed scientific claims or a new decision."},
+        "next_action_and_dependency": {
+            "cadence": {k: facts.get(k) for k in ("counter", "counter_ref", "ordinary_LC_arithmetic_condition", "condition_scope", "carry_records", "active_bets")},
+            "packet_declarations": facts.get("priority_packets"),
+            "operational_reading": "Describe the supported situation and next action in existing fields; scientific UNDETERMINED remains unchanged. See lab/methods/research-reuse-and-calibration.md#operational-dependency-wording-joe-direction-2026-12-11.",
+            "next_action": "No automatic selection; reconcile the task owner, current authority, changed premises and existing comparison.",
+        },
+        "history_on_demand": {"full_projection": "python3 scripts/research_context.py --full",
+            "historical_projection": "python3 scripts/research_context.py --full --history",
+            "sources": entry["expanded_reading"],
+            "omitted_sections": ["full program_focus", "consumed-direction history", "class_C_representativeness", "shared_prerequisites", "follow_through", "purpose/method detail"],
+            "scope": "Not retired or classified irrelevant; expand any omitted owner that could change the decision."},
+    }
+    if task:
+        view = task_projection(root, task)
+        result["current_objects_and_construction"] = {k: v for k, v in view.items() if k != "continuation_excerpts"}
+        result["next_action_and_dependency"]["owner_continuation"] = view["continuation_excerpts"]
+        result["next_action_and_dependency"]["expansion_required"] = view["expansion_required"]
+    if since:
+        got = subprocess.run(["git", "rev-parse", "--verify", since + "^{commit}"], cwd=root, capture_output=True, text=True, check=True)
+        pin = got.stdout.strip()
+        changed = subprocess.run(["git", "diff", "--name-only", pin, "--"], cwd=root, capture_output=True, text=True, check=True).stdout.splitlines()
+        untracked = subprocess.run(["git", "ls-files", "--others", "--exclude-standard"], cwd=root, capture_output=True, text=True, check=True).stdout.splitlines()
+        result["changed_facts_since_decision"].update(comparison_basis=pin, changed_paths=changed, untracked_paths=untracked,
+            expansion_required="Inspect relevant changed owners and dependencies before reusing a conclusion. An unchanged path does not prove applicability.")
+    else:
+        result["changed_facts_since_decision"]["expansion_required"] = "Previous decision revision not supplied; use --since <commit> or inspect the prior comparison. No unchanged-premise inference."
+    if "history_not_live_selection" in entry:
+        result["history_not_live_selection"] = entry["history_not_live_selection"]
+    return result
+
 def render_context(state, verification, *, matrix=None, bets=None, register=None, packets=None,
-                   target=None, claim=None, history=False, revision=None):
+                   target=None, claim=None, history=False, revision=None, opening=False, root=None, task=None, since=None):
     """Importable renderer; two-argument use reports missing live inputs explicitly."""
     if not isinstance(state, dict):
         raise ValueError("CURRENT-STATE.yaml must be a mapping")
@@ -505,7 +596,7 @@ def render_context(state, verification, *, matrix=None, bets=None, register=None
                "condition_scope": "Existing rule2 arithmetic only; Tier1 completion, direct authority and full selection still govern.",
                "carry_records": {k: {field: v[field] for field in ("status", "due_counter", "consumed_bet", "counter_after") if field in v} for k, v in matrix.items() if "carry" in k.lower() and isinstance(v, dict)},
                "active_bets": [{"id": b["id"], "runs_used": b.get("runs_used"), "remaining_runs": b.get("result", {}).get("remaining_runs")} for b in bets.get("bets", []) if b.get("status") == "active"],
-               "priority_packets": [{k: v for k, v in packets[path].items() if k not in ("declared_missing_inputs", "blocked_step_dependencies")} for path in focus.get("priority_packets", []) if path in packets]}
+               "priority_packets": [packets[path] for path in focus.get("priority_packets", []) if path in packets]}
     assumption_view = matrix.get("source_relevance_assumption_view", {})
     current["consumed_directions"] = [
         {k: d[k] for k in ("id", "status", "evidence") if k in d}
@@ -540,6 +631,8 @@ def render_context(state, verification, *, matrix=None, bets=None, register=None
             "priority_direction_history": matrix.get("priority_direction_history", {}),
             "current_question_lead_partial": state["current_question"].strip().splitlines()[0],
             "next_condition_lead_partial": state["next_condition"].strip().splitlines()[0]}
+    if opening:
+        entry = opening_projection(entry, root or ROOT, task=task, since=since)
     return NOTICE + "\n\n```yaml\n" + yaml.safe_dump(entry, sort_keys=False, allow_unicode=True) + "```\n"
 
 
@@ -554,8 +647,15 @@ def main(argv=None):
     query.add_argument("--rule-layers", action="store_true", help="Generate the live rule-layer reading view from source owners; read-only")
     parser.add_argument("--hypothesis", metavar="JSON_PATH", help="Compare explicit signature and optional verifier declarations; requires --reuse")
     parser.add_argument("--check-cache", action="store_true", help="Hash declared cache artifacts only; never execute the verifier; requires --reuse")
+    parser.add_argument("--full", action="store_true", help="Expand the complete legacy live-fact projection; no facts retired")
+    parser.add_argument("--task", help="Repository-relative owner note; literal task/typed-object/continuation excerpts")
+    parser.add_argument("--since", help="Prior decision revision; report changed paths without inferring significance")
     parser.add_argument("--history", action="store_true", help="Also show full dated focus provenance and explicitly historical lead text")
     args = parser.parse_args(argv)
+    if (args.task or args.since or args.full) and any((args.claims_topic, args.reuse, args.progress_map, args.rule_layers)):
+        parser.error("--task/--since/--full apply to the opening reader, not specialized queries")
+    if args.full and (args.task or args.since):
+        parser.error("use --task/--since in the opening view; --full expands the legacy source projection")
     if (args.hypothesis or args.check_cache) and args.reuse is None:
         parser.error("--hypothesis and --check-cache require --reuse")
     try:
@@ -601,8 +701,9 @@ def main(argv=None):
         head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, capture_output=True, check=False)
         revision = head.stdout.strip() if head.returncode == 0 else "unavailable (not a Git checkout)"
         print(render_context(state, "", matrix=matrix, bets=bets, register=register, packets=packets,
-                             target=args.target, claim=args.claim, history=args.history, revision=revision), end="")
-    except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError) as exc:
+                             target=args.target, claim=args.claim, history=args.history, revision=revision,
+                             opening=not args.full, task=args.task, since=args.since), end="")
+    except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError, subprocess.CalledProcessError) as exc:
         print(f"research_context: {exc}", file=sys.stderr)
         return 1
     return 0
