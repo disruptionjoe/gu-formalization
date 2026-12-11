@@ -7,13 +7,27 @@ from pathlib import Path
 import yaml
 from research_context import references
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='claims-1.0'
+VERSION='claims-1.1'
 MAP='scripts/claims-normalization.json'
 FORECAST='lab/process/scientific-forecasts.json'
 STATES=('ESTABLISHED','RULED OUT','UNDETERMINED')
 STATUS=re.compile(r'(?<![A-Za-z])(?:ESTABLISHED|RULED OUT|UNDETERMINED)(?![A-Za-z])')
 NOTICE='GENERATED — not hand-editable, not a claim/grade authority. Literal declarations only; omitted or unparsed evidence is not absent.'
 class StrictLoader(yaml.SafeLoader):pass
+# Display context only: these locators identify existing prose/record IDs, not
+# Markdown anchors. They do not modify the frozen source/index or its outcomes.
+SIGNATURE_CONTEXT_REFS = [
+ {'file':'lab/sources/source-claim-register.yaml','locator':'SC-SIG-04'},
+ {'file':'GEOMETER-VS-PHYSICS-OBJECTS.md','locator':'T02'},
+ {'file':'lab/process/layer0-fork-registry.yaml','locator':'SIGNATURE-AMBIENT'},
+]
+def signature_context(value):
+ return SIGNATURE_CONTEXT_REFS.copy() if re.search(r'(?<![a-z0-9])k77(?![0-9])',json.dumps(value,ensure_ascii=False),re.I) else []
+def signature_notice(value):
+ refs=signature_context(value)
+ if not refs:return ''
+ return 'Signature context (presentation pointer only; original scope unchanged): '+ '; '.join(f"[{x['locator']}](../../{x['file']})" for x in refs)+'.'
+
 def unique(loader,node,deep=False):
  out={}
  for k,v in node.value:
@@ -134,6 +148,8 @@ def write_views(root,meta,claims,records,mapping):
   omitted=[]
   for c in rows:
    entry=f"- **{c['outcome']}** `{c['id']}` [{c['source_file']}](../../{c['source_file']}) {c['statement']}\n  Class: {c['class_covered'] or 'UNDETERMINED (not declared)'}\n"
+   notice=signature_notice(c)
+   if notice:entry+='  '+notice+'\n'
    if len(('\n'.join(lines)+entry).encode())>19000:omitted.append(c['id'])
    else:lines.append(entry)
   lines.append(f'\nSelected {len(rows)} claims; {len(omitted)} omitted from this size-bounded summary. Complete entries and IDs are in claims.jsonl. No scientific log truncated.')
@@ -153,7 +169,7 @@ def query(root,command,arg=None,requirement=None):
   base=revision(root,arg)
   if subprocess.run(['git','-C',str(root),'merge-base','--is-ancestor',base,h['basis_commit']],capture_output=True).returncode:raise ValueError('since commit is not ancestor of index basis')
   files=set(git(root,'diff','--name-only',base,h['basis_commit']).splitlines());rows=[r for r in rows if r['source_file']in files]
- return {'header':{'notice':h['notice'],'generator':h['generator'],'basis_commit':h['basis_commit'],'coverage':{k:v for k,v in h['coverage'].items()if k!='unattempted'},'full_provenance':'lab/process/claims.jsonl header; claims-parse-report.json'},'matches':rows}
+ return {'header':{'notice':h['notice'],'generator':h['generator'],'basis_commit':h['basis_commit'],'coverage':{k:v for k,v in h['coverage'].items()if k!='unattempted'},'full_provenance':'lab/process/claims.jsonl header; claims-parse-report.json','presentation_generator':VERSION,'context_refs':signature_context(rows)},'matches':rows}
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,default=ROOT);sub=p.add_subparsers(dest='command',required=True)
  b=sub.add_parser('build');b.add_argument('--basis',default='HEAD');b.add_argument('--limit',type=int,default=200);b.add_argument('--write',action='store_true')

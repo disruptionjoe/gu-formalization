@@ -99,3 +99,18 @@ python -m unittest discover -s tests/process-tools -v
 ```
 
 `process_lint.py --require-committed <output-path>` checks explicitly named directive outputs against the committed snapshot (or warns in staged mode). The tool cannot infer all chat directives. Exact three-state tokens are required in structural results; absence/overclaim phrases remain lexical warnings. Chronology establishes prior recorded forecasts and a criteria-bearing source, not actual execution time or unchanged semantic criteria. Explicit frozen criteria hashes would be a future strengthening; no such hash is invented for old notes. No hook or CI workflow is installed automatically: call `--staged` from pre-commit and a committed range in CI.
+
+## Signature context in claims and digest output
+
+K77 matches now carry presentation-only references to SC-SIG-04, T02 of
+`GEOMETER-VS-PHYSICS-OBJECTS.md`, and SIGNATURE-AMBIENT. JSON uses `context_refs`;
+Markdown links the files and labels the record/section IDs (not fabricated anchors).
+The claims query header uses the current presentation generator while retaining
+the indexed basis and generator. Index rows, literal quotes and statuses remain
+unchanged. Requirement-summary and state-card renders carry the same pointers.
+Existing generated files are not silently rebuilt. Failure/coverage limit: literal
+K77 text or filenames trigger the notice; unlabelled `(7,7)` or `Cl(7,7)` cannot
+be inferred as this construction. No signature or transfer is inferred.
+Self-test: `python tests/process-tools/test_signature_context.py` plus the existing
+claims and digest tests. Documentary authority: Joe's 2026-12-11 pointer-only note;
+scientific context remains in the referenced owners.

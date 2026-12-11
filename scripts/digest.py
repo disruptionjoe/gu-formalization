@@ -5,7 +5,7 @@ import argparse,datetime,json,re,subprocess,sys
 from pathlib import Path
 import claims
 from research_context import references
-VERSION='digest-1.0';SYNTHESIS='docs/positivity-physical-state-requirements.md'
+VERSION='digest-1.1';SYNTHESIS='docs/positivity-physical-state-requirements.md'
 def interval(root,basis,since):
  try:
   start=claims.revision(root,since)
@@ -37,7 +37,7 @@ def note(root,basis,path,forecast,mapping):
    if any(claims.STATUS.search(x)for x in block):table_blocks.append('\n'.join(block))
    block=[]
  packets=[x for x in references(meta.get('premises',[]))if 'work-packets/'in x]
- return {'file':path,'source_sha256':claims.sha(text),'packet':meta.get('packet')or packets or ['UNASSIGNED — no explicit packet in metadata'],'actual_delta':meta.get('actual_delta'),'class_covered':meta.get('class_covered'),'three_state_rows_verbatim':raw_tables,'three_state_tables_verbatim':table_blocks,'typed_claims':rows,'parse_issues':issues,'forecast':fs,'forecast_scope':'source-file association; no claim matching inferred','what_remains_verbatim':remaining(body),'significance':'[HUMAN/MODEL TO FILL — tool makes no judgment]'}
+ return {'context_refs':claims.signature_context([path,text]),'file':path,'source_sha256':claims.sha(text),'packet':meta.get('packet')or packets or ['UNASSIGNED — no explicit packet in metadata'],'actual_delta':meta.get('actual_delta'),'class_covered':meta.get('class_covered'),'three_state_rows_verbatim':raw_tables,'three_state_tables_verbatim':table_blocks,'typed_claims':rows,'parse_issues':issues,'forecast':fs,'forecast_scope':'source-file association; no claim matching inferred','what_remains_verbatim':remaining(body),'significance':'[HUMAN/MODEL TO FILL — tool makes no judgment]'}
 def build(root,basis,since):
  basis=claims.revision(root,basis);commits,boundary=interval(root,basis,since);changed={};log=[]
  for commit in commits:
@@ -61,7 +61,7 @@ def cards(root,basis):
  status_cards=[]
  for requirement in ['i','ii','iii']:
   selected=[r for r in rows if requirement in r['requirement_tags']]
-  status_cards.append({'requirement':requirement,'states':{s:[{'claim_id':r['id'],'statement':r['statement'],'class_covered':r['class_covered'],'owner_file':r['source_file'],'last_changed_commit':r['commit_hash'],'next_test':r['next_test']}for r in selected if r['outcome']==s]for s in claims.STATES},'coverage_note':'Explicit tags only; empty list is not an absence verdict.'})
+  status_cards.append({'requirement':requirement,'states':{s:[{'context_refs':claims.signature_context(r),'claim_id':r['id'],'statement':r['statement'],'class_covered':r['class_covered'],'owner_file':r['source_file'],'last_changed_commit':r['commit_hash'],'next_test':r['next_test']}for r in selected if r['outcome']==s]for s in claims.STATES},'coverage_note':'Explicit tags only; empty list is not an absence verdict.'})
  disagreements=[];matched=[]
  for row in rows:
   for line in synthesis.splitlines():
@@ -80,7 +80,9 @@ def markdown(d):
  for group,notes in groups.items():
   lines+=['## '+group]
   for n in notes:
-   lines+=['### '+n['file'],'Actual delta (verbatim):',n['actual_delta']or'[not declared]','Class (verbatim): '+(n['class_covered']or'[not declared]'),'Three-state rows (verbatim):',*n['three_state_tables_verbatim'],'Forecast/score (file association only): '+json.dumps(n['forecast']),'What remains (verbatim keyword-selected excerpts; may include historical context):',n['what_remains_verbatim']or'[no explicit remaining-work keyword excerpt]','Significance: '+n['significance'],'']
+   lines+=['### '+n['file']]
+   if n.get('context_refs'):lines+=[claims.signature_notice('K77')]
+   lines+=['Actual delta (verbatim):',n['actual_delta']or'[not declared]','Class (verbatim): '+(n['class_covered']or'[not declared]'),'Three-state rows (verbatim):',*n['three_state_tables_verbatim'],'Forecast/score (file association only): '+json.dumps(n['forecast']),'What remains (verbatim keyword-selected excerpts; may include historical context):',n['what_remains_verbatim']or'[no explicit remaining-work keyword excerpt]','Significance: '+n['significance'],'']
  lines+=['## Parse errors',*[json.dumps(x)for x in d['parse_errors']]]
  return '\n'.join(lines)+'\n'
 def write(root,d,c,drift):
@@ -93,7 +95,9 @@ def write(root,d,c,drift):
   lines+=['## Requirement ('+card['requirement']+')',card['coverage_note']]
   for status,rows in card['states'].items():
    lines+=['### '+status]
-   for row in rows:lines+=[f"- `{row['claim_id']}`: {row['statement']}\n  Class: {row['class_covered']or'not declared'}; owner `{row['owner_file']}` at `{row['last_changed_commit']}`. Next test: {row['next_test']or'not explicitly extracted'}"]
+   for row in rows:
+    lines+=[f"- `{row['claim_id']}`: {row['statement']}\n  Class: {row['class_covered']or'not declared'}; owner `{row['owner_file']}` at `{row['last_changed_commit']}`. Next test: {row['next_test']or'not explicitly extracted'}"]
+    if row.get('context_refs'):lines+=[claims.signature_notice('K77')]
    if not rows:lines+=['No indexed explicitly tagged entries; no scientific absence claim.']
  lines+=['## Drift comparison',drift['comparison_status'],drift['unassessable']]
  (out/'requirement-state-cards.md').write_text('\n'.join(lines)+'\n')

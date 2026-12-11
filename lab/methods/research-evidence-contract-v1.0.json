@@ -3,6 +3,11 @@
   "status": "RATIFIED",
   "ratified_at": "2026-08-05",
   "ratified_by": "Joe direct chat",
+  "signature_context_refs": [
+    "lab/sources/source-claim-register.yaml#SC-SIG-04",
+    "GEOMETER-VS-PHYSICS-OBJECTS.md#T02",
+    "lab/process/layer0-fork-registry.yaml#SIGNATURE-AMBIENT"
+  ],
   "standing_ledger": {
     "owner": "gu-formalization",
     "ref": "lab/process/conditional-physics-ledger-v0.265.json",

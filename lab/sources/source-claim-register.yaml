@@ -130,6 +130,10 @@ claims:
     note: Physics-on-Y vs pullback-misreading is the open SECTION-VS-OBSERVERSE fork; v0.184's pullback-annihilation
       result works exactly this claim.
 - id: SC-GEO-05
+  context_refs:
+  - lab/sources/source-claim-register.yaml#SC-SIG-04
+  - GEOMETER-VS-PHYSICS-OBJECTS.md#T02
+  - lab/process/layer0-fork-registry.yaml#SIGNATURE-AMBIENT
   polarity: ASSERTS
   claim: Two chimeric metric bundles C = V (+) H* and C* = V* (+) H are defined and are only semi-canonically
     equivalent to the tangent and cotangent bundles.
@@ -526,6 +530,10 @@ claims:
       No audio adjudication, global bundle reduction or source-forced physical
       breaking mechanism is inferred.
 - id: SC-OP-01
+  context_refs:
+  - lab/sources/source-claim-register.yaml#SC-SIG-04
+  - GEOMETER-VS-PHYSICS-OBJECTS.md#T02
+  - lab/process/layer0-fork-registry.yaml#SIGNATURE-AMBIENT
   polarity: ASSERTS
   claim: Shiab operators are gauge-covariant contraction operators built by conjugating a family of invariant
     forms Phi_i by the gauge group element inside the contraction.
@@ -576,6 +584,10 @@ claims:
     note: SHIAB-01 keeps the source-forced selector explicitly OPEN and the 'many bespoke Shiabs' basis
       open - the lost-selector admission is respected, never papered over.
 - id: SC-OP-03
+  context_refs:
+  - lab/sources/source-claim-register.yaml#SC-SIG-04
+  - GEOMETER-VS-PHYSICS-OBJECTS.md#T02
+  - lab/process/layer0-fork-registry.yaml#SIGNATURE-AMBIENT
   polarity: ASSERTS
   claim: The displayed Shiab candidate (9.2)-(9.3) annihilates the Weyl curvature while preserving Ricci-
     and scalar-like components, and is presented as one choice among other possibilities.
@@ -782,6 +794,10 @@ claims:
       Upsilon_F_(9.18)+J_barnu_nu is flagged no-new-datum. WGS-02's no-bridge fence (custody) is the scope
       guard to carry if this is ever cited as proof.
 - id: SC-ACT-06
+  context_refs:
+  - lab/sources/source-claim-register.yaml#SC-SIG-04
+  - GEOMETER-VS-PHYSICS-OBJECTS.md#T02
+  - lab/process/layer0-fork-registry.yaml#SIGNATURE-AMBIENT
   polarity: ASSERTS
   claim: The first-order theory is claimed to have a rich moduli of classical solutions with an elliptic
     deformation complex in Euclidean signature once redundant Euler-Lagrange equations are discarded.
@@ -1977,6 +1993,10 @@ claims:
       TERMINAL_AT_CURRENT_EVIDENCE: reopen only on one packet jointly supplying
       the scale, observable, threshold, real-form bridge and PH-K1-PHYSICAL carrier.'
 - id: SC-GEN-54
+  context_refs:
+  - lab/sources/source-claim-register.yaml#SC-SIG-04
+  - GEOMETER-VS-PHYSICS-OBJECTS.md#T02
+  - lab/process/layer0-fork-registry.yaml#SIGNATURE-AMBIENT
   polarity: ASSERTS
   claim: What fixes the effective number of generations at three is the extension of the inhomogeneous
     gauge group to include supercharges.
