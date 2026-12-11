@@ -639,6 +639,11 @@
       "path": "lab/process/learning-efficiency-retrospective-2026-12-11.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY",
       "scope": "Process retrospective outside candidate_artifacts() derived high-risk gate scope; documented here to meet contributor registration requirement, verified by its bounded replay probe. No gate scope change."
+    },
+    {
+      "path": "lab/process/tilt-trace-dispatch-2026-12-11.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY",
+      "scope": "Documentary generator dispatch; GR counting only comparator; explicit registration outside automatic discovery."
     }
   ]
 }

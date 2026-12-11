@@ -409,8 +409,8 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
-      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -523,7 +523,7 @@
         "adjoint-current"
       ],
       "recorded_expected_delta": "Derive the existing first-order action under the same transported state/bar maps and test whether its correction can be removed by record coordinates.",
-      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -606,7 +606,7 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "Decide whether Q1–Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
+      "recorded_expected_delta": "Decide whether Q1\u2013Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
       "recorded_actual_delta": "Deleting tilt and trace derivatives admits a common principal symmetrizer, but slot deletion is not a quotient and is visible; a native John partner breaks the derivative restriction. No derived proper cone is available. Bending scales the defect; mean-zero bending still has a defect. Dirac priority retained.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
@@ -1578,6 +1578,10 @@
       "description": "Existing registered requirement ID; registry referential-integrity repair only. Owner entries retain their original statements and outcomes.",
       "reported_attempt_ids": [],
       "registry_repair": "2026-12-11 secular-inference control validation; no historical attempt count imputed"
+    },
+    "stationary-real-continuation": {
+      "description": "Certified connected real continuation and first event of existing W2 stationary59 germ; distinct from complex Taylor radius.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -3429,7 +3433,7 @@
       "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/full-john-preservation-2026-12-04.md",
-      "statement": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+      "statement": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
       "condition": "Wave1 full graph, same real A1 connection, actual quadratic printed equation, central coordinate identity.",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
@@ -3443,7 +3447,7 @@
           "RULED OUT": 1.0,
           "UNDETERMINED": 1.0
         },
-        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
         "provenance": {
           "type": "Lead operational forecast before computation; not GU evidence.",
           "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
@@ -5749,7 +5753,7 @@
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
       "statement": "A declared relative residual bound preserves the owned upper-roll growing cone until exit from its validity domain.",
-      "condition": "Leading4D metric action upper roll; Hi>0,H/Hi in[1,4/3],Hdot<=0,q=68Hi²,j>=0; u>0,w=uprime-6Hi u>=0. A conditional residual rho, not an estimated14D remainder.",
+      "condition": "Leading4D metric action upper roll; Hi>0,H/Hi in[1,4/3],Hdot<=0,q=68Hi\u00b2,j>=0; u>0,w=uprime-6Hi u>=0. A conditional residual rho, not an estimated14D remainder.",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
         "probabilities": {
@@ -6012,6 +6016,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior update; known-answer stratum kept separate."
+      }
+    },
+    {
+      "id": "stationary-continuation-2026-12-11",
+      "kind": "prospective",
+      "requirement": "stationary-real-continuation",
+      "attempt_id": "stationary-continuation-2026-12-11",
+      "source": "lab/process/stationary-continuation-preregistration.json",
+      "recorded_at": "2026-12-11T10:56:46.352567+00:00",
+      "registered_at": "2026-12-11T10:56:46.352567+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/stationary-continuation-2026-12-11.md",
+      "statement": "Connected regular continuation beyond numerical turn or a certified first event, within frozen exact tube budget.",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.75
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Connected real first-event certificate in the declared stationary class",
+        "provenance": {
+          "type": "agent pre-execution operational forecast",
+          "ref": "lab/process/stationary-continuation-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; success is a numerical certificate, not positivity or SOURCE transfer."
       }
     }
   ],

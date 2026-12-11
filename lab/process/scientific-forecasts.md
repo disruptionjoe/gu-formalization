@@ -86,6 +86,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |printed-lattice-evolution-domain|0|1|UNDETERMINED|
 |stationary-analytic-radius|0|1|UNDETERMINED|
 |uniform-record-predictability|0|1|UNDETERMINED|
+|stationary-real-continuation|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -209,6 +210,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |lc-mean-graph-2026-12-11|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.095000|
 |stationary-radius-2026-12-11|prospective|ESTABLISHED / 0.88|ESTABLISHED|0.028800|
 |secular-inference-control-2026-12-11|known_answer_replication|ESTABLISHED / 0.98|ESTABLISHED|0.000600|
+|stationary-continuation-2026-12-11|prospective|UNDETERMINED / 0.75|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

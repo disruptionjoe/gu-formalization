@@ -1,0 +1,42 @@
+{
+  "id": "stationary-continuation-2026-12-11",
+  "registered_at": "2026-12-11T10:56:46.352567+00:00",
+  "basis_revision": "8d037f7e4c8fb9bdd280afb616121bced76fc8dd",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "authority": "Joe 2026-12-11 tilt/trace next-hard-item dispatch fallback",
+  "class_covered": "Existing W2 K95 stationary symmetry59 polynomial F=t+hS+hKt+hN(t,t), real germ t(0)=0; no new action or physical domain.",
+  "fixed_choices": {
+    "preconditioner": "s_i=smallest positive power of2 with s_i^2 >= sum |Gram(c)/Gram(e)| v^2 in existing basis_i; y_i=s_i t_i. Fixed from basis, no optimization; auxiliary numerical norm only.",
+    "tube": "affine rational predictor p(u)=m+u*d, h=hm+u*dh, |u|<=1; rational approximate inverse R fixed on each slab. Bound e=sum ||R F_coefficient||inf; a=max row sum over polynomial coefficients of I-RJ; b=max row of |R| times bilinear absolute output norms times max|h|. radius=2e/(1-a) when a<1; e=0 positive standard contraction radius. Require e+a*r+b*r^2<=r and a+2*b*r<1.",
+    "scouts": "double-precision Newton endpoints/inverse rounded to20 decimal places; only exact rational inequalities certify",
+    "target_h": "3/20",
+    "initial_step": "1/1000",
+    "max_step": "1/100",
+    "min_step": "1/1073741824",
+    "step_rule": "double after success, halve after failure; no jump over uncertified slab",
+    "max_accepted_slabs": 1000,
+    "max_trials": 5000,
+    "producer_wall_seconds": 600,
+    "start": "h=0, exact zero; shared rational endpoints link adjacent concentric endpoint balls by uniqueness",
+    "stop": "target, certified event, minstep, wall or trial/slab cap. Failed bound is not a native singularity."
+  },
+  "tests": [
+    "Replay every accepted tube exactly with all59 equations and source hash.",
+    "Analytic positive/negative scalar controls and corrupted certificate rejection.",
+    "Track existing two isolated normalized constraint factors 1+h*c.t with tube error; not the full constraint determinant.",
+    "Report stationary Jacobian, constraint-factor bounds, forced John resolvent and printed endpoint as different objects."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Connected regular segment reaches beyond h=1317056/10000000 or a certified first event is located. Event type requires separate proof; no fold inferred from stop.",
+    "RULED OUT": "Not used: no T1 continuation kill authorized in this T2 numerical wave.",
+    "UNDETERMINED": "First-event target not certified within bounded method; record longest proved segment and exact failed enclosure, even when that segment is a useful ESTABLISHED subresult."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.25,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.75
+  },
+  "choice_budget_change": 0,
+  "accounting": "One fallback scientific wave329->330, LB202->203; dispatch consumes no generator wave; LC331 next."
+}
