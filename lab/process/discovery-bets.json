@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "artifact": "DISCOVERY_BETS_REGISTER",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "lane": "C",
@@ -1411,6 +1411,46 @@
         "stop": "Named missing full reduced/remainder/domain input or controlled estimate/counterexample; do not repeat retarded-residue census.",
         "claim_effect": "none; no execution, result grade or scientific credit from this process entry"
       }
+    },
+    {
+      "id": "BET-JOINT-WITNESS",
+      "question": "In a preregistered exact finite/free-field minimal pair with indefinite carrier, constraints and separate endpoint polarization, can a positive reduced pairing, its conserved current and a differentiable boundary realization coexist on the same objects? Identify the feature where the working comparator and held K95 depart.",
+      "target_row": "X-P1-P2-P3",
+      "start_pointer": "lab/process/quick-win-sweep-2026-12-11.md",
+      "kill_criterion": "Close the tested toy class on an exact incompatible identity or counterexample to joint compatibility, or close the attempt as UNDETERMINED if its required objects cannot be typed. A toy kill is not a GU/class-C kill; do not revise the toy after results.",
+      "first_discriminator": "Reuse faithful-reduction controls and constraints owners; freeze one working comparator and one single-feature minimal pair before computation. Negative derivative directions must not be silently replaced by coefficient fields. If already owned in substance, cite and close that subtest; no rediscovery credit.",
+      "lane_B_rederivation": "A proved same-construction map of constraints, principal derivative directions, pairing/current, domain, boundary and interactions to an authenticated structural C95 subfamily, then standing tier checks.",
+      "why_lane_C": "The toy/comparator construction is a declared speculative mechanism test, not a theorem about actions in C.",
+      "speculative_scope": "SPECULATIVE toy only; no new D2 candidate or boundary realization, no physical adoption.",
+      "status": "active",
+      "runs_used": 0,
+      "zero_delta_streak": 0,
+      "time_box_runs": 24,
+      "authorized_by": "Joe direct chat 2026-12-11 retained optional LC-refill authorization",
+      "registration_ref": "lab/process/priority-reconciliation-refill-2026-12-11.md",
+      "result": null,
+      "routing_note": "SPECULATIVE lane C only; no matrix or ledger absorption without lane-B re-derivation. No old cap or conditional_construction_exception reset.",
+      "forecast_timing": "Register per-test forecast before scientific computation; opening this process record is not a scored scientific test."
+    },
+    {
+      "id": "BET-POSITIVE-MERGE",
+      "question": "For fixed owned finite view maps and local forms, characterize exactly which overlap-identification merges admit a positive extension preserving the local forms, and whether repeated merge agrees with direct merge.",
+      "target_row": "X-P1-P2-P3",
+      "start_pointer": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+      "kill_criterion": "A forced negative Gram direction or inconsistent overlap refutes the tested merge claim in its frozen class; failure of staged/direct compatibility refutes that composition claim. Untypable form transport closes the native application UNDETERMINED. Existing pairwise-agreement counterexample is a required control, not new success.",
+      "first_discriminator": "Fix algebraic pushout (direct sum modulo identified overlap), supplied local forms and cross-term freedom before solving. Classify positive completion, not summed bookkeeping. Freeze an order-independent success criterion; do not choose cross terms to fit a native positivity answer.",
+      "lane_B_rederivation": "Authenticate the native view/overlap and form maps, show positivity/current and interaction preservation on one admitted class, then connect to P1/P2/P3 hosting under existing B rules.",
+      "why_lane_C": "A hypothesized observer merge is not a source-selected physical operation. A finite completion classification supplies a control and design obligation only.",
+      "speculative_scope": "SPECULATIVE merge hypothesis on declared finite objects; local positive restrictions are not physical states.",
+      "status": "active",
+      "runs_used": 0,
+      "zero_delta_streak": 0,
+      "time_box_runs": 24,
+      "authorized_by": "Joe direct chat 2026-12-11 retained optional LC-refill authorization",
+      "registration_ref": "lab/process/priority-reconciliation-refill-2026-12-11.md",
+      "result": null,
+      "routing_note": "SPECULATIVE lane C only; no matrix or ledger absorption without lane-B re-derivation. No old cap or conditional_construction_exception reset.",
+      "forecast_timing": "Register per-test forecast before scientific computation; opening this process record is not a scored scientific test."
     }
   ],
   "closed_bets": [

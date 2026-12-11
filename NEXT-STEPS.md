@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-11 — LC refill and main-lane drift reconciliation
+
+[Reconciliation](lab/process/priority-reconciliation-refill-2026-12-11.md): two new SPECULATIVE bets, BET-JOINT-WITNESS and BET-POSITIVE-MERGE, registered at 0/24 under Joe’s retained authorization; third allowance unused. Audit: 66 B slots since December 4, 40 construction-specific, 18 structural with scoped applications, five documentary, three comparator; only eight directly D2-related. No audited matrix-cell/intersection edit. Ordinary B selection should seek an uncovered eligible class-level bridge under existing rules. Exact/finite-coupling and branch-identity preferences recorded; no new gate. Counter 344/LB 213, old caps, scientific forecasts, SOURCE, grades, ledger verdicts and physical-choice budget unchanged. Evidence-only ledger refresh due, retained as separate already-authorized maintenance. Native process checks and exact scope checks recorded in the Runtime receipt.
+
 ## 2026-12-11 — Independent finite checks for the symmetry-rigidity draft
 
 [Bank verification](papers/drafts/symmetry-rigidity-finite-jets/INDEPENDENT-CHECK.md):139 standard-library rational checks agree with the existing fixed-space, trace-conormal, invariant-Jacobian and weighted-count certificates. No original probe imported; fresh replay and three mutation controls pass. Analytic proofs, physical applicability and publication readiness are outside this check. Draft lifecycle, manuscript and premise ledger unchanged. Process-only: counter344/LB213, all bet and packet caps, forecasts, SOURCE, grades and priorities unchanged.

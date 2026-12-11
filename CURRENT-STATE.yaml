@@ -253,7 +253,11 @@ program_focus:
     per cost, with estimates labelled as judgments. Same next action can still have information value.
     Reuse completed theorems and compare only uncovered successors. Weight reach by shared prerequisites
     and the open routes a result can close. Skip a step only if its outcomes have no distinct useful decision
-    or evidence effect; no fabricated probability precision.'
+    or evidence effect; no fabricated probability precision. Prefer an available exact or finite-coupling test
+    at comparable cost; a formal-order result states its finite-coupling limits. For results on either
+    certified stationary solution, name the branch and whether branch dependence is proved, expected
+    or UNDETERMINED; do not transfer diagnostics across constructions. These are selection/reporting
+    preferences under Joe direct chat 2026-12-11 LC-refill and drift directive, not extra acceptance gates.'
   research_efficiency:
     method: lab/methods/research-reuse-and-calibration.md
     index: lab/process/research-reuse-index.json

@@ -8408,6 +8408,28 @@
         "F": "F1/1 process aid E; minimum joint datum U",
         "cadence": "303 unchanged; due LC retained"
       }
+    },
+    "2026-12-11-lc-refill-drift": {
+      "authority": "Joe direct chat 2026-12-11 LC refill/main-lane drift; retained optional authorization",
+      "evidence": "lab/process/priority-reconciliation-refill-2026-12-11.md",
+      "effect": "Two new SPECULATIVE LC bets at0/24; ordinary B selection returns to eligible structural cells under existing rules. Exact/finite-coupling and branch-reporting preferences; no ranking algorithm or packet cap change.",
+      "scientific_credit": 0,
+      "drift_scope": "Scientific counter increments256..343, semantic owner dates Dec4..11; B slots66, LC22; no elapsed-time claim",
+      "B_categories": {
+        "construction_specific": 40,
+        "structural_with_scoped_application": 18,
+        "documentary_typing": 5,
+        "comparator": 3
+      },
+      "direct_D2_related_B_runs": 8,
+      "W2_stationary_B_runs": 6,
+      "matrix_cells_or_intersections_edited_in_audited_commits": 0,
+      "new_bets": [
+        "BET-JOINT-WITNESS",
+        "BET-POSITIVE-MERGE"
+      ],
+      "unused_new_bet_allowance": 1,
+      "bank_refresh": "Evidence-only ledger successor remains due, deferred to dedicated mapping/review; no v0.266 minted here."
     }
   },
   "priority_follow_through_2026_11_25": {
