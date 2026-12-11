@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-11 — Generator dispatch and connected real stationary continuation
+
+[Dispatch](lab/process/tilt-trace-dispatch-2026-12-11.md): complete boundary-compatible tilt/trace generators remain UNDETERMINED; D2 local action exists, lower coefficients remain owned-uncomputed. [Authorized fallback result](explorations/conditional-build/stationary-continuation-2026-12-11.md): ESTABLISHED connected regular W2 stationary59 branch through1/12 to16570257/131072000 by149 exact rational tubes; first-event target UNDETERMINED at frozen minimum-step bound. Both isolated constraint factors stay positive; full M_N and physical pairing are not certified. Real continuation through1/12 does not determine the complex Taylor radius or repair the printed mismatch. One regular wave329->330, LB202->203; LCdue331; no packet, SOURCE, grade, ledger verdict or choice change.
+
 ## 2026-12-11 — Stationary radius: conservative certified lower bound, no upper certificate
 
 [Result](explorations/conditional-build/stationary-radius-2026-12-11.md): Instantiated exact native majorant and Taylor coefficients; lower radius certified, nearest singularity and placement of1/12 or1 not inferred from scouts. 15 exact checks and internal T2 review. R>=1/(1061/3+2sqrt((21/4)*873435976024)), approximately2.3347423e-7. Order32 ratio scouts near0.0144 are not certificates; placement of1/12 and1 remains UNDETERMINED. Regular328->329; LB201->202; LC next331; all bets and packet caps unchanged. No SOURCE, grade, choice or priority change.
