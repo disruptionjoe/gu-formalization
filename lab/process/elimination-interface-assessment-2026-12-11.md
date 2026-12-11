@@ -24,7 +24,7 @@ canon_verdict_change: none
 
 Basis `f9c55f27e0f2082d46ed7504a10dbaaaf54d3e79`. Joe's 2026-12-11 consider note authorizes this bounded documentary disposition, not a new physical choice. The first certified event on the existing 59-family remains the preferred hard item; it is not started here. A validated continuation can still encounter an unresolved enclosure. No priority, LC, packet, scientific counter, SOURCE, ledger, grade or choice-budget change.
 
-**GU-COMPARATOR-ROUTING — BRIDGE_OR_SEMANTIC_BOUNDARY.** See [lab/methods/source-native-comparator-routing.md](../methods/source-native-comparator-routing.md) and [geometry/physics T01–04, T09–12, T15](../../GEOMETER-VS-PHYSICS-OBJECTS.md). K95 is held. Historical K77 domain material below is a control, not an adapter or rescue route.
+**GU-COMPARATOR-ROUTING.** Classification: `BRIDGE_OR_SEMANTIC_BOUNDARY`. See [lab/methods/source-native-comparator-routing.md](../methods/source-native-comparator-routing.md) and [geometry/physics T01–04, T09–12, T15](../../GEOMETER-VS-PHYSICS-OBJECTS.md). K95 is held. Historical K77 domain material below is a control, not an adapter or rescue route.
 
 ```gu-typed-objects
 result: documentary elimination/interface assessment, not a new structural theorem

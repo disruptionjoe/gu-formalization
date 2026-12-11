@@ -3,7 +3,7 @@
   "document_type": "documentary-custody-manifest",
   "basis_commit": "f9c55f27e0f2082d46ed7504a10dbaaaf54d3e79",
   "note": "lab/process/elimination-interface-assessment-2026-12-11.md",
-  "note_sha256": "89e5626ebdd359de1d97cf696b7a737fc991786e1551c658636cd650ea41f13f",
+  "note_sha256": "c6d78df963e4717397edcd2a57324196ffaac8bed13c1c4e3c99fa9e7749e50b",
   "scientific_claim_effect": "none",
   "scientific_computation": false,
   "forecast_scoring": "not applicable; documentary reuse; chat estimates unscored",
@@ -176,7 +176,7 @@
   "validation": [
     "17 owner hashes and last-change commits; 18 local links; seven exact custody excerpts checked.",
     "Focus, frontmatter population/mutation/validity, routing, public path hygiene, roadmap and whitespace checks.",
-    "Routing first caught a missing literal method path despite a working relative link; corrected the link label and reran. Five inherited unclassified entries unchanged.",
+    "Routing caught required literal method-path and classification-notice syntax; corrected both without changing classification. A local commit preceded the second failure being fixed; publication withheld until final gates passed. Five inherited unclassified entries unchanged.",
     "Exact four-process-file footprint; scientific files, forecasts, priorities and ledgers unchanged."
   ]
 }
