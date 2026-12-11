@@ -10335,6 +10335,42 @@
           "owner_ref": "explorations/conditional-build/slice-cocycle-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "lc-nonlinear-shear-2026-12-11",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md",
+      "tested_statement": "ESTABLISHED exact radial cubic shear residual and coupled lapse/scale/scalar constraint identities in the owned leading4D action; nonlinear fate and native14D remainder remain UNDETERMINED.",
+      "signature": {
+        "object": "nonlinear homogeneous diagonal shear",
+        "carrier": "Leading4D Einstein-frame metric/scalar BianchiI on T3",
+        "convention": "Positive Fref,alpha; real traceless beta; lapse varied before N=1",
+        "class": "Complete homogeneous diagonal restriction, no14D transfer",
+        "premises": [
+          "lab/process/lc-nonlinear-shear-preregistration.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "lab/process/lc-nonlinear-shear-certificates.json",
+      "source_bridge_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md",
+      "certificate_refs": [
+        "lab/process/lc-nonlinear-shear-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_nonlinear_shear_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md",
+      "superseded_by": null,
+      "scope_note": "Leading4D exact equations; no nonlinear late-time or physical stability verdict",
+      "owner_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Coupled global evolution and omitted14D residual remain UNDETERMINED",
+          "owner_ref": "explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md"
+        }
+      ]
     }
   ]
 }

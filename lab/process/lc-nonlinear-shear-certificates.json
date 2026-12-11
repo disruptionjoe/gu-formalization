@@ -1,0 +1,43 @@
+{
+  "id": "lc-nonlinear-shear-2026-12-11",
+  "outcome": "ESTABLISHED",
+  "scope": "Exact diagonal homogeneous leading4D metric reduction; no14D residual or nonlinear global fate",
+  "preregistration_commit": "da5634f69",
+  "basis_commit": "51fb46b9934731090c86781581ad1eb4d652828b",
+  "input_sha256": {
+    "explorations/conditional-build/cosmology-roll-tensor-2026-12-08.md": "83cb335935faa816c7d885e1840565a04f1f5b454e7676cd12af99c6311f000d",
+    "explorations/conditional-build/lc-shear-remainder-2026-12-10.md": "e6ac5aa674847c525f8f0f12b8e2eb733d056bddc6baa3896da16b5178f129f9"
+  },
+  "residual": "rho_i=(4/3) sum_j(u_j^2) u_i",
+  "axial_residual": "8 u^3 for beta=(-2h,h,h)",
+  "sufficient_normalized_radius_squared": "10/21",
+  "constraint": "6 F A1^2-A0^2 P1^2/2-A0^4 V-F A0^2 S2-alpha W2+2alpha v.z-2alpha S2^2=0",
+  "checks": [
+    "Riemann-Ricci versus electric Weyl square",
+    "trace-free fourth-power identity",
+    "Weyl square endpoint decomposition",
+    "lapse-aware cubic endpoint",
+    "lapse constraint",
+    "scale equation",
+    "scalar equation",
+    "traceless shear first integrals",
+    "shear Euler component 0",
+    "shear Euler component 1",
+    "constraint propagation Noether identity",
+    "lapse constraint is negative Ostrogradsky energy",
+    "omitting lapse derivative is detected",
+    "cosmic third beta derivative",
+    "cosmic nonlinear shear row",
+    "linear owner recovered",
+    "axial Weyl check",
+    "axial cubic residual",
+    "wrong quartic sign rejected by unchanged shear Euler target",
+    "wrong-sign mutation exact discrepancy",
+    "isotropic Weyl vanishes",
+    "old residual budget sufficient radius squared",
+    "higher-jet constraint sensitivity"
+  ],
+  "exact_assertions": 23,
+  "native_14D_remainder": "UNDETERMINED",
+  "nonlinear_late_time_fate": "UNDETERMINED"
+}

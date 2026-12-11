@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-11 — LC nonlinear shear and coupled constraint
+
+[Result](explorations/conditional-build/lc-nonlinear-shear-2026-12-11.md): ESTABLISHED exact radial cubic shear residual and coupled lapse/scale/scalar constraint identities in the owned leading4D action; nonlinear fate and native14D remainder remain UNDETERMINED. Both diagonal polarizations retained, including lapse variation before gauge fixing and exact constraint propagation.23 exact checks plus independent internalT2 review. The radial cubic term is not damping, but isotropic background bounds do not automatically survive backreaction. LC335->336; COSMOLOGY23->24/24, time box exhausted without renewal; original empirical question UNDETERMINED. LB207 and other bets unchanged; no ledger/SOURCE/priority/physical-choice effect.
+
 ## 2026-12-11 — Theta/package identification follow-up
 
 [Audit](lab/process/theta-package-identification-2026-12-11.md): ESTABLISHED documentary separation of scalar section ansatz, comparator operator domains, crossed-end prescription and December common package. July corrections already block counting theta as one established bit or inferring no Krein self-adjointness from null spectral halves. Same-datum/minimum-cost conclusion UNDETERMINED pending common operator/trace/representation maps. No scientific/bet credit or status changes; due LC335, LB207, priorities and caps unchanged.
