@@ -700,6 +700,10 @@
     {
       "path": "explorations/conditional-build/conditional-physics-ledger-v0.266.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "lab/process/d2-order-dispatch-2026-12-12.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
