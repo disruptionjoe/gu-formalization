@@ -16,7 +16,7 @@ target_claim: NONE-NOT-A-KILL
 
 **ESTABLISHED (documentary scope):** the reviewed class declaration and D2 owners do not specify a unique order-membership test. **UNDETERMINED:** D2 membership in C, including the complete bosonic principal-order leg. No scientific computation, forecast, wave, bet run, matrix change or class amendment occurs here.
 
-**GU-COMPARATOR-ROUTING:** `BRIDGE_OR_SEMANTIC_BOUNDARY`; [lab/methods/source-native-comparator-routing.md](../methods/source-native-comparator-routing.md). D2 own-wedge, W2, the printed equation and eliminated metric equations are different constructions. This note neither ports a conventional comparator nor changes a SOURCE claim.
+**GU-COMPARATOR-ROUTING:** Classification: `BRIDGE_OR_SEMANTIC_BOUNDARY`; [lab/methods/source-native-comparator-routing.md](../methods/source-native-comparator-routing.md). D2 own-wedge, W2, the printed equation and eliminated metric equations are different constructions. This note neither ports a conventional comparator nor changes a SOURCE claim.
 
 ## Dispatch and completeness criterion
 
