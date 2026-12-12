@@ -704,6 +704,10 @@
     {
       "path": "lab/process/d2-order-dispatch-2026-12-12.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/pt-boundary-density-connections-2026-12-12.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
