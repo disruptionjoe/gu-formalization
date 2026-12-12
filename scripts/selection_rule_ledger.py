@@ -18,12 +18,17 @@ def validate(d,check_git=True):
    assert len(o['commit'])==40 and all(c in '0123456789abcdef' for c in o['commit'])
    if check_git:subprocess.run(['git','cat-file','-e',o['commit']+':'+o['path']],cwd=ROOT,check=True,capture_output=True)
  for p in d['not_duplicated'].values():assert (ROOT/p).is_file(),p
+ for e in d['entries']:
+  if 'atlas' in e:
+   a=e['atlas']; graph=json.loads((ROOT/a['source']).read_text())
+   assert (ROOT/a['view']).is_file()
+   assert set(a['edges']) <= {x['id'] for x in graph['edges']}
  assert set(d['found_criteria']['owner_refs']+d['most_constraining'])<={e['id'] for e in d['entries']}
  return d
 
 def render(d):
  counts=Counter(e['kind']for e in d['entries'])
- out=['---','title: Selection-rule ledger — generated reading view','status: process','doc_type: generated-view',"created: '2026-12-12'",'classification: BRIDGE_OR_SEMANTIC_BOUNDARY','---','','# Selection-rule ledger','',f"GENERATED, NOT HAND-EDITABLE. Generator scripts/selection_rule_ledger.py v1; source lab/process/selection-rule-ledger.json; basis `{d['basis_commit']}`. Pinned owner commits are per entry. This snapshot is not a claim of automatic currency.",'',d['notice'],'','**GU-COMPARATOR-ROUTING.** Classification: `BRIDGE_OR_SEMANTIC_BOUNDARY`; [lab/methods/source-native-comparator-routing.md](../lab/methods/source-native-comparator-routing.md). K95 held; K77 only as control/SOURCE track. No physical choices adopted.','',d['coverage'],'','## Coverage','', '| Kind | Entries |','|---|---:|']
+ out=['---','title: Selection-rule ledger — generated reading view','status: process','doc_type: generated-view',"created: '2026-12-12'",'classification: BRIDGE_OR_SEMANTIC_BOUNDARY','---','','# Selection-rule ledger','',f"GENERATED, NOT HAND-EDITABLE. Generator scripts/selection_rule_ledger.py v2; source lab/process/selection-rule-ledger.json; basis `{d['basis_commit']}`. Pinned owner commits are per entry. This snapshot is not a claim of automatic currency.",'',d['notice'],'','**GU-COMPARATOR-ROUTING.** Classification: `BRIDGE_OR_SEMANTIC_BOUNDARY`; [lab/methods/source-native-comparator-routing.md](../lab/methods/source-native-comparator-routing.md). K95 held; K77 only as control/SOURCE track. No physical choices adopted.','',d['coverage'],'','## Coverage','', '| Kind | Entries |','|---|---:|']
  out += [f'| {k} | {counts[k]} |'for k in KINDS]
  out+=['','## What would count as the rule being found','',d['found_criteria']['statement'],'','Criteria owners: '+', '.join(d['found_criteria']['owner_refs'])+'.','','Most constraining in this assessment: '+', '.join(d['most_constraining'])+'. This is a judgment, not priority authority.','','## Existing tables retained','']
  out +=[f'- [{k}](../{p})'for k,p in d['not_duplicated'].items()]
@@ -32,6 +37,8 @@ def render(d):
   for e in d['entries']:
    if e['kind']!=kind:continue
    out += [f"### {e['id']} — {e['status']}",'',e['statement'],'',f"**Class/construction:** {e['exact_class']}",'',f"**For a rule:** {e['implication_for_rule']}",'',f"**Trigger:** {e['revival_or_kill_trigger']}",'']
+   if 'atlas' in e:
+    a=e['atlas'];out+=['**Construction bridges:** ['+', '.join(a['edges'])+'](../'+a['view']+'). Documentary map; owner status unchanged.','']
    out+=['**Owners:** '+ '; '.join(f"[{o['path']}](../{o['path']}) at `{o['commit']}`; {o['locator']}"for o in e['owners'])+'.','']
  return '\n'.join(out).rstrip()+'\n'
 def selftest(d):

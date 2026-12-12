@@ -9,6 +9,7 @@ import subprocess
 import sys
 
 import yaml
+import construction_atlas
 
 ROOT = Path(__file__).resolve().parents[1]
 MATRIX = "lab/process/action-constraint-matrix.json"
@@ -563,6 +564,7 @@ def opening_projection(entry, root, task=None, since=None):
         result["current_objects_and_construction"] = {k: v for k, v in view.items() if k != "continuation_excerpts"}
         result["next_action_and_dependency"]["owner_continuation"] = view["continuation_excerpts"]
         result["next_action_and_dependency"]["expansion_required"] = view["expansion_required"]
+    result["current_objects_and_construction"]["construction_atlas"] = construction_atlas.opening(root)
     if since:
         got = subprocess.run(["git", "rev-parse", "--verify", since + "^{commit}"], cwd=root, capture_output=True, text=True, check=True)
         pin = got.stdout.strip()

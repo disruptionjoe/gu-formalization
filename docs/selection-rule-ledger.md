@@ -8,7 +8,7 @@ classification: BRIDGE_OR_SEMANTIC_BOUNDARY
 
 # Selection-rule ledger
 
-GENERATED, NOT HAND-EDITABLE. Generator scripts/selection_rule_ledger.py v1; source lab/process/selection-rule-ledger.json; basis `93316df10c84b40b9154027f6faca2bc2245b2d8`. Pinned owner commits are per entry. This snapshot is not a claim of automatic currency.
+GENERATED, NOT HAND-EDITABLE. Generator scripts/selection_rule_ledger.py v2; source lab/process/selection-rule-ledger.json; basis `93316df10c84b40b9154027f6faca2bc2245b2d8`. Pinned owner commits are per entry. This snapshot is not a claim of automatic currency.
 
 JSON is the sole editable index; generated view decides nothing, adopts nothing and does not supersede owners or scientific ledgers. Status belongs to the precisely stated entry, not an overall GU verdict. Requirements/open objects use UNDETERMINED for delivery.
 
@@ -348,6 +348,8 @@ Common action/state/domain/boundary/evolution/readout realization.
 
 **Trigger:** Supply every map and same-domain compatibility proof.
 
+**Construction bridges:** [U01, U02, U05](../docs/construction-atlas.md). Documentary map; owner status unchanged.
+
 **Owners:** [docs/positivity-physical-state-requirements.md](../docs/positivity-physical-state-requirements.md) at `ecb7a2324c6dbb0bbc8c7a743ca6520a945642af`; stated result and scope.
 
 ### OPEN-EXTERIOR — UNDETERMINED
@@ -360,6 +362,8 @@ Finite-h coupled exterior perturbation/trace domain with finite integrable prese
 
 **Trigger:** Native coupled radial bounds and corner compatibility under existing authorization/caps.
 
+**Construction bridges:** [U01, U04](../docs/construction-atlas.md). Documentary map; owner status unchanged.
+
 **Owners:** [explorations/conditional-build/primitive-radial-2026-12-11.md](../explorations/conditional-build/primitive-radial-2026-12-11.md) at `e0a19f3f0b329f364e7672aef5ec23f84e31b8e1`; stated result and scope.
 
 ### OPEN-HESSIAN — UNDETERMINED
@@ -371,6 +375,8 @@ Full primitive D2 metric/connection principal blocks are uncomputed from the own
 **For a rule:** Blocks order membership and constrains the canonical/measure transfer burden.
 
 **Trigger:** Compute formulation-labelled blocks; class-order convention remains a separate obligation.
+
+**Construction bridges:** [U01](../docs/construction-atlas.md). Documentary map; owner status unchanged.
 
 **Owners:** [lab/process/d2-order-dispatch-2026-12-12.md](../lab/process/d2-order-dispatch-2026-12-12.md) at `55f34a05ed7eaf7841c63eb1006b405869b2e69a`; stated result and scope.
 

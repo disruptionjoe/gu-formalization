@@ -432,7 +432,16 @@
         }
       ],
       "implication_for_rule": "Blocks joint physical acceptance; partial results are not independent complete tuples.",
-      "revival_or_kill_trigger": "Supply every map and same-domain compatibility proof."
+      "revival_or_kill_trigger": "Supply every map and same-domain compatibility proof.",
+      "atlas": {
+        "source": "lab/process/construction-atlas.json",
+        "view": "docs/construction-atlas.md",
+        "edges": [
+          "U01",
+          "U02",
+          "U05"
+        ]
+      }
     },
     {
       "id": "OPEN-EXTERIOR",
@@ -449,7 +458,15 @@
         }
       ],
       "implication_for_rule": "Blocks exterior closure, generator classification and a reduced measure.",
-      "revival_or_kill_trigger": "Native coupled radial bounds and corner compatibility under existing authorization/caps."
+      "revival_or_kill_trigger": "Native coupled radial bounds and corner compatibility under existing authorization/caps.",
+      "atlas": {
+        "source": "lab/process/construction-atlas.json",
+        "view": "docs/construction-atlas.md",
+        "edges": [
+          "U01",
+          "U04"
+        ]
+      }
     },
     {
       "id": "OPEN-HESSIAN",
@@ -466,7 +483,14 @@
         }
       ],
       "implication_for_rule": "Blocks order membership and constrains the canonical/measure transfer burden.",
-      "revival_or_kill_trigger": "Compute formulation-labelled blocks; class-order convention remains a separate obligation."
+      "revival_or_kill_trigger": "Compute formulation-labelled blocks; class-order convention remains a separate obligation.",
+      "atlas": {
+        "source": "lab/process/construction-atlas.json",
+        "view": "docs/construction-atlas.md",
+        "edges": [
+          "U01"
+        ]
+      }
     },
     {
       "id": "SRC-TRANSFER",

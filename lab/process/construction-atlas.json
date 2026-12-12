@@ -1,0 +1,1293 @@
+{
+  "schema_version": 1,
+  "generator_version": 1,
+  "basis_commit": "6306257dd35716439bb1794af2a136ff91f06dc5",
+  "authority": "Joe direct chat 2026-12-12 construction-atlas directive",
+  "notice": "Documentary map, not authority or a new scientific result. No bridge built, construction promoted/retired, state adopted or priority changed. K95 held; K77 only existing controls and SOURCE-track material; SIGNATURE-AMBIENT stays open.",
+  "coverage": "20 explicitly typed nodes cover the reviewed December action/operator/boundary/observer frontier, the leading cosmology models, and reused finite/K77 controls. This is not a claim to inventory every historical construction in the repository. Owners are pinned per file; source grammar and uninstantiated total-residual rivals are boundary obligations, not silently counted as computed models. Each named starting construction is included; W2 real59 and real216 are sectors, not aliases of D2 or own-wedge.",
+  "completeness_status": "ESTABLISHED",
+  "scientific_ceiling": "UNDETERMINED common physical realization; each RULED OUT edge binds only its stated relation/class.",
+  "references": {
+    "transfer": {
+      "path": "lab/process/construction-transfer-audit-2026-12-11.md",
+      "commit": "c2dcdab24e58d16c28156ec22ac2c4f06e950101",
+      "locator": "§3 rows01–14"
+    },
+    "types": {
+      "path": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+      "commit": "2b881a6a633b350aa6f33db22283076c15ebc894",
+      "locator": "T02, T09–T10, T12, T15; rules4–5"
+    },
+    "d": {
+      "path": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+      "commit": "845e780f0d64da2368bbdc4f7afdb904af24a6e7",
+      "locator": "§§1–5"
+    },
+    "order": {
+      "path": "lab/process/d2-order-dispatch-2026-12-12.md",
+      "commit": "55f34a05ed7eaf7841c63eb1006b405869b2e69a",
+      "locator": "§§2–3"
+    },
+    "e": {
+      "path": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+      "commit": "1f4d907cac8289134b324265a25f55ae83a6a495",
+      "locator": "§§2–4"
+    },
+    "w": {
+      "path": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+      "commit": "74b90248a96a0a46ff3445aa4e20fb90557bba19",
+      "locator": "§§1–4"
+    },
+    "w2": {
+      "path": "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md",
+      "commit": "3d4e2df2add89661d7c063f30862b2602ac8532d",
+      "locator": "§A, real216 invariant carrier and full residual closure"
+    },
+    "w2def": {
+      "path": "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md",
+      "commit": "a22bdace5a78a3870d9ce76634d545f89b791dab",
+      "locator": "fixed W2 action and fermion completion"
+    },
+    "sheet": {
+      "path": "explorations/conditional-build/returning-sheet-2026-12-11.md",
+      "commit": "8262bef865be713c5178a1cac8714e2192c0d655",
+      "locator": "certified return to h=1/12 and two real59 stationary solutions"
+    },
+    "mis": {
+      "path": "lab/process/action-printed-mismatch-assessment-2026-12-11.md",
+      "commit": "be81ebb487a56d6dd703759357a934a954f20c5a",
+      "locator": "Q1–Q5; series order and exact variational correspondence"
+    },
+    "print": {
+      "path": "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
+      "commit": "410ad2167d2dd706a7c686a16c587804ff93d050",
+      "locator": "full printed differential symbol"
+    },
+    "pgerm": {
+      "path": "explorations/conditional-build/printed-endpoint-analytic-branch-2026-11-27.md",
+      "commit": "cb77c122924f6615574011bffc99b81193ffe58a",
+      "locator": "analytic printed branch and reverse receiver"
+    },
+    "crit": {
+      "path": "explorations/conditional-build/criticality-pattern-2026-12-12.md",
+      "commit": "6306257dd35716439bb1794af2a136ff91f06dc5",
+      "locator": "fixed forcing versus simultaneous homothety; distinct operator resonances"
+    },
+    "f": {
+      "path": "explorations/conditional-build/positivity-gate-2026-12-03.md",
+      "commit": "bd06e55bcdf466d04c2edc94fc53fb328a68bef8",
+      "locator": "completed E1920 principal squares and repair separator"
+    },
+    "tangent": {
+      "path": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+      "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+      "locator": "same-D2 full-jet principal intertwining obstruction"
+    },
+    "john": {
+      "path": "explorations/conditional-build/full-john-closure-2026-12-04.md",
+      "commit": "82597cfa537ed1d851b3676b79a8a0e6dddc0d48",
+      "locator": "prescribed connection and all-lower graph through second order"
+    },
+    "growth": {
+      "path": "explorations/conditional-build/full-john-stability-2026-12-04.md",
+      "commit": "82597cfa537ed1d851b3676b79a8a0e6dddc0d48",
+      "locator": "prescribed inputs and growing response"
+    },
+    "boundary": {
+      "path": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+      "commit": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3",
+      "locator": "fixed-geometry nonnull connection trace form and face parity"
+    },
+    "phase": {
+      "path": "explorations/conditional-build/boundary-phase-space-2026-12-03.md",
+      "commit": "1d10e9f74b2eabfe1582a25d4428e77d401072d4",
+      "locator": "primitive potentials and geometric concomitant"
+    },
+    "dx": {
+      "path": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+      "commit": "bf7f5c028205ea984b6840e5a1041b8ea0df3235",
+      "locator": "§A1–A2 identity transmission and exterior obligation"
+    },
+    "ext": {
+      "path": "explorations/conditional-build/primitive-radial-2026-12-11.md",
+      "commit": "e0a19f3f0b329f364e7672aef5ec23f84e31b8e1",
+      "locator": "§§1–4 finite-h primitive coefficients versus solution-domain bounds"
+    },
+    "normext": {
+      "path": "explorations/conditional-build/d2-exterior-normalization-2026-12-11.md",
+      "commit": "aa1eb3b92812dccb05b8d47254d0de0514641753",
+      "locator": "homogeneous zero-matter exterior and background normalization"
+    },
+    "r4": {
+      "path": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
+      "commit": "e10ee88b801ee1fc877936080c68ea84ca872f60",
+      "locator": "§§1–3 conditional positive-reference reduction"
+    },
+    "clock": {
+      "path": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
+      "commit": "79bc3d53b352cbc479f88b357f3c8d2a25a57753",
+      "locator": "FLRW Hamiltonian and retained scalar mode"
+    },
+    "k": {
+      "path": "explorations/conditional-build/selected-k77-wedge-shiab-southeast-completion-2026-08-11.md",
+      "commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "locator": "corrected signs, observed symmetrizer and diagonal adjoint defect"
+    },
+    "kh": {
+      "path": "explorations/conditional-build/selected-k77-energy-green-boundary-horn-composition-2026-08-11.md",
+      "commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "locator": "observed-domain doubled Majorana horn controls"
+    },
+    "uni": {
+      "path": "explorations/conditional-build/learning-operator-universality-2026-12-03.md",
+      "commit": "c02657256c775d41645a5d936c4ea075ea033691",
+      "locator": "K95 versus K77-sign ambient grammar control"
+    },
+    "view": {
+      "path": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+      "commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
+      "locator": "§§2–3 and finite positive-extension controls"
+    },
+    "sharp": {
+      "path": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+      "commit": "8f2948209c0112863061639cf5b11baf7a53fd2f",
+      "locator": "full and even Clifford star-square witnesses"
+    },
+    "faith": {
+      "path": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+      "commit": "7c5ab3cb4a50e8b5536be5ab8d98bc8c0bf2b53f",
+      "locator": "finite independent-dual action; bulk versus endpoint graph"
+    },
+    "square": {
+      "path": "explorations/conditional-build/bet-2plus1-residual-boundary-2026-12-03.md",
+      "commit": "717736e8bfc732bef1d5f9128eb635bf5317c8d6",
+      "locator": "finite residual-square endpoint control"
+    },
+    "recon": {
+      "path": "docs/gu-action-reconstruction-2026-12-03.md",
+      "commit": "21f1b052514125269252cf23fa471a66ec942ee4",
+      "locator": "§§1–3 source layers and declared total-residual rival"
+    },
+    "pt": {
+      "path": "lab/active-research/joe-directed/external-results/pt-mannheim-applicability-2026-11-26.md",
+      "commit": "50288888bf68ec2f4ee2c871ad8a1a7afe3bf42b",
+      "locator": "conditional equivariant regular reduction and antilinear reversal"
+    },
+    "ptgap": {
+      "path": "lab/process/pt-boundary-density-connections-2026-12-12.md",
+      "commit": "93316df10c84b40b9154027f6faca2bc2245b2d8",
+      "locator": "items1–3; real trace, parity and density bridges"
+    },
+    "geo": {
+      "path": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+      "commit": "52a41f1099e39e2a8e0862ef43fd02e99febf108",
+      "locator": "§1 geometry reconstruction"
+    },
+    "authority": {
+      "path": "lab/process/drift-followup-2026-12-11.md",
+      "commit": "b232f167b9b84884a4f1173cd4a7e3587913b418",
+      "locator": "opening and closeout: one separately authorized finite-h exterior bound follow-up remains unspent; old caps unchanged"
+    }
+  },
+  "nodes": [
+    {
+      "id": "G",
+      "name": "Shared geometric dictionary",
+      "action_owner": "No action selected by this geometry",
+      "carrier_signature": "X4 and Y14=Met(X4); reconstructed K95 ambient metric",
+      "field_set": "base g, fibre y, section sigma_g, connection-induced horizontal splitting",
+      "real_structure": "real Lorentz base/fibre; local spin lift where used",
+      "pairing": "G_g and vertical trace pairing, indefinite",
+      "domain": "local nonnull metric-bundle charts",
+      "result_kinds": "same-metric pullback; curvature and isotropy inputs",
+      "owners": [
+        "geo",
+        "types"
+      ],
+      "ceiling": "Geometry is not an autonomous observation law or a physical state.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "P",
+      "name": "Printed low-Phi bosonic equation and frozen fixture",
+      "action_owner": "Printed endpoint, not its own-wedge or W2 Euler replacement",
+      "carrier_signature": "K95 End(S128)-valued one-forms; E229376 coefficient carrier",
+      "field_set": "translation T; geometry/dictionary frozen in forcing tests",
+      "real_structure": "declared primary-minus real form or complexified coefficient system, as owner states",
+      "pairing": "coefficient trace/form conventions; no physical energy",
+      "domain": "local PDE jets; kappa12 fixed forcing/phase/trace cores and parameter-scaled controls",
+      "result_kinds": "symbol/Jordan, CW support, analytic preparation, output-null and formal secular coefficients",
+      "owners": [
+        "print",
+        "crit",
+        "transfer"
+      ],
+      "ceiling": "Frozen perturbation equations and homogeneous printed germ have different backgrounds; neither is a backreacted D2 solution.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "W2",
+      "name": "W2 reconstructed action",
+      "action_owner": "fixed comm/symi/symi W2 candidate",
+      "carrier_signature": "K95 full U(64,64), S128",
+      "field_set": "primitive geometric fields, translation, independent matter/bars in the fixed W2 completion",
+      "real_structure": "primary-minus real u(64,64); conditional antilinear structure on a separately reduced class",
+      "pairing": "nondegenerate real Krein/form pairing and independent dual; not positive physical pairing",
+      "domain": "local product-regulator variational problem with its declared correlated metric variation",
+      "result_kinds": "own Euler equations, auxiliary reduction, conditional PT and induced fermion response",
+      "owners": [
+        "w2def",
+        "w2",
+        "pt"
+      ],
+      "ceiling": "W2 fermion completion includes SE=-1/2; do not identify it with D2 SE=-11/12.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "W216",
+      "name": "W2 homogeneous invariant stationary sector",
+      "action_owner": "restriction of full W2 residual, not projected stationary action",
+      "carrier_signature": "real216 connected-isotropy-invariant displacement carrier",
+      "field_set": "constant base connection geometry, invariant T, zero independent matter",
+      "real_structure": "real u(64,64) equivariant sections",
+      "pairing": "W2 pairing; closure proved on full residual without requiring restricted pairing nondegenerate",
+      "domain": "local affine-homogeneous branch, small h analytic germ",
+      "result_kinds": "finite S/K/N residual and actual stationary fields",
+      "owners": [
+        "w2"
+      ],
+      "ceiling": "General PDE domain and physical state unconstructed.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "W59",
+      "name": "W2 real59 stationary family",
+      "action_owner": "W2 stationary restriction within real216",
+      "carrier_signature": "K95 real/reflection-fixed59 coordinates",
+      "field_set": "59 real invariant displacement coordinates, zero matter",
+      "real_structure": "fixed real/reflection symmetry",
+      "pairing": "inherited W2 stationary equations; Jacobian is not a current",
+      "domain": "certified real branch, fold tubes, two h=1/12 points; certified kappa1 boxes separately",
+      "result_kinds": "validated continuation and stationary/constraint-factor diagnostics",
+      "owners": [
+        "sheet",
+        "w2"
+      ],
+      "ceiling": "Neither full216 vacuum count nor canonical constraint matrix; root connectivity not inferred.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "W",
+      "name": "Own-wedge bosonic functional and native homogeneous germ",
+      "action_owner": "normalized first own-wedge S_w plus kappa mass",
+      "carrier_signature": "K95 End(S128) forms; homogeneous real216 invariant carrier",
+      "field_set": "g on X, epsilon, varpi; B=A0[g]^epsilon, T=A-B, dependent Theta",
+      "real_structure": "primary-minus real connection and real geometry",
+      "pairing": "-ReTr/128 with indefinite form pairing",
+      "domain": "fixed compact product regulator and compact base variations; small-|h| native invariant germ",
+      "result_kinds": "corrected primitive Euler rows, current, leading curvature functional and stationary branch",
+      "owners": [
+        "w",
+        "phase"
+      ],
+      "ceiling": "Not W2 by common216 geometry; no certified real59 fold inherited.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "D",
+      "name": "D2 common local functional",
+      "action_owner": "S_w + Re integral w_g barChi D_g,varpi Chi, same single conditional candidate",
+      "carrier_signature": "K95 ambient E1920 one-form-plus-scalar fermions plus primitive geometry",
+      "field_set": "g,varpi, independent Chi/barChi; local epsilon=1; literal SF not epsilon-dressed",
+      "real_structure": "real geometry/primary-minus connection; independent complex coefficient bars",
+      "pairing": "native bosonic pairing and weighted independent dual contraction",
+      "domain": "smooth compact nonnull chart; compact interior variations; H6 only auxiliary trace control",
+      "result_kinds": "all14 fermion coefficient authentication, connection source, composed metric differential, local signed current",
+      "owners": [
+        "d",
+        "e",
+        "order"
+      ],
+      "ceiling": "Integrated full metric/connection blocks remain uncomputed; closed domain, physical adjoint and C membership UNDETERMINED.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "DX",
+      "name": "D2 moving identity-transmission realization",
+      "action_owner": "same D2, no second action",
+      "carrier_signature": "two neighboring K95 primitive-field patches and transported interface",
+      "field_set": "matching full primitive jets and variations through potential order; opposite orientations",
+      "real_structure": "same as D2; independent bars retained",
+      "pairing": "oriented full primitive potential/presymplectic curl including corner terms",
+      "domain": "one authorized conditional internal interface; homogeneous exterior control; full exterior perturbation domain not completed",
+      "result_kinds": "internal flux cancellation, background normalization, finite radial coefficient type",
+      "owners": [
+        "dx",
+        "normext",
+        "ext"
+      ],
+      "ceiling": "No global integrable generator realization or tilt/trace classification; finite coefficients are not solution bounds.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "F",
+      "name": "Completed frozen fermion reference",
+      "action_owner": "completed operator; authenticated as D2 reference fermion row",
+      "carrier_signature": "K95 E1920 complex; underlying real3840",
+      "field_set": "one-form zeta plus scalar nu; fixed g and prescribed connection",
+      "real_structure": "declared primary-minus connection real form; dual independent unless an owner fixes sharp",
+      "pairing": "fixed candidate sharp/density or independent dual kept distinct",
+      "domain": "frozen local jets and named Fourier/finite controls",
+      "result_kinds": "negative principal squares, Green separator, finite-rate growth, covariance and readout tests",
+      "owners": [
+        "f",
+        "d",
+        "transfer"
+      ],
+      "ceiling": "Directions with negative squares are differentiation covectors, not four hidden coefficient fields.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "J",
+      "name": "Prescribed John connection–fermion graph",
+      "action_owner": "completed F operator driven by prescribed printed John profiles",
+      "carrier_signature": "K95 E1920 with actual insertion vertices",
+      "field_set": "prescribed connection amplitudes and fermion coefficients; no joint backreaction solved",
+      "real_structure": "same prescribed primary-minus insertion convention",
+      "pairing": "coefficient graph and auxiliary norms; no positive energy claim",
+      "domain": "owned perturbative order and separately certified finite prescribed amplitudes",
+      "result_kinds": "Sylvester graph, reach, feedback and growth at owned scope",
+      "owners": [
+        "john",
+        "growth",
+        "transfer"
+      ],
+      "ceiling": "Reference vertices agree with D2, not the whole connection history, displaced background or coupled spectrum.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "B",
+      "name": "Own-wedge frozen connection boundary traces",
+      "action_owner": "connection block of own-wedge variational potential",
+      "carrier_signature": "real212992 tangential traces on a nonnull face; complexified End(C128) proof",
+      "field_set": "connection trace variations, geometry fixed deltaB=0",
+      "real_structure": "real u(H) traces",
+      "pairing": "alternating form rank122850, radical90142",
+      "domain": "full fixed-geometry tangential trace carrier; face-specific branch parity",
+      "result_kinds": "rank and Lagrangian-family arithmetic; trace-normal parity through h²",
+      "owners": [
+        "boundary"
+      ],
+      "ceiling": "Not the full D2 metric+fermion+corner boundary phase space; no selected polarization.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "R4",
+      "name": "Conditional leading four-dimensional metric model",
+      "action_owner": "leading own-wedge elimination plus declared positive-reference reduction",
+      "carrier_signature": "observed X4 real Lorentz metric",
+      "field_set": "g; three constant reference moments in stated reduction class",
+      "real_structure": "ordinary real metric variations",
+      "pairing": "local curvature contractions; canonical energy only at stated reduced scope",
+      "domain": "leading inverse-kappa truncation, positive covariant conformal-ray reference and compact interior variations",
+      "result_kinds": "Einstein cross-term, moment cone, de Sitter scalar instability",
+      "owners": [
+        "r4",
+        "w"
+      ],
+      "ceiling": "Not an exact finite-h fibre-integrated D2 equation or source-selected reduction.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "C4",
+      "name": "Homogeneous clock/scalaron model",
+      "action_owner": "FLRW and Einstein-frame chart of R4",
+      "carrier_signature": "real homogeneous canonical variables on spatial T3",
+      "field_set": "a,N, scalaron psi and momenta; F>0 expanding chart",
+      "real_structure": "real canonical fields",
+      "pairing": "canonical symplectic form and reduced Hamiltonian Hessian",
+      "domain": "leading model near de Sitter, fixed time endpoints for gauge parameters",
+      "result_kinds": "first-class homogeneous clock constraints, indefinite perturbation Hessian and scalar growth",
+      "owners": [
+        "clock"
+      ],
+      "ceiling": "Clock reduction does not classify ambient tilts/trace or remove full higher-derivative modes.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "K77O",
+      "name": "Selected K77 observed completion control",
+      "action_owner": "selected K77 wedge/Shiab fermion completion, not D2",
+      "carrier_signature": "asserted K77 carrier; observed E1920, selected H640 line separately",
+      "field_set": "observed tangential fermion variables and specified boundary horns",
+      "real_structure": "K77 real-form/adjoint and doubled Majorana horns, not K95 sharp",
+      "pairing": "positive common observed principal symmetrizer; horn Green pairings",
+      "domain": "local observed Cauchy class; ambient extension has separate obstructions",
+      "result_kinds": "corrected sign completion, observed960/960 halves, principal symmetrizer",
+      "owners": [
+        "k",
+        "kh",
+        "transfer"
+      ],
+      "ceiling": "K77 conditional control/SOURCE track only; observed symmetrizer is not ambient physical positivity.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "K77G",
+      "name": "K77-sign ambient grammar control",
+      "action_owner": "relative-sign test of completed-operator grammar",
+      "carrier_signature": "K77-sign ambient normal derivative grammar",
+      "field_set": "coefficient matrices with control metric signs",
+      "real_structure": "grammar control only, not a supplied native physical star",
+      "pairing": "principal-square and repair-image tests",
+      "domain": "full ambient differentiation directions in the universality comparison",
+      "result_kinds": "negative squares relocate to six shape directions",
+      "owners": [
+        "uni",
+        "transfer"
+      ],
+      "ceiling": "Not SAME OBJECT as K77O; equal dimensions do not supply its domain/real-form adapter.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "V",
+      "name": "Native coefficient views and finite gluing controls",
+      "action_owner": "readouts of F; separate finite form controls, no new action",
+      "carrier_signature": "E1920 and named view spaces; separate finite Gram examples",
+      "field_set": "F/M/J, q±, all-normal/joint maps; positive restrictions in declared controls",
+      "real_structure": "complex coefficients with real/Hermitian form types stated by owner",
+      "pairing": "independent bars and auxiliary output forms, not physical detectors",
+      "domain": "fixed-frame packets, moving finite restrictions and explicitly finite amalgamation examples",
+      "result_kinds": "kernel/coverage, pairwise compatibility versus positive extension",
+      "owners": [
+        "view"
+      ],
+      "ceiling": "Finite positive-gluing counterexamples do not automatically transfer to every native cover or an instrument.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "AS",
+      "name": "Literal connection-sharp star algebra",
+      "action_owner": "algebraic candidate, no evolution action assumed",
+      "carrier_signature": "full/even complex K95 Clifford algebras",
+      "field_set": "algebra elements and normalized positive-functional candidate",
+      "real_structure": "primary-minus antilinear sharp",
+      "pairing": "a* a positivity condition",
+      "domain": "unital full or even algebra class retaining the witness",
+      "result_kinds": "exact star-square obstruction",
+      "owners": [
+        "sharp"
+      ],
+      "ceiling": "Not every action-derived observable algebra or every physical bar.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "AE",
+      "name": "D2 reciprocal-invariant function algebra/current",
+      "action_owner": "derived from D2 global reciprocal symmetry",
+      "carrier_signature": "pointwise rank-at-most-one M=u p function variety",
+      "field_set": "u,p=w barChi A0 and conjugates; zero-jet invariants",
+      "real_structure": "pointwise conjugation star, not connection sharp",
+      "pairing": "evaluation positivity and signed independent-dual current",
+      "domain": "local classical coefficients, not CAR/CCR or full history quotient",
+      "result_kinds": "invariant generators, trivial positive evaluations, local Green identity",
+      "owners": [
+        "e"
+      ],
+      "ceiling": "Positive evaluation selects no histories; history/boundary descent UNDETERMINED.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "FD",
+      "name": "Finite independent-dual faithful-reduction controls",
+      "action_owner": "integral y^T(xdot-Ax)",
+      "carrier_signature": "finite real cotangent carrier; no K95 signature assumed",
+      "field_set": "x,y and graph B=H+K",
+      "real_structure": "real finite variables",
+      "pairing": "canonical symplectic boundary form; separate moving positive-form controls",
+      "domain": "specified full-graph bulk/endpoint reduction class",
+      "result_kinds": "faithful symplectic bulk versus Lagrangian endpoint incompatibility",
+      "owners": [
+        "faith"
+      ],
+      "ceiling": "Abstract theorem only transfers when its full graph hypotheses are retained.",
+      "status": "ESTABLISHED"
+    },
+    {
+      "id": "RS",
+      "name": "Finite residual-square endpoint control",
+      "action_owner": "declared finite residual-square action",
+      "carrier_signature": "finite coefficient path/endpoint class",
+      "field_set": "first-order residual and chosen endpoint data",
+      "real_structure": "owner real coefficient convention",
+      "pairing": "declared residual pairing; no positive fermionic norm imported",
+      "domain": "finite control of first-order shell versus squared-residual Euler equations",
+      "result_kinds": "boundary-dependent shell inclusion and extra stationary solutions",
+      "owners": [
+        "square",
+        "recon"
+      ],
+      "ceiling": "Source bosonic norm-square grammar is distinct; total D2 residual square lacks metric-row lift and graded pairing.",
+      "status": "ESTABLISHED"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "W2",
+      "target": "G",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Extract the geometric field/connection-metric sub-block of W2: it is G with the cited local spin/Krein lift. This projection forgets the action, not a derivation of it.",
+      "exact_class": "fixed W2 local K95 construction",
+      "owners": [
+        "w2",
+        "geo"
+      ],
+      "depends_on_bridge": [
+        "homogeneous invariant carrier"
+      ]
+    },
+    {
+      "id": "E02",
+      "source": "W",
+      "target": "G",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Extract the same reconstructed connection-metric sub-block of own-wedge. The geometric identification does not identify its residual with W2.",
+      "exact_class": "native constant-base homogeneous geometry and primitive dictionary",
+      "owners": [
+        "w",
+        "geo"
+      ],
+      "depends_on_bridge": [
+        "native216 germ"
+      ]
+    },
+    {
+      "id": "E03",
+      "source": "W2",
+      "target": "W216",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Evaluation at the homogeneous reference point identifies invariant sections with real216; full W2 residual closes.",
+      "exact_class": "connected affine/isotropy invariant local fields; zero matter; original metric-variation convention",
+      "owners": [
+        "w2"
+      ],
+      "depends_on_bridge": [
+        "W2 analytic germ"
+      ]
+    },
+    {
+      "id": "E04",
+      "source": "W216",
+      "target": "W59",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Real/reflection-fixed59 family contains the W2 germ and the certified continuing sheet.",
+      "exact_class": "same fixed W2 action and exact S/K/N tensors",
+      "owners": [
+        "sheet",
+        "w2"
+      ],
+      "depends_on_bridge": [
+        "two stationary solutions and fold"
+      ]
+    },
+    {
+      "id": "E05",
+      "source": "W59",
+      "target": "P",
+      "relation": "AGREES TO ORDER n",
+      "status": "ESTABLISHED",
+      "statement": "The two stationary field germs agree through h³ under the held dictionary; do not identify field agreement with residual agreement.",
+      "exact_class": "W2 real59 branch versus full printed analytic germ in held full-U low-Phi comm/symi/symi dictionary",
+      "owners": [
+        "mis",
+        "pgerm"
+      ],
+      "depends_on_bridge": [
+        "mismatch interpretation"
+      ],
+      "order": 3,
+      "stops": "Fourth field coefficient differs; the cross-residual begins at h³ because kappa T=T/h."
+    },
+    {
+      "id": "E06",
+      "source": "W59",
+      "target": "P",
+      "relation": "MAP WITH DEFECT",
+      "status": "ESTABLISHED",
+      "statement": "Evaluate printed endpoint on W2 germ: +183h³/8+O(h⁴); reverse W2 receiver on printed germ: -183h³/8+O(h⁴).",
+      "exact_class": "held stationary dictionary only; reverse printed branch not assumed to close in59",
+      "owners": [
+        "mis",
+        "pgerm"
+      ],
+      "depends_on_bridge": [
+        "no stationary-equation interchange"
+      ]
+    },
+    {
+      "id": "E07",
+      "source": "P",
+      "target": "W2",
+      "relation": "PROVABLY ABSENT",
+      "status": "RULED OUT",
+      "statement": "Exact full-translation Euler-covector identification fails for nonzero members of the displayed invariant-Phi family.",
+      "exact_class": "C2 functional, stated full translation tangent/pairing and fixed dictionary; not every constrained/component relation or action in C",
+      "owners": [
+        "mis"
+      ],
+      "depends_on_bridge": [
+        "exact printed-as-Euler claim only"
+      ]
+    },
+    {
+      "id": "E08",
+      "source": "D",
+      "target": "W",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Setting both independent matter fields to zero recovers Sw; the small-h own-wedge stationary branch is inherited with primitive metric row.",
+      "exact_class": "local product regulator, constant base geometry; not certified kappa12 regime",
+      "owners": [
+        "w",
+        "d"
+      ],
+      "depends_on_bridge": [
+        "D2 background control"
+      ]
+    },
+    {
+      "id": "E09",
+      "source": "D",
+      "target": "F",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Freeze geometry and varpi=0 at split reference: all14 principal matrices and the entire held lower completion agree exactly.",
+      "exact_class": "same D2 completed blocks SE=-11/12, weight and independent bars; no stationary background identification",
+      "owners": [
+        "d"
+      ],
+      "depends_on_bridge": [
+        "reference principal/Green controls"
+      ]
+    },
+    {
+      "id": "E10",
+      "source": "D",
+      "target": "F",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "D2 zero-matter tangent has the authenticated F principal symbol; the smooth positive full-jet graph obstruction already transfers.",
+      "exact_class": "unrestricted first jets, smooth local graph, symmetric positive derivative; not constrained/nonlocal admission",
+      "owners": [
+        "tangent",
+        "transfer"
+      ],
+      "depends_on_bridge": [
+        "local positivity exclusions already action-owned"
+      ]
+    },
+    {
+      "id": "E11",
+      "source": "F",
+      "target": "J",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Insert the prescribed John connection into the completed operator, retaining all lower blocks.",
+      "exact_class": "actual prescribed profiles and order-specific graph, not jointly sourced connection",
+      "owners": [
+        "john",
+        "growth"
+      ],
+      "depends_on_bridge": [
+        "John reach and prescribed growth"
+      ]
+    },
+    {
+      "id": "E12",
+      "source": "D",
+      "target": "J",
+      "relation": "AGREES TO ORDER n",
+      "status": "ESTABLISHED",
+      "statement": "D2 connection derivative reproduces leading John vertices; independent-dual transport also authenticates the six owned quadratic insertion coefficients.",
+      "exact_class": "reference insertion identities and fixed-background dual transport, not equality of bosonic Euler histories",
+      "owners": [
+        "d",
+        "e"
+      ],
+      "depends_on_bridge": [
+        "feedback coefficient reuse"
+      ],
+      "order": 2,
+      "stops": "Coupled history, branch displacement and finite-strength spectral transfer remain unproved; no claimed agreement of whole solutions through order2."
+    },
+    {
+      "id": "E13",
+      "source": "W",
+      "target": "B",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Take the connection boundary potential on a fixed-geometry nonnull face with deltaB=0.",
+      "exact_class": "full real tangential u(H) trace class; geometry and matter not varied",
+      "owners": [
+        "w",
+        "boundary"
+      ],
+      "depends_on_bridge": [
+        "boundary rank and parity"
+      ]
+    },
+    {
+      "id": "E14",
+      "source": "D",
+      "target": "DX",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Same action on two patches with identity matching of full primitive boundary jets and opposite orientations cancels internal flux.",
+      "exact_class": "one authorized moving transmission realization only",
+      "owners": [
+        "dx"
+      ],
+      "depends_on_bridge": [
+        "internal interface cancellation"
+      ]
+    },
+    {
+      "id": "E15",
+      "source": "W",
+      "target": "R4",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Formal leading connection elimination, then declared conformal-ray positive reference with constant moments gives the leading4D model.",
+      "exact_class": "leading h coefficient; conditional reduction, not exact finite-h dynamical truncation",
+      "owners": [
+        "w",
+        "r4"
+      ],
+      "depends_on_bridge": [
+        "conditional scalaron and Einstein-term results"
+      ]
+    },
+    {
+      "id": "E16",
+      "source": "R4",
+      "target": "C4",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "FLRW restriction, F>0 Einstein-frame chart and expanding-clock reduction with explicit endpoint derivative.",
+      "exact_class": "real homogeneous leading4D model, spatialT3, near de Sitter",
+      "owners": [
+        "clock"
+      ],
+      "depends_on_bridge": [
+        "clock and scalaron controls"
+      ]
+    },
+    {
+      "id": "E17",
+      "source": "F",
+      "target": "K77G",
+      "relation": "MAP WITH DEFECT",
+      "status": "ESTABLISHED",
+      "statement": "The owner-defined substitution of ambient metric signs in the scalar principal-square grammar moves the negative directions from K95 tilts+trace to six K77 shape directions. Its measured defect is failure to preserve that negative-covector set; it is a parameter comparison, not a solution intertwiner.",
+      "exact_class": "only universality principal/repair grammar; the changed directions are named in owner",
+      "owners": [
+        "uni",
+        "transfer"
+      ],
+      "depends_on_bridge": [
+        "signature sensitivity control"
+      ]
+    },
+    {
+      "id": "E18",
+      "source": "F",
+      "target": "V",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Owned coefficient maps Q provide views; kernel tests and moving restrictions have their declared targets.",
+      "exact_class": "native finite linear maps and explicit independent finite form controls; no physical detector",
+      "owners": [
+        "view"
+      ],
+      "depends_on_bridge": [
+        "OA and positive-merge mathematical controls"
+      ]
+    },
+    {
+      "id": "E19",
+      "source": "D",
+      "target": "AE",
+      "relation": "SECTOR",
+      "status": "ESTABLISHED",
+      "statement": "Global reciprocal zero-jet invariants and independent-dual signed current derive from D2.",
+      "exact_class": "local commuting classical coefficients, pointwise algebra and on-shell local identity",
+      "owners": [
+        "e"
+      ],
+      "depends_on_bridge": [
+        "E2 observable/current candidates"
+      ]
+    },
+    {
+      "id": "E20",
+      "source": "AS",
+      "target": "AE",
+      "relation": "PROVABLY ABSENT",
+      "status": "RULED OUT",
+      "statement": "No nonzero unital star-preserving map retains the b* b=-1 witness in the conjugated function algebra.",
+      "exact_class": "literal full/even Clifford star versus actual pointwise-conjugation algebra",
+      "owners": [
+        "sharp",
+        "e"
+      ],
+      "depends_on_bridge": [
+        "sharp obstruction does not identify E2 algebra"
+      ]
+    },
+    {
+      "id": "U01",
+      "source": "D",
+      "target": "DX",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Full primitive coupled evolution and its differentiable, preserved boundary domain on the same realization.",
+      "exact_class": "same single D2 transmission; full metric/connection/matter variation, no new density/state",
+      "owners": [
+        "order",
+        "d",
+        "dx",
+        "ext",
+        "authority"
+      ],
+      "depends_on_bridge": [
+        "OPEN-HESSIAN",
+        "OPEN-EXTERIOR",
+        "OPEN-COMMON",
+        "tilt/trace classification",
+        "coupled stability",
+        "same-action PT/current questions"
+      ],
+      "rank": 1,
+      "gap_category": "owned equation uncomputed + missing solution-domain construction",
+      "first_typable_step": "Compute a formulation-labelled local metric/connection Frechet principal-block inventory from D2 §§1–3, retaining primitive dependencies. This supplies one leg, not a domain.",
+      "missing_inputs": "Integrated blocks, coupled tangent solution/trace estimates, finite integrable corner charges and a preserved domain. C-order interpretation is a separate obligation.",
+      "authority": "The local block inventory uses the existing candidate and ordinary eligible dispatch/preregistration, with no new datum. The drift-followup owner preserves one separately authorized, unspent finite-h exterior radial-bound attempt; it may test that bounded leg without new Joe approval. It is not authority for unlimited exterior completion or a reset of D/E/boundary caps. Work beyond its scope or a second realization needs further authorization.",
+      "reach": "Broadest direct reach across requirements(i)–(iii); partial completion alone cannot discharge them.",
+      "readiness": "Local differential inputs owned; full global bridge not yet typable as a one-run computation."
+    },
+    {
+      "id": "U02",
+      "source": "J",
+      "target": "D",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Transfer prescribed John growth to a simultaneously backreacted D2 history and operator on one domain.",
+      "exact_class": "same connection offset, background, real structure and all lower terms",
+      "owners": [
+        "d",
+        "transfer"
+      ],
+      "depends_on_bridge": [
+        "Packet D stability",
+        "finite-rate growth interpretation",
+        "PT-phase framing",
+        "OPEN-COMMON"
+      ],
+      "rank": 2,
+      "gap_category": "missing bridge + missing solution-domain construction",
+      "first_typable_step": "Use the authenticated source to write the same-background quadratic bosonic response equation H_B q2=-J2; first obtain U01 blocks before inversion.",
+      "missing_inputs": "Joint background in the stated coupling range, bosonic solution inverse, remainder/resolvent estimate and domain.",
+      "authority": "No second action is needed. Remaining D3 is gated; old prescribed-stability/exterior caps do not reset. The separately authorized one-run exterior bound described at U01 can supply only its specified prerequisite.",
+      "reach": "Distinguishes actual coupled instability from prescribed forcing.",
+      "readiness": "Partial source map exists; spectral transfer is not ready before response/domain bounds."
+    },
+    {
+      "id": "U03",
+      "source": "W2",
+      "target": "W",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Comparison of the two action-owned stationary residuals on the shared invariant geometry.",
+      "exact_class": "W2 S/K/N versus own-wedge J/P/N; independent action conventions retained",
+      "owners": [
+        "w",
+        "w2",
+        "mis"
+      ],
+      "depends_on_bridge": [
+        "homogeneous common test point",
+        "whether W2 fold says anything about D2 exterior",
+        "PT-to-own-wedge reuse"
+      ],
+      "rank": 3,
+      "gap_category": "uncomputed comparison of owned equations",
+      "first_typable_step": "Evaluate both residual recipes in one stated invariant frame at the common reference and compare their linear/quadratic maps before solving either.",
+      "missing_inputs": "Explicit coefficient dictionary and evaluated own-wedge invariant tensors; no certified common59 closure or finite-h branch identification supplied.",
+      "authority": "No new datum needed for a documentary-authorized future equation comparison; requires its own scientific criteria/forecast and eligible run, not execution here.",
+      "reach": "Cheap separation of two repeatedly conflated stationary branches.",
+      "readiness": "Common216 geometry and both recipes owned; exact shared59 reduction is not an input."
+    },
+    {
+      "id": "U04",
+      "source": "B",
+      "target": "DX",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Extend the frozen connection trace form to the full coupled metric/fermion/corner trace space.",
+      "exact_class": "same D2 transmission and actual primitive potential",
+      "owners": [
+        "boundary",
+        "dx",
+        "phase"
+      ],
+      "depends_on_bridge": [
+        "OPEN-EXTERIOR",
+        "boundary-rank reuse",
+        "positive-boundary rule"
+      ],
+      "rank": 4,
+      "gap_category": "owned differential uncomputed + missing domain",
+      "first_typable_step": "List the full primitive concomitant and its trace slots without substituting the frozen rank.",
+      "missing_inputs": "Joint admissible trace domain, full curl/corner terms and radical/maximality on that domain.",
+      "authority": "Same candidate; local slot inventory requires no new datum. U01 records the existing unspent bounded exterior authority; wider completion or another realization is not authorized here.",
+      "reach": "Clarifies which boundary statements can reach requirement(iii).",
+      "readiness": "Local expression owned; full trace closure is not."
+    },
+    {
+      "id": "U05",
+      "source": "AE",
+      "target": "DX",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Positive state/current descent from D2 function algebra to a physical history and boundary representation.",
+      "exact_class": "same algebra/star and full history/trace carrier, not trivial evaluation state",
+      "owners": [
+        "e",
+        "d",
+        "dx"
+      ],
+      "depends_on_bridge": [
+        "Packet C/E descent",
+        "OPEN-COMMON",
+        "positive adjoint/current"
+      ],
+      "rank": 5,
+      "gap_category": "missing construction",
+      "first_typable_step": "State kernel-descent and boundary-isotropy obligations on the actual proposed representation before testing positivity.",
+      "missing_inputs": "Nontrivial history representation, selected physical adjoint/state, trace map and compatible domain.",
+      "authority": "New state/datum adoption requires Joe; E cap remains closed.",
+      "reach": "Central to requirements(i),(ii); no independent solution supplied by pointwise positivity.",
+      "readiness": "Not executable as a positivity test without representation input."
+    },
+    {
+      "id": "U06",
+      "source": "W2",
+      "target": "B",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Transport the conditional W2 antilinear reversal to a real anti-symplectic involution of the native own-wedge boundary traces.",
+      "exact_class": "fixed-time realification, actual face, orientation and radical; not spectral pairing alone",
+      "owners": [
+        "pt",
+        "ptgap",
+        "boundary"
+      ],
+      "depends_on_bridge": [
+        "ghost-parity boundary idea",
+        "MG parity interpretation"
+      ],
+      "rank": 6,
+      "gap_category": "missing bridge between owned constructions",
+      "first_typable_step": "Specify the trace restriction/realification and check face preservation before evaluating the sign of the alternating form.",
+      "missing_inputs": "Action/trace adapter, equivariant regular-reduction premise and sign identity on this boundary carrier.",
+      "authority": "No new datum for an exact adapter test; adopting a polarization would need separate authority.",
+      "reach": "Could supply a boundary polarization only; time-reversal fixed data need not be evolution invariant.",
+      "readiness": "Trace map not supplied; rank/parity analogy alone cannot dispatch."
+    },
+    {
+      "id": "U07",
+      "source": "P",
+      "target": "D",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Printed forcing/preparation/secular coefficients as consequences of the D2 coupled Euler equations.",
+      "exact_class": "fixed low-Phi modes, bank, receiver and field dictionary; lower terms matter",
+      "owners": [
+        "transfer",
+        "mis",
+        "crit",
+        "d"
+      ],
+      "depends_on_bridge": [
+        "analytic preparation",
+        "output-null",
+        "secular slope",
+        "criticality interpretation"
+      ],
+      "rank": 7,
+      "gap_category": "missing bridge",
+      "first_typable_step": "Compare the declared bosonic Euler differential and receiver on one common local input before transporting any number.",
+      "missing_inputs": "Same-history map, source/forcing and response identification, solution domain. W2 defect does not itself compute the D2 defect.",
+      "authority": "No new candidate permitted; any dictionary change or capped-packet revival must use existing authority route.",
+      "reach": "Prevents several printed-only numbers from being reused as physical predictions.",
+      "readiness": "Equations partially owned; target coupled histories not supplied."
+    },
+    {
+      "id": "U08",
+      "source": "R4",
+      "target": "D",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Leading4D dynamics as a controlled finite-h reduction of full D2 with the same state/domain.",
+      "exact_class": "conditional constant-moment metric model versus native primitive density and fermions",
+      "owners": [
+        "r4",
+        "d",
+        "order"
+      ],
+      "depends_on_bridge": [
+        "scalaron interpretation",
+        "cosmological readout",
+        "OPEN-COMMON"
+      ],
+      "rank": 8,
+      "gap_category": "missing construction",
+      "first_typable_step": "Audit the actual measure, fibre-integrated metric row and remainder requirements against the declared R4 reduction.",
+      "missing_inputs": "Source/realization-selected reduction measure, finite-h elimination bounds and coupled solution map.",
+      "authority": "No reduction measure or density replacement is authorized by this atlas.",
+      "reach": "Would connect cosmological controls to the full tuple; leading coefficients alone do not.",
+      "readiness": "Not currently a closed controlled reduction."
+    },
+    {
+      "id": "U09",
+      "source": "K77G",
+      "target": "K77O",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Native operator/domain and real-form adapter between ambient-sign grammar and observed K77 completion.",
+      "exact_class": "ambient versus observed derivatives and distinct signs/adjoints",
+      "owners": [
+        "uni",
+        "k",
+        "kh",
+        "transfer"
+      ],
+      "depends_on_bridge": [
+        "fair SOURCE/control comparison only"
+      ],
+      "rank": 9,
+      "gap_category": "missing bridge",
+      "first_typable_step": "Use existing owners to identify which tangential symbol blocks and sign conventions are actually shared.",
+      "missing_inputs": "Full operator/domain/adjoint intertwiner, not just dimension1920.",
+      "authority": "K77 remains reuse-only control; fresh K77 construction is outside this directive.",
+      "reach": "Narrow control clarification, no held-K95 rescue.",
+      "readiness": "Existing controls delimit it; native extension is not supplied."
+    },
+    {
+      "id": "U10",
+      "source": "V",
+      "target": "DX",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Coefficient-view agreement as independently formed physical records or a native interface law.",
+      "exact_class": "same D2 histories and causal transfer instrument, not common-state Qx tautology",
+      "owners": [
+        "view",
+        "dx",
+        "types"
+      ],
+      "depends_on_bridge": [
+        "OA2/OA2-N",
+        "positive-merge interpretation",
+        "binding selection"
+      ],
+      "rank": 10,
+      "gap_category": "not supplied",
+      "first_typable_step": "Name the causal record update, transfer and merge carrier before checking any gluing law.",
+      "missing_inputs": "Physical record instrument, independently formed update owner and history-to-interface map.",
+      "authority": "No new record/state rule adopted; further attempt requires declaration under existing rules.",
+      "reach": "Prevents common-state gluing from being mistaken for selection.",
+      "readiness": "Coefficient maps exist, required causal instrument not supplied in reviewed owners."
+    },
+    {
+      "id": "U11",
+      "source": "FD",
+      "target": "D",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Application of finite faithful-reduction classification to a full D2 PDE reduction.",
+      "exact_class": "same full-graph bulk-versus-endpoint hypotheses, separately typed boundary data",
+      "owners": [
+        "faith",
+        "e",
+        "dx"
+      ],
+      "depends_on_bridge": [
+        "BET-JOINT-WITNESS lane-B bridge",
+        "reduction-class coverage"
+      ],
+      "rank": 11,
+      "gap_category": "missing bridge",
+      "first_typable_step": "Match the finite theorem hypotheses to a specified D2 tangent reduction, not to the whole PDE by analogy.",
+      "missing_inputs": "Actual reduction/solution map, boundary/domain and preservation; separate bulk and endpoint roles.",
+      "authority": "Toy results do not enter matrix/ledger without lane-B re-derivation; no new datum here.",
+      "reach": "Class-level control can constrain a declared reduction, not exclude all physical rules.",
+      "readiness": "Finite theorem ready; full matching class not supplied."
+    },
+    {
+      "id": "U12",
+      "source": "RS",
+      "target": "D",
+      "relation": "UNPROVED",
+      "status": "UNDETERMINED",
+      "statement": "Source bosonic residual-square layer or finite endpoint control as a full total-D2-residual action.",
+      "exact_class": "typed bosonic, fermionic and fibre-integrated metric residuals kept separate",
+      "owners": [
+        "square",
+        "recon",
+        "d"
+      ],
+      "depends_on_bridge": [
+        "layer selection",
+        "H-RECURSIVE-COMMIT",
+        "rule-ledger layer questions"
+      ],
+      "rank": 12,
+      "gap_category": "not supplied",
+      "first_typable_step": "List residual bundles and pairing/lift obligations; do not add unmatched residuals.",
+      "missing_inputs": "Metric-row lift, graded contraction, boundary/domain and complete primitive rows.",
+      "authority": "Total-residual extension is only a declared rival; constructing/adopting a second action is not authorized.",
+      "reach": "Clarifies layer naming; no shortcut to positivity.",
+      "readiness": "Not a currently supplied full action."
+    }
+  ],
+  "aliases": [
+    {
+      "names": [
+        "printed Upsilon",
+        "frozen low-Phi kappa12 equation"
+      ],
+      "node": "P",
+      "scope": "Only under the fixed dictionary; variable geometry/source whole Euler tuple not identified."
+    },
+    {
+      "names": [
+        "own-wedge Sw",
+        "first bosonic wedge functional"
+      ],
+      "node": "W",
+      "scope": "Same normalized member where conventions match; not W2."
+    },
+    {
+      "names": [
+        "completed E1920 operator",
+        "held frozen fermion reference"
+      ],
+      "node": "F",
+      "scope": "Reference matrices and lower term only, not every geometry-dependent realization."
+    }
+  ],
+  "hub": {
+    "decision": "Multi-center atlas; D2 is the local organizing hub for common-action requirements, not the parent of every node.",
+    "reason": "D2 owns a declared action with independent fermion duals and authenticated local source/operator maps. W2 independently owns the certified stationary sheet; P owns its printed forcing tests. The own-wedge216 germ, not W2 real59, supplies D2 exterior control.",
+    "does_not_imply": "No D2 SOURCE selection, unique GU* identification, class-C membership, retirement or automatic transfer. D2 C membership remains UNDETERMINED.",
+    "owners": [
+      "d",
+      "order",
+      "w",
+      "mis",
+      "sheet"
+    ]
+  },
+  "common_test_point": {
+    "status": "ESTABLISHED",
+    "scope": "A shared geometric reference and local coefficient comparison are available; a shared solved homogeneous dynamical sector is UNDETERMINED.",
+    "rows": [
+      {
+        "nodes": [
+          "W216",
+          "W59",
+          "W"
+        ],
+        "available": "Same native constant-base homogeneous geometry and reference invariant216 carrier; W2 has59 tensors/boxes, own-wedge has its separate equivariant residual recipe and germ.",
+        "compare": "Residual values, first variations and leading source coefficients after explicit dictionary matching.",
+        "limit": "No owned identification of the two germs or proof own-wedge closes in W2 real59; do not import its fold."
+      },
+      {
+        "nodes": [
+          "W",
+          "D",
+          "DX"
+        ],
+        "available": "Zero independent matter embeds the native own-wedge local stationary germ into D2; exterior uses its homogeneous transport.",
+        "compare": "Local operator insertion, primitive current slots and transmission traces on that branch.",
+        "limit": "Full noncompact exterior domain and finite-h coupling range not certified by local inheritance."
+      },
+      {
+        "nodes": [
+          "P",
+          "W59"
+        ],
+        "available": "Held stationary dictionary already evaluates cross-residuals; frozen printed spatially uniform modes have their own coefficient system.",
+        "compare": "Reuse measured mismatch and separately identify any proposed uniform-mode receiver.",
+        "limit": "Spatially homogeneous Fourier mode is not automatically an affine-invariant field on Y14; no common trajectory follows from the word homogeneous."
+      },
+      {
+        "nodes": [
+          "F",
+          "D"
+        ],
+        "available": "Reference varpi=0 local matrices and D2 variation formula are owned.",
+        "compare": "Reuse exact reference authentication; evaluate branch correction only on declared same background.",
+        "limit": "Reference coefficient equality is not stationary-background or spectrum equality."
+      }
+    ],
+    "owners": [
+      "w2",
+      "w",
+      "d",
+      "dx",
+      "mis",
+      "crit"
+    ]
+  },
+  "assessment": {
+    "disposition": "ADOPT as a documentary atlas; ADAPT the proposed D2 hub to a multi-center map. No computation selected.",
+    "ranking_method": "Qualitative reach then readiness; ranks are an assessment, not a priority update or probability. A broad blocked bridge is decomposed into an owned local step and missing construction obligations.",
+    "first_bridge": "U01",
+    "runner_up": "U02",
+    "cheap_comparison": "U03",
+    "corrections": [
+      "D2 already authenticates the complete reference fermion operator and local independent-dual current. Calling that whole map missing would repeat completed work.",
+      "D2 tangency/support-only exclusions already action-owned; not all December exclusions are printed-equation results.",
+      "W2 real59 stationary sheet and own-wedge216 homogeneous germ share geometry, not their action or certified continuation.",
+      "K77 observed positive symmetrizer and K77-sign ambient negative directions live on distinct operator/domain constructions.",
+      "Old exterior follow-ups are exhausted, but the later drift-followup preserves one separately authorized, unspent finite-h radial-bound attempt. Do not ask Joe to reauthorize that bounded step or mistake it for an unlimited cap reset."
+    ],
+    "criteria": "Every included node has all requested type fields and pinned owners. Every edge names a relation, exact class, dependent uses and owners; every UNPROVED edge has a gap type, first step, missing inputs and authority ceiling. No scientific recomputation.",
+    "limitations": [
+      "No exhaustive historical corpus coverage or certificate rerun.",
+      "No pairwise edge is invented merely to complete a graph; omitted pairs carry no implied relation.",
+      "No SAME OBJECT edge joins distinct constructions: genuine aliases are merged above; scoped coefficient equalities are sector edges.",
+      "D2 full ungaugefixed canonical packet, physical representation and exterior domain remain uncompleted, not proven nonexistent.",
+      "Dimension-adjusted9D toys, historical operator forks and archived source constructions are not separately inventoried here; D2 explicitly says its9D SE=-6/7 check is a grammar control, not a literal restriction of the native SE=-11/12 operator."
+    ]
+  },
+  "validation": {
+    "scope": "Documentary and tooling checks only; no mathematical certificate rerun.",
+    "passed": [
+      "35 initial pinned owner references plus the authority-owner update resolve at their recorded commits; generator checks all current pins.",
+      "All32 edge records scoped; all12 UNPROVED edges ranked with next step, missing inputs and authority.",
+      "Six deliberate malformed atlas mutations rejected; missing/changed/unreadable owner context requires expansion.",
+      "Two real-task opening views preserve all preexisting authority, construction and continuation fields after removing the added atlas pointer.",
+      "Rule ledger semantic equality after stripping exactly3 atlas pointers; no scientific owner, priority, counter or protected ledger changed.",
+      "Frontmatter population, comparator routing, focus, hygiene, conditional evidence, kill-target, currency, local-link and whitespace checks; changed-document typed check."
+    ],
+    "existing_failures": "Repository-wide typed-carrier scan retains28 errors in21 historical owner paths, byte-identical to basis; no atlas error. Five historical comparator routing gaps remain at their baseline. No historical scientific file rewritten."
+  }
+}
