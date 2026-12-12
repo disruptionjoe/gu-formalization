@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "basis_commit": "93316df10c84b40b9154027f6faca2bc2245b2d8",
+  "authority": "Joe direct chat 2026-12-12 PartC; documentary only",
+  "notice": "JSON is the sole editable index; generated view decides nothing, adopts nothing and does not supersede owners or scientific ledgers. Status belongs to the precisely stated entry, not an overall GU verdict. Requirements/open objects use UNDETERMINED for delivery.",
+  "coverage": "Seeded32 entries from existing owner chains, not exhaustive. No new PartA result is needed to justify these entries. Nine proposed kinds retained; July hypotheses without a current bridge and uncited chat conjectures omitted.",
+  "not_duplicated": {
+    "datum_cost": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
+    "empty_class_tally": "lab/process/quick-win-sweep-2026-12-11.md",
+    "selection_rule": "explorations/conditional-build/selection-rule-2026-12-04.md",
+    "source_search": "lab/process/work-packets/source-selection-rule-2026-12-08.md"
+  },
+  "found_criteria": {
+    "statement": "Within a named construction and declared class: one jointly realized action, admitted state/adjoint, evolution, physical readout and domain/boundary package; Lagrangian branch-compatible boundary traces and differentiable preserved generators; positive pairing and compatible conserved current preserved by actual interactions through the claimed order, with explicit analytic-control limits. Conditional supplied data remain conditional and accounted, not a derived or SOURCE rule. Separate bulk reduction from endpoint polarization. No numeric distance or sum of separately passed pieces counts.",
+    "owner_refs": [
+      "REQ-I",
+      "REQ-II",
+      "REQ-III",
+      "EX-ONE-GRAPH",
+      "OPEN-COMMON"
+    ]
+  },
+  "most_constraining": [
+    "EX-GRAPH",
+    "EX-ONE-GRAPH",
+    "OPEN-COMMON"
+  ],
+  "entries": [
+    {
+      "id": "REQ-I",
+      "kind": "REQUIREMENT",
+      "statement": "An admitted physical class with the required positive pairing must be supplied.",
+      "exact_class": "K95 common realization; requirement(i)",
+      "construction": "K95 common realization",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "docs/positivity-physical-state-requirements.md",
+          "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "An unrestricted local coefficient form is insufficient.",
+      "revival_or_kill_trigger": "Supply a named class and prove positivity and preservation on the same evolution."
+    },
+    {
+      "id": "REQ-II",
+      "kind": "REQUIREMENT",
+      "statement": "A physical adjoint/bar and compatible conserved current must belong to that same realization.",
+      "exact_class": "K95 common realization; requirement(ii)",
+      "construction": "K95 common realization",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "docs/positivity-physical-state-requirements.md",
+          "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Positive pointwise states do not solve the Green/current obligation.",
+      "revival_or_kill_trigger": "Derive current and domain identity with native interactions."
+    },
+    {
+      "id": "REQ-III",
+      "kind": "REQUIREMENT",
+      "statement": "Boundary traces must be branch-compatible, Lagrangian where required, preserved and support differentiable generators.",
+      "exact_class": "D2 conditional realization; requirement(iii)",
+      "construction": "D2 conditional realization",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "docs/positivity-physical-state-requirements.md",
+          "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Boundary polarization and bulk state space have different roles.",
+      "revival_or_kill_trigger": "Realize traces, corners and finite integrable preserved charges together."
+    },
+    {
+      "id": "CON-PRINCIPAL",
+      "kind": "CONSTRAINT",
+      "statement": "The unrestricted held normalized principal form has four negative differentiation directions: tilts and trace.",
+      "exact_class": "Frozen completed K95; not four hidden coefficient fields",
+      "construction": "Frozen completed K95",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/local-positive-descent-2026-12-03.md",
+          "commit": "c435b0da2ea5af2aee825c65be5ca3450d3a3d2d",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Any local positive descent must address its full-jet premises.",
+      "revival_or_kill_trigger": "A restricted/nonlocal class needs its own operator and preservation bridge."
+    },
+    {
+      "id": "CON-BOUNDARY",
+      "kind": "CONSTRAINT",
+      "statement": "At fixed geometry the connection boundary form has rank122850 and radical90142.",
+      "exact_class": "Own-wedge K95; nonnull fibre face, deltaB=0",
+      "construction": "Own-wedge K95",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+          "commit": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3",
+          "locator": "1"
+        }
+      ],
+      "implication_for_rule": "Large Lagrangian freedom is not a minimum joint datum count.",
+      "revival_or_kill_trigger": "Add independent derived restrictions; coupled metric/corner form is separate."
+    },
+    {
+      "id": "CON-TRACE",
+      "kind": "CONSTRAINT",
+      "statement": "Consistent descriptor traces leave114660 complex free coordinates per signed frequency; consistency retains a growing mean control.",
+      "exact_class": "Printed K95 kappa12; complete constant linear descriptor",
+      "construction": "Printed K95 kappa12",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/consistent-trace-2026-12-09.md",
+          "commit": "bc04ab497057972c2f2cd3a8b83c565f10c7276a",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Equation consistency alone is not physical preparation.",
+      "revival_or_kill_trigger": "A nonlinear admitted rule must constrain the actual free data with an owned reason."
+    },
+    {
+      "id": "CON-SLOPE",
+      "kind": "CONSTRAINT",
+      "statement": "Nonzero quartic mean slope survives all consistent cubic preparations with fixed lower-order inputs.",
+      "exact_class": "Printed K95 kappa12; formal epsilon4 hierarchy only",
+      "construction": "Printed K95 kappa12",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/full-trace-secular-2026-12-11.md",
+          "commit": "9ac60292735cf3f3888150124e9f1b3661f11b73",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Changing only cubic initial traces does not remove this coefficient drift.",
+      "revival_or_kill_trigger": "Different lower-order history or uniform nonlinear remainder, not another bank."
+    },
+    {
+      "id": "EX-GRAPH",
+      "kind": "EXCLUDED",
+      "statement": "Smooth pointwise positive full-carrier state graphs cannot satisfy coupled tangency with unrestricted interior fermion jets.",
+      "exact_class": "D2 K95; same principal symbol, zero-matter tangent, positive quadratic current",
+      "construction": "D2 K95",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/coupled-local-tangency-2026-12-08.md",
+          "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "A surviving rule must change a stated hypothesis, not merely the background response.",
+      "revival_or_kill_trigger": "Constrained jets, derivative/nonlocal relations or degenerate pairing with a proved realization."
+    },
+    {
+      "id": "EX-SUPPORT",
+      "kind": "EXCLUDED",
+      "statement": "Support-only admission with a full-polarization open patch cannot repair the local positive graph tangency condition.",
+      "exact_class": "Frozen K95/D2 tangency bridge; declared local full-polarization class",
+      "construction": "Frozen K95/D2 tangency bridge",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/admission-local-jets-2026-12-08.md",
+          "commit": "d76b9ec074a30de22dd127f015420548e5f95afd",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "A stable frequency patch alone is insufficient.",
+      "revival_or_kill_trigger": "Polarized or nonlocal state constraint with actual preservation."
+    },
+    {
+      "id": "EX-SHIFTS",
+      "kind": "EXCLUDED",
+      "statement": "Fixed full-polarization stable-cone support cannot remain invariant under both declared John shifts and conjugates.",
+      "exact_class": "Frozen completed K95; H_S=L2(S;E1920), positive-measure S, prescribed John maps",
+      "construction": "Frozen completed K95",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/john-support-orbits-2026-12-08.md",
+          "commit": "0021bb9b3f8561e23f6cbf6a1e3f82552b52402c",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Do not identify stable support with an interaction-preserved class.",
+      "revival_or_kill_trigger": "Moving/polarized/jointly selected domain or changed admitted interaction family."
+    },
+    {
+      "id": "EX-ONE-GRAPH",
+      "kind": "EXCLUDED",
+      "statement": "One full invariant graph cannot be both faithful symplectic bulk reduction and Lagrangian endpoint polarization.",
+      "exact_class": "Finite real-linear action grammar; faithful-reduction control",
+      "construction": "Finite real-linear action grammar",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+          "commit": "7c5ab3cb4a50e8b5536be5ab8d98bc8c0bf2b53f",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Separate bulk reduction and boundary data.",
+      "revival_or_kill_trigger": "A tuple with separate roles satisfying the native bridge."
+    },
+    {
+      "id": "EX-ENSEMBLE",
+      "kind": "EXCLUDED",
+      "statement": "Nondegenerate finite-covariance stationary law fails on the declared full frozen real coefficient flow.",
+      "exact_class": "Frozen K95 coefficient ensemble; real second trace320",
+      "construction": "Frozen K95 coefficient ensemble",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/invariant-measure-2026-12-08.md",
+          "commit": "63db2f1fe5f36accded5de6d01155aba40eb6210",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Positive density alone is not a stationary physical ensemble.",
+      "revival_or_kill_trigger": "Singular/time-dependent ensemble or actual section-space flow with stated measure."
+    },
+    {
+      "id": "EX-ANALYTIC",
+      "kind": "EXCLUDED",
+      "statement": "Strict fixed-physical-coordinate analyticity at h=0 does not retain the homothetically scaled oscillatory John inputs.",
+      "exact_class": "Printed K95; C1 history germ, fixed physical coordinates",
+      "construction": "Printed K95",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+          "commit": "d91aafb725432fc4c32fbfb9ea2491e2bccb9da6",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "This strict rule excludes desired oscillations as well as growing controls.",
+      "revival_or_kill_trigger": "A separately declared envelope/domain criterion; no retroactive reinterpretation."
+    },
+    {
+      "id": "EX-BANK",
+      "kind": "EXCLUDED",
+      "statement": "Full-time growing-source nullness fails in the unchanged16-real-parameter bank, rank9 versus10.",
+      "exact_class": "Printed K95 kappa12; fixed source bank, formal epsilon4",
+      "construction": "Printed K95 kappa12",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/mean-output-null-2026-12-10.md",
+          "commit": "03bf44e1bf6834a8b0cb4853f2ebd949ace8f915",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Initial-jet cancellation does not select a full-time preparation.",
+      "revival_or_kill_trigger": "Changed owned discriminator; larger traces already constrained by CON-SLOPE."
+    },
+    {
+      "id": "EX-SERIES",
+      "kind": "EXCLUDED",
+      "statement": "All-order asymptotic series equality cannot uniquely select a smooth prepared history in the displayed flat control.",
+      "exact_class": "Printed linear homogeneous control; exp((t-2T0)/(2h))E on fixed interval",
+      "construction": "Printed linear homogeneous control",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/analytic-preparation-2026-12-10.md",
+          "commit": "d91aafb725432fc4c32fbfb9ea2491e2bccb9da6",
+          "locator": "2"
+        }
+      ],
+      "implication_for_rule": "Formal matching does not remove beyond-all-orders homogeneous freedom.",
+      "revival_or_kill_trigger": "A nonperturbative condition or genuine analytic existence/preservation theorem."
+    },
+    {
+      "id": "EX-SHARP",
+      "kind": "EXCLUDED",
+      "statement": "The literal connection-sharp full/even Clifford algebra admits no normalized positive state in the tested class.",
+      "exact_class": "K95 coefficient algebra; primary-minus connection sharp as observable star",
+      "construction": "K95 coefficient algebra",
+      "status": "RULED OUT",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
+          "commit": "8f2948209c0112863061639cf5b11baf7a53fd2f",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "A physical observable algebra/star must be derived and tested separately.",
+      "revival_or_kill_trigger": "Action-derived smaller algebra or distinct justified adjoint with descent."
+    },
+    {
+      "id": "PAR-TRANSMISSION",
+      "kind": "PARTIAL",
+      "statement": "Moving identity transmission cancels internal variational flux with arbitrary common primitive traces.",
+      "exact_class": "D2 K95; single authorized conditional transmission realization",
+      "construction": "D2 K95",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
+          "commit": "bf7f5c028205ea984b6840e5a1041b8ea0df3235",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Internal cancellation does not complete the exterior or physical state.",
+      "revival_or_kill_trigger": "OPEN-EXTERIOR must be supplied without a second unauthorized realization."
+    },
+    {
+      "id": "PAR-PT",
+      "kind": "PARTIAL",
+      "statement": "A conditional fixed-time antilinear symmetry follows on an equivariant regular W2 reduction; closed physical domain remains open.",
+      "exact_class": "W2 K95 real59 backgrounds; formal invariant test core",
+      "construction": "W2 K95 real59 backgrounds",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "lab/active-research/joe-directed/external-results/pt-mannheim-applicability-2026-11-26.md",
+          "commit": "50288888bf68ec2f4ee2c871ad8a1a7afe3bf42b",
+          "locator": "1"
+        }
+      ],
+      "implication_for_rule": "Antilinearity/Krein preservation does not construct a positive physical form.",
+      "revival_or_kill_trigger": "Prove same-operator closed domain and actual metric/current."
+    },
+    {
+      "id": "PAR-MOVING",
+      "kind": "PARTIAL",
+      "statement": "An unstable finite flow can carry a conserved moving positive form without uniform coercivity.",
+      "exact_class": "Finite faithful-reduction control; not native physical energy",
+      "construction": "Finite faithful-reduction control",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+          "commit": "7c5ab3cb4a50e8b5536be5ab8d98bc8c0bf2b53f",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Conservation and positivity do not alone imply stability.",
+      "revival_or_kill_trigger": "Require the control bound appropriate to the declared physical norm/domain."
+    },
+    {
+      "id": "PAR-PARITY",
+      "kind": "PARTIAL",
+      "statement": "Odd-plus-radical boundary polarization contains the branch through h² only on the tested trace-normal face.",
+      "exact_class": "Own-wedge K95 fixed geometry; other nine basis normals fail at h²",
+      "construction": "Own-wedge K95 fixed geometry",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/boundary-admission-wave-2026-12-04.md",
+          "commit": "46b2f5d114e5bcdc1c620f7abe571fb2500ccbc3",
+          "locator": "1"
+        }
+      ],
+      "implication_for_rule": "Endpoint membership is not all-order preservation.",
+      "revival_or_kill_trigger": "Next-order containment, moving-boundary form and dynamical invariance."
+    },
+    {
+      "id": "CAN-POLARIZATION",
+      "kind": "CANDIDATE",
+      "statement": "Observer-induced boundary polarization remains a typed rule shape, not adopted.",
+      "exact_class": "GU* conditional rule shapes; no common realized tuple",
+      "construction": "GU* conditional rule shapes",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
+          "commit": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Use PacketF for costs; do not duplicate or claim minimality.",
+      "revival_or_kill_trigger": "All applicable REQ-I/II/III obligations must hold together; explicit authorization for adoption."
+    },
+    {
+      "id": "CAN-CONE",
+      "kind": "CANDIDATE",
+      "statement": "Positive-cone/state construction remains a typed rule shape, not adopted.",
+      "exact_class": "GU* conditional rule shapes; no common realized tuple",
+      "construction": "GU* conditional rule shapes",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
+          "commit": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Use PacketF for costs; do not duplicate or claim minimality.",
+      "revival_or_kill_trigger": "All applicable REQ-I/II/III obligations must hold together; explicit authorization for adoption."
+    },
+    {
+      "id": "CAN-PREPARATION",
+      "kind": "CANDIDATE",
+      "statement": "Causal or two-ended preparation with binding/readout tests remains a typed rule shape, not adopted.",
+      "exact_class": "GU* conditional rule shapes; no common realized tuple",
+      "construction": "GU* conditional rule shapes",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "lab/process/work-packets/datum-cost-table-2026-12-08.md",
+          "commit": "3bbc57fb68c3ab0cbbaf3d9622fe7a898c23451e",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Use PacketF for costs; do not duplicate or claim minimality.",
+      "revival_or_kill_trigger": "All applicable REQ-I/II/III obligations must hold together; explicit authorization for adoption."
+    },
+    {
+      "id": "OPEN-COMMON",
+      "kind": "OPEN OBJECT",
+      "statement": "Common action/state/domain/boundary/evolution/readout realization.",
+      "exact_class": "D2 K95 candidate; requirements(i)–(iii) together",
+      "construction": "D2 K95 candidate",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "docs/positivity-physical-state-requirements.md",
+          "commit": "ecb7a2324c6dbb0bbc8c7a743ca6520a945642af",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Blocks joint physical acceptance; partial results are not independent complete tuples.",
+      "revival_or_kill_trigger": "Supply every map and same-domain compatibility proof."
+    },
+    {
+      "id": "OPEN-EXTERIOR",
+      "kind": "OPEN OBJECT",
+      "statement": "Finite-h coupled exterior perturbation/trace domain with finite integrable preserved natural-lift generators.",
+      "exact_class": "D2 single transmission realization; primitive current",
+      "construction": "D2 single transmission realization",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/primitive-radial-2026-12-11.md",
+          "commit": "e0a19f3f0b329f364e7672aef5ec23f84e31b8e1",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Blocks exterior closure, generator classification and a reduced measure.",
+      "revival_or_kill_trigger": "Native coupled radial bounds and corner compatibility under existing authorization/caps."
+    },
+    {
+      "id": "OPEN-HESSIAN",
+      "kind": "OPEN OBJECT",
+      "statement": "Full primitive D2 metric/connection principal blocks are uncomputed from the owned functional.",
+      "exact_class": "D2; independent primitive variables and bars, mixed derivatives retained",
+      "construction": "D2",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "lab/process/d2-order-dispatch-2026-12-12.md",
+          "commit": "55f34a05ed7eaf7841c63eb1006b405869b2e69a",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Blocks order membership and constrains the canonical/measure transfer burden.",
+      "revival_or_kill_trigger": "Compute formulation-labelled blocks; class-order convention remains a separate obligation."
+    },
+    {
+      "id": "SRC-TRANSFER",
+      "kind": "SOURCE",
+      "statement": "Source ingredients do not yet transfer a common boundary/preparation/positive-state rule to held K95.",
+      "exact_class": "SOURCE K77 statements versus held reconstructed K95",
+      "construction": "SOURCE K77 statements versus held reconstructed K95",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "explorations/conditional-build/source-selection-rule-2026-12-08.md",
+          "commit": "0142ad0b3d5549e055719a93cb0053335287b690",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Scoped searched gap or untyped transfer is not absence throughout the theory.",
+      "revival_or_kill_trigger": "Source-located rule plus explicit held-construction bridge; CF criteria unchanged."
+    },
+    {
+      "id": "SRC-TYPING",
+      "kind": "SOURCE",
+      "statement": "The source register keeps signature assertions and open mechanism statements separate from reconstructed K95 results.",
+      "exact_class": "SOURCE register; SC-META-52 and signature entries",
+      "construction": "SOURCE register",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "lab/sources/source-claim-register.yaml",
+          "commit": "0946029d9fc0a746d19d203b216ab862c2b18263",
+          "locator": "SC-META-52"
+        }
+      ],
+      "implication_for_rule": "No reconstructed rule is automatically Weinstein's action or physical choice.",
+      "revival_or_kill_trigger": "Only registered source adjudication can change SOURCE status."
+    },
+    {
+      "id": "PRE-MEASURE",
+      "kind": "PRECEDENT",
+      "statement": "LITERATURE Mazur–Mottola is a constrained Gaussian gravitational-measure precedent, not a K95 trace-sign theorem.",
+      "exact_class": "Euclidean EH linearized conformal sector versus D2",
+      "construction": "Euclidean EH linearized conformal sector versus D2",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "lab/process/elimination-interface-assessment-2026-12-11.md",
+          "commit": "910d24b5c9200c9072a3196da55bc2a4b9f2e836",
+          "locator": "2026-12-12"
+        }
+      ],
+      "implication_for_rule": "Requires same-action Hessian, gauge Jacobian, domain and current.",
+      "revival_or_kill_trigger": "A complete transfer proof, not a density analogy."
+    },
+    {
+      "id": "PRE-BOUNDARY",
+      "kind": "PRECEDENT",
+      "statement": "LITERATURE conformal-gravity boundary conditions and PT quantizations have model-specific operators and domains.",
+      "exact_class": "External comparators versus W2/D2",
+      "construction": "External comparators versus W2/D2",
+      "status": "UNDETERMINED",
+      "owners": [
+        {
+          "path": "lab/process/pt-boundary-density-connections-2026-12-12.md",
+          "commit": "93316df10c84b40b9154027f6faca2bc2245b2d8",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Neither selecting half of modes nor eigenvalue pairing supplies a native boundary law.",
+      "revival_or_kill_trigger": "Same-form, real-structure, domain and evolution bridge."
+    },
+    {
+      "id": "GUI-FINITE",
+      "kind": "GUIDELINE",
+      "statement": "Prefer an available exact/finite-coupling test at comparable cost; state what a formal coefficient does not license.",
+      "exact_class": "Existing selection/reporting preference; not a numerical gate",
+      "construction": "Existing selection/reporting preference",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "CURRENT-STATE.yaml",
+          "commit": "ff616bbcb3d31d1bc0a60eda06e70fa8fa64eb09",
+          "locator": "program_focus.selection_explanation"
+        }
+      ],
+      "implication_for_rule": "Stops coefficient drift from being reported as nonlinear instability.",
+      "revival_or_kill_trigger": "Apply at selection and interpretation; does not alter scientific status."
+    },
+    {
+      "id": "GUI-CLASS",
+      "kind": "GUIDELINE",
+      "statement": "Name the exact construction and branch; a result binds its class and no silent fork transfer is allowed.",
+      "exact_class": "Geometry-versus-physics discipline; K95 held, K77 control",
+      "construction": "Geometry-versus-physics discipline",
+      "status": "ESTABLISHED",
+      "owners": [
+        {
+          "path": "GEOMETER-VS-PHYSICS-OBJECTS.md",
+          "commit": "2b881a6a633b350aa6f33db22283076c15ebc894",
+          "locator": "stated result and scope"
+        }
+      ],
+      "implication_for_rule": "Every exclusion and partial construction needs a hosting bridge.",
+      "revival_or_kill_trigger": "Prove bridge before broadening any statement."
+    }
+  ]
+}

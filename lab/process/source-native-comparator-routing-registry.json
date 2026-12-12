@@ -708,6 +708,14 @@
     {
       "path": "lab/process/pt-boundary-density-connections-2026-12-12.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/criticality-pattern-2026-12-12.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "docs/selection-rule-ledger.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [

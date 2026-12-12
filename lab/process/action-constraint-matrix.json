@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 213,
+      "runs": 214,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 344,
+    "count": 345,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10122,5 +10122,11 @@
     "evidence": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
     "actual_delta": "ESTABLISHED action reciprocal invariants and signed dual current; positive Hermitian graphs are real Lagrangian on fixed-background fermion traces, with exact transport and a quadratic mixed metric-boundary obligation. Full physical positive state and C descent UNDETERMINED.",
     "effect": "E2/2 cap reached, D2/3 unchanged; no cell/SOURCE/grade/pillar/physical-choice effect."
+  },
+  "criticality_pattern_2026_12_12": {
+    "evidence": "explorations/conditional-build/criticality-pattern-2026-12-12.md",
+    "tier": "T2",
+    "actual_delta": "Fixed versus scaled printed resonance classified; no homogeneous merger at12; low-order protections kept separate; documentary32-entry rule index seeded.",
+    "effect": "One LB-CLASS run344->345, LB213->214; no scientific cell, ledger verdict, SOURCE, bet, cap, priority or choice movement."
   }
 }
