@@ -56,3 +56,7 @@ target: boundary-compatible generators and classical reduction MAP-TYPE=not-a-ma
 ```
 
 **Fallback:** perform one bounded T2 validated real-continuation calculation on the existing W2 stationary59 germ. This adds information without adopting the missing boundary data. Tilt/trace classification and reduced signature remain UNDETERMINED. Return to this generator task when the named realization is supplied through the existing authorized route; no new packet or priority is created.
+
+## Documentary pointer (2026-12-12)
+
+Joe's finite-rotation suggestion is **adapted** in the [physical-state owner annotation](../../explorations/conditional-build/physical-state-constraints-2026-12-03.md#documentary-annotation--finite-frame-rotations-2026-12-12): invariant vector values versus scalar trace, not removal of derivative directions. The full-system preservation/positive-domain question remains **UNDETERMINED**. No generator work is reopened, quotient adopted, or priority changed.
