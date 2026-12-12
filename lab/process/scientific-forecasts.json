@@ -1620,6 +1620,10 @@
     "coupled-mean-normal-control": {
       "description": "Effective graph-normal derivative control for coupled mean evolution",
       "reported_attempt_ids": []
+    },
+    "printed-parameter-criticality": {
+      "description": "Fixed versus jointly scaled printed resonance, Jordan and secular pattern",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6594,6 +6598,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Conditional normal-control theorem only; no GU odds"
+      }
+    },
+    {
+      "id": "criticality-pattern-2026-12-12",
+      "kind": "prospective",
+      "requirement": "printed-parameter-criticality",
+      "attempt_id": "criticality-pattern-2026-12-12",
+      "source": "lab/process/criticality-pattern-preregistration.json",
+      "recorded_at": "2026-12-12T20:38:45.680339+00:00",
+      "registered_at": "2026-12-12T20:38:45.680339+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Exact classification separates fixed forcing resonance, scaled self-resonance and homogeneous transition thresholds; no special12 transition inferred.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Exact classification separates fixed forcing resonance, scaled self-resonance and homogeneous transition thresholds; no special12 transition inferred.",
+        "provenance": {
+          "type": "Lead judgment before computation",
+          "ref": "lab/process/criticality-pattern-preregistration.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; diagnostic classification only"
       }
     }
   ],

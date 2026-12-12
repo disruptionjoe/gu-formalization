@@ -1,0 +1,26 @@
+{
+  "id": "criticality-pattern-2026-12-12",
+  "registered_at": "2026-12-12T20:38:45.680339+00:00",
+  "basis_revision": "93316df10c84b40b9154027f6faca2bc2245b2d8",
+  "tier": "T2",
+  "program_target": "LB-CLASS",
+  "class_covered": "Frozen homogeneous low-Phi printed K95 equation kappa u+P(partial)u+Q(u,u)=0; kappa>0. Fixed original signed p/m forcing versus joint scaling c=kappa/12 of all coordinates and field amplitudes; same reference and Q. Formal fixed-order epsilon hierarchy only.",
+  "tests": [
+    "Authenticate original native cubic residue and secular slope certificates; separate generating mass K from probing mass mu=1/h.",
+    "Use existing full-symbol factorization to classify fixed-frequency massive temporal poles near12 and their first zero-frequency thresholds; no dense spectrum inference from determinant alone.",
+    "Check exact homogeneous equation scaling u_c(x)=c u_12(cx), projector scaling, mean-mode rate and formal quartic source/response slope transport.",
+    "Separate finite homogeneous, algebraic descriptor and forced-augmented Jordan blocks; do not infer nonlinear stability."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Exact classification separates fixed forcing resonance, scaled self-resonance and homogeneous transition thresholds; no special12 transition inferred.",
+    "RULED OUT": "Exact counteridentity defeats the claimed scaling/classification in the declared class.",
+    "UNDETERMINED": "An essential operator bridge or parameter estimate is unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.2
+  },
+  "interpretation": "Structural scaling and shell selection may both hold; they are not mutually exclusive forecast bins. Nonzero native resonant projection is substantive; shell equality alone is by construction.",
+  "stop": "One bounded parameter calculation; no new family, coupling scan, background or nonlinear continuation."
+}
