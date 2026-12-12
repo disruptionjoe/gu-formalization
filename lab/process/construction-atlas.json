@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generator_version": 1,
+  "generator_version": 2,
   "basis_commit": "6306257dd35716439bb1794af2a136ff91f06dc5",
   "authority": "Joe direct chat 2026-12-12 construction-atlas directive",
   "notice": "Documentary map, not authority or a new scientific result. No bridge built, construction promoted/retired, state adopted or priority changed. K95 held; K77 only existing controls and SOURCE-track material; SIGNATURE-AMBIENT stays open.",
@@ -187,6 +187,11 @@
       "path": "lab/process/drift-followup-2026-12-11.md",
       "commit": "b232f167b9b84884a4f1173cd4a7e3587913b418",
       "locator": "opening and closeout: one separately authorized finite-h exterior bound follow-up remains unspent; old caps unchanged"
+    },
+    "h640": {
+      "path": "explorations/conditional-build/selected-k77-h640-ambient-observed-riccati-boundary-2026-08-11.md",
+      "commit": "43c66e3b5d61bd931462faf2cc11a65cc755ca85",
+      "locator": "opening and exact rank table; observed versus transverse spatial directions"
     }
   },
   "nodes": [
@@ -1289,5 +1294,90 @@
       "Frontmatter population, comparator routing, focus, hygiene, conditional evidence, kill-target, currency, local-link and whitespace checks; changed-document typed check."
     ],
     "existing_failures": "Repository-wide typed-carrier scan retains28 errors in21 historical owner paths, byte-identical to basis; no atlas error. Five historical comparator routing gaps remain at their baseline. No historical scientific file rewritten."
-  }
+  },
+  "rank_appendix": {
+    "basis_commit": "6ab94998e95e568f60d201e3908256badc1bcefd",
+    "scope": "Eight representative existing maps only; no new matrix calculation. Slot descriptions are owner-specific. Differentiation covectors (tilt/trace principal directions) are not coefficient fields. Equal ranks, spinor factors and labels never supply an atlas bridge.",
+    "rows": [
+      {
+        "id": "E1920",
+        "rank": "15 x128",
+        "slot_description": "Completed fermion coefficient carrier:14 one-form slots plus scalar, each spinor128.",
+        "limit": "Actual field slots, not15 spacetime directions or15 physical particles.",
+        "owners": [
+          "view"
+        ]
+      },
+      {
+        "id": "F128",
+        "rank": "128",
+        "slot_description": "F=3 Gamma_H zeta_H-5 nu; image one spinor receiver, mixing horizontal gamma trace and scalar.",
+        "limit": "Rank128 does not isolate one coordinate slot.",
+        "owners": [
+          "view"
+        ]
+      },
+      {
+        "id": "O384",
+        "rank": "384",
+        "slot_description": "O=(F,FN4,FN5); q+ and q- each rank256, common F128, joint kernel1536.",
+        "limit": "Not the different horizontal gamma-traceless384 space merely because ranks agree.",
+        "owners": [
+          "view"
+        ]
+      },
+      {
+        "id": "Oall1408",
+        "rank": "1408",
+        "slot_description": "O_all=(F,FN4,...,FN13); kernel512 combines free nu=v, normal zeta_a=-gamma_a v/12, horizontal gamma trace5v/3 and horizontal gamma-traceless384.",
+        "limit": "Information map, not physical detector or state quotient.",
+        "owners": [
+          "view"
+        ]
+      },
+      {
+        "id": "Hnormal1152",
+        "rank": "1152",
+        "slot_description": "Hidden normal coefficient subspace zeta_H=nu=0 and Gamma_N zeta_N=0; all ten normal summaries reconstruct it.",
+        "limit": "Not selection of nine normal differentiation directions; gamma trace couples slots.",
+        "owners": [
+          "view"
+        ]
+      },
+      {
+        "id": "H640-K77",
+        "rank": "640; transverse leakage128 each",
+        "slot_description": "Selected K77 observed graph: invariant for its three observed spatial evolutions; each of ten transverse spatial directions leaks128; full spatial hull1920.",
+        "limit": "Existing K77 control only. An observed graph is not an ambient closed domain.",
+        "owners": [
+          "h640"
+        ]
+      },
+      {
+        "id": "K77-half960",
+        "rank": "960",
+        "slot_description": "Selected K77 characteristic null half of1920 is semisimple in its declared completed principal symbol.",
+        "limit": "960=7.5 x128, not an integer spinor-slot count or a physical gauge count.",
+        "owners": [
+          "k"
+        ]
+      },
+      {
+        "id": "K77-port128",
+        "rank": "128",
+        "slot_description": "Porting the K95 negative-sign SE relation to the selected K77 completion leaves a rank128 principal defect.",
+        "limit": "Not the rank128 F readout, transverse leakage or a proved common obstruction; signs and maps differ.",
+        "owners": [
+          "k"
+        ]
+      }
+    ]
+  },
+  "assessment_links": [
+    {
+      "path": "lab/process/december-eight-observations-2026-12-12.md",
+      "basis_commit": "6ab94998e95e568f60d201e3908256badc1bcefd",
+      "summary": "Eight-observation correction and readiness triage; U01 unchanged as first bridge, no new dispatch."
+    }
+  ]
 }

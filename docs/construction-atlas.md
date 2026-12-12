@@ -10,7 +10,7 @@ classification: BRIDGE_OR_SEMANTIC_BOUNDARY
 
 # Construction atlas
 
-GENERATED, NOT HAND-EDITABLE. Source [construction-atlas.json](../lab/process/construction-atlas.json); generator scripts/construction_atlas.py v1; basis `6306257dd35716439bb1794af2a136ff91f06dc5`. Per-owner revisions appear below. This is a pinned snapshot, not an automatic currency claim.
+GENERATED, NOT HAND-EDITABLE. Source [construction-atlas.json](../lab/process/construction-atlas.json); generator scripts/construction_atlas.py v2; basis `6306257dd35716439bb1794af2a136ff91f06dc5`. Per-owner revisions appear below. This is a pinned snapshot, not an automatic currency claim.
 
 **GU-COMPARATOR-ROUTING.** Classification: `BRIDGE_OR_SEMANTIC_BOUNDARY`; [routing](../lab/methods/source-native-comparator-routing.md).
 
@@ -829,6 +829,25 @@ Qualitative reach then readiness; ranks are an assessment, not a priority update
 - D2 full ungaugefixed canonical packet, physical representation and exterior domain remain uncompleted, not proven nonexistent.
 - Dimension-adjusted9D toys, historical operator forks and archived source constructions are not separately inventoried here; D2 explicitly says its9D SE=-6/7 check is a grammar control, not a literal restriction of the native SE=-11/12 operator.
 
+## Rank maps: documentary appendix
+
+Appendix basis `6ab94998e95e568f60d201e3908256badc1bcefd`. Eight representative existing maps only; no new matrix calculation. Slot descriptions are owner-specific. Differentiation covectors (tilt/trace principal directions) are not coefficient fields. Equal ranks, spinor factors and labels never supply an atlas bridge.
+
+| Map | Rank | Owner-specific slots / map | Limit | Owners |
+|---|---|---|---|---|
+| E1920 | 15 x128 | Completed fermion coefficient carrier:14 one-form slots plus scalar, each spinor128. | Actual field slots, not15 spacetime directions or15 physical particles. | [view](../explorations/conditional-build/joint-view-cover-2026-11-29.md) |
+| F128 | 128 | F=3 Gamma_H zeta_H-5 nu; image one spinor receiver, mixing horizontal gamma trace and scalar. | Rank128 does not isolate one coordinate slot. | [view](../explorations/conditional-build/joint-view-cover-2026-11-29.md) |
+| O384 | 384 | O=(F,FN4,FN5); q+ and q- each rank256, common F128, joint kernel1536. | Not the different horizontal gamma-traceless384 space merely because ranks agree. | [view](../explorations/conditional-build/joint-view-cover-2026-11-29.md) |
+| Oall1408 | 1408 | O_all=(F,FN4,...,FN13); kernel512 combines free nu=v, normal zeta_a=-gamma_a v/12, horizontal gamma trace5v/3 and horizontal gamma-traceless384. | Information map, not physical detector or state quotient. | [view](../explorations/conditional-build/joint-view-cover-2026-11-29.md) |
+| Hnormal1152 | 1152 | Hidden normal coefficient subspace zeta_H=nu=0 and Gamma_N zeta_N=0; all ten normal summaries reconstruct it. | Not selection of nine normal differentiation directions; gamma trace couples slots. | [view](../explorations/conditional-build/joint-view-cover-2026-11-29.md) |
+| H640-K77 | 640; transverse leakage128 each | Selected K77 observed graph: invariant for its three observed spatial evolutions; each of ten transverse spatial directions leaks128; full spatial hull1920. | Existing K77 control only. An observed graph is not an ambient closed domain. | [h640](../explorations/conditional-build/selected-k77-h640-ambient-observed-riccati-boundary-2026-08-11.md) |
+| K77-half960 | 960 | Selected K77 characteristic null half of1920 is semisimple in its declared completed principal symbol. | 960=7.5 x128, not an integer spinor-slot count or a physical gauge count. | [k](../explorations/conditional-build/selected-k77-wedge-shiab-southeast-completion-2026-08-11.md) |
+| K77-port128 | 128 | Porting the K95 negative-sign SE relation to the selected K77 completion leaves a rank128 principal defect. | Not the rank128 F readout, transverse leakage or a proved common obstruction; signs and maps differ. | [k](../explorations/conditional-build/selected-k77-wedge-shiab-southeast-completion-2026-08-11.md) |
+
+## Linked assessments
+
+- [lab/process/december-eight-observations-2026-12-12.md](../lab/process/december-eight-observations-2026-12-12.md), basis `6ab94998e95e568f60d201e3908256badc1bcefd`: Eight-observation correction and readiness triage; U01 unchanged as first bridge, no new dispatch.
+
 ## Completeness and reproduction
 
 Every included node has all requested type fields and pinned owners. Every edge names a relation, exact class, dependent uses and owners; every UNPROVED edge has a gap type, first step, missing inputs and authority ceiling. No scientific recomputation.
@@ -875,6 +894,7 @@ Run `python3 scripts/construction_atlas.py --write --check --self-test` after ed
 | ptgap | [lab/process/pt-boundary-density-connections-2026-12-12.md](../lab/process/pt-boundary-density-connections-2026-12-12.md); items1–3; real trace, parity and density bridges | `93316df10c84b40b9154027f6faca2bc2245b2d8` |
 | geo | [explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md](../explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md); §1 geometry reconstruction | `52a41f1099e39e2a8e0862ef43fd02e99febf108` |
 | authority | [lab/process/drift-followup-2026-12-11.md](../lab/process/drift-followup-2026-12-11.md); opening and closeout: one separately authorized finite-h exterior bound follow-up remains unspent; old caps unchanged | `b232f167b9b84884a4f1173cd4a7e3587913b418` |
+| h640 | [explorations/conditional-build/selected-k77-h640-ambient-observed-riccati-boundary-2026-08-11.md](../explorations/conditional-build/selected-k77-h640-ambient-observed-riccati-boundary-2026-08-11.md); opening and exact rank table; observed versus transverse spatial directions | `43c66e3b5d61bd931462faf2cc11a65cc755ca85` |
 
 ## Validation record
 

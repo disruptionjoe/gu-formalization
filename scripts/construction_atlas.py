@@ -39,6 +39,15 @@ def validate(d, root=ROOT, check_git=True):
     assert sorted(ranks)==list(range(1,len(ranks)+1)), 'rank coverage'
     for a in d['aliases']: assert a['node'] in nodes and a['scope']
     for row in d['common_test_point']['rows']: assert set(row['nodes'])<=nodes
+    appendix = d.get('rank_appendix')
+    if appendix:
+        assert len(appendix['basis_commit']) == 40 and appendix['scope']
+        assert len({r['id'] for r in appendix['rows']}) == len(appendix['rows'])
+        for r in appendix['rows']:
+            assert all(r[k] for k in ('id','rank','slot_description','limit','owners'))
+            assert set(r['owners']) <= refs.keys(), 'unowned rank annotation'
+    for r in d.get('assessment_links', []):
+        assert (root/r['path']).is_file() and r['summary'] and len(r['basis_commit']) == 40
     return d
 
 def refs_line(keys, d):
@@ -78,6 +87,15 @@ def render(d):
         for key,label in [('reach','Reach'),('readiness','Readiness'),('gap_category','Operational gap'),('first_typable_step','First typable step'),('missing_inputs','Still needed'),('authority','Authority boundary')]: out += [f"- **{label}:** {e[key]}"]
         out += ['']
     out += ['## Corrections and limits','']+[f'- {s}' for s in d['assessment']['corrections']+d['assessment']['limitations']]
+    if d.get('rank_appendix'):
+        a=d['rank_appendix']
+        out += ['', '## Rank maps: documentary appendix', '', f"Appendix basis `{a['basis_commit']}`. "+a['scope'], '', '| Map | Rank | Owner-specific slots / map | Limit | Owners |', '|---|---|---|---|---|']
+        for r in a['rows']:
+            out += [f"| {r['id']} | {r['rank']} | {r['slot_description']} | {r['limit']} | {refs_line(r['owners'],d)} |"]
+    if d.get('assessment_links'):
+        out += ['', '## Linked assessments', '']
+        for r in d['assessment_links']:
+            out += [f"- [{r['path']}](../{r['path']}), basis `{r['basis_commit']}`: {r['summary']}"]
     out += ['','## Completeness and reproduction','',d['assessment']['criteria'],'','Run `python3 scripts/construction_atlas.py --write --check --self-test` after editing the JSON. A stale view, dangling endpoint, invalid relation/status, missing owner or incomplete gap entry fails explicitly. The reader reports changed pinned owners and requires expansion; it does not retag edges. This validator checks documentary consistency, not mathematical truth.','','## Owner revisions','', '| Key | Owner / locator | File revision at basis |','|---|---|---|']
     out += [f"| {k} | [{r['path']}](../{r['path']}); {r['locator']} | `{r['commit']}` |" for k,r in d['references'].items()]
     out += ['', '## Validation record', '', d['validation']['scope'], '']
@@ -115,6 +133,11 @@ def selftest(d):
         try: validate(b,check_git=False)
         except AssertionError: continue
         raise AssertionError('missed deliberate violation: '+mode)
+    if d.get('rank_appendix'):
+        b=copy.deepcopy(d); b['rank_appendix']['rows'][0]['owners']=['NOT-AN-OWNER']
+        try: validate(b,check_git=False)
+        except AssertionError: pass
+        else: raise AssertionError('missed unowned rank annotation')
     with tempfile.TemporaryDirectory() as t:
         assert opening(Path(t))['expansion_required']==[str(SOURCE)]
     with patch.object(subprocess, 'run', return_value=subprocess.CompletedProcess([],0,'explorations/changed.md\n','')):
@@ -125,7 +148,7 @@ def selftest(d):
     for n in d['nodes']: assert out.count('### '+n['id']+' — ')==1
     for e in d['edges']: assert out.count('### '+e['id']+' — ')==1
     assert out==render(copy.deepcopy(d))
-    print('PASS: six malformed fixture mutations rejected; missing atlas expands explicitly; deterministic single-entry rendering')
+    print('PASS: six malformed edge mutations and optional rank-owner mutation rejected; missing atlas expands explicitly; deterministic single-entry rendering')
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
