@@ -114,3 +114,30 @@ For positive **restriction** forms, agreement on overlaps is insufficient: the o
 ## Closeout
 
 Elimination is a useful distinction, but this repo already performs genuine Schur reductions; those reductions have not removed its scoped positivity obstruction. The easy positive complement is on covectors and repeats the derivative-restriction control. View composition also already works algebraically, while positive extension and independent causal updates are separate questions. Neither outside comparator currently supplies the missing physical rule. Stop after the documentary assessment. Within these suggestions, the next informative object would be a same-action hidden-field inverse with its domain and readout reconstruction; naming it does not authorize a new construction. Across the live queue, keep the first certified event on the 59-family as the preferred hard item, with an unresolved enclosure an honest possible outcome.
+
+
+## 2026-12-12 documentary addition: Mazur–Mottola prerequisites
+
+**Adapt:** use the measure argument as a prerequisite comparison, not as a proposed cure or a new datum. Basis `17d1d2da00db`, Joe's direct-chat Go. Completeness criterion: distinguish the three trace objects and identify the same-construction inputs needed for transfer. No scientific calculation, forecast, queue change or physical-choice adoption. This addition does not replace the historically dated selection remarks above.
+
+**LITERATURE:** P. O. Mazur and E. Mottola, “The path integral measure, conformal factor problem and stability of the ground state of quantum gravity,” Nuclear Physics B341 (1990),187–212, [original publication](https://doi.org/10.1016/0550-3213(90)90268-I). Their covariant Gaussian measure supplies a Jacobian which makes linearized conformal perturbations about Ricci-flat backgrounds constrained, nonpropagating modes. Their treatment also matters for Euclidean continuation. This is a perturbative gravitational functional-integral argument, not a theorem that arbitrary indefinite operators admit positive physical states. The publisher's abstract supports this restricted comparison; no full-paper reproduction or new determinant calculation is claimed.
+
+| Typed object | What the existing owner establishes | Transfer boundary |
+|---|---|---|
+| Euclidean Einstein–Hilbert conformal-factor sector | Literature comparator: constrained mode and measure/Jacobian must be treated together | Not the D2 action, its fermionic principal form or an owned D2 measure |
+| Lorentzian higher-derivative scalaron | [W122 §§1–2](../../explorations/W122-spin0-gauge-vs-physical-auxfield-2026-07-13.md) already separates positive norm with negative mass-squared from the EH conformal-factor issue | Historical model/ported couplings there do not classify the present D2 system |
+| K95 frozen fermion trace direction | A2 above: negative coefficient of a spatial covector square, inertia(9,4,0), not a hidden scalar coefficient field | Removing a gravitational conformal field does not delete this differentiation direction without a proved operator/domain bridge |
+
+The proposed lead is therefore **already discussed in substance** in W122 (and its follow-on W123); sparse name counts do not establish novelty. The useful addition is the current D2 transfer checklist:
+
+| Prerequisite on one construction | Owned status and exact next obligation |
+|---|---|
+| Complete primitive D2 functional and coupled Hessian | [D2 order dispatch](d2-order-dispatch-2026-12-12.md): functional dependencies owned; full integrated metric/connection principal blocks uncomputed. Compute those blocks with independent bars and mixed/higher-derivative terms retained; do not replace them with a frozen fermion or eliminated W2 model. |
+| Background solving the same coupled equations | W2 stationary roots are not automatically D2 fluctuation backgrounds. A same-D2 background with its coupled tangent equations must be specified before a Gaussian stability argument. Missing bridge, not a claim that no background exists. |
+| Gauge/constraint decomposition and associated Jacobian | [Physical-state constraints](../../explorations/conditional-build/physical-state-constraints-2026-12-03.md): Xi=0 and partial second-class blocks do not classify the tilt/trace directions. The same-action canonical reduction and its determinant are UNDETERMINED; no determinant is supplied by the analogy. |
+| Domain, zero modes, boundary terms and inverses | The single conditional transmission cancels internal flux; [primitive radial](../../explorations/conditional-build/primitive-radial-2026-12-11.md) still requires the exterior coupled perturbation/trace domain with finite integrable preserved generators. Internal cancellation alone is not that domain. |
+| Measure, reality/continuation and physical descent | An action-derived functional measure on that reduced domain, with reality/contour and compatible current, remains UNDETERMINED. [Dilation measure](../../explorations/conditional-build/dilation-measure-2026-12-03.md) expressly separates finite Jacobian cancellation from gauge. Neither slice agreement nor a positive pointwise density supplies the physical pairing/readout descent. |
+
+**ESTABLISHED (documentary completeness):** the objects and prerequisites are separated. **UNDETERMINED (transfer):** the missing common object is the D2 coupled Hessian and gauge-reduction Jacobian on the same realized domain, with its action-derived measure and current. Some ingredients are owned but uncomputed; the conjunction is not supplied by the cited owners. No new no-go follows, and no requirement(i)–(iii) closes.
+
+Plain English: the precedent warns against treating a constrained gravitational variable as an independent field. It does not yet explain away K95's negative trace differentiation direction. The most useful prerequisite is the full primitive D2 metric/connection block calculation already named by the current dispatch, followed by its actual constraint/domain split; this comparison neither reopens capped work nor changes selection.

@@ -126,3 +126,18 @@ Forecast outcome ESTABLISHED for the catalog target, Brier0.125; corpus-wide com
 ## Documentary annotation — shared sqrt(5), not an icosahedral selection (2026-12-12)
 
 **Adapt Item 2** of Joe's Poincare-sphere consider note: the existing §1 of [resonant-lattice](bet-mass-gap-resonant-lattice-2026-12-03.md) and §3 of [resonant-feedback](bet-mass-gap-resonant-feedback-2026-12-03.md) already settle the arithmetic provenance; no new calculation. **ESTABLISHED:** the chosen triad satisfies `q(p)=q(m)=-36`, `q(p+m)=36`, forcing `p.m=54` and the primitive form `[1,-3,1]`, discriminant5. Thus sqrt(5) is structural for that shell-triad type, not an accidental decimal match or a universal invariant of K95. Its Pell automorph is an infinite-order hyperbolic boost, not an order-five spatial rotation. The existing catalog instead has D=192 (trace3 and its boost), 4864 (trace4), -35 (john1/3), 37 (john2), and a degenerate rank-one pair. **UNDETERMINED:** an icosahedral/five-fold selection mechanism; none is supplied by these reviewed input owners, and a shared number field is not such a bridge. The proposed icosahedral association remains a comparator coincidence at this scope, with no hierarchy, flavor-symmetry, physical or SOURCE claim and no new run/forecast credit.
+
+
+## 2026-12-12 documentary annotation: modular geodesic interpretation
+
+**Adapt:** retain the exact geometric interpretation of the existing hyperbolic automorphs; do not infer new dynamics. Basis `17d1d2da00db`, Joe's direct-chat Go. This is a LITERATURE comparator annotation, not a new scientific run or claim promotion.
+
+For a hyperbolic T in SL(2,Z), acting on the upper half-plane of curvature −1, its translation length is
+
+    ell(T) = 2 arcosh(|tr T|/2) = 2 log epsilon,
+
+where epsilon>1 is its expanding eigenvalue magnitude. The axis projects to a closed geodesic of the modular orbifold H²/PSL(2,Z); a power traverses the corresponding primitive geodesic repeatedly. **LITERATURE:** [trace–length theorem and modular-group specialization, §2](https://pranav.ksom.res.in/notes/teichmuller/1-04-trace-length). This is established mathematics, not a novelty claim.
+
+**ESTABLISHED (mathematical comparator):** the owned golden matrix B=[[0,1],[-1,3]], or its inverse used in the catalog, has trace3 and epsilon=phi². Thus ell=4 log(phi), approximately1.92485, twice the boost rapidity. Integral hyperbolic traces have absolute value at least3, so it realizes the shortest positive closed-geodesic translation length in this orbifold. This is not a claim about a shortest arbitrary loop, cusp paths, or an observed GU spacetime.
+
+The same interpretation applies to the catalog's indefinite nonsquare pairs: golden, trace3/trace3_boost, trace4 and john2. It does not apply to the definite john1/john3 pair or the degenerate rank-one pair. Longer lengths simply restate larger logarithmic eigenvalue spacing; they are not probability densities or a demonstrated feedback law. Existing ambient-covariance and fixed-clock support qualifications above remain in force. **UNDETERMINED:** a link to native dynamics beyond the owned eigenvalues; this annotation supplies none. No additional Markov-spectrum, generation or hierarchy claim is made. The informative next test would need matched, owned dynamical data across these pairs; no new test is dispatched here.
