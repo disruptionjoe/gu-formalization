@@ -724,6 +724,10 @@
     {
       "path": "lab/process/december-eight-observations-2026-12-12.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/keystone-checkpoint-2026-12-12.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
