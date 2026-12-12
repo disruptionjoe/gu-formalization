@@ -1,0 +1,41 @@
+{
+  "basis_commit": "d5c1797ed65d969b9a60cc7a06ac67670aeac4f4",
+  "authority": "Joe direct chat2026-12-12 Go: keystone verification, coverage-first continuation and checkpoint",
+  "tier": "T3",
+  "program_target": "LB-CLASS",
+  "kind": "known-result independent implementation verification",
+  "scope": "Held K95 trace-reversed metric fibre and D2 local reference principal symbol; no full lower or global-domain authentication",
+  "fixed_inputs": {
+    "eta": [
+      -1,
+      1,
+      1,
+      1
+    ],
+    "vertical_form": "tr(eta^-1 v eta^-1 w)-tr(eta^-1 v)tr(eta^-1 w)/2",
+    "D2": "Phi=C-1/2 J Gamma C; NE=d; SW=-delta with plus contraction principal; SE=-11/12 slash",
+    "variation": "independent bars; compact interior variations; held split reference"
+  },
+  "fixed_checks": [
+    "Construct raw symmetric-matrix and orthogonal fibre Grams independently using Fraction arithmetic",
+    "Check basis congruence, fibre inertia6/4 and ambient9/5; label tilts and trace",
+    "Build all14 symbols from exterior wedge/contraction, and separately expand the closed expression",
+    "Derive time inverse by block elimination and verify both inverse compositions",
+    "Verify13 normalized spatial square identities in the abstract Clifford algebra; compare only final negative-square list with existing certificate",
+    "Planted wrong trace sign, wrong SW sign, wrong SE coefficient and corrupt expected square must fail named checks",
+    "Fresh verify reads saved certificate but never rewrites it; missing or changed dependencies fail"
+  ],
+  "acceptance": {
+    "ESTABLISHED": "Independent implementation reproduces the named finite identities and catches controls; no scientific promotion",
+    "UNDETERMINED": "A required independent verification cannot be completed, name exact scope",
+    "mismatch": "Report specific discrepancy and retain old scientific owners unchanged pending their normal review"
+  },
+  "not_checked": [
+    "Source uniqueness of completed operator",
+    "K95-to-K77 physical selection",
+    "Full lower operator, Green adjoint or closed PDE domain",
+    "General analytic existence and coverage of all class-C physical realizations"
+  ],
+  "forecast_treatment": "Known-answer process replay of accepted identities; no new scientific attempt, forecast outcome or counter credit. Criteria committed before execution.",
+  "selection_effect": "After check, reuse existing coverage tally. If no inhabited bounded subfamily/hosting necessity is ready, select formulation-labelled D2 primitive metric/connection block inventory under existing cadence, not another positive-local-bar test."
+}
