@@ -2,7 +2,7 @@
 title: "Deep-Research Briefs — Navigation Index"
 status: source
 doc_type: literature
-updated_at: "2026-05-31"
+updated_at: "2026-12-12"
 ---
 
 # Deep-Research Briefs — Navigation Index
@@ -50,3 +50,8 @@ The two highest-priority speculative directions (Connes Type II_1 non-embeddable
 ## Provenance
 
 The four briefs were commissioned as deep-research synthesis prompts in the 2026-05-28 review session and returned to the originating research lane on 2026-05-29. They were ingested in the originating WRK-326 lane on the same day. They serve as the literature anchor for any bounded `[speculation]`-tagged first-principles construction attempt the repository community pursues.
+
+
+## Dated comparator assessments
+
+- [QCD topological dark energy: source chain and GU connections (2026-12-12)](qcd-topological-dark-energy-connections-2026-12-12.md). Four primary sources, six scoped connections and explicit bridge/trigger obligations; literature only. The historical briefs above retain their original scope and wording.
