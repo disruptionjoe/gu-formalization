@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-12 — Local D2 primitive coupled blocks
+
+[Result](explorations/conditional-build/d2-primitive-blocks-2026-12-12.md): **ESTABLISHED** local weak metric/connection blocks and explicit geometric response/source recipes on D2's declared chart. Second primitive-map terms retained; zero-matter linear decoupling is distinct from quadratic matter response.33 exact controls and internal T2 review pass. Sharp native principal matrix, class-C membership and global U01 realization **UNDETERMINED**. No W2-sheet transfer or exterior-bound attempt. Forecast E/R/U=.50/.05/.45 scored0.455. Counter347/LB216; next LC due, no matrix-cell, ledger, priority, bet or cap change.
+
 ## 2026-12-12 — Literal observed D2 detour obstruction
 
 [Result](explorations/conditional-build/d2-observed-detour-2026-12-12.md): **RULED OUT** generic detour closure for literal sigma*AF on the zero-matter own-wedge analytic germ: delta_D F=−(27783/16)h³ gamma+O(h⁴). Split pullback authenticated;290 exact checks, limited Lean algebra and two specialists plus hostile review pass. No numerical h interval, kappa12, W2, physical positivity or SOURCE inference. Full twistor adapter **UNDETERMINED**. Forecast E/R/U=.05/.80/.15 scored0.065. Counter346/LB215; no matrix-cell, ledger, priority, bet or cap change.

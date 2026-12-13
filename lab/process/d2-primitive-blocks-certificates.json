@@ -1,0 +1,372 @@
+{
+  "status": "PASS",
+  "checks": 33,
+  "check_names": [
+    "full graded weak Hessian versus sequential density derivative",
+    "mixed weak derivative symmetry",
+    "second primitive geometry terms nonzero as words",
+    "connection Euler linearization all ordered terms",
+    "mass seven-term second variation",
+    "base inverse through mixed order",
+    "base mixed inverse independent rational derivative",
+    "base mixed Christoffel includes inverse variation",
+    "native fibre Gram signature",
+    "triangular lift inverse",
+    "ambient inverse response identity",
+    "inverse agrees with explicit triangular inverse",
+    "mixed metric includes quadratic lift term",
+    "volume first derivative zero",
+    "volume mixed derivative zero",
+    "horizontal projector square all jet coefficients",
+    "horizontal projector self-adjoint in ambient metric",
+    "degree1 Hodge mixed response keeps inverse cross terms",
+    "exterior Hodge minor (0, 1)",
+    "exterior Hodge minor (0, 4)",
+    "exterior Hodge minor (0, 1, 4)",
+    "exterior Hodge minor (2, 5, 8)",
+    "fixed-fibre rho mixed derivative",
+    "mixed density correction nonzero",
+    "coordinate LC metric compatibility",
+    "moving frame connection reconstruction",
+    "coordinate and adapted-frame split equality all coefficients",
+    "omitted moving projector terms detected",
+    "omitting second geometry response detected",
+    "omitting inverse cross terms detected",
+    "freezing fermion density detected",
+    "zero-matter mixed Hessian zero",
+    "quadratic matter source retains vertex and weight"
+  ],
+  "weak_wedge_mixed_words": [
+    {
+      "word": "H Db1 t2",
+      "coefficient": "1"
+    },
+    {
+      "word": "H Db12 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H Db2 t1",
+      "coefficient": "1"
+    },
+    {
+      "word": "H Dt1 t2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H Dt2 t1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H T Db12",
+      "coefficient": "1"
+    },
+    {
+      "word": "H T T b12",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H T b1 b2",
+      "coefficient": "1"
+    },
+    {
+      "word": "H T b1 t2",
+      "coefficient": "1"
+    },
+    {
+      "word": "H T b12 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H T b2 b1",
+      "coefficient": "1"
+    },
+    {
+      "word": "H T b2 t1",
+      "coefficient": "1"
+    },
+    {
+      "word": "H T t1 b2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H T t1 t2",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H T t2 b1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H T t2 t1",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H b1 T t2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H b1 b2 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H b1 t2 T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H b12 T T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H b2 T t1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H b2 b1 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H b2 t1 T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H t1 Db2",
+      "coefficient": "1"
+    },
+    {
+      "word": "H t1 Dt2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H t1 T b2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H t1 T t2",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H t1 b2 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H t1 t2 T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H t2 Db1",
+      "coefficient": "1"
+    },
+    {
+      "word": "H t2 Dt1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H t2 T b1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H t2 T t1",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H t2 b1 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H t2 t1 T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H1 Db2 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H1 Dt2 T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H1 F t2",
+      "coefficient": "1"
+    },
+    {
+      "word": "H1 T Db2",
+      "coefficient": "1"
+    },
+    {
+      "word": "H1 T Dt2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H1 T T b2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H1 T T t2",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H1 T b2 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H1 T t2 T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H1 Y t2",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H1 b2 T T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H1 t2 F",
+      "coefficient": "1"
+    },
+    {
+      "word": "H1 t2 T T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H1 t2 Y",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H12 F T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H12 T F",
+      "coefficient": "1"
+    },
+    {
+      "word": "H12 T T T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H12 T Y",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H12 Y T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H2 Db1 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H2 Dt1 T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H2 F t1",
+      "coefficient": "1"
+    },
+    {
+      "word": "H2 T Db1",
+      "coefficient": "1"
+    },
+    {
+      "word": "H2 T Dt1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H2 T T b1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H2 T T t1",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H2 T b1 T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H2 T t1 T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H2 Y t1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H2 b1 T T",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "H2 t1 F",
+      "coefficient": "1"
+    },
+    {
+      "word": "H2 t1 T T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "H2 t1 Y",
+      "coefficient": "1/2"
+    }
+  ],
+  "connection_linearization_words": [
+    {
+      "word": "Dt1 H",
+      "coefficient": "-1"
+    },
+    {
+      "word": "H Dt1",
+      "coefficient": "-1"
+    },
+    {
+      "word": "H T t1",
+      "coefficient": "-2/3"
+    },
+    {
+      "word": "H t1 T",
+      "coefficient": "-2/3"
+    },
+    {
+      "word": "K t1",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "T H t1",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "T t1 H",
+      "coefficient": "-2/3"
+    },
+    {
+      "word": "t1 H T",
+      "coefficient": "2/3"
+    },
+    {
+      "word": "t1 K",
+      "coefficient": "1/2"
+    },
+    {
+      "word": "t1 T H",
+      "coefficient": "-2/3"
+    }
+  ],
+  "primitive_upper_orders": {
+    "gg": 6,
+    "g_varpi": 4,
+    "varpi_g": 4,
+    "varpi_varpi": 1,
+    "fermion_fixed_bosons": 1
+  },
+  "scope": "Exact universal weak identities and finite rational geometry controls; sharp native integrated metric symbol not computed, no PDE domain or physical adjoint.",
+  "probe_sha256": "28d65c927363b3b3a6daba643a4eeccbebec205e8de375aeace23ae89093315d",
+  "dependencies": {
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md": "3b5f7dae39ec20dc78d457148a63bf23e5290ce9604cae2db52a3832d13f1d91",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "tests/program-focus/wedge_shiab_action_recheck_probe.py": "1d6eaf8d75be07f0e51166a09fe3e68097a18ecb5f733803e746b8984eb98b73",
+    "lab/process/d2-order-dispatch-2026-12-12.md": "6c4d1e6b4ba20d1e29cd1dcf035a2d63327d9cda08eff0d9792c92d6d752d25c",
+    "lab/process/d2-primitive-blocks-preregistration-2026-12-12.json": "58fc0513d201e73ac970363fc9cb618926560becae9ecad0200ac299341313a2"
+  }
+}

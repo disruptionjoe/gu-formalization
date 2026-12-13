@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 5c130883c3f4bc1c58c69e08f309c4ac002cf215
+revision_basis: 58378fe672ee9ff7a0819a214806f758f56dfdde
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40098,3 +40098,10 @@ d2_observed_detour_2026_12_12:
   scope: Literal observed D2 connection generic detour on punctured small-h own-wedge stationary germ only.
   actual_delta: Nonzero composition-current coefficient -27783/16; full twistor adapter remains UNDETERMINED.
   next_condition: A proved bundle/jet intertwiner is required before another twistor connection can be identified with D2; no new connection selected.
+
+d2_primitive_blocks_2026_12_12:
+  evidence: explorations/conditional-build/d2-primitive-blocks-2026-12-12.md
+  outcome: ESTABLISHED
+  scope: Local weak D2 primitive coupled blocks and geometry response recipes, epsilon=1 chart only.
+  actual_delta: Full geometric second-chain terms and quadratic matter source specified; global U01 realization and sharp native principal matrix remain UNDETERMINED.
+  next_condition: Resolve sharp native primitive symbols and cancellations from this recipe; first respect the due LC slot. No packet or exterior cap reset.

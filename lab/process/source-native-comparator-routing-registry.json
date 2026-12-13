@@ -740,6 +740,10 @@
     {
       "path": "lab/literature/operator-symmetry-class-assessment-2026-12-12.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
