@@ -1,0 +1,27 @@
+{
+  "id": "d2-field-coordinate-2026-12-13",
+  "basis_revision": "be61260db29433d72ff58fb411de7b2fe133379e",
+  "registered_at": "2026-12-13T22:22:25.313512+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "construction": "Existing D2 epsilon1 local chart, A=B[g]+T, same base metric and moving spin trivialization; independent bars and spinors unchanged. Compact weak variations, fibre integration retained.",
+  "tests": [
+    "Derive first and second variation chain laws including off-shell E_T times second metric derivative of B.",
+    "On the zero-matter stationary own-wedge germ derive triangular Hessian congruence and inverse; state exact domain and boundary limitations.",
+    "Derive effective metric Schur equality conditional on the same invertible connection block and transported domain, without supplying a D2 inverse.",
+    "Exact nonlinear finite-jet control S(g,T)=g^2/2+T^2/2, B(g)=g^2; retain off-shell correction.",
+    "Exact variable-coefficient formal adjoint control beta=x d^2/dx^2 on compact tests, retaining derivatives of coefficients.",
+    "Fixed differential toy S(g,A)=integral[(g prime)^2+A^2]/2, A=T+g double-prime; compare polynomial coupled Hessian, determinant, kernel and effective block with derivative convention D*= -D. No native mode count."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Same-action weak coordinate bridge and conditional effective-block identity derived and exact controls pass; high component order alone does not determine native reduced order.",
+    "RULED OUT": "An explicit inconsistency in the proposed local coordinate identification in the declared chart is proved; no physical class exclusion.",
+    "UNDETERMINED": "Exact missing coordinate/variation/domain object prevents the bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "stop": "One local coordinate bridge. No inverse, global domain, full native determinant, physical mode count or class-C membership claimed."
+}
