@@ -1,0 +1,26 @@
+{
+  "id": "d2-schur-leading-2026-12-13",
+  "basis_revision": "2c85bbc9dc9a0c7302910d1ee90132b956230a1a",
+  "registered_at": "2026-12-13T22:38:14.114864+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "construction": "Existing zero-matter D2 epsilon1 fixed-T primitive blocks, g0=eta, formal h expansion before fibre integration. Native trace/form mass pairing, not positive norm.",
+  "tests": [
+    "Use owned mixed cubic symbol C3 and inverse algebraic Hodge mass pairing to form its complete quadratic Gram; the leading formal Schur term is -h C3* mass^-1 C3.",
+    "Fixed y=eta,diag(-2,3,5,7),diag(-3,2,4,9); xi=e0,e1,e0+e1; all ten symmetric base amplitudes. No adaptive points.",
+    "Compute exact rank, inertia, algebraic gauge-symbol kernel and p11 coefficient at first off-section point/xi=e0; compare Hodge/component and direct Clifford mass pairings.",
+    "Explain why primitive gg order<=4 cannot contribute to the degree6 order-h coefficient; retain formal adjoint sign and Fourier versus real derivative convention.",
+    "State that formal mass inverse expansion does not supply finite-h resolvent, boundary cancellation, regulated integral or mode count. Independent T2 review."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Exact formal degree-six coefficient and controls completed, whether zero or nonzero; scope and missing native realization explicit.",
+    "RULED OUT": "Proposed formal contraction is inconsistent with the owned local blocks in its declared scope.",
+    "UNDETERMINED": "Missing mass, symbol or variation object prevents evaluation."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "stop": "One formal coefficient. No new regulator, norm, action, domain, inverse or mode claim."
+}

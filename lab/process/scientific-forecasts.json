@@ -1664,6 +1664,10 @@
     "d2-field-coordinate": {
       "description": "D2 local differential-coordinate bridge",
       "reported_attempt_ids": []
+    },
+    "d2-schur-leading": {
+      "description": "Formal leading D2 Schur coefficient",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6998,6 +7002,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local weak identity, not physical model or GU posterior"
+      }
+    },
+    {
+      "id": "d2-schur-leading-2026-12-13",
+      "kind": "prospective",
+      "requirement": "d2-schur-leading",
+      "attempt_id": "d2-schur-leading-2026-12-13",
+      "source": "lab/process/d2-schur-leading-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-13T22:38:14.114864+00:00",
+      "registered_at": "2026-12-13T22:38:14.114864+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Formal leading D2 metric Schur coefficient",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Formal leading coefficient evaluated",
+        "provenance": {
+          "type": "Pre-execution structural judgment",
+          "ref": "lab/process/d2-schur-leading-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local formal coefficient, not GU posterior"
       }
     }
   ],
