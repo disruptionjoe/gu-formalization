@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 214,
+      "runs": 215,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 345,
+    "count": 346,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10128,5 +10128,11 @@
     "tier": "T2",
     "actual_delta": "Fixed versus scaled printed resonance classified; no homogeneous merger at12; low-order protections kept separate; documentary32-entry rule index seeded.",
     "effect": "One LB-CLASS run344->345, LB213->214; no scientific cell, ledger verdict, SOURCE, bet, cap, priority or choice movement."
+  },
+  "d2_observed_detour_2026_12_12": {
+    "evidence": "explorations/conditional-build/d2-observed-detour-2026-12-12.md",
+    "tier": "T1",
+    "actual_delta": "RULED OUT generic detour closure for literal observed D2 AF on punctured own-wedge germ: current coefficient -27783/16. Full twistor adapter UNDETERMINED.",
+    "effect": "One LB-CLASS run345->346, LB214->215; no cell, ledger, SOURCE, cap, bet, priority or physical-choice change."
   }
 }

@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-12 — Literal observed D2 detour obstruction
+
+[Result](explorations/conditional-build/d2-observed-detour-2026-12-12.md): **RULED OUT** generic detour closure for literal sigma*AF on the zero-matter own-wedge analytic germ: delta_D F=−(27783/16)h³ gamma+O(h⁴). Split pullback authenticated;290 exact checks, limited Lean algebra and two specialists plus hostile review pass. No numerical h interval, kappa12, W2, physical positivity or SOURCE inference. Full twistor adapter **UNDETERMINED**. Forecast E/R/U=.05/.80/.15 scored0.065. Counter346/LB215; no matrix-cell, ledger, priority, bet or cap change.
+
 ## 2026-12-11 — Drift follow-up: baseline and evidence backlog
 
 [Report](lab/process/drift-followup-2026-12-11.md): zero cell/intersection edits in both equal88-slot windows; of18 structural results, eight no direct cell effect, two no direct row and eight candidate mappings UNDETERMINED pending normal review. No missed status change established. Blind ten-run check agrees8/10; original history labels retained. Three broad class-level suggestions not ready as stated; bounded existing-D2 order/membership audit is a proposed LB-CLASS alternative, unrun. Ledger evidence mapping is next eligible bank/process run with Tier1/LC precedence. Selector fallback proposed only per Joe's final note; earlier finite-h exterior authority preserved unspent. Counter344/LB213, scientific forecasts, bets/caps, SOURCE, grades and ledger verdicts unchanged.
