@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-13 — D2 formal leading Schur coefficient
+
+[Result](explorations/conditional-build/d2-schur-leading-2026-12-13.md): **ESTABLISHED** local order-h degree-six weak coefficient from native mixed symbol and inverse mass: p11 witness1/288. Frozen off-section matrices rank6, section controls zero.218 exact assertions and T2 specialist review. **UNDETERMINED** actual fibre integral, boundary-compatible inverse and finite-h mode count. Forecast .105; counter355/LB222. No cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next: LC due, most remaining time box; no physical inference from formal degree.
+
 ## 2026-12-13 — D2 differential field-coordinate bridge
 
 [Result](explorations/conditional-build/d2-field-coordinate-2026-12-13.md): **ESTABLISHED** same-action weak Hessian bridge under A=B[g]+T, retaining the off-shell second-chain term and transported boundary data. Conditional Schur block is invariant when the full acceleration pairing vanishes and the same inverse/domain is specified. Exact toy demonstrates fourth-order metric entry without an extra coupled root; no D2 mode inference.18 exact checks and five false-premise controls; T2 review corrected an initial bulk-only stationarity shortcut by retaining the boundary acceleration term. **UNDETERMINED** native effective order and admissible inverse/domain. Forecast .065; counter354/LB221. No cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next: reselect; compare effective coupled block rather than isolated derivative order, LC355 unchanged.

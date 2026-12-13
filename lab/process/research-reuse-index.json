@@ -10917,6 +10917,42 @@
           "owner_ref": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-schur-leading-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-schur-leading-2026-12-13.md",
+      "tested_statement": "ESTABLISHED nonzero local formal order-h degree-six metric Schur coefficient; p11 weak witness1/288, fixed off-section controls rank6. Fibre-integrated value, boundary-compatible inverse and finite-h modes UNDETERMINED.",
+      "signature": {
+        "object": "formal order-h degree-six metric Schur coefficient",
+        "carrier": "base metric plus affine ambient connection, independent matter and bars",
+        "convention": "native inverse Hodge and ReTr/128; weak coefficient minus mass Gram",
+        "class": "zero-matter epsilon1 D2 formal h series, frozen three fibre points and clocks, before integration",
+        "premises": [
+          "lab/process/d2-schur-leading-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-schur-leading-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-schur-leading-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-schur-leading-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_schur_leading_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-schur-leading-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-schur-leading-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Local formal degree-six coefficient only; no regulator integral or finite-h spectral result.",
+      "owner_ref": "explorations/conditional-build/d2-schur-leading-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual regulated coefficient and admissible inverse/domain",
+          "owner_ref": "explorations/conditional-build/d2-schur-leading-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

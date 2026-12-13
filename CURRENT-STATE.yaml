@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 321e1a52ed0d3fbdbe2b329f671e8f3d5c24ed5b
+revision_basis: 67586f42949489211e5fb3bab039ccfd520db5f9
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,16 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+d2_schur_leading_2026_12_13:
+  status: ESTABLISHED_formal_sixth_coefficient_native_realization_UNDETERMINED
+  evidence: explorations/conditional-build/d2-schur-leading-2026-12-13.md
+  actual_delta: ESTABLISHED nonzero local formal order-h degree-six metric Schur coefficient; p11 weak
+    witness1/288, fixed off-section controls rank6. Fibre-integrated value, boundary-compatible inverse
+    and finite-h modes UNDETERMINED.
+  next_condition: LC355 is due; choose active bet with most remaining time. Later B comparison needs actual
+    fibre moment or supplied inverse/domain, not a repeated local mixed-rank test.
+  claim_ceiling: Formal coefficient only, before fibre integration; no finite-h inverse, boundary cancellation,
+    physical mode, positivity, C or SOURCE claim.
 d2_field_coordinate_2026_12_13:
   status: ESTABLISHED_local_coordinate_bridge_native_effective_order_UNDETERMINED
   evidence: explorations/conditional-build/d2-field-coordinate-2026-12-13.md
