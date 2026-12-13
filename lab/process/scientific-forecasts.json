@@ -1644,6 +1644,10 @@
     "d2-principal-order": {
       "description": "Local D2 primitive derivative-order and connection-symbol verification; not full class-C membership",
       "reported_attempt_ids": []
+    },
+    "d2-metric-fourth": {
+      "description": "Native fourth-order primitive metric coefficient on D2 germ; local versus integrated scope",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6798,6 +6802,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local verification only; no SOURCE or GU posterior"
+      }
+    },
+    {
+      "id": "d2-metric-fourth-2026-12-13",
+      "kind": "prospective",
+      "requirement": "d2-metric-fourth",
+      "attempt_id": "d2-metric-fourth-2026-12-13",
+      "source": "lab/process/d2-metric-fourth-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-13T16:24:24.438421+00:00",
+      "registered_at": "2026-12-13T16:24:24.438421+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Exact leading metric coefficient and its native scope, with valid analytic remainder criterion and regulator dependency; report local nonvanishing or exact cancellation as found.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Correct native fourth-order metric coefficient/remainder analysis",
+        "provenance": {
+          "type": "Informed pre-computation judgment; success is verified local coefficient/remainder analysis, not global C membership or positivity.",
+          "ref": "lab/process/d2-metric-fourth-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local coefficient analysis only; not GU posterior"
       }
     }
   ],

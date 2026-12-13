@@ -1,0 +1,29 @@
+{
+  "id": "d2-metric-fourth-2026-12-13",
+  "basis_revision": "58bb29b7bde534e7baa0a43400cfa7c34461d460",
+  "registered_at": "2026-12-13T16:24:24.438421+00:00",
+  "program_target": "LB-CLASS U01 metric principal coefficient",
+  "tier": "T2",
+  "construction": "Same D2 epsilon1 primitive g(x),T(x,y), independent bars, original Sw+SF and density; constant-base own-wedge analytic zero-matter germ Tstar=h Einstein+O(h^2). No W2 branch or printed equation.",
+  "domain": "Existing fixed compact product regulator with base-compact metric tests; retain fibre-boundary C13. Regulator not chosen or tuned to force a nonzero integral. Local coefficient and integrated primitive row distinguished.",
+  "tests": [
+    "Evaluate the degree4 primitive metric contraction 2 Re tr Theta[b(p) Tstar b(r)+b(r) Tstar b(p)]. Start with exact order-h coefficient T1=Einstein from owned native curvature; no claim about eliminated effective metric equation.",
+    "Reuse fixed y=diag(-1,1,1,1),diag(-2,3,5,7),diag(-3,2,4,9); xi=(1,0,0,0),(0,1,0,0),(1,1,0,0),(1,2,3,0). First p11 then full ten-amplitude quadratic form, all real signature/kernel claims by exact rational algebra only. Derive a general structural form if feasible; no new points or tuned family.",
+    "Use the convergent own-wedge germ and its majorant to bound remainder of this linear T functional and state when local and/or integrated nonvanishing follows at finite small h. Do not invent numerical majorant constants or a radius.",
+    "State what fixed fibre integration can and cannot establish. Preserve any regulator dependence and the inherited lower-order fibre-boundary contribution.",
+    "Exact spin/form normalization, h=0, section, real symmetry and mutation controls; independent T2 specialist."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Exact leading metric coefficient and its native scope, with valid analytic remainder criterion and regulator dependency; report local nonvanishing or exact cancellation as found.",
+    "RULED OUT": "Proposed primitive coefficient formula fails an exact compatibility check in the declared class; no physical-class or SOURCE kill.",
+    "UNDETERMINED": "Native leading coefficient or essential response/normalization cannot be evaluated; name remaining object and preserve partial evidence."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.25
+  },
+  "subforecast_nonzero_leading_local_metric_coefficient": 0.65,
+  "forecast_scope": "Informed pre-computation judgment; success is verified local coefficient/remainder analysis, not global C membership or positivity.",
+  "stop": "One native coefficient/quadratic-form/remainder workset, no new action, norm, regulator choice, state, global-domain estimate, branch census or cap reset."
+}
