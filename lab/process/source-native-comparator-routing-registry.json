@@ -744,6 +744,10 @@
     {
       "path": "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "lab/literature/schanuel-methods-assessment-2026-12-13.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
