@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 9ad8c145bdec6dbb78af5c3f16ac2a1b5277e1e5
+revision_basis: 870105e2f8e12fb6d95ea30cc60179b376f98f3a
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,17 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+d2_metric_fourth_2026_12_13:
+  status: ESTABLISHED_local_metric_fourth_integrated_sharpness_UNDETERMINED
+  evidence: explorations/conditional-build/d2-metric-fourth-2026-12-13.md
+  actual_delta: ESTABLISHED local metric4 coefficient -(39/2)h times curvature-action form, p11 witness
+    -13h/48+O(h^3), parity and analytic small-h persistence; fixed-regulator integrated sharpness and
+    C membership UNDETERMINED.
+  next_condition: Test noncancellation of the explicit fixed-regulator fibre integral structurally, or
+    evaluate an already-owned specific regulator; no favourable regulator selection. C order convention
+    and global domain remain separate.
+  claim_ceiling: Local primitive coefficient and symbolic finite-h neighbourhood only; no kappa12/1, physical
+    stability, matrix cell, ledger or SOURCE verdict.
 d2_principal_order_2026_12_13:
   status: ESTABLISHED_local_orders_and_mixed_symbol_metric_sharpness_UNDETERMINED
   evidence: explorations/conditional-build/d2-principal-order-2026-12-13.md

@@ -10731,6 +10731,42 @@
           "owner_ref": "explorations/conditional-build/d2-principal-order-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-metric-fourth-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md",
+      "tested_statement": "ESTABLISHED local metric4 coefficient -(39/2)h times curvature-action form, p11 witness -13h/48+O(h^3), parity and analytic small-h persistence; fixed-regulator integrated sharpness and C membership UNDETERMINED.",
+      "signature": {
+        "object": "D2 primitive gg degree4 on stationary germ",
+        "carrier": "ten base metric amplitudes through trace-free vertical curvature action",
+        "convention": "Re tr/128 top-form coefficient, original Sw sign; no eliminated equation",
+        "class": "same own-wedge zero-matter germ, local coefficient, fixed product-regulator integration retained",
+        "premises": [
+          "lab/process/d2-metric-fourth-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-metric-fourth-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_metric_fourth_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Exact leading local metric4 and symbolic finite-h persistence; integrated coefficient can require a separate noncancellation proof. No physical sign or C verdict.",
+      "owner_ref": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Noncancellation of the leading coefficient on an already-declared fixed fibre regulator",
+          "owner_ref": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

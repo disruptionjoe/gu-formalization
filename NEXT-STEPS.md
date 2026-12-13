@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-13 — D2 metric fourth-order coefficient on its germ
+
+[Result](explorations/conditional-build/d2-metric-fourth-2026-12-13.md): **ESTABLISHED** local primitive metric4 coefficient on the own-wedge germ: -(39/2)h times the stated curvature-action quadratic form; fixed p11 witness -13h/48+O(h^3). Clifford parity removes every even h power; the convergent majorant gives a symbolic finite-h nonvanishing neighbourhood, not a numerical kappa12 claim.52 grouped exact checks,1485 complete carrier pairs,3 planted failures and independent coefficient/witness reconstruction. Fixed fibre-integrated sharpness and C membership remain **UNDETERMINED**; no regulator chosen to prevent cancellation. Main forecast score0.155. Counter350/LB218; cells, ledger, SOURCE, caps, bets and choices unchanged. This is native U01 evidence accounting, not new steering.
+
 ## 2026-12-13 — D2 native mixed order and section-blind symbol
 
 [Result](explorations/conditional-build/d2-principal-order-2026-12-13.md): **ESTABLISHED** same-D2 local derivative ceilings metric4/mixed3 and a nonzero native mixed third-order coefficient: allowed real trace pairing1/8 in the recorded normalization. The leading metric-to-connection symbol has rank0 on the observer section and rank6 on the declared simple-real-spectrum off-section class; contracted rank6 is checked at one fixed point/clock. The fibre-boundary primitive is retained after independent review corrected an overly broad support assumption. Sharp metric degree4, C membership, global domain and positivity remain **UNDETERMINED**. Exact probe and six planted failures; internal T2 independent hand reconstruction. Forecast score0.215 is local verification, not GU calibration. Counter349/LB217; cells, ledger, SOURCE, caps, bets and choices unchanged. This records a supplied local U01 obligation, not new steering.
