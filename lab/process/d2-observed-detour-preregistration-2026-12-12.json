@@ -1,0 +1,34 @@
+{
+  "id": "d2-observed-detour-2026-12-12",
+  "basis_revision": "f0b4ec968f1eaa726e71da46166a6ed8c2362f6b",
+  "registered_at": "2026-12-13T03:26:26.057268+00:00",
+  "program_target": "LB-CLASS literal observed D2 detour compatibility",
+  "tier": "T1",
+  "class_covered": "Existing D2 S_w+S_F; constant observed Lorentz g0, epsilon=1, zero matter, translation-invariant native own-wedge analytic stationary germ T(h), h=1/kappa near zero; V=sigma_g0* S128 and literal D=sigma*AF. No W2 or printed branch transfer.",
+  "owned_inputs": {
+    "action": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+    "germ": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
+    "geometry": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
+    "general_detour": "explorations/conditional-build/selected-k77-local-twistor-bach-detour-composition-gate-2026-08-14.md"
+  },
+  "tests": [
+    "Prove sigma*spin(nabla_split)=0 using native block metric and Koszul in an x-independent adapted frame; never substitute AB or flat ambient connection.",
+    "Authenticate x-constant pullback T(h) and owned t1_mu=(21/4)gamma_mu.",
+    "Compute the leading observed YM composition current with exact Clifford algebra; F_mu,nu=[A_mu,A_nu], delta_D F_nu=-sum_mu eta_mu [A_mu,[A_mu,A_nu]].",
+    "Use analyticity to decide whether a nonzero coefficient prevents detour closure for all sufficiently small nonzero h; no numerical radius or kappa12 claim.",
+    "Check zero and commuting controls, Lorentz-index raising, equivalent word-based algebra and limited Lean identity; independent geometric, algebraic and hostile reviews before acceptance."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "The literal observed connection supplies a detour complex on the germ by an exact all-order identity. A vanishing leading coefficient alone is insufficient.",
+    "RULED OUT": "A certified nonzero current coefficient prevents generic YM detour closure for this literal connection on a punctured neighborhood of h=0.",
+    "UNDETERMINED": "Authentication fails or the checked leading coefficient vanishes without an all-order identity; name the missing object."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.8,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_basis": "Informed pre-execution algebraic judgment: noncommuting Clifford-valued constant coefficients need not solve pure Yang-Mills. No current coefficient computed at registration.",
+  "stop": "One exact necessary-condition test. No higher-order census, new connection repair, twistor adapter, new candidate, global domain or positivity claim.",
+  "scope_boundary": "General bundle detour theorem applies to End(S128) connection with observed formal dual. This is not the normal spin-tractor connection or a positive physical current; no D/E wave or capped exterior reopening."
+}

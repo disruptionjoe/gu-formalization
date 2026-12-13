@@ -1624,6 +1624,12 @@
     "printed-parameter-criticality": {
       "description": "Fixed versus jointly scaled printed resonance, Jordan and secular pattern",
       "reported_attempt_ids": []
+    },
+    "d2-observed-detour": {
+      "reported_attempt_ids": [],
+      "historical_total": null,
+      "count_ceiling": "one declared literal-connection attempt; not all twistor realizations",
+      "missingness": "Related historical detour owner reused, not a new independent attempt."
     }
   },
   "entries": [
@@ -6634,6 +6640,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; diagnostic classification only"
+      }
+    },
+    {
+      "id": "d2-observed-detour-2026-12-12",
+      "kind": "prospective",
+      "requirement": "d2-observed-detour",
+      "attempt_id": "d2-observed-detour-2026-12-12",
+      "source": "lab/process/d2-observed-detour-preregistration-2026-12-12.json",
+      "recorded_at": "2026-12-13T03:26:26.057268+00:00",
+      "registered_at": "2026-12-13T03:26:26.057268+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-observed-detour-2026-12-12.md",
+      "statement": "Literal induced D2 connection admits the generic observed Yang-Mills detour complex on its own-wedge analytic stationary germ.",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.8,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Literal induced D2 connection admits generic observed Yang-Mills detour closure in the declared germ.",
+        "provenance": {
+          "type": "Lead informed judgment before exact computation",
+          "ref": "lab/process/d2-observed-detour-preregistration-2026-12-12.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No GU posterior; one literal connection route only"
       }
     }
   ],
