@@ -1648,6 +1648,10 @@
     "d2-metric-fourth": {
       "description": "Native fourth-order primitive metric coefficient on D2 germ; local versus integrated scope",
       "reported_attempt_ids": []
+    },
+    "d2-fibre-moment": {
+      "description": "Native fibre integral of D2 leading metric4 coefficient",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6838,6 +6842,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local coefficient analysis only; not GU posterior"
+      }
+    },
+    {
+      "id": "d2-fibre-moment-2026-12-13",
+      "kind": "prospective",
+      "requirement": "d2-fibre-moment",
+      "attempt_id": "d2-fibre-moment-2026-12-13",
+      "source": "lab/process/d2-fibre-moment-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-13T18:19:43.120652+00:00",
+      "registered_at": "2026-12-13T18:19:43.120652+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Exact density/ray reduction and justified noncancellation classification (generic, universal or a precise limit), with finite-h scope.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Native fibre moment reduction and noncancellation classification",
+        "provenance": {
+          "type": "Informed pre-computation judgment",
+          "ref": "lab/process/d2-fibre-moment-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Structural coefficient analysis, not GU posterior"
       }
     }
   ],

@@ -1,0 +1,26 @@
+{
+  "id": "d2-fibre-moment-2026-12-13",
+  "basis_revision": "036c696e799e54a72859280016eadfd2c18b26fc",
+  "registered_at": "2026-12-13T18:19:43.120652+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "construction": "Same D2 epsilon1, native density, own-wedge germ leading metric4 coefficient q1=-(39/2)B; K95. No W2 transfer.",
+  "domain": "Existing arbitrary relatively compact fixed fibre regulator, base-compact p(x). All positive smooth ray-width profiles on any fixed compact shape patch with nonempty interior are compared as a structural class, none adopted.",
+  "tests": [
+    "Derive native determinant in independent Sym4 coordinates and positive ray homogeneity of density and B. Reduce integral to determinant-normalized shape and radial log-width.",
+    "Fixed sign control: y(w)=[[-2,w,0,0],[w,3,0,0],[0,0,5,0],[0,0,0,7]], all real w, xi=e0,p=r=p11. Exact symbolic formula, values w=0,1 and zeros; no favourable regulator selection.",
+    "Prove or bound generic noncancellation over positive smooth ray widths on fixed shape patches; distinguish scalar moment, entire matrix and actual unspecified regulator.",
+    "State compact-uniform finite-h consequences using existing analytic germ; do not infer homogeneity of full finite-h coefficient. Exact controls and one independent T2 review."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Exact density/ray reduction and justified noncancellation classification (generic, universal or a precise limit), with finite-h scope.",
+    "RULED OUT": "The proposed ray-reduction mechanism fails an exact identity in the stated coefficient class; no scientific-class kill.",
+    "UNDETERMINED": "An essential native density/coefficient map or analytic obligation cannot be resolved; name it."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "stop": "One structural workset; no regulator adopted or fitted, no full-matrix cancellation inferred from one scalar, no physical state, class-C or SOURCE verdict."
+}
