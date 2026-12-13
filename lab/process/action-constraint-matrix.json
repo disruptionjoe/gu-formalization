@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 216,
+      "runs": 217,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 348,
+    "count": 349,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10140,5 +10140,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED local primitive weak coupled blocks and explicit geometry/source recipes; sharp native principal matrix, global U01 and C membership UNDETERMINED.",
     "effect": "One LB-CLASS run346->347, LB215->216; no cell, ledger, SOURCE, cap, bet, priority or physical-choice change."
+  },
+  "d2_principal_order_2026_12_13": {
+    "evidence": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED derivative ceilings4/3, section/off-section connection symbol and nonzero native mixed degree3 witness; sharp metric degree4 and C membership UNDETERMINED.",
+    "effect": "One LB-CLASS run348->349, LB216->217; cells/intersections/ledger/SOURCE/caps/bets/priority/choices unchanged."
   }
 }

@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-13 — D2 native mixed order and section-blind symbol
+
+[Result](explorations/conditional-build/d2-principal-order-2026-12-13.md): **ESTABLISHED** same-D2 local derivative ceilings metric4/mixed3 and a nonzero native mixed third-order coefficient: allowed real trace pairing1/8 in the recorded normalization. The leading metric-to-connection symbol has rank0 on the observer section and rank6 on the declared simple-real-spectrum off-section class; contracted rank6 is checked at one fixed point/clock. The fibre-boundary primitive is retained after independent review corrected an overly broad support assumption. Sharp metric degree4, C membership, global domain and positivity remain **UNDETERMINED**. Exact probe and six planted failures; internal T2 independent hand reconstruction. Forecast score0.215 is local verification, not GU calibration. Counter349/LB217; cells, ledger, SOURCE, caps, bets and choices unchanged. This records a supplied local U01 obligation, not new steering.
+
 ## 2026-12-13 — LC joint state/current/boundary witness
 
 [Result](explorations/conditional-build/lc-joint-witness-2026-12-13.md): **ESTABLISHED**, SPECULATIVE comparator: both fixed constrained-oscillator models have a positive reduced oscillator, cyclic Fock state, self-adjoint generator/current and separate differentiable endpoint laws. The single changed vertex turns a first-class chain into second-class constraints without changing the reduced oscillator. Full R10-to-R6 kinematic reduction retained.53 exact controls,6 planted failures and internal T2 specialist review. Native K95 derivative-to-canonical/domain adapter **UNDETERMINED**; no packet revival. Known-answer forecast scores0.065. Counter348, BET-JOINT-WITNESS1/24; no matrix-cell, physics-ledger, SOURCE, grade, cap or physical-choice change. Existing ordinary B selection resumes; this is result accounting, not new steering.

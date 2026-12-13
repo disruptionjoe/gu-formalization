@@ -752,6 +752,10 @@
     {
       "path": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
       "classification": "CONVENTIONAL_COMPARATOR"
+    },
+    {
+      "path": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

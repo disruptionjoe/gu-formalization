@@ -1,0 +1,402 @@
+{
+  "status": "PASS",
+  "checks": 65,
+  "check_names": [
+    "ordered curvature density equals reduced density plus exact boundary",
+    "boundary exact differential is closed",
+    "parallel insertion cyclic reduction",
+    "independent scalar IBP control",
+    "scalar primitive Euler unchanged by IBP",
+    "general structural class permits fourth metric derivative",
+    "general structural class permits third mixed derivative",
+    "omitted frame actually violates metric skewness",
+    "section(1, 0, 0, 0) coordinate and curvature-defect symbol equality",
+    "section(1, 0, 0, 0) metric-skew connection symbol",
+    "section(1, 0, 0, 0) four linearized diffeomorphism symbol directions",
+    "section(1, 0, 0, 0) observer-section second-jet symbol vanishes",
+    "section(0, 1, 0, 0) coordinate and curvature-defect symbol equality",
+    "section(0, 1, 0, 0) metric-skew connection symbol",
+    "section(0, 1, 0, 0) four linearized diffeomorphism symbol directions",
+    "section(0, 1, 0, 0) observer-section second-jet symbol vanishes",
+    "section(1, 1, 0, 0) coordinate and curvature-defect symbol equality",
+    "section(1, 1, 0, 0) metric-skew connection symbol",
+    "section(1, 1, 0, 0) four linearized diffeomorphism symbol directions",
+    "section(1, 1, 0, 0) observer-section second-jet symbol vanishes",
+    "section(1, 2, 3, 0) coordinate and curvature-defect symbol equality",
+    "section(1, 2, 3, 0) metric-skew connection symbol",
+    "section(1, 2, 3, 0) four linearized diffeomorphism symbol directions",
+    "section(1, 2, 3, 0) observer-section second-jet symbol vanishes",
+    "off_section_1(1, 0, 0, 0) coordinate and curvature-defect symbol equality",
+    "off_section_1(1, 0, 0, 0) metric-skew connection symbol",
+    "off_section_1(1, 0, 0, 0) four linearized diffeomorphism symbol directions",
+    "off_section_1(1, 0, 0, 0) distinct eigenvalue off-section symbol rank6",
+    "off_section_1(0, 1, 0, 0) coordinate and curvature-defect symbol equality",
+    "off_section_1(0, 1, 0, 0) metric-skew connection symbol",
+    "off_section_1(0, 1, 0, 0) four linearized diffeomorphism symbol directions",
+    "off_section_1(0, 1, 0, 0) distinct eigenvalue off-section symbol rank6",
+    "off_section_1(1, 1, 0, 0) coordinate and curvature-defect symbol equality",
+    "off_section_1(1, 1, 0, 0) metric-skew connection symbol",
+    "off_section_1(1, 1, 0, 0) four linearized diffeomorphism symbol directions",
+    "off_section_1(1, 1, 0, 0) distinct eigenvalue off-section symbol rank6",
+    "off_section_1(1, 2, 3, 0) coordinate and curvature-defect symbol equality",
+    "off_section_1(1, 2, 3, 0) metric-skew connection symbol",
+    "off_section_1(1, 2, 3, 0) four linearized diffeomorphism symbol directions",
+    "off_section_1(1, 2, 3, 0) distinct eigenvalue off-section symbol rank6",
+    "off_section_2(1, 0, 0, 0) coordinate and curvature-defect symbol equality",
+    "off_section_2(1, 0, 0, 0) metric-skew connection symbol",
+    "off_section_2(1, 0, 0, 0) four linearized diffeomorphism symbol directions",
+    "off_section_2(1, 0, 0, 0) distinct eigenvalue off-section symbol rank6",
+    "off_section_2(0, 1, 0, 0) coordinate and curvature-defect symbol equality",
+    "off_section_2(0, 1, 0, 0) metric-skew connection symbol",
+    "off_section_2(0, 1, 0, 0) four linearized diffeomorphism symbol directions",
+    "off_section_2(0, 1, 0, 0) distinct eigenvalue off-section symbol rank6",
+    "off_section_2(1, 1, 0, 0) coordinate and curvature-defect symbol equality",
+    "off_section_2(1, 1, 0, 0) metric-skew connection symbol",
+    "off_section_2(1, 1, 0, 0) four linearized diffeomorphism symbol directions",
+    "off_section_2(1, 1, 0, 0) distinct eigenvalue off-section symbol rank6",
+    "off_section_2(1, 2, 3, 0) coordinate and curvature-defect symbol equality",
+    "off_section_2(1, 2, 3, 0) metric-skew connection symbol",
+    "off_section_2(1, 2, 3, 0) four linearized diffeomorphism symbol directions",
+    "off_section_2(1, 2, 3, 0) distinct eigenvalue off-section symbol rank6",
+    "omitted-frame plant exercised",
+    "native degree3 Clifford row zero on section",
+    "native degree3 Clifford row nonzero off section",
+    "native degree3 row Clifford grade1",
+    "fixed p11 off-section mixed witness nonzero",
+    "native Riemann commutator control",
+    "allowed spatial gamma1 test has positive square3",
+    "native grade1 primary-minus sharp sign",
+    "p11 native mixed real normalized trace witness"
+  ],
+  "planted_failures": [
+    "reverse boundary sign",
+    "omit moving insertion derivative",
+    "commute B and T in boundary",
+    "omit moving adapted-frame derivative",
+    "infer full fibre rank from observer section",
+    "use curvature commutator instead of Euler anticommutator"
+  ],
+  "boundary_13_form": [
+    {
+      "word": "H B T",
+      "coefficient": "-1"
+    },
+    {
+      "word": "H T B",
+      "coefficient": "1"
+    }
+  ],
+  "reduced_curvature_density": [
+    {
+      "word": "H B B T",
+      "coefficient": "1"
+    },
+    {
+      "word": "H B dT",
+      "coefficient": "1"
+    },
+    {
+      "word": "H T B B",
+      "coefficient": "1"
+    },
+    {
+      "word": "H dT B",
+      "coefficient": "1"
+    },
+    {
+      "word": "dH B T",
+      "coefficient": "1"
+    },
+    {
+      "word": "dH T B",
+      "coefficient": "-1"
+    }
+  ],
+  "parallel_insertion_reduction": [
+    {
+      "word": "H B T B",
+      "coefficient": "2"
+    },
+    {
+      "word": "H B dT",
+      "coefficient": "1"
+    },
+    {
+      "word": "H dT B",
+      "coefficient": "1"
+    }
+  ],
+  "native_symbol_controls": [
+    {
+      "point": "section",
+      "y_diagonal": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "xi": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_rank": 0,
+      "split_rank": 0,
+      "kernel_dimension": 10
+    },
+    {
+      "point": "section",
+      "y_diagonal": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "xi": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "reference_rank": 0,
+      "split_rank": 0,
+      "kernel_dimension": 10
+    },
+    {
+      "point": "section",
+      "y_diagonal": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "xi": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "reference_rank": 0,
+      "split_rank": 0,
+      "kernel_dimension": 10
+    },
+    {
+      "point": "section",
+      "y_diagonal": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "xi": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "reference_rank": 0,
+      "split_rank": 0,
+      "kernel_dimension": 10
+    },
+    {
+      "point": "off_section_1",
+      "y_diagonal": [
+        -2,
+        3,
+        5,
+        7
+      ],
+      "xi": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    },
+    {
+      "point": "off_section_1",
+      "y_diagonal": [
+        -2,
+        3,
+        5,
+        7
+      ],
+      "xi": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    },
+    {
+      "point": "off_section_1",
+      "y_diagonal": [
+        -2,
+        3,
+        5,
+        7
+      ],
+      "xi": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    },
+    {
+      "point": "off_section_1",
+      "y_diagonal": [
+        -2,
+        3,
+        5,
+        7
+      ],
+      "xi": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    },
+    {
+      "point": "off_section_2",
+      "y_diagonal": [
+        -3,
+        2,
+        4,
+        9
+      ],
+      "xi": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    },
+    {
+      "point": "off_section_2",
+      "y_diagonal": [
+        -3,
+        2,
+        4,
+        9
+      ],
+      "xi": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    },
+    {
+      "point": "off_section_2",
+      "y_diagonal": [
+        -3,
+        2,
+        4,
+        9
+      ],
+      "xi": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    },
+    {
+      "point": "off_section_2",
+      "y_diagonal": [
+        -3,
+        2,
+        4,
+        9
+      ],
+      "xi": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "reference_rank": 6,
+      "split_rank": 6,
+      "kernel_dimension": 4
+    }
+  ],
+  "native_mixed_contraction": {
+    "point": "off_section_1",
+    "xi": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "rank": 6,
+    "output_grade": 1,
+    "allowed_test": {
+      "form_index": 8,
+      "Clifford_index": 1,
+      "normalized_real_trace_pairing": "1/8"
+    },
+    "normalization": "common nonzero orthogonal-frame volume factor omitted",
+    "p11_witness": [
+      [
+        16127,
+        2,
+        "1/24"
+      ],
+      [
+        16381,
+        256,
+        "-1/24"
+      ]
+    ]
+  },
+  "interior_upper_orders": {
+    "bosonic_gg": 4,
+    "bosonic_gT": 3,
+    "bosonic_Tg": 3,
+    "bosonic_TT": 1,
+    "matter_contribution_gg": 4,
+    "matter_contribution_gT": 2,
+    "metric_matter": 2,
+    "connection_matter": 0,
+    "matter_matter": 1
+  },
+  "limits": [
+    "Metric degree4 remains an upper bound; mixed degree3 has an exact allowed-real local witness, not a global rank/domain theorem.",
+    "Rank6 is of the local metric-to-connection symbol, not a reduced physical phase space or integrated Hessian.",
+    "No class-C membership, global current/domain, positivity or SOURCE inference."
+  ],
+  "probe_sha256": "ff6700a881097bc39d296201850ca889328214d5ffcb7188086780d5060180dd",
+  "dependencies": {
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "explorations/conditional-build/wedge-shiab-action-recheck-2026-11-27.md": "3b5f7dae39ec20dc78d457148a63bf23e5290ce9604cae2db52a3832d13f1d91",
+    "tests/program-focus/wedge_shiab_action_recheck_probe.py": "1d6eaf8d75be07f0e51166a09fe3e68097a18ecb5f733803e746b8984eb98b73",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "explorations/conditional-build/native-john-real-form-2026-12-03.md": "013e0e85b8cfd8fa9efa883669f20bf1dfc4ab47ed7019f137487d7f742dfbe3",
+    "lab/process/d2-principal-order-preregistration-2026-12-13.json": "5bacce860526266af1a3fcdb6797edd72602f5e1131f7b5288b03e643b9d18ba"
+  }
+}

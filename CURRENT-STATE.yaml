@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: f281c25581891bebd600f90a2a4161b25a92a794
+revision_basis: 9ad8c145bdec6dbb78af5c3f16ac2a1b5277e1e5
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,15 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+d2_principal_order_2026_12_13:
+  status: ESTABLISHED_local_orders_and_mixed_symbol_metric_sharpness_UNDETERMINED
+  evidence: explorations/conditional-build/d2-principal-order-2026-12-13.md
+  actual_delta: ESTABLISHED derivative ceilings4/3, section/off-section connection symbol and nonzero
+    native mixed degree3 witness; sharp metric degree4 and C membership UNDETERMINED.
+  next_condition: Compute degree4 metric Clifford contraction on the same D2 Tstar and retain fibre integration/boundary
+    terms; no C membership without the independent order convention.
+  claim_ceiling: No matrix cell, physics ledger, SOURCE, priority, cap, bet or physical-choice change.
+    One ordinary B run.
 lc_joint_witness_2026_12_13:
   status: accepted_internal_T2
   evidence: explorations/conditional-build/lc-joint-witness-2026-12-13.md

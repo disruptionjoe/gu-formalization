@@ -10695,6 +10695,42 @@
           "owner_ref": "explorations/conditional-build/lc-joint-witness-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-principal-order-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+      "tested_statement": "ESTABLISHED derivative ceilings4/3, section/off-section connection symbol and nonzero native mixed degree3 witness; sharp metric degree4 and C membership UNDETERMINED.",
+      "signature": {
+        "object": "D2 primitive local principal coefficients",
+        "carrier": "base metric amplitudes and ambient primary-minus connection",
+        "convention": "native density, epsilon1, retained fibre-boundary primitive",
+        "class": "same D2 local compact tests; simple-real-spectrum fibre class for uncontracted rank; one fixed mixed witness",
+        "premises": [
+          "lab/process/d2-principal-order-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-principal-order-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_principal_order_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Improves safe6/4 bounds to4/3 and proves mixed3 locally; does not reclassify action C or identify a physical gauge quotient.",
+      "owner_ref": "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Metric degree4 native contraction on Tstar with fibre integration and lower boundary terms",
+          "owner_ref": "explorations/conditional-build/d2-principal-order-2026-12-13.md"
+        }
+      ]
     }
   ]
 }
