@@ -1,0 +1,28 @@
+{
+  "id": "d2-principal-order-2026-12-13",
+  "basis_revision": "0ade3557caa26c95384ac48610a92174a478a9e6",
+  "registered_at": "2026-12-13T15:08:56.204864+00:00",
+  "program_target": "LB-CLASS U01 primitive order prerequisite",
+  "tier": "T2",
+  "class": "Existing D2 Sw+SF, epsilon=1 local chart, native rho0 density, primitive g(x), T(x,y), independent spinors/bars. Same small-h own-wedge zero-matter germ for background interpretation; general local jets for identities. No W2/printed substitution.",
+  "domain": "Fixed compact product chart with interior-supported tests; base metric row retains fibre integration. No physical state/boundary/domain supplied.",
+  "tests": [
+    "Verify exact graded integration-by-parts removal of dB in Sw, retaining the exact boundary13-form; derive per-field Euler/Hessian order ceilings. Proposed argument developed before registration; this is prospective verification/application, not blind discovery.",
+    "Derive leading second-base-jet metric-to-reference and split-connection symbols from G=Q^T M Q and moving adapted frame, all ten symmetric metric inputs. Test whether observer-section and off-section coefficients differ.",
+    "Fixed rational coefficient controls: g0=diag(-1,1,1,1); y=diag(-1,1,1,1), diag(-2,3,5,7), diag(-3,2,4,9); xi=(1,0,0,0),(0,1,0,0),(1,1,0,0),(1,2,3,0). Report ranks without tuning or extrapolating finite checks. Prove general kernel statements when possible.",
+    "Give exact principal-contraction formulas for remaining strong blocks; distinguish verified ceilings from sharp nonzero coefficients and integrated ranks. Include independent-bar fermion order contributions and zero-matter specialization.",
+    "Exact sign/omitted-frame controls, rational tensor and order saturation controls; independent specialist."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Verified reduced interior derivative ceilings and explicit native leading connection-symbol formula with fixed controls; report uncomputed sharp contractions separately.",
+    "RULED OUT": "Proposed reduced-order applicability fails by an exact native counterexample in this class; review as required before accepting any scientific kill.",
+    "UNDETERMINED": "Identity or native symbol/necessary field-order bridge cannot be completed; name remaining object."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_basis": "Pre-verification judgment after deriving candidate IBP formula, before running exact/native symbol tests; no claimed discovery calibration.",
+  "stop": "No global domain, spectrum, class-C membership decision, new action/candidate, generator closure or exterior cap consumption. Follow through to local symbol and coupled-order consequences; no family census."
+}
