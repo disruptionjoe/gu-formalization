@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 58378fe672ee9ff7a0819a214806f758f56dfdde
+revision_basis: f281c25581891bebd600f90a2a4161b25a92a794
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,19 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+lc_joint_witness_2026_12_13:
+  status: accepted_internal_T2
+  evidence: explorations/conditional-build/lc-joint-witness-2026-12-13.md
+  actual_delta: ESTABLISHED finite joint oscillator witness in both first-class and
+    second-class models with explicit positive state/current and separate endpoint
+    roles; native K95 transfer UNDETERMINED.
+  claim_ceiling: SPECULATIVE lane C control, no matrix/ledger/SOURCE/grade/cap/physical-choice
+    movement. Negative coefficient coordinates are not negative derivative directions.
+  next_condition: Finite benchmark complete; further variants duplicate it. Native
+    derivative-to-canonical adapter is a separate obligation. Ordinary B selection
+    resumes at348 under existing precedence.
+  accounting: One scientific slot347->348; BET-JOINT-WITNESS1/24; other bets0/24;
+    LB counters unchanged.
 native_joint_current_2026_12_01:
   status: accepted_internal_T1
   actual_delta: All45 normal tensor-frame generators preserve the base principal operator and initial

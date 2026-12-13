@@ -1440,12 +1440,30 @@
       "why_lane_C": "The toy/comparator construction is a declared speculative mechanism test, not a theorem about actions in C.",
       "speculative_scope": "SPECULATIVE toy only; no new D2 candidate or boundary realization, no physical adoption.",
       "status": "active",
-      "runs_used": 0,
+      "runs_used": 1,
       "zero_delta_streak": 0,
       "time_box_runs": 24,
       "authorized_by": "Joe direct chat 2026-12-11 retained optional LC-refill authorization",
       "registration_ref": "lab/process/priority-reconciliation-refill-2026-12-11.md",
-      "result": {},
+      "result": {
+        "status": "accepted_internal_T2",
+        "actual_delta": "ESTABLISHED same reduced oscillator supports positive cyclic state, conserved current and separate differentiable boundary laws in both frozen first-class and second-class toys. Native derivative-direction transfer UNDETERMINED.",
+        "evidence": [
+          "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+          "lab/process/lc-joint-witness-certificates.json"
+        ],
+        "remaining_runs": 23,
+        "new_action_variants_this_run": 2,
+        "guessed_action_variants": 2,
+        "bet_wide_verdict": "ESTABLISHED finite joint-witness benchmark only; native construction not tested",
+        "last_run_date": "2026-12-13",
+        "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed into lane B",
+        "next": "Finite coexistence subtest complete; do not run oscillator variants. A further scientific test needs a named derivative-bearing constraint/readout adapter on a frozen field class. Ordinary B selection resumes at348; other active bets retain24 runs. No capped packet revived.",
+        "source_bridge": {
+          "status": "conditional",
+          "reason": "Finite canonical coefficients are not K95 differentiation covectors; same-action canonical/domain/readout/current adapter unprovided."
+        }
+      },
       "routing_note": "SPECULATIVE lane C only; no matrix or ledger absorption without lane-B re-derivation. No old cap or conditional_construction_exception reset.",
       "forecast_timing": "Register per-test forecast before scientific computation; opening this process record is not a scored scientific test."
     },

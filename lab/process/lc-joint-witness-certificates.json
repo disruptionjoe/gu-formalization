@@ -1,0 +1,203 @@
+{
+  "analytic_proof_not_exhaustively_machine_checked": [
+    "Complete Dirac interpretation and endpoint differentiability",
+    "Infinite Fock representation, positive cyclic state, self-adjoint diagonal operator domain and unitary Green graph",
+    "Native transfer limitation"
+  ],
+  "check_count": 53,
+  "checks": [
+    "eta0: primary consistency",
+    "eta0: c preservation",
+    "eta0: d preservation",
+    "eta0: independent gradient bracket matrix",
+    "eta0: bracket rank",
+    "eta0: independent constraint rank",
+    "eta0: physical phase dimension",
+    "eta0: reduced Hamiltonian",
+    "eta0: retained q evolution",
+    "eta0: retained p evolution",
+    "eta0: oscillator current",
+    "eta0: ghost determinant",
+    "eta0: retained Hessian",
+    "eta1: primary consistency",
+    "eta1: c preservation",
+    "eta1: d preservation",
+    "eta1: independent gradient bracket matrix",
+    "eta1: bracket rank",
+    "eta1: independent constraint rank",
+    "eta1: physical phase dimension",
+    "eta1: reduced Hamiltonian",
+    "eta1: retained q evolution",
+    "eta1: retained p evolution",
+    "eta1: oscillator current",
+    "eta1: ghost determinant",
+    "eta1: retained Hessian",
+    "kinematic Legendre constraints rank",
+    "kinematic Dirac reduction recovers canonical R6",
+    "unreduced R10 eta0 dimension count",
+    "unreduced R10 eta1 dimension count",
+    "variational q,p equations",
+    "variational u,v equations",
+    "multiplier Euler constraint",
+    "gauge covariance u",
+    "gauge covariance v",
+    "gauge boundary contraction",
+    "constraint pullback symplectic radical",
+    "constraint pullback energy radical",
+    "all-time canonical flow",
+    "all-time positive current",
+    "two-end solution graph isotropy",
+    "two-end solution graph half dimension",
+    "separated fixed-q endpoint polarization",
+    "endpoint polarization dimension",
+    "arbitrary fixed-q endpoints",
+    "classical on-shell generating function",
+    "CCR on arbitrary basis index",
+    "oscillator Hamiltonian on arbitrary basis index",
+    "unitary phase modulus",
+    "finite-support CCR k0",
+    "finite-support CCR k1",
+    "finite-support CCR k2",
+    "finite-support CCR k7"
+  ],
+  "generator_sha256": "2d93d113e165fdfbe3f434e88dcb8148cf9981253632559810219f4d7291f03b",
+  "planted_failures_detected": {
+    "bulk_is_lagrangian": true,
+    "finite_fock_truncation_is_CCR": true,
+    "omitted_multiplier_chain": true,
+    "unconstrained_ghost_boundary_zero": true,
+    "wrong_eta1_first_class": true,
+    "wrong_hyperbolic_current": true
+  },
+  "preregistration_sha256": "99768a131ad0671b2dcb4f833cc9267810386079c47e3cc097d33c5d6c2c05e5",
+  "results": {
+    "0": {
+      "constraints": [
+        "pi",
+        "u - v"
+      ],
+      "inertia_R4": [
+        3,
+        1,
+        0
+      ],
+      "physical_dimension": 2,
+      "poisson_matrix": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 0,
+      "reduced_inertia_R2": [
+        2,
+        0,
+        0
+      ],
+      "unreduced_hessian": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1"
+        ]
+      ]
+    },
+    "1": {
+      "constraints": [
+        "pi",
+        "u - v",
+        "3*u + v",
+        "lam"
+      ],
+      "inertia_R4": [
+        3,
+        1,
+        0
+      ],
+      "physical_dimension": 2,
+      "poisson_matrix": [
+        [
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "0",
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "-4",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "rank": 4,
+      "reduced_inertia_R2": [
+        2,
+        0,
+        0
+      ],
+      "unreduced_hessian": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ]
+    }
+  },
+  "scope": "SPECULATIVE fixed finite constrained pair plus algebraic oscillator controls; no GU transfer",
+  "sympy_version": "1.14.0"
+}

@@ -10659,6 +10659,42 @@
           "owner_ref": "explorations/conditional-build/lc-feedback-2026-12-11.md"
         }
       ]
+    },
+    {
+      "id": "lc-joint-witness-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+      "tested_statement": "ESTABLISHED joint finite constrained-oscillator realization with positive state/current and separate endpoint laws for one fixed first-class/second-class pair; native transfer UNDETERMINED.",
+      "signature": {
+        "object": "constrained oscillator joint witness",
+        "carrier": "R10 Legendre -> R6 canonical -> R2 reduced, then supplied Fock representation",
+        "convention": "Symmetric ghost potential, eta0/1 only; no GU parameter or sign port",
+        "class": "Fixed finite toy pair, canonical readout(q,p), interval[0,pi/2]",
+        "premises": [
+          "lab/process/lc-joint-witness-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/lc-joint-witness-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_joint_witness_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Known-answer finite benchmark, not mathematical novelty or GU evidence. No oscillator-variant census; a derivative-bearing native bridge is a separate construction.",
+      "owner_ref": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-action K95 canonical constraint/domain/readout adapter acting on negative derivative directions",
+          "owner_ref": "explorations/conditional-build/lc-joint-witness-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

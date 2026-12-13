@@ -748,6 +748,10 @@
     {
       "path": "lab/literature/schanuel-methods-assessment-2026-12-13.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
     }
   ],
   "supplemental_context_notes": [

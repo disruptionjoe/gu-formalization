@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-13 — LC joint state/current/boundary witness
+
+[Result](explorations/conditional-build/lc-joint-witness-2026-12-13.md): **ESTABLISHED**, SPECULATIVE comparator: both fixed constrained-oscillator models have a positive reduced oscillator, cyclic Fock state, self-adjoint generator/current and separate differentiable endpoint laws. The single changed vertex turns a first-class chain into second-class constraints without changing the reduced oscillator. Full R10-to-R6 kinematic reduction retained.53 exact controls,6 planted failures and internal T2 specialist review. Native K95 derivative-to-canonical/domain adapter **UNDETERMINED**; no packet revival. Known-answer forecast scores0.065. Counter348, BET-JOINT-WITNESS1/24; no matrix-cell, physics-ledger, SOURCE, grade, cap or physical-choice change. Existing ordinary B selection resumes; this is result accounting, not new steering.
+
 ## 2026-12-12 — Local D2 primitive coupled blocks
 
 [Result](explorations/conditional-build/d2-primitive-blocks-2026-12-12.md): **ESTABLISHED** local weak metric/connection blocks and explicit geometric response/source recipes on D2's declared chart. Second primitive-map terms retained; zero-matter linear decoupling is distinct from quadratic matter response.33 exact controls and internal T2 review pass. Sharp native principal matrix, class-C membership and global U01 realization **UNDETERMINED**. No W2-sheet transfer or exterior-bound attempt. Forecast E/R/U=.50/.05/.45 scored0.455. Counter347/LB216; next LC due, no matrix-cell, ledger, priority, bet or cap change.
