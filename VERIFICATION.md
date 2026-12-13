@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-13 — LC positive merge and full relation descent
+
+[Result](explorations/conditional-build/lc-positive-merge-2026-12-13.md): **ESTABLISHED**, SPECULATIVE finite comparator: two-view positive free merges are parameterized by contractions; descent to a specified common carrier requires the full relation kernel in the radical. Staged merging preserves the final feasible set only while all cross correlations and relations are retained. The exact chain interval is[1/8,1]; inherited negative controls reused without new-kill credit.32 exact checks,4 planted failures and independent T2 review; forecast score0.065. Native physical state/current adapter **UNDETERMINED**. Counter352, BET-POSITIVE-MERGE1/24; ordinary B resumes. No cell, ledger, SOURCE, grade, cap or physical-choice change.
+
 ## 2026-12-13 — D2 fibre shape moment and generic noncancellation
 
 [Result](explorations/conditional-build/d2-fibre-moment-2026-12-13.md): **ESTABLISHED** native volume8|det y|^-2, ray-invariant leading fibre integral and reduction to a shape moment. The fixed tilted family changes the p11 coefficient sign; positive density alone does not settle it. On every fixed compact full-dimensional shape patch, nonzero moments are open dense among positive smooth ray widths. This is topology, not probability or a chosen regulator. **UNDETERMINED** actual unselected-regulator value and universal full-matrix noncancellation.19 exact controls,3 planted failures and independent T2 review; forecast score0.105. Counter351/LB219; next LC due. No cell, ledger, SOURCE, cap, bet, priority or choice change.

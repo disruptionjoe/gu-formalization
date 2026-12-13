@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: a4a0f11cdfb2ebe3ccc6ca62e270b5284793f1f2
+revision_basis: f1006952fdfa5546016db27187b5bd9be19614d2
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,15 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+lc_positive_merge_2026_12_13:
+  status: accepted_internal_T2
+  evidence: explorations/conditional-build/lc-positive-merge-2026-12-13.md
+  actual_delta: ESTABLISHED finite free-merge contraction classification, full-relation radical descent
+    and staged feasible-set composition. Native physical merge/current adapter UNDETERMINED.
+  next_condition: Native physical restriction maps and their full realization relation kernel, followed
+    by current/domain/dynamics preservation. Finite subtest complete; ordinary B selection resumes at352.
+  claim_ceiling: SPECULATIVE finite comparator, not a physical state, SOURCE claim or matrix/ledger result;
+    old controls reused without new-kill credit.
 d2_fibre_moment_2026_12_13:
   status: ESTABLISHED_shape_moment_genericity_regulator_value_UNDETERMINED
   evidence: explorations/conditional-build/d2-fibre-moment-2026-12-13.md

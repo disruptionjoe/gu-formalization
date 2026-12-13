@@ -10803,6 +10803,42 @@
           "owner_ref": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "lc-positive-merge-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+      "tested_statement": "ESTABLISHED finite free-merge contraction classification, full-relation radical descent and staged feasible-set composition. Native physical merge/current adapter UNDETERMINED.",
+      "signature": {
+        "object": "finite positive merge and ambient relation descent",
+        "carrier": "finite Hermitian views, isometric overlaps, free colimit and stated quotient",
+        "convention": "supplied positive local forms; cross terms remain free until all relations imposed",
+        "class": "two-view complete contraction classification and finite fixed controls; no dynamics",
+        "premises": [
+          "lab/process/lc-positive-merge-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/lc-positive-merge-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_positive_merge_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Established linear-algebra extraction and mechanism control, not novelty or native state. Ambient relations and feasible cross correlations must not be discarded.",
+      "owner_ref": "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native physical restriction embeddings, full realization kernel, compatible current and evolution",
+          "owner_ref": "explorations/conditional-build/lc-positive-merge-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

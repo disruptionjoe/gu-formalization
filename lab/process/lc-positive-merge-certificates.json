@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "checks": 32,
+  "check_names": [
+    "complete chain determinant",
+    "chain eliminate common coordinate",
+    "fixed chain rank 1/8",
+    "fixed chain PSD 1/8",
+    "fixed chain rank 1",
+    "fixed chain PSD 1",
+    "fixed chain rank 9/16",
+    "fixed chain PSD 9/16",
+    "interval endpoints exactly determinant roots",
+    "inherited triangle eigenvalues",
+    "inherited triangle determinant",
+    "rectangular contraction Schur identity",
+    "rectangular exact rank 1/2",
+    "rectangular PSD 1/2",
+    "rectangular exact rank 3/5",
+    "rectangular PSD 3/5",
+    "outside contraction negative determinant",
+    "ambient relation exact",
+    "ambient kernel one dimensional",
+    "free positive form does not descend",
+    "indefinite inherited form descends",
+    "inherited restrictions fixed",
+    "forced ambient cross13 violates CS",
+    "positive quotient relation radical",
+    "positive quotient kernel equality",
+    "positive quotient form well defined",
+    "PSD quotient can retain extra null directions",
+    "direct final completion positive",
+    "both early local forms identical",
+    "early fixed completion cannot preserve later13",
+    "retaining variable satisfies later constraint",
+    "relation order has same annihilator"
+  ],
+  "planted_failures": [
+    "pairwise positive implies full positive",
+    "all quotient relations may have positive length",
+    "early cross-term fixing preserves all futures",
+    "PSD descent automatically strictly positive"
+  ],
+  "chain_interval": [
+    "1/8",
+    "1"
+  ],
+  "chain_orthogonal_completion": "9/16",
+  "ambient_relation": [
+    0,
+    1,
+    -2,
+    1
+  ],
+  "free_relation_length_squared": 24,
+  "limits": [
+    "Finite comparator only; no native state/current/dynamics.",
+    "Inherited negative controls are reused, not new scientific kills.",
+    "Set-valued staged feasibility retains every free cross term and relation."
+  ],
+  "probe_sha256": "f5d450c76cd01b3008ddb7ab3a5390a8c97ca908879d9536dc1920dbeb4aa545",
+  "dependencies": {
+    "explorations/conditional-build/joint-view-cover-2026-11-29.md": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+    "lab/process/interpretive-ideas-triage-2026-12-11.md": "ab80563aea7e0c0a23ad0039bfbe9d24fe17dbb9c6cd1e43884ce53c5a700ee4",
+    "lab/process/lc-positive-merge-preregistration-2026-12-13.json": "686c340bfaec18f99c7701648af32cf94c885d8206f98a98f1fcbbabbfad2c48"
+  }
+}
