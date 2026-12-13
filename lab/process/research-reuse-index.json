@@ -10881,6 +10881,42 @@
           "owner_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-field-coordinate-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+      "tested_statement": "ESTABLISHED local same-action D2 differential-coordinate weak Hessian bridge, off-shell correction and conditional Schur invariance. Native effective order, inverse and transported global domain UNDETERMINED.",
+      "signature": {
+        "object": "same-action differential field-coordinate bridge",
+        "carrier": "base metric plus affine ambient connection, independent matter and bars",
+        "convention": "A=B[g]+T in existing epsilon1 chart; weak duality not physical adjoint",
+        "class": "smooth local fields and transported test variations; Schur identity conditional on common inverse/domain",
+        "premises": [
+          "lab/process/d2-field-coordinate-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-field-coordinate-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_field_coordinate_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "No native connection inverse or effective-order result; finite toy controls do not transfer their cancellation to D2.",
+      "owner_ref": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native reduced principal block and admissible inverse/domain",
+          "owner_ref": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

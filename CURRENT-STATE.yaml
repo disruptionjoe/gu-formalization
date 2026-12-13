@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 3946d2f9da22c9937c44a999364c9ca559e4bf58
+revision_basis: 321e1a52ed0d3fbdbe2b329f671e8f3d5c24ed5b
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,17 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+d2_field_coordinate_2026_12_13:
+  status: ESTABLISHED_local_coordinate_bridge_native_effective_order_UNDETERMINED
+  evidence: explorations/conditional-build/d2-field-coordinate-2026-12-13.md
+  actual_delta: ESTABLISHED local same-action D2 differential-coordinate weak Hessian bridge, off-shell
+    correction and conditional Schur invariance. Native effective order, inverse and transported global
+    domain UNDETERMINED.
+  next_condition: Compare native coupled effective block only with specified inverse/domain; formal leading-h
+    Schur coefficient is a local precursor, not finite-coupling control. Reselect ordinary B354; LC355.
+    Closed fixed-linear certificate search stays closed.
+  claim_ceiling: Full acceleration boundary pairing remains uncomputed. No native determinant or mode count, physical positivity, C membership, SOURCE or boundary-domain
+    equivalence claimed.
 d2_matrix_cone_2026_12_13:
   status: RULED_OUT_fixed_linear_sign_certificate_integral_UNDETERMINED
   evidence: explorations/conditional-build/d2-matrix-cone-2026-12-13.md

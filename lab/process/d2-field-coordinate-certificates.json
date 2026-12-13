@@ -1,0 +1,40 @@
+{
+  "checks": [
+    "nonlinear off-shell second chain",
+    "nonlinear correction survives off shell",
+    "connection-shell correction zero",
+    "variable coefficient Green identity",
+    "coefficient-derivative countercontrol",
+    "boundary term need not vanish",
+    "bulk zero does not kill boundary acceleration",
+    "polynomial inverse",
+    "unit determinant",
+    "fourth-order entry in same toy",
+    "full determinant unchanged",
+    "transformed full Hessian",
+    "effective block unchanged",
+    "isolated metric false roots",
+    "kernel bijection at true root",
+    "matrix mixed blocks",
+    "noncommuting Schur identity",
+    "matrix invertibility preserved"
+  ],
+  "check_count": 18,
+  "countercontrols": [
+    "Omitting off-shell second chain fails at g=1,A=3.",
+    "Bulk-zero boundary-only functional has nonzero acceleration pairing.",
+    "Replacing formal adjoint of x D^2 by x D^2 fails.",
+    "Discarding Green boundary flux fails on the fixed polynomial test.",
+    "Metric entry has root d=1 while full coupled determinant does not."
+  ],
+  "toy_old_hessian": "Matrix([[d**4 - d**2, d**2], [d**2, 1]])",
+  "toy_new_hessian": "Matrix([[-d**2, 0], [0, 1]])",
+  "toy_determinant": "-d**2",
+  "claim_ceiling": "Exact controls plus analytic identity in owner; no D2 inverse, determinant or global domain computed.",
+  "sha256": {
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "explorations/conditional-build/d2-principal-order-2026-12-13.md": "221d3b171ef422c77b32fc85f10e7ac77d568a0b69c687218bb5624006c03c8c",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "tests/program-focus/d2_field_coordinate_probe.py": "b5a38adea3d9ea5d234306cd1e5a214d5bf7877a13cdadadcff28a40f0acc37d"
+  }
+}

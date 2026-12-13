@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 220,
+      "runs": 221,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 353,
+    "count": 354,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10164,5 +10164,11 @@
     "tier": "T1",
     "actual_delta": "RULED OUT nontrivial fixed linear one-sign contractions on the full fixed-clock leading D2 metric matrix family, by positive orbit-average balance and exact21-dimensional Lie span. Integrated cancellation and actual regulator value UNDETERMINED.",
     "effect": "One ordinary B run352->353, LB219->220; scoped technical certificate-method exclusion only. No matrix cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
+  },
+  "d2_field_coordinate_2026_12_13": {
+    "evidence": "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED local same-action D2 differential-coordinate weak Hessian bridge, off-shell correction and conditional Schur invariance. Native effective order, inverse and transported global domain UNDETERMINED.",
+    "effect": "One B run353->354, LB220->221. Local coordinate bridge only; no cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
   }
 }

@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-13 — D2 differential field-coordinate bridge
+
+[Result](explorations/conditional-build/d2-field-coordinate-2026-12-13.md): **ESTABLISHED** same-action weak Hessian bridge under A=B[g]+T, retaining the off-shell second-chain term and transported boundary data. Conditional Schur block is invariant when the full acceleration pairing vanishes and the same inverse/domain is specified. Exact toy demonstrates fourth-order metric entry without an extra coupled root; no D2 mode inference.18 exact checks and five false-premise controls; T2 review corrected an initial bulk-only stationarity shortcut by retaining the boundary acceleration term. **UNDETERMINED** native effective order and admissible inverse/domain. Forecast .065; counter354/LB221. No cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next: reselect; compare effective coupled block rather than isolated derivative order, LC355 unchanged.
+
 ## 2026-12-13 — D2 fixed-linear sign certificate exclusion
 
 [Result](explorations/conditional-build/d2-matrix-cone-2026-12-13.md): **RULED OUT** nontrivial fixed linear one-sign contractions of the complete leading metric4 matrix on the stated full Lorentz fibre at xi=e0. Three frozen rotation averages have positive balance weights16/21,128/567,1. The preregistered finite rotations span13; an explicitly disclosed analytic method extension gives exact Lie span21.26 exact controls,4 false-premise countercontrols, two independent specialists, hostile review and limited Lean balance proof pass. **UNDETERMINED** actual integrated matrix and universal regulator noncancellation; prior generic survival unchanged. Forecast score0.375; counter353/LB220. No cell, ledger, SOURCE, grade, cap, bet, priority or physical-choice change.
