@@ -1,0 +1,26 @@
+{
+  "id": "d2-matrix-cone-2026-12-13",
+  "basis_revision": "eed4e8e241d2639558f5da63d9dff06d808c1e84",
+  "registered_at": "2026-12-13T21:51:45.196028+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "construction": "Same D2 leading metric4 matrix q1=-(39/2)B at g0=eta, xi=e0, six spatial symmetric amplitudes; no physical norm or regulator selected.",
+  "tests": [
+    "Fixed y0=diag(-2,1,1,1), y1=diag(-4,1/4,1,1), y2 has01 block[[0,1],[1,0]] and remaining diagonals1,1. Verify Lorentz signature. Derive exact matrices and rotation averages alpha tr(P^2)+beta(tr P)^2.",
+    "Use SO3 covariance and exact averages to find a positive balanced relation if one exists. Averages are mathematical certificates, not fibre domains or physical measures.",
+    "Determine span of the three rotation orbits using all rotations represented by nonzero quaternions in {-1,0,1}^4. Fixed finite set, no adaptive metric/rotation tuning. Prove whether a fixed nontrivial linear functional can have one sign on all matrix values.",
+    "If a fixed sign functional survives, establish its full-fibre sign before claiming universal noncancellation; if balance/span defeats all such functionals, state that technical certificate scope only. No cancelling regulator or integrated-matrix zero inferred.",
+    "Two independent specialists, hostile review, exact controls and limited Lean finite cone proof before T1 acceptance."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "A fixed linear contraction with proved one-sign full-fibre coefficient and nontriviality is supplied.",
+    "RULED OUT": "Every nontrivial fixed linear sign contraction is excluded in the declared fixed-clock matrix class by exact balance, covariance and span; not an integrated cancellation, action-class or GU kill.",
+    "UNDETERMINED": "Neither certificate nor its scoped exclusion proved; name the precise missing sign/span/bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.25,
+    "RULED OUT": 0.5,
+    "UNDETERMINED": 0.25
+  },
+  "stop": "One matrix-cone certificate workset. Do not tune any physical domain/bank/norm, change density, claim cancellation of an integrated matrix or alter class C."
+}

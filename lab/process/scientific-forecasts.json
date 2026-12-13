@@ -1656,6 +1656,10 @@
     "lc-positive-merge": {
       "description": "Finite overlap amalgamation and ambient relation descent",
       "reported_attempt_ids": []
+    },
+    "d2-matrix-cone": {
+      "description": "Fixed-linear sign certificates on D2 leading metric4 matrices",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6918,6 +6922,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Finite comparator only, not GU posterior"
+      }
+    },
+    {
+      "id": "d2-matrix-cone-2026-12-13",
+      "kind": "prospective",
+      "requirement": "d2-matrix-cone",
+      "attempt_id": "d2-matrix-cone-2026-12-13",
+      "source": "lab/process/d2-matrix-cone-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-13T21:51:45.196028+00:00",
+      "registered_at": "2026-12-13T21:51:45.196028+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Fixed linear sign certificate for the complete leading metric4 matrix",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.5,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Fixed-linear full-fibre sign certificate",
+        "provenance": {
+          "type": "Pre-execution structural judgment",
+          "ref": "lab/process/d2-matrix-cone-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient certificate method, not physical model or GU posterior"
       }
     }
   ],
