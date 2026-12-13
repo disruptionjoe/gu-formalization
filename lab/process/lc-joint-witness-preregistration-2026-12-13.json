@@ -1,0 +1,50 @@
+{
+  "id": "lc-joint-witness-2026-12-13",
+  "basis_revision": "4f3a17932f347845c1b00cfdeec9f923f99e40fa",
+  "registered_at": "2026-12-13T14:13:38.696127+00:00",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "classification": "CONVENTIONAL_COMPARATOR",
+  "label": "SPECULATIVE; no GU or SOURCE credit",
+  "action": "S_eta=int[p*qdot+(v*udot-u*vdot)/2-H_eta-lambda*(u-v)]dt; H_eta=(q^2+p^2+u^2-v^2)/2+eta*(u+v)^2/2; eta in {0,1} fixed",
+  "full_phase_space": "R6 canonical pairs(q,p),(u,v),(lambda,pi_lambda); primary pi_lambda=0; all consistency constraints retained",
+  "domain_boundary": "Smooth finite histories on [0,pi/2]; q at each end fixed to supplied arbitrary q0,qT. Common constraint surface and eventual reduction derived, not substituted before variation. Ghost endpoint potential is the displayed symmetric one. Quantum history domain to be specified on the reduced oscillator, not identified with classical trace space.",
+  "retained_readout": "q,p retained; u,v,lambda not physical readouts of this toy. No assertion of native observation equivalence.",
+  "single_feature_change": "eta*(u+v)^2/2 is the only changed vertex; no post-result change permitted",
+  "state_target": "After deriving reduction, test the same standard oscillator Fock representation with finite-sequence invariant algebra core, vacuum vector state, self-adjoint number Hamiltonian domain and unitary solution traces; this representation is supplied toy data, not derived uniqueness or GU physical choice.",
+  "criteria": [
+    "Vary all declared fields; derive primary and complete consistency chains, constraint bracket ranks, gauge versus second-class classification; full multiplier phase space counted.",
+    "Compute the inherited quadratic form inertia before and after reduction; retain canonical readout and identify removed positive partner.",
+    "On the resulting same canonical oscillator, specify the represented star algebra, positive cyclic state and generator domain; verify classical and quantum conserved currents separately.",
+    "Give differentiable classical endpoint law and quantum solution-trace law with their distinct real symplectic versus Hermitian Green forms; prove maximality/preservation at stated scope.",
+    "Reuse faithful-reduction and native quotient/tilt-trace owners. State the first missing native adapter and whether any blocked packet revival is met; negative differentiation directions are not coefficient fields."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Both frozen toys have explicitly classified complete constraints and a nontrivial retained oscillator supporting the stated positive state/current and separate differentiable boundary realizations, all on that reduced construction.",
+    "RULED OUT": "An exact incompatibility defeats the declared joint witness in at least one frozen toy; no class-C or SOURCE inference. Any accepted kill requires native T1 review/Lean escalation.",
+    "UNDETERMINED": "A required constraint, state/domain or boundary obligation remains unverified; keep partial identities and name it."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_kind": "prospective-known-answer-replication",
+  "forecast_basis": "Standard constrained mechanics and oscillator quantization make this a calibration/construction task. The forecast scores verified completion, not mathematical novelty or odds of GU. Planning anticipated first-class versus second-class change; no blind discovery claim.",
+  "choice_cost": "Two fixed toy action variants within lane-C maximum3. One supplied canonical oscillator quantization after reduction. Zero GU physical choices, no D2 candidate/realization or norm change.",
+  "stop": "Complete this fixed pair and its shared state/current/boundary obligations; no family census or new toy if it fails. One bet run, no packet reset.",
+  "controls": [
+    "Derive Poisson brackets by symbolic differentiation and independently by rational gradient matrices.",
+    "Check primary multiplier chain; reject deleting pi_lambda/consistency rows.",
+    "Check endpoint flux and reject swapping symplectic bulk for a Lagrangian bulk.",
+    "Check ladder/CCR relations symbolically on the infinite algebraic core; finite checks do not certify truncation as an exact CCR representation.",
+    "Wrong current sign, wrong bracket rank and wrong endpoint claim must be detected."
+  ],
+  "owners": [
+    "explorations/conditional-build/faithful-reduction-2026-12-08.md",
+    "explorations/conditional-build/wedge-state-quotient-2026-11-28.md",
+    "lab/process/work-packets/physical-state-constraints-2026-12-03.md",
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md",
+    "GEOMETER-VS-PHYSICS-OBJECTS.md"
+  ]
+}

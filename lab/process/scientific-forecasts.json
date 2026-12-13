@@ -1636,6 +1636,10 @@
       "historical_total": null,
       "count_ceiling": "one local U01 calculation, not a D/E wave or all response attempts",
       "missingness": "D2 first differential reused without repeated credit"
+    },
+    "joint-toy-realization": {
+      "description": "Same-construction constrained toy state/current/boundary benchmark; no native transfer",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -6718,6 +6722,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No GU posterior; local calculation completion only"
+      }
+    },
+    {
+      "id": "lc-joint-witness-2026-12-13",
+      "kind": "prospective-known-answer-replication",
+      "requirement": "joint-toy-realization",
+      "attempt_id": "lc-joint-witness-2026-12-13",
+      "source": "lab/process/lc-joint-witness-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-13T14:13:38.696127+00:00",
+      "registered_at": "2026-12-13T14:13:38.696127+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Both frozen toys have explicitly classified complete constraints and a nontrivial retained oscillator supporting the stated positive state/current and separate differentiable boundary realizations, all on that reduced construction.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Verified joint realization of this frozen constrained oscillator pair",
+        "provenance": {
+          "type": "Known-answer informed pre-verification judgment",
+          "ref": "lab/process/lc-joint-witness-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Control completion only; no GU posterior or native-rule odds"
       }
     }
   ],
