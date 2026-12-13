@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: f1006952fdfa5546016db27187b5bd9be19614d2
+revision_basis: 3946d2f9da22c9937c44a999364c9ca559e4bf58
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,17 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+d2_matrix_cone_2026_12_13:
+  status: RULED_OUT_fixed_linear_sign_certificate_integral_UNDETERMINED
+  evidence: explorations/conditional-build/d2-matrix-cone-2026-12-13.md
+  actual_delta: RULED OUT nontrivial fixed linear one-sign contractions on the full fixed-clock leading
+    D2 metric matrix family, by positive orbit-average balance and exact21-dimensional Lie span. Integrated
+    cancellation and actual regulator value UNDETERMINED.
+  next_condition: Do not repeat fixed linear contraction tests in this full-fibre class. Compare ready
+    class-level work with a different owned whole-matrix moment or independently specified-domain discriminator;
+    no regulator fitting. C order convention remains independent.
+  claim_ceiling: Technical leading-coefficient theorem only. No integrated zero, finite-coupling, physical-energy,
+    state, class-C or SOURCE verdict. Prior generic noncancellation unchanged.
 lc_positive_merge_2026_12_13:
   status: accepted_internal_T2
   evidence: explorations/conditional-build/lc-positive-merge-2026-12-13.md

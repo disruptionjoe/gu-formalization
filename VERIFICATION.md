@@ -17,6 +17,10 @@ External review is not a research pathway or waiting condition. The source-level
 
 Sections below are historical snapshots in file order.
 
+## 2026-12-13 — D2 fixed-linear sign certificate exclusion
+
+[Result](explorations/conditional-build/d2-matrix-cone-2026-12-13.md): **RULED OUT** nontrivial fixed linear one-sign contractions of the complete leading metric4 matrix on the stated full Lorentz fibre at xi=e0. Three frozen rotation averages have positive balance weights16/21,128/567,1. The preregistered finite rotations span13; an explicitly disclosed analytic method extension gives exact Lie span21.26 exact controls,4 false-premise countercontrols, two independent specialists, hostile review and limited Lean balance proof pass. **UNDETERMINED** actual integrated matrix and universal regulator noncancellation; prior generic survival unchanged. Forecast score0.375; counter353/LB220. No cell, ledger, SOURCE, grade, cap, bet, priority or physical-choice change.
+
 ## 2026-12-13 — LC positive merge and full relation descent
 
 [Result](explorations/conditional-build/lc-positive-merge-2026-12-13.md): **ESTABLISHED**, SPECULATIVE finite comparator: two-view positive free merges are parameterized by contractions; descent to a specified common carrier requires the full relation kernel in the radical. Staged merging preserves the final feasible set only while all cross correlations and relations are retained. The exact chain interval is[1/8,1]; inherited negative controls reused without new-kill credit.32 exact checks,4 planted failures and independent T2 review; forecast score0.065. Native physical state/current adapter **UNDETERMINED**. Counter352, BET-POSITIVE-MERGE1/24; ordinary B resumes. No cell, ledger, SOURCE, grade, cap or physical-choice change.

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 219,
+      "runs": 220,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 352,
+    "count": 353,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10158,5 +10158,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED native ray reduction to a nine-dimensional shape moment, exact tilted sign changes and open dense noncancellation for positive ray profiles; unspecified-regulator value and universal matrix noncancellation UNDETERMINED.",
     "effect": "One LB-CLASS run350->351, LB218->219; cells/intersections/ledger/SOURCE/caps/bets/priority/choices unchanged."
+  },
+  "d2_matrix_cone_2026_12_13": {
+    "evidence": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+    "tier": "T1",
+    "actual_delta": "RULED OUT nontrivial fixed linear one-sign contractions on the full fixed-clock leading D2 metric matrix family, by positive orbit-average balance and exact21-dimensional Lie span. Integrated cancellation and actual regulator value UNDETERMINED.",
+    "effect": "One ordinary B run352->353, LB219->220; scoped technical certificate-method exclusion only. No matrix cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
   }
 }

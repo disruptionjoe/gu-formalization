@@ -10839,6 +10839,48 @@
           "owner_ref": "explorations/conditional-build/lc-positive-merge-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-matrix-cone-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+      "tested_statement": "RULED OUT nontrivial fixed linear one-sign contractions on the full fixed-clock leading D2 metric matrix family, by positive orbit-average balance and exact21-dimensional Lie span. Integrated cancellation and actual regulator value UNDETERMINED.",
+      "signature": {
+        "object": "fixed linear sign functional on leading metric4 matrix",
+        "carrier": "Sym6 on spatial metric amplitudes at xi=e0, full Lorentz fibre",
+        "convention": "native coefficient q1=-39/2 B; auxiliary rotation averaging only",
+        "class": "all fixed real linear functionals; no physical regulator or norm chosen",
+        "premises": [
+          "lab/process/d2-matrix-cone-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-matrix-cone-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_matrix_cone_probe.py",
+        "Lean/GUFormalization/D2MatrixCone.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Finite sample rank13; unplanned analytic Lie-closure method extension reaches21 without new seed/sample choices. No integrated cancellation follows.",
+      "owner_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+      "exclusions": [
+        {
+          "statement": "Nontrivial fixed linear one-sign coefficient contraction on the full fibre at xi=e0",
+          "owner_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Universal integrated noncancellation via a different identity, actual regulator value or restricted independently specified domain",
+          "owner_ref": "explorations/conditional-build/d2-matrix-cone-2026-12-13.md"
+        }
+      ]
     }
   ]
 }
