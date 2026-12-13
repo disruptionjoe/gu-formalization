@@ -1,0 +1,27 @@
+{
+  "id": "lc-positive-merge-2026-12-13",
+  "basis_revision": "2b1d9e4d540ce348ee5c8284c484b21aed165209",
+  "registered_at": "2026-12-13T18:28:12.782474+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "label": "SPECULATIVE",
+  "construction": "Finite Hermitian vector spaces with positive definite local forms and injective isometric overlap maps; free linear pushout versus specified ambient quotient. No dynamics or native state.",
+  "tests": [
+    "Classify all PSD extensions on two-view free pushout using orthogonal complements and contractive residual cross block. Strict positivity and singular boundary separately.",
+    "For extra relation kernel N, prove necessary/sufficient GN=0 for descent and kerG=N for positive definite quotient; reuse November spectator and triangle controls without rediscovery credit.",
+    "Classify the fixed real three-coordinate chain with entries12=23=-3/4 and unknown13; compare exact interval with inherited rho=-3/4 triangle.",
+    "Prove direct/staged feasible-set equivalence with all variables and relations retained. Fixed a=b=0 and final13=1/2 control tests information loss if an early cross term is frozen0. No universal chosen completion assumed.",
+    "State exact remaining native view/form/domain/current adapter and whether this supplies any packet revival; no physical interpretation."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Exact finite completion/descent classification and correctly typed staged composition, with controls and scope.",
+    "RULED OUT": "The proposed classification fails a fixed exact identity in the declared comparator; no native or class-C kill.",
+    "UNDETERMINED": "An essential finite map/form or proof obligation cannot be resolved; name it."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "stop": "One finite classification workset, no matrix or ledger absorption, native current construction, new action/datum/boundary or catalogue of variants. Existing negative controls do not newly trigger a bet-wide kill."
+}
