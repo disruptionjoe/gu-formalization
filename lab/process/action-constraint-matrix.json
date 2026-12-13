@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 218,
+      "runs": 219,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 350,
+    "count": 351,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10152,5 +10152,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED local metric4 coefficient -(39/2)h times curvature-action form, p11 witness -13h/48+O(h^3), parity and analytic small-h persistence; fixed-regulator integrated sharpness and C membership UNDETERMINED.",
     "effect": "One LB-CLASS run349->350, LB217->218; cells/intersections/ledger/SOURCE/caps/bets/priority/choices unchanged."
+  },
+  "d2_fibre_moment_2026_12_13": {
+    "evidence": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED native ray reduction to a nine-dimensional shape moment, exact tilted sign changes and open dense noncancellation for positive ray profiles; unspecified-regulator value and universal matrix noncancellation UNDETERMINED.",
+    "effect": "One LB-CLASS run350->351, LB218->219; cells/intersections/ledger/SOURCE/caps/bets/priority/choices unchanged."
   }
 }

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 870105e2f8e12fb6d95ea30cc60179b376f98f3a
+revision_basis: a4a0f11cdfb2ebe3ccc6ca62e270b5284793f1f2
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,16 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+d2_fibre_moment_2026_12_13:
+  status: ESTABLISHED_shape_moment_genericity_regulator_value_UNDETERMINED
+  evidence: explorations/conditional-build/d2-fibre-moment-2026-12-13.md
+  actual_delta: ESTABLISHED native ray reduction to a nine-dimensional shape moment, exact tilted sign
+    changes and open dense noncancellation for positive ray profiles; unspecified-regulator value and
+    universal matrix noncancellation UNDETERMINED.
+  next_condition: Next native slot LC at351. At the next eligible ordinary B compare a full-matrix sign-definite
+    contraction test with ready class-level alternatives; no regulator sampling or adoption.
+  claim_ceiling: Leading coefficient and compact-uniform small-h consequence only; generic is topological,
+    not universal or probabilistic. No physical-energy, C membership or SOURCE verdict.
 d2_metric_fourth_2026_12_13:
   status: ESTABLISHED_local_metric_fourth_integrated_sharpness_UNDETERMINED
   evidence: explorations/conditional-build/d2-metric-fourth-2026-12-13.md

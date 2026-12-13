@@ -10767,6 +10767,42 @@
           "owner_ref": "explorations/conditional-build/d2-metric-fourth-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-fibre-moment-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+      "tested_statement": "ESTABLISHED native ray reduction to a nine-dimensional shape moment, exact tilted sign changes and open dense noncancellation for positive ray profiles; unspecified-regulator value and universal matrix noncancellation UNDETERMINED.",
+      "signature": {
+        "object": "D2 leading metric4 fibre integral",
+        "carrier": "Lorentz-signature metric fibre with fixed base xi and amplitudes",
+        "convention": "native density and Re tr/128; positive rays normalized by determinant",
+        "class": "all positive smooth ray widths on each fixed compact full-dimensional shape patch; no chosen regulator",
+        "premises": [
+          "lab/process/d2-fibre-moment-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-fibre-moment-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_fibre_moment_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Generic nonzero scalar implies generic nonzero matrix, not universal noncancellation; no physical state or order-membership inference.",
+      "owner_ref": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Universal full-matrix noncancellation or actual specified-regulator moment",
+          "owner_ref": "explorations/conditional-build/d2-fibre-moment-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

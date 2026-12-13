@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "checks": 19,
+  "check_names": [
+    "diagonal native determinant including offdiagonal coordinate weights",
+    "ambient determinant",
+    "coordinate volume square",
+    "Sym4 shear determinant one",
+    "native form congruence covariance",
+    "Sym4 diagonal congruence determinant exponent five",
+    "tilted family stays nondegenerate Lorentz signature",
+    "tilted native determinant",
+    "tilt curvature trace zero",
+    "complete inverse-metric two-form contraction",
+    "fixed witness recovered",
+    "opposite sign at fixed w1",
+    "exact scalar zeros",
+    "K has ray degree minus2",
+    "ambient volume has ray degree minus8",
+    "Omega congruence norm ray invariant",
+    "radial integration exponent minus1",
+    "integrated prefactor",
+    "radial log width unchanged by common scaling"
+  ],
+  "planted_failures": [
+    "omit offdiagonal coordinate volume factor",
+    "use only diagonal inverse entries for tilted two-form",
+    "infer sign from diagonal fibre only"
+  ],
+  "det_K": "-64*(det y)^-5",
+  "volume_G": "8*abs(det y)^-2",
+  "B_tilt": "(1 - 4*w**2)/(2*(w**4 + 12*w**2 + 36))",
+  "q1_tilt": "39*(2*w - 1)*(2*w + 1)/(4*(w**2 + 6)**2)",
+  "integral": "-156 integral_shape log_width(s)*B(s) d_sigma(s)",
+  "limits": [
+    "Leading h coefficient only, not full finite-h homogeneity.",
+    "Genericity is a proof in the owner, not numerical sampling.",
+    "No regulator chosen; scalar zero is not full-matrix cancellation."
+  ],
+  "probe_sha256": "c76ad6e5ee6e13403d0566b474315f4e5b0fd9a60e48240fa1b41745fa059002",
+  "dependencies": {
+    "tests/program-focus/d2_principal_order_probe.py": "ff6700a881097bc39d296201850ca889328214d5ffcb7188086780d5060180dd",
+    "explorations/conditional-build/d2-metric-fourth-2026-12-13.md": "78968e487c4241bcc5cc3dcf3a89f6e5f7d715e5ddf4d6b2263e04dad37c639c",
+    "lab/process/d2-fibre-moment-preregistration-2026-12-13.json": "85757e44f145c528099bb13eb69edb0485778fd69b57551f31109ec6a9e9aa8b"
+  }
+}
