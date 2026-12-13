@@ -55,3 +55,5 @@ The four briefs were commissioned as deep-research synthesis prompts in the 2026
 ## Dated comparator assessments
 
 - [QCD topological dark energy: source chain and GU connections (2026-12-12)](qcd-topological-dark-energy-connections-2026-12-12.md). Four primary sources, six scoped connections and explicit bridge/trigger obligations; literature only. The historical briefs above retain their original scope and wording.
+
+- [Operator symmetry classes: exact ownership before statistics (2026-12-12)](operator-symmetry-class-assessment-2026-12-12.md). Seven separately typed objects; corrected Kramers/adjoint transfer, deferred spacing scout and family prerequisites.
