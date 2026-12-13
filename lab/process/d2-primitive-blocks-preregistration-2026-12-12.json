@@ -1,0 +1,35 @@
+{
+  "id": "d2-primitive-blocks-2026-12-12",
+  "basis_revision": "40c27302169a48ff3b6c76c7ba3b1a79d1813a6e",
+  "registered_at": "2026-12-13T03:47:41.921817+00:00",
+  "program_target": "LB-CLASS U01 local primitive coupled-block prerequisite",
+  "tier": "T2",
+  "background": "D2 own-wedge constant-base g0 Lorentz, epsilon=1 local chart, zero independent matter and bars; inherited analytic Tstar(h) near h=0; no W2 root or kappa12 substitution",
+  "primitive_variations": "p=delta g(x), a=delta varpi(x,y), independent spinors and dual rows; epsilon held at1 as already declared by D2, not an ungaugefixed epsilon theorem",
+  "density": "Sw original top form; SF w=rho0 dmuG, rho0=sqrt(abs(det g)/abs(det y)); no invariant-density replacement",
+  "domain": "Smooth local histories and compact interior test variations in a fixed product chart Omega_x times V_y; metric variation on X, fibre integral retained. This is a local variational core only, not new admitted boundary data.",
+  "tests": [
+    "Derive full weak bosonic Hessian from graded Sw density; independently differentiate existing Euler rows. Keep second primitive geometry-map variations even on the stationary branch.",
+    "Expand first and second metric responses of reference connection, Hodge/Clifford insertion and split connection by coordinate recipes; no unexplained deltaD placeholder counts as a completed metric block.",
+    "Give bilinear fermion source and all local second-variation blocks with density terms; distinguish zero-matter linearization from quadratic response.",
+    "Exact graded-word controls, rational inverse/metric/Hodge/split controls, Hessian symmetry and omission controls; one independent specialist.",
+    "Report per-field upper jet orders and what remains before sharp principal symbol and class-C membership."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Complete local weak coupled blocks and geometry response recipes in declared primitive chart, exact controls consistent; global U01 realization remains separate.",
+    "RULED OUT": "A proved incompatibility of the declared response dictionary in this local class; not a SOURCE or class-C kill.",
+    "UNDETERMINED": "Any requested local block or necessary geometric response remains unspecified or unverified; preserve partial computed blocks and name exact remainder."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.5,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.45
+  },
+  "forecast_basis": "Informed pre-computation judgment: local differentiation is owned but metric second-chain and spin-frame response can defeat a complete bounded evaluation.",
+  "stop": "One local block calculation, not global inverse/domain, exterior bound, spectrum, epsilon completion or root census. No new candidate or physical choice.",
+  "framing_dispositions": {
+    "boundary_energy": "Attach to existing gated observed-charge route, no reopening; independent from physical-state positivity.",
+    "observer_gauge": "Attach to existing invariance and density-change owners; no automatic gauge selection.",
+    "classification_benchmark": "Attach positivity classification to coverage frontier, joint toy witness to existing bet; full method calibration remains distinct."
+  }
+}
