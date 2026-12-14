@@ -11065,6 +11065,45 @@
           "owner_ref": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "wedge-moment-feedback-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md",
+      "tested_statement": "RULED OUT suppression of growing frozen packets by polynomial whole-space moment coupling: exact zero-base-response solutions survive. Actual finite-regulator, curved and nonlinear D2 transfer UNDETERMINED.",
+      "signature": {
+        "object": "whole-space polynomial-moment invisible growing packet sector",
+        "carrier": "frozen normal R10 connection range and polynomial reconstruction, fixed base Fourier zero, zero metric response",
+        "convention": "all finite polynomial moments and differential moment rows, auxiliary Sobolev diagnostic",
+        "class": "constant-coefficient linear whole-space equations; no finite regulator or nonlinear transfer",
+        "premises": [
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md",
+          "lab/process/wedge-moment-feedback-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/wedge-moment-feedback-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_moment_feedback_probe.py",
+        "Lean/GUFormalization/WedgeMomentFeedback.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Unbounded integral readouts still vanish exactly on the support-gap sector; actual finite-V, variable coefficients and quadratic sources not covered.",
+      "owner_ref": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual regulator/variable-coefficient or nonlinear moment coupling and physical admission",
+          "owner_ref": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

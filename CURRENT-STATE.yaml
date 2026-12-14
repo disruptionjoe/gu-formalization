@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 249f912efa262109ac671640440b541d5c5799c1
+revision_basis: 73ca7475b18a26a2f19bfb6298611d5a50c3ee3f
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+wedge_moment_feedback_2026_12_13:
+  status: RULED_OUT_frozen_moment_suppression_native_transfer_UNDETERMINED
+  evidence: explorations/conditional-build/wedge-moment-feedback-2026-12-13.md
+  actual_delta: 'RULED OUT suppression of growing frozen packets by polynomial whole-space moment coupling:
+    exact zero-base-response solutions survive. Actual finite-regulator, curved and nonlinear D2 transfer
+    UNDETERMINED.'
+  next_condition: LC359 due under the existing active-bet most-remaining-time rule. Later B needs a genuinely
+    owned variable-coefficient/regulator or nonlinear discriminator; no repeated whole-space moment proof
+    and no cap reopening.
+  claim_ceiling: Exact solutions of linear whole-space frozen equations, not native finite-regulator D2,
+    nonlinear backreaction, physical state or SOURCE.
 wedge_finite_feedback_2026_12_13:
   status: RULED_OUT_declared_feedback_class_D2_transfer_UNDETERMINED
   evidence: explorations/conditional-build/wedge-finite-feedback-2026-12-13.md

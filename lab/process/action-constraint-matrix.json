@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 224,
+      "runs": 225,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 358,
+    "count": 359,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10188,5 +10188,11 @@
     "tier": "T1",
     "actual_delta": "RULED OUT C0 evolution for any finite-dimensional graph-bounded feedback extension of the unrestricted frozen connection multiplier. Actual D2 feedback/domain membership UNDETERMINED; November pencil and kernel results reused.",
     "effect": "One B run357->358, LB223->224. Conditional feedback class only; no cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
+  },
+  "wedge_moment_feedback_2026_12_13": {
+    "evidence": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md",
+    "tier": "T1",
+    "actual_delta": "RULED OUT suppression of growing frozen packets by polynomial whole-space moment coupling: exact zero-base-response solutions survive. Actual finite-regulator, curved and nonlinear D2 transfer UNDETERMINED.",
+    "effect": "One B run358->359, LB224->225. Linear whole-space moment class only; no cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
   }
 }
