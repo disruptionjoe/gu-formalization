@@ -1,0 +1,113 @@
+{
+  "basis_revision": "e9628d3abfae17a38e43aa27eced401e03c8e7f3",
+  "scope": "Exact finite scalar/block controls of general written proofs; native complex ranks use cited OJ=I, not rebuilt 1920 matrices.",
+  "checks": [
+    "identical pullback classification",
+    "rank bound control",
+    "joint coordinate adapter invertible",
+    "plus adapter",
+    "minus adapter",
+    "zero strict contraction",
+    "zero Hermitian covariance",
+    "zero inverse",
+    "zero plus covariance normalization",
+    "zero plus minimizer feasibility",
+    "zero plus minimum metric",
+    "zero plus minimizing orthogonality",
+    "zero minus covariance normalization",
+    "zero minus minimizer feasibility",
+    "zero minus minimum metric",
+    "zero minus minimizing orthogonality",
+    "zero phase criterion",
+    "half strict contraction",
+    "half Hermitian covariance",
+    "half inverse",
+    "half plus covariance normalization",
+    "half plus minimizer feasibility",
+    "half plus minimum metric",
+    "half plus minimizing orthogonality",
+    "half minus covariance normalization",
+    "half minus minimizer feasibility",
+    "half minus minimum metric",
+    "half minus minimizing orthogonality",
+    "half phase criterion",
+    "imaginary_half strict contraction",
+    "imaginary_half Hermitian covariance",
+    "imaginary_half inverse",
+    "imaginary_half plus covariance normalization",
+    "imaginary_half plus minimizer feasibility",
+    "imaginary_half plus minimum metric",
+    "imaginary_half plus minimizing orthogonality",
+    "imaginary_half minus covariance normalization",
+    "imaginary_half minus minimizer feasibility",
+    "imaginary_half minus minimum metric",
+    "imaginary_half minus minimizing orthogonality",
+    "imaginary_half phase criterion",
+    "nonnormal strict contraction",
+    "nonnormal Hermitian covariance",
+    "nonnormal inverse",
+    "nonnormal plus covariance normalization",
+    "nonnormal plus minimizer feasibility",
+    "nonnormal plus minimum metric",
+    "nonnormal plus minimizing orthogonality",
+    "nonnormal minus covariance normalization",
+    "nonnormal minus minimizer feasibility",
+    "nonnormal minus minimum metric",
+    "nonnormal minus minimizing orthogonality",
+    "nonnormal phase criterion",
+    "singular endpoint not inverted",
+    "sum metric duplicates shared F",
+    "plus sum quotient mismatch",
+    "minus sum quotient mismatch",
+    "phase symmetry does not select a metric",
+    "owned response quotient cost changes",
+    "all four planted wrong implications rejected"
+  ],
+  "check_count": 60,
+  "controls": [
+    {
+      "case": "zero",
+      "dimension": 3,
+      "covariance_determinant": "1",
+      "phase_invariant": true
+    },
+    {
+      "case": "half",
+      "dimension": 3,
+      "covariance_determinant": "3/4",
+      "phase_invariant": true
+    },
+    {
+      "case": "imaginary_half",
+      "dimension": 3,
+      "covariance_determinant": "3/4",
+      "phase_invariant": false
+    },
+    {
+      "case": "nonnormal",
+      "dimension": 6,
+      "covariance_determinant": "3/4",
+      "phase_invariant": false
+    }
+  ],
+  "planted_false_implications": {
+    "restriction_equals_quotient": false,
+    "every_complex_contraction_phase_invariant": false,
+    "singular_boundary_is_strictly_positive": false,
+    "sum_preserves_unit_views": false
+  },
+  "native_complex_dimensions": {
+    "ambient": 1920,
+    "joint_quotient": 384,
+    "view": 256,
+    "common_pullback_max_rank": 128,
+    "joint_hidden_kernel": 1536
+  },
+  "owner_hashes": {
+    "explorations/conditional-build/joint-view-cover-2026-11-29.md": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+    "explorations/conditional-build/lc-positive-merge-2026-12-13.md": "9126334518e73ca8102282b14f03b3e20f690f442395d052e13cf0af46b6e5c0",
+    "explorations/conditional-build/boundary-steelmen-2026-12-14.md": "006c43e7c2a8f81a35003d65bcef3be3427159c07f0af741e6829c563f549a97",
+    "explorations/conditional-build/moving-view-current-2026-11-29.md": "d1f24bad638b5183b0108a9ec5bb7cde278bbcb3491ea8763b2ffe094d41ab55",
+    "lab/process/lc-quotient-merge-preregistration-2026-12-14.json": "ab2a5eb0b5663e6bc4c85108b700f54b88bc029d717ddfb3af867b5fab588a7d"
+  }
+}

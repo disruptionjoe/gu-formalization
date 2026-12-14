@@ -11260,6 +11260,45 @@
           "owner_ref": "explorations/conditional-build/boundary-steelmen-2026-12-14.md"
         }
       ]
+    },
+    {
+      "id": "lc-quotient-merge-2026-12-14",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+      "tested_statement": "ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q\u00b1, common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer UNDETERMINED.",
+      "signature": {
+        "object": "minimum-quotient norm adapter and covariance family for native q\u00b1",
+        "carrier": "complex E1920/kerO, Q384 and two S128-squared views",
+        "convention": "supplied auxiliary unit forms; inverse metric covariance, no physical norm adoption",
+        "class": "strictly positive finite coefficient quotient forms, K strict contraction",
+        "premises": [
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+          "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+          "lab/process/lc-quotient-merge-preregistration-2026-12-14.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+      "certificate_refs": [
+        "lab/process/lc-quotient-merge-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_quotient_merge_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+      "superseded_by": null,
+      "scope_note": "Nonabsorbed LC: finite quotient classification, not native physical merge. Common pullback, quotient minimum and summed forms distinct.",
+      "owner_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Action-derived current, physical pairing and admitted domain with same views",
+          "owner_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md"
+        }
+      ]
     }
   ]
 }

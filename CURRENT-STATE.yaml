@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 498b1302cad86a944c28349533c47b15fdf80d01
+revision_basis: 21c3511f97d4b66e86cdd3a3d3691e23d9d60bc1
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+lc_quotient_merge_2026_12_14:
+  status: ESTABLISHED_auxiliary_quotient_family_physical_transfer_UNDETERMINED
+  evidence: explorations/conditional-build/lc-quotient-merge-2026-12-14.md
+  actual_delta: "ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q\xB1\
+    , common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer\
+    \ UNDETERMINED."
+  next_condition: Ordinary B364 under existing selection. Positive-merge finite quotient family complete;
+    no arbitrary K variants. Same-action current/domain or solution-to-trace bridge remains required;
+    no capped exterior revival.
+  claim_ceiling: Auxiliary coefficient metric on Q384, not physical state, native energy or current; LC
+    not absorbed.
 boundary_steelmen_2026_12_14:
   status: ESTABLISHED_scoped_controls_native_transfer_UNDETERMINED
   evidence: explorations/conditional-build/boundary-steelmen-2026-12-14.md

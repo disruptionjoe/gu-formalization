@@ -816,6 +816,10 @@
     {
       "path": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
     }
   ],
   "supplemental_context_notes": [

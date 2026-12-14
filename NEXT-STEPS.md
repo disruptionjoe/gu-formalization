@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-14 — Native coefficient quotient merge
+
+[Result](explorations/conditional-build/lc-quotient-merge-2026-12-14.md): ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q±, common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer UNDETERMINED. 60 exact checks and four false-implication controls; T2 specialist review; forecast E .035. LC363->364, POSITIVE-MERGE1->2/24. Ordinary B364 next. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.
+
 ## 2026-12-14 — Boundary steelmen bounded wave
 
 [Result](explorations/conditional-build/boundary-steelmen-2026-12-14.md): ESTABLISHED complete finite extension criterion and native coefficient involution with complex rank128 visibility; RULED OUT local symplectic matching implying a nonzero global section in the fixed triangle class. Native physical transfer UNDETERMINED. 17 obligations: six covered by three exact tests, four reused, seven deferred/attached. 37 exact checks/replay and limited Lean; T1 review. Forecasts E/R/E .035/.015/.035. One directed wave counter363/LB228; LC363 next. No cell, ledger, SOURCE, priority, cap, bet or physical choice changed.
