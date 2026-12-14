@@ -1,0 +1,265 @@
+{
+  "basis_revision": "e7ae084ec29c5da7ed8b35f226487e96e4437c95",
+  "status": "PASS",
+  "checks": 30,
+  "check_names": [
+    "B J_B identity",
+    "rank128 projector idempotent",
+    "held switch involution",
+    "switch negates B",
+    "switch acts as minus identity on J_B image",
+    "joint O switch identity",
+    "native A0 left inverse",
+    "native A0 right inverse",
+    "identity switch positive control 1",
+    "identity switch positive control 2",
+    "identity switch positive control 3",
+    "identity switch positive control 4",
+    "first defect block is invertible Clifford unit",
+    "identity switch positive control 5",
+    "identity switch positive control 6",
+    "identity switch positive control 7",
+    "identity switch positive control 8",
+    "identity switch positive control 9",
+    "identity switch positive control 10",
+    "identity switch positive control 11",
+    "identity switch positive control 12",
+    "identity switch positive control 13",
+    "jump recovers negative twice projector",
+    "explicit nonzero J_B jump",
+    "jump on image J_B exact",
+    "transparent column projection",
+    "transparent dual row projection",
+    "cotangent flux preservation",
+    "q plus and minus coincide on transparent traces",
+    "no switched visibility on transparent traces"
+  ],
+  "principal_defects": [
+    {
+      "direction": 1,
+      "commutes": true,
+      "nonzero_blocks": 0,
+      "first_witness": null,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "direction": 2,
+      "commutes": true,
+      "nonzero_blocks": 0,
+      "first_witness": null,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "direction": 3,
+      "commutes": true,
+      "nonzero_blocks": 0,
+      "first_witness": null,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "direction": 4,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 48,
+        "coefficient": "-1/2",
+        "whole_block": [
+          [
+            48,
+            "-1/2"
+          ]
+        ]
+      },
+      "sha256": "2bf23d212bafb816dec1f3e85dc590f06e76e4c1cd66b94e7735e500bac4dd3e"
+    },
+    {
+      "direction": 5,
+      "commutes": false,
+      "nonzero_blocks": 173,
+      "first_witness": {
+        "block_row": 0,
+        "block_column": 4,
+        "clifford_mask": 48,
+        "coefficient": "1/48",
+        "whole_block": [
+          [
+            48,
+            "1/48"
+          ]
+        ]
+      },
+      "sha256": "a4fdd98900e61332fb2eedb1553d7bd2f33b45c86c355760c4a72eef1bb6fa69"
+    },
+    {
+      "direction": 6,
+      "commutes": false,
+      "nonzero_blocks": 173,
+      "first_witness": {
+        "block_row": 0,
+        "block_column": 4,
+        "clifford_mask": 80,
+        "coefficient": "-1/48",
+        "whole_block": [
+          [
+            80,
+            "-1/48"
+          ]
+        ]
+      },
+      "sha256": "a0a5de9b781ca3c1f3bfbc41ee777b1ec51886601d8ccbbbe637735f67fef472"
+    },
+    {
+      "direction": 7,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 160,
+        "coefficient": "1/2",
+        "whole_block": [
+          [
+            160,
+            "1/2"
+          ]
+        ]
+      },
+      "sha256": "b5d7f35799410970407c7908eb3fda07c1a90abbbffd2dcd210648bf6e7dfae6"
+    },
+    {
+      "direction": 8,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 288,
+        "coefficient": "1/6",
+        "whole_block": [
+          [
+            288,
+            "1/6"
+          ]
+        ]
+      },
+      "sha256": "bd93fe5e6bdf00827e83203dfeadb14301708462ec740852d3297e1ca886cbeb"
+    },
+    {
+      "direction": 9,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 544,
+        "coefficient": "1/12",
+        "whole_block": [
+          [
+            544,
+            "1/12"
+          ]
+        ]
+      },
+      "sha256": "8634355dcc12b6992c7a81f6c9c92858a47061dca5910a6753d2048124219bd6"
+    },
+    {
+      "direction": 10,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 1056,
+        "coefficient": "-1/2",
+        "whole_block": [
+          [
+            1056,
+            "-1/2"
+          ]
+        ]
+      },
+      "sha256": "0750ee7ce2f9adf70bf6eb1e86b4bdd658144654fa46adbf38f004cdbeb7b2ba"
+    },
+    {
+      "direction": 11,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 2080,
+        "coefficient": "-1/2",
+        "whole_block": [
+          [
+            2080,
+            "-1/2"
+          ]
+        ]
+      },
+      "sha256": "d7f118a004decdd33f9fc09e71a27b0540943a4dd4b6fca2f083716a55937be8"
+    },
+    {
+      "direction": 12,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 4128,
+        "coefficient": "-1/2",
+        "whole_block": [
+          [
+            4128,
+            "-1/2"
+          ]
+        ]
+      },
+      "sha256": "ffff6f8fbef065cbe5f94bf0be9d0c1cc4e9756ff91182dfca0504879b59bbd0"
+    },
+    {
+      "direction": 13,
+      "commutes": false,
+      "nonzero_blocks": 30,
+      "first_witness": {
+        "block_row": 5,
+        "block_column": 0,
+        "clifford_mask": 8224,
+        "coefficient": "-1/4",
+        "whole_block": [
+          [
+            8224,
+            "-1/4"
+          ]
+        ]
+      },
+      "sha256": "78a14bf730e96de85de4131a03286a7449461f6169738cbb8072ba69efb6278c"
+    }
+  ],
+  "all_principal_commute": false,
+  "trace_dimensions_complex": {
+    "column_full": 1920,
+    "projector_rank": 128,
+    "transparent_column": 1792,
+    "transparent_dual": 1792,
+    "transparent_pair": 3584,
+    "joint_pair_codimension": 256,
+    "new_visibility_on_transparent_traces": 0
+  },
+  "limits": [
+    "Sparse Clifford coefficients are exact on full E1920; no spectral truncation.",
+    "Source-free condition is for identical operator/coefficient trivialization across a noncharacteristic face.",
+    "No new interface action, datum, physical work or coupled domain supplied."
+  ],
+  "probe_sha256": "4234de3e828225551d2892024b8f3df953187ebb78815d17b34339b85c7b541d",
+  "dependencies": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "explorations/conditional-build/boundary-steelmen-2026-12-14.md": "006c43e7c2a8f81a35003d65bcef3be3427159c07f0af741e6829c563f549a97",
+    "explorations/conditional-build/native-boundary-extension-2026-12-14.md": "1eacfafabb709073646bbce9029310f93c2e0a36b4943c32388c32abd87183a5",
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md": "5916f4d106549fc1d50e938e143b42ee08f17a5a1e63a4fa97c3f51f384131e3",
+    "lab/process/native-switch-transmission-preregistration-2026-12-14.json": "990228f28978171df61bfc9291a4af7a785bca4104fa8eec167462363e6f30be"
+  }
+}

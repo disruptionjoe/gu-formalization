@@ -11338,6 +11338,46 @@
           "owner_ref": "explorations/conditional-build/native-boundary-extension-2026-12-14.md"
         }
       ]
+    },
+    {
+      "id": "native-switch-transmission-2026-12-14",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+      "tested_statement": "RULED OUT the held native J-lift as a universal D2 matter solution symmetry or arbitrary source-free same-system transmission. ESTABLISHED exact fibre principal defect and transparent intersection of complex dimension1792+1792; visibility gain zero there.",
+      "signature": {
+        "object": "native sign-switch principal defect and transparent trace intersection",
+        "carrier": "E1920 and independent density-dual rows on K95 Y14",
+        "convention": "fixed analytic bosonic coefficients, native density, noncharacteristic face, germs only",
+        "class": "held J-lift, analytic D2 matter jets, same-system noncharacteristic transmission",
+        "premises": [
+          "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+          "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+          "lab/process/native-switch-transmission-preregistration-2026-12-14.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+      "source_bridge_ref": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+      "certificate_refs": [
+        "lab/process/native-switch-transmission-certificates.json",
+        "Lean/GUFormalization/NativeSwitchTransmission.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_switch_transmission_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+      "superseded_by": null,
+      "scope_note": "Only held S tested. Base principal commute, all fibre principal fail; delta-free transmission forces fixed traces, no visibility gain. Not all interface laws or full coupled D2.",
+      "owner_ref": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "An authenticated transformed operator, owned interface interaction or independently motivated trace restriction",
+          "owner_ref": "explorations/conditional-build/native-switch-transmission-2026-12-14.md"
+        }
+      ]
     }
   ]
 }

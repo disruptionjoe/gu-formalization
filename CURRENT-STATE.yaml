@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 786c110f600ad051f7cc180457607ffe6c59a2dc
+revision_basis: 9cd0b5b32ca38e79f0dec01240a4127fb47c26f3
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+native_switch_transmission_2026_12_14:
+  status: RULED_OUT_held_switch_symmetry_ESTABLISHED_transparent_intersection
+  evidence: explorations/conditional-build/native-switch-transmission-2026-12-14.md
+  actual_delta: RULED OUT the held native J-lift as a universal D2 matter solution symmetry or arbitrary
+    source-free same-system transmission. ESTABLISHED exact fibre principal defect and transparent intersection
+    of complex dimension1792+1792; visibility gain zero there.
+  next_condition: Ordinary B366. Fixed switch test complete. No more sign variants; return to eligible
+    class-level selection unless an owned interface interaction, transformed operator or independently
+    motivated trace restriction supplies a discriminator. No capped exterior reopened.
+  claim_ceiling: Held S and same-operator noncharacteristic face only; other lifts, transformed operators,
+    interface interactions and full coupled system not excluded.
 native_boundary_extension_2026_12_14:
   status: ESTABLISHED_local_analytic_matter_trace_image_coupled_UNDETERMINED
   evidence: explorations/conditional-build/native-boundary-extension-2026-12-14.md

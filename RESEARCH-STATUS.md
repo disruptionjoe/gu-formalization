@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-14 — Native switch and source-free transmission
+
+[Result](explorations/conditional-build/native-switch-transmission-2026-12-14.md): RULED OUT the held native J-lift as a universal D2 matter solution symmetry or arbitrary source-free same-system transmission. ESTABLISHED exact fibre principal defect and transparent intersection of complex dimension1792+1792; visibility gain zero there. 30 exact checks; T1 two specialists and hostile review plus limited Lean; forecast R .035. B365->366/LB229->230; bets unchanged. Auxiliary form/flux preservation does not imply native solution symmetry or source-free transmission. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.
+
 ## 2026-12-14 — Native action-owned matter boundary extension
 
 [Result](explorations/conditional-build/native-boundary-extension-2026-12-14.md): ESTABLISHED local analytic trace-image extraction for action-owned D2 fixed-background matter: arbitrary values on one noncharacteristic face, forced normal jets and joint crossing-face compatibility. Full coupled D2 solution/trace domain UNDETERMINED. 24 exact checks; T2 specialist review; forecast E .035. B364->365/LB228->229; bets unchanged. One-face CK is reused, not a new theorem. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 229,
+      "runs": 230,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 365,
+    "count": 366,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10230,5 +10230,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED local analytic trace-image extraction for action-owned D2 fixed-background matter: arbitrary values on one noncharacteristic face, forced normal jets and joint crossing-face compatibility. Full coupled D2 solution/trace domain UNDETERMINED.",
     "effect": "B364->365, LB228->229. No scientific cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical choice change."
+  },
+  "native_switch_transmission_2026_12_14": {
+    "evidence": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+    "tier": "T1",
+    "actual_delta": "RULED OUT the held native J-lift as a universal D2 matter solution symmetry or arbitrary source-free same-system transmission. ESTABLISHED exact fibre principal defect and transparent intersection of complex dimension1792+1792; visibility gain zero there.",
+    "effect": "B365->366, LB229->230. No scientific cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical choice change."
   }
 }

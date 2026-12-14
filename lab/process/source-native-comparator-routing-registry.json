@@ -824,6 +824,10 @@
     {
       "path": "explorations/conditional-build/native-boundary-extension-2026-12-14.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
