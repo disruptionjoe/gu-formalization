@@ -1,0 +1,26 @@
+{
+  "id": "wedge-finite-feedback-2026-12-13",
+  "basis_revision": "2c692a2eb5e014edb6235836905c779b31c2a2ea",
+  "registered_at": "2026-12-14T01:11:58.031181+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "construction": "General closed Hilbert-space generator candidate L with singular approximate eigenvectors; finite state extension A(x,z)=(Lx+Bz,Cx+Dz), domain D(L) direct-sum C^m; C bounded for L graph norm, B bounded, D arbitrary. Conditional own-wedge frozen range multiplier on unrestricted R10 normal coordinates at fixed base Fourier mode. No physical Hilbert norm or D2 domain adopted.",
+  "tests": [
+    "Prove singular approximate eigenvalue persistence for arbitrary finite m, graph-bounded C, bounded B and arbitrary D. Verify weak convergence in graph space; do not assume L or A already generates a semigroup.",
+    "Construct normalized shrinking-support Fourier packets from each owned frozen multiplier eigenvalue; include actual native lower matrix through wedge-kernel-constraint. Prove weak-null and graph boundedness at each fixed spectral value.",
+    "Use approximate spectrum unbounded in the right half-plane to exclude any C0 semigroup bound on the declared same Hilbert state space; do not claim a finite-loss, physical, global or variable-coefficient extension.",
+    "Exact finite repeated-eigenvalue rank-nullity controls at m=1,2,3 and r=2,4,6 with arbitrary actuator; isolated-mode stabilizable control prevents overclaim that finite feedback never stabilizes anything. Limited Lean for finite residual identity, not the functional-analytic theorem.",
+    "Record native transfer obligations explicitly, including finite first-order phase realization, feedback continuity, domain and constraints. Independent two specialist and hostile reviews before acceptance."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "A stabilizing extension exists within the precisely declared hypothesis class; counterexample to the proposed obstruction.",
+    "RULED OUT": "Every extension in the declared class preserves the singular approximate values, excluding a C0 evolution bound when their real parts are unbounded.",
+    "UNDETERMINED": "An unproved spectral/graph-domain bridge prevents the general theorem or frozen application."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.1,
+    "RULED OUT": 0.7,
+    "UNDETERMINED": 0.2
+  },
+  "stop": "One conditional feedback class; no new domain, action, boundary, state law, cap reopening or regulator."
+}

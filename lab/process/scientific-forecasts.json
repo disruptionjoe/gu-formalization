@@ -1676,6 +1676,10 @@
     "d2-symbol-factor": {
       "description": "Formal leading D2 Schur coefficient",
       "reported_attempt_ids": []
+    },
+    "wedge-finite-feedback": {
+      "description": "Finite feedback obstruction in unrestricted frozen class",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7118,6 +7122,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local formal coefficient, not GU posterior"
+      }
+    },
+    {
+      "id": "wedge-finite-feedback-2026-12-13",
+      "kind": "prospective",
+      "requirement": "wedge-finite-feedback",
+      "attempt_id": "wedge-finite-feedback-2026-12-13",
+      "source": "lab/process/wedge-finite-feedback-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T01:11:58.031181+00:00",
+      "registered_at": "2026-12-14T01:11:58.031181+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Finite-dimensional graph-bounded feedback versus unrestricted frozen connection growth",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.7,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Finite feedback stabilizes the declared unrestricted frozen class",
+        "provenance": {
+          "type": "Pre-execution structural judgment",
+          "ref": "lab/process/wedge-finite-feedback-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Conditional feedback class, not GU posterior"
       }
     }
   ],
