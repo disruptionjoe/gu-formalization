@@ -11026,6 +11026,45 @@
           "owner_ref": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "wedge-finite-feedback-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md",
+      "tested_statement": "RULED OUT C0 evolution for any finite-dimensional graph-bounded feedback extension of the unrestricted frozen connection multiplier. Actual D2 feedback/domain membership UNDETERMINED; November pencil and kernel results reused.",
+      "signature": {
+        "object": "finite dynamic feedback preserving singular approximate spectrum",
+        "carrier": "closed unrestricted frozen normal multiplier plus arbitrary finite-dimensional state",
+        "convention": "auxiliary Hilbert graph topology, not physical energy",
+        "class": "product domain D(L) plus C^m, B bounded into H, C graph-bounded, arbitrary finite D",
+        "premises": [
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md",
+          "lab/process/wedge-finite-feedback-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/wedge-finite-feedback-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/wedge_finite_feedback_probe.py",
+        "Lean/GUFormalization/WedgeFiniteFeedback.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Standard compact-observation argument applied to frozen native growth; full D2 membership not proved and whole-fibre B/C can fail the assumptions.",
+      "owner_ref": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual coupled kinetic/domain realization and continuity of native metric actuation/readout",
+          "owner_ref": "explorations/conditional-build/wedge-finite-feedback-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

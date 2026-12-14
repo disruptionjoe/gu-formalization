@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: edc3f1a410a4496280e0ba694a31bc9ed7c2c3c5
+revision_basis: 249f912efa262109ac671640440b541d5c5799c1
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+wedge_finite_feedback_2026_12_13:
+  status: RULED_OUT_declared_feedback_class_D2_transfer_UNDETERMINED
+  evidence: explorations/conditional-build/wedge-finite-feedback-2026-12-13.md
+  actual_delta: RULED OUT C0 evolution for any finite-dimensional graph-bounded feedback extension of
+    the unrestricted frozen connection multiplier. Actual D2 feedback/domain membership UNDETERMINED;
+    November pencil and kernel results reused.
+  next_condition: Ordinary B358 eligible, LC359 unchanged. Do not repeat the owned Nov28 retained-pencil
+    or closed-time kernel results. Native transfer needs actual same-domain first-order coupling and B/C
+    continuity; no new domain or cap is authorized.
+  claim_ceiling: Unrestricted frozen L2 normal space and graph-bounded finite-state feedback only, not
+    actual D2 coupling, finite-loss bound or physical instability.
 d2_symbol_factor_2026_12_13:
   status: ESTABLISHED_symbol_factorization_native_realization_UNDETERMINED
   evidence: explorations/conditional-build/d2-symbol-factor-2026-12-13.md

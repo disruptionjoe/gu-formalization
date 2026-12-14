@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "checks": 56,
+  "check_names": [
+    "1/2 readout rank",
+    "1/2 retained dimension",
+    "1/2/0 exact embedded eigenvector",
+    "1/2 characteristic divisibility",
+    "1/4 readout rank",
+    "1/4 retained dimension",
+    "1/4/0 exact embedded eigenvector",
+    "1/4/1 exact embedded eigenvector",
+    "1/4/2 exact embedded eigenvector",
+    "1/4 characteristic divisibility",
+    "1/6 readout rank",
+    "1/6 retained dimension",
+    "1/6/0 exact embedded eigenvector",
+    "1/6/1 exact embedded eigenvector",
+    "1/6/2 exact embedded eigenvector",
+    "1/6/3 exact embedded eigenvector",
+    "1/6/4 exact embedded eigenvector",
+    "1/6 characteristic divisibility",
+    "2/2 readout rank",
+    "2/2 retained dimension",
+    "2/2 characteristic divisibility",
+    "2/4 readout rank",
+    "2/4 retained dimension",
+    "2/4/0 exact embedded eigenvector",
+    "2/4/1 exact embedded eigenvector",
+    "2/4 characteristic divisibility",
+    "2/6 readout rank",
+    "2/6 retained dimension",
+    "2/6/0 exact embedded eigenvector",
+    "2/6/1 exact embedded eigenvector",
+    "2/6/2 exact embedded eigenvector",
+    "2/6/3 exact embedded eigenvector",
+    "2/6 characteristic divisibility",
+    "3/2 readout rank",
+    "3/2 retained dimension",
+    "3/2 characteristic divisibility",
+    "3/4 readout rank",
+    "3/4 retained dimension",
+    "3/4/0 exact embedded eigenvector",
+    "3/4 characteristic divisibility",
+    "3/6 readout rank",
+    "3/6 retained dimension",
+    "3/6/0 exact embedded eigenvector",
+    "3/6/1 exact embedded eigenvector",
+    "3/6/2 exact embedded eigenvector",
+    "3/6 characteristic divisibility",
+    "isolated unstable mode can be stabilized",
+    "stable Jordan residual",
+    "normalized box packet residual exact",
+    "fixed eigenvalue residual tends zero",
+    "fixed bounded local observation vanishes",
+    "negative heat-symbol control",
+    "normal-space broad bump preserves norm exponent",
+    "whole-fibre readout grows",
+    "first derivative norm-square exponent",
+    "second derivative norm-square exponent"
+  ],
+  "finite_controls": [
+    {
+      "controller_dimension": 1,
+      "repeated_unstable_dimension": 2,
+      "readout_rank": 1,
+      "retained_eigenvectors": 1
+    },
+    {
+      "controller_dimension": 1,
+      "repeated_unstable_dimension": 4,
+      "readout_rank": 1,
+      "retained_eigenvectors": 3
+    },
+    {
+      "controller_dimension": 1,
+      "repeated_unstable_dimension": 6,
+      "readout_rank": 1,
+      "retained_eigenvectors": 5
+    },
+    {
+      "controller_dimension": 2,
+      "repeated_unstable_dimension": 2,
+      "readout_rank": 2,
+      "retained_eigenvectors": 0
+    },
+    {
+      "controller_dimension": 2,
+      "repeated_unstable_dimension": 4,
+      "readout_rank": 2,
+      "retained_eigenvectors": 2
+    },
+    {
+      "controller_dimension": 2,
+      "repeated_unstable_dimension": 6,
+      "readout_rank": 2,
+      "retained_eigenvectors": 4
+    },
+    {
+      "controller_dimension": 3,
+      "repeated_unstable_dimension": 2,
+      "readout_rank": 2,
+      "retained_eigenvectors": 0
+    },
+    {
+      "controller_dimension": 3,
+      "repeated_unstable_dimension": 4,
+      "readout_rank": 3,
+      "retained_eigenvectors": 1
+    },
+    {
+      "controller_dimension": 3,
+      "repeated_unstable_dimension": 6,
+      "readout_rank": 3,
+      "retained_eigenvectors": 3
+    }
+  ],
+  "packet_residual_squared": "eps**4/5 + 4*eps**2*rho**2/3",
+  "isolated_stabilized_polynomial": "z**2 + 2*z + 1",
+  "limits": [
+    "Finite algebra and scaling controls do not prove the Hilbert-space theorem; see written proof.",
+    "No native L matrix recomputation; Nov28 growth theorem reused with actual lower terms.",
+    "Actual D2 actuator/readout and domain do not automatically satisfy the hypotheses."
+  ],
+  "probe_sha256": "425b4a57262651b34e29825e087dc38beb203cd5f2c1da495096406705f04c59",
+  "dependencies": {
+    "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md": "40f3b6b6d4d65d0deaf500f79e988199cb9349ddadf7e95c5f20bb1922f9ec78",
+    "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "lab/process/wedge-finite-feedback-preregistration-2026-12-13.json": "8ad9ebdcd830ab6c78159f3f0d20857da208fe40059778d3759e326a761a9b95"
+  }
+}

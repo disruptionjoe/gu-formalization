@@ -21,6 +21,10 @@ Sections below are historical snapshots in file order.
 
 [Result](explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md): **ESTABLISHED** full frozen W2 generators and whole-box negative squared-trace bounds: first(-4884,-4883), returning(-6761,-6760). **UNDETERMINED** growth, full counts and imaginary-axis Jordan structure; equal-moment stable/unstable controls prevent a stability inference. Exact root/assembly replay, two specialists, hostile review, limited Lean moment lemma and gates passed. Forecast .585; counter356, bet1/24 active. No LB evidence, grade, ledger, SOURCE, cap, priority or choice change. Next ordinary B selection; further bet work needs a stronger spectral certificate on the same matrices.
 
+## 2026-12-13 — Finite feedback and unrestricted frozen growth
+
+[Result](explorations/conditional-build/wedge-finite-feedback-2026-12-13.md): **RULED OUT** C0 evolution restored by arbitrary finite-dimensional graph-bounded feedback on the declared unrestricted frozen connection space. **ESTABLISHED** singular approximate-spectrum persistence. **UNDETERMINED** actual D2 transfer: whole-fibre actuation/readout and coupled kinetic/domain maps need their own bridges. Reuses Nov28 retained-pencil and kernel results; no repeated inversion.56 exact checks, two specialists, hostile review, limited Lean. Forecast .14; counter358/LB224. No cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next ordinary B358; LC359 unchanged.
+
 ## 2026-12-13 — D2 mixed-block symbol factorization
 
 [Result](explorations/conditional-build/d2-symbol-factor-2026-12-13.md): **ESTABLISHED** general bilinear identity S6=-(q/2)B and native formal application, including a nonzero null source with zero Gram. Native radial moment is dr/r², unlike the fixed-T fourth-degree logarithmic moment.533 exact assertions and T2 independent review. **UNDETERMINED** actual regulator integral, finite-h inverse/domain and physical modes. Forecast .035; counter357/LB223. No cell, ledger, SOURCE, cap, bet, priority or physical-choice change. Next ordinary B remains eligible; LC359 unchanged.
