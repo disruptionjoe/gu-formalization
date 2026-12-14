@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 36337324f4223ef8cd0743259a8fa891826f4f20
+revision_basis: d9d27a27cf6471fefe2c7c42fef056af4c3bd916
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+d2_symbol_span_2026_12_14:
+  status: ESTABLISHED_native_span189_positive_balance_UNDETERMINED
+  evidence: explorations/conditional-build/d2-symbol-span-2026-12-14.md
+  actual_delta: 'ESTABLISHED exact simultaneous D2 leading-symbol span189: curvature210 quotient by21
+    wedge identities, native minor818918 mod1000003 attains the upper bound.189 prior test rows suffice.
+    Positive cancellation and finite coupling remain UNDETERMINED.'
+  next_condition: Ordinary B369. Native coefficient dimension complete; next discriminator is global sign/separation
+    or positive balanced-spanning criterion in this189-dimensional space. No additional rank samples or
+    regulator fitting; normal selection and LC cadence remain.
+  claim_ceiling: Leading D2 primitive metric symbol only; principal-null curvature quadratics not a nonlinear
+    action/topological classification. Span does not prove positive balance or physical-state realization.
 lc_field_witness_2026_12_14:
   status: ESTABLISHED_comparator_joint_witness_native_transfer_UNDETERMINED
   evidence: explorations/conditional-build/lc-field-witness-2026-12-14.md

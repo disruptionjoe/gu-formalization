@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 231,
+      "runs": 232,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 368,
+    "count": 369,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10248,5 +10248,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED derivative-bearing scalar strict-cone joint witness with positive canonical energy, represented state/current and separate trace laws. Supplied nonlocal admission and full-field readout are explicit costs; native K95 transfer UNDETERMINED.",
     "effect": "LC367->368, JOINT-WITNESS1->2/24. No LB counter, scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
+  },
+  "d2_symbol_span_2026_12_14": {
+    "evidence": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED exact simultaneous D2 leading-symbol span189: curvature210 quotient by21 wedge identities, native minor818918 mod1000003 attains the upper bound.189 prior test rows suffice. Positive cancellation and finite coupling remain UNDETERMINED.",
+    "effect": "B368->369, LB231->232. No scientific cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical choice change."
   }
 }

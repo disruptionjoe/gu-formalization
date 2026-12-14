@@ -840,6 +840,10 @@
     {
       "path": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
       "classification": "CONVENTIONAL_COMPARATOR"
+    },
+    {
+      "path": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

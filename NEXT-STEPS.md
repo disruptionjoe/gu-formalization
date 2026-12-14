@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-14 — Exact simultaneous D2 symbol span
+
+[Result](explorations/conditional-build/d2-symbol-span-2026-12-14.md): ESTABLISHED exact simultaneous D2 leading-symbol span189: curvature210 quotient by21 wedge identities, native minor818918 mod1000003 attains the upper bound.189 prior test rows suffice. Positive cancellation and finite coupling remain UNDETERMINED. Exact rank/kernel and native minor,126 scalar inheritance controls and independent wedge-kernel proof; T2 specialist review. Forecast E .365. B368->369/LB231->232; bets unchanged. No scientific matrix cell, ledger, SOURCE, grade, cap, priority or physical choice change.
+
 ## 2026-12-14 — Derivative-bearing LC joint witness
 
 [Result](explorations/conditional-build/lc-field-witness-2026-12-14.md): ESTABLISHED derivative-bearing scalar strict-cone joint witness with positive canonical energy, represented state/current and separate trace laws. Supplied nonlocal admission and full-field readout are explicit costs; native K95 transfer UNDETERMINED. 25 exact controls and5 planted failures; T2 specialist review. Known-answer forecast E .035. LC367->368, JOINT-WITNESS1->2/24. Ordinary B resumes. No scientific matrix cell, ledger, SOURCE, grade, cap, priority or physical choice change.

@@ -11456,6 +11456,44 @@
           "owner_ref": "explorations/conditional-build/lc-field-witness-2026-12-14.md"
         }
       ]
+    },
+    {
+      "id": "d2-symbol-span-2026-12-14",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+      "tested_statement": "ESTABLISHED exact simultaneous D2 leading-symbol span189: curvature210 quotient by21 wedge identities, native minor818918 mod1000003 attains the upper bound.189 prior test rows suffice. Positive cancellation and finite coupling remain UNDETERMINED.",
+      "signature": {
+        "object": "simultaneous D2 leading-symbol coefficient space",
+        "carrier": "algebraic curvature20, quadratic coefficients210, principal image189",
+        "convention": "eta, all covectors, unchanged native density, leading h",
+        "class": "real Lorentz fibre, same D2 primitive metric coefficient",
+        "premises": [
+          "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+          "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+          "lab/process/d2-symbol-span-preregistration-2026-12-14.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+      "certificate_refs": [
+        "lab/process/d2-symbol-span-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_symbol_span_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+      "superseded_by": null,
+      "scope_note": "Exact189 linear span and independent prior evaluation rows. No positive-cone/existence or nonlinear action-null claim.",
+      "owner_ref": "explorations/conditional-build/d2-symbol-span-2026-12-14.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Positive balance or fixed separating functional on full native coefficient image",
+          "owner_ref": "explorations/conditional-build/d2-symbol-span-2026-12-14.md"
+        }
+      ]
     }
   ]
 }
