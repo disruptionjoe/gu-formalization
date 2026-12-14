@@ -453,7 +453,7 @@
       "id": "BET-MASS-GAP",
       "question": "Does the curvature-square sector of the chimeric connection, after observation pullback, produce a gapped gauge sector (for example through the ad-valued one-form a) for some guessed action?",
       "target_row": "candidate new row: EXT-YM-MASS-GAP (lattice-observed gap; no proof exists)",
-      "external_context": "2026-11-25 evidence refresh: the Nov10 committee assessment and public Lean checks meet the tracking trigger for pure compact-simple four-dimensional Yang\u2013Mills existence. No mass gap or unique infinite-volume limit is established; quark-coupled QCD is outside this assessment. No native GU or Sp(32,32) transfer. SC-META-53 compact shielding still needs a source-compatible positive physical reduction and identification with the Wilson-limit theory. Existing bet result and accounting unchanged.",
+      "external_context": "2026-11-25 evidence refresh: the Nov10 committee assessment and public Lean checks meet the tracking trigger for pure compact-simple four-dimensional Yang–Mills existence. No mass gap or unique infinite-volume limit is established; quark-coupled QCD is outside this assessment. No native GU or Sp(32,32) transfer. SC-META-53 compact shielding still needs a source-compatible positive physical reduction and identification with the Wilson-limit theory. Existing bet result and accounting unchanged.",
       "kill_criterion": "Within the time box, the reduced quadratic operator has massless gauge modes for every guessed action tried, with the reduction typed (contraction, not projection).",
       "status": "time_box_exhausted",
       "runs_used": 24,
@@ -862,7 +862,7 @@
                                       "last_run_date": "2026-11-28",
                                       "prior_cw_domain_summary": {
                                         "status": "active_with_conditional_CW_domain_result",
-                                        "actual_delta": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa\u00b2/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
+                                        "actual_delta": "The actual selected frozen K95 quadratic interaction excludes C2 two-sided tempered complete-history maps with ordinary Fourier-local L2 traces, even for packets inside the observed-Lorentz core. A future-only prescription survives but is not invariant under the actual time-reflecting Theta when arbitrary decays are retained. The branch-complete core N>kappa²/4 has zero classical modal mass kernel and zero spectral infimum; strict all-field nonlinear core support fails, with a regular nonresonant forced response retained.",
                                         "evidence": [
                                           "explorations/conditional-build/bet-mass-gap-cw-symmetry-domain-2026-11-27.md",
                                           "lab/process/bet-mass-gap-cw-symmetry-domain.json",
@@ -982,7 +982,7 @@
             "previous_result_ref": "explorations/conditional-build/bet-cosmology-tensor-taylor-2026-12-08.md",
             "prior_result": {
               "status": "accepted_internal_T2",
-              "actual_delta": "ESTABLISHED2275/8 |epsilon|\u00b3 tensor propagation error from the owned background bound; same leading model and fixed interval.",
+              "actual_delta": "ESTABLISHED2275/8 |epsilon|³ tensor propagation error from the owned background bound; same leading model and fixed interval.",
               "source_bridge": {
                 "status": "conditional",
                 "reason": "Same owned leading reduced action; omitted14D terms, calibrated physical units and full waveform asymptotics not supplied."
@@ -999,7 +999,7 @@
               "next": "Full reduced tensor Taylor residual or long-time domain and omitted14D bounds remain separate; no automatic repeated LC slot.",
               "prior_result": {
                 "status": "accepted_internal_T2",
-                "actual_delta": "ESTABLISHED a35/4 times |epsilon|\u00b3 finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
+                "actual_delta": "ESTABLISHED a35/4 times |epsilon|³ finite-time remainder bound in the declared homogeneous reduced model; omitted14D and tensor remainders remain UNDETERMINED.",
                 "source_bridge": {
                   "status": "conditional",
                   "reason": "Owned leading reduced homogeneous action only; omitted14D terms not bounded."
@@ -1050,7 +1050,7 @@
                     "next": "Conditional reduced scalaron growth survives clock gauge; no native quotient inference.",
                     "prior_result": {
                       "status": "accepted_internal_T1",
-                      "actual_delta": "Both specified de Sitter local broadband factors B=D\u00b2+pD+k\u00b2+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g\u00b2+19g\u221222)<\u221212/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
+                      "actual_delta": "Both specified de Sitter local broadband factors B=D²+pD+k²+r fail smooth continuation under the same-action pure-growing homogeneous scalaron at amplitude order2. The native mismatch3(7g²+19g−22)<−12/7; g=1/2 logarithmic resonance also fails. Exact de Sitter and out-of-class admissions remain open.",
                       "source_bridge": {
                         "status": "conditional",
                         "reason": "Repository K95 leading wedge and positive-reference reduction are not selected physical SOURCE dynamics. Native matter, physical state/norm and detector transfer remain open."
@@ -1071,7 +1071,7 @@
                       "scientific_matrix_or_ledger_effect": "none; nonabsorbed LC evidence",
                       "prior_result": {
                         "status": "accepted_internal_T1",
-                        "actual_delta": "The Q=12/tau\u00b2 massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a\u00b2/(56alpha)>0 realizes it algebraically but is not source-supplied.",
+                        "actual_delta": "The Q=12/tau² massive coefficient control has no positive-reference on-shell vacuum/nonnegative dust-radiation realization: NEC rigidity forces vacuum de Sitter and q>=2912/235>12. Additional constant vacuum stress kappa rhoV=c/2-3a²/(56alpha)>0 realizes it algebraically but is not source-supplied.",
                         "source_bridge": {
                           "status": "conditional",
                           "reason": "Neither reduction/reference nor source-native matter map is selected."
@@ -1190,7 +1190,7 @@
                                     ],
                                     "prior_wedge_growth_result": {
                                       "status": "active_with_conditional_wedge_growth_result",
-                                      "actual_delta": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s\u00b2|/H\u00b2=(13068/3995)m1\u00b2/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
+                                      "actual_delta": "In the reviewed leading local4D positive-reference wedge reduction, chi=|m_s²|/H²=(13068/3995)m1²/(m0m2), so0<r/H<=0.849699738493; every rate in this exact interval occurs. Slow growth requires reference spread, not largekappa. The admitted mode correlates expansion with the f(R) response coefficient. Signed finite references can make the scalar stable or cancel the leading quadratic term, but freely select the three moments. Trace-only rotation leaves the native shape-volume burden; no physical prescription or cosmology is selected.",
                                       "evidence": [
                                         "explorations/conditional-build/bet-cosmology-wedge-growth-2026-11-27.md",
                                         "lab/process/bet-cosmology-wedge-growth.json",
@@ -1376,7 +1376,7 @@
                                     "bet_wide_verdict": "none; empirical CMB-calibrated success/kill criteria not met",
                                     "prior_nonlinear_roll_result": {
                                       "status": "active_with_conditional_nonlinear_roll_result",
-                                      "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t\u2192a/(36b), RJ/t\u00b2\u2192a\u00b2/(108b\u00b2), and w_kin\u2192\u22121 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
+                                      "actual_delta": "Across the owned positive-reference leading4D wedge class, the lower expanding scalar growing cone reaches F=0 in finite Jordan time with finite geometric data. The upper cone has HJ/t→a/(36b), RJ/t²→a²/(108b²), and w_kin→−1 from below despite unbounded curvature. Exact de Sitter and its stable separatrix survive; no physical dark-energy identification follows.",
                                       "evidence": [
                                         "explorations/conditional-build/bet-cosmology-nonlinear-roll-2026-11-28.md",
                                         "lab/process/bet-cosmology-nonlinear-roll.json",
@@ -1417,7 +1417,7 @@
       "curved_slices_2026_12_04": {
         "evidence": "explorations/conditional-build/bet-cosmology-curved-slices-2026-12-04.md",
         "actual_delta": "ESTABLISHED curved-FLRW constraint propagation and constant-F classification in the same leading action; curved de Sitter slicings are not new local vacua.",
-        "scope": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a\u00b2>0, F>0."
+        "scope": "Owned positive-reference leading action, homogeneous isotropic metrics with constant spatial curvature k=0,+1,-1; a,b,c>0, D=4bc-a²>0, F>0."
       },
       "priority_dispatch": {
         "authority": "joe_direct_chat_2026_12_04_go_priority_reconciliation",
@@ -1507,7 +1507,7 @@
       "forecast_timing": "Register per-test forecast before scientific computation; opening this process record is not a scored scientific test.",
       "documentary_clarification_2026_12_11": {
         "ref": "lab/process/interpretive-ideas-triage-2026-12-11.md",
-        "effect": "Reuse joint-view-cover sections5\u20136: triangle fully specified, chordal theorem needs all specified clique blocks positive. Type embedded restriction versus coordinate completion versus pushout before any computation; no native empirical contextuality model inferred.",
+        "effect": "Reuse joint-view-cover sections5–6: triangle fully specified, chordal theorem needs all specified clique blocks positive. Type embedded restriction versus coordinate completion versus pushout before any computation; no native empirical contextuality model inferred.",
         "scientific_credit": 0,
         "criteria_change": "none; existing question, first discriminator and kill retained"
       }
@@ -1535,12 +1535,31 @@
       "why_lane_C": "Background dependence of lower-order growth is a mechanism hypothesis on an existing conditional candidate. The full frozen comparison is not a necessity theorem for class C or a physical stability test.",
       "speculative_scope": "SPECULATIVE; zero adopted physical choices. Structural negative principal directions are a separate obstruction and are not removed by a favorable lower-order frozen spectrum. The earlier rate about0.735 belongs to its own operator/background and is not transplanted here. W2 is not D2 or the printed equation.",
       "status": "active",
-      "runs_used": 0,
+      "runs_used": 1,
       "zero_delta_streak": 0,
       "time_box_runs": 24,
       "authorized_by": "joe_direct_chat_2026_12_11_yes_fill_third_slot_preserve_active_bets; remaining third slot from Joe2026-12-11 LC-refill authorization",
       "registration_ref": "lab/process/discovery-bets.json#BET-TWO-SHEET-FERMION",
-      "result": {},
+      "result": {
+        "status": "accepted_internal_T1_UNDETERMINED",
+        "actual_delta": "ESTABLISHED complete frozen W2 fermion assembly and negative squared-trace enclosures on both h1/12 root boxes. Growth comparison, full counts and imaginary-axis Jordan structure UNDETERMINED.",
+        "evidence": [
+          "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+          "lab/process/lc-two-sheet-trace-certificates.json"
+        ],
+        "remaining_runs": 23,
+        "new_action_variants_this_run": 0,
+        "guessed_action_variants": 0,
+        "bet_wide_verdict": "UNDETERMINED; trace sufficient criterion fails on both boxes, no kill",
+        "last_run_date": "2026-12-13",
+        "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC diagnostic not absorbed into lane B",
+        "next": "Do not repeat first-two-moment test or tune another frame. Reuse full assembly for a certified spectral enclosure/exact invariant block on these same root boxes. Ordinary B356 now resumes.",
+        "source_bridge": {
+          "status": "conditional",
+          "reason": "Frozen frame ODE is not an authenticated invariant sector of the coupled PDE; current/domain/backreaction bridge remains unprovided."
+        },
+        "kill_review": "Positive real-part eigenvalue not certified on either sheet. Negative squared trace is inconclusive for growth; keep bet active."
+      },
       "forecast_timing": "Registration is process only, not a scientific test or scored forecast. Register each actual test and its criteria before assembly or spectral computation.",
       "routing_note": "SPECULATIVE lane C; source-native comparator routing applies. No SOURCE claim, no lane-B absorption without re-derivation, no cap reset and no reopening of stationary continuation or D2 exterior.",
       "selection_record": {

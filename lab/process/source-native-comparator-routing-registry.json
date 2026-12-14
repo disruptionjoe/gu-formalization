@@ -780,6 +780,10 @@
     {
       "path": "explorations/conditional-build/d2-schur-leading-2026-12-13.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

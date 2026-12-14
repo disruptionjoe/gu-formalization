@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-13 — LC two-sheet full fermion trace test
+
+[Result](explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md): **ESTABLISHED** full frozen W2 generators and whole-box negative squared-trace bounds: first(-4884,-4883), returning(-6761,-6760). **UNDETERMINED** growth, full counts and imaginary-axis Jordan structure; equal-moment stable/unstable controls prevent a stability inference. Exact root/assembly replay, two specialists, hostile review, limited Lean moment lemma and gates passed. Forecast .585; counter356, bet1/24 active. No LB evidence, grade, ledger, SOURCE, cap, priority or choice change. Next ordinary B selection; further bet work needs a stronger spectral certificate on the same matrices.
+
 ## 2026-12-13 — D2 formal leading Schur coefficient
 
 [Result](explorations/conditional-build/d2-schur-leading-2026-12-13.md): **ESTABLISHED** local order-h degree-six weak coefficient from native mixed symbol and inverse mass: p11 witness1/288. Frozen off-section matrices rank6, section controls zero.218 exact assertions and T2 specialist review. **UNDETERMINED** actual fibre integral, boundary-compatible inverse and finite-h mode count. Forecast .105; counter355/LB222. No cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next: LC due, most remaining time box; no physical inference from formal degree.

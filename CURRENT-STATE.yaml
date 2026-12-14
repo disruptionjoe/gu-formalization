@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 67586f42949489211e5fb3bab039ccfd520db5f9
+revision_basis: 386c3505610aed71f401539a04e6747b91b1906f
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -381,6 +381,15 @@ program_focus:
       instead of silently adopting them.
     current_view: lab/process/source-action-opportunity-register-2026-11-25.json#research_track_view
     effect_receipt: lab/process/two-track-adoption-2026-11-27.json
+lc_two_sheet_trace_2026_12_13:
+  status: UNDETERMINED_growth_ESTABLISHED_full_assembly_and_trace_bounds
+  evidence: explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md
+  actual_delta: ESTABLISHED complete frozen W2 fermion assembly and negative squared-trace enclosures
+    on both h1/12 root boxes. Growth comparison, full counts and imaginary-axis Jordan structure UNDETERMINED.
+  next_condition: Ordinary B356 selection. Further two-sheet work requires a stronger spectral certificate
+    on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
+  claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
+    PDE stability, SOURCE or lane-B import.
 d2_schur_leading_2026_12_13:
   status: ESTABLISHED_formal_sixth_coefficient_native_realization_UNDETERMINED
   evidence: explorations/conditional-build/d2-schur-leading-2026-12-13.md

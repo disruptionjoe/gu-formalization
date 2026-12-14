@@ -10953,6 +10953,43 @@
           "owner_ref": "explorations/conditional-build/d2-schur-leading-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "lc-two-sheet-trace-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+      "tested_statement": "ESTABLISHED complete frozen W2 fermion assembly and negative squared-trace enclosures on both h1/12 root boxes. Growth comparison, full counts and imaginary-axis Jordan structure UNDETERMINED.",
+      "signature": {
+        "object": "full frozen W2 two-sheet fermion time generators",
+        "carrier": "full15x128 original complex coefficient carrier at two h1/12 boxes",
+        "convention": "inherited rational Nomizu frame, xi3=-1, all lower spin/form terms, no R/F spectrum substitution",
+        "class": "SPECULATIVE frozen ODE only, whole-root-box trace uncertainty",
+        "premises": [
+          "lab/process/lc-two-sheet-trace-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_UNDETERMINED",
+      "status_ref": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/lc-two-sheet-trace-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_two_sheet_trace_probe.py",
+        "Lean/GUFormalization/TwoSheetTrace.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Assembly reusable; negative trace square does not decide growth. Full spectral enclosure missing; no lane-B evidence.",
+      "owner_ref": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Certified positive-real eigenvalue enclosures or exact invariant blocks on the same roots",
+          "owner_ref": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md"
+        }
+      ]
     }
   ]
 }
