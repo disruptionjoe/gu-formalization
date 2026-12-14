@@ -1704,6 +1704,18 @@
     "quick-connections-merge": {
       "description": "What does fixed conservative dynamics do to an existing static positive-merge family?",
       "reported_attempt_ids": []
+    },
+    "boundary-steelmen-residual": {
+      "description": "Does the quotient boundary residual give a complete finite linear extension criterion, with a distinct uniqueness kernel?",
+      "reported_attempt_ids": []
+    },
+    "boundary-steelmen-holonomy": {
+      "description": "Do local symplectic matching relations guarantee a nonzero global section?",
+      "reported_attempt_ids": []
+    },
+    "boundary-steelmen-switch": {
+      "description": "Can a form-preserving native coefficient involution reveal a hidden q+ component?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7398,6 +7410,114 @@
         },
         "timing": "pre-execution",
         "odds_scope": "existing G(x)=[[1,0,x],[0,1,0],[x,0,1]], -1<=x<=1, static real forms; fixed rotation L13 and fixed diagonal(1,0,-1) controls. Generic quotient criterion N invariant. No native dynamics adoption."
+      }
+    },
+    {
+      "id": "boundary-steelmen-residual-2026-12-14",
+      "kind": "prospective",
+      "requirement": "boundary-steelmen-residual",
+      "attempt_id": "boundary-steelmen-residual-2026-12-14",
+      "source": "lab/process/boundary-steelmen-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T12:36:53.513022+00:00",
+      "registered_at": "2026-12-14T12:36:53.513022+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the quotient boundary residual give a complete finite linear extension criterion, with a distinct uniqueness kernel?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the quotient boundary residual give a complete finite linear extension criterion, with a distinct uniqueness kernel?",
+        "provenance": {
+          "type": "Pre-execution verification judgment; elementary strategy reasoned",
+          "ref": "lab/process/boundary-steelmen-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "A:X->E, T:X->B finite real linear; Ax=0. Fixed X=R4, A=(0,0,1,0), T rows (1,0,0,0),(0,1,0,0),(1,1,0,0),(1,-1,0,0); W rows (-1,-1,1,0),(-1,1,0,1). Incomplete residual W first row, b=(0,0,0,1)."
+      }
+    },
+    {
+      "id": "boundary-steelmen-holonomy-2026-12-14",
+      "kind": "prospective",
+      "requirement": "boundary-steelmen-holonomy",
+      "attempt_id": "boundary-steelmen-holonomy-2026-12-14",
+      "source": "lab/process/boundary-steelmen-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T12:36:53.513022+00:00",
+      "registered_at": "2026-12-14T12:36:53.513022+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Do local symplectic matching relations guarantee a nonzero global section?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.9,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do local symplectic matching relations guarantee a nonzero global section?",
+        "provenance": {
+          "type": "Pre-execution verification judgment; elementary strategy reasoned",
+          "ref": "lab/process/boundary-steelmen-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Oriented triangle with R=[[0,-1],[1,0]], transports R,R,I; separate R,R,-I control. Reverse transport inverse. Root holonomy fixed space, not H1. Auxiliary indefinite form only for sign nonselection."
+      }
+    },
+    {
+      "id": "boundary-steelmen-switch-2026-12-14",
+      "kind": "prospective",
+      "requirement": "boundary-steelmen-switch",
+      "attempt_id": "boundary-steelmen-switch-2026-12-14",
+      "source": "lab/process/boundary-steelmen-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T12:36:53.513022+00:00",
+      "registered_at": "2026-12-14T12:36:53.513022+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Can a form-preserving native coefficient involution reveal a hidden q+ component?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can a form-preserving native coefficient involution reveal a hidden q+ component?",
+        "provenance": {
+          "type": "Pre-execution verification judgment; elementary strategy reasoned",
+          "ref": "lab/process/boundary-steelmen-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Owned E1920, O=(F,A,B):E->S128^3, right inverse J with OJ=I from joint-view-cover. D=diag(I,I,-I); S=I+J(D-I)O. Auxiliary O†O only; q+=(F,A+B). No native dynamical or physical symmetry claim."
       }
     }
   ],

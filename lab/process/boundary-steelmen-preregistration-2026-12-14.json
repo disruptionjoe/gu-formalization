@@ -1,0 +1,57 @@
+{
+  "id": "boundary-steelmen-2026-12-14",
+  "basis_revision": "cced70a5294032bb42b3c44ab484091a2c1e85b6",
+  "registered_at": "2026-12-14T12:36:53.513022+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "tests": [
+    {
+      "id": "residual",
+      "question": "Does the quotient boundary residual give a complete finite linear extension criterion, with a distinct uniqueness kernel?",
+      "scope": "A:X->E, T:X->B finite real linear; Ax=0. Fixed X=R4, A=(0,0,1,0), T rows (1,0,0,0),(0,1,0,0),(1,1,0,0),(1,-1,0,0); W rows (-1,-1,1,0),(-1,1,0,1). Incomplete residual W first row, b=(0,0,0,1).",
+      "criteria": {
+        "ESTABLISHED": "Complete stated identity with exact controls and scope",
+        "RULED OUT": "Proposed identity fails with exact counterexample",
+        "UNDETERMINED": "Named map or proof obligation unavailable"
+      },
+      "forecast": {
+        "ESTABLISHED": 0.85,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.1
+      }
+    },
+    {
+      "id": "holonomy",
+      "question": "Do local symplectic matching relations guarantee a nonzero global section?",
+      "scope": "Oriented triangle with R=[[0,-1],[1,0]], transports R,R,I; separate R,R,-I control. Reverse transport inverse. Root holonomy fixed space, not H1. Auxiliary indefinite form only for sign nonselection.",
+      "criteria": {
+        "ESTABLISHED": "Universal nonzero-section implication holds",
+        "RULED OUT": "Universal implication fails in fixed triangle; identify both fixed spaces",
+        "UNDETERMINED": "Named map or proof obligation unavailable"
+      },
+      "forecast": {
+        "ESTABLISHED": 0.05,
+        "RULED OUT": 0.9,
+        "UNDETERMINED": 0.05
+      }
+    },
+    {
+      "id": "switch",
+      "question": "Can a form-preserving native coefficient involution reveal a hidden q+ component?",
+      "scope": "Owned E1920, O=(F,A,B):E->S128^3, right inverse J with OJ=I from joint-view-cover. D=diag(I,I,-I); S=I+J(D-I)O. Auxiliary O\u2020O only; q+=(F,A+B). No native dynamical or physical symmetry claim.",
+      "criteria": {
+        "ESTABLISHED": "Complete stated identity with exact controls and scope",
+        "RULED OUT": "Proposed identity fails with exact counterexample",
+        "UNDETERMINED": "Named map or proof obligation unavailable"
+      },
+      "forecast": {
+        "ESTABLISHED": 0.85,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.1
+      }
+    }
+  ],
+  "forecast_scope": "Verification judgments after elementary strategy reasoned; not blind discovery probabilities or GU odds.",
+  "stop": "One bounded wave. Existing holonomy and toy switch results reused; no native solution-domain completion or new realization.",
+  "portfolio_check": "Cover each of five steelmen by distinct test obligations with owner/duplicate check, impact/difficulty and next prerequisite; no claim to enumerate every imaginable test."
+}
