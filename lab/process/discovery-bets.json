@@ -1534,31 +1534,51 @@
       "lane_B_rederivation": "Prove the same W2 operator/background map and a domain on which the frozen calculation transfers to actual coupled solution evolution, including metric/connection backreaction, conserved current and boundary control; then quantify a structural C95 subfamily and its P1/P2/P3 hosting bridge under normal B review. No frozen rate, stationary Jacobian or coefficient readout moves a matrix or ledger row by itself.",
       "why_lane_C": "Background dependence of lower-order growth is a mechanism hypothesis on an existing conditional candidate. The full frozen comparison is not a necessity theorem for class C or a physical stability test.",
       "speculative_scope": "SPECULATIVE; zero adopted physical choices. Structural negative principal directions are a separate obstruction and are not removed by a favorable lower-order frozen spectrum. The earlier rate about0.735 belongs to its own operator/background and is not transplanted here. W2 is not D2 or the printed equation.",
-      "status": "active",
-      "runs_used": 1,
+      "status": "killed",
+      "runs_used": 2,
       "zero_delta_streak": 0,
       "time_box_runs": 24,
       "authorized_by": "joe_direct_chat_2026_12_11_yes_fill_third_slot_preserve_active_bets; remaining third slot from Joe2026-12-11 LC-refill authorization",
       "registration_ref": "lab/process/discovery-bets.json#BET-TWO-SHEET-FERMION",
       "result": {
-        "status": "accepted_internal_T1_UNDETERMINED",
-        "actual_delta": "ESTABLISHED complete frozen W2 fermion assembly and negative squared-trace enclosures on both h1/12 root boxes. Growth comparison, full counts and imaginary-axis Jordan structure UNDETERMINED.",
+        "status": "accepted_internal_T1",
+        "actual_delta": "ESTABLISHED four algebraic eigenvalues in a positive-real rectangle throughout each full W2 root box. RULED OUT removing frozen growth by switching these two sheets; coupled PDE and D2 transfer UNDETERMINED.",
         "evidence": [
-          "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
-          "lab/process/lc-two-sheet-trace-certificates.json"
+          "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md",
+          "lab/process/lc-two-sheet-spectrum-certificates.json"
         ],
-        "remaining_runs": 23,
+        "remaining_runs": 22,
         "new_action_variants_this_run": 0,
         "guessed_action_variants": 0,
-        "bet_wide_verdict": "UNDETERMINED; trace sufficient criterion fails on both boxes, no kill",
+        "bet_wide_verdict": "RULED OUT frozen two-background growth-removal mechanism only",
         "last_run_date": "2026-12-13",
-        "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC diagnostic not absorbed into lane B",
-        "next": "Do not repeat first-two-moment test or tune another frame. Reuse full assembly for a certified spectral enclosure/exact invariant block on these same root boxes. Ordinary B356 now resumes.",
+        "scientific_matrix_or_ledger_effect": "none; lane C not absorbed into lane B",
+        "next": "Frozen switch test closed; no third background or additional frame. Native relevance requires same-construction coupled PDE/domain/admission bridge. Ordinary B360 next; two other active bets unchanged.",
+        "kill_review": "Existing criterion met: each complete stationary root box has a certified positive-real eigenvalue cluster. No complete growth count or coupled stability claim.",
         "source_bridge": {
           "status": "conditional",
-          "reason": "Frozen frame ODE is not an authenticated invariant sector of the coupled PDE; current/domain/backreaction bridge remains unprovided."
+          "reason": "Frozen W2 ODE is not an authenticated invariant coupled PDE sector, D2 or SOURCE."
         },
-        "kill_review": "Positive real-part eigenvalue not certified on either sheet. Negative squared trace is inconclusive for growth; keep bet active."
+        "prior_result": {
+          "status": "accepted_internal_T1_UNDETERMINED",
+          "actual_delta": "ESTABLISHED complete frozen W2 fermion assembly and negative squared-trace enclosures on both h1/12 root boxes. Growth comparison, full counts and imaginary-axis Jordan structure UNDETERMINED.",
+          "evidence": [
+            "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+            "lab/process/lc-two-sheet-trace-certificates.json"
+          ],
+          "remaining_runs": 23,
+          "new_action_variants_this_run": 0,
+          "guessed_action_variants": 0,
+          "bet_wide_verdict": "UNDETERMINED; trace sufficient criterion fails on both boxes, no kill",
+          "last_run_date": "2026-12-13",
+          "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC diagnostic not absorbed into lane B",
+          "next": "Do not repeat first-two-moment test or tune another frame. Reuse full assembly for a certified spectral enclosure/exact invariant block on these same root boxes. Ordinary B356 now resumes.",
+          "source_bridge": {
+            "status": "conditional",
+            "reason": "Frozen frame ODE is not an authenticated invariant sector of the coupled PDE; current/domain/backreaction bridge remains unprovided."
+          },
+          "kill_review": "Positive real-part eigenvalue not certified on either sheet. Negative squared trace is inconclusive for growth; keep bet active."
+        }
       },
       "forecast_timing": "Registration is process only, not a scientific test or scored forecast. Register each actual test and its criteria before assembly or spectral computation.",
       "routing_note": "SPECULATIVE lane C; source-native comparator routing applies. No SOURCE claim, no lane-B absorption without re-derivation, no cap reset and no reopening of stationary continuation or D2 exterior.",

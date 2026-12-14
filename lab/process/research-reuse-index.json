@@ -11104,6 +11104,44 @@
           "owner_ref": "explorations/conditional-build/wedge-moment-feedback-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "lc-two-sheet-spectrum-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md",
+      "tested_statement": "ESTABLISHED four algebraic eigenvalues in a positive-real rectangle throughout each full W2 root box. RULED OUT removing frozen growth by switching these two sheets; coupled PDE and D2 transfer UNDETERMINED.",
+      "signature": {
+        "object": "full frozen W2 two-sheet spectral clusters",
+        "carrier": "complex1920, original fifteen slots, two h1/12 stationary boxes",
+        "convention": "W2 SE=-1/2 Nomizu frame xi3=-1; exact dyadic/Arb certificate",
+        "class": "SPECULATIVE frozen ODE, not D2 or invariant coupled PDE sector",
+        "premises": [
+          "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md",
+          "lab/process/lc-two-sheet-spectrum-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/lc-two-sheet-spectrum-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_two_sheet_spectrum_probe.py",
+        "Lean/GUFormalization/TwoSheetSpectrum.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Full-carrier spectral existence across root boxes; numerical proposals validated exactly. No complete growth count or physical transfer.",
+      "owner_ref": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Coupled PDE and physical admitted-domain bridge",
+          "owner_ref": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

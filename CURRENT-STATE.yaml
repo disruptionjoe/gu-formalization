@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 73ca7475b18a26a2f19bfb6298611d5a50c3ee3f
+revision_basis: 331862e732cb4a7bdee85387322fc32567ae1742
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+lc_two_sheet_spectrum_2026_12_13:
+  status: RULED_OUT_frozen_two_sheet_growth_removal
+  evidence: explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md
+  actual_delta: ESTABLISHED four algebraic eigenvalues in a positive-real rectangle throughout each full
+    W2 root box. RULED OUT removing frozen growth by switching these two sheets; coupled PDE and D2 transfer
+    UNDETERMINED.
+  next_condition: Ordinary B360 under existing selection; native relevance needs a same-construction coupled
+    PDE and admitted-domain bridge. Two remaining active LC bets unchanged; no refill while active set
+    nonempty.
+  claim_ceiling: Both full frozen W2 boxes only; four is algebraic count in each rectangle, not distinct
+    modes, maximal rates or full growth count.
 wedge_moment_feedback_2026_12_13:
   status: RULED_OUT_frozen_moment_suppression_native_transfer_UNDETERMINED
   evidence: explorations/conditional-build/wedge-moment-feedback-2026-12-13.md

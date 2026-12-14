@@ -20,6 +20,10 @@ matrix or bet file. The retired follow-through chain and banner stack are kept a
 
 [Result](explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md): **ESTABLISHED** full frozen W2 generators and whole-box negative squared-trace bounds: first(-4884,-4883), returning(-6761,-6760). **UNDETERMINED** growth, full counts and imaginary-axis Jordan structure; equal-moment stable/unstable controls prevent a stability inference. Exact root/assembly replay, two specialists, hostile review, limited Lean moment lemma and gates passed. Forecast .585; counter356, bet1/24 active. No LB evidence, grade, ledger, SOURCE, cap, priority or choice change. Next ordinary B selection; further bet work needs a stronger spectral certificate on the same matrices.
 
+## 2026-12-13 — Both frozen W2 sheets grow
+
+[Result](explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md): **ESTABLISHED** a positive-real spectral rectangle containing four eigenvalues with algebraic multiplicity on each complete stationary root box. **RULED OUT** removing frozen growth by switching these two backgrounds. **UNDETERMINED** coupled PDE, D2 transfer and full growth counts.136 checks, exact dyadic/Arb certification, two specialists and hostile review, limited Lean. Forecast Brier0.315; counter360, bet2/24 and closed by existing criterion. No matrix/ledger/SOURCE/grade/cap/priority/physical-choice change. Next ordinary B; two other active bets unchanged.
+
 ## 2026-12-13 — Whole-space moments and frozen growing packets
 
 [Result](explorations/conditional-build/wedge-moment-feedback-2026-12-13.md): **ESTABLISHED** exact growing packets with every polynomial whole-space moment zero and zero base response. **RULED OUT** suppression by those linear moment rows and every fixed finite-loss Sobolev estimate in the declared class. **UNDETERMINED** actual finite-regulator, curved or nonlinear D2 transfer.114 exact checks, two specialists, hostile review and limited Lean. Forecast .065; counter359/LB225. No cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next: LC due, select active bet by most remaining time.
