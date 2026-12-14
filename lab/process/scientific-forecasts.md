@@ -122,6 +122,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |native-boundary-extension-2026-12-14|0|1|UNDETERMINED|
 |native-switch-transmission-2026-12-14|0|1|UNDETERMINED|
 |d2-all-clock-test-2026-12-14|0|1|UNDETERMINED|
+|lc-field-witness-2026-12-14|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -287,6 +288,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |native-boundary-extension-2026-12-14|prospective|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
 |native-switch-transmission-2026-12-14|prospective|RULED OUT / 0.85|RULED OUT|0.035000|
 |d2-all-clock-test-2026-12-14|prospective|RULED OUT / 0.8|RULED OUT|0.060000|
+|lc-field-witness-2026-12-14|prospective|ESTABLISHED / 0.85|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

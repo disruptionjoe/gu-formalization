@@ -1732,6 +1732,10 @@
     "d2-all-clock-test-2026-12-14": {
       "description": "Does the inherited three-seed SO3 balance cancel the leading D2 metric symbol at every clock?",
       "reported_attempt_ids": []
+    },
+    "lc-field-witness-2026-12-14": {
+      "description": "Does the fixed strict-cone scalar ultrahyperbolic free field admit a positive canonical pairing, represented quantum state, conserved evolution and differentiable solution-trace boundary law on the same construction?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7678,6 +7682,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 leading order-h metric fourth-order coefficient at eta, full Lorentz fibre. Existing three-seed SO3 averaged balance only; no region selected."
+      }
+    },
+    {
+      "id": "lc-field-witness-2026-12-14",
+      "kind": "prospective",
+      "requirement": "lc-field-witness-2026-12-14",
+      "attempt_id": "lc-field-witness-2026-12-14",
+      "source": "lab/process/lc-field-witness-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T19:33:58.005360+00:00",
+      "registered_at": "2026-12-14T19:33:58.005360+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the fixed strict-cone scalar ultrahyperbolic free field admit a positive canonical pairing, represented quantum state, conserved evolution and differentiable solution-trace boundary law on the same construction?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the fixed strict-cone scalar ultrahyperbolic free field admit a positive canonical pairing, represented quantum state, conserved evolution and differentiable solution-trace boundary law on the same construction?",
+        "provenance": {
+          "type": "Known-answer comparator construction forecast",
+          "ref": "lab/process/lc-field-witness-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE scalar u_tt-u_xx+u_zz=0 on R times T2, strict lattice cone k^2>l^2, fixed real Fourier structure, symmetric canonical endpoint potential; standard Fock quantization supplied. Not GU or D2."
       }
     }
   ],

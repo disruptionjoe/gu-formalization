@@ -1,0 +1,27 @@
+{
+  "id": "lc-field-witness-2026-12-14",
+  "basis_revision": "f22088c488df9783e1b6453a8b9b8a334a418e1a",
+  "registered_at": "2026-12-14T19:33:58.005360+00:00",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "class": "SPECULATIVE scalar u_tt-u_xx+u_zz=0 on R times T2, strict lattice cone k^2>l^2, fixed real Fourier structure, symmetric canonical endpoint potential; standard Fock quantization supplied. Not GU or D2.",
+  "frozen_tests": [
+    "Derive action Hamiltonian and spectral support constraint; identify classification as supplied phase restriction, not gauge",
+    "Construct maximal energy-generator and quantum Fock domains, positive state, currents and separate trace graphs",
+    "Check exact section ambiguity from cos(2x) versus cos(2x+z), same initial p=0; clocks and modes not fitted",
+    "Planted failures: retained negative frequency-square, retained threshold zero, field readout confused with section, nonlinear cone closure, finite Fock cutoff"
+  ],
+  "criteria": {
+    "ESTABLISHED": "Complete joint free-field witness and exact stated domain/readout costs",
+    "RULED OUT": "An incompatible identity defeats that joint witness in this frozen comparator",
+    "UNDETERMINED": "A needed operator/domain construction cannot be supplied"
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Known-answer comparator construction, not GU belief; one attempt.",
+  "guess_budget": "One free-field ansatz; no coefficient tuning, no native action/datum adoption",
+  "stop": "No native canonical map, nonlinear closure, physical-state rule or new D2 realization inferred."
+}
