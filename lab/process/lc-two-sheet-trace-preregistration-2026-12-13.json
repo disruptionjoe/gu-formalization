@@ -1,0 +1,28 @@
+{
+  "id": "lc-two-sheet-trace-2026-12-13",
+  "basis_revision": "b851b69d471cfa2c8d81546a193cf642a7eb8da0",
+  "registered_at": "2026-12-14T00:28:44.067921+00:00",
+  "program_target": "BET-TWO-SHEET-FERMION",
+  "tier": "T1",
+  "classification": "SPECULATIVE",
+  "construction": "Existing W2 SE=-1/2 Drep on both fixed h=1/12 boxes, full15x128 carrier. Rational Nomizu frame and time covector xi3=-1, others0; coefficient-frozen ODE only.",
+  "tests": [
+    "Authenticate root scaled59 coordinates against exact basis/Gram and parent fixed-h contraction boxes; preserve hashes.",
+    "Assemble complete15x15 Clifford-block original Drep, including reference spin and form connection, full T, scalar arrow -1/2. Invert full time symbol exactly and check both products.",
+    "Compute exact full tr L and tr L\u00b2 at rational centers, using full complex spin128 trace. Propagate entire root radii using conservative rational operator bounds.",
+    "Certify growth/decay on a box if lower Re tr L\u00b2 exceeds upper (Re tr L)^2. This sufficient criterion does not determine full eigenvalue counts or imaginary-axis semisimplicity. If it fails, record the exact spectral enclosure gap; no alternative frame/background or numerical claims.",
+    "Check omitted form/reference/lower terms as countercontrols, normalization, coordinate scales and radius effects; no physical norm selected.",
+    "For a kill on both sheets require two independent specialists, hostile review and limited Lean moment implication."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "A certified contrast or no-growth result in the fixed comparison class, if established by exact owned structure.",
+    "RULED OUT": "Switching between the two fixed W2 sheets removes growth: a positive-real eigenvalue is certified throughout each root box. This closes only the SPECULATIVE frozen background-switch bet.",
+    "UNDETERMINED": "Assembly map or certified spectral enclosure remains incomplete; name the precise object."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.15,
+    "RULED OUT": 0.45,
+    "UNDETERMINED": 0.4
+  },
+  "stop": "One full-assembly trace-certificate run. No numerical spectral census or new sector if trace criterion fails. No PDE, backreaction, SOURCE, grade, matrix or physical-choice conclusion."
+}

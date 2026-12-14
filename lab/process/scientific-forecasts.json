@@ -1668,6 +1668,10 @@
     "d2-schur-leading": {
       "description": "Formal leading D2 Schur coefficient",
       "reported_attempt_ids": []
+    },
+    "lc-two-sheet-trace": {
+      "description": "Two-sheet frozen full fermion comparison",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7038,6 +7042,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local formal coefficient, not GU posterior"
+      }
+    },
+    {
+      "id": "lc-two-sheet-trace-2026-12-13",
+      "kind": "prospective",
+      "requirement": "lc-two-sheet-trace",
+      "attempt_id": "lc-two-sheet-trace-2026-12-13",
+      "source": "lab/process/lc-two-sheet-trace-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T00:28:44.067921+00:00",
+      "registered_at": "2026-12-14T00:28:44.067921+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Two-sheet frozen full fermion growth comparison",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.45,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Background switch removes frozen exponential growth",
+        "provenance": {
+          "type": "Pre-execution structural judgment",
+          "ref": "lab/process/lc-two-sheet-trace-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE frozen W2 bet only, not GU posterior"
       }
     }
   ],
