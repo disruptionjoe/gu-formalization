@@ -828,6 +828,10 @@
     {
       "path": "explorations/conditional-build/native-switch-transmission-2026-12-14.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "lab/process/observer-render-assessment-2026-12-14.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
