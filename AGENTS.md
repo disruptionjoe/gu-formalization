@@ -111,4 +111,39 @@ scientific claim.
 Run the narrow exact probes named by the affected artifact, the relevant
 `process_gates/` checks, and `git diff --check`. Keep scratch and generated
 caches in `_local/`. A coherent authorized change is committed and pushed to
-the current branch only after native validation passes.
+`main` (see Git workflow below) only after native validation passes.
+
+## Git workflow (shared, v1)
+Canonical: system-canon#contracts/execution/git-workflow.md. This block is
+identical in every repo. Repo-specific rules go only in "Repo override".
+
+- `main` on GitHub is the single source of truth. Start from a fresh
+  `origin/main`; push when you finish. Never leave work only on a machine.
+- Roles. Claude Code (Mac or cloud) executes. Chat sessions read freely and
+  write nothing, unless Joe says "make this change here": make exactly that
+  change, then return to read-only. Other findings go in a markdown
+  directive box for Claude Code.
+- Mac: commit directly to `main` (a fresh worktree from `origin/main` is
+  fine) and push non-force.
+- Cloud (interactive sessions): work on your own branch if useful, then merge
+  onto a fresh `origin/main` and push `main` non-force yourself; delete the
+  branch when done. No pull request or review is required (Joe, 2026-12-13).
+- Unattended scheduled runs write only from the Mac launcher (see
+  system-runtime `kernel/automation/shared-rules.md`).
+- Agents may commit, push and merge to `main` without approval, after every
+  coherent change. This is versioning, not publishing. CapacityOS governance
+  still applies: owner claims, session-sync, approval stops and
+  external-action gates.
+- Before pushing `main`: fetch. If `main` moved, put your work on top
+  locally. Clean → push. Same-line conflict → stop, push your work to
+  `conflict/<topic>`, and tell Joe what conflicts, what each side wanted,
+  and your recommendation.
+- Never force-push. Never rewrite `main`'s history.
+- Commit messages: an imperative summary naming the card (`WI-123: …`).
+  Commits made from a cloud session add the trailer `Surface: cloud`.
+- At session end, remove the branches and worktrees you created. Anything
+  left is named with its owner and reason.
+
+## Repo override
+None. A card that needs different rules for this repo writes them here, with
+the card ID and reason. This section wins for this repo only.
