@@ -1,0 +1,25 @@
+{
+  "id": "lc-two-sheet-spectrum-2026-12-13",
+  "basis_revision": "a8984caac53fc3c99ab8bef97590635ac53a59d1",
+  "registered_at": "2026-12-14T02:24:14.458534+00:00",
+  "program_target": "BET-TWO-SHEET-FERMION",
+  "tier": "T1",
+  "construction": "SPECULATIVE fixed full1920 W2 SE=-1/2 frozen Nomizu generators on the two original h1/12 root boxes and xi3=-1. Reuse exact trace-owner assembly and bounds.",
+  "tests": [
+    "Authenticate matrices against previous hashes and trace moments; explicit faithful spin representation with Clifford controls.",
+    "Numerical spectral values are scouts only. Certify growth by exact invariant blocks or validated spectral enclosures with roundoff and full root-box uncertainty. Keep all sectors; no background, clock or frame selection.",
+    "Positive-real eigenvalue on both boxes rules out switching between these backgrounds as a growth-removal mechanism in this frozen class. A no-growth or contrast result requires corresponding whole-spectrum certification.",
+    "Check nonnormal residual and degeneracy hazards; two specialists and hostile review and limited Lean if kill."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Certified contrast or no-growth on at least one sheet in declared comparison.",
+    "RULED OUT": "Both whole root boxes have positive-real eigenvalues, so switching removes growth is ruled out in the frozen class.",
+    "UNDETERMINED": "Named spectral certification gap remains."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.15,
+    "RULED OUT": 0.55,
+    "UNDETERMINED": 0.3
+  },
+  "stop": "Same two fixed matrices only; no new background, physical domain or cap; scouts never accepted as certificates."
+}

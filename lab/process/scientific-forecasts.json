@@ -1684,6 +1684,10 @@
     "wedge-moment-feedback": {
       "description": "Whole-space polynomial moment coupling",
       "reported_attempt_ids": []
+    },
+    "lc-two-sheet-spectrum": {
+      "description": "Two-sheet frozen spectral certificate",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7198,6 +7202,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Linear frozen moment class, not GU posterior"
+      }
+    },
+    {
+      "id": "lc-two-sheet-spectrum-2026-12-13",
+      "kind": "prospective",
+      "requirement": "lc-two-sheet-spectrum",
+      "attempt_id": "lc-two-sheet-spectrum-2026-12-13",
+      "source": "lab/process/lc-two-sheet-spectrum-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T02:24:14.458534+00:00",
+      "registered_at": "2026-12-14T02:24:14.458534+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Full fixed two-sheet frozen spectral certification",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.55,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Switching the two W2 backgrounds removes frozen exponential growth",
+        "provenance": {
+          "type": "Pre-execution structural judgment",
+          "ref": "lab/process/lc-two-sheet-spectrum-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Fixed W2 frozen comparison, not GU posterior"
       }
     }
   ],
