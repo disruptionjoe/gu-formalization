@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-13 — Three ready connection tests
+
+[Result](explorations/conditional-build/quick-connections-2026-12-13.md): **ESTABLISHED** local codimension21/shape criteria and conservative finite-merge classification. **RULED OUT** universal equality after shared-hidden-field restriction. Native quadratic source and spectral visibility **UNDETERMINED**, exact assembly gaps named.28 checks/replay, T1 reviews and limited Lean; forecast scores .035/.015/.035. One directed wave counter362/LB227, no matrix cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next ordinary B362; LC363 unchanged.
+
 ## 2026-12-13 — Smooth compact region matrix moments
 
 [Result](explorations/conditional-build/d2-moment-realization-2026-12-13.md): **ESTABLISHED** exact zero whole-matrix moments on some possibly disconnected smooth compact regions; **RULED OUT** universal noncancellation of the leading fixed-clock matrix. **UNDETERMINED** physical regulator, all-clock and finite-h cancellation. Generic noncancellation survives.21 exact checks/replay, two specialists, hostile review and limited Lean. Forecast .035; counter361/LB226. No matrix cell, ledger, SOURCE, grade, cap, bet, priority or choice change. Next ordinary B: type simultaneous all-clock symbol moment against eligible class-level alternatives; LC next363.

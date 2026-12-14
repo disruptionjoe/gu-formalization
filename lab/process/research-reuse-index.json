@@ -11181,6 +11181,46 @@
           "owner_ref": "explorations/conditional-build/d2-moment-realization-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "quick-connections-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/quick-connections-2026-12-13.md",
+      "tested_statement": "ESTABLISHED local codimension21 and shape-stationarity criteria, plus conservative finite-merge tests. RULED OUT universal equality after restricting independent hidden fields to a common field. Native quadratic source and physical spectral visibility UNDETERMINED.",
+      "signature": {
+        "object": "shape sensitivity, shared-field Schur defect and conservative finite merge",
+        "carrier": "existing D2 fixed-clock21 moment; separately typed finite real hidden blocks and three-dimensional free views",
+        "convention": "native density unchanged; algebraic controls adopt no physical maps or dynamics",
+        "class": "local ball-volume family, invertible symmetric hidden blocks, fixed global generators",
+        "premises": [
+          "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+          "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+          "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+          "lab/process/quick-connections-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/quick-connections-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/quick-connections-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/quick-connections-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/quick_connections_probe.py",
+        "Lean/GUFormalization/QuickConnections.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/quick-connections-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/quick-connections-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Three ready exact extractions, two native dispatch gaps; no physical choice count or native positivity verdict.",
+      "owner_ref": "explorations/conditional-build/quick-connections-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native odd-odd metric source on authenticated full-lower pair and same-W2 readout-to-cluster bridge",
+          "owner_ref": "explorations/conditional-build/quick-connections-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

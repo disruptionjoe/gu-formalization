@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "checks": 28,
+  "check_names": [
+    "endpoint derivative 1",
+    "endpoint derivative x",
+    "endpoint derivative x**2 - 1",
+    "constant integrand volume preservation differs",
+    "constant integrand arbitrary deformation nonzero",
+    "normalized two-moment rank minor",
+    "rank persists over exact prior root bracket",
+    "positive epsilon rescales rank, not kernel",
+    "predecessor probe hash",
+    "predecessor dependency lab/process/d2-matrix-cone-certificates.json",
+    "predecessor dependency explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+    "predecessor dependency explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+    "predecessor dependency lab/process/d2-moment-realization-preregistration-2026-12-13.json",
+    "noncommuting block defect identity",
+    "positive block defect is nonzero PSD, rank one in fixed control",
+    "independent versus shared scalar difference",
+    "common minimizer gives exact equality",
+    "indefinite zero defect with distinct responses",
+    "indefinite defect need not be nonnegative",
+    "static family eigenvalue polynomial",
+    "rotation conservation equation",
+    "unique conserved completion",
+    "hyperbolic conservation impossible for all t",
+    "conserved semidefinite form",
+    "relation inside radical",
+    "proper radical subset not invariant",
+    "moving positive conserved form",
+    "moving form does not preserve fixed local lengths"
+  ],
+  "shape_minor": "-2*(b*e - 1)*(b*e + 1)",
+  "schur_defect": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "17/5"
+    ]
+  ],
+  "rotation_defect": "Matrix([[2*t, 0, 0], [0, 0, 0], [0, 0, -2*t]])",
+  "hyperbolic_defect": "Matrix([[2, 0, 0], [0, 0, 0], [0, 0, -2]])",
+  "limits": [
+    "No native regulator/source/readout or dynamic law selected.",
+    "Finite controls do not formalize shape calculus, IFT or the general block theorem.",
+    "Positive-block ordering does not transfer to indefinite native mass."
+  ],
+  "probe_sha256": "d4d17cbd0d92ae8ace2fe93f268c34e3668bda2a9bb5a4aa996ef1b38f1f6380",
+  "dependencies": {
+    "lab/process/quick-connections-preregistration-2026-12-13.json": "a4c577d99e6d7e1b956f22ad0d2f515a91c5136282d470c175599a2a18e3e9c8",
+    "lab/process/d2-moment-realization-certificates.json": "9f36712786f0fd58412a0b844c9c500cc4bc7e7e3711ea41423b8de4f534208c",
+    "explorations/conditional-build/d2-moment-realization-2026-12-13.md": "8ab3a185928dc9258cb1c3ceb4c15705319d9f4385cb612f1bb58ae59a998878",
+    "explorations/conditional-build/d2-field-coordinate-2026-12-13.md": "020dca6984f31b855434b29f8531142405f4804b89dc8369251c649efd3b796b",
+    "explorations/conditional-build/lc-positive-merge-2026-12-13.md": "9126334518e73ca8102282b14f03b3e20f690f442395d052e13cf0af46b6e5c0"
+  }
+}

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: e92c5e706260cdbcbb0ae4bcd76b69a8352be891
+revision_basis: f39f98c52231d6c2d69aa20515571fa40b20f19c
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+quick_connections_2026_12_13:
+  status: ESTABLISHED_scoped_criteria_native_extensions_UNDETERMINED
+  evidence: explorations/conditional-build/quick-connections-2026-12-13.md
+  actual_delta: ESTABLISHED local codimension21 and shape-stationarity criteria, plus conservative finite-merge
+    tests. RULED OUT universal equality after restricting independent hidden fields to a common field.
+    Native quadratic source and physical spectral visibility UNDETERMINED.
+  next_condition: Ordinary B362 under existing selection; compare all-clock symbol moment against eligible
+    class-level questions. Native odd-source vertex/full-lower pair and W2 readout-projector certificate
+    remain separate assemblies. LC363 unchanged. Stop the directed sweep; no additional toy family.
+  claim_ceiling: Shape result only in existing proof family; finite Schur and merge controls are not native
+    physical laws. No physical rule or SOURCE conclusion.
 d2_moment_realization_2026_12_13:
   status: RULED_OUT_universal_fixed_clock_noncancellation
   evidence: explorations/conditional-build/d2-moment-realization-2026-12-13.md
