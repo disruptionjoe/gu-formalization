@@ -118,6 +118,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |boundary-steelmen-residual|0|1|UNDETERMINED|
 |boundary-steelmen-holonomy|0|1|UNDETERMINED|
 |boundary-steelmen-switch|0|1|UNDETERMINED|
+|lc-quotient-merge-2026-12-14|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -279,6 +280,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |boundary-steelmen-residual-2026-12-14|prospective|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
 |boundary-steelmen-holonomy-2026-12-14|prospective|RULED OUT / 0.9|RULED OUT|0.015000|
 |boundary-steelmen-switch-2026-12-14|prospective|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
+|lc-quotient-merge-2026-12-14|prospective|ESTABLISHED / 0.85|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

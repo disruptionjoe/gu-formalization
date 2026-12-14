@@ -1716,6 +1716,10 @@
     "boundary-steelmen-switch": {
       "description": "Can a form-preserving native coefficient involution reveal a hidden q+ component?",
       "reported_attempt_ids": []
+    },
+    "lc-quotient-merge-2026-12-14": {
+      "description": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q±, including phase-swap and summed-norm diagnostics.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7518,6 +7522,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Owned E1920, O=(F,A,B):E->S128^3, right inverse J with OJ=I from joint-view-cover. D=diag(I,I,-I); S=I+J(D-I)O. Auxiliary O†O only; q+=(F,A+B). No native dynamical or physical symmetry claim."
+      }
+    },
+    {
+      "id": "lc-quotient-merge-2026-12-14",
+      "kind": "prospective",
+      "requirement": "lc-quotient-merge-2026-12-14",
+      "attempt_id": "lc-quotient-merge-2026-12-14",
+      "source": "lab/process/lc-quotient-merge-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T12:50:33.408114+00:00",
+      "registered_at": "2026-12-14T12:50:33.408114+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q±, including phase-swap and summed-norm diagnostics.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q±, including phase-swap and summed-norm diagnostics.",
+        "provenance": {
+          "type": "Pre-execution mathematical verification judgment",
+          "ref": "lab/process/lc-quotient-merge-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE coefficient interpretation, no new action variant: native complex E1920, O=(F,A,B) onto S128^3, q±=(F,A±B); joint quotient coordinates(f,c=a+b,d=a-b). Supplied auxiliary unit forms on each S^2 view, not physical norms."
       }
     }
   ],

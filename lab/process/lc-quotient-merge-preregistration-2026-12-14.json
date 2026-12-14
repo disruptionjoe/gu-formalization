@@ -1,0 +1,32 @@
+{
+  "id": "lc-quotient-merge-2026-12-14",
+  "basis_revision": "e9628d3abfae17a38e43aa27eced401e03c8e7f3",
+  "registered_at": "2026-12-14T12:50:33.408114+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "class": "SPECULATIVE coefficient interpretation, no new action variant: native complex E1920, O=(F,A,B) onto S128^3, q\u00b1=(F,A\u00b1B); joint quotient coordinates(f,c=a+b,d=a-b). Supplied auxiliary unit forms on each S^2 view, not physical norms.",
+  "tests": [
+    "Classify Hermitian forms H\u00b1 whose pullbacks q\u00b1\u2020H\u00b1q\u00b1 coincide; derive maximum rank and explicit form.",
+    "Classify all strictly positive G on joint quotient whose induced minimum norms on both q\u00b1 outputs are unit; derive minimizer and covariance criterion.",
+    "Determine phase-swap invariance from the already-owned q swap; compare full family to naive sum of pullbacks."
+  ],
+  "fixed_controls": [
+    "Scalar K=0",
+    "Scalar K=1/2",
+    "Complex scalar K=i/2",
+    "K=1 singular covariance boundary, no inverse permitted",
+    "Nonnormal K=[[0,1/2],[0,0]]"
+  ],
+  "criteria": {
+    "ESTABLISHED": "Complete classification, minimizer identities, native coefficient adapter and scope; exact fixed controls agree",
+    "RULED OUT": "A proposed classification identity fails on a fixed exact control, class stated",
+    "UNDETERMINED": "Named required map or proof unavailable"
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Known-answer mathematical verification strategy, not blind discovery or GU odds.",
+  "stop": "No physical current/dynamics/domain implication, no new norm adoption, no singular-metric inverse, no further arbitrary completion toy. Existing bet kill criteria unchanged."
+}
