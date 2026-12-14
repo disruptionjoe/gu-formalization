@@ -847,6 +847,7 @@ Appendix basis `6ab94998e95e568f60d201e3908256badc1bcefd`. Eight representative 
 ## Linked assessments
 
 - [lab/process/december-eight-observations-2026-12-12.md](../lab/process/december-eight-observations-2026-12-12.md), basis `6ab94998e95e568f60d201e3908256badc1bcefd`: Eight-observation correction and readiness triage; U01 unchanged as first bridge, no new dispatch.
+- [lab/process/configuration-space-priority-assessment-2026-12-14.md](../lab/process/configuration-space-priority-assessment-2026-12-14.md), basis `fff73df62f75614b6274ed13bcec947950295a9c`: Corrected configuration-space, reflection and observer-pairing hypotheses with counterfactuals; local U01 blocks already owned, global U01/U05 open. Retain all-clock sign/cone continuation over untyped parity or clock proposals; no dispatch or scientific retyping.
 
 ## Completeness and reproduction
 
