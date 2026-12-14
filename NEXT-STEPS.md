@@ -16,6 +16,10 @@ Do not add "Current follow-through" sections or "Historical predecessor" stacks 
 matrix or bet file. The retired follow-through chain and banner stack are kept at the end of this file under
 "Archived steering history".
 
+## 2026-12-14 — All-clock leading D2 moment test
+
+[Result](explorations/conditional-build/d2-all-clock-test-2026-12-14.md): ESTABLISHED a complete finite all-clock leading D2 coefficient criterion (735 sufficient test values, not independent dimension). RULED OUT the inherited three-seed SO3 balance: exact second-clock B residual -14519/215040. Other all-clock regions and finite coupling remain UNDETERMINED. 16 exact checks; T1 two specialists and hostile review plus limited Lean; forecast R .06. B366->367/LB230->231, LC367 next; bets unchanged. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.
+
 ## 2026-12-14 — Native switch and source-free transmission
 
 [Result](explorations/conditional-build/native-switch-transmission-2026-12-14.md): RULED OUT the held native J-lift as a universal D2 matter solution symmetry or arbitrary source-free same-system transmission. ESTABLISHED exact fibre principal defect and transparent intersection of complex dimension1792+1792; visibility gain zero there. 30 exact checks; T1 two specialists and hostile review plus limited Lean; forecast R .035. B365->366/LB229->230; bets unchanged. Auxiliary form/flux preservation does not imply native solution symmetry or source-free transmission. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.

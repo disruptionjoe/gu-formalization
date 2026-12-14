@@ -11378,6 +11378,46 @@
           "owner_ref": "explorations/conditional-build/native-switch-transmission-2026-12-14.md"
         }
       ]
+    },
+    {
+      "id": "d2-all-clock-test-2026-12-14",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+      "tested_statement": "ESTABLISHED a complete finite all-clock leading D2 coefficient criterion (735 sufficient test values, not independent dimension). RULED OUT the inherited three-seed SO3 balance: exact second-clock B residual -14519/215040. Other all-clock regions and finite coupling remain UNDETERMINED.",
+      "signature": {
+        "object": "simultaneous leading D2 metric symbol and inherited orbit balance",
+        "carrier": "real symmetric metric amplitudes on full K95 Lorentz fibre",
+        "convention": "eta, original density, same region at all clocks, leading h only",
+        "class": "fixed compact fibre regions; inherited three-seed SO3 mixture tested separately",
+        "premises": [
+          "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+          "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+          "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+          "lab/process/d2-all-clock-test-preregistration-2026-12-14.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+      "certificate_refs": [
+        "lab/process/d2-all-clock-test-certificates.json",
+        "Lean/GUFormalization/D2AllClockTest.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_all_clock_test_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+      "superseded_by": null,
+      "scope_note": "735 is sufficient test-count upper bound; other all-clock regions untested. No physical state, finite coupling or full coupled realization.",
+      "owner_ref": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Another all-clock positive balance or full-dimensional region",
+          "owner_ref": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md"
+        }
+      ]
     }
   ]
 }

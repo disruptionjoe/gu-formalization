@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 9cd0b5b32ca38e79f0dec01240a4127fb47c26f3
+revision_basis: df6d6a0a17a8716b2b847ea9e4047c944f749ac1
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+d2_all_clock_test_2026_12_14:
+  status: ESTABLISHED_finite_criterion_RULED_OUT_inherited_balance
+  evidence: explorations/conditional-build/d2-all-clock-test-2026-12-14.md
+  actual_delta: 'ESTABLISHED a complete finite all-clock leading D2 coefficient criterion (735 sufficient
+    test values, not independent dimension). RULED OUT the inherited three-seed SO3 balance: exact second-clock
+    B residual -14519/215040. Other all-clock regions and finite coupling remain UNDETERMINED.'
+  next_condition: 'LC367 next. Scientific continuation: independent simultaneous native coefficient span
+    and positive balance or separating functional, subject to normal selection; no regulator fitting or
+    capped exterior reopening.'
+  claim_ceiling: Leading D2 coefficient and held proof-only orbit mixture; not all full-dimensional regions,
+    finite coupling, energy or physical states.
 native_switch_transmission_2026_12_14:
   status: RULED_OUT_held_switch_symmetry_ESTABLISHED_transparent_intersection
   evidence: explorations/conditional-build/native-switch-transmission-2026-12-14.md

@@ -832,6 +832,10 @@
     {
       "path": "lab/process/observer-render-assessment-2026-12-14.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

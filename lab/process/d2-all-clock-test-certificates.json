@@ -1,0 +1,217 @@
+{
+  "basis_commit": "d4bc749e0f3fc58314c2ec9f536d8499ab60f401",
+  "generator": "d2_all_clock_test_probe.py v1",
+  "scope": "Leading B coefficient only; inherited SO3 orbit mixture, not a full-dimensional regulator or physical measure",
+  "nodes_integer_numerators": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      1,
+      0,
+      3
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      0
+    ],
+    [
+      4,
+      0,
+      0
+    ]
+  ],
+  "clock_denominator": 8,
+  "test_count_upper_bound": 735,
+  "newton_determinant": "1",
+  "averages": [
+    "-r2*t**2/2 + 3*t**4/8",
+    "111*r2**2/20 - 375*r2*t**2/16 + 243*t**4/32",
+    "-2*r2**2/15 + 4*r2*t**2/3 - 2*t**4"
+  ],
+  "weights": [
+    "16/21",
+    "128/567",
+    "1"
+  ],
+  "combined_average": "1058*r2**2/945 - 820*r2*t**2/189",
+  "fixed_clock_witness": "-14519/215040",
+  "q1_witness": "188747/143360",
+  "checks": [
+    "35 frozen nodes",
+    "all nodes eta timelike",
+    "exact Newton interpolation determinant1",
+    "735 sufficient scalar tests",
+    "curvature gauge-symbol kernel",
+    "unique spatial representative",
+    "inherited spatial basis ordering",
+    "seed0 homogeneous quartic",
+    "seed0 inherited fixed-clock coefficient",
+    "seed1 homogeneous quartic",
+    "seed1 inherited fixed-clock coefficient",
+    "seed2 homogeneous quartic",
+    "seed2 inherited fixed-clock coefficient",
+    "old balance at e0",
+    "fixed extra clock has nonzero defect",
+    "sphere normalization degree4"
+  ],
+  "check_count": 16
+}
