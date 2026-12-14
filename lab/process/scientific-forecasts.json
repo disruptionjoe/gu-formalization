@@ -1688,6 +1688,10 @@
     "lc-two-sheet-spectrum": {
       "description": "Two-sheet frozen spectral certificate",
       "reported_attempt_ids": []
+    },
+    "d2-moment-realization": {
+      "description": "Smooth-domain matrix moment realization",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7238,6 +7242,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Fixed W2 frozen comparison, not GU posterior"
+      }
+    },
+    {
+      "id": "d2-moment-realization-2026-12-13",
+      "kind": "prospective",
+      "requirement": "d2-moment-realization",
+      "attempt_id": "d2-moment-realization-2026-12-13",
+      "source": "lab/process/d2-moment-realization-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T02:40:45.253755+00:00",
+      "registered_at": "2026-12-14T02:40:45.253755+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Whole-matrix cancellation by smooth compact regulator: class-level existence",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Every regulator in the declared class preserves a nonzero fixed-clock leading matrix",
+        "provenance": {
+          "type": "Pre-execution verification judgment; proof strategy already developed",
+          "ref": "lab/process/d2-moment-realization-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Smooth-domain moment class, not GU posterior"
       }
     }
   ],

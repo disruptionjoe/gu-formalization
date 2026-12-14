@@ -1,0 +1,26 @@
+{
+  "id": "d2-moment-realization-2026-12-13",
+  "basis_revision": "3983f62006d460c9dde7e162b2598402e7180361",
+  "registered_at": "2026-12-14T02:40:45.253755+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "construction": "General smooth f:U subset Rn -> Rm with both signs under every nonzero real linear functional. Native application f(y)=8|det y|^-2 B_y,e0 on ten-dimensional Lorentz fibre, spatial Sym3 amplitude,21 matrix coordinates. Domains finite disjoint unions of relatively compact smooth Euclidean balls; auxiliary chart geometry for proof, not adopted physical regulator.",
+  "tests": [
+    "Prove a finite positive balanced spanning set from the all-functional sign-change condition.",
+    "Prove existence of full-dimensional smooth compact regulator with zero whole vector moment using rescaled ball integration and finite-dimensional IFT, not point/orbit measures or numerical fitting.",
+    "Authenticate hypotheses from owned native matrix-cone positive Haar relation and exact21-span. Existing native density unchanged.",
+    "Distinguish fixed-clock leading coefficient from simultaneous all-clock, finite-h or physical regulator. Exact finite controls and limited Lean, two specialists plus hostile review."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "An obstruction to smooth-domain zero moments survives despite no linear sign separator in the declared class.",
+    "RULED OUT": "Universal noncancellation in the stated smooth finite-union regulator class: an existence theorem supplies zero whole-matrix moments.",
+    "UNDETERMINED": "A named finite-dimensional realization or native transfer hypothesis fails to be supplied."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.85,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Verification of a proof strategy developed before registration, not blind discovery or GU odds.",
+  "stop": "No physical regulator selection, parameter fitting, altered density, connected-domain extension, all-clock or finite-h cancellation claim."
+}
