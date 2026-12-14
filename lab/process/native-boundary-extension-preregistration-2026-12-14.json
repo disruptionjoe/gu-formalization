@@ -1,0 +1,32 @@
+{
+  "id": "native-boundary-extension-2026-12-14",
+  "basis_revision": "c9281032f9645c9a885175a4cd856bfdd4e1b310",
+  "registered_at": "2026-12-14T13:03:49.886048+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "class": "D2 fermion functional with fixed analytic bosonic coefficients and nonzero native density, independent complex bars; full E1920; noncharacteristic local analytic face; germs only. Not full coupled D2 equations or an adopted physical boundary domain.",
+  "reuse": "One-face analytic CK already owned by native-onshell-current-2026-11-28; E2 owns native time invertibility. New extraction is joint boundary trace image and normal-jet compatibility.",
+  "tests": [
+    "Derive normalized primal/dual PDE retaining all coefficient/density and tangential derivatives.",
+    "Give necessary and sufficient full/jet/joint crossing-face analytic trace criteria and local same-system matching implication.",
+    "Authenticate native E1920 inverse, exact coefficient recursion and deliberate omitted-term failures."
+  ],
+  "fixed_controls": [
+    "Variable noncommuting 2x2 analytic coefficients, nonconstant density; degree3 normal jets",
+    "Omit density derivative in independent dual",
+    "Omit tangential divergence in normalized dual",
+    "Zero first-face data and t*v second-face data on transverse face: same corner values, no common solution"
+  ],
+  "criteria": {
+    "ESTABLISHED": "Local analytic trace-image extraction proved for stated native action subsystem, exact controls pass; old one-face existence identified as reuse",
+    "RULED OUT": "A fixed exact control contradicts the proposed formula in stated subsystem class",
+    "UNDETERMINED": "Named native action/symbol/analytic existence input cannot be authenticated"
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Proof and verification forecast, not probability of physical rule or blind discovery.",
+  "stop": "No arbitrary finite-collar guarantee, Sobolev stability, characteristic-face classification, full coupled existence, boundary positivity/maximality or exterior-cap revival."
+}

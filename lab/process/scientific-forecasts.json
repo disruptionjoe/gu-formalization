@@ -1720,6 +1720,10 @@
     "lc-quotient-merge-2026-12-14": {
       "description": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q±, including phase-swap and summed-norm diagnostics.",
       "reported_attempt_ids": []
+    },
+    "native-boundary-extension-2026-12-14": {
+      "description": "Determine the local analytic joint trace image and normal-jet compatibility of the fixed-background D2 fermion/independent-dual Euler system.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7558,6 +7562,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE coefficient interpretation, no new action variant: native complex E1920, O=(F,A,B) onto S128^3, q±=(F,A±B); joint quotient coordinates(f,c=a+b,d=a-b). Supplied auxiliary unit forms on each S^2 view, not physical norms."
+      }
+    },
+    {
+      "id": "native-boundary-extension-2026-12-14",
+      "kind": "prospective",
+      "requirement": "native-boundary-extension-2026-12-14",
+      "attempt_id": "native-boundary-extension-2026-12-14",
+      "source": "lab/process/native-boundary-extension-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T13:03:49.886048+00:00",
+      "registered_at": "2026-12-14T13:03:49.886048+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Determine the local analytic joint trace image and normal-jet compatibility of the fixed-background D2 fermion/independent-dual Euler system.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Determine the local analytic joint trace image and normal-jet compatibility of the fixed-background D2 fermion/independent-dual Euler system.",
+        "provenance": {
+          "type": "Pre-execution mathematical verification judgment",
+          "ref": "lab/process/native-boundary-extension-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 fermion functional with fixed analytic bosonic coefficients and nonzero native density, independent complex bars; full E1920; noncharacteristic local analytic face; germs only. Not full coupled D2 equations or an adopted physical boundary domain."
       }
     }
   ],
