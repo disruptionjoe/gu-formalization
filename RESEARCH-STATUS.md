@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-14 — Derivative-bearing LC joint witness
+
+[Result](explorations/conditional-build/lc-field-witness-2026-12-14.md): ESTABLISHED derivative-bearing scalar strict-cone joint witness with positive canonical energy, represented state/current and separate trace laws. Supplied nonlocal admission and full-field readout are explicit costs; native K95 transfer UNDETERMINED. 25 exact controls and5 planted failures; T2 specialist review. Known-answer forecast E .035. LC367->368, JOINT-WITNESS1->2/24. Ordinary B resumes. No scientific matrix cell, ledger, SOURCE, grade, cap, priority or physical choice change.
+
 ## 2026-12-14 — All-clock leading D2 moment test
 
 [Result](explorations/conditional-build/d2-all-clock-test-2026-12-14.md): ESTABLISHED a complete finite all-clock leading D2 coefficient criterion (735 sufficient test values, not independent dimension). RULED OUT the inherited three-seed SO3 balance: exact second-clock B residual -14519/215040. Other all-clock regions and finite coupling remain UNDETERMINED. 16 exact checks; T1 two specialists and hostile review plus limited Lean; forecast R .06. B366->367/LB230->231, LC367 next; bets unchanged. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.

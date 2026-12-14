@@ -11418,6 +11418,44 @@
           "owner_ref": "explorations/conditional-build/d2-all-clock-test-2026-12-14.md"
         }
       ]
+    },
+    {
+      "id": "lc-field-witness-2026-12-14",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+      "tested_statement": "ESTABLISHED derivative-bearing scalar strict-cone joint witness with positive canonical energy, represented state/current and separate trace laws. Supplied nonlocal admission and full-field readout are explicit costs; native K95 transfer UNDETERMINED.",
+      "signature": {
+        "object": "derivative-bearing scalar free-field joint witness",
+        "carrier": "real Fourier phase data and bosonic Fock over strict-cone modes",
+        "convention": "period2pi torus, fixed t, canonical symmetric potential, supplied standard quantization",
+        "class": "SPECULATIVE linear scalar u_tt-u_xx+u_zz, k^2>l^2",
+        "premises": [
+          "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+          "explorations/conditional-build/cw-fullsystem-domain-2026-11-27.md",
+          "lab/process/lc-field-witness-preregistration-2026-12-14.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+      "certificate_refs": [
+        "lab/process/lc-field-witness-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_field_witness_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+      "superseded_by": null,
+      "scope_note": "No derived admission or native constraint; section initial data not full readout; interactions separate.",
+      "owner_ref": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-action native canonical/domain/current/readout bridge",
+          "owner_ref": "explorations/conditional-build/lc-field-witness-2026-12-14.md"
+        }
+      ]
     }
   ]
 }

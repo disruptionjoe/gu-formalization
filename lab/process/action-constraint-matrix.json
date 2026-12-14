@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 367,
+    "count": 368,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10242,5 +10242,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED a complete finite all-clock leading D2 coefficient criterion (735 sufficient test values, not independent dimension). RULED OUT the inherited three-seed SO3 balance: exact second-clock B residual -14519/215040. Other all-clock regions and finite coupling remain UNDETERMINED.",
     "effect": "B366->367, LB230->231. LC367 next. No scientific cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical choice change."
+  },
+  "lc_field_witness_2026_12_14": {
+    "evidence": "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED derivative-bearing scalar strict-cone joint witness with positive canonical energy, represented state/current and separate trace laws. Supplied nonlocal admission and full-field readout are explicit costs; native K95 transfer UNDETERMINED.",
+    "effect": "LC367->368, JOINT-WITNESS1->2/24. No LB counter, scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
   }
 }
