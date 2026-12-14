@@ -10990,6 +10990,42 @@
           "owner_ref": "explorations/conditional-build/lc-two-sheet-trace-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-symbol-factor-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
+      "tested_statement": "ESTABLISHED dimension-independent mixed-block identity S6=-(q/2)B, native null-source control and radial dr/r\u00b2 moment. Actual regulated coefficient, finite-h inverse/domain and physical modes UNDETERMINED.",
+      "signature": {
+        "object": "general mixed-block Einstein Gram factorization",
+        "carrier": "base metric plus affine ambient connection, independent matter and bars",
+        "convention": "native inverse Hodge and ReTr/128; weak coefficient minus mass Gram",
+        "class": "general nondegenerate block forms; native zero-matter epsilon1 D2 leading formal coefficient, before integration",
+        "premises": [
+          "lab/process/d2-symbol-factor-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-symbol-factor-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_symbol_factor_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Local formal degree-six coefficient only; no regulator integral or finite-h spectral result.",
+      "owner_ref": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual regulated coefficient and admissible inverse/domain",
+          "owner_ref": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

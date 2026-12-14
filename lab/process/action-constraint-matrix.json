@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 222,
+      "runs": 223,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 356,
+    "count": 357,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10176,5 +10176,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED nonzero local formal order-h degree-six metric Schur coefficient; p11 weak witness1/288, fixed off-section controls rank6. Fibre-integrated value, boundary-compatible inverse and finite-h modes UNDETERMINED.",
     "effect": "One B run354->355, LB221->222. Formal local Schur coefficient only; no cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
+  },
+  "d2_symbol_factor_2026_12_13": {
+    "evidence": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED dimension-independent mixed-block identity S6=-(q/2)B, native null-source control and radial dr/r\u00b2 moment. Actual regulated coefficient, finite-h inverse/domain and physical modes UNDETERMINED.",
+    "effect": "One B run356->357, LB222->223. Formal mixed-block identity only; no cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
   }
 }

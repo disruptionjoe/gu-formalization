@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 386c3505610aed71f401539a04e6747b91b1906f
+revision_basis: edc3f1a410a4496280e0ba694a31bc9ed7c2c3c5
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+d2_symbol_factor_2026_12_13:
+  status: ESTABLISHED_symbol_factorization_native_realization_UNDETERMINED
+  evidence: explorations/conditional-build/d2-symbol-factor-2026-12-13.md
+  actual_delta: "ESTABLISHED dimension-independent mixed-block identity S6=-(q/2)B, native null-source\
+    \ control and radial dr/r\xB2 moment. Actual regulated coefficient, finite-h inverse/domain and physical\
+    \ modes UNDETERMINED."
+  next_condition: Ordinary B357 eligible, LC359 unchanged. Compare ready class-level work using the structural
+    identity; actual regulated coefficient or same-domain finite-h operator remains a different obligation,
+    not another sample census.
+  claim_ceiling: Formal coefficient only, before fibre integration; no finite-h inverse, boundary cancellation,
+    physical mode, positivity, C or SOURCE claim.
 d2_schur_leading_2026_12_13:
   status: ESTABLISHED_formal_sixth_coefficient_native_realization_UNDETERMINED
   evidence: explorations/conditional-build/d2-schur-leading-2026-12-13.md
