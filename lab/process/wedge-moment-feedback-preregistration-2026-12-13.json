@@ -1,0 +1,26 @@
+{
+  "id": "wedge-moment-feedback-2026-12-13",
+  "basis_revision": "926513fbefa62948e74e02d1313825a2abf6308b",
+  "registered_at": "2026-12-14T02:11:21.086040+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "construction": "Whole-normal-space R10 constant-coefficient linear equations: polynomial Fourier multiplier F_k with owned growing ray; reconstructed connection via polynomial matrix R_k; base/auxiliary rows read finite polynomial whole-space moments of finite time/normal derivatives. Metric/base perturbation set zero for the exact-solution test. Actual D2 finite regulator, curved coefficients and nonlinear equations not identified.",
+  "tests": [
+    "Prove smooth compact Fourier support away from zero annihilates every polynomial whole-space moment, including finite derivatives and polynomial connection reconstruction.",
+    "Prove exact support invariance under exp(t F_k(eta)) for each finite time; show zero base perturbation satisfies every moment-coupled base row and leaves the owned full frozen connection equations intact. No bounded graph-observation assumption.",
+    "Reuse actual-lower frozen growth theorem to construct Schwartz packets violating every fixed finite-loss Sobolev estimate in this linear whole-space category; fix frequency then packet support, no smooth eigenvector branch assumed.",
+    "Exact finite polynomial jet controls; explicit finite-window/nonpolynomial-weight controls and quadratic zero-frequency generation, each distinguished from the theorem class. Limited Lean for finite sum zero maps; two specialists and hostile review.",
+    "State precise row-freezing convention and what does not transfer to actual D2: finite regulator, variable coefficients, boundary/state admission, nonlinear source. No new domain/datum or cap."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "A polynomial moment-coupled base row excludes the declared growing packet sector; counterexample to proposed invisibility.",
+    "RULED OUT": "Suppression by polynomial whole-space moment feedback is ruled out: exact growing solutions with zero base response survive in the declared class.",
+    "UNDETERMINED": "A missing equation/transfer prevents typing or proving the stated frozen-class result."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.8,
+    "UNDETERMINED": 0.15
+  },
+  "stop": "One linear frozen moment-coupling class; no new domain, measure, nonlinear completion or boundary realization."
+}

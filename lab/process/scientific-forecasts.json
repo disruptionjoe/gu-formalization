@@ -1680,6 +1680,10 @@
     "wedge-finite-feedback": {
       "description": "Finite feedback obstruction in unrestricted frozen class",
       "reported_attempt_ids": []
+    },
+    "wedge-moment-feedback": {
+      "description": "Whole-space polynomial moment coupling",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7158,6 +7162,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Conditional feedback class, not GU posterior"
+      }
+    },
+    {
+      "id": "wedge-moment-feedback-2026-12-13",
+      "kind": "prospective",
+      "requirement": "wedge-moment-feedback",
+      "attempt_id": "wedge-moment-feedback-2026-12-13",
+      "source": "lab/process/wedge-moment-feedback-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T02:11:21.086040+00:00",
+      "registered_at": "2026-12-14T02:11:21.086040+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Polynomial whole-space moment coupling versus frozen growing packets",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.8,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Polynomial moment coupling removes the declared growing packet sector",
+        "provenance": {
+          "type": "Pre-execution structural judgment",
+          "ref": "lab/process/wedge-moment-feedback-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Linear frozen moment class, not GU posterior"
       }
     }
   ],
