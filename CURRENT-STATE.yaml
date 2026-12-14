@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 21c3511f97d4b66e86cdd3a3d3691e23d9d60bc1
+revision_basis: 786c110f600ad051f7cc180457607ffe6c59a2dc
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+native_boundary_extension_2026_12_14:
+  status: ESTABLISHED_local_analytic_matter_trace_image_coupled_UNDETERMINED
+  evidence: explorations/conditional-build/native-boundary-extension-2026-12-14.md
+  actual_delta: 'ESTABLISHED local analytic trace-image extraction for action-owned D2 fixed-background
+    matter: arbitrary values on one noncharacteristic face, forced normal jets and joint crossing-face
+    compatibility. Full coupled D2 solution/trace domain UNDETERMINED.'
+  next_condition: Ordinary B365. One-face analytic existence is reused and complete in this class. Next
+    native trace test requires an explicit physical restriction or the coupled solution/trace domain;
+    no capped exterior reopened.
+  claim_ceiling: Local analytic fixed-background D2 matter only, not full coupled solutions, global collar,
+    Sobolev stability or physical boundary selection.
 lc_quotient_merge_2026_12_14:
   status: ESTABLISHED_auxiliary_quotient_family_physical_transfer_UNDETERMINED
   evidence: explorations/conditional-build/lc-quotient-merge-2026-12-14.md

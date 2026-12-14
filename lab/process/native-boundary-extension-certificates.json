@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "outcome": "ESTABLISHED",
+  "basis_revision": "c9281032f9645c9a885175a4cd856bfdd4e1b310",
+  "checks": 24,
+  "check_names": [
+    "column jet residual order 0",
+    "dual jet residual order 0",
+    "column jet residual order 1",
+    "dual jet residual order 1",
+    "column jet residual order 2",
+    "dual jet residual order 2",
+    "noncommuting coefficient control",
+    "native-grammar dual normalization identity",
+    "column normalization identity",
+    "off-shell bilinear divergence identity",
+    "on-jet current order 0",
+    "on-jet current order 1",
+    "on-jet current order 2",
+    "omitted density derivative detected",
+    "omitted tangential coefficient derivative detected",
+    "zero data force zero all tested normal jets",
+    "crossing-face values agree at corner",
+    "crossing-face first derivative violates forced zero jet",
+    "computed crossing-face jet 0",
+    "computed crossing-face jet 1",
+    "computed crossing-face jet 2",
+    "computed crossing-face jet 3",
+    "native E1920 A0 left inverse",
+    "native E1920 A0 right inverse"
+  ],
+  "native_carrier_complex": 1920,
+  "normal_jet_order": 3,
+  "control_kind": "2x2 variable coefficient formula controls, not native D2 solutions; native A0 inverse checked separately",
+  "limits": [
+    "Analytic existence and joint trace classification are proved in the owner using the reused CK theorem, not by finite jets.",
+    "No full coupled D2 solution, finite uniform collar, Sobolev stability or physical state claimed."
+  ],
+  "probe_sha256": "5a8c7f36bff089d05a57b32df6afed0032c516ae44f8992010793585c9969880",
+  "dependencies": {
+    "explorations/conditional-build/d2-common-functional-2026-12-08.md": "0872a581567bbde520631a643643a66f62c8f3100f694cff64c25c994186d9c9",
+    "explorations/conditional-build/e2-action-adjoint-2026-12-08.md": "5916f4d106549fc1d50e938e143b42ee08f17a5a1e63a4fa97c3f51f384131e3",
+    "explorations/conditional-build/native-onshell-current-2026-11-28.md": "4d1a68daa183eb2cf4124b1750989aaf89b2c1fcc09cc31759b12c21ce3ba02a",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "lab/process/e2-action-adjoint-certificates.json": "be13b2fd6401e9b18f6df94ce7501a56695685de0e92c90e376b1e90e76e9456",
+    "lab/process/native-boundary-extension-preregistration-2026-12-14.json": "ab4b8c7c41f98cc1816e1cd1b2907e227281cbe067fbe4a6c321df3593b1c0ae"
+  }
+}

@@ -11299,6 +11299,45 @@
           "owner_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md"
         }
       ]
+    },
+    {
+      "id": "native-boundary-extension-2026-12-14",
+      "kind": "result",
+      "path": "explorations/conditional-build/native-boundary-extension-2026-12-14.md",
+      "tested_statement": "ESTABLISHED local analytic trace-image extraction for action-owned D2 fixed-background matter: arbitrary values on one noncharacteristic face, forced normal jets and joint crossing-face compatibility. Full coupled D2 solution/trace domain UNDETERMINED.",
+      "signature": {
+        "object": "analytic D2 matter solution-to-boundary trace image",
+        "carrier": "E1920 and independent density-dual rows on K95 Y14",
+        "convention": "fixed analytic bosonic coefficients, native density, noncharacteristic face, germs only",
+        "class": "action-derived first-order analytic matter PDE, full tangential derivatives",
+        "premises": [
+          "explorations/conditional-build/d2-common-functional-2026-12-08.md",
+          "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
+          "explorations/conditional-build/native-onshell-current-2026-11-28.md",
+          "lab/process/native-boundary-extension-preregistration-2026-12-14.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/native-boundary-extension-2026-12-14.md",
+      "source_bridge_ref": "explorations/conditional-build/native-boundary-extension-2026-12-14.md",
+      "certificate_refs": [
+        "lab/process/native-boundary-extension-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/native_boundary_extension_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/native-boundary-extension-2026-12-14.md",
+      "reopen_condition_ref": "explorations/conditional-build/native-boundary-extension-2026-12-14.md",
+      "superseded_by": null,
+      "scope_note": "One-face CK reused. Joint crossing-face and normal-jet compatibility extraction, not full coupled D2 or exterior completion.",
+      "owner_ref": "explorations/conditional-build/native-boundary-extension-2026-12-14.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Full coupled D2 solution/trace domain or a specified physical admission restriction",
+          "owner_ref": "explorations/conditional-build/native-boundary-extension-2026-12-14.md"
+        }
+      ]
     }
   ]
 }

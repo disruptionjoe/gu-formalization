@@ -16,6 +16,10 @@ discovery bet (`lab/process/discovery-bets.json`). The K25xx--K2618 detector, pr
 results below are retained as conditional mathematics; that lane is no longer the default target. Sections
 below are dated results, newest first, and are not steering.
 
+## 2026-12-14 — Native action-owned matter boundary extension
+
+[Result](explorations/conditional-build/native-boundary-extension-2026-12-14.md): ESTABLISHED local analytic trace-image extraction for action-owned D2 fixed-background matter: arbitrary values on one noncharacteristic face, forced normal jets and joint crossing-face compatibility. Full coupled D2 solution/trace domain UNDETERMINED. 24 exact checks; T2 specialist review; forecast E .035. B364->365/LB228->229; bets unchanged. One-face CK is reused, not a new theorem. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.
+
 ## 2026-12-14 — Native coefficient quotient merge
 
 [Result](explorations/conditional-build/lc-quotient-merge-2026-12-14.md): ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q±, common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer UNDETERMINED. 60 exact checks and four false-implication controls; T2 specialist review; forecast E .035. LC363->364, POSITIVE-MERGE1->2/24. Ordinary B364 next. No scientific cell, ledger, SOURCE, grade, cap, priority or physical choice change.
