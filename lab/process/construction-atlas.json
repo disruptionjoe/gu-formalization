@@ -1383,6 +1383,11 @@
       "path": "lab/process/configuration-space-priority-assessment-2026-12-14.md",
       "basis_commit": "fff73df62f75614b6274ed13bcec947950295a9c",
       "summary": "Corrected configuration-space, reflection and observer-pairing hypotheses with counterfactuals; local U01 blocks already owned, global U01/U05 open. Retain all-clock sign/cone continuation over untyped parity or clock proposals; no dispatch or scientific retyping."
+    },
+    {
+      "path": "explorations/conditional-build/fibre-mirror-2026-12-14.md",
+      "basis_commit": "1008087c4ebf02e308d179c8777f5e3420edf7d7",
+      "summary": "Exact fibre mirror and specified tensor-Spin lift: principal covariance holds but all four fixed-generator relations fail and both Q sectors leak. Time-axis kinematics does not supply a physical state/domain. No atlas node or edge retyping."
     }
   ]
 }

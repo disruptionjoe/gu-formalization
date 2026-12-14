@@ -852,6 +852,10 @@
     {
       "path": "lab/process/configuration-space-priority-assessment-2026-12-14.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/fibre-mirror-2026-12-14.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

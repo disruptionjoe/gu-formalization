@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "checks": 69,
+  "check_names": [
+    "trace split F -1",
+    "trace split G -1",
+    "R involution -1",
+    "R F-isometry -1",
+    "RT commute -1",
+    "F T positive Euclidean -1",
+    "G E J identity -1",
+    "F inertia -1",
+    "G inertia -1",
+    "trace one normalization -1",
+    "tilt half normalization -1",
+    "trace split F 1",
+    "trace split G 1",
+    "R involution 1",
+    "R F-isometry 1",
+    "RT commute 1",
+    "F T positive Euclidean 1",
+    "G E J identity 1",
+    "F inertia 1",
+    "G inertia 1",
+    "trace one normalization 1",
+    "tilt half normalization 1",
+    "tilt compact generator",
+    "boost stabilizer",
+    "rotation half turn",
+    "rotation quarter turn",
+    "orbit tangent factor2",
+    "fixed base axis not timelike throughout fibre",
+    "boosted tilt",
+    "active tensor covariance",
+    "all axis forms fix trace norm",
+    "scaled positive form outside axis family",
+    "tilts not commuting",
+    "general dimension R square coefficient",
+    "unnormalized spin square scalar",
+    "normalized lifted Q square1",
+    "lift primary-minus self-adjoint",
+    "raw symbol custody",
+    "Clifford lift 0",
+    "full symbol covariance 0",
+    "Clifford lift 1",
+    "full symbol covariance 1",
+    "Clifford lift 2",
+    "full symbol covariance 2",
+    "Clifford lift 3",
+    "full symbol covariance 3",
+    "Clifford lift 4",
+    "full symbol covariance 4",
+    "Clifford lift 5",
+    "full symbol covariance 5",
+    "Clifford lift 6",
+    "full symbol covariance 6",
+    "Clifford lift 7",
+    "full symbol covariance 7",
+    "Clifford lift 8",
+    "full symbol covariance 8",
+    "Clifford lift 9",
+    "full symbol covariance 9",
+    "Clifford lift 10",
+    "full symbol covariance 10",
+    "Clifford lift 11",
+    "full symbol covariance 11",
+    "Clifford lift 12",
+    "full symbol covariance 12",
+    "Clifford lift 13",
+    "full symbol covariance 13",
+    "zero lower has no discriminatory power",
+    "nonzero lower retained",
+    "independent signed coefficient conjugation"
+  ],
+  "planted_errors_detected": [
+    "passive tensor wrong axis",
+    "positive trace sign",
+    "trace coefficient one involution",
+    "R alone makes F positive",
+    "omit form slots"
+  ],
+  "geometry": [
+    {
+      "base_sign": -1,
+      "F": [
+        7,
+        3
+      ],
+      "G": [
+        6,
+        4
+      ]
+    },
+    {
+      "base_sign": 1,
+      "F": [
+        7,
+        3
+      ],
+      "G": [
+        6,
+        4
+      ]
+    }
+  ],
+  "spin_raw_square": "32",
+  "spin_normalization": "4*sqrt(2)",
+  "relations": {
+    "+L": {
+      "zero": false,
+      "terms": 94,
+      "first": [
+        0,
+        0,
+        1026,
+        "11/24"
+      ]
+    },
+    "-L": {
+      "zero": false,
+      "terms": 211,
+      "first": [
+        0,
+        1,
+        20,
+        "-11/24"
+      ]
+    },
+    "+Lsharp": {
+      "zero": false,
+      "terms": 544,
+      "first": [
+        0,
+        1,
+        20,
+        "-11/48"
+      ]
+    },
+    "-Lsharp": {
+      "zero": false,
+      "terms": 542,
+      "first": [
+        0,
+        0,
+        1026,
+        "11/24"
+      ]
+    }
+  },
+  "fixed_sector_leakage": {
+    "+": {
+      "zero": false,
+      "rational_terms": 94,
+      "sqrt_c_terms": 94,
+      "first_rational": [
+        0,
+        0,
+        1026,
+        "-11/96"
+      ],
+      "first_sqrt_c": [
+        0,
+        0,
+        11272,
+        "11/1536"
+      ]
+    },
+    "-": {
+      "zero": false,
+      "rational_terms": 94,
+      "sqrt_c_terms": 94,
+      "first_rational": [
+        0,
+        0,
+        1026,
+        "-11/96"
+      ],
+      "first_sqrt_c": [
+        0,
+        0,
+        11272,
+        "-11/1536"
+      ]
+    }
+  },
+  "scope": "Exact coefficient Q on split-reference completed E1920 zero-mode L, direct primary-minus sharp. Not W2 sheets, global domain, physical positivity or a coordinate reflection on Y.",
+  "probe_sha256": "ca260e0de7f0498640c6a3c2175f82d376afe8cc1d5a2abe5870126c6faceeaf",
+  "dependencies": {
+    "tests/program-focus/positivity_defect_harness.py": "12bb84f7a1199b641121605b07ed1a5648d80c29a925127b194261ac5e1d7f93",
+    "tests/program-focus/native_graph_preservation_probe.py": "c275f24eff65ced05f9ad648f5dca527e170affbe1cfc33d406e2e3019618179",
+    "tests/program-focus/dirac_dressed_quotient_probe.py": "396ccae00e852e09f62881545b7b8b15db9b054128a6824375fbad2a55539c27",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/channel-swings/joe_directed_sa1_soldered_ad_selector.py": "95c06e0f06c362e70aa07603d9c2b9df025c9dcc940e3b1e9fde0eecad287b5e"
+  }
+}

@@ -1740,6 +1740,14 @@
     "d2-symbol-span-2026-12-14": {
       "description": "Can the simultaneous D2 leading-symbol coefficient space be given an exact dimension certificate via curvature factorization and fixed native evaluations?",
       "reported_attempt_ids": []
+    },
+    "fibre-mirror-geometry-2026-12-14": {
+      "description": "Do the stated fibre identities hold literally including the equivalence between all positive forms and time-axis choices?",
+      "reported_attempt_ids": []
+    },
+    "fibre-mirror-parity-2026-12-14": {
+      "description": "Does the specified tensor-Spin mirror on the full split-reference E1920 zero-mode generator satisfy at least one of JLJ=+L,-L,+Lsharp,-Lsharp?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7758,6 +7766,78 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 leading metric coefficient at eta, full Lorentz fibre, all covectors and symmetric amplitudes; no selected regulator"
+      }
+    },
+    {
+      "id": "fibre-mirror-geometry-2026-12-14",
+      "kind": "prospective",
+      "requirement": "fibre-mirror-geometry-2026-12-14",
+      "attempt_id": "fibre-mirror-2026-12-14",
+      "source": "lab/process/fibre-mirror-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T23:41:49.131093+00:00",
+      "registered_at": "2026-12-14T23:41:49.131093+00:00",
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.035,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/fibre-mirror-2026-12-14.md",
+      "statement": "Do the stated fibre identities hold literally including the equivalence between all positive forms and time-axis choices?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do the stated fibre identities hold literally including the equivalence between all positive forms and time-axis choices?",
+        "provenance": {
+          "type": "Pre-execution exact verification judgment; geometry includes known likely overstatement",
+          "ref": "lab/process/fibre-mirror-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Lorentz4 Sym2, tensor identities and rational basis; formula corrections reported separately. Existing negative-square normalizations reused."
+      }
+    },
+    {
+      "id": "fibre-mirror-parity-2026-12-14",
+      "kind": "prospective",
+      "requirement": "fibre-mirror-parity-2026-12-14",
+      "attempt_id": "fibre-mirror-2026-12-14",
+      "source": "lab/process/fibre-mirror-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T23:41:49.131093+00:00",
+      "registered_at": "2026-12-14T23:41:49.131093+00:00",
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.335,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/fibre-mirror-2026-12-14.md",
+      "statement": "Does the specified tensor-Spin mirror on the full split-reference E1920 zero-mode generator satisfy at least one of JLJ=+L,-L,+Lsharp,-Lsharp?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.35,
+          "RULED OUT": 0.55,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the specified tensor-Spin mirror on the full split-reference E1920 zero-mode generator satisfy at least one of JLJ=+L,-L,+Lsharp,-Lsharp?",
+        "provenance": {
+          "type": "Pre-execution exact verification judgment; geometry includes known likely overstatement",
+          "ref": "lab/process/fibre-mirror-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "native_graph_preservation_probe.fixture ops[L]; all shape lower terms at split reference; not W2 stationary sheets or printed John connection generator"
       }
     }
   ],

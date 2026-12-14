@@ -1,0 +1,42 @@
+{
+  "registered_at": "2026-12-14T23:41:49.131093+00:00",
+  "basis": "1008087c4ebf02e308d179c8777f5e3420edf7d7",
+  "authority": "Joe direct chat 2026-12-14 fibre metric directive",
+  "attempt_id": "fibre-mirror-2026-12-14",
+  "tier": "T2",
+  "target": "LB-CLASS",
+  "tests": [
+    [
+      "geometry",
+      "Do the stated fibre identities hold literally including the equivalence between all positive forms and time-axis choices?",
+      {
+        "ESTABLISHED": 0.1,
+        "RULED OUT": 0.85,
+        "UNDETERMINED": 0.05
+      }
+    ],
+    [
+      "parity",
+      "Does the specified tensor-Spin mirror on the full split-reference E1920 zero-mode generator satisfy at least one of JLJ=+L,-L,+Lsharp,-Lsharp?",
+      {
+        "ESTABLISHED": 0.35,
+        "RULED OUT": 0.55,
+        "UNDETERMINED": 0.1
+      }
+    ]
+  ],
+  "geometry_scope": "Lorentz4 Sym2, tensor identities and rational basis; formula corrections reported separately. Existing negative-square normalizations reused.",
+  "operator": "native_graph_preservation_probe.fixture ops[L]; all shape lower terms at split reference; not W2 stationary sheets or printed John connection generator",
+  "lift": "j=diag(+1 on base0..3 and positive fibre4..9,-1 on fibre10..13); S=gamma10 gamma11 gamma12 gamma13 /sqrt(product(abs(s10..s13))); Q slots j_a S and scalar S. No changed coefficients.",
+  "adjoint": "primary-minus coefficient sharp from positivity_defect_harness.algebra; not differential domain adjoint",
+  "controls": [
+    "wrong trace sign",
+    "wrong trace coefficient",
+    "omit time reflection",
+    "wrong covariance convention",
+    "omit form-slot lift",
+    "erase lower term (degenerate test power control)"
+  ],
+  "success": "Exact identity or exact nonzero residual; spectrum only consequences of proved relation on same carrier. No lift/domain supplied -> UNDETERMINED.",
+  "datum": "Documentary, no forecast or physical adoption; distinguish time axis from time orientation and arbitrary positive forms."
+}
