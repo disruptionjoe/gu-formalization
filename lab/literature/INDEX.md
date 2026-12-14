@@ -59,3 +59,5 @@ The four briefs were commissioned as deep-research synthesis prompts in the 2026
 - [Operator symmetry classes: exact ownership before statistics (2026-12-12)](operator-symmetry-class-assessment-2026-12-12.md). Seven separately typed objects; corrected Kramers/adjoint transfer, deferred spacing scout and family prerequisites.
 
 - [Schanuel methods: exponential zero-testing and nonlinear evolution (2026-12-13)](schanuel-methods-assessment-2026-12-13.md). One owned question matched against bounded continuous Skolem; exact known-answer controls; proof-tool compatibility and adoption limits.
+
+- [Poincare-sphere Maxwell: prescribed geometry and coupled stress (2026-12-14)](poincare-maxwell-consistency-2026-12-14.md). Primary-paper equations, amplitude/topology limits and the separate cosmological-fluid assumption; links the existing tilt/trace and resonance annotations.
