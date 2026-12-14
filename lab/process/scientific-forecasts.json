@@ -1724,6 +1724,10 @@
     "native-boundary-extension-2026-12-14": {
       "description": "Determine the local analytic joint trace image and normal-jet compatibility of the fixed-background D2 fermion/independent-dual Euler system.",
       "reported_attempt_ids": []
+    },
+    "native-switch-transmission-2026-12-14": {
+      "description": "Does the existing J-lift sign switch preserve native D2 matter solution germs and allow arbitrary switched boundary values to extend source-free across the same noncharacteristic interface?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7598,6 +7602,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 fermion functional with fixed analytic bosonic coefficients and nonzero native density, independent complex bars; full E1920; noncharacteristic local analytic face; germs only. Not full coupled D2 equations or an adopted physical boundary domain."
+      }
+    },
+    {
+      "id": "native-switch-transmission-2026-12-14",
+      "kind": "prospective",
+      "requirement": "native-switch-transmission-2026-12-14",
+      "attempt_id": "native-switch-transmission-2026-12-14",
+      "source": "lab/process/native-switch-transmission-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-14T14:12:31.358076+00:00",
+      "registered_at": "2026-12-14T14:12:31.358076+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the existing J-lift sign switch preserve native D2 matter solution germs and allow arbitrary switched boundary values to extend source-free across the same noncharacteristic interface?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.1,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the existing J-lift sign switch preserve native D2 matter solution germs and allow arbitrary switched boundary values to extend source-free across the same noncharacteristic interface?",
+        "provenance": {
+          "type": "Pre-execution mathematical verification judgment",
+          "ref": "lab/process/native-switch-transmission-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Existing boundary-steelmen J-lift S=I-2 J_B B on complex E1920. Fixed analytic D2 matter subsystem, same coefficients on both sides of noncharacteristic t face. No new boundary realization or action."
       }
     }
   ],

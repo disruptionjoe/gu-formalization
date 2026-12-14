@@ -1,0 +1,33 @@
+{
+  "id": "native-switch-transmission-2026-12-14",
+  "basis_revision": "e7ae084ec29c5da7ed8b35f226487e96e4437c95",
+  "registered_at": "2026-12-14T14:12:31.358076+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "class": "Existing boundary-steelmen J-lift S=I-2 J_B B on complex E1920. Fixed analytic D2 matter subsystem, same coefficients on both sides of noncharacteristic t face. No new boundary realization or action.",
+  "reuse": "Native boundary-extension supplies arbitrary local analytic Cauchy jets; boundary-steelmen supplies OJ=I and S. Auxiliary form preservation is already owned, native solution symmetry is untested.",
+  "tests": [
+    "Compute all thirteen normalized native principal commutators [N_j,S], record exact sparse witnesses or equality.",
+    "Derive source-free distributional matching condition for u+=Su- and p+=p- S inverse, with native A0 invertible.",
+    "Classify the transparent-trace intersection and whether the rank128 switched visibility survives there."
+  ],
+  "fixed_controls": [
+    "Held O,J,S; no alternative right inverse",
+    "All native j1..13, lexicographic first witness reported",
+    "Identity switch positive control",
+    "Cotangent dual transformation preserves bilinear face flux but does not prove source-free extension",
+    "Data in image J_B provide explicit jump diagnostic"
+  ],
+  "criteria": {
+    "ESTABLISHED": "The proposed S is a native solution symmetry and arbitrary switched trace data extend source-free under the same system, with proved bridges",
+    "RULED OUT": "An exact native principal witness or nonzero distributional interface source defeats that conjunction in the declared S/same-system class; classify the surviving intersection",
+    "UNDETERMINED": "Required native map/bridge unavailable"
+  },
+  "forecast": {
+    "ESTABLISHED": 0.1,
+    "RULED OUT": 0.85,
+    "UNDETERMINED": 0.05
+  },
+  "forecast_scope": "Scoped mathematical verification, not GU odds. Success of auxiliary form identity is not successful physical implementation.",
+  "stop": "No claim about all J lifts, derivative/nonlocal maps, altered operators, characteristic interfaces, physical cost or full coupled D2. No candidate/datum adoption or capped exterior reopening."
+}
