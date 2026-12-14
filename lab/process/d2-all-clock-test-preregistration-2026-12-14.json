@@ -1,0 +1,29 @@
+{
+  "id": "d2-all-clock-test-2026-12-14",
+  "basis_revision": "d4bc749e0f3fc58314c2ec9f536d8499ab60f401",
+  "registered_at": "2026-12-14T19:23:49.951743+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "class": "D2 leading order-h metric fourth-order coefficient at eta, full Lorentz fibre. Existing three-seed SO3 averaged balance only; no region selected.",
+  "tests": [
+    "Prove complete fixed-clock interpolation criterion using 35 clocks (1,a/8,b/8,c/8), nonnegative integers a+b+c<=4, and 21 spatial bilinear entries. At most735 values, not a native dimension claim.",
+    "Authenticate linearized curvature and fixed-clock matrix; prove symbol kernel p=xi tensor v+v tensor xi.",
+    "Average B_y(p,p) for p=diag(0,1,1,1) over existing SO3 seed orbits using sphere moments. Compare e0 and (1,1/8,0,0)."
+  ],
+  "fixed_controls": [
+    "Existing seeds diag(-2,1,1,1), diag(-4,1/4,1,1), and offdiagonal01 metric plus spatial22=33=1",
+    "Existing weights16/21,128/567,1",
+    "No new metrics, weights, regions or density; mixture is proof-only and density may be absorbed only explicitly"
+  ],
+  "criteria": {
+    "ESTABLISHED": "Existing orbit balance cancels full all-clock symbol, proved by complete coefficient identities",
+    "RULED OUT": "One exact nonzero averaged channel at the fixed additional timelike clock defeats this inherited balance only",
+    "UNDETERMINED": "An owned formula or necessary bridge cannot be verified"
+  },
+  "forecast": {
+    "ESTABLISHED": 0.1,
+    "RULED OUT": 0.8,
+    "UNDETERMINED": 0.1
+  },
+  "stop": "Complete finite criterion and inherited balance diagnostic. Other all-clock regions, full finite coupling, physical positive states and exterior remain separate."
+}
