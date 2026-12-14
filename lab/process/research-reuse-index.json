@@ -11142,6 +11142,45 @@
           "owner_ref": "explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "d2-moment-realization-2026-12-13",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+      "tested_statement": "ESTABLISHED exact smooth compact region realization of zero whole-matrix moment; RULED OUT universal fixed-clock leading-matrix noncancellation in the possibly disconnected finite-union class. Physical regulator, all-clock and finite-h cancellation UNDETERMINED.",
+      "signature": {
+        "object": "smooth compact regulator whole-matrix moment realization",
+        "carrier": "D2 full Lorentz fibre, fixed xi=e0, spatial Sym3 coefficient matrix21",
+        "convention": "native density unchanged; finite disjoint smooth ball regions for existential proof only",
+        "class": "leading h primitive metric4 coefficient at fixed clock, not all-clock/finite-h/physical regulator",
+        "premises": [
+          "explorations/conditional-build/d2-matrix-cone-2026-12-13.md",
+          "explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+          "lab/process/d2-moment-realization-preregistration-2026-12-13.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+      "certificate_refs": [
+        "lab/process/d2-moment-realization-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_moment_realization_probe.py",
+        "Lean/GUFormalization/D2MomentRealization.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+      "superseded_by": null,
+      "scope_note": "Elementary convexity and IFT realize exact whole-matrix moments; no native region selected or physical choice adopted.",
+      "owner_ref": "explorations/conditional-build/d2-moment-realization-2026-12-13.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Simultaneous all-clock, finite-h or physically prescribed regulator moment",
+          "owner_ref": "explorations/conditional-build/d2-moment-realization-2026-12-13.md"
+        }
+      ]
     }
   ]
 }

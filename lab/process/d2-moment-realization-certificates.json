@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "checks": 21,
+  "check_names": [
+    "inherited probe hash",
+    "inherited dependency explorations/conditional-build/d2-metric-fourth-2026-12-13.md",
+    "inherited dependency explorations/conditional-build/d2-fibre-moment-2026-12-13.md",
+    "inherited dependency lab/process/d2-matrix-cone-preregistration-2026-12-13.json",
+    "inherited full orbit span determinant",
+    "positive orbit weights",
+    "exact two-channel orbit balance",
+    "finite rotation sample is not full span",
+    "odd moment exact zero",
+    "scaled even moment",
+    "positive point balance",
+    "independent point columns",
+    "IFT weight derivative",
+    "point balance is not domain balance",
+    "finite radius opposite endpoint signs",
+    "finite radius unique root in rational interval",
+    "finite intervals disjoint",
+    "finite derivative nonzero on interval",
+    "scalar cancellation need not cancel vector",
+    "one-sided component blocks vector cancellation",
+    "leading zero does not imply finite parameter zero"
+  ],
+  "basis_commit": "3983f62006d460c9dde7e162b2598402e7180361",
+  "native_span_determinant": "-112260496773657258905015578854059456709375/75557863725914323419136",
+  "control": {
+    "map": [
+      "x",
+      "x^2-1"
+    ],
+    "centers": [
+      -2,
+      0,
+      2
+    ],
+    "radii": "epsilon*(1,b,1)",
+    "normalized_moment": "b**3*e**2/3 - b + 2*e**2/3 + 6",
+    "epsilon": "1/100",
+    "unique_b_interval": [
+      "6",
+      "601/100"
+    ]
+  },
+  "limits": [
+    "Finite controls and inherited exact certificate authentication only.",
+    "Convex separation, smooth integration and IFT theorem are reviewed prose.",
+    "No native centers or radii computed or adopted; fixed-clock leading coefficient only."
+  ],
+  "probe_sha256": "7ed92b99d1fcdabfa34dc0dfd23975742e1fa762c1cd98ada3e89af8f04c18c2",
+  "dependencies": {
+    "lab/process/d2-matrix-cone-certificates.json": "5ed8161f180670d104e591db7eb1a601287e66744e8261c4b5f82d0f5d0a3cd5",
+    "explorations/conditional-build/d2-matrix-cone-2026-12-13.md": "e2c6d477394335891f2d4e261fd4f6bd41906e6394d9be087fa2189702a8216b",
+    "explorations/conditional-build/d2-fibre-moment-2026-12-13.md": "2390808eaa0783068c6b47599f2fc2dc1b2249821669bfaa79e2c88a63c6e3a8",
+    "lab/process/d2-moment-realization-preregistration-2026-12-13.json": "d9dfcdbfb7eb5c6ae94e220e3f9ee57d35b960701f5a23c4d6e2b1a1d34d22a3"
+  }
+}

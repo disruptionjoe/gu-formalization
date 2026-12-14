@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 331862e732cb4a7bdee85387322fc32567ae1742
+revision_basis: e92c5e706260cdbcbb0ae4bcd76b69a8352be891
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,17 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+d2_moment_realization_2026_12_13:
+  status: RULED_OUT_universal_fixed_clock_noncancellation
+  evidence: explorations/conditional-build/d2-moment-realization-2026-12-13.md
+  actual_delta: ESTABLISHED exact smooth compact region realization of zero whole-matrix moment; RULED
+    OUT universal fixed-clock leading-matrix noncancellation in the possibly disconnected finite-union
+    class. Physical regulator, all-clock and finite-h cancellation UNDETERMINED.
+  next_condition: 'Ordinary B361: compare eligible class-level questions with the simultaneous all-clock
+    leading-symbol moment and type its coefficient space first. No physical regulator fitting, all-clock/finite-h
+    inference or cap reopening. LC next363.'
+  claim_ceiling: Possibly disconnected smooth regions, leading coefficient at xi=e0 only; not full operator,
+    physical state, actual regulator, class-C membership or SOURCE.
 lc_two_sheet_spectrum_2026_12_13:
   status: RULED_OUT_frozen_two_sheet_growth_removal
   evidence: explorations/conditional-build/lc-two-sheet-spectrum-2026-12-13.md
