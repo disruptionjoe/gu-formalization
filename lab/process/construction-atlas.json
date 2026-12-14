@@ -1388,6 +1388,11 @@
       "path": "explorations/conditional-build/fibre-mirror-2026-12-14.md",
       "basis_commit": "1008087c4ebf02e308d179c8777f5e3420edf7d7",
       "summary": "Exact fibre mirror and specified tensor-Spin lift: principal covariance holds but all four fixed-generator relations fail and both Q sectors leak. Time-axis kinematics does not supply a physical state/domain. No atlas node or edge retyping."
+    },
+    {
+      "path": "lab/process/five-proposals-assessment-2026-12-14.md",
+      "basis_commit": "65fb28dc725c7d0b377dbf9008e0dfa6f6017668",
+      "summary": "Five proposals assessed against owners and primary sources: JD requires actual field symmetry/domain; RP3 and simple fold already owned; minimization and Mellin identifications bridge-gated. No new test, state, priority or scientific retyping."
     }
   ]
 }
