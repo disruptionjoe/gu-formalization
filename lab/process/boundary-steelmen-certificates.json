@@ -1,0 +1,86 @@
+{
+  "basis": "cced70a5294032bb42b3c44ab484091a2c1e85b6",
+  "preregistration_commit": "498b1302c",
+  "scope": "Exact finite controls plus tensor rank extraction conditional on cited native OJ=I; not a rebuilt 1920 matrix or native dynamical test.",
+  "checks": [
+    "bulk kernel",
+    "boundary image rank two",
+    "complete annihilator",
+    "ambiguity dimension one",
+    "incomplete residual accepts",
+    "complete residual rejects",
+    "rejected boundary has no extension",
+    "extendible boundary",
+    "minus symplectic 0",
+    "minus Lagrangian graph 0",
+    "minus symplectic 1",
+    "minus Lagrangian graph 1",
+    "minus symplectic 2",
+    "minus Lagrangian graph 2",
+    "minus fixed-space dimension",
+    "minus full constraint dimension",
+    "minus conjugation invariant",
+    "identity symplectic 0",
+    "identity Lagrangian graph 0",
+    "identity symplectic 1",
+    "identity Lagrangian graph 1",
+    "identity symplectic 2",
+    "identity Lagrangian graph 2",
+    "identity fixed-space dimension",
+    "identity full constraint dimension",
+    "identity conjugation invariant",
+    "minus loop H0 and H1 both zero",
+    "compatibility does not choose form sign",
+    "right inverse",
+    "involution",
+    "readout transport",
+    "q swap",
+    "auxiliary form preserved",
+    "ambient Euclidean form need not preserved",
+    "new visible rank per spinor",
+    "joint hidden kernel unchanged",
+    "native tensor counts"
+  ],
+  "check_count": 37,
+  "extension": {
+    "image_rank": 2,
+    "complete_residual_rank": 2,
+    "filling_ambiguity": 1
+  },
+  "loops": [
+    {
+      "name": "minus",
+      "holonomy": [
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "global_dimension": 0,
+      "constraint_rank": 6
+    },
+    {
+      "name": "identity",
+      "holonomy": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "global_dimension": 2,
+      "constraint_rank": 4
+    }
+  ],
+  "native_coefficient": {
+    "field": "complex",
+    "q_plus_rank": 256,
+    "joint_rank": 384,
+    "joint_kernel_dimension": 1536,
+    "newly_visible_rank_on_q_plus_kernel": 128
+  },
+  "owner_hashes": {
+    "explorations/conditional-build/joint-view-cover-2026-11-29.md": "3ac68a932b8f745d59f50ecab688faca1a881be7740a564a8eccec2c9fa9f66f",
+    "explorations/conditional-build/record-interference-2026-12-03.md": "054a6a05d0fc4d607db26e6d1969482f4fb5ea86d21dadcaf9b3db5c010d4fdb",
+    "lab/process/boundary-steelmen-preregistration-2026-12-14.json": "7bd45f1f5787b56233f407839d717f3958d06fe02278e24338c84d286708a671"
+  }
+}

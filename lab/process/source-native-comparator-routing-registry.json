@@ -812,6 +812,10 @@
     {
       "path": "lab/literature/poincare-maxwell-consistency-2026-12-14.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

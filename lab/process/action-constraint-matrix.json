@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 227,
+      "runs": 228,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 362,
+    "count": 363,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10212,5 +10212,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED local codimension21 and shape-stationarity criteria, plus conservative finite-merge tests. RULED OUT universal equality after restricting independent hidden fields to a common field. Native quadratic source and physical spectral visibility UNDETERMINED.",
     "effect": "One directed wave B361->362/LB226->227, three preregistered attempts and two documentary dispatch checks. No matrix cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
+  },
+  "boundary_steelmen_2026_12_14": {
+    "evidence": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED complete finite extension criterion and native coefficient involution with complex rank128 visibility; RULED OUT local symplectic matching implying a nonzero global section in the fixed triangle class. Native physical transfer UNDETERMINED.",
+    "effect": "One directed wave B362->363/LB227->228. 17 test obligations: six executed in three tests, four reused, seven deferred/attached. No cell/intersection, ledger, SOURCE, grade, cap, bet, priority or choice change."
   }
 }

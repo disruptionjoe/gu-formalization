@@ -11221,6 +11221,45 @@
           "owner_ref": "explorations/conditional-build/quick-connections-2026-12-13.md"
         }
       ]
+    },
+    {
+      "id": "boundary-steelmen-2026-12-14",
+      "kind": "result",
+      "path": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+      "tested_statement": "ESTABLISHED complete finite extension criterion and native coefficient involution with complex rank128 visibility; RULED OUT local symplectic matching implying a nonzero global section in the fixed triangle class. Native physical transfer UNDETERMINED.",
+      "signature": {
+        "object": "finite extension residual, loop fixed sections and native coefficient sign-switch",
+        "carrier": "finite real controls; joint-view complex E1920/S128 coefficient maps",
+        "convention": "same OJ=I; auxiliary semidefinite O\u2020O, no native energy or evolution claim",
+        "class": "finite linear extension and symplectic graph controls; native task-map lift",
+        "premises": [
+          "explorations/conditional-build/joint-view-cover-2026-11-29.md",
+          "explorations/conditional-build/record-interference-2026-12-03.md",
+          "lab/process/boundary-steelmen-preregistration-2026-12-14.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+      "source_bridge_ref": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+      "certificate_refs": [
+        "lab/process/boundary-steelmen-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/boundary_steelmen_probe.py",
+        "Lean/GUFormalization/BoundarySteelmen.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+      "reopen_condition_ref": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+      "superseded_by": null,
+      "scope_note": "Three ready exact controls/extractions; 17-row portfolio. No native solution domain or physical control.",
+      "owner_ref": "explorations/conditional-build/boundary-steelmen-2026-12-14.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native solution-to-trace image and same-construction evolution compatibility of coefficient lift",
+          "owner_ref": "explorations/conditional-build/boundary-steelmen-2026-12-14.md"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: f39f98c52231d6c2d69aa20515571fa40b20f19c
+revision_basis: 498b1302cad86a944c28349533c47b15fdf80d01
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -390,6 +390,16 @@ lc_two_sheet_trace_2026_12_13:
     on the same assembled operators, not repeated moments or a new frame. Bet active1/24.
   claim_ceiling: SPECULATIVE frozen W2 diagnostic; no full spectral count, boundedness, physical state,
     PDE stability, SOURCE or lane-B import.
+boundary_steelmen_2026_12_14:
+  status: ESTABLISHED_scoped_controls_native_transfer_UNDETERMINED
+  evidence: explorations/conditional-build/boundary-steelmen-2026-12-14.md
+  actual_delta: ESTABLISHED complete finite extension criterion and native coefficient involution with
+    complex rank128 visibility; RULED OUT local symplectic matching implying a nonzero global section
+    in the fixed triangle class. Native physical transfer UNDETERMINED.
+  next_condition: LC363 due under existing rule. Stop this directed wave. Native solution-to-trace image/domain
+    is the high-impact dependency; no capped exterior reopened. Coefficient-switch commutator requires
+    a same-construction native evolution pairing.
+  claim_ceiling: Finite controls and coefficient maps, not physical memory, energy, observer or D2 completion.
 quick_connections_2026_12_13:
   status: ESTABLISHED_scoped_criteria_native_extensions_UNDETERMINED
   evidence: explorations/conditional-build/quick-connections-2026-12-13.md
