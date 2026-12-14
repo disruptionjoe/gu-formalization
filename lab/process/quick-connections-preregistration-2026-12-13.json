@@ -1,0 +1,60 @@
+{
+  "id": "quick-connections-2026-12-13",
+  "basis_revision": "30e41b2f7f0a5dd2a4fb4d050c9e100c0f238bcc",
+  "registered_at": "2026-12-14T03:28:43.978133+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "tests": [
+    {
+      "id": "shape",
+      "question": "Does the existing small-ball zero moment locus have codimension21 locally, and what is first-order shape stationarity?",
+      "class": "smooth f on open U; existing finite-ball IFT branch; arbitrary smooth normal boundary velocities for derivative criterion",
+      "criteria": {
+        "ESTABLISHED": "Prove full-rank volume derivative persists, local zero locus codimension m, and shape derivative criterion with all limits",
+        "RULED OUT": "A stated rank or derivative claim fails with explicit counterexample",
+        "UNDETERMINED": "Named regularity/rank bridge not provided"
+      },
+      "forecast": {
+        "ESTABLISHED": 0.85,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.1
+      }
+    },
+    {
+      "id": "elimination",
+      "question": "Does removing independent fibre fluctuations before elimination preserve the effective quadratic block?",
+      "class": "finite real symmetric invertible K_i and sum K_i; same base variable p, independent hidden t_i versus explicitly restricted common t",
+      "criteria": {
+        "ESTABLISHED": "Exact equality under all declared hypotheses",
+        "RULED OUT": "Universal equality fails; derive exact defect and positive/indefinite distinction",
+        "UNDETERMINED": "Defect identity cannot be typed"
+      },
+      "forecast": {
+        "ESTABLISHED": 0.05,
+        "RULED OUT": 0.9,
+        "UNDETERMINED": 0.05
+      }
+    },
+    {
+      "id": "merge",
+      "question": "What does fixed conservative dynamics do to an existing static positive-merge family?",
+      "class": "existing G(x)=[[1,0,x],[0,1,0],[x,0,1]], -1<=x<=1, static real forms; fixed rotation L13 and fixed diagonal(1,0,-1) controls. Generic quotient criterion N invariant. No native dynamics adoption.",
+      "criteria": {
+        "ESTABLISHED": "Derive exact conservation/quotient criterion and classify both fixed controls",
+        "RULED OUT": "Proposed criteria fail in explicit control",
+        "UNDETERMINED": "Named finite map missing"
+      },
+      "forecast": {
+        "ESTABLISHED": 0.85,
+        "RULED OUT": 0.05,
+        "UNDETERMINED": 0.1
+      }
+    }
+  ],
+  "forecast_scope": "Verification forecasts after elementary strategies reasoned, not blind discovery/GU odds. Each scientific test separately registered.",
+  "dispatch_only": [
+    "Native odd-sector quadratic metric source: inspect exact third-variation and same-background spectral pair inputs; no scalar-square replacement.",
+    "Two-sheet spectral visibility: authenticate same-W2 source/readout maps; no F/M/J to physical-detector promotion."
+  ],
+  "stop": "One wave; no selected physical regulator, candidate action, dynamic law, norm, boundary, all-clock/finite-h extension or large native assembly."
+}

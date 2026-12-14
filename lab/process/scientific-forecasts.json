@@ -1692,6 +1692,18 @@
     "d2-moment-realization": {
       "description": "Smooth-domain matrix moment realization",
       "reported_attempt_ids": []
+    },
+    "quick-connections-shape": {
+      "description": "Does the existing small-ball zero moment locus have codimension21 locally, and what is first-order shape stationarity?",
+      "reported_attempt_ids": []
+    },
+    "quick-connections-elimination": {
+      "description": "Does removing independent fibre fluctuations before elimination preserve the effective quadratic block?",
+      "reported_attempt_ids": []
+    },
+    "quick-connections-merge": {
+      "description": "What does fixed conservative dynamics do to an existing static positive-merge family?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7278,6 +7290,114 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Smooth-domain moment class, not GU posterior"
+      }
+    },
+    {
+      "id": "quick-connections-shape-2026-12-13",
+      "kind": "prospective",
+      "requirement": "quick-connections-shape",
+      "attempt_id": "quick-connections-shape-2026-12-13",
+      "source": "lab/process/quick-connections-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T03:28:43.978133+00:00",
+      "registered_at": "2026-12-14T03:28:43.978133+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the existing small-ball zero moment locus have codimension21 locally, and what is first-order shape stationarity?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the existing small-ball zero moment locus have codimension21 locally, and what is first-order shape stationarity?",
+        "provenance": {
+          "type": "Pre-execution verification judgment; elementary strategy reasoned",
+          "ref": "lab/process/quick-connections-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "smooth f on open U; existing finite-ball IFT branch; arbitrary smooth normal boundary velocities for derivative criterion"
+      }
+    },
+    {
+      "id": "quick-connections-elimination-2026-12-13",
+      "kind": "prospective",
+      "requirement": "quick-connections-elimination",
+      "attempt_id": "quick-connections-elimination-2026-12-13",
+      "source": "lab/process/quick-connections-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T03:28:43.978133+00:00",
+      "registered_at": "2026-12-14T03:28:43.978133+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does removing independent fibre fluctuations before elimination preserve the effective quadratic block?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.9,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does removing independent fibre fluctuations before elimination preserve the effective quadratic block?",
+        "provenance": {
+          "type": "Pre-execution verification judgment; elementary strategy reasoned",
+          "ref": "lab/process/quick-connections-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "finite real symmetric invertible K_i and sum K_i; same base variable p, independent hidden t_i versus explicitly restricted common t"
+      }
+    },
+    {
+      "id": "quick-connections-merge-2026-12-13",
+      "kind": "prospective",
+      "requirement": "quick-connections-merge",
+      "attempt_id": "quick-connections-merge-2026-12-13",
+      "source": "lab/process/quick-connections-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T03:28:43.978133+00:00",
+      "registered_at": "2026-12-14T03:28:43.978133+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "What does fixed conservative dynamics do to an existing static positive-merge family?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What does fixed conservative dynamics do to an existing static positive-merge family?",
+        "provenance": {
+          "type": "Pre-execution verification judgment; elementary strategy reasoned",
+          "ref": "lab/process/quick-connections-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "existing G(x)=[[1,0,x],[0,1,0],[x,0,1]], -1<=x<=1, static real forms; fixed rotation L13 and fixed diagonal(1,0,-1) controls. Generic quotient criterion N invariant. No native dynamics adoption."
       }
     }
   ],
