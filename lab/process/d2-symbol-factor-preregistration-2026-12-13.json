@@ -1,0 +1,26 @@
+{
+  "id": "d2-symbol-factor-2026-12-13",
+  "basis_revision": "d60a03882bfbcb2c5bf801a7c04c97d41fc7216f",
+  "registered_at": "2026-12-14T01:01:39.416737+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "construction": "General real nondegenerate block forms; native application restricted to existing zero-matter epsilon1 D2 local formal order-h coefficient, g0=eta, native pairing and density.",
+  "tests": [
+    "Prove the bilinear mixed-block Einstein mass Gram identity for arbitrary nondegenerate horizontal H and vertical K and mixed metric variation D=[[0,-C^T K],[-KC,0]], horizontal covector xi. No division by q=xi^T H^-1 xi.",
+    "Test the candidate identity massGram=(q/2) B, where B is the contracted two-form xi wedge C; relate the authenticated D2 formal S6=-massGram to fixed-T Q4/h=-39B/2.",
+    "Reuse nine diagonal controls from preceding coefficient owner, all ten amplitudes. Include the already-owned null-clock off-diagonal metric y01=y10=1,y22=y33=1, xi=e0,p11; distinguish zero Gram from zero source.",
+    "Check the owned tilted w family and positive ray scaling, then derive the native sixth-coefficient radial moment without selecting a regulator. Do not transfer metric4 cone/genericity results.",
+    "Prove the general identity analytically with independent exact symbolic controls; native bridge and conventions independently reviewed. No extra point census or finite-h inverse."
+  ],
+  "outcomes": {
+    "ESTABLISHED": "Dimension-independent factorization and native application verified including null case and unchosen-regulator radial moment.",
+    "RULED OUT": "Explicit counterexample to proposed factorization in declared algebraic class.",
+    "UNDETERMINED": "Missing bridge or symbol prevents native application."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "stop": "One block identity and its native consequences; no physical characteristic, inverse, finite-h order, regulator adoption or sign-certificate census."
+}

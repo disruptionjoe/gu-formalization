@@ -1672,6 +1672,10 @@
     "lc-two-sheet-trace": {
       "description": "Two-sheet frozen full fermion comparison",
       "reported_attempt_ids": []
+    },
+    "d2-symbol-factor": {
+      "description": "Formal leading D2 Schur coefficient",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7078,6 +7082,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE frozen W2 bet only, not GU posterior"
+      }
+    },
+    {
+      "id": "d2-symbol-factor-2026-12-13",
+      "kind": "prospective",
+      "requirement": "d2-symbol-factor",
+      "attempt_id": "d2-symbol-factor-2026-12-13",
+      "source": "lab/process/d2-symbol-factor-preregistration-2026-12-13.json",
+      "recorded_at": "2026-12-14T01:01:39.416737+00:00",
+      "registered_at": "2026-12-14T01:01:39.416737+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "pending outcome",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Mixed-block Gram factorization and native radial moment",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Factorization and native application verified",
+        "provenance": {
+          "type": "Pre-execution structural judgment",
+          "ref": "lab/process/d2-symbol-factor-preregistration-2026-12-13.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local formal coefficient, not GU posterior"
       }
     }
   ],
