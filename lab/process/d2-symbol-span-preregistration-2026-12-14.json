@@ -1,0 +1,32 @@
+{
+  "id": "d2-symbol-span-2026-12-14",
+  "basis_revision": "4a9583e4cc74dabf9bc2d7275961d5cbbd0f29ad",
+  "registered_at": "2026-12-14T19:43:02.391224+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "class": "D2 leading metric coefficient at eta, full Lorentz fibre, all covectors and symmetric amplitudes; no selected regulator",
+  "tests": [
+    "Exact linearized curvature factorization:20 algebraic curvature coordinates,210 quadratic monomials,735 projective-symbol coefficients",
+    "Exact rational universal rank/kernel, modular cross-check prime1000003",
+    "Native coefficient span using three inherited seeds plus256 predetermined Lorentz metrics; lower bound unless analytic upper bound matches"
+  ],
+  "sample_family": {
+    "seed": 20261214,
+    "n": "0..255",
+    "metric": "L.T diag(-(1+n%5),1+n%7,1+n%11,1+n%13) L",
+    "L": "Start I4; right-multiply12 elementary shears. random.Random(seed), each shear indices=rng.sample(range(4),2), coefficient=rng.choice([-2,-1,1,2]). Generate all metrics before evaluation.",
+    "cap": 256,
+    "prime": 1000003
+  },
+  "criteria": {
+    "ESTABLISHED": "Exact native span dimension with matching upper/lower certificates and complete coefficient relations",
+    "RULED OUT": "A proved failure of the proposed curvature factorization in the declared class",
+    "UNDETERMINED": "Only a certified native span interval or unresolved exact rank; name remaining computation"
+  },
+  "forecast": {
+    "ESTABLISHED": 0.55,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.4
+  },
+  "stop": "No replacing samples, no cone or regulator fitting. Span alone gives no positive balance, separator, finite-coupling or physical-state conclusion."
+}
