@@ -11,37 +11,37 @@
     "transfer": {
       "path": "lab/process/construction-transfer-audit-2026-12-11.md",
       "commit": "c2dcdab24e58d16c28156ec22ac2c4f06e950101",
-      "locator": "§3 rows01–14"
+      "locator": "\u00a73 rows01\u201314"
     },
     "types": {
       "path": "GEOMETER-VS-PHYSICS-OBJECTS.md",
       "commit": "2b881a6a633b350aa6f33db22283076c15ebc894",
-      "locator": "T02, T09–T10, T12, T15; rules4–5"
+      "locator": "T02, T09\u2013T10, T12, T15; rules4\u20135"
     },
     "d": {
       "path": "explorations/conditional-build/d2-common-functional-2026-12-08.md",
       "commit": "845e780f0d64da2368bbdc4f7afdb904af24a6e7",
-      "locator": "§§1–5"
+      "locator": "\u00a7\u00a71\u20135"
     },
     "order": {
       "path": "lab/process/d2-order-dispatch-2026-12-12.md",
       "commit": "55f34a05ed7eaf7841c63eb1006b405869b2e69a",
-      "locator": "§§2–3"
+      "locator": "\u00a7\u00a72\u20133"
     },
     "e": {
       "path": "explorations/conditional-build/e2-action-adjoint-2026-12-08.md",
       "commit": "1f4d907cac8289134b324265a25f55ae83a6a495",
-      "locator": "§§2–4"
+      "locator": "\u00a7\u00a72\u20134"
     },
     "w": {
       "path": "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md",
       "commit": "74b90248a96a0a46ff3445aa4e20fb90557bba19",
-      "locator": "§§1–4"
+      "locator": "\u00a7\u00a71\u20134"
     },
     "w2": {
       "path": "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md",
       "commit": "3d4e2df2add89661d7c063f30862b2602ac8532d",
-      "locator": "§A, real216 invariant carrier and full residual closure"
+      "locator": "\u00a7A, real216 invariant carrier and full residual closure"
     },
     "w2def": {
       "path": "explorations/conditional-build/source-action-wave2-construction-2026-11-25.md",
@@ -56,7 +56,7 @@
     "mis": {
       "path": "lab/process/action-printed-mismatch-assessment-2026-12-11.md",
       "commit": "be81ebb487a56d6dd703759357a934a954f20c5a",
-      "locator": "Q1–Q5; series order and exact variational correspondence"
+      "locator": "Q1\u2013Q5; series order and exact variational correspondence"
     },
     "print": {
       "path": "explorations/conditional-build/printed-equation-jets-and-symbol-2026-11-27.md",
@@ -106,12 +106,12 @@
     "dx": {
       "path": "explorations/conditional-build/d2-boundary-realization-2026-12-11.md",
       "commit": "bf7f5c028205ea984b6840e5a1041b8ea0df3235",
-      "locator": "§A1–A2 identity transmission and exterior obligation"
+      "locator": "\u00a7A1\u2013A2 identity transmission and exterior obligation"
     },
     "ext": {
       "path": "explorations/conditional-build/primitive-radial-2026-12-11.md",
       "commit": "e0a19f3f0b329f364e7672aef5ec23f84e31b8e1",
-      "locator": "§§1–4 finite-h primitive coefficients versus solution-domain bounds"
+      "locator": "\u00a7\u00a71\u20134 finite-h primitive coefficients versus solution-domain bounds"
     },
     "normext": {
       "path": "explorations/conditional-build/d2-exterior-normalization-2026-12-11.md",
@@ -121,7 +121,7 @@
     "r4": {
       "path": "explorations/conditional-build/wedge-shiab-einstein-reduction-2026-11-27.md",
       "commit": "e10ee88b801ee1fc877936080c68ea84ca872f60",
-      "locator": "§§1–3 conditional positive-reference reduction"
+      "locator": "\u00a7\u00a71\u20133 conditional positive-reference reduction"
     },
     "clock": {
       "path": "explorations/conditional-build/bet-cosmology-clock-constraint-2026-12-03.md",
@@ -146,7 +146,7 @@
     "view": {
       "path": "explorations/conditional-build/joint-view-cover-2026-11-29.md",
       "commit": "8dd0eb9480cdcff576204a6705edf84d7afde1eb",
-      "locator": "§§2–3 and finite positive-extension controls"
+      "locator": "\u00a7\u00a72\u20133 and finite positive-extension controls"
     },
     "sharp": {
       "path": "explorations/conditional-build/connection-sharp-state-2026-12-08.md",
@@ -166,7 +166,7 @@
     "recon": {
       "path": "docs/gu-action-reconstruction-2026-12-03.md",
       "commit": "21f1b052514125269252cf23fa471a66ec942ee4",
-      "locator": "§§1–3 source layers and declared total-residual rival"
+      "locator": "\u00a7\u00a71\u20133 source layers and declared total-residual rival"
     },
     "pt": {
       "path": "lab/active-research/joe-directed/external-results/pt-mannheim-applicability-2026-11-26.md",
@@ -176,12 +176,12 @@
     "ptgap": {
       "path": "lab/process/pt-boundary-density-connections-2026-12-12.md",
       "commit": "93316df10c84b40b9154027f6faca2bc2245b2d8",
-      "locator": "items1–3; real trace, parity and density bridges"
+      "locator": "items1\u20133; real trace, parity and density bridges"
     },
     "geo": {
       "path": "explorations/conditional-build/source-chimeric-trace-compatibility-2026-11-13.md",
       "commit": "52a41f1099e39e2a8e0862ef43fd02e99febf108",
-      "locator": "§1 geometry reconstruction"
+      "locator": "\u00a71 geometry reconstruction"
     },
     "authority": {
       "path": "lab/process/drift-followup-2026-12-11.md",
@@ -354,7 +354,7 @@
     },
     {
       "id": "J",
-      "name": "Prescribed John connection–fermion graph",
+      "name": "Prescribed John connection\u2013fermion graph",
       "action_owner": "completed F operator driven by prescribed printed John profiles",
       "carrier_signature": "K95 E1920 with actual insertion vertices",
       "field_set": "prescribed connection amplitudes and fermion coefficients; no joint backreaction solved",
@@ -379,7 +379,7 @@
       "real_structure": "real u(H) traces",
       "pairing": "alternating form rank122850, radical90142",
       "domain": "full fixed-geometry tangential trace carrier; face-specific branch parity",
-      "result_kinds": "rank and Lagrangian-family arithmetic; trace-normal parity through h²",
+      "result_kinds": "rank and Lagrangian-family arithmetic; trace-normal parity through h\u00b2",
       "owners": [
         "boundary"
       ],
@@ -459,7 +459,7 @@
       "name": "Native coefficient views and finite gluing controls",
       "action_owner": "readouts of F; separate finite form controls, no new action",
       "carrier_signature": "E1920 and named view spaces; separate finite Gram examples",
-      "field_set": "F/M/J, q±, all-normal/joint maps; positive restrictions in declared controls",
+      "field_set": "F/M/J, q\u00b1, all-normal/joint maps; positive restrictions in declared controls",
       "real_structure": "complex coefficients with real/Hermitian form types stated by owner",
       "pairing": "independent bars and auxiliary output forms, not physical detectors",
       "domain": "fixed-frame packets, moving finite restrictions and explicitly finite amalgamation examples",
@@ -606,7 +606,7 @@
       "target": "P",
       "relation": "AGREES TO ORDER n",
       "status": "ESTABLISHED",
-      "statement": "The two stationary field germs agree through h³ under the held dictionary; do not identify field agreement with residual agreement.",
+      "statement": "The two stationary field germs agree through h\u00b3 under the held dictionary; do not identify field agreement with residual agreement.",
       "exact_class": "W2 real59 branch versus full printed analytic germ in held full-U low-Phi comm/symi/symi dictionary",
       "owners": [
         "mis",
@@ -616,7 +616,7 @@
         "mismatch interpretation"
       ],
       "order": 3,
-      "stops": "Fourth field coefficient differs; the cross-residual begins at h³ because kappa T=T/h."
+      "stops": "Fourth field coefficient differs; the cross-residual begins at h\u00b3 because kappa T=T/h."
     },
     {
       "id": "E06",
@@ -624,7 +624,7 @@
       "target": "P",
       "relation": "MAP WITH DEFECT",
       "status": "ESTABLISHED",
-      "statement": "Evaluate printed endpoint on W2 germ: +183h³/8+O(h⁴); reverse W2 receiver on printed germ: -183h³/8+O(h⁴).",
+      "statement": "Evaluate printed endpoint on W2 germ: +183h\u00b3/8+O(h\u2074); reverse W2 receiver on printed germ: -183h\u00b3/8+O(h\u2074).",
       "exact_class": "held stationary dictionary only; reverse printed branch not assumed to close in59",
       "owners": [
         "mis",
@@ -879,10 +879,10 @@
       ],
       "rank": 1,
       "gap_category": "owned equation uncomputed + missing solution-domain construction",
-      "first_typable_step": "Compute a formulation-labelled local metric/connection Frechet principal-block inventory from D2 §§1–3, retaining primitive dependencies. This supplies one leg, not a domain.",
+      "first_typable_step": "Compute a formulation-labelled local metric/connection Frechet principal-block inventory from D2 \u00a7\u00a71\u20133, retaining primitive dependencies. This supplies one leg, not a domain.",
       "missing_inputs": "Integrated blocks, coupled tangent solution/trace estimates, finite integrable corner charges and a preserved domain. C-order interpretation is a separate obligation.",
       "authority": "The local block inventory uses the existing candidate and ordinary eligible dispatch/preregistration, with no new datum. The drift-followup owner preserves one separately authorized, unspent finite-h exterior radial-bound attempt; it may test that bounded leg without new Joe approval. It is not authority for unlimited exterior completion or a reset of D/E/boundary caps. Work beyond its scope or a second realization needs further authorization.",
-      "reach": "Broadest direct reach across requirements(i)–(iii); partial completion alone cannot discharge them.",
+      "reach": "Broadest direct reach across requirements(i)\u2013(iii); partial completion alone cannot discharge them.",
       "readiness": "Local differential inputs owned; full global bridge not yet typable as a one-run computation."
     },
     {
@@ -1443,6 +1443,11 @@
       "path": "lab/process/holonomy-readout-assessment-2026-12-14.md",
       "basis_commit": "ae75341a9afc552ffb0247618d1da1be61099daa",
       "summary": "Holonomy dispatch corrected: D2 matter solutions are not parallel sections; prescribed readout needs first-order connection compatibility before curvature. Exact flat and antiperiodic controls separate positive metric, monodromy and parallel vectors. Native physical bridge remains open."
+    },
+    {
+      "path": "lab/process/utility-positivity-assessment-2026-12-15.md",
+      "basis_commit": "361b4fe8a3046e4492cfbf8cbb64a7c7657a59d5",
+      "summary": "No-arbitrage comparator reuses sharp-square=-1 and finite negative Gram certificates; positive state differs from strict pricing, and -I holonomy preserves positive metrics. Economic transport unverified; physical algebra/star remains the existing obligation. No new native result or priority."
     }
   ]
 }
