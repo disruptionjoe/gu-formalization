@@ -1772,6 +1772,10 @@
     "d2-cone-decision-2026-12-15": {
       "description": "Does the SO3-invariant seven-coordinate image of the native189-dimensional D2 leading all-clock coefficient admit a global one-signed nonzero linear functional over the full Lorentz fibre?",
       "reported_attempt_ids": []
+    },
+    "lc-view-jets-2026-12-14": {
+      "description": "Can the native principal descent defects of the merged quotient O be classified exactly and transferred to local analytic matter jets?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8078,6 +8082,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Coefficient-level statement at leading order h. No physical regulator, finite-h cancellation, state, norm, density, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows. Orbit measures and existential ball unions are proof objects, not adopted regions."
+      }
+    },
+    {
+      "id": "lc-view-jets-2026-12-14",
+      "kind": "prospective",
+      "requirement": "lc-view-jets-2026-12-14",
+      "attempt_id": "lc-view-jets-2026-12-14",
+      "source": "lab/process/lc-view-jets-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-15T02:13:29.738574+00:00",
+      "registered_at": "2026-12-15T02:13:29.738574+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.045,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-view-jets-2026-12-14.md",
+      "statement": "Can the native principal descent defects of the merged quotient O be classified exactly and transferred to local analytic matter jets?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the native principal descent defects of the merged quotient O be classified exactly and transferred to local analytic matter jets?",
+        "provenance": {
+          "type": "Verification-informed native quotient dynamics judgment, not GU odds",
+          "ref": "lab/process/lc-view-jets-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Autonomous joint readout test only, not physical observer requirement, current or coupled system."
       }
     }
   ],

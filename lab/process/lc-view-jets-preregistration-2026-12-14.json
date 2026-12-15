@@ -1,0 +1,21 @@
+{
+  "id": "lc-view-jets-2026-12-14",
+  "registered_at": "2026-12-15T02:13:29.738574+00:00",
+  "basis_revision": "363f1ff4ba7f1d25f44de89812a046469775a657",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "question": "Can the native principal descent defects of the merged quotient O be classified exactly and transferred to local analytic matter jets?",
+  "criteria": {
+    "ESTABLISHED": "Exact all13-direction O N_j (I-JO) classification and same-system analytic-jet interpretation.",
+    "UNDETERMINED": "Missing bridge, convention or exact operator assembly."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0,
+    "UNDETERMINED": 0.15
+  },
+  "scope": "SPECULATIVE merge interpretation on owned coefficient maps and fixed-background D2 matter; no new norm or domain.",
+  "cap": "All13 existing principal matrices; no hull census, action variation or K-family variation.",
+  "global_ceiling": "Autonomous joint readout test only, not physical observer requirement, current or coupled system.",
+  "no_adoption": true
+}

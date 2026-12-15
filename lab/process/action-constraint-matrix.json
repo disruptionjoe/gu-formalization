@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 375,
+    "count": 376,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10308,5 +10308,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED seven SO3-invariant coordinates of the189-dimensional native coefficient quotient and compact-average reduction of finite convex balance and global strict separation; feasibility remains UNDETERMINED.",
     "effect": "B374->375, LB236->237; LC375 next; bets unchanged. No scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
+  },
+  "lc_view_jets_2026_12_14": {
+    "evidence": "explorations/conditional-build/lc-view-jets-2026-12-14.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED exact joint-readout principal defects: zero1-5, nonzero6-13, explicit hidden128-spinor response and local analytic-jet transfer; physical merge remains UNDETERMINED.",
+    "effect": "LC375->376; POSITIVE-MERGE2->3/24; no LB credit. No scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
   }
 }

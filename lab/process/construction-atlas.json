@@ -1418,6 +1418,11 @@
       "path": "explorations/conditional-build/d2-invariant-cone-2026-12-14.md",
       "basis_commit": "87f444b57a409d68ba755e6a097f9cf577b352c3",
       "summary": "ESTABLISHED seven SO3-invariant coordinates of the189-dimensional native coefficient quotient and compact-average reduction of finite convex balance and global strict separation; feasibility remains UNDETERMINED."
+    },
+    {
+      "path": "explorations/conditional-build/lc-view-jets-2026-12-14.md",
+      "basis_commit": "363f1ff4ba7f1d25f44de89812a046469775a657",
+      "summary": "ESTABLISHED exact joint-readout principal defects: zero1-5, nonzero6-13, explicit hidden128-spinor response and local analytic-jet transfer; physical merge remains UNDETERMINED."
     }
   ]
 }
