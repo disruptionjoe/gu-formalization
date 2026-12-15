@@ -1788,6 +1788,10 @@
     "lc-wick-domain-2026-12-15": {
       "description": "Does V_N=(1/4) integral :q_N^4: converge as a Hilbert vector when applied to the existing free vacuum as N tends to infinity?",
       "reported_attempt_ids": []
+    },
+    "d2-null-support-2026-12-15": {
+      "description": "Within the certified local D2 tube, does integral F dnu=0 for positive Borel nu with integrable F hold iff nu is carried by conformal Kerr-Schild metrics?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
