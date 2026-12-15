@@ -241,11 +241,11 @@
   "dependencies": {
     "lab/process/source-action-rotation-rigidity.json": "2177fa503d2cecca5ef4daa65288520374182ec278f6f9f8817d6171d7fa9307",
     "lab/process/source-action-covariant-jet-ambiguity.json": "34c9ee9a378b27d81f0bd94287a546840cc6e323426ddaea55781ac068934885",
-    "papers/drafts/symmetry-rigidity-finite-jets/manuscript.tex": "92cc73628cfe5969bf6823d5ee4f68467f7bdf6f17635d7fec295f5a8fd92f22",
-    "papers/drafts/symmetry-rigidity-finite-jets/CLAIM-AND-PREMISE-LEDGER.json": "1b063bd04925f09dcefcd05b7523fd114cd9913f85e7927b1fbfc7b186f353c3"
+    "papers/drafts/symmetry-rigidity-finite-jets/manuscript.tex": "d8bfe23a099795987b084f16a53f344a7fa0ae16540471449a3ea0cbcc3ea49d",
+    "papers/drafts/symmetry-rigidity-finite-jets/CLAIM-AND-PREMISE-LEDGER.json": "53594fd205dc1a01744de5d70c0d4b7a772e1d5366a99d635501c17d8b483b69"
   },
   "custody": {
-    "manuscript.tex": "92cc73628cfe5969bf6823d5ee4f68467f7bdf6f17635d7fec295f5a8fd92f22",
+    "manuscript.tex": "d8bfe23a099795987b084f16a53f344a7fa0ae16540471449a3ea0cbcc3ea49d",
     "build.sh": "a951539a7bf0fd571698ca4925365dd30b72f370efc96014acd51e43aa3b0673"
   }
 }

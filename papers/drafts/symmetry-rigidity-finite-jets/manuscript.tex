@@ -28,7 +28,7 @@
 \newcommand{\CK}{\mathcal K}\newcommand{\Jet}{\mathcal J}
 \title{Symmetry Rigidity and Finite-Jet Ambiguity\\for Analytic Extensions on Metric Fibres}
 \author{Joseph Hernandez\thanks{Working draft prepared with AI assistance in mathematical drafting, computation, and internal checking. The analytic proofs are not fully proof-assistant formalized.}}
-\date{26 November 2026 \quad\textnormal{---}\quad Draft for review}
+\date{14 December 2026 \quad\textnormal{---}\quad Revised draft}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -46,7 +46,7 @@ Our first result uses orbit saturation and two coefficient identities. If the se
 The trace plane is a sharp surviving case, but it does not select an extension uniquely once invariant normal profiles are admitted. The second result constructs equivariant families invisible to any fixed finite complete normal jet along the section, even when that jet is known throughout the local base history. We give an exact filtration on an explicit polynomial seed subspace and a convergent analytic-function refinement. These conclusions concern two clearly distinguished classes: constant hyperplane seeds in the rigidity theorem, and unrestricted analytic profiles on the invariant plane in the ambiguity theorem.
 
 \paragraph{Relation to established methods.}
-Analytic existence and uniqueness are supplied by the classical Cauchy--Kowalevski theorem. Equivariant CK extension is established machinery: Bock, G\"urlebeck, L\'avi\v cka, and Sou\v cek identify a Lie-algebra-equivariant CK isomorphism for spherical monogenics \cite[Proposition~3.3]{BGLS}. Brackx, De Schepper, L\'avi\v cka, and Sou\v cek study initial-data compatibility and polynomial dimensions in Hermitean Clifford analysis \cite{BDSLS}. Lower-dimensional data can also determine unique extensions in specially restricted function classes; the generalized partial-slice theory of Xu and Sabadini provides a pertinent example \cite[Theorems~2.10--2.11]{XS}. We therefore claim neither a new general CK theorem nor universal nonuniqueness from codimension alone. The contribution is the combination of seed-hyperplane rigidity under metric-fibre homogeneity with an explicit invariant filtration of the remaining extension freedom.
+Analytic existence and uniqueness are supplied by the classical Cauchy--Kowalevski theorem. Equivariant CK extension is established machinery: Bock, G\"urlebeck, L\'avi\v cka, and Sou\v cek identify a Lie-algebra-equivariant CK isomorphism for spherical monogenics \cite[Proposition~3.3]{BGLS}. Brackx, De Schepper, L\'avi\v cka, and Sou\v cek study initial-data compatibility and polynomial dimensions in Hermitean Clifford analysis \cite{BDSLS}. Lower-dimensional data can also determine unique extensions in specially restricted function classes; the generalized partial-slice theory of Xu and Sabadini provides a pertinent example \cite[Theorems~2.10--2.11]{XS}. Craig and Weinstein establish nonuniqueness from higher-codimension data with finitely many prescribed derivatives for the ultrahyperbolic equation, alongside a nonlocal admissibility result \cite{CW}. Thus finite-derivative nonuniqueness itself also has a direct precedent, in a different operator and data class. We therefore claim neither a new general CK theorem nor universal nonuniqueness from codimension alone. The contribution is the combination of seed-hyperplane rigidity under metric-fibre homogeneity with an explicit invariant filtration of the remaining extension freedom.
 
 \section{Analytic setting and hypotheses}\label{sec:setting}
 Fix $\eta=\diag(1,1,1,-1)$ and the ten-dimensional real vector space
@@ -90,7 +90,11 @@ No constancy of $C$ in the shape variables is assumed.
 \end{equation}
 \item[(H4)] Writing $r=\tr S/4$, the principal symbol of $D$ at the conormal $dr$ is invertible near the section.
 \end{enumerate}
-Rigidity uses (H1)--(H3); analytic extension uses (H1), (H4), and \eqref{eq:injection}. The section-data space $\Hobs$ consists of analytic $W$-valued germs in the four base variables. The corresponding solution space consists of analytic $V$-valued germs near the section. All identities are local and may require a common smaller neighbourhood. No uniform existence radius, invariant global domain, boundary condition, or Hilbert completion is assumed.
+Rigidity uses (H1)--(H3); analytic extension uses (H1), (H4), and \eqref{eq:injection}. Here analytic means real-analytic with complex-valued components. The section-data space $\Hobs$ consists of $W$-valued germs at $x=0$, and solutions are $V$-valued germs at $(x,S)=(0,0)$. These basepoints are fixed by the group. The induced actions are
+\[
+ (h\cdot f)(x)=\rho_W(h)f(h^{-1}x),\qquad
+ (h\cdot\psi)(x,S)=\rho_V(h)\psi(h^{-1}x,h^{-1}Sh).
+\] All identities are local and may require a common smaller neighbourhood. No uniform existence radius, invariant global domain, boundary condition, or Hilbert completion is assumed.
 
 \begin{definition}[Constant-hyperplane seed]
 For a nonzero real covector $\ell\in\Ncal^*$, put $H_\ell=\Ker\ell$. A collection $\mathcal V$ of solutions satisfies the constant-seed rule on $H_\ell$ if every $\psi\in\mathcal V$ obeys
@@ -160,11 +164,11 @@ Every coefficient and lower term is retained. Let $\CK(s)$ be the unique analyti
 The map $E_0f=\CK(Jf)$ is an equivariant right inverse of $q$ on $\Hobs$. In particular, $qE_0=\Id$, and every analytic section history is admitted by the unrestricted column equation.
 \end{proposition}
 \begin{proof}
-Existence and uniqueness follow from CK. At $Q=r=0$, the seed and \eqref{eq:injection} give $qE_0f=f$. The operator, hypersurface, and injection are equivariant. Thus $h\cdot E_0f$ and $E_0(h\cdot f)$ solve the same transformed Cauchy problem; uniqueness identifies their germs.
+Existence and uniqueness follow from CK; for the first-order analytic system form, see \cite[Theorem~18]{Gantumur}. Subtracting the analytic seed reduces nonzero initial data to the zero-data version. At $Q=r=0$, the seed and \eqref{eq:injection} give $qE_0f=f$. The operator, hypersurface, and injection are equivariant. Thus $h\cdot E_0f$ and $E_0(h\cdot f)$ solve the same transformed Cauchy problem; uniqueness identifies their germs.
 \end{proof}
 This does not say that individual fields are invariant. Nor does a right inverse define a preferred physical state space: once its image is selected, observation is injective on that image.
 
-Let $I$ be the ideal of analytic seed germs generated by $Q_1,\ldots,Q_9$, with analytic base-dependent coefficients. Define the complete section-normal jet
+Let $\mathcal A$ be the ring of scalar analytic germs in $(x,Q)$ and $I=(Q_1,\ldots,Q_9)\subset\mathcal A$. For a vector-valued seed, $s\in I^d$ means that every component belongs to $I^d$. Define the complete section-normal jet
 \[
  \Jet_N\psi=\left(\partial_r^j\partial_Q^\beta\psi(x,0,0)\right)_{j+|\beta|\le N}.
 \]
@@ -235,7 +239,7 @@ For $d(a,b,c)>N$, the maps $E_0+\alpha E_{abc}$ have the same $N$-jet as $E_0$. 
 \end{proof}
 
 \begin{corollary}[Functional freedom after finite calibration]\label{cor:function}
-Fix $N$ and $m$ with $2m>N$. For every convergent scalar analytic germ $G(u,v,w)$, the seed
+Fix integers $N,m\ge0$ with $2m>N$. For every convergent scalar analytic germ $G(u,v,w)$, the seed
 \[
  \bigl[1+p_2(Q)^mG(p_2(Q),p_3(Q),p_4(Q))\bigr]Jf(x)
 \]
@@ -362,6 +366,16 @@ Z.~Xu and I.~Sabadini,
 \emph{Generalized partial-slice monogenic functions: a synthesis of two function theories},
 Advances in Applied Clifford Algebras \textbf{34}, article 10 (2024).
 \href{https://doi.org/10.1007/s00006-024-01314-1}{doi:10.1007/s00006-024-01314-1}.
+
+\bibitem{CW}
+W.~Craig and S.~Weinstein, \emph{On determinism and well-posedness in multiple time dimensions},
+Proc. R. Soc. A \textbf{465} (2009), 3023--3046.
+\href{https://arxiv.org/abs/0812.0210}{arXiv:0812.0210}.
+
+\bibitem{Gantumur}
+T.~Gantumur, \emph{The Cauchy--Kovalevskaya theorem},
+Math 580 Lecture Notes 2, McGill University (3 October 2011), Theorem~18.
+\href{https://www.math.mcgill.ca/gantumur/math580f11/downloads/notes2.pdf}{Author's lecture notes}.
 
 \bibitem{Repo}
 J.~Hernandez, \emph{GU Formalization}, research repository,

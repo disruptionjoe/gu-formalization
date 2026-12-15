@@ -50,3 +50,7 @@ Required checks: unchanged scientific verdicts, choice snapshot and program_focu
 ## Independent finite path added 2026-12-11
 
 [Independent check](INDEPENDENT-CHECK.md) and [certificate](independent-check.json):139 exact assertions pass on production and fresh replay using only Python standard-library rational arithmetic, with no imports from the original probes. Selected fixed-space, trace-conormal, Jacobian and counting outputs agree; deliberate oracle mutations are rejected. TeX and build-script hashes match the unchanged premise ledger. This is not fresh execution of the original306/488-check suites or Lean proofs, and no PDF rendering claim is refreshed. Analytic/physical scope and draft-only lifecycle remain unchanged.
+
+## 2026-12-14 preparation replay
+
+See [readiness review](READINESS-2026-12-14.md) for the two fresh written-proof reviews, convention clarifications, bounded primary-literature comparison and companion-paper assessment. The independent checker passed 139 controls on both versions. After rebuilding and inspecting all ten final pages, manuscript/PDF hashes and checker dependency custody were refreshed; computed mathematical outputs are unchanged. The historical owner revision remains the mathematical basis. No full analytic Lean verification or external publication is claimed.

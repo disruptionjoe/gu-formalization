@@ -14,7 +14,7 @@ classification: INTERNAL_STRUCTURAL_ONLY
 
 **Working draft, not a publication candidate or submitted paper.**
 
-[Read the PDF](manuscript.pdf) · [Edit the LaTeX](manuscript.tex) · [Premise ledger](CLAIM-AND-PREMISE-LEDGER.json) · [Verification](VERIFICATION.md) · [Review](review.md).
+[Read the PDF](manuscript.pdf) · [Edit the LaTeX](manuscript.tex) · [Premise ledger](CLAIM-AND-PREMISE-LEDGER.json) · [Verification](VERIFICATION.md) · [Review](review.md) · [2026-12-14 readiness and companion assessment](READINESS-2026-12-14.md).
 
 ## The paper's argument
 
@@ -40,7 +40,7 @@ target: section observation and analytic extension MAP-TYPE=intertwiner
 
 The manuscript distinguishes constant seeds from unrestricted profiles, finite jets from all analytic jets, and bulk nonuniqueness from failure of observed predictivity. A chosen state space or quotient can restore uniqueness. The main missing physical input remains a source-supported admissibility or quotient rule.
 
-The appropriate next manuscript step is author review of this draft and its contribution claim. Research continuation remains the existing source-supported restriction/quotient and separately scoped weak-response work; drafting creates no checkpoint or priority change. A decision to stage or submit is separate from completion of this draft.
+The 2026-12-14 preparation pass replayed the independent checks, reviewed the analytic proofs, clarified germ conventions and added the Craig-Weinstein precedent. The appropriate next manuscript step is author review of the revised draft and its narrow contribution claim. Research continuation remains the existing source-supported restriction/quotient and separately scoped weak-response work; drafting creates no checkpoint or priority change. A decision to stage or submit is separate from completion of this draft.
 
 To rebuild from the repository root:
 

@@ -99,6 +99,15 @@
       "url": "https://doi.org/10.1007/s00006-024-01314-1",
       "location": "Theorems2.10-2.11",
       "role": "Restricted-class uniqueness is not excluded."
+    },
+    {
+      "url": "https://arxiv.org/abs/0812.0210",
+      "role": "Finite-derivative higher-codimension nonuniqueness precedes this work; distinct operator/data class."
+    },
+    {
+      "url": "https://www.math.mcgill.ca/gantumur/math580f11/downloads/notes2.pdf",
+      "location": "Theorem18",
+      "role": "First-order analytic CK existence and uniqueness; subtract initial seed."
     }
   ],
   "novelty_ceiling": "Specific rigidity plus invariant filtered-ambiguity synthesis; bounded search, no world-first certificate.",
@@ -107,11 +116,12 @@
     "two mathematical reviewers accepted corrected draft",
     "hostile editorial review; nonzero W and d>=1 repairs integrated",
     "Taylor-polynomial proof removes common-radius concern",
-    "10 pages compiled with no TeX warnings; all pages rendered/inspected"
+    "10 pages compiled with no TeX warnings; all pages rendered/inspected",
+    "2026-12-14: two fresh internal proof reviews; germ/module conventions clarified; 139 finite controls replayed; ten rebuilt pages visually inspected."
   ],
   "sha256": {
-    "manuscript.tex": "92cc73628cfe5969bf6823d5ee4f68467f7bdf6f17635d7fec295f5a8fd92f22",
-    "manuscript.pdf": "72fd63ba74f6eca429cb777a80a9ce054462c20d134bfebaa9d5f00abc081175",
+    "manuscript.tex": "d8bfe23a099795987b084f16a53f344a7fa0ae16540471449a3ea0cbcc3ea49d",
+    "manuscript.pdf": "30cc4ba9e73bc51e1fb0db971cffeb652db316ed0d84c630b56a92ad0770e852",
     "build.sh": "a951539a7bf0fd571698ca4925365dd30b72f370efc96014acd51e43aa3b0673"
   }
 }
