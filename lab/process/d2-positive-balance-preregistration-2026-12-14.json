@@ -1,0 +1,28 @@
+{
+  "id": "d2-positive-balance-2026-12-14",
+  "registered_at": "2026-12-15T00:20:41.704500+00:00",
+  "basis_revision": "7ccc5aee08636bb044332b69196194fa00277a86",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the fixed inherited259-metric bank admit an exactly certified strictly positive all-clock balance with full189 spanning support?",
+  "sample": "Exact259 metrics of d2_symbol_span_probe.metric_list, no additions or changes",
+  "coefficient": "Same native curvature quadratic B, mapped by189 universal independent rows; positive density/q1 scale accounted separately.",
+  "criteria": {
+    "ESTABLISHED": "Exact positive normalized balance with full189 spanning support on fixed bank.",
+    "RULED OUT": "Exact finite-bank separating functional contradicts strictly positive balance on that bank only.",
+    "UNDETERMINED": "Scout or exact reconstruction fails; no finite or global feasibility conclusion."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.3,
+    "RULED OUT": 0.5,
+    "UNDETERMINED": 0.2
+  },
+  "cap": "One primal LP, one dual LP if needed, each120 seconds; exact reconstruction at rational rounding denominator at most10^12; no new metrics.",
+  "global_ceiling": "Finite separation leaves global positive balance/separation UNDETERMINED. Strictly positive spanning finite balance is a certificate, not a physically selected region.",
+  "controls": [
+    "Real native coefficient matches modular inherited samples",
+    "Exact matrix residual/sign replay",
+    "Wrong sign or weight corruption rejected"
+  ],
+  "no_adoption": true
+}
