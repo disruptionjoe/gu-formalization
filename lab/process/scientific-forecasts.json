@@ -1772,6 +1772,10 @@
     "d2-cone-decision-2026-12-15": {
       "description": "Does the SO3-invariant seven-coordinate image of the native189-dimensional D2 leading all-clock coefficient admit a global one-signed nonzero linear functional over the full Lorentz fibre?",
       "reported_attempt_ids": []
+    },
+    "d2-spectral-form-2026-12-15": {
+      "description": "Is the residual near-section functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout some neighbourhood of the section metric in the Lorentz fibre?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8078,6 +8082,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Coefficient-level statement at leading order h. No physical regulator, finite-h cancellation, state, norm, density, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows. Orbit measures and existential ball unions are proof objects, not adopted regions."
+      }
+    },
+    {
+      "id": "d2-spectral-form-2026-12-15",
+      "kind": "prospective",
+      "requirement": "d2-spectral-form-2026-12-15",
+      "attempt_id": "d2-spectral-form-2026-12-15",
+      "source": "lab/process/d2-spectral-form-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-15T01:20:08.533655+00:00",
+      "registered_at": "2026-12-15T01:20:08.533655+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is the residual near-section functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout some neighbourhood of the section metric in the Lorentz fibre?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "ell-star o q is nonnegative on a neighbourhood of the section metric in the Lorentz fibre",
+        "provenance": {
+          "type": "Pre-execution judgment informed by recorded finite evidence of the preceding run; not GU odds",
+          "ref": "lab/process/d2-spectral-form-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient-level internal structure at leading order h. Method import from representation theory only: no Langlands correspondence, duality, automorphic or arithmetic statement about GU is claimed or tested. No physical regulator, state, norm, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows."
       }
     }
   ],
