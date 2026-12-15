@@ -1,0 +1,35 @@
+{
+  "id": "d2-spectral-form-2026-12-15",
+  "registered_at": "2026-12-15T01:20:08.533655+00:00",
+  "basis_revision": "363f1ff4 on main plus session branch claude/d2-global-balance (d2-cone-decision draft)",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "authority": "Joe direct chat 2026-12-15, second instruction: dig into the Langlands program, find insights that could be impactful and use them. Chosen use: real-group and relative harmonic-analysis structure theory (Chevalley restriction to Cartan subspaces of the symmetric pair GL4/O(3,1), stable invariants across real Cartan classes, Cartan-Helgason spherical vectors, finite-dimensional spherical functions on hyperbolic 3-space) applied as METHOD to the native D2 coefficient. No Langlands duality is asserted of GU; the repository's existing intake (explorations/intake-frenkel-langlands-2026-07-20.md) types that import as having no native anchor and this run respects it.",
+  "question": "Is the residual near-section functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout some neighbourhood of the section metric in the Lorentz fibre?",
+  "construction": "Same D2 leading order-h metric4 coefficient at eta and the block coordinates, mu and ell-star of the d2-cone-decision probe. With S = eta^-1 y: (1) the commutator identity A_P = S^-1 [S, R_P] and the resulting spectral operator form of B_y; (2) restriction of invariant functionals to the two regular Cartan classes of eta-self-adjoint S (four real eigenvalues; one complex-conjugate pair) by analytic continuation of one symmetric rational function of the spectrum; (3) ell-star o F as a degree-4 harmonic polynomial in the relative clock on hyperbolic 3-space with spectrum-dependent coefficients, and the sign of that polynomial for spectra near (1,1,1,1) on both Cartan classes.",
+  "criteria": {
+    "ESTABLISHED": "An exact proof that ell-star o q >= 0 on an open neighbourhood of eta in the full Lorentz fibre (all Cartan classes and their boundaries).",
+    "RULED OUT": "An exact rational Lorentz metric family converging to eta, or an exact asymptotic expansion, on which ell-star o q < 0 arbitrarily close to eta.",
+    "UNDETERMINED": "Neither is obtained within the cap; closed forms or partial-stratum sign statements are then reported only as secondary structure."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.45,
+    "RULED OUT": 0.15,
+    "UNDETERMINED": 0.4
+  },
+  "forecast_scope": "Pre-execution for this question: no computation of the spectral form, the continued invariant or the clock polynomial was run before registration. It is informed by the finite evidence already recorded in the d2-cone-decision draft (nonnegative on sampled perturbations, fourth-order coefficient positive on listed directions, exact zeros on a degenerate family) and by the pending read-only reviewer searches of that draft, whose results were not known at registration. Not GU odds.",
+  "secondary_unscored": [
+    "Commutator identity and spectral operator form of the full coefficient B_y: recorded ESTABLISHED only if verified exactly against the inherited native form.",
+    "Global closed form of mu o F as a symmetric rational function of the spectrum of S on the whole fibre, and its sign on the complex-pair Cartan class. Expectation: negative values occur only off the real class; any open all-clock cancelling region must meet the complex-pair class.",
+    "Spherical decomposition 7 = 2 + 3 + 2 of the invariant coordinates and the identification of ell-star o F as an eigenfunction of the hyperbolic Laplacian on clocks with eigenvalue 24 = 4(4+2)."
+  ],
+  "cap": "One exact probe and certificate. Floating-point search may guide but is not evidence. No new action, density or regulator; no extension beyond leading order h.",
+  "global_ceiling": "Coefficient-level internal structure at leading order h. Method import from representation theory only: no Langlands correspondence, duality, automorphic or arithmetic statement about GU is claimed or tested. No physical regulator, state, norm, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows.",
+  "controls": [
+    "Spectral form equals inherited native form on all 210 coefficients for metrics of both Cartan classes",
+    "Closed forms checked on the eight d2-cone-decision certificate metrics",
+    "Planted wrong spectral kernel and wrong continuation are rejected",
+    "Any sign theorem replayed on exact rational samples of each stratum including Jordan-type boundary metrics"
+  ],
+  "no_adoption": true
+}

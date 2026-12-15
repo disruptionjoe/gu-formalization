@@ -59,3 +59,7 @@ Both candidate notes claim bookkeeping in matrix entries which are not present i
 The substantive picture is promising but conditional: the reviewed leading coefficient can cancel globally, while sufficiently near the section it cannot cancel over an admissible open region. This concerns the leading reconstructed D2 coefficient only, not a physical regulator, finite coupling, state positivity or SOURCE. The corrections distinguish point-supported measures from open regions and fixed-clock invariance from covariance.
 
 Next: integrate the five corrections, reconcile the forecast files without changing their priors, replay affected checks, then finish Tier1 bookkeeping. An explicit-radius calculation should wait until this acceptance is durable. Keep both existing candidate branches for their unique unfinished work; no new scientific branch or bet is needed. This report and manifest are the only main-branch effects of this run.
+
+## Subsequent acceptance completion — 2026-12-15
+
+The provisional findings above are preserved as history. Joe authorized the stated reconciliation by subsequent Go. The five corrections, fresh recheck, exact replay and original-prior bookkeeping are now recorded in [final acceptance](2026-12-15-d2-spectral-form-review.md). The corrected candidate results are integrated alongside this append; no unresolved forecast conflict remains.

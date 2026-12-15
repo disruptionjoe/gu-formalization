@@ -64,3 +64,32 @@ The local quartic-to-analytic argument also survived challenge. The strongest re
 The attempted merge into main stopped at conflicting additions in `lab/process/scientific-forecasts.json` and its generated view, following the repository's same-line-conflict rule. Main has the accepted LC view-jets entry; the candidate adds the spectral entry and updates the cone result. Neither side should be discarded. The recommended integration preserves all three IDs, preserves the LC entry verbatim, applies only the candidate's cone/spectral updates, and regenerates the readable view. No conflict resolution was performed by this review.
 
 The candidate is preserved as `conflict/cone-acceptance`; the original author's branch remains untouched. This review is separable and published on main. The next step is to apply the bounded corrections, reconcile those forecast additions, complete the missing native routing/counter records once, and rerun the affected gates before publishing the scientific owners. No fresh radius calculation or physical interpretation is needed to close this acceptance boundary.
+
+## Final acceptance completion — 2026-12-15
+
+
+Basis: main `3cf86721e06667820f9589988b4711708698dd1e`; candidate `3076b3d4e58bf0c01d54692a8eabc4197b018b3f`. This completion applies the five corrections in the [pending review](2026-12-15-d2-pending-acceptance-review.md). It does not repeat or erase the original derivation and forecast provenance.
+
+## Independent recheck
+
+Two fresh specialists (cone/algebra and local analytic geometry) and one hostile reviewer re-read the corrected manuscripts. All accept the mathematics in its declared leading order-h coefficient class. They identified three residual headline/summary qualifications, now applied: no **open-region** balance in the positively co-diagonal class, **relatively compact** open regions, and uniqueness only of the **rotation-invariant/averaged** obstruction. No full dual-cone uniqueness is asserted.
+
+The algebra reviewer checked that simultaneous curvature/clock covariance, reflection parity and degree at most four justify the ten-dimensional interpolation space; fixed-clock Lorentz invariance is not assumed. The geometry reviewer checked the rank-one equality cone including null points, polynomial continuation of the gradient after clearing denominators, and the analytic remainder argument. The hostile reviewer checked conformal-ray point measures, finite vector integrability and all summary claims. No new proof blocker was found. These are internal reviews, not external certification.
+
+## Exact validation
+
+Fresh exact replays passed: cone162 and spectral92 assertion evaluations, including planted-error controls. The spectral probe's informal zero-set labels were changed from triple-eigenvalue to eta-multiple plus rank-one; its mathematics is unchanged and its certificate is regenerated. Lean covers sample integer arithmetic only, not the analytic, averaging or moment-realization theorems.
+
+## Bookkeeping and provenance
+
+The forecast conflict is reconciled by immutable attempt ID: all shared entries agree; the candidate adds only the spectral registration and its requirement. Main's later entries are preserved. Original probabilities, registration timestamps and provenance are unchanged. Outcomes are cone RULED OUT (Brier .0278) and local spectral sign ESTABLISHED (Brier .485). The cone score remains explicitly excluded from blind/exploratory calibration because its result was known before registration.
+
+The two attempts had no matrix bookkeeping entries on main. Their acceptance is credited once: scientific counter376->378, LB-CLASS237->239. Replays receive no extra credit; LC remains due at379. Scientific cells and intersections, grades, verdicts, action class, bets, packet caps and physical-choice budget are unchanged.
+
+## Scope and continuation
+
+Global all-clock cancellation exists for the leading coefficient, but cannot be realized by a nonempty relatively compact open region sufficiently near the section. Point-supported measures on the exceptional zero family are not excluded. No regulator, physical state, full finite-coupling solution or SOURCE bridge is supplied. The first remaining mathematical discriminator is an explicit neighbourhood bound; dispatch remains subject to ordinary selection.
+
+### Completion checks
+
+Both core Lean4.32.0-rc1 files passed (sample arithmetic only). Forecast, program-focus, frontmatter, comparator-routing, public-path hygiene, routing-link, conditional-evidence, kill-target and diff checks passed. Changed owner links resolve. All non-target forecast entries and both original priors are unchanged; scientific cells, intersections and shrinkage log are unchanged. The repository-wide typed-carrier audit remains red with exactly the same77 findings as clean main3cf86721e; no added finding belongs to this change. The five historic comparator-routing gaps are unchanged.

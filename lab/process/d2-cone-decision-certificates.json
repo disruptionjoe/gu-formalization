@@ -1,0 +1,657 @@
+{
+  "basis_revision": "93135c1fa5fa020f3b95f2df6cb06c419bbd00e3",
+  "outcome": "RULED OUT",
+  "statement": "No nonzero linear functional has one weak sign on the native all-clock leading coefficient over the full Lorentz fibre.",
+  "metrics": [
+    [
+      [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        -2,
+        -1
+      ],
+      [
+        -1,
+        0,
+        -1,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        -1,
+        1,
+        2,
+        2
+      ]
+    ],
+    [
+      [
+        -1,
+        -1,
+        1,
+        -2
+      ],
+      [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        -2,
+        -1,
+        2,
+        -2
+      ]
+    ],
+    [
+      [
+        -2,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        2,
+        2,
+        -1
+      ],
+      [
+        1,
+        2,
+        2,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        2
+      ]
+    ],
+    [
+      [
+        -1,
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        -2,
+        1,
+        -2
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        -2,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        -2,
+        -1
+      ],
+      [
+        1,
+        2,
+        -2,
+        -1
+      ],
+      [
+        -2,
+        -2,
+        2,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        -2,
+        1,
+        0
+      ],
+      [
+        -2,
+        -1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        -1,
+        -2,
+        2
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      [
+        -2,
+        1,
+        2,
+        -1
+      ],
+      [
+        2,
+        -1,
+        -1,
+        2
+      ]
+    ]
+  ],
+  "weights": [
+    246796295,
+    1990432384,
+    118663027,
+    82488114,
+    294627348,
+    44664246,
+    275978560,
+    304851052
+  ],
+  "owned_invariant_coordinates": [
+    [
+      "14",
+      "50",
+      "41",
+      "-11/2",
+      "9",
+      "-34",
+      "2"
+    ],
+    [
+      "-131/32",
+      "-31/8",
+      "-413/32",
+      "1187/64",
+      "851/32",
+      "17/8",
+      "9/32"
+    ],
+    [
+      "70",
+      "14",
+      "81",
+      "-211/2",
+      "-103",
+      "-90",
+      "-10"
+    ],
+    [
+      "-8",
+      "24",
+      "-68/3",
+      "22/3",
+      "-156",
+      "560/3",
+      "224/3"
+    ],
+    [
+      "170/9",
+      "100/9",
+      "97/18",
+      "-113/36",
+      "13/2",
+      "-124/9",
+      "-28/9"
+    ],
+    [
+      "-16",
+      "-16",
+      "-34",
+      "-10",
+      "-6",
+      "202",
+      "2"
+    ],
+    [
+      "38",
+      "16",
+      "1/2",
+      "-29/4",
+      "11/2",
+      "-20",
+      "-10"
+    ],
+    [
+      "-60",
+      "-50",
+      "25",
+      "-133/2",
+      "-109",
+      "0",
+      "-8"
+    ]
+  ],
+  "block_invariant_coordinates": [
+    [
+      "50/9",
+      "2",
+      "2/9",
+      "22/3",
+      "121/15",
+      "-47/15",
+      "-74/15"
+    ],
+    [
+      "-31/72",
+      "129/80",
+      "1/32",
+      "59/40",
+      "-889/960",
+      "1/4",
+      "337/60"
+    ],
+    [
+      "14/9",
+      "-26/3",
+      "-10/9",
+      "2/3",
+      "133/15",
+      "-31/3",
+      "-422/15"
+    ],
+    [
+      "8/3",
+      "-8/15",
+      "224/27",
+      "-1328/45",
+      "12/5",
+      "1288/45",
+      "-544/45"
+    ],
+    [
+      "100/81",
+      "-8/135",
+      "-28/81",
+      "181/90",
+      "91/27",
+      "-242/135",
+      "-5/18"
+    ],
+    [
+      "-16/9",
+      "-18/5",
+      "2/9",
+      "-73/15",
+      "-56/15",
+      "307/15",
+      "49/15"
+    ],
+    [
+      "16/9",
+      "-14/15",
+      "-10/9",
+      "22/15",
+      "89/15",
+      "-10/3",
+      "0"
+    ],
+    [
+      "-50/9",
+      "-36/5",
+      "-8/9",
+      "-52/5",
+      "-38/3",
+      "-16/15",
+      "-56/3"
+    ]
+  ],
+  "block_coordinate_names": [
+    "(trE)^2",
+    "trE trS - E0.S0/3",
+    "(trS)^2",
+    "|Ha|^2 + E0.S0",
+    "|E0|^2",
+    "|S0|^2",
+    "|Hs|^2 - E0.S0"
+  ],
+  "principal_null_invariants": [
+    [
+      "0",
+      "1/3",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "owned_from_block_matrix": [
+    [
+      "-12",
+      "0",
+      "0",
+      "0",
+      "10",
+      "0",
+      "0"
+    ],
+    [
+      "9",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "3",
+      "0",
+      "9/4",
+      "0",
+      "0",
+      "-15/4"
+    ],
+    [
+      "0",
+      "6",
+      "0",
+      "-9/8",
+      "0",
+      "0",
+      "15/8"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "15/4",
+      "0",
+      "0",
+      "15/4"
+    ],
+    [
+      "0",
+      "0",
+      "-12",
+      "0",
+      "0",
+      "10",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "9",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "mu_block": [
+    "0",
+    "3",
+    "0",
+    "-3/2",
+    "5",
+    "5",
+    "-5/2"
+  ],
+  "mu_owned": [
+    "1/2",
+    "2/3",
+    "1/3",
+    "1/3",
+    "-1/2",
+    "1/2",
+    "2/3"
+  ],
+  "mu_on_certificate": [
+    "32",
+    "-947/64",
+    "36",
+    "228",
+    "97/18",
+    "72",
+    "8",
+    "-28"
+  ],
+  "ell_block": [
+    "-6",
+    "-6",
+    "-6",
+    "-3",
+    "2",
+    "2",
+    "3"
+  ],
+  "ell_owned": [
+    "1/5",
+    "-2/5",
+    "-6/5",
+    "-2/5",
+    "-1/5",
+    "1/5",
+    "-2/5"
+  ],
+  "ell_on_certificate": [
+    "-368/5",
+    "607/160",
+    "-40",
+    "776/15",
+    "-391/45",
+    "444/5",
+    "12/5",
+    "148/5"
+  ],
+  "ell_casimir_eigenvalue": "24",
+  "second_order": {
+    "a_S": [
+      "2/3",
+      "0",
+      "0",
+      "-2",
+      "2",
+      "0",
+      "-2"
+    ],
+    "a_V": [
+      "-4/3",
+      "0",
+      "-4/9",
+      "16/3",
+      "-4",
+      "-4/3",
+      "16/3"
+    ],
+    "a_T": [
+      "2/9",
+      "0",
+      "2/3",
+      "-8/3",
+      "2/3",
+      "2",
+      "-8/3"
+    ],
+    "positive_relation": [
+      16,
+      9,
+      6
+    ]
+  },
+  "ell_fourth_order_on_listed_directions": [
+    "48/5",
+    "8/5",
+    "96/5",
+    "96/5",
+    "144/5",
+    "48/5",
+    "536/5",
+    "368/5",
+    "192/5",
+    "608/5"
+  ],
+  "check_count": 162,
+  "checks": [
+    "20 inherited coordinate curvatures are algebraic",
+    "21 wedge quadratics are independent",
+    "Casimir annihilates mu",
+    "a_S a_V a_T have the recorded exact values",
+    "all eight weights strictly positive integers",
+    "certificate metric has Lorentz signature (3,1)",
+    "certificate metric is symmetric with integer entries of size at most 2",
+    "closed form of mu holds on the complete 125-node interpolation grid",
+    "closed form vanishes only on multiples of eta among the samples",
+    "conformal direction is exactly null at every computed order",
+    "coordinate change between the two invariant systems is invertible",
+    "corrupted metric is rejected",
+    "corrupted weight is rejected",
+    "eight invariant vectors have rank 7",
+    "electric/magnetic/spatial blocks parametrize all 20 algebraic curvature dimensions",
+    "ell annihilates second and third order",
+    "ell annihilates the three principal-null invariants",
+    "ell is a Casimir eigenvector",
+    "ell is nonnegative on 48 deterministic rational perturbations of eta (finite evidence, not a theorem)",
+    "ell is nonnegative on sampled boosted co-diagonal metrics",
+    "ell is rotation-invariant but not boost-invariant",
+    "ell takes both signs on the certificate metrics",
+    "ell vanishes exactly on metrics eta plus one rank-one eigen-direction, boosted or not",
+    "every seven of the eight vectors are independent (zero is interior to the simplex)",
+    "exact positive balance supported on co-diagonal metrics with two negative relative eigenvalues (rank 7)",
+    "exact zero balance in the independent block coordinates",
+    "exact zero balance in the owned invariant coordinates",
+    "fourth-order coefficient of ell is positive on the ten mixed directions",
+    "fourth-order coefficient of ell on pure vector and tensor directions is 8/5",
+    "fourth-order coefficient of ell vanishes on single-eigenvalue directions",
+    "independent block form equals inherited native form on all 210 coefficients",
+    "invariant coordinates are homogeneous of degree -2",
+    "invariant coordinates unchanged by a rational non-cube rotation",
+    "invariants have rank exactly 7 on principal symbols",
+    "mu and ell expressed in owned coordinates reproduce their values",
+    "mu and ell vanish on all 21 wedge quadratics",
+    "mu annihilates the three principal-null invariants",
+    "mu does not annihilate second order",
+    "mu equals its manifestly positive closed form on diagonal aligned metrics",
+    "mu is invariant under every Lorentz generator",
+    "mu is negative on the co-diagonal Lorentz metric diag(1,-1,4,4) with a negative relative eigenvalue pair",
+    "mu on a boosted co-diagonal metric equals the closed form of its eigenvalues",
+    "mu on each squared curvature entry is eps_P eps_Q c_PQ with c in {2/3, 1/3, 1/2}",
+    "mu takes both signs on the certificate metrics",
+    "orders 0 and 1 vanish and order 2 obeys the scalar/vector/tensor law",
+    "owned coordinates equal the fixed linear image of block coordinates",
+    "owned invariant matrix has 210 rows and 7 columns",
+    "owned seed invariant coordinates reproduced",
+    "positive second-order relation 16 a_S + 9 a_V + 6 a_T = 0",
+    "principal-null invariant vanishes identically on symbols",
+    "projection coefficient functional is so(3)-invariant",
+    "projection is the identity on each invariant",
+    "rational Lorentz transformation preserves eta",
+    "second and third order together span exactly 6 of the 7 dimensions",
+    "second-order vectors span a plane",
+    "sign-flipped weight fails both the positivity predicate and the balance",
+    "signature predicate is a genuine control: -y has the same coordinates and is rejected only by signature",
+    "so(3)-invariant functionals on curvature quadratics form a 10-dimensional space",
+    "the ten projection functionals are independent"
+  ],
+  "dependencies": {
+    "lab/process/d2-invariant-cone-certificates.json": "b01ebdbc5173ac9f5e07f23c810824e3f07aeebf30ecc6f65ba2667b223806fe",
+    "tests/program-focus/d2_symbol_span_probe.py": "2375e3ba8ac5a3883cd01da281416fcbd6ba4810dba531979649c8d11ba101cc",
+    "tests/program-focus/d2_positive_balance_probe.py": "84ee3cc63d14fd14f74777174c553d798b9fd0838d54979e52f2f1af411de84c",
+    "lab/process/d2-cone-decision-preregistration-2026-12-15.json": "78419b29cca8a5a6f0aa139f004a91ca155352a640240e6fd48a2b329835a4af"
+  },
+  "probe_sha256": "edc7456673b1f5b2f90600981adbbab2225b68630bd4eb3e2b214f12d852e1a4"
+}

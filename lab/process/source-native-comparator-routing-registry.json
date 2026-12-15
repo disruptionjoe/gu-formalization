@@ -916,6 +916,14 @@
     {
       "path": "lab/process/gyroscopic-assessment-2026-12-15.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-cone-decision-2026-12-15.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-spectral-form-2026-12-15.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

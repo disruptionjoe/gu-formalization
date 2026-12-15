@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 237,
+      "runs": 239,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 376,
+    "count": 378,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10314,5 +10314,17 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED exact joint-readout principal defects: zero1-5, nonzero6-13, explicit hidden128-spinor response and local analytic-jet transfer; physical merge remains UNDETERMINED.",
     "effect": "LC375->376; POSITIVE-MERGE2->3/24; no LB credit. No scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
+  },
+  "d2_cone_decision_2026_12_15": {
+    "evidence": "explorations/conditional-build/d2-cone-decision-2026-12-15.md",
+    "tier": "T1",
+    "actual_delta": "RULED OUT a nonzero global weak separator for the189-dimensional leading coefficient; ESTABLISHED existential relatively compact all-clock cancelling open regions and positively co-diagonal open-region exclusion, with conformal-ray measure exception.",
+    "effect": "Acceptance books previously uncredited attempt: B376->377, LB237->238. No additional replay credit. LC next at counter379; bets unchanged. No scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
+  },
+  "d2_spectral_form_2026_12_15": {
+    "evidence": "explorations/conditional-build/d2-spectral-form-2026-12-15.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED commutator and spectral expressions, near-section nonnegative averaged obstruction with eta-multiple plus rank-one zero family; RULED OUT all-clock cancellation by nonempty relatively compact open regions in that neighbourhood. Radius and full finite-h dynamics UNDETERMINED.",
+    "effect": "Acceptance books previously uncredited attempt: B377->378, LB238->239. No additional replay credit. LC next at counter379; bets unchanged. No scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
   }
 }
