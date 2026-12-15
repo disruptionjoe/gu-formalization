@@ -1393,6 +1393,11 @@
       "path": "lab/process/five-proposals-assessment-2026-12-14.md",
       "basis_commit": "65fb28dc725c7d0b377dbf9008e0dfa6f6017668",
       "summary": "Five proposals assessed against owners and primary sources: JD requires actual field symmetry/domain; RP3 and simple fold already owned; minimization and Mellin identifications bridge-gated. No new test, state, priority or scientific retyping."
+    },
+    {
+      "path": "explorations/conditional-build/quick-connections-2026-12-14.md",
+      "basis_commit": "5ced80e9fc5e32e20c83032288a4d0e1efa27b0e",
+      "summary": "Exact controls distinguish kernel norms from transported equivalence, orbit minima from exponential stability, and vertical scale product from full metric principal separation. No native state or full operator transfer."
     }
   ]
 }

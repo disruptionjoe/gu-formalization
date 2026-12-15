@@ -126,6 +126,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |d2-symbol-span-2026-12-14|0|1|UNDETERMINED|
 |fibre-mirror-geometry-2026-12-14|0|1|UNDETERMINED|
 |fibre-mirror-parity-2026-12-14|0|1|UNDETERMINED|
+|quick-connections-2026-12-14|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -295,6 +296,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |d2-symbol-span-2026-12-14|prospective|ESTABLISHED / 0.55|ESTABLISHED|0.365000|
 |fibre-mirror-geometry-2026-12-14|prospective|RULED OUT / 0.85|RULED OUT|0.035000|
 |fibre-mirror-parity-2026-12-14|prospective|RULED OUT / 0.55|RULED OUT|0.335000|
+|quick-connections-2026-12-14|prospective|ESTABLISHED / 0.8|ESTABLISHED|0.060000|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

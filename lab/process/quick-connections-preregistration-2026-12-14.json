@@ -1,0 +1,29 @@
+{
+  "registered_at": "2026-12-15T00:04:15.663011+00:00",
+  "basis": "5ced80e9fc5e32e20c83032288a4d0e1efa27b0e",
+  "tier": "T2",
+  "target": "LB-CLASS",
+  "attempt_id": "quick-connections-2026-12-14",
+  "question": "Do the fixed controls demonstrate kernel-norm dependence, nonattainment without exponential instability, and nonseparation of pure fibre scale from the tautological base principal term?",
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.1
+  },
+  "criteria": {
+    "ESTABLISHED": "All three fixed claims verified exactly, with explicit transported-identification and joint-scaling controls.",
+    "RULED OUT": "An exact countercalculation falsifies at least one compound claim in its fixed control.",
+    "UNDETERMINED": "Any required typing or exact verification cannot be completed."
+  },
+  "tests": [
+    "K=diag(1,-1,1), D=diag(0,0,1), boost B first2=(5/3,4/3;4/3,5/3), J0=K, J1=B J0 B^-1. H=KJ. Compare zero-projector kernel form under identity and B.",
+    "N=(0,1;0,0), g=diag(t,1/t), t>0, Lp=(L+L.T)/2. Exact orbit norm infimum and exp(sN); hyperbolic diag(1,-1) comparison.",
+    "g=exp(r)gbar; scalar principal metric with tautological horizontal g and vertical trace metric. Check [d_r,P], joint V=d_r-x*d_x/2, vertical-only and xi_x=0 controls."
+  ],
+  "scope": "Finite algebra controls plus local native metric principal diagnostic. Not RAQ continuous-spectrum construction, native full-operator symmetry, GU dynamical instability or positive physical state.",
+  "deferred": [
+    "Fold action/Euler multiplier not authenticated in this dispatch",
+    "Global spin lift/extension unowned in inspected local fixtures",
+    "Full D2 adjoint/domain, native Casimir and holonomy minimization prerequisites remain separate"
+  ]
+}

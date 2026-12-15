@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 233,
+      "runs": 234,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 370,
+    "count": 371,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10180,7 +10180,7 @@
   "d2_symbol_factor_2026_12_13": {
     "evidence": "explorations/conditional-build/d2-symbol-factor-2026-12-13.md",
     "tier": "T2",
-    "actual_delta": "ESTABLISHED dimension-independent mixed-block identity S6=-(q/2)B, native null-source control and radial dr/r\u00b2 moment. Actual regulated coefficient, finite-h inverse/domain and physical modes UNDETERMINED.",
+    "actual_delta": "ESTABLISHED dimension-independent mixed-block identity S6=-(q/2)B, native null-source control and radial dr/r² moment. Actual regulated coefficient, finite-h inverse/domain and physical modes UNDETERMINED.",
     "effect": "One B run356->357, LB222->223. Formal mixed-block identity only; no cell/intersection, ledger, SOURCE, grade, cap, bet, priority or physical-choice change."
   },
   "wedge_finite_feedback_2026_12_13": {
@@ -10222,7 +10222,7 @@
   "lc_quotient_merge_2026_12_14": {
     "evidence": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
     "tier": "T2",
-    "actual_delta": "ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q\u00b1, common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer UNDETERMINED.",
+    "actual_delta": "ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q±, common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer UNDETERMINED.",
     "effect": "Nonabsorbed LC363->364, BET-POSITIVE-MERGE1->2/24; no scientific matrix cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
   },
   "native_boundary_extension_2026_12_14": {
@@ -10263,6 +10263,16 @@
     "matrix_delta": "none",
     "counter_before": 369,
     "counter_after": 370,
+    "physical_choices_adopted": 0
+  },
+  "quick_connections_2026_12_14": {
+    "target": "LB-CLASS",
+    "tier": "T2",
+    "owner": "explorations/conditional-build/quick-connections-2026-12-14.md",
+    "outcome": "ESTABLISHED exact finite kernel-norm/transport and sl2 minimization controls; local scalar metric principal pure-scale diagnostic. Native physical transfers UNDETERMINED.",
+    "matrix_delta": "none",
+    "counter_before": 370,
+    "counter_after": 371,
     "physical_choices_adopted": 0
   }
 }

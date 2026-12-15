@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "checks": 32,
+  "check_names": [
+    "Krein isometry B",
+    "D Krein symmetric",
+    "J involution 0",
+    "J Krein selfadjoint 0",
+    "H positive 0",
+    "A Hilbert symmetric 0",
+    "zero projector 0",
+    "J involution 1",
+    "J Krein selfadjoint 1",
+    "H positive 1",
+    "A Hilbert symmetric 1",
+    "zero projector 1",
+    "same A",
+    "different kernel forms",
+    "fixed e1 norm41/9",
+    "transport restores pairing",
+    "JD defect equals original",
+    "JD defect equals original",
+    "Lp orbit norm",
+    "no diagonal-orbit minimum",
+    "nilpotent all eigenvalues0",
+    "exact polynomial flow",
+    "compact and noncompact pieces do not commute",
+    "nilpotent nonzero",
+    "hyperbolic diagonal conjugacy fixed",
+    "hyperbolic exponential flow",
+    "hyperbolic norm lower identity",
+    "pure scale principal commutator",
+    "joint scaling control",
+    "base independent control",
+    "Mellin weight shift",
+    "scale metric -4"
+  ],
+  "planted_errors_detected": [
+    "kernel determines norm",
+    "multiplication repairs defect",
+    "Lp alone predicts full spectrum",
+    "pure scale symmetry"
+  ],
+  "kernel": {
+    "H1": [
+      [
+        "41/9",
+        "-40/9",
+        "0"
+      ],
+      [
+        "-40/9",
+        "41/9",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "fixed_e1_norms": [
+      "1",
+      "41/9"
+    ],
+    "transport": "B.T H1 B = H0; no inequivalence theorem"
+  },
+  "minimization": {
+    "nilpotent_norm": "t^4/2",
+    "flow": "I+zN",
+    "hyperbolic_minimum": "2, attained by diag(1,-1), still exponential"
+  },
+  "scale": {
+    "vertical_metric": "-4 dr^2",
+    "principal_commutator": "exp(-r) d_x^2 on base-time slice",
+    "joint_generator": "d_r - (x/2)d_x",
+    "scope": "Local scalar principal metric diagnostic, not full D2 or global dilation symmetry"
+  },
+  "probe_sha256": "8e71fd08dac96b50a8d04e14bef948d7d5703a9b2f1ee11b8403915d6a40845b",
+  "dependencies": {
+    "explorations/conditional-build/metric-bundle-general-statement-2026-12-03.md": "2946510719fdd27f46d3240c3a049356064622af0f8a9e7c3a0e12754f6b885d",
+    "explorations/conditional-build/fibre-mirror-2026-12-14.md": "f9ae2a88586057955942ef8f79777544b3628d48e2620a1618053f93bdbd8dff",
+    "explorations/conditional-build/metric-bundle-prior-art-2026-12-03.md": "90f6cc87d7d4167629ceae6d1d498bd17b575eaf9225b7eab299c9424d6a166a",
+    "explorations/conditional-build/temporal-dilation-quotient-2026-12-03.md": "28f352f18ccefa5a8dfe06466bef9f513eba4f699dd6a74111e81640e022a496",
+    "lab/process/five-proposals-assessment-2026-12-14.md": "b8f6eb4e8feabdc2f25b467cef7d8935dde07a819b50a463f4f6370becedc051"
+  }
+}

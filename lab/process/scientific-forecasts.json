@@ -1748,6 +1748,10 @@
     "fibre-mirror-parity-2026-12-14": {
       "description": "Does the specified tensor-Spin mirror on the full split-reference E1920 zero-mode generator satisfy at least one of JLJ=+L,-L,+Lsharp,-Lsharp?",
       "reported_attempt_ids": []
+    },
+    "quick-connections-2026-12-14": {
+      "description": "Do the fixed controls demonstrate kernel-norm dependence, nonattainment without exponential instability, and nonseparation of pure fibre scale from the tautological base principal term?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7838,6 +7842,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "native_graph_preservation_probe.fixture ops[L]; all shape lower terms at split reference; not W2 stationary sheets or printed John connection generator"
+      }
+    },
+    {
+      "id": "quick-connections-2026-12-14",
+      "kind": "prospective",
+      "requirement": "quick-connections-2026-12-14",
+      "attempt_id": "quick-connections-2026-12-14",
+      "source": "lab/process/quick-connections-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-15T00:04:15.663011+00:00",
+      "registered_at": "2026-12-15T00:04:15.663011+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.06,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/quick-connections-2026-12-14.md",
+      "statement": "Do the fixed controls demonstrate kernel-norm dependence, nonattainment without exponential instability, and nonseparation of pure fibre scale from the tautological base principal term?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do the fixed controls demonstrate kernel-norm dependence, nonattainment without exponential instability, and nonseparation of pure fibre scale from the tautological base principal term?",
+        "provenance": {
+          "type": "Pre-execution exact-control judgment; mechanisms transparent, no physical-probability forecast",
+          "ref": "lab/process/quick-connections-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Finite algebra controls plus local native metric principal diagnostic. Not RAQ continuous-spectrum construction, native full-operator symmetry, GU dynamical instability or positive physical state."
       }
     }
   ],
