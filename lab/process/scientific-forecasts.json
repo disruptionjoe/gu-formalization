@@ -1768,6 +1768,10 @@
     "d2-invariant-cone-2026-12-14": {
       "description": "Can the exact SO3 invariant quotient of the native189-dimensional coefficient map and its compact-average convex reduction be certified?",
       "reported_attempt_ids": []
+    },
+    "d2-cone-decision-2026-12-15": {
+      "description": "Does the SO3-invariant seven-coordinate image of the native189-dimensional D2 leading all-clock coefficient admit a global one-signed nonzero linear functional over the full Lorentz fibre?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8038,6 +8042,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No positive balance, global separator, smooth full-span region, physical regulator or positivity result claimed."
+      }
+    },
+    {
+      "id": "d2-cone-decision-2026-12-15",
+      "kind": "prospective-verification",
+      "requirement": "d2-cone-decision-2026-12-15",
+      "attempt_id": "d2-cone-decision-2026-12-15",
+      "source": "lab/process/d2-cone-decision-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-15T01:00:18.270139+00:00",
+      "registered_at": "2026-12-15T01:00:18.270139+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the SO3-invariant seven-coordinate image of the native189-dimensional D2 leading all-clock coefficient admit a global one-signed nonzero linear functional over the full Lorentz fibre?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.03,
+          "RULED OUT": 0.87,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A nonzero linear functional of one sign exists on the native all-clock leading coefficient over the full Lorentz fibre",
+        "provenance": {
+          "type": "Post-scout verification judgment; exploratory scratch computation preceded registration, so this is not a blind forecast and must not be pooled with exploratory calibration",
+          "ref": "lab/process/d2-cone-decision-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient-level statement at leading order h. No physical regulator, finite-h cancellation, state, norm, density, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows. Orbit measures and existential ball unions are proof objects, not adopted regions."
       }
     }
   ],

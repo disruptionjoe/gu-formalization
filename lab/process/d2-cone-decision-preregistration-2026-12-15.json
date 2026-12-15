@@ -1,0 +1,34 @@
+{
+  "id": "d2-cone-decision-2026-12-15",
+  "registered_at": "2026-12-15T01:00:18.270139+00:00",
+  "basis_revision": "93135c1fa5fa020f3b95f2df6cb06c419bbd00e3",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "authority": "Joe direct chat 2026-12-15: one big wave-bounded run, target chosen by the agent from the ledgers, object routing and atlas, not bound to current priorities. Target is the missing object named by d2-invariant-cone-2026-12-14 and d2-positive-balance-2026-12-14.",
+  "question": "Does the SO3-invariant seven-coordinate image of the native189-dimensional D2 leading all-clock coefficient admit a global one-signed nonzero linear functional over the full Lorentz fibre?",
+  "construction": "Same D2 leading order-h metric4 coefficient at eta, same curvature20/quadratic210 quotient and the owned invariant matrix W of d2-invariant-cone-certificates.json. A finite list of at most8 rational Lorentz metrics with integer entries of absolute value at most2, with exact positive rational weights on their SO3 orbit averages; an independent second implementation in electric/magnetic/spatial curvature blocks.",
+  "criteria": {
+    "ESTABLISHED": "An exactly proved nonzero invariant functional of one weak sign on the whole Lorentz fibre (global sign theorem).",
+    "RULED OUT": "An exact strictly positive balance of at most8 invariant coordinate vectors of rank7. With the weak-separator averaging lemma and the owned span189 this excludes every nonzero one-signed functional on the full fibre and supplies the hypothesis of the owned moment-realization theorem at all clocks.",
+    "UNDETERMINED": "Exact replay, the averaging lemma for weak separators, or agreement between the two implementations fails."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.03,
+    "RULED OUT": 0.87,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "POST-SCOUT verification confidence, not blind discovery or GU odds. Before this registration the agent ran exploratory exact evaluations and floating linear programs in a scratch directory outside the repository; they indicated a positive balance. The registered test is the exact in-repository certification, the cross-implementation agreement and independent review.",
+  "secondary_unscored": [
+    "Class sign statement: a Lorentz-invariant functional of the quotient that is strictly positive on every metric diagonal in an eta-orthonormal frame with positive relative eigenvalues (other than multiples of eta). Recorded ESTABLISHED only if the closed form and its Lorentz invariance are exactly verified; otherwise omitted.",
+    "Near-section Taylor classification at eta through fourth order: exact second-order cone, third-order span and the residual invariant functional. Sign of that functional on a neighbourhood is expected to remain UNDETERMINED."
+  ],
+  "cap": "One exact probe, one certificate, no further metric search after registration beyond exact reconstruction of the scouted list; no optimizer result is evidence.",
+  "global_ceiling": "Coefficient-level statement at leading order h. No physical regulator, finite-h cancellation, state, norm, density, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows. Orbit measures and existential ball unions are proof objects, not adopted regions.",
+  "controls": [
+    "Owned W coordinates recomputed through the inherited native integer pipeline",
+    "Independent block implementation agrees through one exact invertible7x7 map",
+    "Corrupted weight, metric and sign are rejected",
+    "Signature of every metric checked exactly"
+  ],
+  "no_adoption": true
+}
