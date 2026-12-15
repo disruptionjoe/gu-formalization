@@ -1780,6 +1780,10 @@
     "d2-spectral-form-2026-12-15": {
       "description": "Is the residual near-section functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout some neighbourhood of the section metric in the Lorentz fibre?",
       "reported_attempt_ids": []
+    },
+    "d2-explicit-radius-2026-12-15": {
+      "description": "Can an explicit positive rational delta be certified such that ||X-I||_F < delta implies ell-star(F(y))>=0 with equality only on eta-multiple plus rank-one metrics?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8158,6 +8162,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Coefficient-level internal structure at leading order h. Method import from representation theory only: no Langlands correspondence, duality, automorphic or arithmetic statement about GU is claimed or tested. No physical regulator, state, norm, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows."
+      }
+    },
+    {
+      "id": "d2-explicit-radius-2026-12-15",
+      "kind": "prospective",
+      "requirement": "d2-explicit-radius-2026-12-15",
+      "attempt_id": "d2-explicit-radius-2026-12-15",
+      "source": "lab/process/d2-explicit-radius-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-15T22:51:49.639405+00:00",
+      "registered_at": "2026-12-15T22:51:49.639405+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Can an explicit positive rational delta be certified such that ||X-I||_F < delta implies ell-star(F(y))>=0 with equality only on eta-multiple plus rank-one metrics?",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.4,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.6
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "A quantitative version of the inherited local sign theorem can be certified in this bounded run",
+        "provenance": {
+          "type": "Pre-computation judgment; qualitative local theorem already owned, explicit uniform constants not computed",
+          "ref": "lab/process/d2-explicit-radius-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No physical regulator, state, finite-h equation, action class, SOURCE or verdict movement."
       }
     }
   ],

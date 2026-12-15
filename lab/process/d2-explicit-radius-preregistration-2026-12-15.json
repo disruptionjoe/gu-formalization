@@ -1,0 +1,26 @@
+{
+  "id": "d2-explicit-radius-2026-12-15",
+  "basis_revision": "3ad11c75ecbfb30f6c33c4295827ee6a7f32de32",
+  "registered_at": "2026-12-15T22:51:49.639405+00:00",
+  "target": "LB-CLASS",
+  "class": "D2 leading order-h all-clock coefficient, held K95, fixed clock eta=diag(-1,1,1,1); inverse relative operator X=y^-1 eta normalized by tr(X)/4=1",
+  "question": "Can an explicit positive rational delta be certified such that ||X-I||_F < delta implies ell-star(F(y))>=0 with equality only on eta-multiple plus rank-one metrics?",
+  "criteria": {
+    "ESTABLISHED": "Uniform exact inequality or rigorous enclosure supplies explicit delta>0, valid near and on the null-inclusive rank-one zero cone.",
+    "RULED OUT": "An exact counterexample contradicts the inherited local theorem in the same class; this is not expected and would require correction review.",
+    "UNDETERMINED": "No uniform explicit radius certified in the bounded polynomial-reduction and remainder-bound attempt; retain exact partial identities and name the failed inequality."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.4,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.6
+  },
+  "method": "Expand the owned rational numerator in trace-normalized inverse coordinates; exploit the owned quartic zero cone and quadratic transverse vanishing to bound higher terms relative to the quartic. One bounded attempt, no sample extrapolation. Norm is auxiliary coordinate distance, not adopted physical norm.",
+  "controls": [
+    "Exact comparison with inherited closed form",
+    "Rank-one/null zero controls",
+    "Planted wrong coefficient rejected",
+    "All constants and norm comparisons stated"
+  ],
+  "ceiling": "No physical regulator, state, finite-h equation, action class, SOURCE or verdict movement."
+}
