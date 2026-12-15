@@ -53,7 +53,7 @@ carrier: real189-dimensional D2 principal coefficient space and its seven-dimens
 pairing: invariant dual evaluations, not a physical inner product ON=coefficient-space
 real_structure: rational curvature coordinates and real Lorentz fibre metrics
 grading: order h, metric derivative degree4
-action_owner: unchanged D2 primitive metric coefficient S_w plus S_F
+action_owner: repository-construction, unchanged D2 primitive metric coefficient S_w plus S_F
 target: all-clock coefficient convex feasibility and its sign structure MAP-TYPE=quotient
 ```
 
