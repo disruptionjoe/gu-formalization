@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 235,
+      "runs": 236,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 373,
+    "count": 374,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10296,5 +10296,11 @@
     "counter_before": 372,
     "counter_after": 373,
     "physical_choices_adopted": 0
+  },
+  "d2_rotation_separator_2026_12_14": {
+    "evidence": "explorations/conditional-build/d2-rotation-separator-2026-12-14.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED exact sign-changing spatial rotation orbit for the inherited separator, with finite-group average also sign-changing across seeds. Global positive balance/separation remains UNDETERMINED.",
+    "effect": "B373->374, LB235->236; bets unchanged. No scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
   }
 }

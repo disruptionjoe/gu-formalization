@@ -1760,6 +1760,10 @@
     "d2-positive-balance-2026-12-14": {
       "description": "Does the fixed inherited259-metric bank admit an exactly certified strictly positive all-clock balance with full189 spanning support?",
       "reported_attempt_ids": []
+    },
+    "d2-rotation-separator-2026-12-14": {
+      "description": "Does the unchanged separator change sign on the fixed24 spatial cube rotations of the three owned seed metrics?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7958,6 +7962,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Finite separation leaves global positive balance/separation UNDETERMINED. Strictly positive spanning finite balance is a certificate, not a physically selected region."
+      }
+    },
+    {
+      "id": "d2-rotation-separator-2026-12-14",
+      "kind": "prospective",
+      "requirement": "d2-rotation-separator-2026-12-14",
+      "attempt_id": "d2-rotation-separator-2026-12-14",
+      "source": "lab/process/d2-rotation-separator-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-15T00:30:23.077945+00:00",
+      "registered_at": "2026-12-15T00:30:23.077945+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.245,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-rotation-separator-2026-12-14.md",
+      "statement": "Does the unchanged separator change sign on the fixed24 spatial cube rotations of the three owned seed metrics?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0,
+          "UNDETERMINED": 0.35
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the unchanged separator change sign on the fixed24 spatial cube rotations of the three owned seed metrics?",
+        "provenance": {
+          "type": "Pre-execution rotation-orbit coefficient judgment, not GU odds",
+          "ref": "lab/process/d2-rotation-separator-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Only this separator extension tested; no positive balance or global alternative excluded."
       }
     }
   ],

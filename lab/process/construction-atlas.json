@@ -1408,6 +1408,11 @@
       "path": "explorations/conditional-build/d2-positive-balance-2026-12-14.md",
       "basis_commit": "7ccc5aee08636bb044332b69196194fa00277a86",
       "summary": "Exact finite259-bank all-clock separator; rank189 bank cannot supply nonnegative balance. No global sign theorem or physical regulator follows."
+    },
+    {
+      "path": "explorations/conditional-build/d2-rotation-separator-2026-12-14.md",
+      "basis_commit": "fb5c5762d761bbcddf1cba941052e73958951b02",
+      "summary": "ESTABLISHED exact sign-changing spatial rotation orbit for the inherited separator, with finite-group average also sign-changing across seeds. Global positive balance/separation remains UNDETERMINED."
     }
   ]
 }

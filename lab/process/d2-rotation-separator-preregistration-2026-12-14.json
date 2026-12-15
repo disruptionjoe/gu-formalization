@@ -1,0 +1,25 @@
+{
+  "id": "d2-rotation-separator-2026-12-14",
+  "registered_at": "2026-12-15T00:30:23.077945+00:00",
+  "basis_revision": "fb5c5762d761bbcddf1cba941052e73958951b02",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the unchanged separator change sign on the fixed24 spatial cube rotations of the three owned seed metrics?",
+  "criteria": {
+    "ESTABLISHED": "Exact negative and inherited positive values on an owned rotation orbit.",
+    "UNDETERMINED": "No negative in this finite test or no exact certificate; global sign remains open."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0,
+    "UNDETERMINED": 0.35
+  },
+  "cap": "All72 seed/rotation pairs; no additional metrics, optimization or continuous-angle scan.",
+  "controls": [
+    "eta and determinant preservation",
+    "direct native covariance",
+    "corrupted sign, rotation and functional detection"
+  ],
+  "global_ceiling": "Only this separator extension tested; no positive balance or global alternative excluded.",
+  "no_adoption": true
+}

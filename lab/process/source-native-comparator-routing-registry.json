@@ -872,6 +872,10 @@
     {
       "path": "explorations/conditional-build/d2-positive-balance-2026-12-14.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-rotation-separator-2026-12-14.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
