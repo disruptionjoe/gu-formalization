@@ -1453,6 +1453,11 @@
       "path": "lab/process/arithmetic-tensor-assessment-2026-12-15.md",
       "basis_commit": "6092e22d2ea358cffd4c6ef3b18f9cd6740cd4a3",
       "summary": "Arithmetic tensor rank/error bounds do not identify the native readout problem: exact rank and dynamical kernel closure differ. Missing same-construction arithmetic encoding; retain a literature trigger without changing U01/U05 or priorities."
+    },
+    {
+      "path": "lab/process/passivity-assessment-2026-12-15.md",
+      "basis_commit": "1f5783ce62fae843f1d25847ccf232d0ff3d26c0",
+      "summary": "Passivity audit distinguishes indefinite transfer flux, contractive scattering and positive internal storage. K77 incoming split does not supply K95 ports; native passive-storage obstruction already owned. Same-action power-port realization required before KYP; no new priority or datum."
     }
   ]
 }
