@@ -1438,6 +1438,11 @@
       "path": "lab/process/unitarity-readout-assessment-2026-12-14.md",
       "basis_commit": "0f045029de4960381ab901430079ca35953d70fe",
       "summary": "Unitarity assessment reuses the kernel criterion: moving positive quotient metrics or invertible output coordinates do not repair nonclosed readouts. Exact unitary hidden-response control; physical current/domain remains separate. No new native exclusion or priority."
+    },
+    {
+      "path": "lab/process/holonomy-readout-assessment-2026-12-14.md",
+      "basis_commit": "ae75341a9afc552ffb0247618d1da1be61099daa",
+      "summary": "Holonomy dispatch corrected: D2 matter solutions are not parallel sections; prescribed readout needs first-order connection compatibility before curvature. Exact flat and antiperiodic controls separate positive metric, monodromy and parallel vectors. Native physical bridge remains open."
     }
   ]
 }

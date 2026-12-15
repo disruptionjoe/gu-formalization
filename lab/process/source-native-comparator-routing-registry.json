@@ -896,6 +896,10 @@
     {
       "path": "lab/process/unitarity-readout-assessment-2026-12-14.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/holonomy-readout-assessment-2026-12-14.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
