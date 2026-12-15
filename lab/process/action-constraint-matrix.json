@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 371,
+    "count": 372,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10273,6 +10273,18 @@
     "matrix_delta": "none",
     "counter_before": 370,
     "counter_after": 371,
+    "physical_choices_adopted": 0
+  },
+  "lc_interaction_domain_2026_12_14": {
+    "target": "BET-JOINT-WITNESS",
+    "tier": "T2",
+    "owner": "explorations/conditional-build/lc-interaction-domain-2026-12-14.md",
+    "outcome": "ESTABLISHED fixed cubic support leakage, projected local classical flow and exact nonlinear endpoint-potential defect. Interacting quantum/native witness UNDETERMINED.",
+    "matrix_delta": "none",
+    "counter_before": 371,
+    "counter_after": 372,
+    "bet_runs_before": 2,
+    "bet_runs_after": 3,
     "physical_choices_adopted": 0
   }
 }

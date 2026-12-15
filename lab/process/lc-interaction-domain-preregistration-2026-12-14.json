@@ -1,0 +1,26 @@
+{
+  "id": "lc-interaction-domain-2026-12-14",
+  "registered_at": "2026-12-15T00:13:49.813954+00:00",
+  "basis_revision": "2d5e232ae7d4d8b65a04eb936f07877debb20fed",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Can the fixed quartic comparator be typed completely through exact support leakage, a local projected classical flow, and its nonlinear endpoint-potential defect without importing the free quantum witness?",
+  "class": "SPECULATIVE real scalar on R times T2, existing strict cone, fixed positive quartic coefficient1; local and restricted/projected actions distinguished.",
+  "frozen_tests": [
+    "Local PDE u_tt-u_xx+u_zz+u^3=0, q=cos(2x+z)+cos(3x-2z), p=0; cubic Fourier mode(1,4).",
+    "Restricted action gives u_tt+Omega^2u+P_Lambda(u^3)=0; local semilinear flow on E_s with s>1, not global existence.",
+    "Same symmetric endpoint potential; compute pullback difference and on-shell action primitive. No interacting quantum state or new native boundary realization."
+  ],
+  "criteria": {
+    "ESTABLISHED": "Exact leakage, typed local projected flow/conservation and boundary-potential relation all supplied.",
+    "RULED OUT": "A fixed proposed identity or construction is contradicted; report exact scope.",
+    "UNDETERMINED": "Any named classical domain/variation obligation cannot be completed."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "guess_budget": "One quartic comparator ansatz, fixed coefficient, zero native physical choices",
+  "claim_ceiling": "Classical local comparator; original full native/interacting quantum joint-witness question remains UNDETERMINED."
+}

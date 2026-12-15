@@ -1752,6 +1752,10 @@
     "quick-connections-2026-12-14": {
       "description": "Do the fixed controls demonstrate kernel-norm dependence, nonattainment without exponential instability, and nonseparation of pure fibre scale from the tautological base principal term?",
       "reported_attempt_ids": []
+    },
+    "lc-interaction-domain-2026-12-14": {
+      "description": "Can the fixed quartic comparator be typed completely through exact support leakage, a local projected classical flow, and its nonlinear endpoint-potential defect without importing the free quantum witness?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7878,6 +7882,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Finite algebra controls plus local native metric principal diagnostic. Not RAQ continuous-spectrum construction, native full-operator symmetry, GU dynamical instability or positive physical state."
+      }
+    },
+    {
+      "id": "lc-interaction-domain-2026-12-14",
+      "kind": "prospective",
+      "requirement": "lc-interaction-domain-2026-12-14",
+      "attempt_id": "lc-interaction-domain-2026-12-14",
+      "source": "lab/process/lc-interaction-domain-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-15T00:13:49.813954+00:00",
+      "registered_at": "2026-12-15T00:13:49.813954+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.065,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-interaction-domain-2026-12-14.md",
+      "statement": "Can the fixed quartic comparator be typed completely through exact support leakage, a local projected classical flow, and its nonlinear endpoint-potential defect without importing the free quantum witness?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the fixed quartic comparator be typed completely through exact support leakage, a local projected classical flow, and its nonlinear endpoint-potential defect without importing the free quantum witness?",
+        "provenance": {
+          "type": "Pre-execution comparator/domain judgment, not GU belief",
+          "ref": "lab/process/lc-interaction-domain-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE real scalar on R times T2, existing strict cone, fixed positive quartic coefficient1; local and restricted/projected actions distinguished."
       }
     }
   ],

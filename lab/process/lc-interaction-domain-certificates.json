@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "checks": 20,
+  "check_names": [
+    "input strict cone",
+    "real Fourier data",
+    "excluded cubic coefficient",
+    "excluded acceleration coefficient",
+    "cosine acceleration coefficient",
+    "nonzero projected modification",
+    "projected force stays cone",
+    "discarded force orthogonal to admitted velocity",
+    "normalized quartic integral",
+    "endpoint primitive rate",
+    "radial derivative endpoint rate",
+    "discarded force not pointwise zero",
+    "independent Laurent convolution",
+    "Euler quartic identity",
+    "on-shell symmetric action rate",
+    "Lie derivative theta is dV",
+    "Hamiltonian conservation",
+    "linearized flow symplectic",
+    "free symmetric potential control",
+    "local current residual"
+  ],
+  "plants_detected": [
+    "unmodified cone preserved",
+    "projected and local same equation",
+    "nonlinear graph preserves theta",
+    "wrong quartic factor"
+  ],
+  "excluded_mode": [
+    1,
+    4
+  ],
+  "excluded_acceleration_Fourier": "-3/8",
+  "excluded_acceleration_cosine": "-3/4",
+  "quartic_integral_normalized": "9/4",
+  "endpoint_primitive_initial_rate": "9/16",
+  "discarded_force_at_origin": "3/2",
+  "excluded_modes": [
+    [
+      -4,
+      5,
+      "3/8"
+    ],
+    [
+      -1,
+      -4,
+      "3/8"
+    ],
+    [
+      1,
+      4,
+      "3/8"
+    ],
+    [
+      4,
+      -5,
+      "3/8"
+    ]
+  ],
+  "scope": "SPECULATIVE quartic scalar comparator; exact initial tangency and canonical identities, not full native state or infinite-dimensional quantum construction",
+  "preregistration_sha256": "e2cb881d5a54d54d83633ee94968f28ca957f3787f6433fa572596e661b6c62c",
+  "probe_sha256": "4edeac3b31f0bc77d7b465a25c364b1c8839cc16511559576065d504d22e2d1a",
+  "dependencies": {
+    "explorations/conditional-build/lc-field-witness-2026-12-14.md": "bedc30eaf22707b745ab12c1afc4059ea9a8c9b4fd71b6249862390d9e8b4609",
+    "lab/process/lc-field-witness-certificates.json": "610d76da2ef2790579e9e343c593fd8ac642166ad0a2a04e458e36770a8d2059",
+    "tests/program-focus/lc_field_witness_probe.py": "6cc495784e0b3501cf3e0440b0e6a9c02b67f2758e8a80a9ae7ee6e715c0534c"
+  }
+}
