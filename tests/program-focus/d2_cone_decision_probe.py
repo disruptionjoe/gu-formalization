@@ -603,8 +603,13 @@ def run():
     badm = [row[:] for row in METRICS[0]]
     badm[1][1] = 2
     ck('corrupted metric is rejected', any(sum(w * f[k] for w, f in zip(WEIGHTS, [f_of(badm)] + fs[1:])) != 0 for k in range(7)))
+    positive = lambda ws: all(isinstance(w, int) and w > 0 for w in ws)
     neg = [-WEIGHTS[0]] + WEIGHTS[1:]
-    ck('sign-flipped weight is rejected', any(sum(w * f[k] for w, f in zip(neg, fs)) != 0 for k in range(7)))
+    ck('sign-flipped weight fails both the positivity predicate and the balance',
+       positive(WEIGHTS) and not positive(neg) and any(sum(w * f[k] for w, f in zip(neg, fs)) != 0 for k in range(7)))
+    flip = [[-v for v in row] for row in METRICS[0]]
+    ck('signature predicate is a genuine control: -y has the same coordinates and is rejected only by signature',
+       f_of(flip) == fs[0] and signature(flip) == (1, 3))
     Lr = rot(F(1, 3), F(1, 2), F(-1, 4))
     ck('invariant coordinates unchanged by a rational non-cube rotation', q_of(mm(mm(tr(Lr), [[F(x) for x in r] for r in METRICS[3]]), Lr)) == qs[3])
 
@@ -663,7 +668,7 @@ def run():
         ck('mu equals its manifestly positive closed form on diagonal aligned metrics', val == mu_closed_form(d) and val > 0)
     ck('closed form vanishes only on multiples of eta among the samples', mu_closed_form([3, 3, 3, 3]) == 0)
     # Identity for ALL positive d: both sides are homogeneous of degree -2, and after multiplying by
-    # (d0 d1 d2 d3)^2 are polynomials of degree at most 4 in each variable. Fix d3=1 and compare on a
+    # (d0 d1 d2 d3)^2 are polynomials of degree at most 3 in each variable. Fix d3=1 and compare on a
     # 5x5x5 grid of distinct nodes: tensor-product interpolation then gives the polynomial identity.
     nodes = [F(1, 2), F(2), F(3), F(5), F(7)]
     grid_ok = True
@@ -699,6 +704,22 @@ def run():
         for d in dsamples[2:5]:
             y = congr(L, [-F(d[0]), F(d[1]), F(d[2]), F(d[3])])
             ck('mu on a boosted co-diagonal metric equals the closed form of its eigenvalues', dot(MU, q_of(y)) == mu_closed_form(d))
+    # the positivity statement needs positive relative eigenvalues: co-diagonal metrics with a negative pair escape it
+    yneg = [[1, 0, 0, 0], [0, -1, 0, 0], [0, 0, 4, 0], [0, 0, 0, 4]]
+    ck('mu is negative on the co-diagonal Lorentz metric diag(1,-1,4,4) with a negative relative eigenvalue pair',
+       signature(yneg) == (3, 1) and dot(MU, q_of(yneg)) == F(-25, 16))
+    cod = json.loads((ROOT / 'lab/process/d2-cone-decision-codiagonal-balance.json').read_text())['points']
+    cq, cw = [], []
+    for pt in cod:
+        Lc = [[F(v) for v in row] for row in pt['L']]
+        Dc = [F(v) for v in pt['D']]
+        assert mm(mm(tr(Lc), eta_m), Lc) == eta_m and Dc[0] > 0 and Dc[1] < 0 and Dc[2] > 0 and Dc[3] > 0 and len({ETA[i] * Dc[i] for i in range(4)}) == 4
+        yc = congr(Lc, Dc)
+        assert signature(yc) == (3, 1)
+        cq.append(q_of(yc))
+        cw.append(F(pt['weight']))
+    ck('exact positive balance supported on co-diagonal metrics with two negative relative eigenvalues (rank 7)',
+       all(w > 0 for w in cw) and all(sum(w * q[k] for w, q in zip(cw, cq)) == 0 for k in range(7)) and rank(cq) == 7)
     mu_cert = [dot(MU, q) for q in qs]
     ck('mu takes both signs on the certificate metrics', min(mu_cert) < 0 < max(mu_cert))
 

@@ -585,7 +585,7 @@
     "192/5",
     "608/5"
   ],
-  "check_count": 159,
+  "check_count": 162,
   "checks": [
     "20 inherited coordinate curvatures are algebraic",
     "21 wedge quadratics are independent",
@@ -611,6 +611,7 @@
     "ell takes both signs on the certificate metrics",
     "ell vanishes exactly on metrics eta plus one rank-one eigen-direction, boosted or not",
     "every seven of the eight vectors are independent (zero is interior to the simplex)",
+    "exact positive balance supported on co-diagonal metrics with two negative relative eigenvalues (rank 7)",
     "exact zero balance in the independent block coordinates",
     "exact zero balance in the owned invariant coordinates",
     "fourth-order coefficient of ell is positive on the ten mixed directions",
@@ -626,6 +627,7 @@
     "mu does not annihilate second order",
     "mu equals its manifestly positive closed form on diagonal aligned metrics",
     "mu is invariant under every Lorentz generator",
+    "mu is negative on the co-diagonal Lorentz metric diag(1,-1,4,4) with a negative relative eigenvalue pair",
     "mu on a boosted co-diagonal metric equals the closed form of its eigenvalues",
     "mu on each squared curvature entry is eps_P eps_Q c_PQ with c in {2/3, 1/3, 1/2}",
     "mu takes both signs on the certificate metrics",
@@ -640,7 +642,8 @@
     "rational Lorentz transformation preserves eta",
     "second and third order together span exactly 6 of the 7 dimensions",
     "second-order vectors span a plane",
-    "sign-flipped weight is rejected",
+    "sign-flipped weight fails both the positivity predicate and the balance",
+    "signature predicate is a genuine control: -y has the same coordinates and is rejected only by signature",
     "so(3)-invariant functionals on curvature quadratics form a 10-dimensional space",
     "the ten projection functionals are independent"
   ],
@@ -650,5 +653,5 @@
     "tests/program-focus/d2_positive_balance_probe.py": "84ee3cc63d14fd14f74777174c553d798b9fd0838d54979e52f2f1af411de84c",
     "lab/process/d2-cone-decision-preregistration-2026-12-15.json": "78419b29cca8a5a6f0aa139f004a91ca155352a640240e6fd48a2b329835a4af"
   },
-  "probe_sha256": "1ebce12234d36ef54e36dfe3ee7e299bc6eb7da6fdb5fa46c6dce57345dfd153"
+  "probe_sha256": "edc7456673b1f5b2f90600981adbbab2225b68630bd4eb3e2b214f12d852e1a4"
 }

@@ -1,0 +1,203 @@
+{
+  "outcome": "ESTABLISHED",
+  "statement": "ell-star o q is nonnegative on a neighbourhood of the section metric; its fourth-order form is nonnegative with zero set the triple-eigenvalue cone and transverse Hessian of rank 5.",
+  "ell_closed_form": "(2/5) (N0 - 12 N2) / e4 with X = y^-1 eta, e_j elementary symmetric functions of X, m_j = (eta X^j)_00",
+  "N0": "-9 e1^2 e4 + e1 e2 e3 + 32 e2 e4 - 9 e3^2",
+  "N2": "e1^3 m1 m2 - e1^2 e2 m1^2 + e1^2 e3 m0 m1 - e1^2 e4 m0^2 - e1^2 m1 m3 + e1^2 m2^2 - 5 e1 e2 m1 m2 + 2 e1 e3 m0 m2 - e1 e3 m1^2 - e1 e4 m0 m1 - 3 e1 m2 m3 + 4 e2^2 m1^2 - 4 e2 e3 m0 m1 + 4 e2 e4 m0^2 + 6 e2 m1 m3 - 3 e3 m0 m3 + e3 m1 m2 + 2 e4 m1^2 + 2 m3^2",
+  "mu_closed_form": "(e1^2 e4 + e1 e2 e3 - 16 e2 e4 - e3^2) / e4",
+  "f4_invariant_form": "(64/15) a^2 q2 - (32/5) a q3 - (32/5) a vTv + (8/5) |v|^4 + 8 |v|^2 q2 + (2/5) q2^2 - (48/5) vT^2v",
+  "hessian_fifth_symmetric_function": "2359296*(c**2 + s**2)**4*(c**4 + 6*c**2*s**2 + s**4)**2*(81*c**4 + 126*c**2*s**2 + 89*s**4)/3125",
+  "bank": [
+    {
+      "class": "certificate",
+      "spectrum": "two-negative-real (repeated eigenvalue)",
+      "mu": "32",
+      "ell": "-368/5"
+    },
+    {
+      "class": "certificate",
+      "spectrum": "complex-pair",
+      "mu": "-947/64",
+      "ell": "607/160"
+    },
+    {
+      "class": "certificate",
+      "spectrum": "complex-pair",
+      "mu": "36",
+      "ell": "-40"
+    },
+    {
+      "class": "certificate",
+      "spectrum": "complex-pair",
+      "mu": "228",
+      "ell": "776/15"
+    },
+    {
+      "class": "certificate",
+      "spectrum": "complex-pair",
+      "mu": "97/18",
+      "ell": "-391/45"
+    },
+    {
+      "class": "certificate",
+      "spectrum": "positive-real (repeated eigenvalue)",
+      "mu": "72",
+      "ell": "444/5"
+    },
+    {
+      "class": "certificate",
+      "spectrum": "complex-pair",
+      "mu": "8",
+      "ell": "12/5"
+    },
+    {
+      "class": "certificate",
+      "spectrum": "complex-pair (repeated eigenvalue)",
+      "mu": "-28",
+      "ell": "148/5"
+    },
+    {
+      "class": "complex-pair",
+      "spectrum": "complex-pair",
+      "mu": "-367/50",
+      "ell": "116/125"
+    },
+    {
+      "class": "jordan",
+      "spectrum": "positive-real (repeated eigenvalue)",
+      "mu": "0",
+      "ell": "0"
+    },
+    {
+      "class": "jordan",
+      "spectrum": "positive-real (repeated eigenvalue)",
+      "mu": "22/9",
+      "ell": "4/3"
+    },
+    {
+      "class": "jordan",
+      "spectrum": "positive-real (repeated eigenvalue)",
+      "mu": "0",
+      "ell": "16/135"
+    },
+    {
+      "class": "near",
+      "spectrum": "complex-pair",
+      "mu": "20807653275/46331836378",
+      "ell": "4357825695/3451721810161"
+    },
+    {
+      "class": "near",
+      "spectrum": "complex-pair",
+      "mu": "80907359058000/175829695086241",
+      "ell": "22235398560/25118527869463"
+    },
+    {
+      "class": "near",
+      "spectrum": "complex-pair",
+      "mu": "-43695309500/131151898201",
+      "ell": "442303320/131151898201"
+    },
+    {
+      "class": "near",
+      "spectrum": "complex-pair",
+      "mu": "5963017745475/5553371325842",
+      "ell": "7730986635/2776685662921"
+    },
+    {
+      "class": "near",
+      "spectrum": "complex-pair",
+      "mu": "-23168296429200/158204650111249",
+      "ell": "138449360160/158204650111249"
+    },
+    {
+      "class": "near",
+      "spectrum": "complex-pair",
+      "mu": "-38941356718800/158480126254321",
+      "ell": "985468914720/158480126254321"
+    },
+    {
+      "class": "co-diagonal",
+      "spectrum": "positive-real",
+      "mu": "1223668/33075",
+      "ell": "17062807917810796633/1657686936428208000"
+    },
+    {
+      "class": "co-diagonal",
+      "spectrum": "positive-real",
+      "mu": "6488758/2187",
+      "ell": "285367294754025352808/9609712204953375"
+    },
+    {
+      "class": "co-diagonal",
+      "spectrum": "positive-real (repeated eigenvalue)",
+      "mu": "75343/750",
+      "ell": "13577252222732/909090984375"
+    },
+    {
+      "class": "two-negative",
+      "spectrum": "two-negative-real",
+      "mu": "305/36",
+      "ell": "-109589131622059/1291401630"
+    },
+    {
+      "class": "two-negative",
+      "spectrum": "two-negative-real",
+      "mu": "-3/2",
+      "ell": "-259189922176469/196853717124"
+    }
+  ],
+  "fourth_order_values": [
+    "8/5",
+    "8/5",
+    "0",
+    "0",
+    "48/5",
+    "8/5",
+    "96/5",
+    "96/5",
+    "144/5",
+    "536/5",
+    "368/5",
+    "0",
+    "104/5"
+  ],
+  "check_count": 92,
+  "checks": [
+    "3 q2^3 - 18 q3^2 is six times the discriminant of the traceless eigenvalues",
+    "A_P = S^-1 [S, R_P] on all 20 basis curvatures",
+    "Hessian on the cone has rank exactly 5: four zero eigenvalues and a nowhere-vanishing fifth symmetric function",
+    "bank contains positive-real, two-negative-real, complex-pair and repeated-eigenvalue spectra",
+    "clock coefficients of ell-star equal the matching formula on fourteen frames",
+    "completed-square identity q2 * (15/2) f4 = 2 (4 q2 a - 3 (q3 + vTv))^2 + G",
+    "eigenframe spectral form equals B_y on boosted co-diagonal metrics",
+    "ell-star and its full gradient vanish on eta-multiples plus rank one (timelike, spacelike and null vectors; exact dual numbers)",
+    "every bank metric with negative mu lies outside the positive-real class",
+    "fourteen rational frames are Lorentz transformations of eta",
+    "fourth-order Taylor coefficient of ell-star equals (4/5)(Delta - 12 Psi), trace part included",
+    "fourth-order form and its gradient vanish on the triple-eigenvalue cone",
+    "fourth-order form equals its rotation-invariant expression on all nine traceless coordinates",
+    "fourth-order form is even",
+    "fourth-order value vanishes on the null rank-one direction and is positive on the order-3 nilpotent direction",
+    "global closed form of ell-star equals the native value",
+    "global closed form of mu equals the native value",
+    "mu closed form is the symmetric function (e1^2 e4 + e1 e2 e3 - 16 e2 e4 - e3^2)/e4",
+    "mu is negative on a complex-pair metric at distance 1/50 from eta",
+    "mu is nonnegative on every bank metric with four positive real eigenvalues, positive when they are distinct",
+    "nonzero Hessian eigenvalues on the cone are positive (alternating characteristic coefficients at three sample points)",
+    "per-eigenvalue factorization 60 q2^2 - 72 q2 t^2 - 36 q3 t = 6 (2 q2 - 3 t^2)(5 q2 + 6 t^2) when q3 = 3 t^3 - (3/2) q2 t",
+    "planted wrong clock constant is rejected",
+    "planted wrong constant in the global form is rejected",
+    "resolvent differences are products of eigenvalue differences",
+    "resolvent form equals N0 - 12 N2 in invariants and clock moments",
+    "static metrics (clock an eigenvector): N2 = 0 and ell-star = (2/5) N0/e4 >= 0",
+    "sum over 36 pairs collapses to the resolvent-cubic form",
+    "the fourteen clocks determine an even quartic uniquely (design rank 10)",
+    "the whole coefficient B_y vanishes on Kerr-Schild metrics a(eta + c k k^T), k null (all 210 basis pairs)"
+  ],
+  "dependencies": {
+    "tests/program-focus/d2_cone_decision_probe.py": "edc7456673b1f5b2f90600981adbbab2225b68630bd4eb3e2b214f12d852e1a4",
+    "lab/process/d2-spectral-form-preregistration-2026-12-15.json": "689aa32d5d1fc7d0409d4536da81667f4329b244c1d1171a9c18cbb0701ac4cb"
+  },
+  "probe_sha256": "e29eaeac189cab434d0ac125fc341ef5072a91932f9e01b5147603d9a6650077"
+}
