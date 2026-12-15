@@ -1448,6 +1448,11 @@
       "path": "lab/process/utility-positivity-assessment-2026-12-15.md",
       "basis_commit": "361b4fe8a3046e4492cfbf8cbb64a7c7657a59d5",
       "summary": "No-arbitrage comparator reuses sharp-square=-1 and finite negative Gram certificates; positive state differs from strict pricing, and -I holonomy preserves positive metrics. Economic transport unverified; physical algebra/star remains the existing obligation. No new native result or priority."
+    },
+    {
+      "path": "lab/process/arithmetic-tensor-assessment-2026-12-15.md",
+      "basis_commit": "6092e22d2ea358cffd4c6ef3b18f9cd6740cd4a3",
+      "summary": "Arithmetic tensor rank/error bounds do not identify the native readout problem: exact rank and dynamical kernel closure differ. Missing same-construction arithmetic encoding; retain a literature trigger without changing U01/U05 or priorities."
     }
   ]
 }
