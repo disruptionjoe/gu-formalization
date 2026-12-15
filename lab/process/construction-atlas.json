@@ -1413,6 +1413,11 @@
       "path": "explorations/conditional-build/d2-rotation-separator-2026-12-14.md",
       "basis_commit": "fb5c5762d761bbcddf1cba941052e73958951b02",
       "summary": "ESTABLISHED exact sign-changing spatial rotation orbit for the inherited separator, with finite-group average also sign-changing across seeds. Global positive balance/separation remains UNDETERMINED."
+    },
+    {
+      "path": "explorations/conditional-build/d2-invariant-cone-2026-12-14.md",
+      "basis_commit": "87f444b57a409d68ba755e6a097f9cf577b352c3",
+      "summary": "ESTABLISHED seven SO3-invariant coordinates of the189-dimensional native coefficient quotient and compact-average reduction of finite convex balance and global strict separation; feasibility remains UNDETERMINED."
     }
   ]
 }

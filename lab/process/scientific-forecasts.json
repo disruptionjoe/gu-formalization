@@ -1764,6 +1764,10 @@
     "d2-rotation-separator-2026-12-14": {
       "description": "Does the unchanged separator change sign on the fixed24 spatial cube rotations of the three owned seed metrics?",
       "reported_attempt_ids": []
+    },
+    "d2-invariant-cone-2026-12-14": {
+      "description": "Can the exact SO3 invariant quotient of the native189-dimensional coefficient map and its compact-average convex reduction be certified?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -7998,6 +8002,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Only this separator extension tested; no positive balance or global alternative excluded."
+      }
+    },
+    {
+      "id": "d2-invariant-cone-2026-12-14",
+      "kind": "prospective",
+      "requirement": "d2-invariant-cone-2026-12-14",
+      "attempt_id": "d2-invariant-cone-2026-12-14",
+      "source": "lab/process/d2-invariant-cone-preregistration-2026-12-14.json",
+      "recorded_at": "2026-12-15T00:53:20.892643+00:00",
+      "registered_at": "2026-12-15T00:53:20.892643+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.125,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-invariant-cone-2026-12-14.md",
+      "statement": "Can the exact SO3 invariant quotient of the native189-dimensional coefficient map and its compact-average convex reduction be certified?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the exact SO3 invariant quotient of the native189-dimensional coefficient map and its compact-average convex reduction be certified?",
+        "provenance": {
+          "type": "Pre-execution invariant quotient judgment, not GU odds",
+          "ref": "lab/process/d2-invariant-cone-preregistration-2026-12-14.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No positive balance, global separator, smooth full-span region, physical regulator or positivity result claimed."
       }
     }
   ],

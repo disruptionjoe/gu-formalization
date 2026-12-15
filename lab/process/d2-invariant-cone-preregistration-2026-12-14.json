@@ -1,0 +1,20 @@
+{
+  "id": "d2-invariant-cone-2026-12-14",
+  "registered_at": "2026-12-15T00:53:20.892643+00:00",
+  "basis_revision": "87f444b57a409d68ba755e6a097f9cf577b352c3",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the exact SO3 invariant quotient of the native189-dimensional coefficient map and its compact-average convex reduction be certified?",
+  "criteria": {
+    "ESTABLISHED": "Exact Lie generators, invariant quotient basis and dimension with independent character count, native controls and scoped compact convex equivalence.",
+    "UNDETERMINED": "A missing rank, convention, covariance or quotient bridge remains."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0,
+    "UNDETERMINED": 0.25
+  },
+  "cap": "One curvature20/quadratic210 quotient; three generators, inherited three seed coordinates only, no optimization or new metric samples.",
+  "global_ceiling": "No positive balance, global separator, smooth full-span region, physical regulator or positivity result claimed.",
+  "no_adoption": true
+}
