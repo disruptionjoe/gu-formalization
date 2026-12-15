@@ -1,0 +1,34 @@
+{
+  "id": "lc-wick-domain-2026-12-15",
+  "basis_revision": "2d69f6138aa5f2d8b795bdb0b3b1f1032094d9bd",
+  "registered_at": "2026-12-15T23:02:16.157239+00:00",
+  "target": "BET-JOINT-WITNESS",
+  "class": "SPECULATIVE existing real scalar quartic projected model on normalized Haar T2, strict cone k^2>l^2; same free bosonic Fock representation and vacuum",
+  "question": "Does V_N=(1/4) integral :q_N^4: converge as a Hilbert vector when applied to the existing free vacuum as N tends to infinity?",
+  "fixed_inputs": {
+    "cutoff": "Lambda_N={(k,l):1<=|k|<=N, |l|<|k|}",
+    "dispersion": "omega_(k,l)=sqrt(k^2-l^2)",
+    "normalization": "q_N(x)=sum_(n in Lambda_N) (a_n exp(in.x)+a_n^dag exp(-in.x))/sqrt(2 omega_n); [a_n,a_m^dag]=delta_nm",
+    "interaction": "coefficient1, quartic potential integral q^4/4 from previous interaction owner",
+    "counterterms": "Only inspect whether scalar/quadratic terms can affect the four-particle projection; adopt no counterterm or new model."
+  },
+  "criteria": {
+    "ESTABLISHED": "Prove Hilbert-space convergence on free vacuum, including a uniform tail bound.",
+    "RULED OUT": "Explicit orthogonal occupation sectors give a divergent lower bound on norm V_N vacuum, or prove failure of Cauchy convergence. Binds only this fixed operator-domain construction.",
+    "UNDETERMINED": "Normalization or operator/domain estimates cannot be settled from the owned construction."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.85,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Analytic power counting and a paired-momentum argument already suggest divergence before registration; these are verification-confidence probabilities, not blind exploratory calibration. No exact probe has run.",
+  "controls": [
+    "CCR occupation multiplicities and Fourier momentum conservation",
+    "Exact small-cutoff convolution/occupation comparison",
+    "Nonzero paired-momentum sectors including near-cone labels",
+    "Scalar/quadratic terms have zero four-particle vacuum projection",
+    "Planted coefficient and false finite-cutoff inference controls"
+  ],
+  "ceiling": "No nonexistence of every interacting quantum model, quadratic-form/resolvent limit, different domain or representation. No GU/SOURCE/class-C inference. No new action variant."
+}

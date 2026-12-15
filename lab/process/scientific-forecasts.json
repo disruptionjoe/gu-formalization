@@ -1784,6 +1784,10 @@
     "d2-explicit-radius-2026-12-15": {
       "description": "Can an explicit positive rational delta be certified such that ||X-I||_F < delta implies ell-star(F(y))>=0 with equality only on eta-multiple plus rank-one metrics?",
       "reported_attempt_ids": []
+    },
+    "lc-wick-domain-2026-12-15": {
+      "description": "Does V_N=(1/4) integral :q_N^4: converge as a Hilbert vector when applied to the existing free vacuum as N tends to infinity?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8198,6 +8202,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No physical regulator, state, finite-h equation, action class, SOURCE or verdict movement."
+      }
+    },
+    {
+      "id": "lc-wick-domain-2026-12-15",
+      "kind": "prospective-verification",
+      "requirement": "lc-wick-domain-2026-12-15",
+      "attempt_id": "lc-wick-domain-2026-12-15",
+      "source": "lab/process/lc-wick-domain-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-15T23:02:16.157239+00:00",
+      "registered_at": "2026-12-15T23:02:16.157239+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Analytic power counting and a paired-momentum argument already suggest divergence before registration; these are verification-confidence probabilities, not blind exploratory calibration. No exact probe has run.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does V_N=(1/4) integral :q_N^4: converge as a Hilbert vector when applied to the existing free vacuum as N tends to infinity?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Naive Wick quartic has a cutoff-independent Hilbert-vector action on the owned free vacuum",
+        "provenance": {
+          "type": "Analytic power counting and a paired-momentum argument already suggest divergence before registration; these are verification-confidence probabilities, not blind exploratory calibration. No exact probe has run.",
+          "ref": "lab/process/lc-wick-domain-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No nonexistence of every interacting quantum model, quadratic-form/resolvent limit, different domain or representation. No GU/SOURCE/class-C inference. No new action variant."
       }
     }
   ],
