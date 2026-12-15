@@ -1428,6 +1428,11 @@
       "path": "lab/process/equivalence-principle-assessment-2026-12-14.md",
       "basis_commit": "1fca966091cce35a44f7e7aa908919589f808008",
       "summary": "Equivalence-principle reading corrected: bundle dependence is not quantum amplitude; pointwise frames are not free fall; shear, Lorentz boost and compact tilt loop differ. Attach same-action observer transport/current to U01/U05; no mass charge, priority or datum adopted."
+    },
+    {
+      "path": "lab/process/admission-readout-assessment-2026-12-14.md",
+      "basis_commit": "05965a968e6ec84e3a7971740616f66e09fc5474",
+      "summary": "Corrected scalar finite-frequency/jet closure, torus versus continuum, memory forcing and Fourier nonlocality. Native5/8 remains matrix kernel criterion, not scalar frequency count; no new domain or priority."
     }
   ]
 }
