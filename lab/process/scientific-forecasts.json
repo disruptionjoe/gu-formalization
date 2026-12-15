@@ -1792,6 +1792,10 @@
     "d2-null-support-2026-12-15": {
       "description": "Within the certified local D2 tube, does integral F dnu=0 for positive Borel nu with integrable F hold iff nu is carried by conformal Kerr-Schild metrics?",
       "reported_attempt_ids": []
+    },
+    "d2-null-mixed-2026-12-15": {
+      "description": "Is the native degree-three mixed Euler symbol nonzero at y=eta+wwT/16,w=(1,1,0,0),xi=dt, despite the full leading metric4 coefficient vanishing?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8278,6 +8282,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Leading coefficient only; no regulator adoption, physical state, full finite-h, current, SOURCE or class-C membership claim."
+      }
+    },
+    {
+      "id": "d2-null-mixed-2026-12-15",
+      "kind": "prospective",
+      "requirement": "d2-null-mixed-2026-12-15",
+      "attempt_id": "d2-null-mixed-2026-12-15",
+      "source": "lab/process/d2-null-mixed-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-15T23:22:54.863810+00:00",
+      "registered_at": "2026-12-15T23:22:54.863810+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is the native degree-three mixed Euler symbol nonzero at y=eta+wwT/16,w=(1,1,0,0),xi=dt, despite the full leading metric4 coefficient vanishing?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.2,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is the native degree-three mixed Euler symbol nonzero at y=eta+wwT/16,w=(1,1,0,0),xi=dt, despite the full leading metric4 coefficient vanishing?",
+        "provenance": {
+          "type": "Pre-computation judgment; isotropic quadratic coefficient need not mean zero linear mixed map",
+          "ref": "lab/process/d2-null-mixed-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Pointwise principal blocks only, no canonical constraint/mode count, integrated operator, finite-h equation, domain, SOURCE or class-C verdict."
       }
     }
   ],
