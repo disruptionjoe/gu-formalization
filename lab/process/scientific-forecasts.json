@@ -8239,6 +8239,42 @@
         "timing": "pre-execution",
         "odds_scope": "No nonexistence of every interacting quantum model, quadratic-form/resolvent limit, different domain or representation. No GU/SOURCE/class-C inference. No new action variant."
       }
+    },
+    {
+      "id": "d2-null-support-2026-12-15",
+      "kind": "prospective",
+      "requirement": "d2-null-support-2026-12-15",
+      "attempt_id": "d2-null-support-2026-12-15",
+      "source": "lab/process/d2-null-support-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-15T23:15:49.104474+00:00",
+      "registered_at": "2026-12-15T23:15:49.104474+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Within the certified local D2 tube, does integral F dnu=0 for positive Borel nu with integrable F hold iff nu is carried by conformal Kerr-Schild metrics?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Within the certified local D2 tube, does integral F dnu=0 for positive Borel nu with integrable F hold iff nu is carried by conformal Kerr-Schild metrics?",
+        "provenance": {
+          "type": "Pre-computation judgment from inherited local separator and Kerr-Schild zero identity; residual rank-one invariant not evaluated",
+          "ref": "lab/process/d2-null-support-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Leading coefficient only; no regulator adoption, physical state, full finite-h, current, SOURCE or class-C membership claim."
+      }
     }
   ],
   "abandoned_attempts": [],

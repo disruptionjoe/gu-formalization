@@ -1,0 +1,25 @@
+{
+  "id": "d2-null-support-2026-12-15",
+  "basis_revision": "87c2b636fdcc1f75ae9024b5366a92b0964f825f",
+  "registered_at": "2026-12-15T23:15:49.104474+00:00",
+  "target": "LB-CLASS",
+  "class": "Same leading D2 coefficient F; tau>0, ||X/tau-I||_F<1/4, X=y^-1 eta; positive Borel nu, integral ||F|| finite",
+  "question": "Within the certified local D2 tube, does integral F dnu=0 for positive Borel nu with integrable F hold iff nu is carried by conformal Kerr-Schild metrics?",
+  "criteria": {
+    "ESTABLISHED": "Prove necessity and sufficiency, with rank-one nonnull controls and null sufficiency.",
+    "RULED OUT": "Exact counterexample within the frozen class.",
+    "UNDETERMINED": "Missing identity or support argument after one bounded attempt."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.2
+  },
+  "controls": [
+    "Symbolic rank-one mu factorization",
+    "Native rational timelike/spacelike/null controls",
+    "False all-rank-one zero claim",
+    "Positive measure versus signed or global scope"
+  ],
+  "ceiling": "Leading coefficient only; no regulator adoption, physical state, full finite-h, current, SOURCE or class-C membership claim."
+}
