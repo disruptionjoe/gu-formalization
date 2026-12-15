@@ -1,0 +1,132 @@
+{
+  "status": "RULED OUT",
+  "scope": "Fixed Wick quartic acting on free vacuum: no Hilbert-vector cutoff limit",
+  "checks": [
+    "real-mode unitary CCR map",
+    "Wick ordered coefficient",
+    "repeated pair factorial norm",
+    "distinct pair factorial norm",
+    "S harmonic identity N=1",
+    "T harmonic identity N=1",
+    "lower S and upper T N=1",
+    "universal bound finite control N=1",
+    "S harmonic identity N=2",
+    "T harmonic identity N=2",
+    "lower S and upper T N=2",
+    "universal bound finite control N=2",
+    "S harmonic identity N=3",
+    "T harmonic identity N=3",
+    "lower S and upper T N=3",
+    "universal bound finite control N=3",
+    "S harmonic identity N=4",
+    "T harmonic identity N=4",
+    "lower S and upper T N=4",
+    "universal bound finite control N=4",
+    "S harmonic identity N=8",
+    "T harmonic identity N=8",
+    "lower S and upper T N=8",
+    "universal bound finite control N=8",
+    "S harmonic identity N=16",
+    "T harmonic identity N=16",
+    "lower S and upper T N=16",
+    "universal bound finite control N=16",
+    "S harmonic identity N=32",
+    "T harmonic identity N=32",
+    "lower S and upper T N=32",
+    "universal bound finite control N=32",
+    "S harmonic identity N=64",
+    "T harmonic identity N=64",
+    "lower S and upper T N=64",
+    "universal bound finite control N=64",
+    "independent occupation/convolution N=1",
+    "paired projection N=1",
+    "full dominates paired N=1",
+    "independent occupation/convolution N=2",
+    "paired projection N=2",
+    "full dominates paired N=2",
+    "N2 exact expected control",
+    "dyadic harmonic bound m=0",
+    "dyadic harmonic bound m=1",
+    "dyadic harmonic bound m=2",
+    "dyadic harmonic bound m=3",
+    "dyadic harmonic bound m=4",
+    "dyadic harmonic bound m=5",
+    "dyadic harmonic bound m=6",
+    "dyadic harmonic bound m=7",
+    "scalar/quadratic creation degree below four",
+    "planted missing 1/4 rejected",
+    "planted repeated-pair missing factorial rejected",
+    "finite-cutoff existence is not uniform boundedness"
+  ],
+  "check_count": 55,
+  "finite_controls": [
+    {
+      "N": 1,
+      "S": "1",
+      "T": "1",
+      "paired_norm_squared": "9/16"
+    },
+    {
+      "N": 2,
+      "S": "23/12",
+      "T": "185/144",
+      "paired_norm_squared": "873/256"
+    },
+    {
+      "N": 3,
+      "S": "241/90",
+      "T": "91259/64800",
+      "paired_norm_squared": "838037/115200"
+    },
+    {
+      "N": 4,
+      "S": "16763/5040",
+      "T": "7497629/5080320",
+      "paired_norm_squared": "524508193/45158400"
+    },
+    {
+      "N": 8,
+      "S": "1593480541/302702400",
+      "T": "145031093683359041/91628742965760000",
+      "paired_norm_squared": "1644443125135982107/54298514350080000"
+    },
+    {
+      "N": 16,
+      "S": "14900052002994718523/1927306085953248000",
+      "T": "9660894675622057364375476591376539547/5899513895395033607582042778624000000",
+      "paired_norm_squared": "11824388473879558890840732373674561110267/178296419949716571251368403976192000000"
+    },
+    {
+      "N": 32,
+      "S": "914606477217897297751121471664912233324533/85361769266446778143808396822277962880000",
+      "T": "12130075930229248423420574319830249703558449775810290543032622376815013573527730289/7286631652298097724405927882823103028269928096152967771981729198082657894400000000",
+      "paired_norm_squared": "40509266839210608025547093131918398340078215642728709010069798123526668572826136729/315951507958725104581286845867668423990023982489017572768855466583529881600000000"
+    },
+    {
+      "N": 64,
+      "S": "88625300191237882278030568654442212146051295300373043107946134365029917343638431/6240199053269799889769644023825914388922049916313776948898175253060592227840000",
+      "T": "6913342514700156836280347287522427126036446640999277817903201506367240241398864941301153142028329013497070789824936667781281369386809242410844994438951819875637/4119860910944620663920933226161358350620284818486038091511055315809290929035886957769812943653122030803666725440413297165361924484517862201126211038740480000000",
+      "paired_norm_squared": "919492762642752926095508814717767127305851365252154049183655581748380192325526186254865606977507095368579280462619772314403861703869359159705504397084929570067217/4068998430562588310045366149295168741353367721961519102726968213144978695344085884217099203608021758818436272039914367570727826651375666371482677569126400000000"
+    }
+  ],
+  "full_small_cutoff": [
+    {
+      "N": 1,
+      "full": "9/16",
+      "paired": "9/16"
+    },
+    {
+      "N": 2,
+      "full": "921/256",
+      "paired": "873/256"
+    }
+  ],
+  "proof": "Paired norm=(9/8)S_N^2-(9/16)T_N; S_N>=H_N^2/2,T_N<=8; hence norm^2>=(9/32)H_N^4-9/2 tends to infinity.",
+  "limits": "Does not rule out different operator domain, form/resolvent limits or different representations; no native bridge.",
+  "sha256": {
+    "lab/process/lc-wick-domain-preregistration-2026-12-15.json": "e0083cebee419998e02040c5ea2b3dbb2f18a65cb59766387f24d60d8a734629",
+    "explorations/conditional-build/lc-field-witness-2026-12-14.md": "bedc30eaf22707b745ab12c1afc4059ea9a8c9b4fd71b6249862390d9e8b4609",
+    "explorations/conditional-build/lc-interaction-domain-2026-12-14.md": "e30f2954dc4885085b02eb78a031c9fda0a6d0d115feb2376e41fa045dd2e8fe",
+    "tests/program-focus/lc_wick_domain_probe.py": "2d74d2cf436b9e1f383723de9327be6541b50349f5c84bfedb15f2d13cc0cb4c"
+  }
+}

@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 379,
+    "count": 380,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10332,5 +10332,17 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED normalized-inverse Frobenius radius1/4 and sufficient metric-relative radius1/6 for the leading D2 coefficient sign, via exact quartic SOS and sextic Gram bound; no physical norm/regulator adopted.",
     "effect": "One B378->379, LB239->240; LC due next. No scientific matrix cell/intersection, ledger verdict, SOURCE, grade, cap, bet, priority or physical-choice change."
+  },
+  "lc_wick_domain_2026_12_15": {
+    "target": "BET-JOINT-WITNESS",
+    "tier": "T1",
+    "owner": "explorations/conditional-build/lc-wick-domain-2026-12-15.md",
+    "outcome": "RULED OUT fixed Wick quartic cutoff Hilbert-vector limit on free vacuum; alternative quantum constructions UNDETERMINED.",
+    "matrix_delta": "none",
+    "counter_before": 379,
+    "counter_after": 380,
+    "bet_runs_before": 3,
+    "bet_runs_after": 4,
+    "physical_choices_adopted": 0
   }
 }
