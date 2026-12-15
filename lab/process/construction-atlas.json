@@ -1433,6 +1433,11 @@
       "path": "lab/process/admission-readout-assessment-2026-12-14.md",
       "basis_commit": "05965a968e6ec84e3a7971740616f66e09fc5474",
       "summary": "Corrected scalar finite-frequency/jet closure, torus versus continuum, memory forcing and Fourier nonlocality. Native5/8 remains matrix kernel criterion, not scalar frequency count; no new domain or priority."
+    },
+    {
+      "path": "lab/process/unitarity-readout-assessment-2026-12-14.md",
+      "basis_commit": "0f045029de4960381ab901430079ca35953d70fe",
+      "summary": "Unitarity assessment reuses the kernel criterion: moving positive quotient metrics or invertible output coordinates do not repair nonclosed readouts. Exact unitary hidden-response control; physical current/domain remains separate. No new native exclusion or priority."
     }
   ]
 }
