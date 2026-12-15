@@ -924,6 +924,10 @@
     {
       "path": "explorations/conditional-build/d2-spectral-form-2026-12-15.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-explicit-radius-2026-12-15.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

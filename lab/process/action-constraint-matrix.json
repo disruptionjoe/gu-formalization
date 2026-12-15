@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 239,
+      "runs": 240,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 378,
+    "count": 379,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10326,5 +10326,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED commutator and spectral expressions, near-section nonnegative averaged obstruction with eta-multiple plus rank-one zero family; RULED OUT all-clock cancellation by nonempty relatively compact open regions in that neighbourhood. Radius and full finite-h dynamics UNDETERMINED.",
     "effect": "Acceptance books previously uncredited attempt: B377->378, LB238->239. No additional replay credit. LC next at counter379; bets unchanged. No scientific cell/intersection, ledger, SOURCE, grade, cap, priority or physical choice change."
+  },
+  "d2_explicit_radius_2026_12_15": {
+    "evidence": "explorations/conditional-build/d2-explicit-radius-2026-12-15.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED normalized-inverse Frobenius radius1/4 and sufficient metric-relative radius1/6 for the leading D2 coefficient sign, via exact quartic SOS and sextic Gram bound; no physical norm/regulator adopted.",
+    "effect": "One B378->379, LB239->240; LC due next. No scientific matrix cell/intersection, ledger verdict, SOURCE, grade, cap, bet, priority or physical-choice change."
   }
 }
