@@ -912,6 +912,10 @@
     {
       "path": "lab/process/passivity-assessment-2026-12-15.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/gyroscopic-assessment-2026-12-15.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
