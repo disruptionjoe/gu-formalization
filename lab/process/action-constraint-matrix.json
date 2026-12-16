@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 252,
+      "runs": 253,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 396,
+    "count": 397,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10450,5 +10450,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED nonunique positive conserved auxiliary metrics on frozen N6 four-view quotient, preserving unchanged unit minimum norms on q\u00b1. Physical domain/current UNDETERMINED.",
     "effect": "LC395->396; Positive Merge5->6/24, Joint Witness5/24 unchanged; LB counts and scientific cells/intersections/shrinkage unchanged. No SOURCE, grade, ledger verdict, cap, priority or physical-choice movement."
+  },
+  "d2_split_sign_2026_12_16": {
+    "evidence": "explorations/conditional-build/d2-split-sign-2026-12-16.md",
+    "tier": "T2",
+    "actual_delta": "UNDETERMINED sign on full split-preserving A; ESTABLISHED exact quadratic-in-squared-shifts numerator and equivalent parametric4x4 copositivity obligation. Mixed monomial coefficients are not negative witnesses.",
+    "effect": "B396->397, LB252->253; bets unchanged. No scientific cells/intersections/shrinkage, ledger, SOURCE, grade, cap, priority or physical-choice change."
   }
 }
