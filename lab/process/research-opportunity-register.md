@@ -165,3 +165,39 @@ Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-g
 | ROR-28 | Resource-bounded observational equivalence | Medium / high definition cost | Park behind tests, encoding and preservation |
 | ROR-29 | Native nonlocal-game adapter | Low immediate / high bridge cost | Reuse Bell/algebra gate |
 | ROR-30 | Standalone exact certificate verification | Medium tooling / low for named witness | Reuse existing certificates; trigger a specific verifier gap |
+
+## 2026-12-16 — Helly, causality and merge order
+
+[Assessment](helly-causality-merge-assessment-2026-12-16.md) retains three corrected opportunities and exact triggers. Native applications remain UNDETERMINED; no priority change or new scientific dispatch.
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-31 | Helly support bound for fixed convex completion | Medium/high / low typing; native gated | Attach ROR-26/30 and PL3; global affine dimension required |
+| ROR-32 | Acyclic admitted characteristic/transport cone | High conceptual / action-domain bridge hard | Attach PL4; negative-plane circle does not exclude every restriction |
+| ROR-33 | Semilattice record and protocol-complex adapter | Low immediate / new native map gated | Reuse completed feasible-set associativity; no repeated test |
+
+## 2026-12-16 — quantum unitarity follow-ups
+
+[Assessment](unitarity-followups-assessment-2026-12-16.md) supplies corrections, primary references, owner reuse and exact triggers. Native bridges UNDETERMINED; no active priority or scientific dispatch change.
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-34 | Observer Bogoliubov implementability | High conditional / native polarization-domain gated | Reuse K1896; attach ROR-18/U05; finite HS automatic |
+| ROR-35 | Full invariant oscillatory sector | Medium/high / finite algebra low, domain hard | Separate Hamiltonian real from generator imaginary spectrum |
+| ROR-36 | Native unstable-resonance S-matrix bridge | High conditional / resummed scattering hard | Reuse November wedge checklist; growing mode is not decay width |
+| ROR-37 | Partial-wave consistency scale | Conditional / normalized scattering gated | Park; approximation bound is not parameter-free prediction |
+
+## 2026-12-16 — polarization and invariant-subspace refinement
+
+[Assessment](polarization-refinement-assessment-2026-12-16.md) supplies corrected statements, owners, primary literature and exact triggers. Native bridges UNDETERMINED; no priority change.
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-38 | Relative index versus Fock implementability | High conditional / native domain gated | Attach ROR-34; Hilbert–Schmidt compatibility does not fix index |
+| ROR-39 | Invariant nonpositive space versus physical reduction | High clarification / low pair audit, bridge gated | Authenticate (L,K); weighted saddle alone is insufficient |
+| ROR-40 | Stable boundary components and equivalence | Medium conditional / response-map gated | Park; component labels need not exhaust continuous data |
+| ROR-41 | Cohomology, cone obstruction and certificate type | Medium tooling / low finite reuse | Attach PL3/ROR-26/30/31; distinguish weak infeasibility |
+
+## 2026-12-16 — ROR-39 finite dispatch consumed
+
+[Generator/pairing audit](generator-pairing-audit-assessment-2026-12-16.md): E2 already owns L=diag(A,-A-dagger), its neutral current and the positive-graph transport criterion. Its invariant coordinate halves are null; finite existence is not a new discovery. The cheap audit is consumed. ROR-39 remains UNDETERMINED for a same-action coupled-domain/current/reduction realization; revisit only when that object changes. No new opportunity ID or priority change.

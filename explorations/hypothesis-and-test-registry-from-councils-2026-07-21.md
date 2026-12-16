@@ -857,3 +857,19 @@ No promotion, new bet, adopted datum, cap reopening or active priority change fo
 ## 2026-12-16 — quantitative gluing and bounded readout capture
 
 [Robust-gluing assessment / ROR-26–30](../lab/process/robust-gluing-cryptography-assessment-2026-12-16.md) retains four comparator proposals and certificate tooling. PL3 gains a potential robustness question for its actual PSD/descent constraints, not an overlap-only guarantee; the exact negative triangle is already owned. H-OBS-SETTINGS/readout work gains a distinction among instantaneous, all-history and resource-bounded indistinguishability; no cryptographic commitment is asserted. Existing Bell/algebra gates and H-G1/T-G3 remain unchanged. No new hypothesis family, status, physical choice, bet or priority is adopted.
+
+## 2026-12-16 — finite witness support and causal-order qualification
+
+[Helly/causality assessment, ROR-31–33](../lab/process/helly-causality-merge-assessment-2026-12-16.md) attaches a finite common-parameter Helly bound to PL3/robust completion and the certificate opportunity, using global form dimension, not local view dimension. Existing positive-merge feasible-set associativity is reused without a new test. PL4 retains the question of an action-compatible acyclic admitted transport: an unrestricted negative-plane loop does not rule out all restricted causal orders or derive a preferred clock. Existing statuses, triggers, caps and priorities remain unchanged; no native adapter is promoted.
+
+## 2026-12-16 — observer representation and asymptotic unitarity
+
+[ROR-34–37 assessment](../lab/process/unitarity-followups-assessment-2026-12-16.md) retains observer Fock-implementability, invariant-sector, resonance and scattering-scale questions. H-OBS-SETTINGS/PL4 attach to the same-action polarization/transport obligation, reusing K1896 rather than treating finite Bogoliubov sums as a divergence test. Existing physical-state and readout constraints remain unchanged. No preferred metric, sector, vacuum, contour or physical scale is adopted; inequivalent representations do not by themselves prove different physical laws. Native bridges remain UNDETERMINED and all existing statuses/triggers stand.
+
+## 2026-12-16 — polarization, invariant subspaces and stable components
+
+[ROR-38–41 assessment](../lab/process/polarization-refinement-assessment-2026-12-16.md) retains four qualified continuations. H-OBS-SETTINGS/PL4 reuse the same-action polarization and transport bridge; same Shale compatibility does not imply equal relative index. PL3 reuses PSD/descent certificates, separately from cohomology and Helly support bounds. H-G1/T-G3 are unchanged: stable-component labels cannot replace functional data without a proof of within-component physical equivalence and finite component count. The D2 (6,6) coefficient is not a preserved phase-space metric. No new hypothesis family or status, physical choice, cap, bet or active priority change.
+
+## 2026-12-16 — independent-dual pair reuse
+
+[ROR-39 audit](../lab/process/generator-pairing-audit-assessment-2026-12-16.md) consumes the finite generator/pairing check by reusing E2 and faithful-reduction. The invariant halves have zero current, while positive graphs still require an unselected P and their proper boundary/bulk roles. H-OBS-SETTINGS/PL4 gain no selected observer or physical state; the coupled realization remains UNDETERMINED. Existing tests, statuses, caps and priorities stand.

@@ -1002,6 +1002,26 @@
     {
       "path": "lab/process/robust-gluing-cryptography-assessment-2026-12-16.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/helly-causality-merge-assessment-2026-12-16.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/unitarity-followups-assessment-2026-12-16.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/polarization-refinement-assessment-2026-12-16.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/generator-pairing-audit-assessment-2026-12-16.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-regulator-class-2026-12-16.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
