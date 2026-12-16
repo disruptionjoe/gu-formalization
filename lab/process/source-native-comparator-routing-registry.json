@@ -944,6 +944,10 @@
     {
       "path": "explorations/conditional-build/d2-weighted-saddle-2026-12-15.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-support-descent-2026-12-15.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

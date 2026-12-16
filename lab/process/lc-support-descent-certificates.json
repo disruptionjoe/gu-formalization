@@ -1,0 +1,161 @@
+{
+  "outcome": "ESTABLISHED",
+  "basis_revision": "f2b12982ad7f35ada384325c2d40ac87d4dffc39",
+  "zero_coordinate_directions": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "independent_defect_directions": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "witness_blade_masks": [
+    81,
+    145,
+    273,
+    529,
+    1041,
+    2065,
+    4113,
+    8209
+  ],
+  "witness_coefficient_matrix": [
+    [
+      "3/4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "3/4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1/4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1/8",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3/4",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3/4",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3/4",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3/8"
+    ]
+  ],
+  "minor_determinant": "729/262144",
+  "real_momentum_kernel_dimension": 5,
+  "real_momentum_codimension": 8,
+  "scope": "Frozen reference principal pencil, arbitrary complex amplitudes; no full variable D2 operator or physical observer law.",
+  "checks": [
+    "hidden witness",
+    "entire zero defect 1",
+    "entire zero defect 2",
+    "entire zero defect 3",
+    "entire zero defect 4",
+    "entire zero defect 5",
+    "single independent blade 6",
+    "single independent blade 7",
+    "single independent blade 8",
+    "single independent blade 9",
+    "single independent blade 10",
+    "single independent blade 11",
+    "single independent blade 12",
+    "single independent blade 13",
+    "diagonal witness minor 0",
+    "diagonal witness minor 1",
+    "diagonal witness minor 2",
+    "diagonal witness minor 3",
+    "diagonal witness minor 4",
+    "diagonal witness minor 5",
+    "diagonal witness minor 6",
+    "diagonal witness minor 7",
+    "minor nonzero",
+    "expected diagonal",
+    "expected determinant",
+    "recover momentum 0",
+    "recover momentum 1",
+    "recover momentum 2",
+    "recover momentum 3",
+    "recover momentum 4",
+    "recover momentum 5",
+    "recover momentum 6",
+    "recover momentum 7",
+    "mixed momentum planted cancellation false",
+    "zero momentum control"
+  ],
+  "dependencies": {
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "explorations/conditional-build/lc-view-jets-2026-12-14.md": "7c4b561dd2e1120e9f41e2b4ed128cf4ae95952222c2e1b81e3c8c9cd71a4d3e",
+    "lab/process/lc-support-descent-preregistration-2026-12-15.json": "776f6f49b14e73756a035489cff870d043840dd66eed2a6f8f160ab60d8df545"
+  },
+  "probe_sha256": "1b34bd5def706770ddde4dd238b853e66929b7429aa0e8578a210d298c505654"
+}
