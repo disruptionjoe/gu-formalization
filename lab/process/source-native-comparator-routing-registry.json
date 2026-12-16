@@ -978,6 +978,10 @@
     {
       "path": "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-predictive-merge-2026-12-16.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

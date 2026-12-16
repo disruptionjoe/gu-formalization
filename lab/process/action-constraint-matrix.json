@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 391,
+    "count": 392,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10420,5 +10420,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED exact local coupled Schur substitution; native nonzero tangential degree2 connection coefficient at small h. Normal order in remaining connection amplitudes stays1; metric normal derivatives remain. Admitted domain/canonical classification UNDETERMINED.",
     "effect": "B390->391, LB248->249; bets unchanged; LC391 due next. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
+  },
+  "lc_predictive_merge_2026_12_16": {
+    "evidence": "explorations/conditional-build/lc-predictive-merge-2026-12-16.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED frozen N6/O observable quotient512 with minimum128 extra complex initial coordinates; natural fourth view FN6 closes exactly. Physical admitted domain/current UNDETERMINED.",
+    "effect": "LC391->392; Positive Merge4->5/24; Joint Witness5/24 unchanged. LB counts and scientific cells/intersections/shrinkage unchanged; no LC absorption, verdict, grade, SOURCE, cap, priority or physical-choice movement."
   }
 }
