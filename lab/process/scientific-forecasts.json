@@ -1816,6 +1816,10 @@
     "d2-normal-kernel-2026-12-16": {
       "description": "Is zero semisimple for the full owned nonnull normal connection operator, and does the principal mixed metric source lie in its range rather than its zero eigenspace?",
       "reported_attempt_ids": []
+    },
+    "lc-wick-form-2026-12-16": {
+      "description": "Does the fixed Wick quartic extend continuously as a sesquilinear form on Q=D((1+K)^1/2) in the existing free Fock representation, retaining its finite-occupation matrix elements?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
