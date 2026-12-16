@@ -1,0 +1,61 @@
+{
+  "source_revision": "a28db8998bce5bd5ef11195c05f13c86cd9dac5c",
+  "source_type": "LITERATURE",
+  "source_files": {
+    "alpha.pdf": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/papers/alpha/alpha.pdf",
+      "sha256": "4bd42b02d8e7fc986c04a1dd2cb9d31fbf0f25b9df8bcf862b907dd45bc22009"
+    },
+    "lean-README.md": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/papers/alpha/lean/README.md",
+      "sha256": "cfcd0a97793ca74043eb116ebd4be0e9ac003111f1e99878dd391f6e0301a58a"
+    },
+    "enumerate_records.py": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/papers/alpha/anc/enumerate_records.py",
+      "sha256": "12292270c78b0f33499f361f9717e30e01bdbcefb07238c21b5b278dac0c7dec"
+    }
+  },
+  "paper_date": "2026-10-23 (printed on paper)",
+  "review_date": "2026-12-16",
+  "coverage": "Paper definitions, value, on-shell correspondence and explicit limitations; formalization README; complete companion Python source inspected and executed. PDF pages4,5,20 visually checked. No full Lean rebuild, full-unitary theorem verification, compendium audit or provenance search beyond pinned release.",
+  "source_replay": "Pinned standard-library enumerator reproduces169 products,172 records,79/48/42/3 sectors and denominator31104. Code inspected before execution.",
+  "arithmetic": {
+    "scope": "Published comparator arithmetic under declared definitions only",
+    "checks": [
+      "sector counts from exchange dimensions",
+      "product and total record counts",
+      "register dimension under declared rule",
+      "square-root enclosure 1",
+      "square-root enclosure 2",
+      "square-root enclosure 3",
+      "square-root enclosure 6",
+      "inverse decimal enclosure",
+      "CODATA within one reported standard uncertainty",
+      "occupation mean differs from nonempty probability",
+      "finite sum at zero has172 records",
+      "amplitude versus squared-weight changes result"
+    ],
+    "check_count": 12,
+    "counts": {
+      "1": 79,
+      "2": 48,
+      "3": 42,
+      "6": 3
+    },
+    "denominator": 31104,
+    "inverse_lower": "3110400000000000000000000000000000000000000000000000000/22697685414015094296522565732942982135883991312010081",
+    "inverse_upper": "3110400000000000000000000000000000000000000000000000000/22697685414015094296522565732942982135883991312009909",
+    "inverse_decimal": "137.0359991895661550291837440208667995664086846738542655",
+    "sigma_from_CODATA2022": "0.5983883347230354295650856936385087939930602619047619048",
+    "relative_gap_ppb": "0.091699663626000227568412583957589547790000170000000000",
+    "squared_weight_alternative_inverse": "31104/319",
+    "probe_sha256": "836717a1b9c3359fe6f7da341ded8337737b9e40246d61672f0f5b3de9335dff"
+  },
+  "findings": {
+    "finite_computation": "ESTABLISHED under the declared rules; literature computation replay only",
+    "physical_alpha_identification": "UNDETERMINED; paper Photon Conjecture",
+    "thread_loop_bound": "Not supported by audited paper; paper instead states exact equality under its conjecture and explicitly supplies no charged loop",
+    "GU_bridge": "UNDETERMINED; no same-construction algebra/readout/normalization adapter"
+  },
+  "scientific_credit": 0
+}
