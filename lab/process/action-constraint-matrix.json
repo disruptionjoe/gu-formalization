@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 242,
+      "runs": 243,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 382,
+    "count": 383,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10356,5 +10356,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED native mixed degree3 rank6 at fixed Kerr-Schild metric where full leading metric4 coefficient vanishes; kernel exactly4 base gauge-symbol directions, not physical mode count.",
     "effect": "B381->382, LB241->242. No scientific cells/intersections, ledger verdict, SOURCE, grade, cap, bet, priority or physical-choice change."
+  },
+  "d2_weighted_saddle_2026_12_15": {
+    "evidence": "explorations/conditional-build/d2-weighted-saddle-2026-12-15.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED structural paired inertia for variational orders(4,3,1); native dual rank6 authenticates a local active restriction with inertia(6,6) independent of gg top block. Not energy, physical modes or integrated PDE.",
+    "effect": "B382->383, LB242->243; LC next. No scientific cells/intersections, ledger verdict, SOURCE, grade, cap, bet, priority or physical-choice change."
   }
 }

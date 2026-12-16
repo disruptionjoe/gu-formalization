@@ -1,0 +1,168 @@
+{
+  "status": "ESTABLISHED",
+  "active_inertia": [
+    6,
+    6,
+    0
+  ],
+  "dual_tests": [
+    [
+      4096,
+      1
+    ],
+    [
+      4096,
+      4
+    ],
+    [
+      4096,
+      8
+    ],
+    [
+      2048,
+      1
+    ],
+    [
+      2048,
+      4
+    ],
+    [
+      256,
+      1
+    ]
+  ],
+  "dual_factors": [
+    "-15/16",
+    "1",
+    "1",
+    "15/16",
+    "-1",
+    "-15/16"
+  ],
+  "paired_minor": "4913/391378894848000000",
+  "paired_matrix": [
+    [
+      "0",
+      "0",
+      "1/960",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "17/960",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "17/960"
+    ],
+    [
+      "0",
+      "1/960",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "17/960",
+      "0",
+      "0"
+    ],
+    [
+      "1/480",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "checks": [
+    "nondegenerate allowed grade1 dual row 0",
+    "nondegenerate allowed grade1 dual row 2",
+    "nondegenerate allowed grade1 dual row 3",
+    "nondegenerate allowed grade1 dual row 4",
+    "nondegenerate allowed grade1 dual row 6",
+    "nondegenerate allowed grade1 dual row 16",
+    "raw inherited minor",
+    "paired native minor nonzero",
+    "direct native dual (0, 0)",
+    "direct native dual (0, 1)",
+    "direct native dual (0, 2)",
+    "direct native dual (0, 3)",
+    "direct native dual (0, 4)",
+    "direct native dual (0, 5)",
+    "direct native dual (1, 0)",
+    "direct native dual (1, 1)",
+    "direct native dual (1, 2)",
+    "direct native dual (1, 3)",
+    "direct native dual (1, 4)",
+    "direct native dual (1, 5)",
+    "direct native dual (2, 0)",
+    "direct native dual (2, 1)",
+    "direct native dual (2, 2)",
+    "direct native dual (2, 3)",
+    "direct native dual (2, 4)",
+    "direct native dual (2, 5)",
+    "direct native dual (3, 0)",
+    "direct native dual (3, 1)",
+    "direct native dual (3, 2)",
+    "direct native dual (3, 3)",
+    "direct native dual (3, 4)",
+    "direct native dual (3, 5)",
+    "direct native dual (4, 0)",
+    "direct native dual (4, 1)",
+    "direct native dual (4, 2)",
+    "direct native dual (4, 3)",
+    "direct native dual (4, 4)",
+    "direct native dual (4, 5)",
+    "direct native dual (5, 0)",
+    "direct native dual (5, 1)",
+    "direct native dual (5, 2)",
+    "direct native dual (5, 3)",
+    "direct native dual (5, 4)",
+    "direct native dual (5, 5)",
+    "zero Fourier Hermitian",
+    "zero phase converts to real saddle",
+    "zero arbitrary A removed by congruence",
+    "zero split signs",
+    "diagonal Fourier Hermitian",
+    "diagonal phase converts to real saddle",
+    "diagonal arbitrary A removed by congruence",
+    "diagonal split signs",
+    "dense Fourier Hermitian",
+    "dense phase converts to real saddle",
+    "dense arbitrary A removed by congruence",
+    "dense split signs",
+    "wrong odd transpose rejected",
+    "metric top scaling",
+    "mixed top scaling",
+    "connection order1 drops",
+    "order2 connection cannot be omitted",
+    "positive lower block countercontrol",
+    "symbolic scalar congruence"
+  ],
+  "check_count": 63,
+  "proof": "For invertible C, z=C^-T(w-Ax/2) transforms x*Ax+2Re(z*Cx) to2Re(w*x), giving r positive/r negative directions. Weights(2,1) make TT order1 vanish at leading scale.",
+  "scope": "Fibrewise primitive variational density symbol only; not physical energy, canonical reduction, integrated PDE or hyperbolicity.",
+  "sha256": {
+    "lab/process/d2-weighted-saddle-preregistration-2026-12-15.json": "3718087e4682495cfe721ce7180e1428cf77a92c93b7fbd4fca4a5091a9fe561",
+    "lab/process/d2-null-mixed-certificates.json": "9a81b65c9612ae8c75afa9898112b87215fa24a3642c55afcf8100717db7f9d8",
+    "explorations/conditional-build/d2-principal-order-2026-12-13.md": "221d3b171ef422c77b32fc85f10e7ac77d568a0b69c687218bb5624006c03c8c",
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "tests/program-focus/d2_weighted_saddle_probe.py": "59cc802f27fda96f6819307d6a67a708ceadecafdc7d380c7bb29751edbd3677"
+  }
+}
