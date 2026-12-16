@@ -1832,6 +1832,10 @@
     "d2-reduced-symbol-2026-12-16": {
       "description": "What is the exact local coupled Schur reduction after algebraic kernel elimination, and does it contain a nonzero tangential quadratic connection symbol?",
       "reported_attempt_ids": []
+    },
+    "lc-predictive-merge-2026-12-16": {
+      "description": "What is the minimum autonomous linear predictive extension of O=(F,FN4,FN5) on the full owned frozen N6 Fourier system?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8678,6 +8682,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local coupled differential structure only; no GU odds change."
+      }
+    },
+    {
+      "id": "lc-predictive-merge-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "lc-predictive-merge-2026-12-16",
+      "attempt_id": "lc-predictive-merge-2026-12-16",
+      "source": "lab/process/lc-predictive-merge-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T18:24:27.869818+00:00",
+      "registered_at": "2026-12-16T18:24:27.869818+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed by standard observability theorem; native closure size unknown and no scientific computation yet.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-predictive-merge-2026-12-16.md",
+      "statement": "What is the minimum autonomous linear predictive extension of O=(F,FN4,FN5) on the full owned frozen N6 Fourier system?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the minimum autonomous linear predictive extension of O=(F,FN4,FN5) on the full owned frozen N6 Fourier system?",
+        "provenance": {
+          "type": "Verification-informed by standard observability theorem; native closure size unknown and no scientific computation yet.",
+          "ref": "lab/process/lc-predictive-merge-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Finite predictive coefficient quotient only, no GU odds change."
       }
     }
   ],

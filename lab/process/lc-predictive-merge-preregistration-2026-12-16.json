@@ -1,0 +1,28 @@
+{
+  "id": "lc-predictive-merge-2026-12-16",
+  "basis_revision": "fc27ff9a56525a6c1ae7477678661761dd6a01eb",
+  "registered_at": "2026-12-16T18:24:27.869818+00:00",
+  "target": "BET-POSITIVE-MERGE",
+  "class": "SPECULATIVE predictive merge; full E1920 complex initial amplitudes, fixed frozen principal generator -iN6 at unit Fourier momentum, O inherited unchanged; finite linear initialization/dynamics/readout.",
+  "question": "What is the minimum autonomous linear predictive extension of O=(F,FN4,FN5) on the full owned frozen N6 Fourier system?",
+  "criteria": {
+    "ESTABLISHED": "Exact native row basis, invariant closure and minimality/reconstruction; quantify extra initial coordinates beyond384.",
+    "RULED OUT": "An exact identity contradicts the proposed finite linear realization equivalence.",
+    "UNDETERMINED": "Exact rank or closure not certified by the bounded method."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Verification-informed by standard observability theorem; native closure size unknown and no scientific computation yet.",
+  "method": "Fixed N6 only. Exact rational Clifford row reduction with invertible blade pivots, preserve history coefficients. At most15 spinor-block closure rounds; no other direction census.",
+  "controls": [
+    "authenticate inherited OJ=I and old N6 defect",
+    "exact row-history equivalence and normalized pivot columns",
+    "invariant quotient generator and original-output decoder",
+    "minimal information lower bound from observable trajectory rank",
+    "explicit hidden data with same O but distinct derivative"
+  ],
+  "ceiling": "No physical norm/current, global invariant D2 sector, state, boundary, SOURCE or scientific matrix absorption."
+}
