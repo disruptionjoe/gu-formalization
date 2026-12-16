@@ -857,3 +857,7 @@ No promotion, new bet, adopted datum, cap reopening or active priority change fo
 ## 2026-12-16 — quantitative gluing and bounded readout capture
 
 [Robust-gluing assessment / ROR-26–30](../lab/process/robust-gluing-cryptography-assessment-2026-12-16.md) retains four comparator proposals and certificate tooling. PL3 gains a potential robustness question for its actual PSD/descent constraints, not an overlap-only guarantee; the exact negative triangle is already owned. H-OBS-SETTINGS/readout work gains a distinction among instantaneous, all-history and resource-bounded indistinguishability; no cryptographic commitment is asserted. Existing Bell/algebra gates and H-G1/T-G3 remain unchanged. No new hypothesis family, status, physical choice, bet or priority is adopted.
+
+## 2026-12-16 — finite witness support and causal-order qualification
+
+[Helly/causality assessment, ROR-31–33](../lab/process/helly-causality-merge-assessment-2026-12-16.md) attaches a finite common-parameter Helly bound to PL3/robust completion and the certificate opportunity, using global form dimension, not local view dimension. Existing positive-merge feasible-set associativity is reused without a new test. PL4 retains the question of an action-compatible acyclic admitted transport: an unrestricted negative-plane loop does not rule out all restricted causal orders or derive a preferred clock. Existing statuses, triggers, caps and priorities remain unchanged; no native adapter is promoted.

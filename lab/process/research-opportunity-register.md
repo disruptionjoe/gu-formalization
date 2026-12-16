@@ -165,3 +165,13 @@ Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-g
 | ROR-28 | Resource-bounded observational equivalence | Medium / high definition cost | Park behind tests, encoding and preservation |
 | ROR-29 | Native nonlocal-game adapter | Low immediate / high bridge cost | Reuse Bell/algebra gate |
 | ROR-30 | Standalone exact certificate verification | Medium tooling / low for named witness | Reuse existing certificates; trigger a specific verifier gap |
+
+## 2026-12-16 — Helly, causality and merge order
+
+[Assessment](helly-causality-merge-assessment-2026-12-16.md) retains three corrected opportunities and exact triggers. Native applications remain UNDETERMINED; no priority change or new scientific dispatch.
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-31 | Helly support bound for fixed convex completion | Medium/high / low typing; native gated | Attach ROR-26/30 and PL3; global affine dimension required |
+| ROR-32 | Acyclic admitted characteristic/transport cone | High conceptual / action-domain bridge hard | Attach PL4; negative-plane circle does not exclude every restriction |
+| ROR-33 | Semilattice record and protocol-complex adapter | Low immediate / new native map gated | Reuse completed feasible-set associativity; no repeated test |
