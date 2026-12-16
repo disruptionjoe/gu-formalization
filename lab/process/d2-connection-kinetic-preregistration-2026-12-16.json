@@ -1,0 +1,26 @@
+{
+  "id": "d2-connection-kinetic-2026-12-16",
+  "basis_revision": "8fa7a99bf5a0d56927e790a9e1785812f70fff31",
+  "registered_at": "2026-12-16T12:06:19.327738+00:00",
+  "target": "LB-CLASS",
+  "question": "Does the native first-order connection symbol detect all six active grade1 connection directions through allowed primary-minus real dual tests at the owned mixed-minor point?",
+  "class": "Unchanged zero-matter D2 connection Hessian, fixed y=eta+wwT/16 and xi=dt; same six actual grade1 dual tests from weighted-saddle; independent primary-minus real connection carrier.",
+  "criteria": {
+    "ESTABLISHED": "All six restricted first-order symbol columns independent under actual allowed real dual pairing; exhibit a rank-six pairing and classify its alternating restriction.",
+    "RULED OUT": "Rank below six in the declared actual paired symbol, with null combination supplied.",
+    "UNDETERMINED": "Real dual, variational sign or owned operator bridge cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.6,
+    "RULED OUT": 0.25,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Prospective rank test; grade algebra suggests grade2 duals but restricted rank not computed before registration.",
+  "controls": [
+    "same-grade isotropy versus radical",
+    "actual native trace dual and skew transpose",
+    "xi scaling and zero xi",
+    "forbidden pure symbol-rank to physical canonical inference"
+  ],
+  "ceiling": "No completed constraints, boundary phase space, physical energy, gauge classification, stability or SOURCE conclusion."
+}

@@ -1808,6 +1808,10 @@
     "d2-integrated-mixed-2026-12-15": {
       "description": "Does a nonzero rank-six local mixed dual minor survive fibre integration when basic metric amplitudes pair with independently compactly supported connection profiles, and force an integrated weighted saddle restriction?",
       "reported_attempt_ids": []
+    },
+    "d2-connection-kinetic-2026-12-16": {
+      "description": "Does the native first-order connection symbol detect all six active grade1 connection directions through allowed primary-minus real dual tests at the owned mixed-minor point?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8438,6 +8442,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local integrated variational coefficient only, no physical positivity necessity."
+      }
+    },
+    {
+      "id": "d2-connection-kinetic-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "d2-connection-kinetic-2026-12-16",
+      "attempt_id": "d2-connection-kinetic-2026-12-16",
+      "source": "lab/process/d2-connection-kinetic-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T12:06:19.327738+00:00",
+      "registered_at": "2026-12-16T12:06:19.327738+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Exact fixed-subspace rank verification; not evidence about general GU viability.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-connection-kinetic-2026-12-16.md",
+      "statement": "Does the native first-order connection symbol detect all six active grade1 connection directions through allowed primary-minus real dual tests at the owned mixed-minor point?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.25,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the native first-order connection symbol detect all six active grade1 connection directions through allowed primary-minus real dual tests at the owned mixed-minor point?",
+        "provenance": {
+          "type": "Prospective rank test; grade algebra suggests grade2 duals but restricted rank not computed before registration.",
+          "ref": "lab/process/d2-connection-kinetic-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Restricted native first-order pairing only; all GU hypothesis odds unchanged."
       }
     }
   ],
