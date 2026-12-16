@@ -1796,6 +1796,10 @@
     "d2-null-mixed-2026-12-15": {
       "description": "Is the native degree-three mixed Euler symbol nonzero at y=eta+wwT/16,w=(1,1,0,0),xi=dt, despite the full leading metric4 coefficient vanishing?",
       "reported_attempt_ids": []
+    },
+    "d2-weighted-saddle-2026-12-15": {
+      "description": "Does a real variational local block of orders(gg4,gT3,Tg3,TT1) with mixed rank r force an active weighted-principal sector with inertia(r,r), independently of its metric4 block, and does the owned D2 minor authenticate r=6?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8318,6 +8322,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Pointwise principal blocks only, no canonical constraint/mode count, integrated operator, finite-h equation, domain, SOURCE or class-C verdict."
+      }
+    },
+    {
+      "id": "d2-weighted-saddle-2026-12-15",
+      "kind": "prospective-verification",
+      "requirement": "d2-weighted-saddle-2026-12-15",
+      "attempt_id": "d2-weighted-saddle-2026-12-15",
+      "source": "lab/process/d2-weighted-saddle-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-16T02:12:31.432019+00:00",
+      "registered_at": "2026-12-16T02:12:31.432019+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "The saddle congruence is standard elementary algebra already expected before registration; probabilities concern native convention/bridge verification and are excluded from blind discovery calibration.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does a real variational local block of orders(gg4,gT3,Tg3,TT1) with mixed rank r force an active weighted-principal sector with inertia(r,r), independently of its metric4 block, and does the owned D2 minor authenticate r=6?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does a real variational local block of orders(gg4,gT3,Tg3,TT1) with mixed rank r force an active weighted-principal sector with inertia(r,r), independently of its metric4 block, and does the owned D2 minor authenticate r=6?",
+        "provenance": {
+          "type": "The saddle congruence is standard elementary algebra already expected before registration; probabilities concern native convention/bridge verification and are excluded from blind discovery calibration.",
+          "ref": "lab/process/d2-weighted-saddle-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "No physical norm, canonical constraint reduction, Hamiltonian energy, spectral instability, integrated PDE, class-C membership or SOURCE conclusion."
       }
     }
   ],

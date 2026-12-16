@@ -1,0 +1,27 @@
+{
+  "id": "d2-weighted-saddle-2026-12-15",
+  "basis_revision": "2a089dd9ee1178de61302a819937a88da6f8a23f",
+  "registered_at": "2026-12-16T02:12:31.432019+00:00",
+  "target": "LB-CLASS",
+  "question": "Does a real variational local block of orders(gg4,gT3,Tg3,TT1) with mixed rank r force an active weighted-principal sector with inertia(r,r), independently of its metric4 block, and does the owned D2 minor authenticate r=6?",
+  "class": "Real local variational coefficient with stated orders, Fourier formal adjoint, auxiliary amplitude weights(2,1); D2 application only at inherited y=eta+wwT/16,xi=dt, zero matter, independent connection",
+  "criteria": {
+    "ESTABLISHED": "Prove paired-sector inertia for arbitrary Hermitian metric block, and authenticate native real dual mixed rank and symbol weights.",
+    "RULED OUT": "Exact counterexample to the structural assertion within fixed assumptions.",
+    "UNDETERMINED": "Native dual pairing, order, or variational adjoint bridge cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "The saddle congruence is standard elementary algebra already expected before registration; probabilities concern native convention/bridge verification and are excluded from blind discovery calibration.",
+  "controls": [
+    "arbitrary metric block shift congruence",
+    "real Fourier mixed sign and wrong transpose rejection",
+    "native coefficient-to-dual pairing factors",
+    "connection order1 vanishes at weighted top, order2 countercontrol",
+    "no integrated/reduced energy interpretation"
+  ],
+  "ceiling": "No physical norm, canonical constraint reduction, Hamiltonian energy, spectral instability, integrated PDE, class-C membership or SOURCE conclusion."
+}
