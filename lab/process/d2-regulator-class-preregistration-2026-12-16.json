@@ -1,0 +1,38 @@
+{
+  "id": "d2-regulator-class-2026-12-16",
+  "registered_at": "2026-12-16T19:09:35.197045+00:00",
+  "basis_revision": "89966887311cf8cc4a58171d3854d12138529f71",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "authority": "Joe direct chat 2026-12-16: 'Answer the questions in a run', referring to six questions this session listed as not being asked about the D2 coefficient chain: (1) what a regulator is allowed to be, (2) whether cancellation is a Lorentzian-signature effect, (3) what result would change a decision, (4) whether the inherited coefficient is the right object, (5) what the Lorentz-invariant part means, (6) which fibre metrics are admissible.",
+  "question": "Is the residual functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout the class A of fibre metrics that keep the section's 3+1 split (y_00 < 0 and positive-definite spatial block), so that no open region inside A cancels the coefficient for all clocks?",
+  "construction": "Same coefficient B_y, block coordinates, mu and ell-star as d2-cone-decision and d2-spectral-form. A = {y symmetric: y_00 < 0, spatial 3x3 block positive definite} is an open convex rotation-stable cone of Lorentz metrics containing eta. By the predecessor's Theorem 3 and the owned moment theorem, open all-clock cancelling regions exist inside A exactly when ell-star o q takes a negative value on A.",
+  "criteria": {
+    "ESTABLISHED": "An exact proof that ell-star o q >= 0 on all of A.",
+    "RULED OUT": "An exact rational metric in A with ell-star o q < 0, verified against the native block coordinates.",
+    "UNDETERMINED": "Neither within the cap; partial sign statements on subclasses are then secondary structure only."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.2,
+    "RULED OUT": 0.45,
+    "UNDETERMINED": 0.35
+  },
+  "forecast_scope": "Pre-execution: no evaluation of ell-star on A beyond what is already published (nonnegative on static metrics, on a neighbourhood of the section ray with certified radii, and on the ray eta + tau(e0 e1^T + e1 e0^T); negative on some certificate metrics whose membership in A was not examined; a reviewer's negative examples at Frobenius distance about 1.45 with y_00 near 0, membership in A not recorded). Not GU odds.",
+  "secondary_unscored": [
+    "Q1 regulator class. Expectation: ell-star annihilates the two Lorentz-invariant vectors of the coefficient space, so a region with positive ell-star integral leaves a Lorentz-violating coefficient; for every Lorentz-invariant measurable weight w >= 0 not almost everywhere zero the integral of w rho |mu(F)| is infinite (the Lorentz group volume factors out), and after removing that factor the invariant channel is a four-dimensional spectral integral with density 8 prod d_a^-2 prod |d_a - d_b|, strictly positive in the mu channel for weights supported in the positively co-diagonal class.",
+    "Q2 signature. Expectation: with a positive-definite section metric and positive-definite fibre metrics the same algebraic formula gives B_y(R) >= 0 for every algebraic curvature tensor, zero only when the curvature commutes with S, so the only balanced positive measures are carried by the ray of multiples of the section metric.",
+    "Q4 right object. Expectation (probability 0.6): at the four owned off-section controls the leading large-coupling connection-eliminated matrices of d2-fourth-normal are one common constant multiple of the fixed-connection order-h matrices of d2-metric-fourth, the constant being 1/156 (that is -1/8 times B). Informed by the published p11 values -1/576 and -13/48 and by the identical rank and inertia tables; the full matrices were not compared before registration. Also an independent re-implementation check of the owner's control value B = 1/72.",
+    "Q5 invariant part. Expectation: the condition for a Lorentz-invariant functional to descend to the coefficient space is annihilation of the Euler (Gauss-Bonnet) quadratic form, so the invariant part of B_y is a pair of Weyl-squared and scalar-squared coefficients; both are nonnegative on the positively co-diagonal class, with a closed spectral form for the second invariant.",
+    "Q6 admissibility, further classes: the Lorentz saturation of A and the nested-cone class, reported only as structure.",
+    "Q3 decision relevance: documentary tally of matrix deltas and missing objects across the D2 notes; no forecast."
+  ],
+  "cap": "One exact probe and certificate; one specialist review (T2). Floating-point search may guide but is not evidence. No new action, density or regulator is adopted; nothing beyond the fixed-connection leading order h except the comparison of two already published control tables.",
+  "global_ceiling": "Coefficient-level internal structure of the fixed-connection leading order-h D2 coefficient. Candidate admissibility classes and invariant weights are test classes, not adopted regulators. No physical regulator, state, norm, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows.",
+  "controls": [
+    "Any negative value in A is an exact rational evaluation of the native block coordinates and of the closed form, with membership in A checked exactly",
+    "Schur statement checked on the three invariant quadratic forms built from the definition; Euler form must map to zero",
+    "Euclidean positivity checked by an implementation that does not use the Lorentzian probe code, and that implementation is first validated against it in Lorentzian signature",
+    "Planted errors: a wrong class-membership test and a wrong spectral density must be rejected"
+  ],
+  "no_adoption": true
+}

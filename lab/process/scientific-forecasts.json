@@ -1844,6 +1844,10 @@
     "d2-fourth-normal-2026-12-16": {
       "description": "What is the formal fourth-normal metric Schur coefficient, and is its leading large-coupling native coefficient nonzero on the owned fixed controls?",
       "reported_attempt_ids": []
+    },
+    "d2-regulator-class-2026-12-16": {
+      "description": "Is the residual functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout the class A of fibre metrics that keep the section's 3+1 split (y_00 < 0 and positive-definite spatial block), so that no open region inside A cancels the coefficient for all clocks?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8798,6 +8802,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local formal coefficient only; no GU odds change."
+      }
+    },
+    {
+      "id": "d2-regulator-class-2026-12-16",
+      "kind": "prospective",
+      "requirement": "d2-regulator-class-2026-12-16",
+      "attempt_id": "d2-regulator-class-2026-12-16",
+      "source": "lab/process/d2-regulator-class-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T19:09:35.197045+00:00",
+      "registered_at": "2026-12-16T19:09:35.197045+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is the residual functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout the class A of fibre metrics that keep the section's 3+1 split (y_00 < 0 and positive-definite spatial block), so that no open region inside A cancels the coefficient for all clocks?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.2,
+          "RULED OUT": 0.45,
+          "UNDETERMINED": 0.35
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "ell-star o q is nonnegative on the whole class A of fibre metrics keeping the section's 3+1 split",
+        "provenance": {
+          "type": "Pre-execution judgment informed by published values of the two preceding runs; not GU odds",
+          "ref": "lab/process/d2-regulator-class-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient-level internal structure of the fixed-connection leading order-h D2 coefficient. Candidate admissibility classes and invariant weights are test classes, not adopted regulators. No physical regulator, state, norm, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows."
       }
     }
   ],
