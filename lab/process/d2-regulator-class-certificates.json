@@ -1,0 +1,509 @@
+{
+ "outcome": "UNDETERMINED",
+ "registered_question": "ell-star >= 0 on all of A = {y_00 < 0, spatial block positive definite}",
+ "statement": "No negative value found and a proved aligned-shift subfamily; no proof on all of A. Secondary structure established as listed.",
+ "check_count": 90,
+ "checks": [
+  "A contains the section and the static and tilted-ray controls",
+  "Euclidean test metric is positive definite with distinct relative eigenvalues",
+  "Euler quadratic form is nonzero as a form but zero in the seven coefficient coordinates",
+  "Lorentz orbits of regular metrics of all three classes are 6-dimensional (finite stabilizer)",
+  "Lorentzian signature: the same form is indefinite of full rank at regular metrics",
+  "a zero-family metric eta + c w w^T with a time component of w lies in A and gives exactly zero",
+  "aW and aR are unchanged by boosts on the invariance bank",
+  "aW and aR on each squared curvature entry: eps_P eps_Q times (1/45, 1/120, 19/1440) and (1/108, 0, 1/864)",
+  "aligned samples include both a real and a complex block",
+  "aligned shift: 4 zeta - 1 = (a - h1)^2 / (4 w - (a - h1)^2), so zeta >= 1/4 for a complex block",
+  "aligned shift: ell-star = (2/5) N / (h2^2 h3^2 (a h1 + w)^2) equals the native value, and N >= 0",
+  "aligned shift: resolvent form equals 2 alpha (alpha - theta)^2 + beta^2 [2 alpha + 8 theta (6 zeta - 1)]",
+  "aligned shift: resolvent form equals N / (h2^3 h3^3 (a h1 + w)^3) with N quadratic in the squared shift",
+  "boost-invariant functionals of the seven coordinates form a space of dimension exactly 2",
+  "both invariant couplings are positive off the conformal ray in the positively co-diagonal class",
+  "class representatives are regular: (4 real, 4 positive), (4 real, 2 positive), (2 real, 2 positive)",
+  "congruence by a Lorentz transformation preserves Lebesgue measure on symmetric matrices and det y",
+  "connection-eliminated leading matrices equal -B/8 at all six published controls, entry by entry",
+  "control: dropping the condition y_00 < 0 from the class test would admit that negative metric",
+  "control: the orbit dimension drops at the section and at a repeated eigenvalue",
+  "dual functionals: aW(Weyl^2)=1, aW(R^2)=0, aR(Weyl^2)=0, aR(R^2)=1",
+  "ell-star annihilates Riemann-squared, Ricci-squared, scalar-squared and Weyl-squared",
+  "ell-star is not boost-invariant",
+  "extended: owner eliminated Gram equals -B/8 on further diagonal metrics and all four axis normals",
+  "finite evidence: ell-star >= 0 on every metric of the deterministic rational grid in A (closed form; native on a subsample)",
+  "linearized curvature symbols span all 20 algebraic curvature dimensions",
+  "mu = 40 aW - 24 aR",
+  "mu is constant on Lorentz orbits and positive on the positively co-diagonal representative",
+  "none of the eight balance certificate metrics lies in A",
+  "none of the eight metrics of the two-negative co-diagonal balance lies in A",
+  "on the tilted ray at distance 1/50 from the section both invariant couplings are negative",
+  "outside A: a positively co-diagonal metric with ell-star < 0 (native and closed form agree), mu > 0",
+  "owner control value B(p11,p11) = 1/72 at diag(-2,3,5,7), xi = e0",
+  "planted wrong constant -1/4 is rejected",
+  "planted wrong dual functional is rejected",
+  "planted wrong spectral density prod |d_a + d_b| is rejected",
+  "positive-definite signature: semidefinite with kernel of dimension 1 at a double eigenvalue, zero at the section",
+  "positive-definite signature: the form is positive definite on all 20 curvature dimensions at a regular metric",
+  "sampled observers: a co-diagonal metric with two negative relative eigenvalues never has both y(u,u) < 0 and y^-1(u,u) < 0",
+  "second implementation equals the inherited form on all 210 curvature pairs in Lorentzian signature",
+  "slice Jacobian on the positively co-diagonal class is prod |d_a - d_b|",
+  "spectral closed forms of aW and aR on boosted positively co-diagonal metrics",
+  "test transformations are Lorentz",
+  "the classes of Weyl-squared and scalar-squared are independent",
+  "this chain reproduces all 12 owner Clifford-contraction control matrices as -(39/2) B",
+  "y A_P is symmetric: A_P is y-self-adjoint in either signature"
+ ],
+ "weyl_class_block": [
+  "0",
+  "4/3",
+  "0",
+  "-4",
+  "2",
+  "2",
+  "-4"
+ ],
+ "scalar_class_block": [
+  "4",
+  "-8",
+  "4",
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "aW_block": [
+  "1/24",
+  "1/24",
+  "1/24",
+  "-1/24",
+  "19/144",
+  "19/144",
+  "-1/16"
+ ],
+ "aR_block": [
+  "5/72",
+  "-1/18",
+  "5/72",
+  "-1/144",
+  "5/432",
+  "5/432",
+  "0"
+ ],
+ "entry_constants": {
+  "aW": {
+   "same": "1/45",
+   "dual": "1/120",
+   "adj": "19/1440"
+  },
+  "aR": {
+   "same": "1/108",
+   "dual": "0",
+   "adj": "1/864"
+  }
+ },
+ "codiagonal_couplings": [
+  {
+   "frame": 0,
+   "d": [
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "aW": "848411/15876000",
+   "aR": "82889/9525600"
+  },
+  {
+   "frame": 0,
+   "d": [
+    "1/2",
+    "1",
+    "4",
+    "9"
+   ],
+   "aW": "2567413/933120",
+   "aR": "200503/559872"
+  },
+  {
+   "frame": 0,
+   "d": [
+    "3",
+    "1",
+    "1",
+    "2"
+   ],
+   "aW": "763/2592",
+   "aR": "341/7776"
+  },
+  {
+   "frame": 1,
+   "d": [
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "aW": "848411/15876000",
+   "aR": "82889/9525600"
+  },
+  {
+   "frame": 1,
+   "d": [
+    "1/2",
+    "1",
+    "4",
+    "9"
+   ],
+   "aW": "2567413/933120",
+   "aR": "200503/559872"
+  },
+  {
+   "frame": 1,
+   "d": [
+    "3",
+    "1",
+    "1",
+    "2"
+   ],
+   "aW": "763/2592",
+   "aR": "341/7776"
+  }
+ ],
+ "euclidean_inertia_regular": [
+  20,
+  0,
+  0
+ ],
+ "euclidean_inertia_double_eigenvalue": [
+  19,
+  0,
+  1
+ ],
+ "lorentzian_inertia_regular": [
+  11,
+  9,
+  0
+ ],
+ "lorentzian_inertia_diag_2_3_5_7": [
+  12,
+  8,
+  0
+ ],
+ "eliminated_over_fixed_connection_form": "-1/8",
+ "fixed_connection_constant": "-39/2",
+ "extended_eliminated_cases": [
+  {
+   "y": [
+    -1,
+    2,
+    3,
+    5
+   ],
+   "normal": 0,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -1,
+    2,
+    3,
+    5
+   ],
+   "normal": 1,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -1,
+    2,
+    3,
+    5
+   ],
+   "normal": 2,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -1,
+    2,
+    3,
+    5
+   ],
+   "normal": 3,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -5,
+    1,
+    2,
+    11
+   ],
+   "normal": 0,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -5,
+    1,
+    2,
+    11
+   ],
+   "normal": 1,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -5,
+    1,
+    2,
+    11
+   ],
+   "normal": 2,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -5,
+    1,
+    2,
+    11
+   ],
+   "normal": 3,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -2,
+    3,
+    5,
+    7
+   ],
+   "normal": 0,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -2,
+    3,
+    5,
+    7
+   ],
+   "normal": 1,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -2,
+    3,
+    5,
+    7
+   ],
+   "normal": 2,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -2,
+    3,
+    5,
+    7
+   ],
+   "normal": 3,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -1,
+    1,
+    1,
+    3
+   ],
+   "normal": 0,
+   "nonzero_entries": 3
+  },
+  {
+   "y": [
+    -1,
+    1,
+    1,
+    3
+   ],
+   "normal": 1,
+   "nonzero_entries": 3
+  },
+  {
+   "y": [
+    -1,
+    1,
+    1,
+    3
+   ],
+   "normal": 2,
+   "nonzero_entries": 3
+  },
+  {
+   "y": [
+    -1,
+    1,
+    1,
+    3
+   ],
+   "normal": 3,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -7,
+    2,
+    2,
+    2
+   ],
+   "normal": 0,
+   "nonzero_entries": 6
+  },
+  {
+   "y": [
+    -7,
+    2,
+    2,
+    2
+   ],
+   "normal": 1,
+   "nonzero_entries": 3
+  },
+  {
+   "y": [
+    -7,
+    2,
+    2,
+    2
+   ],
+   "normal": 2,
+   "nonzero_entries": 3
+  },
+  {
+   "y": [
+    -7,
+    2,
+    2,
+    2
+   ],
+   "normal": 3,
+   "nonzero_entries": 3
+  }
+ ],
+ "aligned_samples": [
+  {
+   "a": "2",
+   "v": "1",
+   "h": [
+    "3",
+    "5",
+    "7"
+   ],
+   "block": "complex",
+   "ell": "2808/42875"
+  },
+  {
+   "a": "1",
+   "v": "3",
+   "h": [
+    "2",
+    "1",
+    "4"
+   ],
+   "block": "complex",
+   "ell": "1431/968"
+  },
+  {
+   "a": "1/2",
+   "v": "2",
+   "h": [
+    "1",
+    "3",
+    "3"
+   ],
+   "block": "complex",
+   "ell": "8/45"
+  },
+  {
+   "a": "3",
+   "v": "1/2",
+   "h": [
+    "1",
+    "2",
+    "5"
+   ],
+   "block": "real",
+   "ell": "288/845"
+  },
+  {
+   "a": "1",
+   "v": "1",
+   "h": [
+    "1",
+    "1",
+    "1"
+   ],
+   "block": "complex",
+   "ell": "2/5"
+  },
+  {
+   "a": "4",
+   "v": "5",
+   "h": [
+    "2",
+    "7",
+    "1"
+   ],
+   "block": "complex",
+   "ell": "27904/17787"
+  },
+  {
+   "a": "1",
+   "v": "2",
+   "h": [
+    "5",
+    "1",
+    "1"
+   ],
+   "block": "real",
+   "ell": "128/135"
+  }
+ ],
+ "grid_in_A": {
+  "metrics": 720,
+  "exact_zeros": 12,
+  "smallest_positive_value": "77803432892/20402540777535",
+  "native_subsample": 20
+ },
+ "negative_outside_A": {
+  "y": [
+   [
+    "933847/2916",
+    "0",
+    "6355/81",
+    "229190/729"
+   ],
+   [
+    "0",
+    "7/2",
+    "0",
+    "0"
+   ],
+   [
+    "6355/81",
+    "0",
+    "196/9",
+    "6200/81"
+   ],
+   [
+    "229190/729",
+    "0",
+    "6200/81",
+    "225058/729"
+   ]
+  ],
+  "ell": "-51145215623/27433728",
+  "mu": "5286535/25088"
+ }
+}
