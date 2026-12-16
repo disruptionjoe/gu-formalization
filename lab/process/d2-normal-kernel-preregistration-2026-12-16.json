@@ -1,0 +1,27 @@
+{
+  "id": "d2-normal-kernel-2026-12-16",
+  "basis_revision": "79925dfe1117a3837abc7423acbf8e71c7b875fd",
+  "registered_at": "2026-12-16T12:16:06.979549+00:00",
+  "target": "LB-CLASS",
+  "question": "Is zero semisimple for the full owned nonnull normal connection operator, and does the principal mixed metric source lie in its range rather than its zero eigenspace?",
+  "class": "Full fixed-geometry native D2 connection normal symbol on real u(H), complexified through its faithful Clifford algebra; nonnull normals only, n14 K95. Existing26-dimensional invariant blocks; normal one-form slot included separately.",
+  "criteria": {
+    "ESTABLISHED": "Prove kerP\u00b2=kerP on every block and leading-source kernel projection zero via actual C3=Kxi b2.",
+    "RULED OUT": "Exhibit a nontrivial zero Jordan chain in the declared normal operator or failure of the source-range identification.",
+    "UNDETERMINED": "Block similarity, actual Hodge identification or real/native bridge cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification-informed: known symmetric clique/bipartite decomposition suggests semisimplicity; not a blind general dynamics forecast.",
+  "controls": [
+    "exact transformed basis similarity for both K95 normal signs",
+    "rankP\u00b2 versus rankP; nilpotent countercontrol",
+    "normal-slot zero block",
+    "native mixed factorization and unchanged real class",
+    "principal-only normal ODE versus full constraints"
+  ],
+  "ceiling": "No null-normal claim, completed canonical constraints, global domain, physical state, dynamical stability or SOURCE conclusion."
+}

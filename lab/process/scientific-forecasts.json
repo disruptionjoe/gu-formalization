@@ -1812,6 +1812,10 @@
     "d2-connection-kinetic-2026-12-16": {
       "description": "Does the native first-order connection symbol detect all six active grade1 connection directions through allowed primary-minus real dual tests at the owned mixed-minor point?",
       "reported_attempt_ids": []
+    },
+    "d2-normal-kernel-2026-12-16": {
+      "description": "Is zero semisimple for the full owned nonnull normal connection operator, and does the principal mixed metric source lie in its range rather than its zero eigenspace?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8478,6 +8482,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Restricted native first-order pairing only; all GU hypothesis odds unchanged."
+      }
+    },
+    {
+      "id": "d2-normal-kernel-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "d2-normal-kernel-2026-12-16",
+      "attempt_id": "d2-normal-kernel-2026-12-16",
+      "source": "lab/process/d2-normal-kernel-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T12:16:06.979549+00:00",
+      "registered_at": "2026-12-16T12:16:06.979549+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed: known symmetric clique/bipartite decomposition suggests semisimplicity; not a blind general dynamics forecast.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-normal-kernel-2026-12-16.md",
+      "statement": "Is zero semisimple for the full owned nonnull normal connection operator, and does the principal mixed metric source lie in its range rather than its zero eigenspace?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is zero semisimple for the full owned nonnull normal connection operator, and does the principal mixed metric source lie in its range rather than its zero eigenspace?",
+        "provenance": {
+          "type": "Verification-informed: known symmetric clique/bipartite decomposition suggests semisimplicity; not a blind general dynamics forecast.",
+          "ref": "lab/process/d2-normal-kernel-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Normal principal structure only; no full coupled-system or GU odds change."
       }
     }
   ],
