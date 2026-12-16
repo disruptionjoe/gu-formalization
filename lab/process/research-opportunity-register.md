@@ -153,3 +153,15 @@ All native identifications UNDETERMINED. No active priority or dispatch change. 
 | ROR-23 | Reflection-positive correlation kernel | High conditional / kernel gated | Park exact Gram test behind a same-action kernel |
 | ROR-24 | Lorentzian thimble prescription | Medium-high conditional / high, cycle gated | Park; convergence is not physical positivity |
 | ROR-25 | Quantum automaton continuum adapter | Low immediate / high bridge cost | Park comparator; unitarity already assumes positive quantum structure |
+
+## 2026-12-16 — robust gluing and cryptographic comparators
+
+Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-gluing-cryptography-assessment-2026-12-16.md) supplies owners, corrections, complete triggers and stopping criteria.
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-26 | Robust positive completion with quotient relations | High / finite theorem medium, native bridge gated | Attach PL3; no duplicate triangle |
+| ROR-27 | Instantaneous versus trajectory hiding | Medium / low finite reuse, native gated | Reshape commitment as observability |
+| ROR-28 | Resource-bounded observational equivalence | Medium / high definition cost | Park behind tests, encoding and preservation |
+| ROR-29 | Native nonlocal-game adapter | Low immediate / high bridge cost | Reuse Bell/algebra gate |
+| ROR-30 | Standalone exact certificate verification | Medium tooling / low for named witness | Reuse existing certificates; trigger a specific verifier gap |

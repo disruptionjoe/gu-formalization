@@ -853,3 +853,7 @@ No promotion, new bet, adopted datum, cap reopening or active priority change fo
 ## 2026-12-16 — path-integral and automata follow-up
 
 [Assessment and ROR-21–25](../lab/process/path-integral-automata-assessment-2026-12-16.md) preserve five comparator opportunities. PL4 already owns the two-generator/common-domain compatibility discriminator (December11 interpretive triage); the new multi-time and discrete-integrability references sharpen it without adding a hypothesis. H-G1/T-G3 remain unchanged: a contour, regulator or lattice candidate is not an adopted datum. Fibre integration is not identified with a functional integral; no quantum state, new action, contour or lattice is adopted. Native bridges remain UNDETERMINED. Existing statuses, tests and priorities are unchanged.
+
+## 2026-12-16 — quantitative gluing and bounded readout capture
+
+[Robust-gluing assessment / ROR-26–30](../lab/process/robust-gluing-cryptography-assessment-2026-12-16.md) retains four comparator proposals and certificate tooling. PL3 gains a potential robustness question for its actual PSD/descent constraints, not an overlap-only guarantee; the exact negative triangle is already owned. H-OBS-SETTINGS/readout work gains a distinction among instantaneous, all-history and resource-bounded indistinguishability; no cryptographic commitment is asserted. Existing Bell/algebra gates and H-G1/T-G3 remain unchanged. No new hypothesis family, status, physical choice, bet or priority is adopted.
