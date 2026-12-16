@@ -1,0 +1,27 @@
+{
+  "id": "d2-integrated-mixed-2026-12-15",
+  "basis_revision": "a6c79deab3e9505371a15d6fcb54d6c817c4902d",
+  "registered_at": "2026-12-16T03:05:17.355038+00:00",
+  "target": "LB-CLASS",
+  "question": "Does a nonzero rank-six local mixed dual minor survive fibre integration when basic metric amplitudes pair with independently compactly supported connection profiles, and force an integrated weighted saddle restriction?",
+  "class": "Smooth local variational coefficients on a fixed compact product regulator with positive density; metric amplitudes basic, connection tests arbitrary in the fibre interior; orders(4,3,1), no admitted physical domain selected. Native conditional application where the owned minor point is interior.",
+  "criteria": {
+    "ESTABLISHED": "Prove the test-functional annihilator and localized-rank theorem, authenticate native tests, and transfer paired inertia to a finite fibre-integrated coefficient restriction.",
+    "RULED OUT": "Counterexample to the declared localization/rank assertion with hypotheses intact.",
+    "UNDETERMINED": "Native smoothness, independent tests, actual dual or base-order bridge cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification-informed: localization and saddle arguments expected from owned minor, not blind discovery.",
+  "controls": [
+    "zero ordinary moment with nonzero profile-weighted mixed term",
+    "restriction to constant profiles countercontrol",
+    "inherited real dual determinant and inverse",
+    "fixed profiles preserve base derivative weights",
+    "no full domain or physical-energy inference"
+  ],
+  "ceiling": "No regulator adoption, full PDE completion, canonical signature, physical positivity, instability, SOURCE or class-C verdict."
+}

@@ -1804,6 +1804,10 @@
     "lc-support-descent-2026-12-15": {
       "description": "Does the real momentum defect pencil have kernel exactly span(e1,...,e5), and what does that imply for support-only autonomous quotient admission with arbitrary amplitudes?",
       "reported_attempt_ids": []
+    },
+    "d2-integrated-mixed-2026-12-15": {
+      "description": "Does a nonzero rank-six local mixed dual minor survive fibre integration when basic metric amplitudes pair with independently compactly supported connection profiles, and force an integrated weighted saddle restriction?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8398,6 +8402,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Principal Fourier control only; variable-background D2 and physical current remain separate."
+      }
+    },
+    {
+      "id": "d2-integrated-mixed-2026-12-15",
+      "kind": "prospective-verification",
+      "requirement": "d2-integrated-mixed-2026-12-15",
+      "attempt_id": "d2-integrated-mixed-2026-12-15",
+      "source": "lab/process/d2-integrated-mixed-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-16T03:05:17.355038+00:00",
+      "registered_at": "2026-12-16T03:05:17.355038+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed: localization and saddle arguments expected from owned minor, not blind discovery.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-integrated-mixed-2026-12-15.md",
+      "statement": "Does a nonzero rank-six local mixed dual minor survive fibre integration when basic metric amplitudes pair with independently compactly supported connection profiles, and force an integrated weighted saddle restriction?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does a nonzero rank-six local mixed dual minor survive fibre integration when basic metric amplitudes pair with independently compactly supported connection profiles, and force an integrated weighted saddle restriction?",
+        "provenance": {
+          "type": "Verification-informed: localization and saddle arguments expected from owned minor, not blind discovery.",
+          "ref": "lab/process/d2-integrated-mixed-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local integrated variational coefficient only, no physical positivity necessity."
       }
     }
   ],
