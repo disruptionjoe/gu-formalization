@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 244,
+      "runs": 245,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 385,
+    "count": 386,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10374,5 +10374,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED integrated mixed functional rank at least6 and active weighted coefficient inertia(6,6) on existing local core with independent compact connection profiles. Conditional on regulator containing the owned minor point; no physical-energy or completed-domain inference.",
     "effect": "B384->385, LB243->244; bets unchanged. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
+  },
+  "d2_connection_kinetic_2026_12_16": {
+    "evidence": "explorations/conditional-build/d2-connection-kinetic-2026-12-16.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED first-order restricted connection rank6 and real grade2 dual minor64; selected local normal-current alternating form rank12. The six grade1 directions are isotropic but not radical; full coupled canonical classification remains UNDETERMINED.",
+    "effect": "B385->386, LB244->245; bets unchanged. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
   }
 }

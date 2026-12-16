@@ -954,6 +954,10 @@
       "classification": "INTERNAL_STRUCTURAL_ONLY",
       "registered": "2026-12-15",
       "reason": "Integrated local mixed-rank and coefficient-saddle theorem; no physical positivity or SOURCE inference."
+    },
+    {
+      "path": "explorations/conditional-build/d2-connection-kinetic-2026-12-16.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
