@@ -849,3 +849,7 @@ Joe requested preservation even below immediate priority. [ROR-11–20 assessmen
 - ROR-14, ROR-19 and ROR-20 retain asymptotic, anomaly and arithmetic comparisons as opportunity entries, not new physical hypothesis families. Existing anomaly results must be reused unless a changed discriminator is owned.
 
 No promotion, new bet, adopted datum, cap reopening or active priority change follows from this annotation.
+
+## 2026-12-16 — path-integral and automata follow-up
+
+[Assessment and ROR-21–25](../lab/process/path-integral-automata-assessment-2026-12-16.md) preserve five comparator opportunities. PL4 already owns the two-generator/common-domain compatibility discriminator (December11 interpretive triage); the new multi-time and discrete-integrability references sharpen it without adding a hypothesis. H-G1/T-G3 remain unchanged: a contour, regulator or lattice candidate is not an adopted datum. Fibre integration is not identified with a functional integral; no quantum state, new action, contour or lattice is adopted. Native bridges remain UNDETERMINED. Existing statuses, tests and priorities are unchanged.

@@ -141,3 +141,15 @@ Current selection is governed by CURRENT-STATE program_focus; earlier rankings a
 | ROR-18 | [State folium as a weaker comparison](deferred-geometry-hypotheses-2026-12-16.md) | Medium | High; state/algebra gated | Park as a state-comparison follow-up |
 | ROR-19 | [Anomaly reopening discriminator](deferred-geometry-hypotheses-2026-12-16.md) | Conditional high | High; changed content gated | Reuse existing anomaly work; do not repeat it |
 | ROR-20 | [Arithmetic resonance sums](deferred-geometry-hypotheses-2026-12-16.md) | Low now; conditional mathematical value | Unknown; sum identification gated | Retain as a low-priority comparator |
+
+## 2026-12-16 — path-integral and automata comparators
+
+All native identifications UNDETERMINED. No active priority or dispatch change. These entries index existing hypotheses where applicable; full premises, owners and trigger/kill criteria are in the [assessment](path-integral-automata-assessment-2026-12-16.md).
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-21 | Multi-time consistency | High / native generator-domain gated | Attach to existing PL4; no duplicate hypothesis |
+| ROR-22 | Fibre measure and path-measure bridge | High clarity / low typing, high construction | Attach to ROR-11/13; reject automatic identification |
+| ROR-23 | Reflection-positive correlation kernel | High conditional / kernel gated | Park exact Gram test behind a same-action kernel |
+| ROR-24 | Lorentzian thimble prescription | Medium-high conditional / high, cycle gated | Park; convergence is not physical positivity |
+| ROR-25 | Quantum automaton continuum adapter | Low immediate / high bridge cost | Park comparator; unitarity already assumes positive quantum structure |
