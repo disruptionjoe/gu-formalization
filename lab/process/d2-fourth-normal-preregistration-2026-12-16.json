@@ -1,0 +1,27 @@
+{
+  "id": "d2-fourth-normal-2026-12-16",
+  "basis_revision": "30008ff40c93916846ce48db7fb0ef762fac466a",
+  "registered_at": "2026-12-16T18:41:10.184176+00:00",
+  "target": "LB-CLASS",
+  "class": "Same D2 zero-matter small-h own-wedge germ, compatible local geometry, nonnull base conormal, basic metric and full real connection. Formal normal inverse at fixed tangential order; no actual inverse/domain.",
+  "question": "What is the formal fourth-normal metric Schur coefficient, and is its leading large-coupling native coefficient nonzero on the owned fixed controls?",
+  "criteria": {
+    "ESTABLISHED": "Derive full fourth-normal formal expression retaining coefficient derivatives and kernel corrections; authenticate leading kappa coefficient and exact nonzero native witness among fixed controls.",
+    "RULED OUT": "Leading kappa coefficient zero for all preregistered native controls, or exact counterexample invalidates proposed extraction. This is only the tested coefficient claim.",
+    "UNDETERMINED": "Native source, inverse, transpose or subleading-order identification cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Verification-informed: generic formal composition suggests kappa times the native projected grade2 mass Gram; sign/rank/nonvanishing not computed. Not a blind dynamics forecast.",
+  "controls": [
+    "section eta and off-section diag(-2,3,5,7), diag(-3,2,4,9); clocks e0,e1; all10 metric amplitudes",
+    "direct native Hodge/Clifford matching of P b2 and owned mixed source",
+    "full projected mass Gram with exact inertia and gauge-symbol kernel",
+    "variable-coefficient formal composition with lower M2,N2,E0 and derivative-omission countercontrol",
+    "separate normal-frequency and small-h limits; no interchangeable-limit assumption"
+  ],
+  "ceiling": "No full numerical finite-h fourth coefficient, regulator-integrated nonzero claim, actual resolvent, well-posedness, canonical modes, physical positivity or SOURCE result."
+}

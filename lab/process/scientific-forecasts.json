@@ -1840,6 +1840,10 @@
     "d2-normal-pencil-2026-12-16": {
       "description": "Does native Clifford parity cancel the complete apparent degree5 normal metric Schur coefficient after the owned exact kernel reduction?",
       "reported_attempt_ids": []
+    },
+    "d2-fourth-normal-2026-12-16": {
+      "description": "What is the formal fourth-normal metric Schur coefficient, and is its leading large-coupling native coefficient nonzero on the owned fixed controls?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8758,6 +8762,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Formal local normal coefficient only; no GU odds change."
+      }
+    },
+    {
+      "id": "d2-fourth-normal-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "d2-fourth-normal-2026-12-16",
+      "attempt_id": "d2-fourth-normal-2026-12-16",
+      "source": "lab/process/d2-fourth-normal-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T18:41:10.184176+00:00",
+      "registered_at": "2026-12-16T18:41:10.184176+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed: generic formal composition suggests kappa times the native projected grade2 mass Gram; sign/rank/nonvanishing not computed. Not a blind dynamics forecast.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-fourth-normal-2026-12-16.md",
+      "statement": "What is the formal fourth-normal metric Schur coefficient, and is its leading large-coupling native coefficient nonzero on the owned fixed controls?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the formal fourth-normal metric Schur coefficient, and is its leading large-coupling native coefficient nonzero on the owned fixed controls?",
+        "provenance": {
+          "type": "Verification-informed: generic formal composition suggests kappa times the native projected grade2 mass Gram; sign/rank/nonvanishing not computed. Not a blind dynamics forecast.",
+          "ref": "lab/process/d2-fourth-normal-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local formal coefficient only; no GU odds change."
       }
     }
   ],
