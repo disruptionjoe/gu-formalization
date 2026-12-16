@@ -1006,6 +1006,10 @@
     {
       "path": "lab/process/helly-causality-merge-assessment-2026-12-16.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/unitarity-followups-assessment-2026-12-16.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [

@@ -861,3 +861,7 @@ No promotion, new bet, adopted datum, cap reopening or active priority change fo
 ## 2026-12-16 — finite witness support and causal-order qualification
 
 [Helly/causality assessment, ROR-31–33](../lab/process/helly-causality-merge-assessment-2026-12-16.md) attaches a finite common-parameter Helly bound to PL3/robust completion and the certificate opportunity, using global form dimension, not local view dimension. Existing positive-merge feasible-set associativity is reused without a new test. PL4 retains the question of an action-compatible acyclic admitted transport: an unrestricted negative-plane loop does not rule out all restricted causal orders or derive a preferred clock. Existing statuses, triggers, caps and priorities remain unchanged; no native adapter is promoted.
+
+## 2026-12-16 — observer representation and asymptotic unitarity
+
+[ROR-34–37 assessment](../lab/process/unitarity-followups-assessment-2026-12-16.md) retains observer Fock-implementability, invariant-sector, resonance and scattering-scale questions. H-OBS-SETTINGS/PL4 attach to the same-action polarization/transport obligation, reusing K1896 rather than treating finite Bogoliubov sums as a divergence test. Existing physical-state and readout constraints remain unchanged. No preferred metric, sector, vacuum, contour or physical scale is adopted; inequivalent representations do not by themselves prove different physical laws. Native bridges remain UNDETERMINED and all existing statuses/triggers stand.

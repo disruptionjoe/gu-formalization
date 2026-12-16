@@ -175,3 +175,14 @@ Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-g
 | ROR-31 | Helly support bound for fixed convex completion | Medium/high / low typing; native gated | Attach ROR-26/30 and PL3; global affine dimension required |
 | ROR-32 | Acyclic admitted characteristic/transport cone | High conceptual / action-domain bridge hard | Attach PL4; negative-plane circle does not exclude every restriction |
 | ROR-33 | Semilattice record and protocol-complex adapter | Low immediate / new native map gated | Reuse completed feasible-set associativity; no repeated test |
+
+## 2026-12-16 — quantum unitarity follow-ups
+
+[Assessment](unitarity-followups-assessment-2026-12-16.md) supplies corrections, primary references, owner reuse and exact triggers. Native bridges UNDETERMINED; no active priority or scientific dispatch change.
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-34 | Observer Bogoliubov implementability | High conditional / native polarization-domain gated | Reuse K1896; attach ROR-18/U05; finite HS automatic |
+| ROR-35 | Full invariant oscillatory sector | Medium/high / finite algebra low, domain hard | Separate Hamiltonian real from generator imaginary spectrum |
+| ROR-36 | Native unstable-resonance S-matrix bridge | High conditional / resummed scattering hard | Reuse November wedge checklist; growing mode is not decay width |
+| ROR-37 | Partial-wave consistency scale | Conditional / normalized scattering gated | Park; approximation bound is not parameter-free prediction |
