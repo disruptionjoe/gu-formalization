@@ -1,0 +1,365 @@
+{
+  "outcome": "ESTABLISHED",
+  "checks": [
+    "inherited dependency hashes",
+    "native intertwiner ZN6=MZ",
+    "inherited four-view rank and invertible coordinate maps",
+    "D Hermitian square one-half",
+    "U Hermitian and square 0",
+    "V=UD and DU=-V 0",
+    "V skew and VdagV=one-quarter 0",
+    "U Hermitian and square 1",
+    "V=UD and DU=-V 1",
+    "V skew and VdagV=one-quarter 1",
+    "Hermitian covariance t=1/2",
+    "Schur congruence t=1/2",
+    "fixed plus quotient norm t=1/2",
+    "fixed minus quotient norm t=1/2",
+    "stationary covariance t=1/2",
+    "two-sided inverse t=1/2",
+    "Hermitian metric t=1/2",
+    "conserved metric t=1/2",
+    "ambient semidefinite current identity t=1/2",
+    "Hermitian covariance t=3/4",
+    "Schur congruence t=3/4",
+    "fixed plus quotient norm t=3/4",
+    "fixed minus quotient norm t=3/4",
+    "stationary covariance t=3/4",
+    "two-sided inverse t=3/4",
+    "Hermitian metric t=3/4",
+    "conserved metric t=3/4",
+    "ambient semidefinite current identity t=3/4",
+    "Hermitian covariance t=0",
+    "Schur congruence t=0",
+    "fixed plus quotient norm t=0",
+    "fixed minus quotient norm t=0",
+    "stationary covariance t=0",
+    "Hermitian covariance t=1/3",
+    "Schur congruence t=1/3",
+    "fixed plus quotient norm t=1/3",
+    "fixed minus quotient norm t=1/3",
+    "stationary covariance t=1/3",
+    "Hermitian covariance t=1",
+    "Schur congruence t=1",
+    "fixed plus quotient norm t=1",
+    "fixed minus quotient norm t=1",
+    "stationary covariance t=1",
+    "two distinct positive metrics with same prescribed norms",
+    "boundary singular and zero parameter nonpositive",
+    "wrong cross sign breaks conservation",
+    "naive identity fails fixed view normalization",
+    "naive identity not conserved",
+    "exact decoupling of four-view dynamics",
+    "whole quotient symbol square one-half"
+  ],
+  "check_count": 50,
+  "scope": "SPECULATIVE auxiliary fixed N6 quotient and inherited unit minimum norms; no action-derived physical current or coupled D2 domain",
+  "positive_family": "1/3 < t < 1 (this ansatz only; not all invariant forms)",
+  "schur_formula": "(1-t)(3t-1)/2",
+  "controls": [
+    {
+      "t": "1/2",
+      "schur_scalar": "1/8",
+      "positive": true,
+      "singular": false
+    },
+    {
+      "t": "3/4",
+      "schur_scalar": "5/32",
+      "positive": true,
+      "singular": false
+    },
+    {
+      "t": "0",
+      "schur_scalar": "-1/2",
+      "positive": false,
+      "singular": false
+    },
+    {
+      "t": "1/3",
+      "schur_scalar": "0",
+      "positive": false,
+      "singular": true
+    },
+    {
+      "t": "1",
+      "schur_scalar": "0",
+      "positive": false,
+      "singular": true
+    }
+  ],
+  "witness_covariance": [
+    [
+      0,
+      0,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ],
+    [
+      0,
+      3,
+      [
+        [
+          65,
+          "1/4"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      3,
+      [
+        [
+          80,
+          "-1/8"
+        ]
+      ]
+    ],
+    [
+      2,
+      2,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        [
+          96,
+          "-1/8"
+        ]
+      ]
+    ],
+    [
+      3,
+      0,
+      [
+        [
+          65,
+          "1/4"
+        ]
+      ]
+    ],
+    [
+      3,
+      1,
+      [
+        [
+          80,
+          "1/8"
+        ]
+      ]
+    ],
+    [
+      3,
+      2,
+      [
+        [
+          96,
+          "1/8"
+        ]
+      ]
+    ],
+    [
+      3,
+      3,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ]
+  ],
+  "witness_metric": [
+    [
+      0,
+      0,
+      [
+        [
+          0,
+          "2"
+        ]
+      ]
+    ],
+    [
+      0,
+      1,
+      [
+        [
+          17,
+          "-1"
+        ]
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        [
+          33,
+          "-1"
+        ]
+      ]
+    ],
+    [
+      0,
+      3,
+      [
+        [
+          65,
+          "-2"
+        ]
+      ]
+    ],
+    [
+      1,
+      0,
+      [
+        [
+          17,
+          "-1"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "4"
+        ]
+      ]
+    ],
+    [
+      1,
+      2,
+      [
+        [
+          48,
+          "1"
+        ]
+      ]
+    ],
+    [
+      1,
+      3,
+      [
+        [
+          80,
+          "2"
+        ]
+      ]
+    ],
+    [
+      2,
+      0,
+      [
+        [
+          33,
+          "-1"
+        ]
+      ]
+    ],
+    [
+      2,
+      1,
+      [
+        [
+          48,
+          "-1"
+        ]
+      ]
+    ],
+    [
+      2,
+      2,
+      [
+        [
+          0,
+          "4"
+        ]
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        [
+          96,
+          "2"
+        ]
+      ]
+    ],
+    [
+      3,
+      0,
+      [
+        [
+          65,
+          "-2"
+        ]
+      ]
+    ],
+    [
+      3,
+      1,
+      [
+        [
+          80,
+          "-2"
+        ]
+      ]
+    ],
+    [
+      3,
+      2,
+      [
+        [
+          96,
+          "-2"
+        ]
+      ]
+    ],
+    [
+      3,
+      3,
+      [
+        [
+          0,
+          "8"
+        ]
+      ]
+    ]
+  ],
+  "quotient_complex_rank": 512,
+  "ambient_radical_dimension": 1408,
+  "symbol_square": "I/2",
+  "sha256": {
+    "lab/process/lc-conserved-merge-preregistration-2026-12-16.json": "b0b9ba1d86873e1230fc86c4f20ae308089a0a20d9ac9101a2e1f5b6d231948c",
+    "lab/process/lc-predictive-merge-certificates.json": "a6ba167d004809c32e815ed2be0af9a229f0233e1a7b018e313332ec6f7536cc",
+    "explorations/conditional-build/lc-quotient-merge-2026-12-14.md": "86a479c733ec0fcf3be8cc3ac9f42ad24e2a6ab5dc67ecfe43fc8e30da03a757",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/lc_conserved_merge_probe.py": "e1ec389a6ec780468c415d2b8428f12f6a9bfcfa7f9061d4f447c09bf458e42a"
+  }
+}

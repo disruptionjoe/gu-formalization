@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 395,
+    "count": 396,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10444,5 +10444,11 @@
     "tier": "T2",
     "actual_delta": "UNDETERMINED residual sign on all split-preserving A; ESTABLISHED aligned-shift nonnegativity, invariant-density divergence in the stated absolutely convergent measurable class, Euclidean algebraic positivity and scoped invariant coefficient identities. Tested normalized eliminated Gram=-B/8; no full coupled domain or positivity transfer.",
     "effect": "Acceptance of preregistered attempt7cdb33876: B394->395, LB251->252; bets unchanged5/24 each; LC395 next. No scientific matrix cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
+  },
+  "lc_conserved_merge_2026_12_16": {
+    "evidence": "explorations/conditional-build/lc-conserved-merge-2026-12-16.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED nonunique positive conserved auxiliary metrics on frozen N6 four-view quotient, preserving unchanged unit minimum norms on q\u00b1. Physical domain/current UNDETERMINED.",
+    "effect": "LC395->396; Positive Merge5->6/24, Joint Witness5/24 unchanged; LB counts and scientific cells/intersections/shrinkage unchanged. No SOURCE, grade, ledger verdict, cap, priority or physical-choice movement."
   }
 }
