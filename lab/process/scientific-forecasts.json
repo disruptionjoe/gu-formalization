@@ -1828,6 +1828,10 @@
     "d2-kernel-lower-2026-12-16": {
       "description": "Does the native semisimple nonnull kernel compress every first-order connection symbol to zero, and does the actual projected lower row solve its kernel components algebraically on the own-wedge small-h background?",
       "reported_attempt_ids": []
+    },
+    "d2-reduced-symbol-2026-12-16": {
+      "description": "Does the native semisimple nonnull kernel compress every first-order connection symbol to zero, and does the actual projected lower row solve its kernel components algebraically on the own-wedge small-h background?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
