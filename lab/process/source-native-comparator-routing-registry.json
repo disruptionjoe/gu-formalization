@@ -948,6 +948,12 @@
     {
       "path": "explorations/conditional-build/lc-support-descent-2026-12-15.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-integrated-mixed-2026-12-15.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY",
+      "registered": "2026-12-15",
+      "reason": "Integrated local mixed-rank and coefficient-saddle theorem; no physical positivity or SOURCE inference."
     }
   ],
   "supplemental_context_notes": [
