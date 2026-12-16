@@ -1,0 +1,28 @@
+{
+  "id": "memory-two-map-2026-12-16",
+  "basis_revision": "658476e9735a8b79062575ac51bf605463a60320",
+  "registered_at": "2026-12-16T16:29:19.296380+00:00",
+  "target": "LB-CLASS",
+  "class": "Finite real reference oscillators from admission_readout_reference_check.py, no native bridge",
+  "question": "Compute feedback memory, hidden-initial-data transfer and minimal exact predictive extension for the owned oscillator squared frequencies1,4 and summed Cauchy readout; classify dependence on J_a.",
+  "fixed_inputs": {
+    "A": "diag([[0,1],[-1,0]],[[0,1],[-4,0]])",
+    "readout": "y=(q1+q2,p1+p2)",
+    "splitting": "J_a y=((1-a)y,a y), hidden h=(q2,p2)-a y, real a",
+    "audit": "D,C,B,F from exact coordinate transform; Khat=C(sI-B)^-1 F and Hhat=C(sI-B)^-1; all initial states retained",
+    "minimality": "finite-dimensional autonomous linear realization with linear initialization/readout reproducing every output trajectory; measured y pair retained",
+    "controls": "a=0 inherited split; a=1/2 symmetric; a=2 nonorthogonal split; same A/readout throughout"
+  },
+  "criteria": {
+    "ESTABLISHED": "Exact rational two maps, reconstruction identity, ranks/minimal extension and splitting scope complete.",
+    "RULED OUT": "A specified algebraic identity or claimed realization fails with exact counterexample.",
+    "UNDETERMINED": "An owned input or exact classification cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Verification-informed: prior minimal-order theorem already gives dimension4; preliminary symbolic reasoning predicts a zero memory map with nonzero initial-data response for inherited split. No exact probe run; no new discovery credit for old theorem.",
+  "ceiling": "No physical quantum/state positivity, finite memory of full PDE, native D2 closure, or GU/SOURCE inference."
+}

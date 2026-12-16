@@ -1820,6 +1820,10 @@
     "lc-wick-form-2026-12-16": {
       "description": "Does the fixed Wick quartic extend continuously as a sesquilinear form on Q=D((1+K)^1/2) in the existing free Fock representation, retaining its finite-occupation matrix elements?",
       "reported_attempt_ids": []
+    },
+    "memory-two-map-2026-12-16": {
+      "description": "Compute feedback memory, hidden-initial-data transfer and minimal exact predictive extension for the owned oscillator squared frequencies1,4 and summed Cauchy readout; classify dependence on J_a.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8558,6 +8562,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Fixed comparator form-domain test only; no GU odds change."
+      }
+    },
+    {
+      "id": "memory-two-map-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "memory-two-map-2026-12-16",
+      "attempt_id": "memory-two-map-2026-12-16",
+      "source": "lab/process/memory-two-map-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T16:29:19.296380+00:00",
+      "registered_at": "2026-12-16T16:29:19.296380+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed: prior minimal-order theorem already gives dimension4; preliminary symbolic reasoning predicts a zero memory map with nonzero initial-data response for inherited split. No exact probe run; no new discovery credit for old theorem.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/memory-two-map-2026-12-16.md",
+      "statement": "Compute feedback memory, hidden-initial-data transfer and minimal exact predictive extension for the owned oscillator squared frequencies1,4 and summed Cauchy readout; classify dependence on J_a.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Compute feedback memory, hidden-initial-data transfer and minimal exact predictive extension for the owned oscillator squared frequencies1,4 and summed Cauchy readout; classify dependence on J_a.",
+        "provenance": {
+          "type": "Verification-informed: prior minimal-order theorem already gives dimension4; preliminary symbolic reasoning predicts a zero memory map with nonzero initial-data response for inherited split. No exact probe run; no new discovery credit for old theorem.",
+          "ref": "lab/process/memory-two-map-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Finite audit only; GU odds unchanged."
       }
     }
   ],
