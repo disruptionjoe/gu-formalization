@@ -120,3 +120,40 @@ A usable bridge must supply the geometry/separation map, source and current norm
 The propagator derivation therefore stops at the named bridge above, not at the absence of all graph operators. The next external input that would reopen it is a same-web sourced identity, with current, boundary and normalization stated, relating this readout to that operator's inverse or response. Only then is the continuum pole and electromagnetic residue test executable. This is a scoped audit of the linked chain, not a proof that the whole compendium cannot contain another route.
 
 No native GU atlas node is identified with this web. The useful transferable lesson is to distinguish three checks: a finite invariant number, an operator's response, and the physical normalization of that response. The current native program still has the stronger owned route; this external follow-up earns no priority change.
+
+
+## Conductance control: a finite sourced realization (2026-12-16; basis 6912d2359)
+
+**ESTABLISHED (standard finite-network comparator):** the displayed inverse-register law has an exact static boundary-response realization. **UNDETERMINED:** whether the source selects this realization or it describes photons. This supplies a conditional construction where the previous audit found no source-derived response map; it does not retroactively supply that map. T3 probe of standard network algebra; no new GU theorem, scientific slot or physical adoption.
+
+### Declared objects and added premises
+
+Take a real path with vertices0,...,k. Assign positive edge resistances R_e and conductances c_e = 1/R_e. Define the weighted Laplacian L from the quadratic energy
+
+    E(v) = (1/2) sum_e (v_e - v_(e+1))²/R_e.
+
+This comparator's pairing is the ordinary real Euclidean pairing on vertex potentials; no spinor, quantum star or indefinite physical pairing enters. Fix terminal potentials v_0=V, v_k=0 and vary every interior potential. The interior equations are (Lv)_i=0. Because all resistances are positive, the interior quadratic form is positive definite and the boundary-value solution is unique. The added premises are **register as resistance**, **terminal voltage as drive**, and **terminal current as readout**. They are not supplied by the finite enumeration or by the unweighted horizon Laplacian identified above.
+
+### Exact sourced solution and the two maps
+
+The interior equation equates the adjacent fluxes, so every edge carries one current I. Summing the voltage drops gives
+
+    V = I sum_e R_e,
+    I = V/(sum_e R_e),
+    Lambda = (1/sum_e R_e) [[1,-1],[-1,1]].
+
+Lambda is the Dirichlet-to-Neumann map: it takes terminal potentials to outward terminal currents. The solved full source is (I,0,...,0,-I). The energy identity is 2E = I V. For a **unit-current** source instead, the terminal voltage difference is sum_e R_e. Thus reciprocal register is conductance for this model; resistance, the dual current-to-voltage response, grows with chain length. A boundary response is not itself a bulk Green kernel, although the response can be computed by eliminating the interior variables of L.
+
+For the pure chain put every R_e=2304. For the mixed chain put one R_e=31104 and the remaining k-1 values2304. Multiplying the resulting conductance by the source's corresponding numerator reproduces both formulas in section156 exactly. That numerator is a separate readout multiplier here, not a consequence of the graph equation. In the mixed case,
+
+    sum R_e = 2304 k + 28800.
+
+The offset is an excess series resistance relative to the pure-edge baseline. The earlier factor27/2 now has a mundane explanation inside this comparator: the first edge has a different resistance from each later edge. It need not signify a change in the electromagnetic coupling. The asymptotic arithmetic is unchanged; its physical interpretation remains open.
+
+### Controls and interpretation
+
+The extended probe solves **24 finite boundary systems exactly** by rational elimination, independently of the constant-flux derivation: pure and mixed paths of lengths1 through12. Every case checks the interior equations, terminal source, power and dual unit-current response. Reversing edge order preserves terminal conductance; doubling every resistance preserves the potential profile but halves conductance; replacing all weights by one gives normalized1/k and fails to reproduce the mixed ratio27/29 at k=2. Together with the prior arithmetic checks, the probe now has **46 checks**.
+
+This is a useful completion, but not a uniqueness result. Choosing resistance equal to register was motivated by the reciprocal-sum formula, so the match cannot then count as independent evidence for that assignment. It provides neither propagation time nor a frequency-dependent kernel, massless pole, helicity or quantum-state interpretation. Positive static storage here follows from the supplied positive weights; it does not repair an indefinite native GU form.
+
+**Best next discriminator:** a derivation of edge coefficients and the terminal drive/readout from the external model, independently of the target formula. Without it, further fitting of network weights would merely reproduce the number by construction. Retain this as a completed comparator and keep ordinary GU work unchanged; no new bet, priority, boundary realization or action candidate is opened.

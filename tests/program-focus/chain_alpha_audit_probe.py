@@ -7,6 +7,35 @@ from math import isqrt
 from pathlib import Path
 import argparse, hashlib, json, subprocess, sys
 ROOT=Path(__file__).resolve().parents[2]
+def solve_rational(matrix, rhs):
+ """Exact elimination independent of the series-response formula."""
+ n=len(rhs)
+ a=[[F(x) for x in row]+[F(y)] for row,y in zip(matrix,rhs)]
+ for j in range(n):
+  pivot=next(i for i in range(j,n) if a[i][j])
+  a[j],a[pivot]=a[pivot],a[j]
+  d=a[j][j];a[j]=[x/d for x in a[j]]
+  for i in range(n):
+   if i!=j:
+    d=a[i][j];a[i]=[x-d*y for x,y in zip(a[i],a[j])]
+ return [row[-1] for row in a]
+
+def path_response(resistances):
+ """Declared comparator: c_e=1/R_e, endpoint voltages1,0; not source dynamics."""
+ assert resistances and all(x>0 for x in resistances)
+ n=len(resistances)+1
+ lap=[[F(0) for _ in range(n)] for _ in range(n)]
+ for i,resistance in enumerate(resistances):
+  c=1/F(resistance)
+  lap[i][i]+=c;lap[i+1][i+1]+=c
+  lap[i][i+1]-=c;lap[i+1][i]-=c
+ interior=solve_rational([row[1:-1] for row in lap[1:-1]],[-row[0] for row in lap[1:-1]])
+ voltage=[F(1)]+interior+[F(0)]
+ source=[sum(a*b for a,b in zip(row,voltage)) for row in lap]
+ power=sum((voltage[i]-voltage[i+1])**2/F(x) for i,x in enumerate(resistances))
+ unit_current_voltage=[v/source[0] for v in voltage]
+ return dict(current=source[0],source=source,voltage=voltage,power=power,unit_current_drop=unit_current_voltage[0]-unit_current_voltage[-1])
+
 def run():
  checks=[]
  def ck(n,x):
@@ -47,12 +76,28 @@ def run():
  ward_other={1:158,2:96,3:82,6:3}
  ward_difference={k:ward_other[k]-counts[k] for k in counts}
  ck('Ward record-level displayed reading differs positively',ward_difference=={1:79,2:48,3:40,6:0})
+ # Standard finite-network comparator, with supplied weights, drive and readout.
+ network_cases=[]
+ for kind in ['pure','mixed']:
+  for k in range(1,13):
+   resistances=[2304]*k
+   if kind=='mixed':resistances[0]=31104
+   z=path_response(resistances);total=sum(resistances)
+   ck('exact '+kind+' Dirichlet and current response '+str(k),
+      z['source']==[F(1,total)]+[F(0)]*(k-1)+[-F(1,total)]
+      and z['power']==z['current'] and z['unit_current_drop']==total
+      and z['current']==1/F(total))
+   network_cases.append({'kind':kind,'edges':k,'current_at_unit_voltage':str(z['current']),'voltage_at_unit_current':str(z['unit_current_drop'])})
+ ck('unweighted mixed-chain control changes normalized response',path_response([1,1])['current']/path_response([1])['current']==F(1,2)!=F(27,29))
+ z=path_response([31104,2304,2304]);scaled=path_response([62208,4608,4608])
+ ck('weight scaling preserves profile but changes terminal response',scaled['voltage']==z['voltage'] and scaled['current']==z['current']/2 and scaled['unit_current_drop']==2*z['unit_current_drop'])
+ ck('series reversal preserves response',path_response([2304,2304,31104])['current']==z['current'])
  with localcontext() as ctx:
   ctx.prec=55
   inv=Decimal(N)/sum(Decimal(counts[k])*Decimal(k).sqrt() for k in counts)
   sigma=(inv-Decimal('137.035999177'))/Decimal('.000000021')
   ppb=(inv/Decimal('137.035999177')-1)*10**9
- return {'scope':'Published comparator arithmetic under declared definitions only','checks':checks,'check_count':len(checks),'counts':{str(k):v for k,v in counts.items()},'denominator':N,'inverse_lower':str(ilo),'inverse_upper':str(ihi),'inverse_decimal':str(inv),'sigma_from_CODATA2022':str(sigma),'relative_gap_ppb':str(ppb),'squared_weight_alternative_inverse':str(born),'probe_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+ return {'scope':'Published comparator arithmetic under declared definitions only','checks':checks,'check_count':len(checks),'counts':{str(k):v for k,v in counts.items()},'denominator':N,'inverse_lower':str(ilo),'inverse_upper':str(ihi),'inverse_decimal':str(inv),'sigma_from_CODATA2022':str(sigma),'relative_gap_ppb':str(ppb),'squared_weight_alternative_inverse':str(born),'conductance_cases':network_cases,'probe_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
 if __name__=='__main__':
  ap=argparse.ArgumentParser();ap.add_argument('--verify',action='store_true');ap.add_argument('--source-script');a=ap.parse_args();r=run()
  if a.verify:

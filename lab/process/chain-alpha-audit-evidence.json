@@ -64,9 +64,36 @@
       "mixed-chain not one-link-normalized inverse separation",
       "tail coefficient differs from one-link value",
       "equal-register control restores inverse separation",
-      "Ward record-level displayed reading differs positively"
+      "Ward record-level displayed reading differs positively",
+      "exact pure Dirichlet and current response 1",
+      "exact pure Dirichlet and current response 2",
+      "exact pure Dirichlet and current response 3",
+      "exact pure Dirichlet and current response 4",
+      "exact pure Dirichlet and current response 5",
+      "exact pure Dirichlet and current response 6",
+      "exact pure Dirichlet and current response 7",
+      "exact pure Dirichlet and current response 8",
+      "exact pure Dirichlet and current response 9",
+      "exact pure Dirichlet and current response 10",
+      "exact pure Dirichlet and current response 11",
+      "exact pure Dirichlet and current response 12",
+      "exact mixed Dirichlet and current response 1",
+      "exact mixed Dirichlet and current response 2",
+      "exact mixed Dirichlet and current response 3",
+      "exact mixed Dirichlet and current response 4",
+      "exact mixed Dirichlet and current response 5",
+      "exact mixed Dirichlet and current response 6",
+      "exact mixed Dirichlet and current response 7",
+      "exact mixed Dirichlet and current response 8",
+      "exact mixed Dirichlet and current response 9",
+      "exact mixed Dirichlet and current response 10",
+      "exact mixed Dirichlet and current response 11",
+      "exact mixed Dirichlet and current response 12",
+      "unweighted mixed-chain control changes normalized response",
+      "weight scaling preserves profile but changes terminal response",
+      "series reversal preserves response"
     ],
-    "check_count": 19,
+    "check_count": 46,
     "counts": {
       "1": 79,
       "2": 48,
@@ -80,7 +107,153 @@
     "sigma_from_CODATA2022": "0.5983883347230354295650856936385087939930602619047619048",
     "relative_gap_ppb": "0.091699663626000227568412583957589547790000170000000000",
     "squared_weight_alternative_inverse": "31104/319",
-    "probe_sha256": "f303198cdfd89831f46e638c2c50a67d44df40ae33b42e0bb001874048f31590"
+    "conductance_cases": [
+      {
+        "kind": "pure",
+        "edges": 1,
+        "current_at_unit_voltage": "1/2304",
+        "voltage_at_unit_current": "2304"
+      },
+      {
+        "kind": "pure",
+        "edges": 2,
+        "current_at_unit_voltage": "1/4608",
+        "voltage_at_unit_current": "4608"
+      },
+      {
+        "kind": "pure",
+        "edges": 3,
+        "current_at_unit_voltage": "1/6912",
+        "voltage_at_unit_current": "6912"
+      },
+      {
+        "kind": "pure",
+        "edges": 4,
+        "current_at_unit_voltage": "1/9216",
+        "voltage_at_unit_current": "9216"
+      },
+      {
+        "kind": "pure",
+        "edges": 5,
+        "current_at_unit_voltage": "1/11520",
+        "voltage_at_unit_current": "11520"
+      },
+      {
+        "kind": "pure",
+        "edges": 6,
+        "current_at_unit_voltage": "1/13824",
+        "voltage_at_unit_current": "13824"
+      },
+      {
+        "kind": "pure",
+        "edges": 7,
+        "current_at_unit_voltage": "1/16128",
+        "voltage_at_unit_current": "16128"
+      },
+      {
+        "kind": "pure",
+        "edges": 8,
+        "current_at_unit_voltage": "1/18432",
+        "voltage_at_unit_current": "18432"
+      },
+      {
+        "kind": "pure",
+        "edges": 9,
+        "current_at_unit_voltage": "1/20736",
+        "voltage_at_unit_current": "20736"
+      },
+      {
+        "kind": "pure",
+        "edges": 10,
+        "current_at_unit_voltage": "1/23040",
+        "voltage_at_unit_current": "23040"
+      },
+      {
+        "kind": "pure",
+        "edges": 11,
+        "current_at_unit_voltage": "1/25344",
+        "voltage_at_unit_current": "25344"
+      },
+      {
+        "kind": "pure",
+        "edges": 12,
+        "current_at_unit_voltage": "1/27648",
+        "voltage_at_unit_current": "27648"
+      },
+      {
+        "kind": "mixed",
+        "edges": 1,
+        "current_at_unit_voltage": "1/31104",
+        "voltage_at_unit_current": "31104"
+      },
+      {
+        "kind": "mixed",
+        "edges": 2,
+        "current_at_unit_voltage": "1/33408",
+        "voltage_at_unit_current": "33408"
+      },
+      {
+        "kind": "mixed",
+        "edges": 3,
+        "current_at_unit_voltage": "1/35712",
+        "voltage_at_unit_current": "35712"
+      },
+      {
+        "kind": "mixed",
+        "edges": 4,
+        "current_at_unit_voltage": "1/38016",
+        "voltage_at_unit_current": "38016"
+      },
+      {
+        "kind": "mixed",
+        "edges": 5,
+        "current_at_unit_voltage": "1/40320",
+        "voltage_at_unit_current": "40320"
+      },
+      {
+        "kind": "mixed",
+        "edges": 6,
+        "current_at_unit_voltage": "1/42624",
+        "voltage_at_unit_current": "42624"
+      },
+      {
+        "kind": "mixed",
+        "edges": 7,
+        "current_at_unit_voltage": "1/44928",
+        "voltage_at_unit_current": "44928"
+      },
+      {
+        "kind": "mixed",
+        "edges": 8,
+        "current_at_unit_voltage": "1/47232",
+        "voltage_at_unit_current": "47232"
+      },
+      {
+        "kind": "mixed",
+        "edges": 9,
+        "current_at_unit_voltage": "1/49536",
+        "voltage_at_unit_current": "49536"
+      },
+      {
+        "kind": "mixed",
+        "edges": 10,
+        "current_at_unit_voltage": "1/51840",
+        "voltage_at_unit_current": "51840"
+      },
+      {
+        "kind": "mixed",
+        "edges": 11,
+        "current_at_unit_voltage": "1/54144",
+        "voltage_at_unit_current": "54144"
+      },
+      {
+        "kind": "mixed",
+        "edges": 12,
+        "current_at_unit_voltage": "1/56448",
+        "voltage_at_unit_current": "56448"
+      }
+    ],
+    "probe_sha256": "58967fa18532636a7876a470077989d178fb7d5fdf33b02a4bd5f3be3987ce72"
   },
   "findings": {
     "finite_computation": "ESTABLISHED under the declared rules; literature computation replay only",
@@ -101,5 +274,20 @@
     "tail_coefficient_relative_to_one_link": "27/2",
     "interpretation": "Discrete separation only; neither a physical alpha correction nor evidence against GU. A source-derived geometry, response operator and charge-normalized current are needed to interpret the tail.",
     "first_typable_step": "Operator-reference audit completed: source L=D-A on web sites is defined; same-web sourced identity mapping inverse-register scalar to its response, with current/boundary/normalization, is not supplied in the linked passages. Reopen computation when that map is explicit."
+  },
+  "conductance_followup": {
+    "basis_revision": "6912d2359109cd97f26135cc0087168287a6d141",
+    "scope": "T3 standard weighted-path response comparator, not source-derived or GU-adopted dynamics",
+    "supplied_premises": [
+      "each edge resistance equals its source register value",
+      "Dirichlet terminal potentials1,0 and harmonic interior",
+      "terminal current is the response; source numerator multiplies it as an external readout factor"
+    ],
+    "outcome": "ESTABLISHED standard conditional series-network identity; physical photon identification UNDETERMINED",
+    "exact_boundary_matrix": "(1/sum(R_e))*[[1,-1],[-1,1]]",
+    "dual_unit_current_response": "sum(R_e)",
+    "mixed_contact_offset": 28800,
+    "tests": "24 exact Fraction boundary solves, plus unweighted, scale and reversal controls",
+    "next_discriminator": "Derive edge coefficients and terminal source/readout from the external model independently of the desired inverse-register law; otherwise the network is an illustrative realization only."
   }
 }
