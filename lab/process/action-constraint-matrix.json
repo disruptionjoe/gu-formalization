@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 387,
+    "count": 388,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10386,5 +10386,17 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED zero semisimplicity of the native Hodge-raised nonnull normal connection operator and vanishing kernel projection of the highest mixed metric source. Actual lower coupled constraints remain UNDETERMINED.",
     "effect": "B386->387, LB245->246; LC due next; bets unchanged. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
+  },
+  "lc_wick_form_2026_12_16": {
+    "target": "BET-JOINT-WITNESS",
+    "tier": "T1",
+    "owner": "explorations/conditional-build/lc-wick-form-2026-12-16.md",
+    "outcome": "RULED OUT continuous form on unchanged free-energy domain retaining fixed quartic vacuum matrix elements. Other interacting constructions UNDETERMINED.",
+    "matrix_delta": "none",
+    "counter_before": 387,
+    "counter_after": 388,
+    "bet_runs_before": 4,
+    "bet_runs_after": 5,
+    "physical_choices_adopted": 0
   }
 }

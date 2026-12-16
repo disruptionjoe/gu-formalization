@@ -1,0 +1,82 @@
+{
+  "status": "RULED OUT",
+  "scope": "Continuous extension of fixed Wick quartic on unchanged free-energy form domain retaining finite-occupation matrix elements",
+  "check_count": 28,
+  "checks": [
+    "ordered Wick factor",
+    "occupation prefactor",
+    "ordered box count N=1",
+    "cutoff cone energy bounds N=1",
+    "linear lower bound N=1",
+    "ordered box count N=2",
+    "cutoff cone energy bounds N=2",
+    "linear lower bound N=2",
+    "ordered box count N=3",
+    "cutoff cone energy bounds N=3",
+    "linear lower bound N=3",
+    "ordered box count N=4",
+    "cutoff cone energy bounds N=4",
+    "linear lower bound N=4",
+    "independent weighted occupation identity M=1",
+    "independent weighted occupation identity M=2",
+    "cutoff1 weight is inverse five",
+    "box constant",
+    "weighted Riesz equality Q norm squared",
+    "weighted Riesz functional equality",
+    "degree<=2 cannot create four particles",
+    "positive weighted control n=2",
+    "positive weighted control n=4",
+    "positive weighted control n=16",
+    "positive weighted control n=64",
+    "planted unweighted inference rejected",
+    "planted missing Wick factor rejected",
+    "planted finite cutoff argument rejected"
+  ],
+  "box_controls": [
+    {
+      "N": 1,
+      "triples": 1,
+      "min_fourth_gap": 6,
+      "weighted_lower_bound": "1/49248",
+      "linear_bound": "1/49248"
+    },
+    {
+      "N": 2,
+      "triples": 64,
+      "min_fourth_gap": 9,
+      "weighted_lower_bound": "1/23976",
+      "linear_bound": "1/24624"
+    },
+    {
+      "N": 3,
+      "triples": 729,
+      "min_fourth_gap": 12,
+      "weighted_lower_bound": "1/15840",
+      "linear_bound": "1/16416"
+    },
+    {
+      "N": 4,
+      "triples": 4096,
+      "min_fourth_gap": 15,
+      "weighted_lower_bound": "1/11826",
+      "linear_bound": "1/12312"
+    }
+  ],
+  "small_cutoffs": [
+    {
+      "cutoff": 1,
+      "weighted_norm_squared": "9/80"
+    },
+    {
+      "cutoff": 2,
+      "weighted_norm_squared": "-5993927/5474560 + 4621*sqrt(3)/4888"
+    }
+  ],
+  "proof_bound": "B_(9N)>=N\u00b2/[2592(1+18N)]>=N/49248",
+  "limits": "No exclusion of other form domains, renormalized/resolvent limits, representations or native GU state.",
+  "sha256": {
+    "lab/process/lc-wick-form-preregistration-2026-12-16.json": "157fdff82e2bc9b7418630aebd44cf5deae0471759c283f758494639acbec233",
+    "explorations/conditional-build/lc-wick-domain-2026-12-15.md": "951d1a054f968f2c6eb1e68b1b7f68ff6db2c602393374679e4902c7b4668d44",
+    "tests/program-focus/lc_wick_form_probe.py": "b4b724b8115d0dfb388157c8d290923de200cd880c31c2a48b9d415ecd5d86ef"
+  }
+}
