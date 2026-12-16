@@ -8519,6 +8519,42 @@
         "timing": "pre-execution",
         "odds_scope": "Normal principal structure only; no full coupled-system or GU odds change."
       }
+    },
+    {
+      "id": "lc-wick-form-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "lc-wick-form-2026-12-16",
+      "attempt_id": "lc-wick-form-2026-12-16",
+      "source": "lab/process/lc-wick-form-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T15:43:24.898303+00:00",
+      "registered_at": "2026-12-16T15:43:24.898303+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Preliminary interior-cone power counting and a three-positive-one-negative momentum box suggest divergence before registration. Verification-informed, excluded blind discovery calibration. No exact computation yet.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-wick-form-2026-12-16.md",
+      "statement": "Does the fixed Wick quartic extend continuously as a sesquilinear form on Q=D((1+K)^1/2) in the existing free Fock representation, retaining its finite-occupation matrix elements?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.85,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the fixed Wick quartic extend continuously as a sesquilinear form on Q=D((1+K)^1/2) in the existing free Fock representation, retaining its finite-occupation matrix elements?",
+        "provenance": {
+          "type": "Preliminary interior-cone power counting and a three-positive-one-negative momentum box suggest divergence before registration. Verification-informed, excluded blind discovery calibration. No exact computation yet.",
+          "ref": "lab/process/lc-wick-form-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Fixed comparator form-domain test only; no GU odds change."
+      }
     }
   ],
   "abandoned_attempts": [],

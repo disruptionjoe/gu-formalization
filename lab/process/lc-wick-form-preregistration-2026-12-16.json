@@ -1,0 +1,33 @@
+{
+  "id": "lc-wick-form-2026-12-16",
+  "basis_revision": "c4bd6b76218a36f2b57202d7580de0f79ed0375c",
+  "registered_at": "2026-12-16T15:43:24.898303+00:00",
+  "target": "BET-JOINT-WITNESS",
+  "class": "SPECULATIVE same strict-cone T2 scalar quartic, unchanged free Fock representation and K=dGamma(sqrt(k\u00b2-l\u00b2)); Q norm ||(1+K)^1/2 psi||",
+  "question": "Does the fixed Wick quartic extend continuously as a sesquilinear form on Q=D((1+K)^1/2) in the existing free Fock representation, retaining its finite-occupation matrix elements?",
+  "fixed_inputs": {
+    "interaction": "V_M=integral :q_M^4:/4, normalization inherited exactly from lc-wick-domain",
+    "cutoff": "1<=|k|<=M, |l|<|k|",
+    "test": "weighted four-particle vacuum source (1+K)^-1/2 V_M Omega; all finite-occupation matrix elements retained",
+    "counterterms": "Only degree<=2 projection diagnostic; none adopted"
+  },
+  "criteria": {
+    "ESTABLISHED": "Prove continuous sesquilinear extension on Q with explicit bound.",
+    "RULED OUT": "Prove the stabilized vacuum functional is unbounded in Q norm; excludes Q-continuous/relative-form-bounded extension only.",
+    "UNDETERMINED": "Required bound, normalization or domain identification unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.85,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Preliminary interior-cone power counting and a three-positive-one-negative momentum box suggest divergence before registration. Verification-informed, excluded blind discovery calibration. No exact computation yet.",
+  "controls": [
+    "ordered versus occupation normalization",
+    "exact interior-box momentum and energy bounds",
+    "free-energy versus Hilbert-norm distinction",
+    "quadratic counterterms cannot affect four-particle projection",
+    "finite-cutoff existence not uniform form control"
+  ],
+  "ceiling": "No exclusion of all closed forms, altered form domains, renormalized or strong-resolvent limits, dressed states, other representations or GU physical states."
+}
