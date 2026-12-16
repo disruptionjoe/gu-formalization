@@ -8639,6 +8639,42 @@
         "timing": "pre-execution",
         "odds_scope": "Native projected coefficient row only; no GU hypothesis odds change."
       }
+    },
+    {
+      "id": "d2-reduced-symbol-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "d2-reduced-symbol-2026-12-16",
+      "attempt_id": "d2-reduced-symbol-2026-12-16",
+      "source": "lab/process/d2-reduced-symbol-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T17:59:41.037920+00:00",
+      "registered_at": "2026-12-16T17:59:41.037920+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed by block Gaussian elimination; nonzero native tangential correction not yet tested. No blind dynamics or physical-positivity forecast.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md",
+      "statement": "What is the exact local coupled Schur reduction after algebraic kernel elimination, and does it contain a nonzero tangential quadratic connection symbol?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the exact local coupled Schur reduction after algebraic kernel elimination, and does it contain a nonzero tangential quadratic connection symbol?",
+        "provenance": {
+          "type": "Verification-informed by block Gaussian elimination; nonzero native tangential correction not yet tested. No blind dynamics or physical-positivity forecast.",
+          "ref": "lab/process/d2-reduced-symbol-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local coupled differential structure only; no GU odds change."
+      }
     }
   ],
   "abandoned_attempts": [],

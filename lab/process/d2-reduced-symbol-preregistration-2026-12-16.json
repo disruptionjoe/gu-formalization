@@ -1,0 +1,32 @@
+{
+  "id": "d2-reduced-symbol-2026-12-16",
+  "basis_revision": "e7596f22ea7132052b7b1ff6f970c17f70c9f17f",
+  "registered_at": "2026-12-16T17:59:41.037920+00:00",
+  "target": "LB-CLASS",
+  "class": "D2 local compatible reference, fixed smooth geometry and smooth unit nonnull normal, full real u(H) connection one-forms, zero-matter own-wedge germ Tstar(h), small h=1/kappa",
+  "question": "What is the exact local coupled Schur reduction after algebraic kernel elimination, and does it contain a nonzero tangential quadratic connection symbol?",
+  "fixed_inputs": [
+    "d2-kernel-lower-2026-12-16 exact C_h and lower row",
+    "d2-primitive-blocks-2026-12-12 full weak Hessian",
+    "d2-principal-order-2026-12-13 derivative bounds",
+    "d2-normal-kernel-2026-12-16 native Clifford blocks"
+  ],
+  "criteria": {
+    "ESTABLISHED": "Exact coupled substitution, derivative-order bounds with coefficients retained, and an exact native witness or exact vanishing identity for induced tangential degree2.",
+    "RULED OUT": "Exact control invalidates the proposed Schur equivalence or normal derivative structure.",
+    "UNDETERMINED": "Native identification or induced symbol cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Verification-informed by block Gaussian elimination; nonzero native tangential correction not yet tested. No blind dynamics or physical-positivity forecast.",
+  "controls": [
+    "exact native K95 kernel projector and nonzero-symbol search with first fixed input order",
+    "differential Schur reconstruction with variable coefficients",
+    "derivative-of-inverse omission control",
+    "normal principal coefficient and high-frequency nonuniformity"
+  ],
+  "ceiling": "Local linear equation equivalence only; no completed domain, canonical classification, reduced energy, fixed coupling12 or SOURCE statement."
+}
