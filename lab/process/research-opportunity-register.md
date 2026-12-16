@@ -124,3 +124,20 @@ two-phase canon promotion contract both still apply.
   lane's rank-one changes; a stale opportunity register is worse than none, and the
   repo's own audit meta-pattern is honest artifacts with optimistically stale
   coordination surfaces.
+
+## 2026-12-16 — deferred geometry capture
+
+Current selection is governed by CURRENT-STATE program_focus; earlier rankings above are historical. These are retained possibilities, not selected work. All native hypotheses are UNDETERMINED. No scientific or priority change. Detailed premises, owners and trigger/kill conditions: [assessment](deferred-geometry-hypotheses-2026-12-16.md).
+
+| ID | Opportunity | Impact | Difficulty / readiness | Disposition |
+| --- | --- | --- | --- | --- |
+| ROR-11 | [Covariant fibre integration](deferred-geometry-hypotheses-2026-12-16.md) | High | Medium; domain gated | Attach to the existing integration continuation |
+| ROR-12 | [Fibre spectral admission](deferred-geometry-hypotheses-2026-12-16.md) | Medium/high | High; operator/domain gated | Retain a spectral question, correct the normalization claim |
+| ROR-13 | [Counterterm freedom and datum cost](deferred-geometry-hypotheses-2026-12-16.md) | Medium | High; prescription gated | Park with H-G1/T-G3 pointers |
+| ROR-14 | [Asymptotic classification before resurgence](deferred-geometry-hypotheses-2026-12-16.md) | Medium | Low documentary; high for Stokes data | Retain a cheap prerequisite audit |
+| ROR-15 | [Gauge orbit versus readout defect](deferred-geometry-hypotheses-2026-12-16.md) | High | High; full generator/readout gated | Attach to existing admission and relational-readout work |
+| ROR-16 | [D2 equivariance including its domain](deferred-geometry-hypotheses-2026-12-16.md) | High | Medium/high; domain gated | Attach to the action-to-operator bridge |
+| ROR-17 | [Observer-relative spectral admission](deferred-geometry-hypotheses-2026-12-16.md) | High | High; reduced operator gated | Attach to PL4 and existing CW/transport questions |
+| ROR-18 | [State folium as a weaker comparison](deferred-geometry-hypotheses-2026-12-16.md) | Medium | High; state/algebra gated | Park as a state-comparison follow-up |
+| ROR-19 | [Anomaly reopening discriminator](deferred-geometry-hypotheses-2026-12-16.md) | Conditional high | High; changed content gated | Reuse existing anomaly work; do not repeat it |
+| ROR-20 | [Arithmetic resonance sums](deferred-geometry-hypotheses-2026-12-16.md) | Low now; conditional mathematical value | Unknown; sum identification gated | Retain as a low-priority comparator |

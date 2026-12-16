@@ -990,6 +990,10 @@
     {
       "path": "explorations/conditional-build/d2-fourth-normal-2026-12-16.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "lab/process/deferred-geometry-hypotheses-2026-12-16.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [

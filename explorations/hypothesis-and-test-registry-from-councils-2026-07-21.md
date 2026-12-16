@@ -839,3 +839,13 @@ Authority: Joe direct chat, one bounded test wave; documentary annotation, no en
 - **H-H1 / PL1 — defer future-boundary reading.** Test an admitted same-past intervention against a named earlier readout only when selector and instrument are typed. No new two-ended datum.
 
 Six obligations executed by three tests; four reused; seven attached/deferred, all with impact and difficulty in the portfolio. The wave adopts mathematical questions only. No consciousness, identity-survival or metaphysical claim is tested.
+
+## 2026-12-16 — deferred natural-lift and spectral opportunities
+
+Joe requested preservation even below immediate priority. [ROR-11–20 assessment](../lab/process/deferred-geometry-hypotheses-2026-12-16.md) records ten potential follow-ups with corrected premises, owners, first tests and dispatch triggers. All native conjectures remain UNDETERMINED; no hypothesis status or original kill/revival criterion changes.
+
+- H-OBS-SETTINGS / PL4: ROR-15–17 distinguish full gauge/readout descent, domain equivariance and observer-relative spectral admission. Pointwise metric transitivity is not a physical gauge reduction.
+- H-G1 / T-G1 / T-G3: ROR-11–13 and ROR-18 preserve integration, counterterm and state-comparison questions. Neither an unadopted function-valued candidate nor quasi-equivalence alone fires or resolves the original bit-budget tests.
+- ROR-14, ROR-19 and ROR-20 retain asymptotic, anomaly and arithmetic comparisons as opportunity entries, not new physical hypothesis families. Existing anomaly results must be reused unless a changed discriminator is owned.
+
+No promotion, new bet, adopted datum, cap reopening or active priority change follows from this annotation.
