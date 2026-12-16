@@ -18,3 +18,18 @@ Normalized matrices obey H=-B/8 and Q1=-(39/2)B, hence H=Q1/156; full asymptotic
 Removed the unsupported inference that file counts force every future decision to wait for Joe or the source to supply a regulator. Class-level coverage/necessity routes remain available. Metadata was corrected to carry the same measurable-density scope as the proof.
 
 Lead validation: full deterministic --verify replay passed91 assertion evaluations, including extended owner-code comparison and720 exact grid points; primary outcome UNDETERMINED. All29 core Lean statements passed; they certify sample integer arithmetic only, not Theorems1–4 or Lemma5. Failed floating searches are not proof. The registered forecast remains E/R/U=.20/.45/.35, outcome UNDETERMINED, Brier.665. No physical regulator, state, current/domain realization or SOURCE claim follows.
+
+## Addendum: second specialist review (drafting session), integrated after acceptance
+
+A second read-only specialist (Lie group actions, real algebraic inequalities), instructed to break the draft at `8ed4e977`, reported after the acceptance above: **ACCEPT WITH REQUIRED CHANGES**, no blocking defect, no mathematical error in Theorems 1, 3, 4, Lemma 5 or Corollary 1, no counterexample. Its findings on Theorem 1 scope, the last clause of Theorem 2 and the conditional sentence of section 6 coincide with corrections already made above. The following were not yet on main and are now applied:
+
+1. "The descent condition is exactly annihilation of the Euler form" was wrong. The kernel contains three rotation-invariant quadratics; the Euler form is a multiple of one and the other two are parity-odd. Restricted to the three parity-even Lorentz-invariant forms.
+2. Counts in section 4: 4 of the 12 fixed-connection controls and 2 of the 24 eliminated cases are at the section and zero; informative eliminated cases have at most 6 nonzero entries; all are diagonal, so the owner cross-checks do not reach the non-diagonal metrics of section 6. Stated, and the plain-English sentence narrowed.
+3. Registered secondary items lacked dispositions. Lorentz saturation of A is answered (ell-star is not one-signed on G.A); the nested-cone class was not done; the spectral-density remark is derived, not probed.
+4. Minor: proof order of Corollary 1 (at least 2 invariants by complete reducibility, at most 2 by the probe); translation side and Tonelli in Theorem 1; six rather than seven essential variables; scope of the 210-pair agreement; attribution of the spin-(2,2) statement; nine rather than five days; Kerr-Schild caveat on the conditional sentence.
+
+Reviewer's own work: hand re-derivation of Theorem 1, Theorem 2, the class vectors and dual pairings of Theorem 3, the case split of Theorem 4 and Lemma 5; computer-algebra check of the Theorem 4 closed form against the predecessor's global formula; fast probe replay. Search for ell-star < 0 in A: about 22 million floating-point samples in several regimes with exact re-evaluation of flagged points, 120 exact-arithmetic local minimizations, 3,000 exact aligned metrics. No exact negative value; not every floating-point negative of the first pass was re-evaluated exactly. Failed searches are not proof.
+
+Not checked by this reviewer: the slow owner-code comparison, the Lean file contents, the section 5 tallies, the inherited spin-(2,2) attribution, and F = 0 on Kerr-Schild metrics (taken from the predecessor).
+
+Its proposed proof route (linearity of A in the clock weights; copositivity of a three-variable form on the real-spectrum part; a conjectured N0 - 8 N2 >= 0 on the complex part) is unverified and recorded in the note as a next object only. The primary outcome, forecast score, matrix entry and counters are unchanged by this integration.
