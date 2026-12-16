@@ -186,3 +186,14 @@ Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-g
 | ROR-35 | Full invariant oscillatory sector | Medium/high / finite algebra low, domain hard | Separate Hamiltonian real from generator imaginary spectrum |
 | ROR-36 | Native unstable-resonance S-matrix bridge | High conditional / resummed scattering hard | Reuse November wedge checklist; growing mode is not decay width |
 | ROR-37 | Partial-wave consistency scale | Conditional / normalized scattering gated | Park; approximation bound is not parameter-free prediction |
+
+## 2026-12-16 — polarization and invariant-subspace refinement
+
+[Assessment](polarization-refinement-assessment-2026-12-16.md) supplies corrected statements, owners, primary literature and exact triggers. Native bridges UNDETERMINED; no priority change.
+
+| ID | Opportunity | Impact / difficulty | Disposition |
+| --- | --- | --- | --- |
+| ROR-38 | Relative index versus Fock implementability | High conditional / native domain gated | Attach ROR-34; Hilbert–Schmidt compatibility does not fix index |
+| ROR-39 | Invariant nonpositive space versus physical reduction | High clarification / low pair audit, bridge gated | Authenticate (L,K); weighted saddle alone is insufficient |
+| ROR-40 | Stable boundary components and equivalence | Medium conditional / response-map gated | Park; component labels need not exhaust continuous data |
+| ROR-41 | Cohomology, cone obstruction and certificate type | Medium tooling / low finite reuse | Attach PL3/ROR-26/30/31; distinguish weak infeasibility |
