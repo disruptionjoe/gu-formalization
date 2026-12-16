@@ -1,0 +1,27 @@
+{
+  "id": "d2-normal-pencil-2026-12-16",
+  "basis_revision": "0670ba340ec04732ce626c4c409edd7bd94a044d",
+  "registered_at": "2026-12-16T18:32:24.769363+00:00",
+  "target": "LB-CLASS",
+  "class": "Same D2 zero-matter local compatible geometry and small-h kernel inverse; nonnull base conormal, basic metric perturbations, native real connection carrier, fixed compact fibre region. Formal normal symbol, not an actual inverse/domain.",
+  "question": "Does native Clifford parity cancel the complete apparent degree5 normal metric Schur coefficient after the owned exact kernel reduction?",
+  "criteria": {
+    "ESTABLISHED": "Exact leading formal Schur formula and full degree5 matrix cancellation from native parity/trace, with independent exact controls and scope limits.",
+    "RULED OUT": "Exact native counterexample to the proposed parity cancellation in the declared class.",
+    "UNDETERMINED": "Grading, variational transpose or mixed-source identification cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification-informed: reference spin connection has Clifford grade2 and P_n reverses parity; no exact controls run yet. Not a blind dynamics forecast.",
+  "controls": [
+    "native normal graph blocks preserve kernel/image parity and reverse symbol parity",
+    "Clifford trace even-odd orthogonality and grade2 mixed response",
+    "mixed-parity coefficient countercontrol: skewness alone does not make matrix zero",
+    "formal Laurent inverse leading coefficient and order4 remainder",
+    "pointwise cancellation survives fixed fibre integration"
+  ],
+  "ceiling": "No full characteristic determinant, domain inverse, degree4 cancellation, stable evolution, canonical reduction, physical positivity or SOURCE claim."
+}

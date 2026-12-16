@@ -1836,6 +1836,10 @@
     "lc-predictive-merge-2026-12-16": {
       "description": "What is the minimum autonomous linear predictive extension of O=(F,FN4,FN5) on the full owned frozen N6 Fourier system?",
       "reported_attempt_ids": []
+    },
+    "d2-normal-pencil-2026-12-16": {
+      "description": "Does native Clifford parity cancel the complete apparent degree5 normal metric Schur coefficient after the owned exact kernel reduction?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8718,6 +8722,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Finite predictive coefficient quotient only, no GU odds change."
+      }
+    },
+    {
+      "id": "d2-normal-pencil-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "d2-normal-pencil-2026-12-16",
+      "attempt_id": "d2-normal-pencil-2026-12-16",
+      "source": "lab/process/d2-normal-pencil-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T18:32:24.769363+00:00",
+      "registered_at": "2026-12-16T18:32:24.769363+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed: reference spin connection has Clifford grade2 and P_n reverses parity; no exact controls run yet. Not a blind dynamics forecast.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-normal-pencil-2026-12-16.md",
+      "statement": "Does native Clifford parity cancel the complete apparent degree5 normal metric Schur coefficient after the owned exact kernel reduction?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does native Clifford parity cancel the complete apparent degree5 normal metric Schur coefficient after the owned exact kernel reduction?",
+        "provenance": {
+          "type": "Verification-informed: reference spin connection has Clifford grade2 and P_n reverses parity; no exact controls run yet. Not a blind dynamics forecast.",
+          "ref": "lab/process/d2-normal-pencil-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Formal local normal coefficient only; no GU odds change."
       }
     }
   ],
