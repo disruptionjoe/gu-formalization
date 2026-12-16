@@ -1848,6 +1848,10 @@
     "d2-regulator-class-2026-12-16": {
       "description": "Is the residual functional ell-star of d2-cone-decision-2026-12-15 nonnegative on the D2 all-clock leading coefficient throughout the class A of fibre metrics that keep the section's 3+1 split (y_00 < 0 and positive-definite spatial block), so that no open region inside A cancels the coefficient for all clocks?",
       "reported_attempt_ids": []
+    },
+    "lc-conserved-merge-2026-12-16": {
+      "description": "Does the owned four-view N6 predictive quotient admit a stationary strictly positive Hermitian form conserved by zdot=-iMz and inducing the unchanged unit minimum norms on q+=(f,a+b), q-=(f,a-b)?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8838,6 +8842,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Coefficient-level internal structure of the fixed-connection leading order-h D2 coefficient. Candidate admissibility classes and invariant weights are test classes, not adopted regulators. No physical regulator, state, norm, boundary realization, class-C membership, SOURCE claim or matrix-cell status follows."
+      }
+    },
+    {
+      "id": "lc-conserved-merge-2026-12-16",
+      "kind": "prospective",
+      "requirement": "lc-conserved-merge-2026-12-16",
+      "attempt_id": "lc-conserved-merge-2026-12-16",
+      "source": "lab/process/lc-conserved-merge-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T20:17:48.597631+00:00",
+      "registered_at": "2026-12-16T20:17:48.597631+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the owned four-view N6 predictive quotient admit a stationary strictly positive Hermitian form conserved by zdot=-iMz and inducing the unchanged unit minimum norms on q+=(f,a+b), q-=(f,a-b)?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.09
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the owned four-view N6 predictive quotient admit a stationary strictly positive Hermitian form conserved by zdot=-iMz and inducing the unchanged unit minimum norms on q+=(f,a+b), q-=(f,a-b)?",
+        "provenance": {
+          "type": "Verification-informed by hand inspection of the displayed block symbol before exact computation. Candidate family chosen analytically; not blind discovery odds and not GU odds.",
+          "ref": "lab/process/lc-conserved-merge-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Frozen coefficient compatibility only; no physical odds."
       }
     }
   ],

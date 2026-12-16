@@ -1,0 +1,34 @@
+{
+  "id": "lc-conserved-merge-2026-12-16",
+  "basis_revision": "89d535866fb2a383f36cdaa2a357727b9bbab313",
+  "registered_at": "2026-12-16T20:17:48.597631+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "question": "Does the owned four-view N6 predictive quotient admit a stationary strictly positive Hermitian form conserved by zdot=-iMz and inducing the unchanged unit minimum norms on q+=(f,a+b), q-=(f,a-b)?",
+  "class": "SPECULATIVE auxiliary coefficient metric on all C512 quotient amplitudes. Fixed N6 unit Fourier principal system, no lower terms, same inherited ordinary auxiliary dagger and view norms. No physical current/state/domain.",
+  "criteria": {
+    "ESTABLISHED": "Exact C=C-dagger>0, MC=CM-dagger, q+ C q+-dagger=q- C q--dagger=I; G=C^-1 gives the stated conserved form.",
+    "RULED OUT": "A rigorous incompatibility for all Hermitian positive C satisfying the fixed quotient norm constraints, not just failure of the candidate.",
+    "UNDETERMINED": "No accepted exact witness or full obstruction within the bounded method."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.9,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.09
+  },
+  "forecast_disclosure": "Verification-informed by hand inspection of the displayed block symbol before exact computation. Candidate family chosen analytically; not blind discovery odds and not GU odds.",
+  "candidate": "Use D=-gamma0 gamma6/2, Vj=-gammaj gamma6/4 (j=4,5). In coordinates(f,a,b,c), C(t) has diagonal (I,I/2,I/2,I/2), C_fc=-tD, C_ac=(1-t)V4, C_bc=(1-t)V5, conjugate transposes below, all other offdiagonals zero. Fixed main witness t=1/2; second t=3/4 checks nonuniqueness. Analytically characterize positivity of this one family, not all possible metrics.",
+  "method": "Authenticate M from owned certificate and ZN6=MZ via inherited fixture. Rational Clifford dagger and matrix algebra, block Schur complement with top block diag(I,I/2,I/2); exact inverse. Prove the family identities structurally; finite controls authenticate the specific carrier. No floating solver, new view norm, other momentum or action variant.",
+  "controls": [
+    "inherited coefficient hashes and intertwiner",
+    "Hermiticity and auxiliary dagger convention",
+    "both fixed quotient unit metrics",
+    "strict Schur positivity and inverse identities",
+    "current identity M-dagger G=GM",
+    "fixed second witness distinct",
+    "t at Schur boundary singular and wrong coupling sign breaks conservation",
+    "semidefinite pullback has radical exactly kerZ by surjectivity and positivity"
+  ],
+  "ceiling": "One frozen principal coefficient mode only; no lower V, variable metric, interacting D2, boundary law, physical norm/state, SOURCE or lane-B absorption. Positive form existence does not select a unique one.",
+  "cap": "One exact candidate family and one specialist T2 review; no metric search or direction census."
+}
