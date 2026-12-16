@@ -869,3 +869,7 @@ No promotion, new bet, adopted datum, cap reopening or active priority change fo
 ## 2026-12-16 — polarization, invariant subspaces and stable components
 
 [ROR-38–41 assessment](../lab/process/polarization-refinement-assessment-2026-12-16.md) retains four qualified continuations. H-OBS-SETTINGS/PL4 reuse the same-action polarization and transport bridge; same Shale compatibility does not imply equal relative index. PL3 reuses PSD/descent certificates, separately from cohomology and Helly support bounds. H-G1/T-G3 are unchanged: stable-component labels cannot replace functional data without a proof of within-component physical equivalence and finite component count. The D2 (6,6) coefficient is not a preserved phase-space metric. No new hypothesis family or status, physical choice, cap, bet or active priority change.
+
+## 2026-12-16 — independent-dual pair reuse
+
+[ROR-39 audit](../lab/process/generator-pairing-audit-assessment-2026-12-16.md) consumes the finite generator/pairing check by reusing E2 and faithful-reduction. The invariant halves have zero current, while positive graphs still require an unselected P and their proper boundary/bulk roles. H-OBS-SETTINGS/PL4 gain no selected observer or physical state; the coupled realization remains UNDETERMINED. Existing tests, statuses, caps and priorities stand.

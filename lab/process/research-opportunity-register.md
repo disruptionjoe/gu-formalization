@@ -197,3 +197,7 @@ Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-g
 | ROR-39 | Invariant nonpositive space versus physical reduction | High clarification / low pair audit, bridge gated | Authenticate (L,K); weighted saddle alone is insufficient |
 | ROR-40 | Stable boundary components and equivalence | Medium conditional / response-map gated | Park; component labels need not exhaust continuous data |
 | ROR-41 | Cohomology, cone obstruction and certificate type | Medium tooling / low finite reuse | Attach PL3/ROR-26/30/31; distinguish weak infeasibility |
+
+## 2026-12-16 — ROR-39 finite dispatch consumed
+
+[Generator/pairing audit](generator-pairing-audit-assessment-2026-12-16.md): E2 already owns L=diag(A,-A-dagger), its neutral current and the positive-graph transport criterion. Its invariant coordinate halves are null; finite existence is not a new discovery. The cheap audit is consumed. ROR-39 remains UNDETERMINED for a same-action coupled-domain/current/reduction realization; revisit only when that object changes. No new opportunity ID or priority change.
