@@ -409,8 +409,8 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
-      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N†N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_expected_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
+      "recorded_actual_delta": "On q>0 the auxiliary symbol norm G=I+N\u2020N/q symmetrizes the frozen principal equation; uniform conditioning fails near nonzero null directions. An actual strict-all19 A1 connection maps a q=11 fermion input to q=-24 with nonzero F response at first interaction order.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -523,7 +523,7 @@
         "adjoint-current"
       ],
       "recorded_expected_delta": "Derive the existing first-order action under the same transported state/bar maps and test whether its correction can be removed by record coordinates.",
-      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t². It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
+      "recorded_actual_delta": "The simultaneous pullback is exact, but its chosen dual extension has nonzero native parameter curvature at order t\u00b2. It cannot be flattened by record coordinates. Fixed original endpoints also constrain connection variations; a physical current requires the full varied domain/bar and boundary prescription.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
       "disposition": "reported",
@@ -606,7 +606,7 @@
       "requirements": [
         "positivity"
       ],
-      "recorded_expected_delta": "Decide whether Q1–Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
+      "recorded_expected_delta": "Decide whether Q1\u2013Q4 justify reordering the constraint-derived physical-state gate, without adopting a rule.",
       "recorded_actual_delta": "Deleting tilt and trace derivatives admits a common principal symmetrizer, but slot deletion is not a quotient and is visible; a native John partner breaks the derivative restriction. No derived proper cone is available. Bending scales the defect; mean-zero bending still has a defect. Dirac priority retained.",
       "forecast_status": "not_a_numeric_prior; expected_delta may be objective or retrospective text",
       "test_granularity": "report_attempt; may contain multiple tests",
@@ -1718,7 +1718,7 @@
       "reported_attempt_ids": []
     },
     "lc-quotient-merge-2026-12-14": {
-      "description": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q±, including phase-swap and summed-norm diagnostics.",
+      "description": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q\u00b1, including phase-swap and summed-norm diagnostics.",
       "reported_attempt_ids": []
     },
     "native-boundary-extension-2026-12-14": {
@@ -1799,6 +1799,10 @@
     },
     "d2-weighted-saddle-2026-12-15": {
       "description": "Does a real variational local block of orders(gg4,gT3,Tg3,TT1) with mixed rank r force an active weighted-principal sector with inertia(r,r), independently of its metric4 block, and does the owned D2 minor authenticate r=6?",
+      "reported_attempt_ids": []
+    },
+    "lc-support-descent-2026-12-15": {
+      "description": "Does the real momentum defect pencil have kernel exactly span(e1,...,e5), and what does that imply for support-only autonomous quotient admission with arbitrary amplitudes?",
       "reported_attempt_ids": []
     }
   },
@@ -3651,7 +3655,7 @@
       "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/full-john-preservation-2026-12-04.md",
-      "statement": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+      "statement": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
       "condition": "Wave1 full graph, same real A1 connection, actual quadratic printed equation, central coordinate identity.",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
@@ -3665,7 +3669,7 @@
           "RULED OUT": 1.0,
           "UNDETERMINED": 1.0
         },
-        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon² graph after including its equation-determined central feedback, with central embedding fixed to identity.",
+        "target_hypothesis": "The same actual real A1 history has a compatible order-epsilon\u00b2 graph after including its equation-determined central feedback, with central embedding fixed to identity.",
         "provenance": {
           "type": "Lead operational forecast before computation; not GU evidence.",
           "ref": "lab/process/work-packets/full-john-packet-2026-12-04.md"
@@ -5971,7 +5975,7 @@
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/lc-shear-remainder-2026-12-10.md",
       "statement": "A declared relative residual bound preserves the owned upper-roll growing cone until exit from its validity domain.",
-      "condition": "Leading4D metric action upper roll; Hi>0,H/Hi in[1,4/3],Hdot<=0,q=68Hi²,j>=0; u>0,w=uprime-6Hi u>=0. A conditional residual rho, not an estimated14D remainder.",
+      "condition": "Leading4D metric action upper roll; Hi>0,H/Hi in[1,4/3],Hdot<=0,q=68Hi\u00b2,j>=0; u>0,w=uprime-6Hi u>=0. A conditional residual rho, not an estimated14D remainder.",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
         "probabilities": {
@@ -7601,7 +7605,7 @@
           "ref": "lab/process/boundary-steelmen-preregistration-2026-12-14.json"
         },
         "timing": "pre-execution",
-        "odds_scope": "Owned E1920, O=(F,A,B):E->S128^3, right inverse J with OJ=I from joint-view-cover. D=diag(I,I,-I); S=I+J(D-I)O. Auxiliary O†O only; q+=(F,A+B). No native dynamical or physical symmetry claim."
+        "odds_scope": "Owned E1920, O=(F,A,B):E->S128^3, right inverse J with OJ=I from joint-view-cover. D=diag(I,I,-I); S=I+J(D-I)O. Auxiliary O\u2020O only; q+=(F,A+B). No native dynamical or physical symmetry claim."
       }
     },
     {
@@ -7618,7 +7622,7 @@
       "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
-      "statement": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q±, including phase-swap and summed-norm diagnostics.",
+      "statement": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q\u00b1, including phase-swap and summed-norm diagnostics.",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
         "probabilities": {
@@ -7631,13 +7635,13 @@
           "RULED OUT": 1.0,
           "UNDETERMINED": 1.0
         },
-        "target_hypothesis": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q±, including phase-swap and summed-norm diagnostics.",
+        "target_hypothesis": "Classify the common-pullback and minimum-quotient-norm operations for the owned native q\u00b1, including phase-swap and summed-norm diagnostics.",
         "provenance": {
           "type": "Pre-execution mathematical verification judgment",
           "ref": "lab/process/lc-quotient-merge-preregistration-2026-12-14.json"
         },
         "timing": "pre-execution",
-        "odds_scope": "SPECULATIVE coefficient interpretation, no new action variant: native complex E1920, O=(F,A,B) onto S128^3, q±=(F,A±B); joint quotient coordinates(f,c=a+b,d=a-b). Supplied auxiliary unit forms on each S^2 view, not physical norms."
+        "odds_scope": "SPECULATIVE coefficient interpretation, no new action variant: native complex E1920, O=(F,A,B) onto S128^3, q\u00b1=(F,A\u00b1B); joint quotient coordinates(f,c=a+b,d=a-b). Supplied auxiliary unit forms on each S^2 view, not physical norms."
       }
     },
     {
@@ -8358,6 +8362,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "No physical norm, canonical constraint reduction, Hamiltonian energy, spectral instability, integrated PDE, class-C membership or SOURCE conclusion."
+      }
+    },
+    {
+      "id": "lc-support-descent-2026-12-15",
+      "kind": "prospective-verification",
+      "requirement": "lc-support-descent-2026-12-15",
+      "attempt_id": "lc-support-descent-2026-12-15",
+      "source": "lab/process/lc-support-descent-preregistration-2026-12-15.json",
+      "recorded_at": "2026-12-16T02:38:50.776633+00:00",
+      "registered_at": "2026-12-16T02:38:50.776633+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed: existing explicit hidden witness suggests independent Clifford blades; not a blind discovery forecast.",
+      "attempt_status": "preregistered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the real momentum defect pencil have kernel exactly span(e1,...,e5), and what does that imply for support-only autonomous quotient admission with arbitrary amplitudes?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the real momentum defect pencil have kernel exactly span(e1,...,e5), and what does that imply for support-only autonomous quotient admission with arbitrary amplitudes?",
+        "provenance": {
+          "type": "Verification-informed: existing explicit hidden witness suggests independent Clifford blades; not a blind discovery forecast.",
+          "ref": "lab/process/lc-support-descent-preregistration-2026-12-15.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Principal Fourier control only; variable-background D2 and physical current remain separate."
       }
     }
   ],

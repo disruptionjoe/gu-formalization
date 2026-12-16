@@ -1,0 +1,22 @@
+{
+  "id": "lc-support-descent-2026-12-15",
+  "basis_revision": "f2b12982ad7f35ada384325c2d40ac87d4dffc39",
+  "registered_at": "2026-12-16T02:38:50.776633+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "Does the real momentum defect pencil have kernel exactly span(e1,...,e5), and what does that imply for support-only autonomous quotient admission with arbitrary amplitudes?",
+  "criteria": {
+    "ESTABLISHED": "Complete exact kernel classification and conditional support-only closure theorem with frozen/constant-lower scope.",
+    "RULED OUT": "A mixed-momentum cancellation contradicts the predicted five-plane classification.",
+    "UNDETERMINED": "Exact operator or amplitude/domain bridge cannot be typed."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "scope": "SPECULATIVE autonomous-merge interpretation; fixed frozen D2 reference principal matrices, arbitrary spinor amplitudes at retained real momenta. No physical observer autonomy assumption.",
+  "cap": "One13-direction linear pencil; no domain fitting or family census.",
+  "ceiling": "Principal Fourier control only; variable-background D2 and physical current remain separate.",
+  "no_adoption": true
+}
