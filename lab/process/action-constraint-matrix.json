@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 247,
+      "runs": 248,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 389,
+    "count": 390,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10408,5 +10408,11 @@
     "counter_before": 388,
     "counter_after": 389,
     "effect": "Directed reference audit; no bets, scientific cells/intersections/shrinkage, SOURCE, grade, verdict, cap, priority or physical-choice change."
+  },
+  "d2_kernel_lower_2026_12_16": {
+    "evidence": "explorations/conditional-build/d2-kernel-lower-2026-12-16.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED Pi Pxi Pi=0 for every covector at nonnull normal; actual projected D2 TT row algebraic in kernel amplitudes and locally invertible at sufficiently small h on own-wedge germ. Coupled preservation/canonical classification UNDETERMINED.",
+    "effect": "B389->390, LB247->248; bets unchanged; next LC391. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
   }
 }
