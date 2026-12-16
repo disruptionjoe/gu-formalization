@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 246,
+      "runs": 247,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 388,
+    "count": 389,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10398,5 +10398,15 @@
     "bet_runs_before": 4,
     "bet_runs_after": 5,
     "physical_choices_adopted": 0
+  },
+  "memory_two_map_2026_12_16": {
+    "target": "LB-CLASS",
+    "tier": "T2",
+    "owner": "explorations/conditional-build/memory-two-map-2026-12-16.md",
+    "outcome": "ESTABLISHED finite two-map audit: memory dimension0 or2 depends on splitting; initial-data response dimension2 and full predictive state dimension4 invariant. Old order theorem reused.",
+    "matrix_delta": "none",
+    "counter_before": 388,
+    "counter_after": 389,
+    "effect": "Directed reference audit; no bets, scientific cells/intersections/shrinkage, SOURCE, grade, verdict, cap, priority or physical-choice change."
   }
 }
