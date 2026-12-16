@@ -73,3 +73,50 @@ The [construction atlas](../../docs/construction-atlas.md) and [selection-rule l
 | Proof-carrying provenance | Adopt the methodological example: distinguish definition checks, finite computation and physical identification in the same artifact. | Existing GU practice; no new process rule. |
 
 Reproduce local checks with `python3 tests/program-focus/chain_alpha_audit_probe.py --verify`. Optional `--source-script PATH` verifies the pinned script hash before replaying it; obtain the immutable source URL from the evidence file and inspect it first. No network fetch or third-party execution occurs by default. All scope, frontmatter, routing, link, forecast-view and hygiene checks passed. No new scientific or bet credit. Next ordinary B candidate is unaffected.
+
+
+## Photon-response follow-up (2026-12-16; basis 9371fdf77)
+
+**UNDETERMINED: the physical photon-response bridge.** The expanded primary-source audit finds more finite structure, but does not construct an electromagnetic response. This is a T3 documentary and supplied-formula replay; counter397, ordinary selection and all adoption limits above remain unchanged. The previous twelve-check record is historical; the extended probe now passes **19 checks**.
+
+### What changed since the first audit
+
+The [Part VII index](https://github.com/physical-superintelligence/chain-theory/blob/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/index/07-cell-3-2-photon.md) and its [primary TeX chapter](https://github.com/physical-superintelligence/chain-theory/blob/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/tex/parts/07-cell-3-2-photon.tex) contain explicit candidate steps beyond the Letter. Their titles alone would overstate readiness. The index marks the following as open, and the corresponding text explains why:
+
+| Source object | What it supplies or reports | What it does not yet establish |
+|---|---|---|
+| 130.1, polarization twirl | Reports that its tested average removes all three tested traceless directions, rather than exactly one. | A physical two-helicity photon representation. This audit does not independently certify its twirl calculation. |
+| 132.1, Ward functional | Two readings reproduce the original number; a record-level reading gives a different radical expression. | A uniquely transported electromagnetic unit charge. Its finite identity is not yet a momentum-dependent Ward identity. |
+| 156.1, serial-web function | Explicit inverse-register formulas for pure and mixed chains; the latter have an offset. | A spacetime Green operator, massless pole or measured Coulomb coefficient. |
+
+Section124 retains the Photon Conjecture. Other headings use theorem language for internal objects called photons; those labels do not discharge the physical identification. Coverage is targeted, not a verification of every compendium dependency. The Letter's S8 remains explicit that its field-theory interpretation is not used in the proof. These findings refine the prior audit, rather than replace its conjectural status.
+
+### Exact arithmetic from the proposed long-range candidate
+
+Write A = 79 + 48sqrt(2) + 42sqrt(3) + 3sqrt(6), and C = A/31104. Section156 gives, for positive integer chain separation k,
+
+    pure chain:  g(k) = (30 + 30sqrt(2))/(2304 k)
+    mixed chain: gP(k) = A/[31104 + 2304(k-1)]
+                       = C · 27/(2k+25).
+
+The probe reproduces its mixed-chain successive ratios 27/29, 29/31 and 31/33, and checks the equal-register control, which restores 1/k. Direct division gives
+
+    lim(k→∞) k gP(k) = (27/2) C,
+
+rather than C. This is an exact consequence of the displayed register law, not a simulated or measured tail. Both laws have inverse-k asymptotics; the mixed law is not exactly C/k. Section156's leading prose says the pure function is multiplied by separation, while its explicit equation and adjacent explanation divide by separation; this audit follows the mutually consistent equation and explanation.
+
+**Consequence for the proposed identification:** one-link normalization does not automatically equal a long-distance coefficient. Converting k to physical radius, identifying the sources and fixing their charge units could change that comparison. None of those maps is supplied by this arithmetic. The factor27/2 is not a new prediction for alpha, a correction to the Letter, or a disproof of the model. It identifies an extra normalization obligation if this mixed-chain function is used as a physical response. A shifted separation can rewrite its denominator but does not derive a physical distance calibration.
+
+For section132, the second displayed numerator is 158 + 96sqrt(2) + 82sqrt(3) + 3sqrt(6). Its difference from A is the strictly positive 79 + 48sqrt(2) + 40sqrt(3). That elementary check confirms that the two printed readings cannot be interchanged. It does not independently reproduce the tables that determine their physical admissibility.
+
+### What a photon derivation must connect
+
+The finite readout must be mapped to an observable response between specified charged sources. A conventional low-energy comparison can be written with a kinetic coefficient Z and a source coupling q; after canonical field normalization the measurable squared coupling is q²/Z, not either coefficient separately. For example, in rationalized natural units the Maxwell convention would give alpha = q²/(4pi Z). This is an illustrative conventional normalization, not an action adopted for ChainAlpha or GU. A field rescaling changes both coefficients and leaves that ratio unchanged. Merely calling a normalized finite trace Z3 therefore does not fix the measured charge.
+
+A usable bridge must supply the geometry/separation map, source and current normalization, a kinetic or response operator with its domain, and a kernel satisfying the sourced equation; a continuum interpretation must then establish the massless transverse response and its charge-normalized residue. Zero-transfer bookkeeping is not itself a pole, and a finite two-read value is not itself a propagator. Conservation inside the finite model is useful evidence but does not replace these maps.
+
+**Operator-reference check completed:** followed section156's dependency to [Part VI, section90.2](https://github.com/physical-superintelligence/chain-theory/blob/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/tex/parts/06-cell-2-2-metric-and-horizon.tex). It defines the combinatorial Laplacian L = D - A on web sites, and studies a horizon composite and its increments. That supplies an actual graph operator, but the cited passages do not identify the section156 inverse-register scalar with a matrix element of its Green operator, specify the corresponding source/boundary problem, or provide the map between those carriers. In particular, varying chain length k changes the web; it is not automatically evaluating a fixed operator's kernel at different vertices. Replacing this missing map with an ordinary path-Laplacian calculation would be an added assumption.
+
+The propagator derivation therefore stops at the named bridge above, not at the absence of all graph operators. The next external input that would reopen it is a same-web sourced identity, with current, boundary and normalization stated, relating this readout to that operator's inverse or response. Only then is the continuum pole and electromagnetic residue test executable. This is a scoped audit of the linked chain, not a proof that the whole compendium cannot contain another route.
+
+No native GU atlas node is identified with this web. The useful transferable lesson is to distinguish three checks: a finite invariant number, an operator's response, and the physical normalization of that response. The current native program still has the stronger owned route; this external follow-up earns no priority change.

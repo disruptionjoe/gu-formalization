@@ -34,6 +34,19 @@ def run():
  # Alternative squared weighting is an explicit changed definition, not an admissible rival inferred from the axiom.
  born=F(N,sum(k*v for k,v in counts.items()))
  ck('amplitude versus squared-weight changes result',F(97)<born<F(98))
+ # Compendium section156 supplied register formula; no continuum or source-to-physics map assumed.
+ step=2304
+ relative=lambda k: F(N,N+step*(k-1))
+ ck('mixed-chain one-link normalization',relative(1)==1)
+ ck('mixed-chain source adjacent ratios',[relative(k+1)/relative(k) for k in range(1,4)]==[F(27,29),F(29,31),F(31,33)])
+ ck('mixed-chain offset identity',all(relative(k)==F(27,2*k+25) for k in range(1,13)))
+ ck('mixed-chain not one-link-normalized inverse separation',relative(2)!=F(1,2))
+ ck('tail coefficient differs from one-link value',F(N,step)==F(27,2) and F(N,step)!=1)
+ ck('equal-register control restores inverse separation',all(F(step,step+step*(k-1))==F(1,k) for k in range(1,13)))
+ # Section132 second displayed reading minus the original, in Q(sqrt2,sqrt3).
+ ward_other={1:158,2:96,3:82,6:3}
+ ward_difference={k:ward_other[k]-counts[k] for k in counts}
+ ck('Ward record-level displayed reading differs positively',ward_difference=={1:79,2:48,3:40,6:0})
  with localcontext() as ctx:
   ctx.prec=55
   inv=Decimal(N)/sum(Decimal(counts[k])*Decimal(k).sqrt() for k in counts)

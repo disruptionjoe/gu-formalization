@@ -13,11 +13,35 @@
     "enumerate_records.py": {
       "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/papers/alpha/anc/enumerate_records.py",
       "sha256": "12292270c78b0f33499f361f9717e30e01bdbcefb07238c21b5b278dac0c7dec"
+    },
+    "alpha-README.md": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/papers/alpha/README.md",
+      "sha256": "96d0e3bd7b1ff832d82ef9d3e0eafbbff846ef20bf86b58a18b8abc5fcafeeb5"
+    },
+    "supplement.tex": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/papers/alpha/supplement.tex",
+      "sha256": "8b88c9f2ac22dba0840eeccba5af820739f941d204ecd3b1d1905b8ee5c93d10"
+    },
+    "photon-index.md": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/index/07-cell-3-2-photon.md",
+      "sha256": "7e477bbb38ffcae836123c40b21a3aab453a19702d8851bfd47c6d757a292282"
+    },
+    "photon.tex": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/tex/parts/07-cell-3-2-photon.tex",
+      "sha256": "9757e65aa5f2fc1fdeea33d1a05cc7478cc26d604d424fc2a6ae2d621cc971c7"
+    },
+    "compendium-overview.md": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/OVERVIEW.md",
+      "sha256": "7058579039d8e1e3c011271a1261921bdbba722bba956884054f189003768722"
+    },
+    "metric.tex": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/tex/parts/06-cell-2-2-metric-and-horizon.tex",
+      "sha256": "84e2d75138d7bba5411a1bb1d5b031a314493d18a1c01904f4680cbdaa011321"
     }
   },
   "paper_date": "2026-10-23 (printed on paper)",
   "review_date": "2026-12-16",
-  "coverage": "Paper definitions, value, on-shell correspondence and explicit limitations; formalization README; complete companion Python source inspected and executed. PDF pages4,5,20 visually checked. No full Lean rebuild, full-unitary theorem verification, compendium audit or provenance search beyond pinned release.",
+  "coverage": "Paper definitions, value, on-shell correspondence and explicit limitations; formalization README; complete companion Python source inspected and executed. PDF pages4,5,20 visually checked. No full Lean rebuild, full-unitary theorem verification, compendium audit or provenance search beyond pinned release. Follow-up: compendium overview and Part VII index; targeted primary TeX sections124,130,132,156 and Letter S8. No full compendium proof or Lean audit. Followed section156 operator dependency to Part VI section90.2; source L=D-A exists, but its response/readout map is not provided by these passages.",
   "source_replay": "Pinned standard-library enumerator reproduces169 products,172 records,79/48/42/3 sectors and denominator31104. Code inspected before execution.",
   "arithmetic": {
     "scope": "Published comparator arithmetic under declared definitions only",
@@ -33,9 +57,16 @@
       "CODATA within one reported standard uncertainty",
       "occupation mean differs from nonempty probability",
       "finite sum at zero has172 records",
-      "amplitude versus squared-weight changes result"
+      "amplitude versus squared-weight changes result",
+      "mixed-chain one-link normalization",
+      "mixed-chain source adjacent ratios",
+      "mixed-chain offset identity",
+      "mixed-chain not one-link-normalized inverse separation",
+      "tail coefficient differs from one-link value",
+      "equal-register control restores inverse separation",
+      "Ward record-level displayed reading differs positively"
     ],
-    "check_count": 12,
+    "check_count": 19,
     "counts": {
       "1": 79,
       "2": 48,
@@ -49,7 +80,7 @@
     "sigma_from_CODATA2022": "0.5983883347230354295650856936385087939930602619047619048",
     "relative_gap_ppb": "0.091699663626000227568412583957589547790000170000000000",
     "squared_weight_alternative_inverse": "31104/319",
-    "probe_sha256": "836717a1b9c3359fe6f7da341ded8337737b9e40246d61672f0f5b3de9335dff"
+    "probe_sha256": "f303198cdfd89831f46e638c2c50a67d44df40ae33b42e0bb001874048f31590"
   },
   "findings": {
     "finite_computation": "ESTABLISHED under the declared rules; literature computation replay only",
@@ -57,5 +88,18 @@
     "thread_loop_bound": "Not supported by audited paper; paper instead states exact equality under its conjecture and explicitly supplies no charged loop",
     "GU_bridge": "UNDETERMINED; no same-construction algebra/readout/normalization adapter"
   },
-  "scientific_credit": 0
+  "scientific_credit": 0,
+  "photon_bridge_followup": {
+    "basis_revision": "9371fdf77a71853040007887aa4d4a3cd19d1a84",
+    "outcome": "UNDETERMINED physical photon-response bridge; no continuum propagator derived",
+    "source_reported_open": [
+      "130.1 polarization twirl",
+      "132.1 charge reading",
+      "156.1 mixed-chain falloff"
+    ],
+    "replayed_formula": "g(k)/g(1)=27/(2*k+25), k positive integer",
+    "tail_coefficient_relative_to_one_link": "27/2",
+    "interpretation": "Discrete separation only; neither a physical alpha correction nor evidence against GU. A source-derived geometry, response operator and charge-normalized current are needed to interpret the tail.",
+    "first_typable_step": "Operator-reference audit completed: source L=D-A on web sites is defined; same-web sourced identity mapping inverse-register scalar to its response, with current/boundary/normalization, is not supplied in the linked passages. Reopen computation when that map is explicit."
+  }
 }
