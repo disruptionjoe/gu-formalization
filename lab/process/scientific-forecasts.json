@@ -1852,6 +1852,10 @@
     "lc-conserved-merge-2026-12-16": {
       "description": "Does the owned four-view N6 predictive quotient admit a stationary strictly positive Hermitian form conserved by zdot=-iMz and inducing the unchanged unit minimum norms on q+=(f,a+b), q-=(f,a-b)?",
       "reported_attempt_ids": []
+    },
+    "d2-split-sign-2026-12-16": {
+      "description": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8878,6 +8882,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Frozen coefficient compatibility only; no physical odds."
+      }
+    },
+    {
+      "id": "d2-split-sign-2026-12-16",
+      "kind": "prospective",
+      "requirement": "d2-split-sign-2026-12-16",
+      "attempt_id": "d2-split-sign-2026-12-16",
+      "source": "lab/process/d2-split-sign-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T20:36:41.046438+00:00",
+      "registered_at": "2026-12-16T20:36:41.046438+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.45
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+        "provenance": {
+          "type": "Informed by prior aligned-shift positivity and failed counterexample search, before this general symbolic calculation. Not physical odds.",
+          "ref": "lab/process/d2-split-sign-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient sign on A only; no physical odds."
       }
     }
   ],

@@ -1,0 +1,23 @@
+{
+  "id": "d2-split-sign-2026-12-16",
+  "basis_revision": "ad4755ce5f7531c89918b9aad5fcc9abfeca9db3",
+  "registered_at": "2026-12-16T20:36:41.046438+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+  "class": "Unchanged D2 leading coefficient residual at fixed reference eta; not finite-coupling integrated physical energy. A from predecessor, no regulator selected.",
+  "criteria": {
+    "ESTABLISHED": "Exact proof ell-star>=0 for all A.",
+    "RULED OUT": "Exact negative counterexample in A, with required exclusion-tier review before acceptance.",
+    "UNDETERMINED": "No proof or accepted counterexample within bounded symbolic method; preserve exact reduction as partial."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.45,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.45
+  },
+  "forecast_disclosure": "Informed by prior aligned-shift positivity and failed counterexample search, before this general symbolic calculation. Not physical odds.",
+  "method": "Use SO3 spatial diagonalization y=[[-a,v^T],[v,diag(b,c,d)]], a,b,c,d>0. Expand the owned invariant formula after clearing positive determinant powers. Check parity in each v, substitute squared shifts. If coefficients are not manifestly positive, order b<=c<=d and substitute c=b+p,d=b+p+q; one bounded exact expansion, no fitting. Match native rational controls and planted sign/coefficient errors. If sign proof fails, publish exact polynomial obstruction/reduction without calling mixed coefficients negative values.",
+  "cap": "One general numerator and one ordered-variable expansion; no census, numerical optimization, extra action or regulator.",
+  "ceiling": "No coupled domain, physical positivity, SOURCE, grade, matrix-cell or ledger verdict change."
+}
