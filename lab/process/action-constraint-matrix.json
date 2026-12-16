@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 250,
+      "runs": 251,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 393,
+    "count": 394,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10432,5 +10432,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED native even-source Clifford parity cancels the full formal degree5 normal metric Schur coefficient; order at most4. Actual degree4 coefficient and admitted coupled domain remain UNDETERMINED.",
     "effect": "B392->393, LB249->250; bets unchanged5/24 each; next LC395. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
+  },
+  "d2_fourth_normal_2026_12_16": {
+    "evidence": "explorations/conditional-build/d2-fourth-normal-2026-12-16.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED full formal fourth normal expression and leading kappa projected mass Gram; nonzero fixed native off-section controls with p11 coefficient -1/576. Finite-h integrated domain/evolution and physical positivity UNDETERMINED.",
+    "effect": "B393->394, LB250->251; bets unchanged5/24 each; next LC395. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
   }
 }
