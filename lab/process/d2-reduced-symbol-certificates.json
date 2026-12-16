@@ -1,0 +1,326 @@
+{
+  "status": "ESTABLISHED",
+  "check_count": 30,
+  "checks": [
+    "native induced quadratic witness normal0",
+    "projector tau0 S2",
+    "native mass skew tau0 S2",
+    "native projector dual tau0 S2",
+    "input in normal image0",
+    "compressed derivative zero0",
+    "quadratic output in image0",
+    "normal-left correction zero0",
+    "normal-right correction zero0",
+    "projector tau1 S5",
+    "native mass skew tau1 S5",
+    "native projector dual tau1 S5",
+    "native induced quadratic witness normal1",
+    "projector tau1 S0",
+    "native mass skew tau1 S0",
+    "native projector dual tau1 S0",
+    "input in normal image1",
+    "compressed derivative zero1",
+    "quadratic output in image1",
+    "normal-left correction zero1",
+    "normal-right correction zero1",
+    "kernel row reconstruction",
+    "image differential Schur identity",
+    "metric differential Schur identity",
+    "inverse derivative cannot be frozen",
+    "second derivative coefficient",
+    "determinant Schur identity",
+    "small h is not high-frequency small",
+    "cross control compression",
+    "cross control quadratic"
+  ],
+  "native_witnesses": [
+    {
+      "normal": 0,
+      "tangent": 1,
+      "seed": [
+        1,
+        0
+      ],
+      "input_r": [
+        [
+          2,
+          7,
+          "2"
+        ],
+        [
+          3,
+          11,
+          "2"
+        ],
+        [
+          4,
+          19,
+          "2"
+        ],
+        [
+          5,
+          35,
+          "2"
+        ],
+        [
+          6,
+          67,
+          "2"
+        ],
+        [
+          7,
+          131,
+          "2"
+        ],
+        [
+          8,
+          259,
+          "2"
+        ],
+        [
+          9,
+          515,
+          "2"
+        ],
+        [
+          10,
+          1027,
+          "2"
+        ],
+        [
+          11,
+          2051,
+          "2"
+        ],
+        [
+          12,
+          4099,
+          "2"
+        ],
+        [
+          13,
+          8195,
+          "2"
+        ]
+      ],
+      "kernel_intermediate": [
+        [
+          0,
+          0,
+          "-48"
+        ]
+      ],
+      "Pj_Pi_Pj_r": [
+        [
+          2,
+          7,
+          "96"
+        ],
+        [
+          3,
+          11,
+          "96"
+        ],
+        [
+          4,
+          19,
+          "96"
+        ],
+        [
+          5,
+          35,
+          "96"
+        ],
+        [
+          6,
+          67,
+          "96"
+        ],
+        [
+          7,
+          131,
+          "96"
+        ],
+        [
+          8,
+          259,
+          "96"
+        ],
+        [
+          9,
+          515,
+          "96"
+        ],
+        [
+          10,
+          1027,
+          "96"
+        ],
+        [
+          11,
+          2051,
+          "96"
+        ],
+        [
+          12,
+          4099,
+          "96"
+        ],
+        [
+          13,
+          8195,
+          "96"
+        ]
+      ]
+    },
+    {
+      "normal": 1,
+      "tangent": 2,
+      "seed": [
+        0,
+        1
+      ],
+      "input_r": [
+        [
+          2,
+          6,
+          "2"
+        ],
+        [
+          3,
+          10,
+          "2"
+        ],
+        [
+          4,
+          18,
+          "2"
+        ],
+        [
+          5,
+          34,
+          "2"
+        ],
+        [
+          6,
+          66,
+          "2"
+        ],
+        [
+          7,
+          130,
+          "2"
+        ],
+        [
+          8,
+          258,
+          "2"
+        ],
+        [
+          9,
+          514,
+          "2"
+        ],
+        [
+          10,
+          1026,
+          "2"
+        ],
+        [
+          11,
+          2050,
+          "2"
+        ],
+        [
+          12,
+          4098,
+          "2"
+        ],
+        [
+          13,
+          8194,
+          "2"
+        ]
+      ],
+      "kernel_intermediate": [
+        [
+          1,
+          4,
+          "-44"
+        ]
+      ],
+      "Pj_Pi_Pj_r": [
+        [
+          0,
+          3,
+          "-88"
+        ],
+        [
+          3,
+          10,
+          "88"
+        ],
+        [
+          4,
+          18,
+          "88"
+        ],
+        [
+          5,
+          34,
+          "88"
+        ],
+        [
+          6,
+          66,
+          "88"
+        ],
+        [
+          7,
+          130,
+          "88"
+        ],
+        [
+          8,
+          258,
+          "88"
+        ],
+        [
+          9,
+          514,
+          "88"
+        ],
+        [
+          10,
+          1026,
+          "88"
+        ],
+        [
+          11,
+          2050,
+          "88"
+        ],
+        [
+          12,
+          4098,
+          "88"
+        ],
+        [
+          13,
+          8194,
+          "88"
+        ]
+      ]
+    }
+  ],
+  "scope": "Exact local differential substitution and small-h nonzero tangential quadratic coefficient; no physical signature or evolution theorem.",
+  "sha256": {
+    "lab/process/d2-reduced-symbol-preregistration-2026-12-16.json": "7a815321ccddcff36e63257f630c26fe89c477f6d04ed6b8071ced9a15e70455",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/d2-principal-order-2026-12-13.md": "221d3b171ef422c77b32fc85f10e7ac77d568a0b69c687218bb5624006c03c8c",
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "tests/program-focus/boundary_admission_wave_probe.py": "8a9df1fe639fc493076d59ee7e4d89d349d80f905e568bce6e271ffc59020e52",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "tests/program-focus/d2_reduced_symbol_probe.py": "bde481b9300548f9c38e38c461168688f2ba61c93e3ec454687108dc4387b8f3"
+  }
+}
