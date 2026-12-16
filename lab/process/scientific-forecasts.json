@@ -1824,6 +1824,10 @@
     "memory-two-map-2026-12-16": {
       "description": "Compute feedback memory, hidden-initial-data transfer and minimal exact predictive extension for the owned oscillator squared frequencies1,4 and summed Cauchy readout; classify dependence on J_a.",
       "reported_attempt_ids": []
+    },
+    "d2-kernel-lower-2026-12-16": {
+      "description": "Does the native semisimple nonnull kernel compress every first-order connection symbol to zero, and does the actual projected lower row solve its kernel components algebraically on the own-wedge small-h background?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8598,6 +8602,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Finite audit only; GU odds unchanged."
+      }
+    },
+    {
+      "id": "d2-kernel-lower-2026-12-16",
+      "kind": "prospective-verification",
+      "requirement": "d2-kernel-lower-2026-12-16",
+      "attempt_id": "d2-kernel-lower-2026-12-16",
+      "source": "lab/process/d2-kernel-lower-preregistration-2026-12-16.json",
+      "recorded_at": "2026-12-16T17:11:06.349567+00:00",
+      "registered_at": "2026-12-16T17:11:06.349567+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": "Verification-informed: differentiating a constant-rank kernel family suggests compression zero; mass dominance suggests local small-h inversion. Exact controls not yet run. No new rank census or blind dynamics forecast.",
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-kernel-lower-2026-12-16.md",
+      "statement": "Does the native semisimple nonnull kernel compress every first-order connection symbol to zero, and does the actual projected lower row solve its kernel components algebraically on the own-wedge small-h background?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the native semisimple nonnull kernel compress every first-order connection symbol to zero, and does the actual projected lower row solve its kernel components algebraically on the own-wedge small-h background?",
+        "provenance": {
+          "type": "Verification-informed: differentiating a constant-rank kernel family suggests compression zero; mass dominance suggests local small-h inversion. Exact controls not yet run. No new rank census or blind dynamics forecast.",
+          "ref": "lab/process/d2-kernel-lower-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native projected coefficient row only; no GU hypothesis odds change."
       }
     }
   ],

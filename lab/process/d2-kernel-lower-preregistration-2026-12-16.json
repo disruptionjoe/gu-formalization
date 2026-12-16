@@ -1,0 +1,32 @@
+{
+  "id": "d2-kernel-lower-2026-12-16",
+  "basis_revision": "c47e0bf5a93f7b6cc107214f8c4936810a6be624",
+  "registered_at": "2026-12-16T17:11:06.349567+00:00",
+  "target": "LB-CLASS",
+  "class": "D2 local compatible reference, fixed smooth geometry and smooth unit nonnull normal, full real u(H) connection one-forms, zero-matter own-wedge germ Tstar(h), small h=1/kappa",
+  "question": "Does the native semisimple nonnull kernel compress every first-order connection symbol to zero, and does the actual projected lower row solve its kernel components algebraically on the own-wedge small-h background?",
+  "fixed_inputs": [
+    "d2-normal-kernel-2026-12-16 semisimple native Hodge-raised P",
+    "d2-primitive-blocks-2026-12-12 equation12 and primitive metric responses",
+    "wedge-shiab-dynamics-2026-11-27 own-wedge small-h germ"
+  ],
+  "criteria": {
+    "ESTABLISHED": "General all-covector compression identity; actual projected row with projector derivatives and full background algebraic terms; local coefficient inversion with explicit small-h scope.",
+    "RULED OUT": "An exact nonzero compressed derivative or counterexample invalidates the proposed structure in the declared class.",
+    "UNDETERMINED": "Native identification, lower-row geometry or coefficient invertibility cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Verification-informed: differentiating a constant-rank kernel family suggests compression zero; mass dominance suggests local small-h inversion. Exact controls not yet run. No new rank census or blind dynamics forecast.",
+  "controls": [
+    "native Clifford blocks and kernel projections for both normal signs",
+    "normal input slots and tangential derivative leakage to range",
+    "varying-projector algebraic term retained",
+    "finite-coupling singular coefficient control",
+    "full cubic derivative and metric-source grammar retained"
+  ],
+  "ceiling": "No completed Dirac-Bergmann algebra, tilt/trace physical classification, fixed kappa12/1 result, uniform exterior inverse, positive state or SOURCE inference."
+}
