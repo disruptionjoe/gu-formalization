@@ -2,7 +2,7 @@
  "outcome": "UNDETERMINED",
  "registered_question": "ell-star >= 0 on all of A = {y_00 < 0, spatial block positive definite}",
  "statement": "No negative value found and a proved aligned-shift subfamily; no proof on all of A. Secondary structure established as listed.",
- "check_count": 90,
+ "check_count": 91,
  "checks": [
   "A contains the section and the static and tilted-ray controls",
   "Euclidean test metric is positive definite with distinct relative eigenvalues",
@@ -44,6 +44,7 @@
   "positive-definite signature: the form is positive definite on all 20 curvature dimensions at a regular metric",
   "sampled observers: a co-diagonal metric with two negative relative eigenvalues never has both y(u,u) < 0 and y^-1(u,u) < 0",
   "second implementation equals the inherited form on all 210 curvature pairs in Lorentzian signature",
+  "second order at the section: aW = (2/3) T, aR = (1/9) T, mu = 24 T with T the traceless norm of eta^-1(y - eta); T takes both signs",
   "slice Jacobian on the positively co-diagonal class is prod |d_a - d_b|",
   "spectral closed forms of aW and aR on boosted positively co-diagonal metrics",
   "test transformations are Lorentz",

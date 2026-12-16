@@ -273,6 +273,22 @@ def run():
         cod.append({'frame': li, 'd': [str(F(x)) for x in d], 'aW': str(dot(AW, qy)), 'aR': str(dot(AR, qy))})
     near_c = [[eta_m[i][j] + (F(1, 50) if (i, j) in ((0, 1), (1, 0)) else 0) for j in range(4)] for i in range(4)]
     qn = base.q_of(near_c)
+    # second-order form of the invariant part at the section: a single direction times the traceless norm
+    sdirs = [base.sm({(0, 0): 1}), base.sm({(0, 1): 1}), base.sm({(1, 2): 1}), base.sm({(0, 1): 1, (1, 2): 1}),
+             base.sm({(0, 0): 2, (1, 2): 1, (0, 2): -1}), base.sm({(0, 1): 1, (0, 2): 2, (2, 3): -1, (3, 3): 1}),
+             base.sm({(0, 0): -1, (0, 3): 1, (1, 2): 2, (2, 2): 1}), base.sm({(1, 1): 1, (2, 2): -3, (0, 3): 5, (1, 3): 2})]
+    hess_ok, tl_signs = True, set()
+    for sd in sdirs:
+        ah = [[F(ETA[i]) * F(sd[i][j]) for j in range(4)] for i in range(4)]
+        a2 = base.mm(ah, ah)
+        tl = sum(a2[i][i] for i in range(4)) - sum(ah[i][i] for i in range(4)) ** 2 / 4
+        ser = base.reduce7(base.project(base.FormSer(sd)))
+        c2 = [base.Ser.lift(x).c[2] for x in ser]
+        lower = all(base.Ser.lift(x).c[k] == 0 for x in ser for k in (0, 1))
+        hess_ok &= lower and dot(AW, c2) == F(2, 3) * tl and dot(AR, c2) == F(1, 9) * tl and dot(MU, c2) == 24 * tl
+        tl_signs.add((tl > 0) - (tl < 0))
+    ck('second order at the section: aW = (2/3) T, aR = (1/9) T, mu = 24 T with T the traceless norm of eta^-1(y - eta); T takes both signs',
+       hess_ok and tl_signs >= {1, -1})
     ck('on the tilted ray at distance 1/50 from the section both invariant couplings are negative',
        dot(AW, qn) < 0 and dot(AR, qn) < 0 and in_A(near_c))
 
