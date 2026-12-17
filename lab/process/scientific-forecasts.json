@@ -1860,6 +1860,10 @@
     "d2-copositivity-2026-12-16": {
       "description": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
       "reported_attempt_ids": []
+    },
+    "d2-face-sign-2026-12-17": {
+      "description": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -8955,6 +8959,42 @@
         "provenance": {
           "type": "Informed by published split-sign reduction and aligned-shift positivity, before the copositivity calculation. Not physical odds.",
           "ref": "lab/process/d2-copositivity-preregistration-2026-12-16.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient sign on A only; no physical odds."
+      }
+    },
+    {
+      "id": "d2-face-sign-2026-12-17",
+      "kind": "prospective",
+      "requirement": "d2-face-sign-2026-12-17",
+      "attempt_id": "d2-face-sign-2026-12-17",
+      "source": "lab/process/d2-face-sign-preregistration-2026-12-17.json",
+      "recorded_at": "2026-12-17T15:59:19.642260+00:00",
+      "registered_at": "2026-12-17T15:59:19.642260+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.35
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+        "provenance": {
+          "type": "Informed by the published copositivity face reduction and aligned-shift theorem, before the new face calculation. Not physical odds.",
+          "ref": "lab/process/d2-face-sign-preregistration-2026-12-17.json"
         },
         "timing": "pre-execution",
         "odds_scope": "Coefficient sign on A only; no physical odds."

@@ -1,0 +1,23 @@
+{
+  "id": "d2-face-sign-2026-12-17",
+  "basis_revision": "5651a20f81a7ed8370d5886073ba6b56bff9a0f2",
+  "registered_at": "2026-12-17T15:59:19.642260+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+  "class": "Unchanged D2 leading coefficient residual at fixed reference eta; not finite-coupling integrated physical energy. A from predecessor, no regulator selected.",
+  "criteria": {
+    "ESTABLISHED": "Exact proof ell-star>=0 for all A.",
+    "RULED OUT": "Exact negative counterexample in A, with required exclusion-tier review before acceptance.",
+    "UNDETERMINED": "No proof or accepted counterexample within bounded symbolic method; preserve exact reduction as partial."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.6,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.35
+  },
+  "forecast_disclosure": "Informed by the published copositivity face reduction and aligned-shift theorem, before the new face calculation. Not physical odds.",
+  "method": "Use the owned two-shift face implication. Exploit symmetry in b,c, sum/difference coordinates, stationary equations and square completion. Verify exact identities, degeneracies and planted errors. No numerical survey. A negative candidate requires higher-tier acceptance.",
+  "cap": "One bounded algebra wave, at most three coordinate parametrizations; preserve partial results if implication not settled.",
+  "ceiling": "No coupled domain, physical positivity, SOURCE, grade, matrix-cell or ledger verdict change."
+}
