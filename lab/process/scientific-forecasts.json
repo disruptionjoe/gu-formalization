@@ -9119,6 +9119,42 @@
         "timing": "pre-execution",
         "odds_scope": "Fixed leading coefficient zero set only."
       }
+    },
+    {
+      "id": "d2-global-zero-2026-12-17",
+      "kind": "prospective-verification",
+      "requirement": "d2-global-zero-2026-12-17",
+      "attempt_id": "d2-global-zero-2026-12-17",
+      "source": "lab/process/d2-global-zero-preregistration-2026-12-17.json",
+      "recorded_at": "2026-12-17T16:45:38.093153+00:00",
+      "registered_at": "2026-12-17T16:45:38.093153+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "On A, is the leading D2 residual zero set exactly y=s eta+rho ww^T with s>0, rho real and w real?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.22
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "On A, is the leading D2 residual zero set exactly y=s eta+rho ww^T with s>0, rho real and w real?",
+        "provenance": {
+          "type": "Proof-informed by existing aligned-shift spectral formula and stationary-face reduction; repeated-block boundary and transverse derivative proof still to verify.",
+          "ref": "lab/process/d2-global-zero-preregistration-2026-12-17.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Residual zero-locus equality only, not physical odds."
+      }
     }
   ],
   "abandoned_attempts": [],

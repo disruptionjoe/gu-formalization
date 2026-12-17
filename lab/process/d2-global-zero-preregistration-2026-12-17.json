@@ -1,0 +1,23 @@
+{
+  "id": "d2-global-zero-2026-12-17",
+  "basis_revision": "ce79a8259b7ba52d7ba57d3cfab30c35af387510",
+  "registered_at": "2026-12-17T16:45:38.093153+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "question": "On A, is the leading D2 residual zero set exactly y=s eta+rho ww^T with s>0, rho real and w real?",
+  "class": "Same leading reconstructed D2 coefficient on A={y00<0, spatial block positive}. No physical regulator adopted.",
+  "criteria": {
+    "ESTABLISHED": "Exact global equality of residual zero locus with the stated rank-one family on A.",
+    "RULED OUT": "Exact residual zero in A outside the family, or nonzero residual on a family member.",
+    "UNDETERMINED": "No complete classification within one bounded proof wave; retain exact partials."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.22
+  },
+  "forecast_disclosure": "Proof-informed by existing aligned-shift spectral formula and stationary-face reduction; repeated-block boundary and transverse derivative proof still to verify.",
+  "method": "Exact aligned-shift equality including Jordan boundary; exclude multi-shift zeros by stationary Hessian and transverse derivative. Inherit full coefficient zero classification within rank-one family only after residual classification succeeds.",
+  "secondary": "If established, derive full coefficient zeros and characterize vector-integrable nonnegative cancelling measures supported in A. No physical realization follows.",
+  "cap": "One symbolic proof wave, no sampling census, new action or regulator."
+}
