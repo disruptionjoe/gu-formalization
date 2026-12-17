@@ -1884,6 +1884,10 @@
     "lc-connection-merge-2026-12-17": {
       "description": "Does the fixed rank512 N6 predictive readout Z retain an invariant kernel under the owned connection vertex C4(T45)?",
       "reported_attempt_ids": []
+    },
+    "d2-normal-transfer-2026-12-17": {
+      "description": "Does b2^t W Q_n b2=-B_y,xi/8 hold for all y in split-preserving A and base covectors nonnull for y?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -9198,6 +9202,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Fixed quotient closure, not physical odds."
+      }
+    },
+    {
+      "id": "d2-normal-transfer-2026-12-17",
+      "kind": "prospective",
+      "requirement": "d2-normal-transfer-2026-12-17",
+      "attempt_id": "d2-normal-transfer-2026-12-17",
+      "source": "lab/process/d2-normal-transfer-preregistration-2026-12-17.json",
+      "recorded_at": "2026-12-17T17:04:25.341166+00:00",
+      "registered_at": "2026-12-17T17:04:25.341166+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does b2^t W Q_n b2=-B_y,xi/8 hold for all y in split-preserving A and base covectors nonnull for y?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does b2^t W Q_n b2=-B_y,xi/8 hold for all y in split-preserving A and base covectors nonnull for y?",
+        "provenance": {
+          "type": "Prior-informed by diagonal-axis controls and covariance, not independently verified for general normals.",
+          "ref": "lab/process/d2-normal-transfer-preregistration-2026-12-17.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "General leading coefficient identity only."
       }
     }
   ],
