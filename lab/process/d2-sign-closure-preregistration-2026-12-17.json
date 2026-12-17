@@ -1,0 +1,22 @@
+{
+  "id": "d2-sign-closure-2026-12-17",
+  "basis_revision": "3c775c528ad29582e619fa46ec5d081e3c7fed64",
+  "registered_at": "2026-12-17T16:17:14.766671+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "question": "Is the leading D2 residual nonnegative on every metric in the owned split-preserving class A?",
+  "class": "Same leading reconstructed D2 coefficient at eta, A={y symmetric:y00<0, spatial block positive definite}; no regulator or domain choice.",
+  "criteria": {
+    "ESTABLISHED": "Exact proof of nonnegativity for every metric in A via predecessor equivalence and stationary infeasibility.",
+    "RULED OUT": "Exact negative metric in A, accepted at T1.",
+    "UNDETERMINED": "Neither conclusion proved in the bounded exact wave."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.18
+  },
+  "forecast_disclosure": "Proof-informed: a clopen-feasibility argument has been identified before computation; not a blind discovery forecast.",
+  "method": "Show D>0 has two convex components b>c and b<c. Exclude t>=0 with a zero coordinate using axis positivity, N<=0 and its equality families. The strictly positive stationary-feasibility set is then both open and relatively closed; an exact infeasible control in each component proves emptiness. Verify equality-family identities and predecessor linkage; independent T1 reviews and limited Lean arithmetic.",
+  "cap": "One proof wave with exact identities and two symmetric controls, no numerical survey or new action/regulator."
+}
