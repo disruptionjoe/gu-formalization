@@ -1054,6 +1054,10 @@
     {
       "path": "explorations/conditional-build/d2-zero-set-2026-12-17.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-global-zero-2026-12-17.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

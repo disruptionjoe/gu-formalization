@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 257,
+      "runs": 258,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 402,
+    "count": 403,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10486,5 +10486,11 @@
     "tier": "T1",
     "actual_delta": "RULED OUT residual/full coefficient zero-set identification: exact ell=0, mu=13/2 on diag(-2,1,1,1). ESTABLISHED full zeros within rank-one family are null/conformal; global residual zero classification remains UNDETERMINED.",
     "effect": "B401->402, LB256->257; bets unchanged. No scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
+  },
+  "d2_global_zero_2026_12_17": {
+    "evidence": "explorations/conditional-build/d2-global-zero-2026-12-17.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED global residual zero locus on A equals metric-multiple-plus-rank-one family. Full coefficient zeros are null/conformal subset. Nonnegative vector-integrable measures in A cancel iff carried by full pointwise-zero locus.",
+    "effect": "B402->403, LB257->258; bets unchanged. LC due next. No scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
   }
 }
