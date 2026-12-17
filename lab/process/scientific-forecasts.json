@@ -1868,6 +1868,10 @@
     "lc-resolvent-2026-12-17": {
       "description": "Can any real vacuum-channel counterterm yield a self-adjoint strong-resolvent limit of the specified fixed Friedrichs vacuum/four-particle control?",
       "reported_attempt_ids": []
+    },
+    "d2-sign-closure-2026-12-17": {
+      "description": "Is the leading D2 residual nonnegative on every metric in the owned split-preserving class A?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -9038,6 +9042,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Fixed resolvent control only; no GU odds."
+      }
+    },
+    {
+      "id": "d2-sign-closure-2026-12-17",
+      "kind": "prospective-verification",
+      "requirement": "d2-sign-closure-2026-12-17",
+      "attempt_id": "d2-sign-closure-2026-12-17",
+      "source": "lab/process/d2-sign-closure-preregistration-2026-12-17.json",
+      "recorded_at": "2026-12-17T16:17:14.766671+00:00",
+      "registered_at": "2026-12-17T16:17:14.766671+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is the leading D2 residual nonnegative on every metric in the owned split-preserving class A?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.18
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is the leading D2 residual nonnegative on every metric in the owned split-preserving class A?",
+        "provenance": {
+          "type": "Proof-informed: a clopen-feasibility argument has been identified before computation; not a blind discovery forecast.",
+          "ref": "lab/process/d2-sign-closure-preregistration-2026-12-17.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient sign only, no physical odds."
       }
     }
   ],
