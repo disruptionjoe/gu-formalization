@@ -1,0 +1,75 @@
+{
+  "outcome": "ESTABLISHED",
+  "scope": "ell-star>=0 on all split-preserving real Lorentzian A for the same leading D2 coefficient; no physical positivity claim.",
+  "component_description": "a,b,c,d>0; (15-8sqrt(3))*d<a+b+c<(15+8sqrt(3))*d; b>c or b<c. Each is a convex open intersection of half-spaces.",
+  "boundary_certificate": {
+    "a=b,c=d": "t1=-2*(b-d)^2*D<0, t2=0 when D>0",
+    "a=c,b=d": "t1=0, t2=-2*(c-d)^2*D<0 when D>0"
+  },
+  "controls": [
+    {
+      "parameters": [
+        11,
+        10,
+        1,
+        1
+      ],
+      "D_t1_t2_N": [
+        "11583/4",
+        "-665820",
+        "47628",
+        "-13502538"
+      ]
+    },
+    {
+      "parameters": [
+        11,
+        1,
+        10,
+        1
+      ],
+      "D_t1_t2_N": [
+        "11583/4",
+        "47628",
+        "-665820",
+        "-13502538"
+      ]
+    }
+  ],
+  "checks": [
+    "determinant strip factorization",
+    "strip endpoints positive",
+    "lower endpoint exceeds one",
+    "D expression",
+    "first equality family t2 zero",
+    "first equality family negative coordinate identity",
+    "second equality family t1 zero",
+    "second equality family negative coordinate identity",
+    "equality family distinct if D positive",
+    "swap D",
+    "swap N",
+    "swap t1 to t2",
+    "swap t2 to t1",
+    "component control (11, 10, 1, 1)",
+    "component control (11, 1, 10, 1)",
+    "stationary equations",
+    "stationary value numerator",
+    "positive diagonal H11",
+    "positive diagonal H22",
+    "planted reversed boundary sign rejected",
+    "planted incorrect strip rejected"
+  ],
+  "check_count": 21,
+  "proof_dependencies": [
+    "d2-regulator-class-2026-12-16 Theorem4: aligned-shift nonnegativity",
+    "d2-copositivity-2026-12-16: full-A equivalence and coercivity",
+    "d2-face-sign-2026-12-17: N<=0 and equality locus"
+  ],
+  "sha256": {
+    "lab/process/d2-copositivity-certificates.json": "a6323cb09c5b6020bd90aebd6e008e8072c8d7d15dd7a06e62966307dd4c3488",
+    "lab/process/d2-face-sign-certificates.json": "ad7254e03025dd53539a76ec6edc9f2c89cf2549a4450c24dc33b530c5dad641",
+    "lab/process/d2-sign-closure-preregistration-2026-12-17.json": "1c1b98238e9606f8d6b72d0f1e1e0874990f356cd4fe977c7d242a02959b44df",
+    "tests/program-focus/d2_sign_closure_probe.py": "96707c6858422b89698a381ea66d777cac8f0dc1578b12102ec6842c20c5ac8e",
+    "Lean/GUFormalization/D2SignClosure.lean": "ca2e1847c8947752b65521103485842639f681ae425617e5f60668aa2fecf317"
+  }
+}

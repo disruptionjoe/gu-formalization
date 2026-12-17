@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 255,
+      "runs": 256,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 400,
+    "count": 401,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10474,5 +10474,11 @@
     "tier": "T1",
     "actual_delta": "RULED OUT same-Hilbert self-adjoint strong-resolvent limit for the fixed vacuum/four-particle exchange control with any real vacuum-channel diagonal counterterm. Full quartic and native transfer remain UNDETERMINED.",
     "effect": "LC399->400; Joint Witness5->6/24, one structural ansatz cumulative5; LB255 unchanged. No cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
+  },
+  "d2_sign_closure_2026_12_17": {
+    "evidence": "explorations/conditional-build/d2-sign-closure-2026-12-17.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED nonnegative leading D2 residual on all split-preserving A by exact stationary-boundary exclusion and connectedness. No physical positivity or regulator is supplied.",
+    "effect": "B400->401, LB255->256; bets unchanged. No scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
   }
 }

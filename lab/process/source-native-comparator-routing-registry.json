@@ -1046,6 +1046,10 @@
     {
       "path": "explorations/conditional-build/lc-resolvent-2026-12-17.md",
       "classification": "CONVENTIONAL_COMPARATOR"
+    },
+    {
+      "path": "explorations/conditional-build/d2-sign-closure-2026-12-17.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
