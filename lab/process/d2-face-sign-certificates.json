@@ -1,0 +1,46 @@
+{
+  "outcome": "UNDETERMINED",
+  "established": "N<=0 wherever D>0; N<0 if additionally t1,t2>0. Full-A nonnegativity is equivalent to infeasibility of that stationary region.",
+  "normalization": {
+    "alpha": "a/d",
+    "x": "(a+b+c)/d",
+    "R": "bc/d^2",
+    "F": "d^6*f(alpha,x,R)"
+  },
+  "f": "24*R**2*alpha**2 - 12*R**2*alpha*x - 12*R**2*alpha + R**2*x**2 + 18*R**2*x - 15*R**2 + 48*R*alpha**3 - 24*R*alpha**2*x - 24*R*alpha**2 - 10*R*alpha*x**2 + 84*R*alpha*x - 66*R*alpha + 4*R*x**3 - 40*R*x**2 + 60*R*x - 24*R + 24*alpha**4 - 12*alpha**3*x - 12*alpha**3 - 11*alpha**2*x**2 + 66*alpha**2*x - 51*alpha**2 + 4*alpha*x**3 - 40*alpha*x**2 + 60*alpha*x - 24*alpha + x**4 + 4*x**3 - 14*x**2 + 12*x - 3",
+  "A": "24*alpha**2 - 12*alpha*x - 12*alpha + x**2 + 18*x - 15",
+  "B": "48*alpha**3 - 24*alpha**2*x - 24*alpha**2 - 10*alpha*x**2 + 84*alpha*x - 66*alpha + 4*x**3 - 40*x**2 + 60*x - 24",
+  "g": "x**2 - 30*x + 33",
+  "identity": "4*A*f=(2*A*R+B)^2-12*(x-1)^2*(x-1-2*alpha)^2*g",
+  "zero_locus_under_D_positive": "a/d=(x-1)/2, R=(x-1)/2; equivalently {b,c}={a,d}",
+  "remaining_object": "Feasibility of a,b,c,d>0, D>0, t1>0, t2>0, with D,t from predecessor. Any feasible point has N<0.",
+  "infeasible_control": {
+    "D": "11583/4",
+    "t1": "-665820",
+    "t2": "47628",
+    "N": "-13502538"
+  },
+  "checks": [
+    "face factor symmetric in b,c",
+    "homogeneous degree six factor",
+    "normalized F identity",
+    "determinant normalization",
+    "positive quadratic leading coefficient",
+    "discriminant factorization",
+    "square completion",
+    "zero locus on exceptional line",
+    "x at most one precludes g negative",
+    "zero locus roots",
+    "first exceptional family has t2 zero",
+    "second exceptional family has t1 zero",
+    "planted opposite discriminant rejected",
+    "planted missing square term rejected",
+    "infeasible negative-minimum control"
+  ],
+  "check_count": 15,
+  "sha256": {
+    "lab/process/d2-copositivity-certificates.json": "a6323cb09c5b6020bd90aebd6e008e8072c8d7d15dd7a06e62966307dd4c3488",
+    "lab/process/d2-face-sign-preregistration-2026-12-17.json": "be032ddcd9ad4eb748eaa42e9c6191f8abbad29dc988258e171374d0cea3b817",
+    "tests/program-focus/d2_face_sign_probe.py": "7b6001b6596bea6b60053ac6323af343736c2343a54ccd77b01d2bbf4e08d91f"
+  }
+}

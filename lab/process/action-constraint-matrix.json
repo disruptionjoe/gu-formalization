@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 254,
+      "runs": 255,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 398,
+    "count": 399,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10462,5 +10462,11 @@
     "tier": "T2",
     "actual_delta": "UNDETERMINED full-A sign; ESTABLISHED strict orthant coercivity of shift quadratic and equivalence to one explicit two-shift stationary-point implication.",
     "effect": "B397->398, LB253->254; bets unchanged. No cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
+  },
+  "d2_face_sign_2026_12_17": {
+    "evidence": "explorations/conditional-build/d2-face-sign-2026-12-17.md",
+    "tier": "T2",
+    "actual_delta": "UNDETERMINED full-A sign; ESTABLISHED discriminant certificate N<=0 on D>0, strictly negative at any strictly feasible interior stationary point. Full sign reduces to stationary infeasibility.",
+    "effect": "B398->399, LB254->255; LC due next subject to Tier1. Bets unchanged. No cell/intersection/shrinkage, SOURCE, grade, verdict, cap, priority or physical-choice change."
   }
 }
