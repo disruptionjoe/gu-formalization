@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 258,
+      "runs": 259,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 404,
+    "count": 405,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10498,5 +10498,11 @@
     "tier": "T1",
     "actual_delta": "RULED OUT fixed512 predictive quotient under owned nonzero C4(T45) connection response; ESTABLISHED minimal common N6/C predictive extension768 in SPECULATIVE coefficient class.",
     "effect": "LC403->404; Positive Merge6->7/24,17 remaining; Joint Witness6/24,18 remaining. LB counts unchanged. No scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
+  },
+  "d2_normal_transfer_2026_12_17": {
+    "evidence": "explorations/conditional-build/d2-normal-transfer-2026-12-17.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED universal H_y,xi=-B_y,xi/8 on split-preserving metrics and nonnull base normals; explicit range preimage closes general projection step.",
+    "effect": "B404->405, LB258->259; bets unchanged. No scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
   }
 }
