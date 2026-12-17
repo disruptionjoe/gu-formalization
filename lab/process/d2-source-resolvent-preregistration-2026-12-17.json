@@ -1,0 +1,23 @@
+{
+  "id": "d2-source-resolvent-2026-12-17",
+  "basis_revision": "d70c8a23c0cbb8ec0a11d8cfd6045dda397dfa54",
+  "registered_at": "2026-12-17T17:17:14.257853+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the native metric source satisfy P_n^2 Q_n b2=4q Q_n b2, q=n^t G^-1 n, and yield an exact two-sector principal-plus-mass response?",
+  "class": "Same native D2 local source and normal symbol, nonnull base normal, full real connection carrier with faithful complexification; exact response only for inherited principal-plus-mass diagnostic, not full coupled equation.",
+  "criteria": {
+    "ESTABLISHED": "Universal source spectral identity and exact rational response with explicit excluded poles and scope.",
+    "RULED OUT": "Exact native metric source counterexample to spectral identity.",
+    "UNDETERMINED": "Only controls or incomplete universal proof in one wave."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Proof-informed by inherited graph/pair algebra; not blind forecast or physical probability.",
+  "controls": "All30 abstract base/fibre pair slots for both normal signs; inherited fixed off-diagonal metric with normals e0 and e0+e1 and ten symmetric amplitudes; exact two-dimensional resolvent and limit controls.",
+  "method": "Prove native pair spectral support, verify against inherited Clifford blocks, derive rational mass-pencil response and identify noncommuting limits.",
+  "cap": "One local coefficient wave; no new action, boundary, regulator, state or parameter scan."
+}
