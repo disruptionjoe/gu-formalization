@@ -1,0 +1,24 @@
+{
+  "id": "lc-resolvent-2026-12-17",
+  "basis_revision": "3c83340f7cb3d87ecdcbaf7b6a7e9bf28910d1cc",
+  "registered_at": "2026-12-17T16:08:24.636285+00:00",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T1",
+  "question": "Can any real vacuum-channel counterterm yield a self-adjoint strong-resolvent limit of the specified fixed Friedrichs vacuum/four-particle control?",
+  "class": "SPECULATIVE H_M=[[c_M,g_M*],[g_M,E]] on C Omega plus four-particle free Fock space. E=K|4, g_M=Pi4 V_M Omega from unchanged strict-cone quartic, c_M any real. Off-diagonal exchange control, not full quartic compression. No physical adoption.",
+  "criteria": {
+    "ESTABLISHED": "Construct a self-adjoint strong-resolvent limit on this full fixed Hilbert space for a specified real counterterm sequence.",
+    "RULED OUT": "Prove no such limit for any real sequence by exact resolvent identity and a divergent weighted column.",
+    "UNDETERMINED": "Neither criterion proved within one bounded exact wave."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.85,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Verification-informed: interior-box power counting preliminarily suggests inverse-square-energy divergence. Not blind discovery or odds on GU.",
+  "method": "Freeze the rank-one exchange resolvent, derive the vacuum Schur complement, prove inverse-square weighted divergence using disjoint dyadic interior boxes, and test strong-resolvent injectivity. Exact finite controls and limited Lean arithmetic; no numerical survey.",
+  "new_structural_variants": 1,
+  "omitted_channels": "Full quartic four-to-four and other particle channels, coupling/mass renormalization and changes of representation are not tested. c_M changes only vacuum diagonal, not a global scalar energy shift.",
+  "cap": "One exact resolvent construction; no alternate potentials or post-outcome repair."
+}
