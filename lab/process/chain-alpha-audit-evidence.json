@@ -37,11 +37,15 @@
     "metric.tex": {
       "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/tex/parts/06-cell-2-2-metric-and-horizon.tex",
       "sha256": "84e2d75138d7bba5411a1bb1d5b031a314493d18a1c01904f4680cbdaa011321"
+    },
+    "framework.tex": {
+      "url": "https://raw.githubusercontent.com/physical-superintelligence/chain-theory/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/tex/parts/01-framework.tex",
+      "sha256": "d93faf93f7fdb98734c56aca44680d3ba8a52fa43467e17fb0fce80dcc406bf9"
     }
   },
   "paper_date": "2026-10-23 (printed on paper)",
   "review_date": "2026-12-16",
-  "coverage": "Paper definitions, value, on-shell correspondence and explicit limitations; formalization README; complete companion Python source inspected and executed. PDF pages4,5,20 visually checked. No full Lean rebuild, full-unitary theorem verification, compendium audit or provenance search beyond pinned release. Follow-up: compendium overview and Part VII index; targeted primary TeX sections124,130,132,156 and Letter S8. No full compendium proof or Lean audit. Followed section156 operator dependency to Part VI section90.2; source L=D-A exists, but its response/readout map is not provided by these passages.",
+  "coverage": "Paper definitions, value, on-shell correspondence and explicit limitations; formalization README; complete companion Python source inspected and executed. PDF pages4,5,20 visually checked. No full Lean rebuild, full-unitary theorem verification, compendium audit or provenance search beyond pinned release. Follow-up: compendium overview and Part VII index; targeted primary TeX sections124,130,132,156 and Letter S8. No full compendium proof or Lean audit. Followed section156 operator dependency to Part VI section90.2; source L=D-A exists, but its response/readout map is not provided by these passages. Provenance follow-up reads Letter Ward theorem and framework readout-unit/tensor-type sections. Their standing is reported separately; no full source proof verification.",
   "source_replay": "Pinned standard-library enumerator reproduces169 products,172 records,79/48/42/3 sectors and denominator31104. Code inspected before execution.",
   "arithmetic": {
     "scope": "Published comparator arithmetic under declared definitions only",
@@ -91,9 +95,15 @@
       "exact mixed Dirichlet and current response 12",
       "unweighted mixed-chain control changes normalized response",
       "weight scaling preserves profile but changes terminal response",
-      "series reversal preserves response"
+      "series reversal preserves response",
+      "two-edge interior potentials distinguish operator laws",
+      "global edge scale cannot change interior potential",
+      "identity pole normalized residue 1",
+      "identity pole normalized residue 319",
+      "identity pole normalized residue 101761",
+      "spectral-to-momentum scaling changes residue"
     ],
-    "check_count": 46,
+    "check_count": 52,
     "counts": {
       "1": 79,
       "2": 48,
@@ -253,7 +263,7 @@
         "voltage_at_unit_current": "56448"
       }
     ],
-    "probe_sha256": "58967fa18532636a7876a470077989d178fb7d5fdf33b02a4bd5f3be3987ce72"
+    "probe_sha256": "e7ecc38bfb4baad679eb2dd658f776d051bdeed4a74219607fed1f0a5b6833dd"
   },
   "findings": {
     "finite_computation": "ESTABLISHED under the declared rules; literature computation replay only",
@@ -289,5 +299,13 @@
     "mixed_contact_offset": 28800,
     "tests": "24 exact Fraction boundary solves, plus unweighted, scale and reversal controls",
     "next_discriminator": "Derive edge coefficients and terminal source/readout from the external model independently of the desired inverse-register law; otherwise the network is an illustrative realization only."
+  },
+  "weight_provenance_followup": {
+    "basis_revision": "2b968fd66a03e7f6e9af2ed3bb5b1752ba6a6de0",
+    "status": "Completed comparator provenance audit; physical bridge UNDETERMINED",
+    "correction": "Compendium132 is open, but Letter Ward theorem explicitly excludes record-end count as a per-conserved-unit coupling. Earlier ambiguity wording was too broad if applied to the Letter.",
+    "finite_pole": "Framework supplies319/(z-1); identity resolvent normalized residue does not determine spectral-to-momentum map.",
+    "operator_comparison": "Same two-edge Dirichlet data give interior1/2 with unit coefficients,2/29 with supplied register resistances; uniform scale does not reconcile them.",
+    "route": "Park external physical transfer until independently source-derived edge/current/readout and spectral-to-momentum identification; no further weight fitting."
   }
 }

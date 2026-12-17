@@ -92,6 +92,14 @@ def run():
  z=path_response([31104,2304,2304]);scaled=path_response([62208,4608,4608])
  ck('weight scaling preserves profile but changes terminal response',scaled['voltage']==z['voltage'] and scaled['current']==z['current']/2 and scaled['unit_current_drop']==2*z['unit_current_drop'])
  ck('series reversal preserves response',path_response([2304,2304,31104])['current']==z['current'])
+ # Provenance controls: the supplied weighted path differs from unit-edge L=D-A.
+ uniform=path_response([1,1]);weighted=path_response([31104,2304])
+ ck('two-edge interior potentials distinguish operator laws',uniform['voltage'][1]==F(1,2) and weighted['voltage'][1]==F(2,29))
+ ck('global edge scale cannot change interior potential',path_response([2304,2304])['voltage']==uniform['voltage']!=weighted['voltage'])
+ # Identity resolvent trace n/(z-1): normalized residue is1 for any label dimension.
+ for n in [1,319,101761]:
+  ck('identity pole normalized residue '+str(n),all((z-1)*(F(n)/(z-1))/n==1 for z in [F(3,2),F(5,4),F(17,16)]))
+ ck('spectral-to-momentum scaling changes residue',all(q2/(b*q2)==1/b for b in [F(1),F(2),F(3)] for q2 in [F(1,10),F(1,100)]) and F(1)!=F(1,2))
  with localcontext() as ctx:
   ctx.prec=55
   inv=Decimal(N)/sum(Decimal(counts[k])*Decimal(k).sqrt() for k in counts)

@@ -77,6 +77,8 @@ Reproduce local checks with `python3 tests/program-focus/chain_alpha_audit_probe
 
 ## Photon-response follow-up (2026-12-16; basis 9371fdf77)
 
+**Correction added below:** the Letter resolves its internal choice of conserved-unit reading, unlike the open compendium132 entry. The framework also supplies a finite spectral pole; the missing object is its physical momentum/current bridge, not all poles.
+
 **UNDETERMINED: the physical photon-response bridge.** The expanded primary-source audit finds more finite structure, but does not construct an electromagnetic response. This is a T3 documentary and supplied-formula replay; counter397, ordinary selection and all adoption limits above remain unchanged. The previous twelve-check record is historical; the extended probe now passes **19 checks**.
 
 ### What changed since the first audit
@@ -157,3 +159,38 @@ The extended probe solves **24 finite boundary systems exactly** by rational eli
 This is a useful completion, but not a uniqueness result. Choosing resistance equal to register was motivated by the reciprocal-sum formula, so the match cannot then count as independent evidence for that assignment. It provides neither propagation time nor a frequency-dependent kernel, massless pole, helicity or quantum-state interpretation. Positive static storage here follows from the supplied positive weights; it does not repair an indefinite native GU form.
 
 **Best next discriminator:** a derivation of edge coefficients and the terminal drive/readout from the external model, independently of the target formula. Without it, further fitting of network weights would merely reproduce the number by construction. Retain this as a completed comparator and keep ordinary GU work unchanged; no new bet, priority, boundary realization or action candidate is opened.
+
+
+## Weight and port provenance: correction and stopping point (2026-12-16; basis 2b968fd66)
+
+**Result:** the conditional conductance construction remains exact, but its edge law and boundary measurements are not derived by the linked source passages. A further primary-source read also **narrows two earlier statements**. No new GU result or priority follows.
+
+### Correction: the Letter does choose its internal charge reading
+
+The compendium132 entry is explicitly open, but the pinned [Letter supplement, theorem “The Ward identity and the dressing per unit”](https://github.com/physical-superintelligence/chain-theory/blob/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/papers/alpha/supplement.tex) treats conserved count and record-end count as different observables. It selects the former and explicitly excludes the latter from its per-unit coupling. Our earlier phrase “charge-reading ambiguity” was too broad when applied to the Letter: the alternative radical expression is not presented there as an equally admissible coupling. Its arithmetic difference remains correct; its status needed this correction.
+
+The Letter's argument uses cancellation of ket/bra contributions with a constant end-dimension functional. That supplies an internal normalization convention and an asserted conservation identity. It does not identify a measured charged source in spacetime. Do not resolve the different standing of Letter and compendium by silently selecting whichever label helps a conclusion; keep their statements attributed separately. This audit has not independently verified their full finite Ward tables.
+
+### A finite pole is supplied, but its physical variable is not
+
+The [framework section “The readout unit as the scheme at the one link”](https://github.com/physical-superintelligence/chain-theory/blob/a28db8998bce5bd5ef11195c05f13c86cd9dac5c/compendium/tex/parts/01-framework.tex) supplies
+
+    Pi(z) = 319/(z-1).
+
+It connects this to an identity read-map product on319 labels. Mathematically, this is the trace of the resolvent of I_319. Dividing by the label count gives residue1, just as it does for an identity on any nonzero finite dimension. Thus “no pole” would be wrong for the wider source. What has not been supplied by this formula is a physical dispersion relation or a momentum-dependent photon kernel.
+
+For illustration only, imposing z-1 = b q² would turn the normalized expression into1/(b q²). Its residue in q² is1/b, so residue normalization in z alone does not fix the physical coefficient. The assignment of q, b, charged currents and transverse tensor structure must come from the theory. This variable-change calculation is not an adopted momentum map. It explains why an internal spectral pole and a physical massless pole are separate obligations.
+
+### The conductance weights are not the displayed graph law
+
+The source defines its site Laplacian as D-A, and the framework section “The tensor type at every genre” reports the same local serial-insertion matrix across its tested genres. Neither passage supplies an edge coefficient equal to inverse register. The Ward end-dimension functional is likewise not an edge conductance.
+
+A direct diagnostic holds the two-edge path and terminal potentials1,0 fixed. The unit-coefficient law gives interior potential1/2. Our supplied resistances31104 and2304 give2/29. Multiplying all unit coefficients by one common factor cannot change1/2. Therefore the weighted realization is not merely a global normalization of that unit-edge rule on the same path. This compares the declared formulas; it does not identify the source's full horizon web with this path or rule out other reductions.
+
+The source's finite readout is a normalized trace of a dressed insertion. Our comparator instead drives terminal potentials and reads terminal currents. No mapping between these measurements is established in the audited chain. The numerator remains an imposed readout multiplier in our realization, not an electromagnetic source derived from it.
+
+### Retained result and reopening trigger
+
+The probe now passes **52 checks**: the prior46 plus the two-edge potential/scale distinction, three identity-resolvent controls and the variable-rescaling check. These are exact arithmetic and standard finite-operator controls, not a new physical theorem.
+
+**Park further physical transfer along this route.** Reopen on an independently supplied derivation of the edge coefficients and source/readout map, or a spectral-to-physical-momentum bridge with fixed current normalization. No further weight-fitting or pole relabeling is informative without that input. This is a local disposition of the external comparator, not a new program stopping rule or a prohibition on future source evidence. Ordinary GU work continues unchanged.
