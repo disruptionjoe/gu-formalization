@@ -1,0 +1,23 @@
+{
+  "id": "d2-copositivity-2026-12-16",
+  "basis_revision": "3e14395c9e1e61824244bf9461fbc0385712db5b",
+  "registered_at": "2026-12-17T04:39:35.486971+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Is ell-star nonnegative on all A={real symmetric y: y00<0, spatial block positive definite}?",
+  "class": "Unchanged D2 leading coefficient residual at fixed reference eta; not finite-coupling integrated physical energy. A from predecessor, no regulator selected.",
+  "criteria": {
+    "ESTABLISHED": "Exact proof ell-star>=0 for all A.",
+    "RULED OUT": "Exact negative counterexample in A, with required exclusion-tier review before acceptance.",
+    "UNDETERMINED": "No proof or accepted counterexample within bounded symbolic method; preserve exact reduction as partial."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.55,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.4
+  },
+  "forecast_disclosure": "Informed by published split-sign reduction and aligned-shift positivity, before the copositivity calculation. Not physical odds.",
+  "method": "Load the owned exact K. Seek a positive-semidefinite plus entrywise-nonnegative decomposition using its shift block, spatial order/permutation, principal minors and square completion. Authenticate polynomial identities and planted errors. A negative witness requires exact native substitution and higher-tier review before acceptance.",
+  "cap": "One symbolic decomposition wave and at most 15 principal-support reductions; no numerical survey, no regulator or action choice.",
+  "ceiling": "No coupled domain, physical positivity, SOURCE, grade, matrix-cell or ledger verdict change."
+}
