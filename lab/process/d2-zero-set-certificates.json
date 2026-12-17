@@ -1,0 +1,61 @@
+{
+  "basis_revision": "68e4a88bf8df4ae5008e857cf3c777830c1d3661",
+  "outcome": "RULED OUT",
+  "criterion": "residual zeros coincide with full coefficient zeros on A",
+  "metric": [
+    [
+      -2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "projected_coefficients": [
+    "1/6",
+    "0",
+    "0",
+    "-1",
+    "1/2",
+    "0",
+    "-1"
+  ],
+  "ell": "0",
+  "mu": "13/2",
+  "triple_eigenvalue_mu": "2*(r - t)**2*(5*r + 4*t)/r",
+  "checks": [
+    "exact native projected vector",
+    "split-preserving class",
+    "rank-one relative to eta",
+    "residual zero",
+    "full coefficient nonzero witnessed by mu",
+    "independent co-diagonal formula",
+    "triple-eigenvalue mu identity",
+    "spectral replay on witness",
+    "conformal control projection",
+    "null rank-one control lies in A",
+    "null control projection",
+    "planted full-zero claim rejected",
+    "planted mu sign reversal rejected",
+    "planted simple-square formula rejected"
+  ],
+  "scope": "Inherited native 7-coordinate projection; nonzero projection proves full coefficient nonzero. No converse used.",
+  "remaining": "Global classification of residual zero set outside the owned near-section neighbourhood remains UNDETERMINED."
+}
