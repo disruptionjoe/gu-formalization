@@ -1,0 +1,23 @@
+{
+  "id": "lc-connection-merge-2026-12-17",
+  "basis_revision": "0651b6e68b16032194ba456707dfc4d8f145baa7",
+  "registered_at": "2026-12-17T16:53:44.549490+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "Does the fixed rank512 N6 predictive readout Z retain an invariant kernel under the owned connection vertex C4(T45)?",
+  "class": "SPECULATIVE finite frozen reference K95 coefficient test on E1920: Z=(F,FN4,FN5,FN6), N=N6, C=N4 diag15(gamma4 gamma5/4), L_lambda=-iN-lambda C; no asserted global D2 solution/domain.",
+  "criteria": {
+    "ESTABLISHED": "Exact matrix Cbar with ZC=Cbar Z, hence fixed quotient closes for all real lambda.",
+    "RULED OUT": "Exact x in kerZ with ZCx nonzero, invalidating this fixed quotient for any nonzero real lambda.",
+    "UNDETERMINED": "Owned identification or exact proof cannot be completed in one bounded wave."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.25,
+    "RULED OUT": 0.65,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Prior-informed by existing lower-term readout defects, not computed for this four-view quotient.",
+  "method": "Authenticate owned Z,N,C and right inverse; exact kernel defect. On failure, common invariant row closure under N,C up to15 full spinor blocks using exact pivot certificates. On success, test existing conserved family without refitting.",
+  "secondary": "Minimal common N,C-predictive extension if typable; not minimality for each single fixed lambda separately.",
+  "cap": "One connection direction already owned; no parameter census, new action/background, norm fitting or physical datum."
+}

@@ -1880,6 +1880,10 @@
     "d2-global-zero-2026-12-17": {
       "description": "On A, is the leading D2 residual zero set exactly y=s eta+rho ww^T with s>0, rho real and w real?",
       "reported_attempt_ids": []
+    },
+    "lc-connection-merge-2026-12-17": {
+      "description": "Does the fixed rank512 N6 predictive readout Z retain an invariant kernel under the owned connection vertex C4(T45)?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -9158,6 +9162,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Residual zero-locus equality only, not physical odds."
+      }
+    },
+    {
+      "id": "lc-connection-merge-2026-12-17",
+      "kind": "prospective",
+      "requirement": "lc-connection-merge-2026-12-17",
+      "attempt_id": "lc-connection-merge-2026-12-17",
+      "source": "lab/process/lc-connection-merge-preregistration-2026-12-17.json",
+      "recorded_at": "2026-12-17T16:53:44.549490+00:00",
+      "registered_at": "2026-12-17T16:53:44.549490+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the fixed rank512 N6 predictive readout Z retain an invariant kernel under the owned connection vertex C4(T45)?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.65,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the fixed rank512 N6 predictive readout Z retain an invariant kernel under the owned connection vertex C4(T45)?",
+        "provenance": {
+          "type": "Prior-informed by existing lower-term readout defects, not computed for this four-view quotient.",
+          "ref": "lab/process/lc-connection-merge-preregistration-2026-12-17.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Fixed quotient closure, not physical odds."
       }
     }
   ],
