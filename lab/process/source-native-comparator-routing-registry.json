@@ -1034,6 +1034,10 @@
     {
       "path": "lab/process/chain-alpha-assessment-2026-12-16.md",
       "classification": "CONVENTIONAL_COMPARATOR"
+    },
+    {
+      "path": "explorations/conditional-build/d2-copositivity-2026-12-16.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

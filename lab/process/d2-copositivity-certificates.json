@@ -1,0 +1,508 @@
+{
+  "outcome": "UNDETERMINED",
+  "established": "Shift quadratic orthant coercivity and equivalence of full-A sign to one two-shift face implication; not full-A positivity.",
+  "checks": [
+    "owned K reconstructs P",
+    "orthant remainder has nonnegative coefficients",
+    "orthant square identity",
+    "planted reversed square rejected",
+    "planted missing coercive term rejected",
+    "negative determinant on distinct spatial eigenvalues",
+    "joint spatial permutation (0, 1, 2)",
+    "joint spatial permutation (0, 2, 1)",
+    "joint spatial permutation (1, 0, 2)",
+    "joint spatial permutation (1, 2, 0)",
+    "joint spatial permutation (2, 0, 1)",
+    "joint spatial permutation (2, 1, 0)",
+    "stationary numerator equations",
+    "minimum value numerator",
+    "face polynomial reconstruction",
+    "first face diagonal positive decomposition",
+    "second face diagonal positive decomposition",
+    "isotropic exact positive control",
+    "rational polynomial control (2, 3, 5, 7, 1, 2, 3)",
+    "rational polynomial control (1, 1, 1, 1, 0, 0, 0)",
+    "rational polynomial control (1, 2, 3, 4, 4, 1, 9)"
+  ],
+  "check_count": 21,
+  "ordered_substitution": {
+    "c": "b+u",
+    "d": "b+u+v"
+  },
+  "coercive_lower_bound": "2*b*(a + b)*(V + W + Z)**2",
+  "square": "4*(V*v - Z*u)**2",
+  "remainder_variables": [
+    "a",
+    "b",
+    "u",
+    "v",
+    "V",
+    "W",
+    "Z"
+  ],
+  "remainder_terms": [
+    [
+      [
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      3
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      3
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      2
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      5
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      5
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      3
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      6
+    ],
+    [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      3
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      3
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      3
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      2
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      2
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      2
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      5
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      10
+    ],
+    [
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      9
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      3
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      9
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      10
+    ],
+    [
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      8
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      4
+    ],
+    [
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      1
+    ]
+  ],
+  "det_Q": "-192*(b - c)**2*(b - d)**2*(c - d)**2",
+  "face": {
+    "D": "-(b - c)**2*(a**2 + 2*a*b + 2*a*c - 30*a*d + b**2 + 2*b*c - 30*b*d + c**2 - 30*c*d + 33*d**2)/4",
+    "t1": "(b - c)*(a**3*b**2 - 8*a**3*b*d - 17*a**3*d**2 + 2*a**2*b**3 - 9*a**2*b**2*c - 30*a**2*b**2*d - 24*a**2*b*c*d + 78*a**2*b*d**2 + 9*a**2*c*d**2 - 50*a**2*d**3 + a*b**4 - 8*a*b**3*c - 18*a*b**3*d - 9*a*b**2*c**2 + 72*a*b**2*c*d + 48*a*b**2*d**2 - 24*a*b*c*d**2 - 70*a*b*d**3 + 33*a*c**2*d**2 - 40*a*c*d**3 + 39*a*d**4 + b**4*c + 4*b**4*d + 2*b**3*c**2 + 78*b**3*c*d - 44*b**3*d**2 + b**2*c**3 + 90*b**2*c**2*d - 240*b**2*c*d**2 + 100*b**2*d**3 + 16*b*c**3*d - 114*b*c**2*d**2 + 218*b*c*d**3 - 84*b*d**4 + 7*c**3*d**2 + 22*c**2*d**3 - 57*c*d**4 + 24*d**5)/2",
+    "t2": "-(b - c)*(a**3*c**2 - 8*a**3*c*d - 17*a**3*d**2 - 9*a**2*b*c**2 - 24*a**2*b*c*d + 9*a**2*b*d**2 + 2*a**2*c**3 - 30*a**2*c**2*d + 78*a**2*c*d**2 - 50*a**2*d**3 - 9*a*b**2*c**2 + 33*a*b**2*d**2 - 8*a*b*c**3 + 72*a*b*c**2*d - 24*a*b*c*d**2 - 40*a*b*d**3 + a*c**4 - 18*a*c**3*d + 48*a*c**2*d**2 - 70*a*c*d**3 + 39*a*d**4 + b**3*c**2 + 16*b**3*c*d + 7*b**3*d**2 + 2*b**2*c**3 + 90*b**2*c**2*d - 114*b**2*c*d**2 + 22*b**2*d**3 + b*c**4 + 78*b*c**3*d - 240*b*c**2*d**2 + 218*b*c*d**3 - 57*b*d**4 + 4*c**4*d - 44*c**3*d**2 + 100*c**2*d**3 - 84*c*d**4 + 24*d**5)/2",
+    "N": "-3*d*(b - c)**2*(a + b + c - d)*(6*a**4*d**2 + 18*a**3*b*c*d - 18*a**3*b*d**2 - 18*a**3*c*d**2 + 18*a**3*d**3 + 13*a**2*b**2*c**2 - 32*a**2*b**2*c*d + 7*a**2*b**2*d**2 - 32*a**2*b*c**2*d + 34*a**2*b*c*d**2 - 2*a**2*b*d**3 + 7*a**2*c**2*d**2 - 2*a**2*c*d**3 - 5*a**2*d**4 - 10*a*b**3*c**2 + 2*a*b**3*c*d + 8*a*b**3*d**2 - 10*a*b**2*c**3 + 10*a*b**2*c**2*d + 28*a*b**2*c*d**2 - 28*a*b**2*d**3 + 2*a*b*c**3*d + 28*a*b*c**2*d**2 - 62*a*b*c*d**3 + 32*a*b*d**4 + 8*a*c**3*d**2 - 28*a*c**2*d**3 + 32*a*c*d**4 - 12*a*d**5 + b**4*c**2 + 4*b**4*c*d + b**4*d**2 + 2*b**3*c**3 + 30*b**3*c**2*d - 36*b**3*c*d**2 + 4*b**3*d**3 + b**2*c**4 + 30*b**2*c**3*d - 89*b**2*c**2*d**2 + 72*b**2*c*d**3 - 14*b**2*d**4 + 4*b*c**4*d - 36*b*c**3*d**2 + 72*b*c**2*d**3 - 52*b*c*d**4 + 12*b*d**5 + c**4*d**2 + 4*c**3*d**3 - 14*c**2*d**4 + 12*c*d**5 - 3*d**6)",
+    "stationary_point": "(V,W)=(t1,t2)/(2D)",
+    "minimum": "N/D",
+    "remaining_implication": "a,b,c,d>0 and D>0 and t1>0 and t2>0 imply N>=0"
+  },
+  "proof_dependencies": [
+    "d2-split-sign-2026-12-16: exact P and rotation coverage",
+    "d2-regulator-class-2026-12-16 Theorem 4: aligned-shift positivity"
+  ],
+  "sha256": {
+    "lab/process/d2-split-sign-certificates.json": "207b2d7e1aa95b74ab2bc7ff9b6ab4e40ac83c0c82216ca66a0e334afff95425",
+    "lab/process/d2-copositivity-preregistration-2026-12-16.json": "c1d0094cf076d7c445099e81179045f4c7e619ec37df7e9908e2ff10b4800283",
+    "tests/program-focus/d2_copositivity_probe.py": "7eba20da7c40d900fedd9e25c3ac16eaacb3a714866f0c59af9ac82e7c09431c"
+  }
+}
