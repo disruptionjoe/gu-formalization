@@ -1,0 +1,22 @@
+{
+  "id": "d2-zero-set-2026-12-17",
+  "basis_revision": "68e4a88bf8df4ae5008e857cf3c777830c1d3661",
+  "registered_at": "2026-12-17T16:25:22.028165+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "question": "On A, are residual zeros exactly the positive metric-multiple plus real rank-at-most-one family, and do they coincide with full coefficient zeros?",
+  "class": "Same leading reconstructed D2 coefficient on A={y00<0, spatial block positive}; family y=s eta+rho ww^T with s>0, rho real, w real, y in A. No adopted measure/regulator.",
+  "criteria": {
+    "ESTABLISHED": "Exact global equality of residual zero locus with this family, inheriting full F vanishing there and F=0 implies residual=0.",
+    "RULED OUT": "Exact residual-zero metric in A outside that family or a false full-coefficient identification.",
+    "UNDETERMINED": "No complete classification in one bounded symbolic wave; publish exact partials."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.25
+  },
+  "forecast_disclosure": "Informed by owned near-section zero classification and full-A sign; general zero locus not yet computed.",
+  "method": "Classify aligned-shift zeros from the exact polynomial/spectral form; extend using stationary conditions and Hessian/face reduction. Authenticate full coefficient vanishing from the owned global theorem, not merely scalar residual. Exact identity and planted-error controls, T1 reviews, limited Lean.",
+  "cap": "One symbolic classification wave; no sample census, new action, regulator or domain."
+}

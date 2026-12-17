@@ -1872,6 +1872,10 @@
     "d2-sign-closure-2026-12-17": {
       "description": "Is the leading D2 residual nonnegative on every metric in the owned split-preserving class A?",
       "reported_attempt_ids": []
+    },
+    "d2-zero-set-2026-12-17": {
+      "description": "On A, are residual zeros exactly the positive metric-multiple plus real rank-at-most-one family, and do they coincide with full coefficient zeros?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -9078,6 +9082,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Coefficient sign only, no physical odds."
+      }
+    },
+    {
+      "id": "d2-zero-set-2026-12-17",
+      "kind": "prospective",
+      "requirement": "d2-zero-set-2026-12-17",
+      "attempt_id": "d2-zero-set-2026-12-17",
+      "source": "lab/process/d2-zero-set-preregistration-2026-12-17.json",
+      "recorded_at": "2026-12-17T16:25:22.028165+00:00",
+      "registered_at": "2026-12-17T16:25:22.028165+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "On A, are residual zeros exactly the positive metric-multiple plus real rank-at-most-one family, and do they coincide with full coefficient zeros?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.1,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "On A, are residual zeros exactly the positive metric-multiple plus real rank-at-most-one family, and do they coincide with full coefficient zeros?",
+        "provenance": {
+          "type": "Informed by owned near-section zero classification and full-A sign; general zero locus not yet computed.",
+          "ref": "lab/process/d2-zero-set-preregistration-2026-12-17.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Fixed leading coefficient zero set only."
       }
     }
   ],
