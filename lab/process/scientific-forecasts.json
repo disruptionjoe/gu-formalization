@@ -1082,6 +1082,34 @@
       "test_granularity": "one literal C algebra-star candidate wave",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-four-particle-2026-12-18",
+      "source": "explorations/conditional-build/lc-four-particle-2026-12-18.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-four-particle-2026-12-18"
+      ],
+      "recorded_expected_delta": "Can the omitted positive number-preserving quartic block and actual vacuum/four-particle compression be authenticated exactly, without extending the old exchange exclusion?",
+      "recorded_actual_delta": "ESTABLISHED within registered coefficient class; full interacting/native-domain result UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered T2 coefficient/form substep",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "d2-kernel-feedback-2026-12-18",
+      "source": "explorations/conditional-build/d2-kernel-feedback-2026-12-18.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-kernel-feedback-2026-12-18"
+      ],
+      "recorded_expected_delta": "Is the inherited source span preserved by the tangential principal coefficients of the full connection row, and what kernel-return terms must the reduction retain?",
+      "recorded_actual_delta": "RULED OUT within registered coefficient class; full interacting/native-domain result UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered T2 coefficient/form substep",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -1899,11 +1927,15 @@
     },
     "lc-four-particle-2026-12-18": {
       "description": "Can the omitted positive number-preserving quartic block and actual vacuum/four-particle compression be authenticated exactly, without extending the old exchange exclusion?",
-      "reported_attempt_ids": []
+      "reported_attempt_ids": [
+        "lc-four-particle-2026-12-18"
+      ]
     },
     "d2-kernel-feedback-2026-12-18": {
       "description": "Is the inherited source span preserved by the tangential principal coefficients of the full connection row, and what kernel-return terms must the reduction retain?",
-      "reported_attempt_ids": []
+      "reported_attempt_ids": [
+        "d2-kernel-feedback-2026-12-18"
+      ]
     }
   },
   "entries": [
@@ -9336,12 +9368,12 @@
       "source": "lab/process/lc-four-particle-preregistration-2026-12-18.json",
       "recorded_at": "2026-12-18T20:23:01.473798+00:00",
       "registered_at": "2026-12-18T20:23:01.473798+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.035,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/lc-four-particle-2026-12-18.md",
       "statement": "Can the omitted positive number-preserving quartic block and actual vacuum/four-particle compression be authenticated exactly, without extending the old exchange exclusion?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
@@ -9372,12 +9404,12 @@
       "source": "lab/process/d2-kernel-feedback-preregistration-2026-12-18.json",
       "recorded_at": "2026-12-18T20:23:01.474015+00:00",
       "registered_at": "2026-12-18T20:23:01.474015+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.135,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-kernel-feedback-2026-12-18.md",
       "statement": "Is the inherited source span preserved by the tangential principal coefficients of the full connection row, and what kernel-return terms must the reduction retain?",
       "forecast": {
         "predicted_outcome": "RULED OUT",

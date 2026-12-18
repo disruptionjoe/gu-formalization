@@ -2,7 +2,7 @@
 
 Process only. No scientific grade, source verdict or posterior probability of GU follows. JSON is the sole editable ledger; regenerate this view.
 
-Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
+Historical inventory: **77 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
 
 | Requirement | Historical report attempts | New registered attempts | Total including undocumented/older attempts |
 |---|---:|---:|---|
@@ -163,8 +163,8 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |d2-normal-transfer-2026-12-17|0|1|UNDETERMINED|
 |d2-source-resolvent-2026-12-17|0|1|UNDETERMINED|
 |d2-source-leakage-2026-12-17|0|1|UNDETERMINED|
-|lc-four-particle-2026-12-18|0|1|UNDETERMINED|
-|d2-kernel-feedback-2026-12-18|0|1|UNDETERMINED|
+|lc-four-particle-2026-12-18|1|1|UNDETERMINED|
+|d2-kernel-feedback-2026-12-18|1|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -371,8 +371,8 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |d2-normal-transfer-2026-12-17|prospective|ESTABLISHED / 0.45|ESTABLISHED|0.485000|
 |d2-source-resolvent-2026-12-17|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
 |d2-source-leakage-2026-12-17|prospective|RULED OUT / 0.5|RULED OUT|0.395000|
-|lc-four-particle-2026-12-18|prospective|ESTABLISHED / 0.85|pending|unscored|
-|d2-kernel-feedback-2026-12-18|prospective|RULED OUT / 0.7|pending|unscored|
+|lc-four-particle-2026-12-18|prospective|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
+|d2-kernel-feedback-2026-12-18|prospective|RULED OUT / 0.7|RULED OUT|0.135000|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

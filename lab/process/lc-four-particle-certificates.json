@@ -1,0 +1,91 @@
+{
+  "outcome": "ESTABLISHED",
+  "scope": "Finite-cutoff number-preserving form and exact M1 compression only; infinite-cutoff interacting limit UNDETERMINED.",
+  "checks": [
+    "Hermitian finite matrix",
+    "vacuum column g=3/4",
+    "four-sector diagonal=15/2",
+    "four-to-six omitted=9",
+    "four-to-two omitted=3",
+    "four diagonal only two creation",
+    "independent number formula 0",
+    "independent number formula 1",
+    "independent number formula 2",
+    "independent number formula 3",
+    "independent number formula 4",
+    "positive number preserving diagonal",
+    "full Wick not positive from positive diagonal",
+    "restored Schur",
+    "restored weight",
+    "old weight",
+    "omitted block changes weight",
+    "imaginary self energy",
+    "positive factorization coefficient"
+  ],
+  "check_count": 19,
+  "M1_zero_momentum_states": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "V": [
+    [
+      "0",
+      "0",
+      "3/4",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "3/2",
+      "3",
+      "9/4",
+      "0"
+    ],
+    [
+      "3/4",
+      "3",
+      "15/2",
+      "9",
+      "9/2"
+    ],
+    [
+      "0",
+      "9/4",
+      "9",
+      "18",
+      "18"
+    ],
+    [
+      "0",
+      "0",
+      "9/2",
+      "18",
+      "33"
+    ]
+  ],
+  "four_particle_block": "P4 V P4=(3/2) integral (q_minus^2)^dagger q_minus^2 on H4",
+  "restored_weight": "9/2132",
+  "old_exchange_weight": "9/272",
+  "omitted_4_to_6": "9",
+  "omitted_4_to_2": "3",
+  "probe_sha256": "5e7b73fe6e593292d9e4f322423dba696091cb72b9555e9cbedbc51dcc182be7"
+}

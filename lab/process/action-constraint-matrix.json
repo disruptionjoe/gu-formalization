@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "artifact": "ACTION_CONSTRAINT_MATRIX",
   "version": "v1-seed",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "action_class_ref": "lab/process/action-class.json",
@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 261,
+      "runs": 262,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 407,
+    "count": 409,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10516,5 +10516,17 @@
     "tier": "T2",
     "actual_delta": "RULED OUT V1 source-span invariance at two fixed native normals; six longitudinal kernel directions excited. Projected source span preserved at this order. Full coupled closure UNDETERMINED.",
     "effect": "B406->407, LB260->261; LC407 next. Bets unchanged; no scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
+  },
+  "lc_four_particle_2026_12_18": {
+    "evidence": "explorations/conditional-build/lc-four-particle-2026-12-18.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED finite-cutoff positive four-particle interaction and changed source weight; full interacting limit UNDETERMINED.",
+    "effect": "Scientific cells, intersections, shrinkage, SOURCE, grade, ledger verdict, cap, priority and physical choices unchanged."
+  },
+  "d2_kernel_feedback_2026_12_18": {
+    "evidence": "explorations/conditional-build/d2-kernel-feedback-2026-12-18.md",
+    "tier": "T2",
+    "actual_delta": "RULED OUT fixed source-sector tangential preservation; nonzero isolated derivative and algebraic kernel return. Full covariant reduced system UNDETERMINED.",
+    "effect": "Scientific cells, intersections, shrinkage, SOURCE, grade, ledger verdict, cap, priority and physical choices unchanged."
   }
 }

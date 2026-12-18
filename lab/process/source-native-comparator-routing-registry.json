@@ -1078,6 +1078,14 @@
     {
       "path": "explorations/conditional-build/d2-source-leakage-2026-12-17.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-four-particle-2026-12-18.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
+    },
+    {
+      "path": "explorations/conditional-build/d2-kernel-feedback-2026-12-18.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

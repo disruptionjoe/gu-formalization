@@ -1,0 +1,866 @@
+{
+  "outcome": "RULED OUT",
+  "basis_revision": "4c01e08d8b9a1d68098d91c651b2910a66b40a68",
+  "metric": [
+    "-1/2",
+    "3",
+    "5",
+    "7",
+    "2",
+    "6",
+    "12",
+    "-4",
+    "-4/3",
+    "-4/5",
+    "-4/7",
+    "2/15",
+    "2/21",
+    "2/35"
+  ],
+  "normal_component": "-1/2",
+  "controls": [
+    {
+      "direction": 1,
+      "raw_enlarged_rank": 21,
+      "projected_enlarged_rank": 15,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 2,
+      "raw_enlarged_rank": 21,
+      "projected_enlarged_rank": 15,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 3,
+      "raw_enlarged_rank": 21,
+      "projected_enlarged_rank": 15,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 4,
+      "raw_enlarged_rank": 18,
+      "projected_enlarged_rank": 12,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 5,
+      "raw_enlarged_rank": 18,
+      "projected_enlarged_rank": 12,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 6,
+      "raw_enlarged_rank": 18,
+      "projected_enlarged_rank": 12,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 7,
+      "raw_enlarged_rank": 18,
+      "projected_enlarged_rank": 12,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 8,
+      "raw_enlarged_rank": 21,
+      "projected_enlarged_rank": 15,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 9,
+      "raw_enlarged_rank": 21,
+      "projected_enlarged_rank": 15,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 10,
+      "raw_enlarged_rank": 21,
+      "projected_enlarged_rank": 15,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 11,
+      "raw_enlarged_rank": 18,
+      "projected_enlarged_rank": 12,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 12,
+      "raw_enlarged_rank": 18,
+      "projected_enlarged_rank": 12,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    },
+    {
+      "direction": 13,
+      "raw_enlarged_rank": 18,
+      "projected_enlarged_rank": 12,
+      "derivative_return_rank": 6,
+      "source_plus_return_rank": 18
+    }
+  ],
+  "witnesses": [
+    {
+      "direction": 1,
+      "input_index": 14,
+      "input": [
+        [
+          1,
+          256,
+          "-1/16"
+        ],
+        [
+          8,
+          2,
+          "1/36"
+        ]
+      ],
+      "output": [
+        [
+          1,
+          258,
+          "-11/288"
+        ],
+        [
+          2,
+          260,
+          "-11/288"
+        ],
+        [
+          3,
+          264,
+          "-11/288"
+        ],
+        [
+          4,
+          272,
+          "-11/288"
+        ],
+        [
+          5,
+          288,
+          "-11/288"
+        ],
+        [
+          6,
+          320,
+          "-11/288"
+        ],
+        [
+          7,
+          384,
+          "-11/288"
+        ],
+        [
+          9,
+          768,
+          "11/288"
+        ],
+        [
+          10,
+          1280,
+          "11/288"
+        ],
+        [
+          11,
+          2304,
+          "11/288"
+        ],
+        [
+          12,
+          4352,
+          "11/288"
+        ],
+        [
+          13,
+          8448,
+          "11/288"
+        ]
+      ],
+      "annihilator": [
+        [
+          1,
+          258,
+          "1"
+        ]
+      ],
+      "value": "-11/288",
+      "kernel": [],
+      "derivative_return": []
+    },
+    {
+      "direction": 2,
+      "input_index": 15,
+      "input": [
+        [
+          1,
+          512,
+          "-3/16"
+        ],
+        [
+          2,
+          256,
+          "-1/16"
+        ],
+        [
+          8,
+          4,
+          "1/60"
+        ],
+        [
+          9,
+          2,
+          "1/20"
+        ]
+      ],
+      "output": [
+        [
+          1,
+          258,
+          "-11/480"
+        ],
+        [
+          2,
+          260,
+          "-11/480"
+        ],
+        [
+          3,
+          264,
+          "-11/480"
+        ],
+        [
+          4,
+          272,
+          "-11/480"
+        ],
+        [
+          5,
+          288,
+          "-11/480"
+        ],
+        [
+          6,
+          320,
+          "-11/480"
+        ],
+        [
+          7,
+          384,
+          "-11/480"
+        ],
+        [
+          9,
+          768,
+          "11/480"
+        ],
+        [
+          10,
+          1280,
+          "11/480"
+        ],
+        [
+          11,
+          2304,
+          "11/480"
+        ],
+        [
+          12,
+          4352,
+          "11/480"
+        ],
+        [
+          13,
+          8448,
+          "11/480"
+        ]
+      ],
+      "annihilator": [
+        [
+          1,
+          258,
+          "1"
+        ]
+      ],
+      "value": "-11/480",
+      "kernel": [],
+      "derivative_return": []
+    },
+    {
+      "direction": 3,
+      "input_index": 16,
+      "input": [
+        [
+          1,
+          1024,
+          "-5/16"
+        ],
+        [
+          3,
+          256,
+          "-1/16"
+        ],
+        [
+          8,
+          8,
+          "1/84"
+        ],
+        [
+          10,
+          2,
+          "5/84"
+        ]
+      ],
+      "output": [
+        [
+          1,
+          258,
+          "-11/672"
+        ],
+        [
+          2,
+          260,
+          "-11/672"
+        ],
+        [
+          3,
+          264,
+          "-11/672"
+        ],
+        [
+          4,
+          272,
+          "-11/672"
+        ],
+        [
+          5,
+          288,
+          "-11/672"
+        ],
+        [
+          6,
+          320,
+          "-11/672"
+        ],
+        [
+          7,
+          384,
+          "-11/672"
+        ],
+        [
+          9,
+          768,
+          "11/672"
+        ],
+        [
+          10,
+          1280,
+          "11/672"
+        ],
+        [
+          11,
+          2304,
+          "11/672"
+        ],
+        [
+          12,
+          4352,
+          "11/672"
+        ],
+        [
+          13,
+          8448,
+          "11/672"
+        ]
+      ],
+      "annihilator": [
+        [
+          1,
+          258,
+          "1"
+        ]
+      ],
+      "value": "-11/672",
+      "kernel": [],
+      "derivative_return": []
+    },
+    {
+      "direction": 8,
+      "input_index": 14,
+      "input": [
+        [
+          1,
+          256,
+          "-1/16"
+        ],
+        [
+          8,
+          2,
+          "1/36"
+        ]
+      ],
+      "output": [
+        [
+          2,
+          6,
+          "11/288"
+        ],
+        [
+          3,
+          10,
+          "11/288"
+        ],
+        [
+          4,
+          18,
+          "11/288"
+        ],
+        [
+          5,
+          34,
+          "11/288"
+        ],
+        [
+          6,
+          66,
+          "11/288"
+        ],
+        [
+          7,
+          130,
+          "11/288"
+        ],
+        [
+          8,
+          258,
+          "11/288"
+        ],
+        [
+          9,
+          514,
+          "11/288"
+        ],
+        [
+          10,
+          1026,
+          "11/288"
+        ],
+        [
+          11,
+          2050,
+          "11/288"
+        ],
+        [
+          12,
+          4098,
+          "11/288"
+        ],
+        [
+          13,
+          8194,
+          "11/288"
+        ]
+      ],
+      "annihilator": [
+        [
+          2,
+          6,
+          "1"
+        ]
+      ],
+      "value": "11/288",
+      "kernel": [],
+      "derivative_return": []
+    },
+    {
+      "direction": 9,
+      "input_index": 15,
+      "input": [
+        [
+          1,
+          512,
+          "-3/16"
+        ],
+        [
+          2,
+          256,
+          "-1/16"
+        ],
+        [
+          8,
+          4,
+          "1/60"
+        ],
+        [
+          9,
+          2,
+          "1/20"
+        ]
+      ],
+      "output": [
+        [
+          2,
+          6,
+          "11/96"
+        ],
+        [
+          3,
+          10,
+          "11/96"
+        ],
+        [
+          4,
+          18,
+          "11/96"
+        ],
+        [
+          5,
+          34,
+          "11/96"
+        ],
+        [
+          6,
+          66,
+          "11/96"
+        ],
+        [
+          7,
+          130,
+          "11/96"
+        ],
+        [
+          8,
+          258,
+          "11/96"
+        ],
+        [
+          9,
+          514,
+          "11/96"
+        ],
+        [
+          10,
+          1026,
+          "11/96"
+        ],
+        [
+          11,
+          2050,
+          "11/96"
+        ],
+        [
+          12,
+          4098,
+          "11/96"
+        ],
+        [
+          13,
+          8194,
+          "11/96"
+        ]
+      ],
+      "annihilator": [
+        [
+          2,
+          6,
+          "1"
+        ]
+      ],
+      "value": "11/96",
+      "kernel": [],
+      "derivative_return": []
+    },
+    {
+      "direction": 10,
+      "input_index": 16,
+      "input": [
+        [
+          1,
+          1024,
+          "-5/16"
+        ],
+        [
+          3,
+          256,
+          "-1/16"
+        ],
+        [
+          8,
+          8,
+          "1/84"
+        ],
+        [
+          10,
+          2,
+          "5/84"
+        ]
+      ],
+      "output": [
+        [
+          2,
+          6,
+          "55/288"
+        ],
+        [
+          3,
+          10,
+          "55/288"
+        ],
+        [
+          4,
+          18,
+          "55/288"
+        ],
+        [
+          5,
+          34,
+          "55/288"
+        ],
+        [
+          6,
+          66,
+          "55/288"
+        ],
+        [
+          7,
+          130,
+          "55/288"
+        ],
+        [
+          8,
+          258,
+          "55/288"
+        ],
+        [
+          9,
+          514,
+          "55/288"
+        ],
+        [
+          10,
+          1026,
+          "55/288"
+        ],
+        [
+          11,
+          2050,
+          "55/288"
+        ],
+        [
+          12,
+          4098,
+          "55/288"
+        ],
+        [
+          13,
+          8194,
+          "55/288"
+        ]
+      ],
+      "annihilator": [
+        [
+          2,
+          6,
+          "1"
+        ]
+      ],
+      "value": "55/288",
+      "kernel": [],
+      "derivative_return": []
+    }
+  ],
+  "algebraic_return_rank": 6,
+  "source_plus_algebraic_return_rank": 18,
+  "algebraic_returns": [
+    {
+      "input_index": 4,
+      "output": [
+        [
+          1,
+          257,
+          "57/2"
+        ],
+        [
+          8,
+          3,
+          "41/3"
+        ]
+      ]
+    },
+    {
+      "input_index": 5,
+      "output": [
+        [
+          1,
+          513,
+          "171/2"
+        ],
+        [
+          2,
+          257,
+          "57/2"
+        ],
+        [
+          8,
+          5,
+          "41/5"
+        ],
+        [
+          9,
+          3,
+          "123/5"
+        ]
+      ]
+    },
+    {
+      "input_index": 6,
+      "output": [
+        [
+          1,
+          1025,
+          "285/2"
+        ],
+        [
+          3,
+          257,
+          "57/2"
+        ],
+        [
+          8,
+          9,
+          "41/7"
+        ],
+        [
+          10,
+          3,
+          "205/7"
+        ]
+      ]
+    },
+    {
+      "input_index": 7,
+      "output": [
+        [
+          2,
+          513,
+          "171/2"
+        ],
+        [
+          9,
+          5,
+          "369/25"
+        ]
+      ]
+    },
+    {
+      "input_index": 8,
+      "output": [
+        [
+          2,
+          1025,
+          "285/2"
+        ],
+        [
+          3,
+          513,
+          "171/2"
+        ],
+        [
+          9,
+          9,
+          "369/35"
+        ],
+        [
+          10,
+          5,
+          "123/7"
+        ]
+      ]
+    },
+    {
+      "input_index": 9,
+      "output": [
+        [
+          3,
+          1025,
+          "285/2"
+        ],
+        [
+          10,
+          9,
+          "615/49"
+        ]
+      ]
+    }
+  ],
+  "checks": [
+    "source span rank12",
+    "independent normal coefficient 0",
+    "independent normal coefficient 1",
+    "independent normal coefficient 2",
+    "independent normal coefficient 3",
+    "independent normal coefficient 4",
+    "independent normal coefficient 5",
+    "independent normal coefficient 6",
+    "independent normal coefficient 7",
+    "independent normal coefficient 8",
+    "independent normal coefficient 9",
+    "independent normal coefficient 10",
+    "independent normal coefficient 11",
+    "independent normal coefficient 12",
+    "independent normal coefficient 13",
+    "independent normal coefficient 14",
+    "independent normal coefficient 15",
+    "independent normal coefficient 16",
+    "independent normal coefficient 17",
+    "independent normal coefficient 18",
+    "independent normal coefficient 19",
+    "kernel rank6",
+    "normal derivative return zero",
+    "annihilator direction 1",
+    "annihilator direction 2",
+    "annihilator direction 3",
+    "annihilator direction 8",
+    "annihilator direction 9",
+    "annihilator direction 10",
+    "normal input is longitudinal",
+    "parallel exterior derivative zero 0",
+    "parallel exterior derivative zero 1",
+    "parallel exterior derivative zero 2",
+    "parallel exterior derivative zero 3",
+    "parallel exterior derivative zero 4",
+    "parallel exterior derivative zero 5",
+    "parallel exterior derivative zero 6",
+    "parallel exterior derivative zero 7",
+    "parallel exterior derivative zero 8",
+    "parallel exterior derivative zero 9",
+    "parallel exterior derivative zero 10",
+    "parallel exterior derivative zero 11",
+    "parallel exterior derivative zero 12",
+    "parallel exterior derivative zero 13",
+    "nonconstant K term indispensable"
+  ],
+  "check_count": 45,
+  "dependencies": {
+    "tests/program-focus/d2_source_leakage_probe.py": "405fef0b159c1e7dde76af744a44c40f22887b5fb398b9b0c5efcb4cfef5f0b2",
+    "tests/program-focus/d2_normal_transfer_probe.py": "50af0e61ba597edf58e6e2af86cfe092ec3ad95b29351a83af0c972d0f074031",
+    "tests/program-focus/d2_fourth_normal_probe.py": "6d2807f35e1293ea0f3ab294b8c1c6aaa5fc834e5804a4417693e4640d0839a9",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "lab/process/d2-kernel-feedback-preregistration-2026-12-18.json": "bcc64001436adf6bd9d4d322d66b35738f6eb1e8d19132d35721238af3c80ad7",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d"
+  },
+  "probe_sha256": "0e8fab1b14c72e9e6ce890841025dc29afd0119ac2c01d492ca79e8563382333",
+  "ceiling": "Fixed point and independent V-valued amplitudes. Isolated kernel-return summands, not complete reduced symbol or action-domain closure. Covariant derivatives of K retained symbolically."
+}
