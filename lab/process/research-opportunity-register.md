@@ -201,3 +201,13 @@ Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-g
 ## 2026-12-16 — ROR-39 finite dispatch consumed
 
 [Generator/pairing audit](generator-pairing-audit-assessment-2026-12-16.md): E2 already owns L=diag(A,-A-dagger), its neutral current and the positive-graph transport criterion. Its invariant coordinate halves are null; finite existence is not a new discovery. The cheap audit is consumed. ROR-39 remains UNDETERMINED for a same-action coupled-domain/current/reduction realization; revisit only when that object changes. No new opportunity ID or priority change.
+
+## 2026-12-17 — Hawking–Page comparator extraction
+
+[Assessment and exact reference controls](hawking-page-assessment-2026-12-17.md), basis `5d7883bd9e44ed710515024bca0561917a4aa6f7`. Native hypotheses UNDETERMINED. These pointers add no priority, scientific slot or construction authority.
+
+| ID | Opportunity / lane owner | Impact / difficulty | Disposition and trigger |
+| --- | --- | --- | --- |
+| ROR-42 | Coupled regularity at a partial-response pole / LB-CLASS U01 | High / finite control complete; local medium, domain high | Attach existing source-span leakage continuation. Full claim requires actual lower blocks, fibre integration and common domain; a partial inverse pole alone does not decide it. |
+| ROR-43 | W2 branch action ordering / LB-CLASS existing fold proposal | Medium / bounded after multiplier authentication | Attach December14 action-coefficient proposal; no repeat fold test. Needs actual reduced action/Euler multiplier and common boundary normalization; not thermal preference. |
+| ROR-44 | Same-action thermal holonomy comparison / LB-CLASS state bridge | Conditional high / high, currently untyped | Park behind native thermal functional, evolution, holonomy, moment domain and controlled limit. Reuse ROR-22/23; no compactification or datum adopted. |

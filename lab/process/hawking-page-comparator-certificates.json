@@ -1,0 +1,45 @@
+{
+  "scope": "T3 exact reference controls only; no native thermal or full D2 result",
+  "basis_commit": "5d7883bd9e44ed710515024bca0561917a4aa6f7",
+  "checks": [
+    "hidden_stationarity",
+    "quartic_correction",
+    "positive_hidden_downward",
+    "negative_hidden_upward",
+    "no_coupling_no_shift",
+    "stationary_polynomial",
+    "birth_stationarity",
+    "birth_hessian",
+    "birth_value_not_equal_to_origin",
+    "coexistence_stationarity",
+    "coexistence_equal_values",
+    "coexistence_nonzero_hessian",
+    "origin_still_stable_at_coexistence",
+    "origin_hessian_loss",
+    "source_pair_square",
+    "source_pair_indefinite_skew",
+    "connection_determinant",
+    "effective_block",
+    "full_determinant",
+    "schur_identity_away_from_pole",
+    "connection_singular_at_test_point",
+    "full_regular_at_same_point",
+    "coupled_solution_finite",
+    "connection_regular_at_full_zero",
+    "full_zero_away_from_connection_pole",
+    "decoupled_pole_remains_full_zero"
+  ],
+  "checks_passed": 26,
+  "elimination": "quartic c-g^2/d; sign requires d>0",
+  "reference_events": {
+    "pair_birth": "a=1/3",
+    "equal_potential": "a=1/4",
+    "origin_hessian_loss": "a=0"
+  },
+  "pencil": {
+    "connection_det": "k^2-4*q*z^2",
+    "full_det": "A*(k^2-4*q*z^2)-4*q*k*H*z^6",
+    "at_connection_pole": "full_det=-8 for q=1,k=2,z=1,H=1, every A"
+  },
+  "native_ceiling": "D2 metric row is fibre integrated, lower terms/domain unclosed. H=0 invalidates the nondegenerate source-pair interpretation; no null-Gram determinant inference."
+}

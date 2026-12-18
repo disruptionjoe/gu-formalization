@@ -1070,6 +1070,10 @@
     {
       "path": "explorations/conditional-build/d2-source-resolvent-2026-12-17.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "lab/process/hawking-page-assessment-2026-12-17.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
