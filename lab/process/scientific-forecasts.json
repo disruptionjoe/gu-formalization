@@ -1896,6 +1896,14 @@
     "d2-source-leakage-2026-12-17": {
       "description": "Does the actual leading own-wedge background multiplication V1 preserve the native source span on the fixed diagonal fibre point for both declared base normals?",
       "reported_attempt_ids": []
+    },
+    "lc-four-particle-2026-12-18": {
+      "description": "Can the omitted positive number-preserving quartic block and actual vacuum/four-particle compression be authenticated exactly, without extending the old exchange exclusion?",
+      "reported_attempt_ids": []
+    },
+    "d2-kernel-feedback-2026-12-18": {
+      "description": "Is the inherited source span preserved by the tangential principal coefficients of the full connection row, and what kernel-return terms must the reduction retain?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -9318,6 +9326,78 @@
         },
         "timing": "pre-execution",
         "odds_scope": "First background multiplication coefficient in fixed native class only."
+      }
+    },
+    {
+      "id": "lc-four-particle-2026-12-18",
+      "kind": "prospective",
+      "requirement": "lc-four-particle-2026-12-18",
+      "attempt_id": "lc-four-particle-2026-12-18",
+      "source": "lab/process/lc-four-particle-preregistration-2026-12-18.json",
+      "recorded_at": "2026-12-18T20:23:01.473798+00:00",
+      "registered_at": "2026-12-18T20:23:01.473798+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Can the omitted positive number-preserving quartic block and actual vacuum/four-particle compression be authenticated exactly, without extending the old exchange exclusion?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the omitted positive number-preserving quartic block and actual vacuum/four-particle compression be authenticated exactly, without extending the old exchange exclusion?",
+        "provenance": {
+          "type": "Verification-informed after owner/formula inspection, before exact calculation; not blind physics odds.",
+          "ref": "lab/process/lc-four-particle-preregistration-2026-12-18.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Existing SPECULATIVE strict-cone real scalar Wick quartic on normalized Haar T2; finite cutoff M and explicit M1 zero-momentum sector."
+      }
+    },
+    {
+      "id": "d2-kernel-feedback-2026-12-18",
+      "kind": "prospective",
+      "requirement": "d2-kernel-feedback-2026-12-18",
+      "attempt_id": "d2-kernel-feedback-2026-12-18",
+      "source": "lab/process/d2-kernel-feedback-preregistration-2026-12-18.json",
+      "recorded_at": "2026-12-18T20:23:01.474015+00:00",
+      "registered_at": "2026-12-18T20:23:01.474015+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is the inherited source span preserved by the tangential principal coefficients of the full connection row, and what kernel-return terms must the reduction retain?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.7,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is the inherited source span preserved by the tangential principal coefficients of the full connection row, and what kernel-return terms must the reduction retain?",
+        "provenance": {
+          "type": "Verification-informed after owner/formula inspection, before exact calculation; not blind physics odds.",
+          "ref": "lab/process/d2-kernel-feedback-preregistration-2026-12-18.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same D2 native constant-base geometry at y=diag(-2,3,5,7), n=dx0; all ten source amplitudes. Independent V-valued connection amplitudes; actual normal-kernel algebraic substitution, transport retained symbolically."
       }
     }
   ],

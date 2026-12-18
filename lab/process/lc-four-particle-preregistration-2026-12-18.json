@@ -1,0 +1,22 @@
+{
+  "id": "lc-four-particle-2026-12-18",
+  "basis_revision": "4c01e08d8b9a1d68098d91c651b2910a66b40a68",
+  "registered_at": "2026-12-18T20:23:01.473798+00:00",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Can the omitted positive number-preserving quartic block and actual vacuum/four-particle compression be authenticated exactly, without extending the old exchange exclusion?",
+  "criteria": {
+    "ESTABLISHED": "Positive number-preserving form and exact finite compression/omitted-channel controls.",
+    "RULED OUT": "Exact counterexample to the claimed positive block or compression.",
+    "UNDETERMINED": "Typing or proof unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Verification-informed after owner/formula inspection, before exact calculation; not blind physics odds.",
+  "controls": "Exact rational/symbolic computation, independent normalization or normal-symbol comparison, countercontrols and deterministic replay.",
+  "cap": "One bounded coefficient/form step; no new action, state, norm, domain or boundary adopted.",
+  "class": "Existing SPECULATIVE strict-cone real scalar Wick quartic on normalized Haar T2; finite cutoff M and explicit M1 zero-momentum sector."
+}

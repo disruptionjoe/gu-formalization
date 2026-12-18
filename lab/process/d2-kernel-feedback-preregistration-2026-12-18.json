@@ -1,0 +1,22 @@
+{
+  "id": "d2-kernel-feedback-2026-12-18",
+  "basis_revision": "4c01e08d8b9a1d68098d91c651b2910a66b40a68",
+  "registered_at": "2026-12-18T20:23:01.474015+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Is the inherited source span preserved by the tangential principal coefficients of the full connection row, and what kernel-return terms must the reduction retain?",
+  "criteria": {
+    "ESTABLISHED": "All tangential principal outputs lie in V and exact kernel return is typed.",
+    "RULED OUT": "Explicit tangential principal output outside V; kernel feedback still computed and scoped.",
+    "UNDETERMINED": "Coefficient typing or decisive calculation unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.15,
+    "RULED OUT": 0.7,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification-informed after owner/formula inspection, before exact calculation; not blind physics odds.",
+  "controls": "Exact rational/symbolic computation, independent normalization or normal-symbol comparison, countercontrols and deterministic replay.",
+  "cap": "One bounded coefficient/form step; no new action, state, norm, domain or boundary adopted.",
+  "class": "Same D2 native constant-base geometry at y=diag(-2,3,5,7), n=dx0; all ten source amplitudes. Independent V-valued connection amplitudes; actual normal-kernel algebraic substitution, transport retained symbolically."
+}
