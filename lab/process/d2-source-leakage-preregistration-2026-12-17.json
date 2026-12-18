@@ -1,0 +1,23 @@
+{
+  "id": "d2-source-leakage-2026-12-17",
+  "basis_revision": "1d8decf3b633c1f80f0f1aa94c7d2d44c2b8eed1",
+  "registered_at": "2026-12-18T04:29:11.674734+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the actual leading own-wedge background multiplication V1 preserve the native source span on the fixed diagonal fibre point for both declared base normals?",
+  "class": "D2 own-wedge zero-matter germ, primitive compatible geometry, y=diag(-2,3,5,7), base eta, n=e0 or e1, all ten basic metric amplitudes. V1 is coefficient of h in actual background multiplication, not full covariant operator.",
+  "criteria": {
+    "ESTABLISHED": "Exact inclusion V1 V subset V on both declared spans.",
+    "RULED OUT": "Exact native source-span vector with V1 output outside V, witnessed by rank or annihilator.",
+    "UNDETERMINED": "V1 or source typing cannot be authenticated, or bounded exact computation incomplete."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.35,
+    "RULED OUT": 0.5,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification-informed by owner and formula inspection; no computation of V1 inclusion before registration. Not a blind physics forecast.",
+  "controls": "Full ordered wedge/Hodge implementation, independent lower derivative sign controls; all ten amplitudes, timelike/spacelike base normals, zero-source section control.",
+  "method": "T1 coefficients21/4 base plus trace,15/4 traceless fibre; ordered cubic derivative; exact rational span test; preserve full output before projection.",
+  "cap": "One coefficient wave. No full inverse, new action, regulator, boundary or physical datum."
+}

@@ -162,6 +162,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |lc-connection-merge-2026-12-17|0|1|UNDETERMINED|
 |d2-normal-transfer-2026-12-17|0|1|UNDETERMINED|
 |d2-source-resolvent-2026-12-17|0|1|UNDETERMINED|
+|d2-source-leakage-2026-12-17|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -367,6 +368,7 @@ Historical inventory: **75 committed report attempts**, December1–3 at `7dfd60
 |lc-connection-merge-2026-12-17|prospective|RULED OUT / 0.65|RULED OUT|0.195000|
 |d2-normal-transfer-2026-12-17|prospective|ESTABLISHED / 0.45|ESTABLISHED|0.485000|
 |d2-source-resolvent-2026-12-17|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.105000|
+|d2-source-leakage-2026-12-17|prospective|RULED OUT / 0.5|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
