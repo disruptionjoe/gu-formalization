@@ -1074,6 +1074,10 @@
     {
       "path": "lab/process/hawking-page-assessment-2026-12-17.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-source-leakage-2026-12-17.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

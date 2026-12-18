@@ -1,0 +1,1000 @@
+{
+  "outcome": "RULED OUT",
+  "basis_revision": "1d8decf3b633c1f80f0f1aa94c7d2d44c2b8eed1",
+  "claim": "V1 preservation on the two declared native source spans",
+  "controls": [
+    {
+      "label": "timelike",
+      "metric": [
+        "-1/2",
+        "3",
+        "5",
+        "7",
+        "2",
+        "6",
+        "12",
+        "-4",
+        "-4/3",
+        "-4/5",
+        "-4/7",
+        "2/15",
+        "2/21",
+        "2/35"
+      ],
+      "source_rank": 6,
+      "span_rank": 12,
+      "span_plus_V1_rank": 18,
+      "leaking_inputs": 6,
+      "kernel_leakage_rank": 6,
+      "compressed_span_rank": 12,
+      "compressed_even_multiplier": -82,
+      "compressed_odd_multiplier": -204,
+      "witnesses": [
+        {
+          "input_index": 4,
+          "input_kind": "b",
+          "metric_amplitude": [
+            1,
+            1
+          ],
+          "annihilator": [
+            {
+              "leg": 0,
+              "blade": 258,
+              "coefficient": "1"
+            }
+          ],
+          "value": "1/16",
+          "input": [
+            {
+              "leg": 1,
+              "blade": 257,
+              "coefficient": "-1/16"
+            },
+            {
+              "leg": 8,
+              "blade": 3,
+              "coefficient": "1/36"
+            }
+          ],
+          "output": [
+            {
+              "leg": 8,
+              "blade": 3,
+              "coefficient": "-41/18"
+            },
+            {
+              "leg": 0,
+              "blade": 258,
+              "coefficient": "1/16"
+            },
+            {
+              "leg": 1,
+              "blade": 257,
+              "coefficient": "41/8"
+            }
+          ]
+        },
+        {
+          "input_index": 5,
+          "input_kind": "b",
+          "metric_amplitude": [
+            1,
+            2
+          ],
+          "annihilator": [
+            {
+              "leg": 0,
+              "blade": 260,
+              "coefficient": "1"
+            }
+          ],
+          "value": "3/80",
+          "input": [
+            {
+              "leg": 1,
+              "blade": 513,
+              "coefficient": "-3/16"
+            },
+            {
+              "leg": 2,
+              "blade": 257,
+              "coefficient": "-1/16"
+            },
+            {
+              "leg": 8,
+              "blade": 5,
+              "coefficient": "1/60"
+            },
+            {
+              "leg": 9,
+              "blade": 3,
+              "coefficient": "1/20"
+            }
+          ],
+          "output": [
+            {
+              "leg": 9,
+              "blade": 3,
+              "coefficient": "-41/10"
+            },
+            {
+              "leg": 0,
+              "blade": 514,
+              "coefficient": "3/16"
+            },
+            {
+              "leg": 8,
+              "blade": 5,
+              "coefficient": "-41/30"
+            },
+            {
+              "leg": 0,
+              "blade": 260,
+              "coefficient": "3/80"
+            },
+            {
+              "leg": 2,
+              "blade": 257,
+              "coefficient": "41/8"
+            },
+            {
+              "leg": 1,
+              "blade": 513,
+              "coefficient": "123/8"
+            }
+          ]
+        }
+      ],
+      "all_image": [
+        {
+          "input_index": 0,
+          "output": []
+        },
+        {
+          "input_index": 1,
+          "output": []
+        },
+        {
+          "input_index": 2,
+          "output": []
+        },
+        {
+          "input_index": 3,
+          "output": []
+        },
+        {
+          "input_index": 4,
+          "output": [
+            [
+              0,
+              258,
+              "1/16"
+            ],
+            [
+              1,
+              257,
+              "41/8"
+            ],
+            [
+              8,
+              3,
+              "-41/18"
+            ]
+          ]
+        },
+        {
+          "input_index": 5,
+          "output": [
+            [
+              0,
+              260,
+              "3/80"
+            ],
+            [
+              0,
+              514,
+              "3/16"
+            ],
+            [
+              1,
+              513,
+              "123/8"
+            ],
+            [
+              2,
+              257,
+              "41/8"
+            ],
+            [
+              8,
+              5,
+              "-41/30"
+            ],
+            [
+              9,
+              3,
+              "-41/10"
+            ]
+          ]
+        },
+        {
+          "input_index": 6,
+          "output": [
+            [
+              0,
+              264,
+              "3/112"
+            ],
+            [
+              0,
+              1026,
+              "5/16"
+            ],
+            [
+              1,
+              1025,
+              "205/8"
+            ],
+            [
+              3,
+              257,
+              "41/8"
+            ],
+            [
+              8,
+              9,
+              "-41/42"
+            ],
+            [
+              10,
+              3,
+              "-205/42"
+            ]
+          ]
+        },
+        {
+          "input_index": 7,
+          "output": [
+            [
+              0,
+              516,
+              "9/80"
+            ],
+            [
+              2,
+              513,
+              "123/8"
+            ],
+            [
+              9,
+              5,
+              "-123/50"
+            ]
+          ]
+        },
+        {
+          "input_index": 8,
+          "output": [
+            [
+              0,
+              520,
+              "9/112"
+            ],
+            [
+              0,
+              1028,
+              "3/16"
+            ],
+            [
+              2,
+              1025,
+              "205/8"
+            ],
+            [
+              3,
+              513,
+              "123/8"
+            ],
+            [
+              9,
+              9,
+              "-123/70"
+            ],
+            [
+              10,
+              5,
+              "-41/14"
+            ]
+          ]
+        },
+        {
+          "input_index": 9,
+          "output": [
+            [
+              0,
+              1032,
+              "15/112"
+            ],
+            [
+              3,
+              1025,
+              "205/8"
+            ],
+            [
+              10,
+              9,
+              "-205/98"
+            ]
+          ]
+        },
+        {
+          "input_index": 10,
+          "output": []
+        },
+        {
+          "input_index": 11,
+          "output": []
+        },
+        {
+          "input_index": 12,
+          "output": []
+        },
+        {
+          "input_index": 13,
+          "output": []
+        },
+        {
+          "input_index": 14,
+          "output": [
+            [
+              1,
+              256,
+              "51/4"
+            ],
+            [
+              8,
+              2,
+              "-17/3"
+            ]
+          ]
+        },
+        {
+          "input_index": 15,
+          "output": [
+            [
+              1,
+              512,
+              "153/4"
+            ],
+            [
+              2,
+              256,
+              "51/4"
+            ],
+            [
+              8,
+              4,
+              "-17/5"
+            ],
+            [
+              9,
+              2,
+              "-51/5"
+            ]
+          ]
+        },
+        {
+          "input_index": 16,
+          "output": [
+            [
+              1,
+              1024,
+              "255/4"
+            ],
+            [
+              3,
+              256,
+              "51/4"
+            ],
+            [
+              8,
+              8,
+              "-17/7"
+            ],
+            [
+              10,
+              2,
+              "-85/7"
+            ]
+          ]
+        },
+        {
+          "input_index": 17,
+          "output": [
+            [
+              2,
+              512,
+              "153/4"
+            ],
+            [
+              9,
+              4,
+              "-153/25"
+            ]
+          ]
+        },
+        {
+          "input_index": 18,
+          "output": [
+            [
+              2,
+              1024,
+              "255/4"
+            ],
+            [
+              3,
+              512,
+              "153/4"
+            ],
+            [
+              9,
+              8,
+              "-153/35"
+            ],
+            [
+              10,
+              4,
+              "-51/7"
+            ]
+          ]
+        },
+        {
+          "input_index": 19,
+          "output": [
+            [
+              3,
+              1024,
+              "255/4"
+            ],
+            [
+              10,
+              8,
+              "-255/49"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "spacelike",
+      "metric": [
+        "1/3",
+        "-2",
+        "5",
+        "7",
+        "2",
+        "6",
+        "12",
+        "-4",
+        "-3",
+        "6/5",
+        "6/7",
+        "-1/5",
+        "-1/7",
+        "2/35"
+      ],
+      "source_rank": 6,
+      "span_rank": 12,
+      "span_plus_V1_rank": 18,
+      "leaking_inputs": 6,
+      "kernel_leakage_rank": 6,
+      "compressed_span_rank": 12,
+      "compressed_even_multiplier": -82,
+      "compressed_odd_multiplier": -204,
+      "witnesses": [
+        {
+          "input_index": 0,
+          "input_kind": "b",
+          "metric_amplitude": [
+            0,
+            0
+          ],
+          "annihilator": [
+            {
+              "leg": 0,
+              "blade": 258,
+              "coefficient": "1"
+            }
+          ],
+          "value": "1/24",
+          "input": [
+            {
+              "leg": 1,
+              "blade": 257,
+              "coefficient": "-1/24"
+            },
+            {
+              "leg": 8,
+              "blade": 3,
+              "coefficient": "-1/16"
+            }
+          ],
+          "output": [
+            {
+              "leg": 8,
+              "blade": 3,
+              "coefficient": "41/8"
+            },
+            {
+              "leg": 0,
+              "blade": 258,
+              "coefficient": "1/24"
+            },
+            {
+              "leg": 1,
+              "blade": 257,
+              "coefficient": "41/12"
+            }
+          ]
+        },
+        {
+          "input_index": 2,
+          "input_kind": "b",
+          "metric_amplitude": [
+            0,
+            2
+          ],
+          "annihilator": [
+            {
+              "leg": 0,
+              "blade": 260,
+              "coefficient": "1"
+            }
+          ],
+          "value": "-1/60",
+          "input": [
+            {
+              "leg": 1,
+              "blade": 513,
+              "coefficient": "1/12"
+            },
+            {
+              "leg": 2,
+              "blade": 257,
+              "coefficient": "-1/24"
+            },
+            {
+              "leg": 8,
+              "blade": 5,
+              "coefficient": "1/40"
+            },
+            {
+              "leg": 9,
+              "blade": 3,
+              "coefficient": "-1/20"
+            }
+          ],
+          "output": [
+            {
+              "leg": 9,
+              "blade": 3,
+              "coefficient": "41/10"
+            },
+            {
+              "leg": 0,
+              "blade": 514,
+              "coefficient": "-1/12"
+            },
+            {
+              "leg": 8,
+              "blade": 5,
+              "coefficient": "-41/20"
+            },
+            {
+              "leg": 0,
+              "blade": 260,
+              "coefficient": "-1/60"
+            },
+            {
+              "leg": 2,
+              "blade": 257,
+              "coefficient": "41/12"
+            },
+            {
+              "leg": 1,
+              "blade": 513,
+              "coefficient": "-41/6"
+            }
+          ]
+        }
+      ],
+      "all_image": [
+        {
+          "input_index": 0,
+          "output": [
+            [
+              0,
+              258,
+              "1/24"
+            ],
+            [
+              1,
+              257,
+              "41/12"
+            ],
+            [
+              8,
+              3,
+              "41/8"
+            ]
+          ]
+        },
+        {
+          "input_index": 1,
+          "output": []
+        },
+        {
+          "input_index": 2,
+          "output": [
+            [
+              0,
+              260,
+              "-1/60"
+            ],
+            [
+              0,
+              514,
+              "-1/12"
+            ],
+            [
+              1,
+              513,
+              "-41/6"
+            ],
+            [
+              2,
+              257,
+              "41/12"
+            ],
+            [
+              8,
+              5,
+              "-41/20"
+            ],
+            [
+              9,
+              3,
+              "41/10"
+            ]
+          ]
+        },
+        {
+          "input_index": 3,
+          "output": [
+            [
+              0,
+              264,
+              "-1/84"
+            ],
+            [
+              0,
+              1026,
+              "-1/6"
+            ],
+            [
+              1,
+              1025,
+              "-41/3"
+            ],
+            [
+              3,
+              257,
+              "41/12"
+            ],
+            [
+              8,
+              9,
+              "-41/28"
+            ],
+            [
+              10,
+              3,
+              "41/7"
+            ]
+          ]
+        },
+        {
+          "input_index": 4,
+          "output": []
+        },
+        {
+          "input_index": 5,
+          "output": []
+        },
+        {
+          "input_index": 6,
+          "output": []
+        },
+        {
+          "input_index": 7,
+          "output": [
+            [
+              0,
+              516,
+              "1/30"
+            ],
+            [
+              2,
+              513,
+              "-41/6"
+            ],
+            [
+              9,
+              5,
+              "-41/25"
+            ]
+          ]
+        },
+        {
+          "input_index": 8,
+          "output": [
+            [
+              0,
+              520,
+              "1/42"
+            ],
+            [
+              0,
+              1028,
+              "1/15"
+            ],
+            [
+              2,
+              1025,
+              "-41/3"
+            ],
+            [
+              3,
+              513,
+              "-41/6"
+            ],
+            [
+              9,
+              9,
+              "-41/35"
+            ],
+            [
+              10,
+              5,
+              "-82/35"
+            ]
+          ]
+        },
+        {
+          "input_index": 9,
+          "output": [
+            [
+              0,
+              1032,
+              "1/21"
+            ],
+            [
+              3,
+              1025,
+              "-41/3"
+            ],
+            [
+              10,
+              9,
+              "-82/49"
+            ]
+          ]
+        },
+        {
+          "input_index": 10,
+          "output": [
+            [
+              1,
+              256,
+              "-17/3"
+            ],
+            [
+              8,
+              2,
+              "-17/2"
+            ]
+          ]
+        },
+        {
+          "input_index": 11,
+          "output": []
+        },
+        {
+          "input_index": 12,
+          "output": [
+            [
+              1,
+              512,
+              "34/3"
+            ],
+            [
+              2,
+              256,
+              "-17/3"
+            ],
+            [
+              8,
+              4,
+              "17/5"
+            ],
+            [
+              9,
+              2,
+              "-34/5"
+            ]
+          ]
+        },
+        {
+          "input_index": 13,
+          "output": [
+            [
+              1,
+              1024,
+              "68/3"
+            ],
+            [
+              3,
+              256,
+              "-17/3"
+            ],
+            [
+              8,
+              8,
+              "17/7"
+            ],
+            [
+              10,
+              2,
+              "-68/7"
+            ]
+          ]
+        },
+        {
+          "input_index": 14,
+          "output": []
+        },
+        {
+          "input_index": 15,
+          "output": []
+        },
+        {
+          "input_index": 16,
+          "output": []
+        },
+        {
+          "input_index": 17,
+          "output": [
+            [
+              2,
+              512,
+              "34/3"
+            ],
+            [
+              9,
+              4,
+              "68/25"
+            ]
+          ]
+        },
+        {
+          "input_index": 18,
+          "output": [
+            [
+              2,
+              1024,
+              "68/3"
+            ],
+            [
+              3,
+              512,
+              "34/3"
+            ],
+            [
+              9,
+              8,
+              "68/35"
+            ],
+            [
+              10,
+              4,
+              "136/35"
+            ]
+          ]
+        },
+        {
+          "input_index": 19,
+          "output": [
+            [
+              3,
+              1024,
+              "68/3"
+            ],
+            [
+              10,
+              8,
+              "136/49"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "timelike actual projector equals transverse source",
+    "timelike independent Hodge normal 0",
+    "timelike independent Hodge normal 1",
+    "timelike independent Hodge normal 2",
+    "timelike independent Hodge normal 3",
+    "timelike independent Hodge normal 4",
+    "timelike independent Hodge normal 5",
+    "timelike independent Hodge normal 6",
+    "timelike independent Hodge normal 7",
+    "timelike independent Hodge normal 8",
+    "timelike independent Hodge normal 9",
+    "timelike annihilator 4",
+    "timelike annihilator 5",
+    "timelike annihilator 6",
+    "timelike annihilator 7",
+    "timelike annihilator 8",
+    "timelike annihilator 9",
+    "timelike nonzero native span",
+    "timelike compression preserves source span",
+    "timelike leakage only normal one-form slot",
+    "timelike kernel symbol annihilates leakage",
+    "timelike even compressed coefficient",
+    "timelike odd full coefficient",
+    "timelike odd compressed coefficient",
+    "spacelike actual projector equals transverse source",
+    "spacelike independent Hodge normal 0",
+    "spacelike independent Hodge normal 1",
+    "spacelike independent Hodge normal 2",
+    "spacelike independent Hodge normal 3",
+    "spacelike independent Hodge normal 4",
+    "spacelike independent Hodge normal 5",
+    "spacelike independent Hodge normal 6",
+    "spacelike independent Hodge normal 7",
+    "spacelike independent Hodge normal 8",
+    "spacelike independent Hodge normal 9",
+    "spacelike annihilator 0",
+    "spacelike annihilator 2",
+    "spacelike annihilator 3",
+    "spacelike annihilator 7",
+    "spacelike annihilator 8",
+    "spacelike annihilator 9",
+    "spacelike nonzero native span",
+    "spacelike compression preserves source span",
+    "spacelike leakage only normal one-form slot",
+    "spacelike kernel symbol annihilates leakage",
+    "spacelike even compressed coefficient",
+    "spacelike odd full coefficient",
+    "spacelike odd compressed coefficient",
+    "section source zero",
+    "ordered cubic derivative",
+    "omitting middle wedge rejected"
+  ],
+  "check_count": 51,
+  "inherited_projector_checks": 48,
+  "dependencies": {
+    "tests/program-focus/d2_fourth_normal_probe.py": "6d2807f35e1293ea0f3ab294b8c1c6aaa5fc834e5804a4417693e4640d0839a9",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9",
+    "tests/program-focus/d2_normal_transfer_probe.py": "50af0e61ba597edf58e6e2af86cfe092ec3ad95b29351a83af0c972d0f074031",
+    "tests/program-focus/d2_principal_order_probe.py": "ff6700a881097bc39d296201850ca889328214d5ffcb7188086780d5060180dd",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "lab/process/d2-source-leakage-preregistration-2026-12-17.json": "609aa082f3806c72cef1d32c32e14882dbb23b838f6a6b940f2b3d767bc39489"
+  },
+  "probe_sha256": "405fef0b159c1e7dde76af744a44c40f22887b5fb398b9b0c5efcb4cfef5f0b2",
+  "ceiling": "Leading algebraic background multiplication only. Covariant transport, tangential symbol, higher h orders, finite kappa12 and full coupled domain remain separate."
+}

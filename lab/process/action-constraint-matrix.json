@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "artifact": "ACTION_CONSTRAINT_MATRIX",
   "version": "v1-seed",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-17",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "action_class_ref": "lab/process/action-class.json",
@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 260,
+      "runs": 261,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 406,
+    "count": 407,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10510,5 +10510,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED P_n^2 Qb2=4q Qb2 and exact principal-plus-mass source response; native null-Gram source remains nonzero. Full finite-coupling coupled inverse UNDETERMINED.",
     "effect": "B405->406, LB259->260; bets unchanged. No scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
+  },
+  "d2_source_leakage_2026_12_17": {
+    "evidence": "explorations/conditional-build/d2-source-leakage-2026-12-17.md",
+    "tier": "T2",
+    "actual_delta": "RULED OUT V1 source-span invariance at two fixed native normals; six longitudinal kernel directions excited. Projected source span preserved at this order. Full coupled closure UNDETERMINED.",
+    "effect": "B406->407, LB260->261; LC407 next. Bets unchanged; no scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change."
   }
 }
