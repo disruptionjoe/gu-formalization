@@ -46,7 +46,7 @@ program_target: LB-CLASS; tier: T2; expected_delta: leading background preservat
 
 ```gu-typed-objects
 result: leading D2 background multiplication on a native source span
-carrier: real End(S)-valued connection one-forms and basic metric amplitudes LAYER=ambient CHIRALITY=N/A
+carrier: real connection one-form coefficients and basic metric amplitudes LAYER=ambient CHIRALITY=N/A
 pairing: native indefinite Hodge and scalar Clifford trace ON=local-connection-coefficients
 real_structure: primary-minus real connection, faithfully complexified for sparse algebra; no extra i inserted
 grading: Clifford even/odd source components, not physical chirality
@@ -132,3 +132,5 @@ Next native discriminator: insert this source-to-kernel map into the already-own
 Plain English: the actual background sends some metric-driven response into six connection components that the simple inverse left out. Those components have equations we already know how to solve locally. The useful next step is their feedback, not treating the original small inverse as the full answer. No physical instability, gauge classification or SOURCE conclusion follows.
 
 Acceptance: 51 exact checks plus48 inherited projector checks; full deterministic replay passes. T2 specialist accepted after explicit actual-projector, full odd-output and dependency-hash checks. Counter406->407, LB260->261; discovery bets unchanged. No matrix cell/intersection or shrinkage estimate changed.
+
+Native process, forecast, frontmatter, comparator routing, hygiene and link gates pass. Typed-carrier audit retains exactly81 historical defects with no additions; it is not globally clean. The carrier declaration was clarified as connection coefficients after the automated checker mistook End(S) for a spinor-state carrier. No Lean certification is claimed for this T2 coefficient result.
