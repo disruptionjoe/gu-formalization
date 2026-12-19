@@ -1138,6 +1138,34 @@
       "test_granularity": "one preregistered capped T2 coefficient orbit",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-channel-return-2026-12-19",
+      "source": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-channel-return-2026-12-19"
+      ],
+      "recorded_expected_delta": "Can the omitted-channel return and source-weight identity be authenticated on the unchanged M1 zero-momentum 0/2/4/6/8 compression, and does restoring its 2/6/8 channels alter the four-only response?",
+      "recorded_actual_delta": "ESTABLISHED exact omitted-channel Schur return and source weight on owned M1 compression; uniform interacting limit UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered bounded T2 coefficient/control test",
+      "disposition": "completed",
+      "abandonment_reason": null
+    },
+    {
+      "id": "d2-background-conjugation-2026-12-19",
+      "source": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-background-conjugation-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does actual leading D2 background multiplication preserve the negative linear Clifford-conjugation envelope, Pi_plus V1 Pi_minus=0?",
+      "recorded_actual_delta": "ESTABLISHED actual leading D2 multiplier commutes with linear Clifford conjugation and preserves negative envelope; transported full closure UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered bounded T2 coefficient/control test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -1979,11 +2007,15 @@
     },
     "lc-channel-return-2026-12-19": {
       "description": "Can the omitted-channel return and source-weight identity be authenticated on the unchanged M1 zero-momentum 0/2/4/6/8 compression, and does restoring its 2/6/8 channels alter the four-only response?",
-      "reported_attempt_ids": []
+      "reported_attempt_ids": [
+        "lc-channel-return-2026-12-19"
+      ]
     },
     "d2-background-conjugation-2026-12-19": {
       "description": "Does actual leading D2 background multiplication preserve the negative linear Clifford-conjugation envelope, Pi_plus V1 Pi_minus=0?",
-      "reported_attempt_ids": []
+      "reported_attempt_ids": [
+        "d2-background-conjugation-2026-12-19"
+      ]
     }
   },
   "entries": [
@@ -9560,10 +9592,10 @@
       "source": "lab/process/lc-channel-return-preregistration-2026-12-19.json",
       "recorded_at": "2026-12-19T16:41:09.344312+00:00",
       "registered_at": "2026-12-19T16:41:09.344312+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.06499999999999997,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
       "statement": "Can the omitted-channel return and source-weight identity be authenticated on the unchanged M1 zero-momentum 0/2/4/6/8 compression, and does restoring its 2/6/8 channels alter the four-only response?",
@@ -9596,10 +9628,10 @@
       "source": "lab/process/d2-background-conjugation-preregistration-2026-12-19.json",
       "recorded_at": "2026-12-19T16:41:09.344312+00:00",
       "registered_at": "2026-12-19T16:41:09.344312+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.059999999999999984,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
       "statement": "Does actual leading D2 background multiplication preserve the negative linear Clifford-conjugation envelope, Pi_plus V1 Pi_minus=0?",

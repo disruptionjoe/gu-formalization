@@ -1,0 +1,68 @@
+{
+  "outcome": "ESTABLISHED",
+  "scope": "Unchanged M1 j0..4 finite compression; no full-Fock or cutoff-uniform limit.",
+  "checks": [
+    "owned whole matrix replay",
+    "only vacuum-to-four source",
+    "Hermitian excitation compression",
+    "omitted-return imaginary identity",
+    "strict positive omitted return",
+    "all owned omitted channels present",
+    "Schur kept amplitude",
+    "reconstruct omitted amplitudes",
+    "full weight imaginary identity",
+    "full weight includes channel norm",
+    "four-only reference authenticated",
+    "restoring channels changes weight",
+    "drop return rejected",
+    "drop hidden norm rejected",
+    "outer vacuum Schur",
+    "lower half-plane adjoint",
+    "finite resolvent norm bound for source"
+  ],
+  "check_count": 17,
+  "excitation_matrix": [
+    [
+      "7/2",
+      "3",
+      "9/4",
+      "0"
+    ],
+    [
+      "3",
+      "23/2",
+      "9",
+      "9/2"
+    ],
+    [
+      "9/4",
+      "9",
+      "24",
+      "18"
+    ],
+    [
+      "0",
+      "9/2",
+      "18",
+      "41"
+    ]
+  ],
+  "return_couplings": [
+    "3",
+    "9",
+    "9/2"
+  ],
+  "sigma_i": "23812410681/5031765832 + 2484923121*I/5031765832",
+  "imag_sigma_i": "2484923121/5031765832",
+  "vacuum_self_energy_i": "306476067483/3866953767764 + 67650200577*I/3866953767764",
+  "full_source_weight": "67650200577/3866953767764",
+  "four_only_weight": "9/2132",
+  "weight_ratio": "4006395211949/966738441941",
+  "retained_amplitude": "102158689161/966738441941 + 22550066859*I/966738441941",
+  "dependencies": {
+    "tests/program-focus/lc_four_particle_probe.py": "5e7b73fe6e593292d9e4f322423dba696091cb72b9555e9cbedbc51dcc182be7",
+    "lab/process/lc-four-particle-certificates.json": "56b3b1229a58a291ffdc2e9b490f654a68188952c6c423fe31175df2974d1cfb",
+    "lab/process/lc-channel-return-preregistration-2026-12-19.json": "9cb85e7187fc74a9e058d6331be4d1b435f3ddee95d30bcab9bc07e333792052"
+  },
+  "probe_sha256": "33e8b346cb7a6493c6eda9b9de67b8812521f6b793b5982ad62623e25680c84b"
+}

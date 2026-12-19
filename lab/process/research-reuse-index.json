@@ -11494,6 +11494,78 @@
           "owner_ref": "explorations/conditional-build/d2-symbol-span-2026-12-14.md"
         }
       ]
+    },
+    {
+      "id": "lc-channel-return-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+      "tested_statement": "ESTABLISHED exact omitted-channel Schur return and source weight on owned M1 compression; uniform interacting limit UNDETERMINED.",
+      "signature": {
+        "object": "lc-channel-return",
+        "carrier": "M1 scalar Fock five-state compression",
+        "convention": "Existing inherited product and normalization, no new datum",
+        "class": "Finite frozen comparator",
+        "premises": [
+          "lab/process/lc-channel-return-preregistration-2026-12-19.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/lc-channel-return-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_channel_return_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "Full interacting/covariant domain remains UNDETERMINED; no physical or SOURCE inference.",
+      "owner_ref": "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Full coupled domain/current transfer",
+          "owner_ref": "explorations/conditional-build/lc-channel-return-2026-12-19.md"
+        }
+      ]
+    },
+    {
+      "id": "d2-background-conjugation-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
+      "tested_statement": "ESTABLISHED actual leading D2 multiplier commutes with linear Clifford conjugation and preserves negative envelope; transported full closure UNDETERMINED.",
+      "signature": {
+        "object": "d2-background-conjugation",
+        "carrier": "D2 real connection one-form Clifford coefficients",
+        "convention": "Existing inherited product and normalization, no new datum",
+        "class": "Leading actual D2 background multiplier, conditional graded-word identity",
+        "premises": [
+          "lab/process/d2-background-conjugation-preregistration-2026-12-19.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/d2-background-conjugation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_background_conjugation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "Full interacting/covariant domain remains UNDETERMINED; no physical or SOURCE inference.",
+      "owner_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Full coupled domain/current transfer",
+          "owner_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "artifact": "DISCOVERY_BETS_REGISTER",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "lane": "C",
@@ -1440,141 +1440,160 @@
       "why_lane_C": "The toy/comparator construction is a declared speculative mechanism test, not a theorem about actions in C.",
       "speculative_scope": "SPECULATIVE toy only; no new D2 candidate or boundary realization, no physical adoption.",
       "status": "active",
-      "runs_used": 7,
+      "runs_used": 8,
       "zero_delta_streak": 0,
       "time_box_runs": 24,
       "authorized_by": "Joe direct chat 2026-12-11 retained optional LC-refill authorization",
       "registration_ref": "lab/process/priority-reconciliation-refill-2026-12-11.md",
       "result": {
         "status": "accepted_internal_T2",
-        "actual_delta": "ESTABLISHED positive finite-cutoff number-preserving quartic block and exact changed vacuum/four-particle weight; full interacting limit UNDETERMINED.",
+        "actual_delta": "ESTABLISHED exact omitted-channel Schur return and source weight on owned M1 compression; uniform interacting limit UNDETERMINED.",
         "evidence": [
-          "explorations/conditional-build/lc-four-particle-2026-12-18.md",
-          "lab/process/lc-four-particle-certificates.json"
+          "explorations/conditional-build/lc-channel-return-2026-12-19.md",
+          "lab/process/lc-channel-return-certificates.json"
         ],
-        "remaining_runs": 17,
+        "remaining_runs": 16,
         "new_action_variants_this_run": 0,
         "guessed_action_variants": 5,
-        "bet_wide_verdict": "No new exclusion or bet-wide verdict; existing exchange-only exclusion retained within its exact class.",
-        "last_run_date": "2026-12-18",
+        "bet_wide_verdict": "No new exclusion or bet-wide verdict; finite nested-channel response only.",
+        "last_run_date": "2026-12-19",
         "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed",
-        "next": "Uniform estimates for actual channel-resolved self-energy, including omitted sectors. No more vacuum-diagonal variants. Ordinary B409 resumes after kernel-feedback; active bets tied17 remaining.",
+        "next": "Control the combined reconstructed response with all omitted sectors for a uniform limit; no further arbitrary finite truncation or vacuum-diagonal variant. Positive Merge17 remaining leads next LC if unchanged.",
         "source_bridge": {
           "status": "conditional",
           "reason": "Projected scalar action/domain and on-shell counterterm do not supply K95 action/domain/current/readout maps."
         },
         "prior_result": {
-          "status": "accepted_internal_T1",
-          "actual_delta": "RULED OUT same-Hilbert self-adjoint strong-resolvent limit of the frozen Friedrichs vacuum/four-particle exchange control for any real vacuum-channel diagonal counterterm; full quartic remains UNDETERMINED.",
+          "status": "accepted_internal_T2",
+          "actual_delta": "ESTABLISHED positive finite-cutoff number-preserving quartic block and exact changed vacuum/four-particle weight; full interacting limit UNDETERMINED.",
           "evidence": [
-            "explorations/conditional-build/lc-resolvent-2026-12-17.md",
-            "lab/process/lc-resolvent-certificates.json"
+            "explorations/conditional-build/lc-four-particle-2026-12-18.md",
+            "lab/process/lc-four-particle-certificates.json"
           ],
-          "remaining_runs": 18,
-          "new_action_variants_this_run": 1,
+          "remaining_runs": 17,
+          "new_action_variants_this_run": 0,
           "guessed_action_variants": 5,
-          "bet_wide_verdict": "Only specified exchange/counterterm control closes; no full quartic, native or bet-wide kill.",
-          "last_run_date": "2026-12-17",
+          "bet_wide_verdict": "No new exclusion or bet-wide verdict; existing exchange-only exclusion retained within its exact class.",
+          "last_run_date": "2026-12-18",
           "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed",
-          "next": "No more vacuum-channel diagonal variants: all real sequences covered. Further quantum attempt needs specified omitted channels or justified renormalized domain/representation and estimates. Ordinary B400 resumes; active bets tied18 remaining.",
+          "next": "Uniform estimates for actual channel-resolved self-energy, including omitted sectors. No more vacuum-diagonal variants. Ordinary B409 resumes after kernel-feedback; active bets tied17 remaining.",
           "source_bridge": {
             "status": "conditional",
             "reason": "Projected scalar action/domain and on-shell counterterm do not supply K95 action/domain/current/readout maps."
           },
-          "kill_review": "Friedrichs exchange omits full quartic channels; no native transfer, global scalar subtraction or all-quantization conclusion.",
           "prior_result": {
             "status": "accepted_internal_T1",
-            "actual_delta": "RULED OUT Q-continuous fixed Wick quartic form on unchanged free-energy domain by divergent energy-dual vacuum column; other domains/renormalized limits UNDETERMINED.",
+            "actual_delta": "RULED OUT same-Hilbert self-adjoint strong-resolvent limit of the frozen Friedrichs vacuum/four-particle exchange control for any real vacuum-channel diagonal counterterm; full quartic remains UNDETERMINED.",
             "evidence": [
-              "explorations/conditional-build/lc-wick-form-2026-12-16.md",
-              "lab/process/lc-wick-form-certificates.json"
+              "explorations/conditional-build/lc-resolvent-2026-12-17.md",
+              "lab/process/lc-resolvent-certificates.json"
             ],
-            "remaining_runs": 19,
-            "new_action_variants_this_run": 0,
-            "guessed_action_variants": 4,
-            "bet_wide_verdict": "Fixed free-energy-form route closed; no bet-wide nonexistence claim.",
-            "last_run_date": "2026-12-16",
+            "remaining_runs": 18,
+            "new_action_variants_this_run": 1,
+            "guessed_action_variants": 5,
+            "bet_wide_verdict": "Only specified exchange/counterterm control closes; no full quartic, native or bet-wide kill.",
+            "last_run_date": "2026-12-17",
             "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed",
-            "next": "No more unchanged free-vacuum norm tests or potential variants. Further quantum attempt needs a specified alternative domain/renormalization or resolvent prescription and estimates. Ordinary B388 resumes; Positive Merge20 remaining leads next LC if unchanged.",
+            "next": "No more vacuum-channel diagonal variants: all real sequences covered. Further quantum attempt needs specified omitted channels or justified renormalized domain/representation and estimates. Ordinary B400 resumes; active bets tied18 remaining.",
             "source_bridge": {
               "status": "conditional",
               "reason": "Projected scalar action/domain and on-shell counterterm do not supply K95 action/domain/current/readout maps."
             },
-            "kill_review": "Only unchanged-Q continuous/relative-form-bounded route excluded; stronger/renormalized domains and non-matrix-element-preserving limits remain open.",
+            "kill_review": "Friedrichs exchange omits full quartic channels; no native transfer, global scalar subtraction or all-quantization conclusion.",
             "prior_result": {
               "status": "accepted_internal_T1",
-              "actual_delta": "RULED OUT fixed Wick quartic Hilbert-vector limit on the owned free vacuum by divergent four-particle projection. Classical witness retained; alternative interacting quantum domains UNDETERMINED.",
+              "actual_delta": "RULED OUT Q-continuous fixed Wick quartic form on unchanged free-energy domain by divergent energy-dual vacuum column; other domains/renormalized limits UNDETERMINED.",
               "evidence": [
-                "explorations/conditional-build/lc-wick-domain-2026-12-15.md",
-                "lab/process/lc-wick-domain-certificates.json"
+                "explorations/conditional-build/lc-wick-form-2026-12-16.md",
+                "lab/process/lc-wick-form-certificates.json"
               ],
-              "remaining_runs": 20,
+              "remaining_runs": 19,
               "new_action_variants_this_run": 0,
               "guessed_action_variants": 4,
-              "bet_wide_verdict": "Tested free-vacuum quantum construction closed; interacting quantum/native witness UNDETERMINED",
-              "last_run_date": "2026-12-15",
+              "bet_wide_verdict": "Fixed free-energy-form route closed; no bet-wide nonexistence claim.",
+              "last_run_date": "2026-12-16",
               "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed",
-              "next": "No potential variants. First dispatch any justified form/resolvent construction for same fixed interaction, or native adapter, only with owned prerequisites. Ordinary B380 resumes; POSITIVE-MERGE21 remaining leads next LC383 if unchanged.",
+              "next": "No more unchanged free-vacuum norm tests or potential variants. Further quantum attempt needs a specified alternative domain/renormalization or resolvent prescription and estimates. Ordinary B388 resumes; Positive Merge20 remaining leads next LC if unchanged.",
               "source_bridge": {
                 "status": "conditional",
                 "reason": "Projected scalar action/domain and on-shell counterterm do not supply K95 action/domain/current/readout maps."
               },
-              "kill_review": "Fixed vacuum-domain subtest killed; does not prove nonexistence of other interacting domains/representations, so no bet-wide kill or native packet revival.",
+              "kill_review": "Only unchanged-Q continuous/relative-form-bounded route excluded; stronger/renormalized domains and non-matrix-element-preserving limits remain open.",
               "prior_result": {
-                "status": "accepted_internal_T2",
-                "actual_delta": "ESTABLISHED exact local quartic force non-tangency, projected local classical Hamiltonian flow with positive global energy, and nonzero endpoint-potential defect dG_t with determined correction. Interacting quantum/native transfer UNDETERMINED.",
+                "status": "accepted_internal_T1",
+                "actual_delta": "RULED OUT fixed Wick quartic Hilbert-vector limit on the owned free vacuum by divergent four-particle projection. Classical witness retained; alternative interacting quantum domains UNDETERMINED.",
                 "evidence": [
-                  "explorations/conditional-build/lc-interaction-domain-2026-12-14.md",
-                  "lab/process/lc-interaction-domain-certificates.json"
+                  "explorations/conditional-build/lc-wick-domain-2026-12-15.md",
+                  "lab/process/lc-wick-domain-certificates.json"
                 ],
-                "remaining_runs": 21,
-                "new_action_variants_this_run": 1,
+                "remaining_runs": 20,
+                "new_action_variants_this_run": 0,
                 "guessed_action_variants": 4,
-                "bet_wide_verdict": "ESTABLISHED classical interaction/domain and boundary costs only; full interacting quantum/native witness UNDETERMINED",
-                "last_run_date": "2026-12-14",
+                "bet_wide_verdict": "Tested free-vacuum quantum construction closed; interacting quantum/native witness UNDETERMINED",
+                "last_run_date": "2026-12-15",
                 "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed",
-                "next": "No more potential/free-field variants. Need actual native interaction/admission adapter or separately typed interacting quantum construction. Ordinary B372 resumes; POSITIVE-MERGE22 remaining leads next LC if unchanged.",
+                "next": "No potential variants. First dispatch any justified form/resolvent construction for same fixed interaction, or native adapter, only with owned prerequisites. Ordinary B380 resumes; POSITIVE-MERGE21 remaining leads next LC383 if unchanged.",
                 "source_bridge": {
                   "status": "conditional",
                   "reason": "Projected scalar action/domain and on-shell counterterm do not supply K95 action/domain/current/readout maps."
                 },
-                "kill_review": "Unchanged free admission fails local interacting tangency, but projected classical model and corrected endpoint are typed; no bet-wide joint-compatibility kill, no native packet revival.",
+                "kill_review": "Fixed vacuum-domain subtest killed; does not prove nonexistence of other interacting domains/representations, so no bet-wide kill or native packet revival.",
                 "prior_result": {
                   "status": "accepted_internal_T2",
-                  "actual_delta": "ESTABLISHED derivative-bearing scalar strict-cone joint witness with positive canonical energy, represented state/current and separate trace laws. Supplied nonlocal admission and full-field readout are explicit costs; native K95 transfer UNDETERMINED.",
+                  "actual_delta": "ESTABLISHED exact local quartic force non-tangency, projected local classical Hamiltonian flow with positive global energy, and nonzero endpoint-potential defect dG_t with determined correction. Interacting quantum/native transfer UNDETERMINED.",
                   "evidence": [
-                    "explorations/conditional-build/lc-field-witness-2026-12-14.md",
-                    "lab/process/lc-field-witness-certificates.json"
+                    "explorations/conditional-build/lc-interaction-domain-2026-12-14.md",
+                    "lab/process/lc-interaction-domain-certificates.json"
                   ],
-                  "remaining_runs": 22,
+                  "remaining_runs": 21,
                   "new_action_variants_this_run": 1,
-                  "guessed_action_variants": 3,
-                  "bet_wide_verdict": "ESTABLISHED finite and derivative-bearing free-field benchmarks only; native rule UNDETERMINED",
+                  "guessed_action_variants": 4,
+                  "bet_wide_verdict": "ESTABLISHED classical interaction/domain and boundary costs only; full interacting quantum/native witness UNDETERMINED",
                   "last_run_date": "2026-12-14",
                   "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed",
-                  "next": "No further free-field/oscillator variants. Needs named interaction/domain or native canonical/readout bridge. Ordinary B368 resumes; active bet time boxes now tied22.",
+                  "next": "No more potential/free-field variants. Need actual native interaction/admission adapter or separately typed interacting quantum construction. Ordinary B372 resumes; POSITIVE-MERGE22 remaining leads next LC if unchanged.",
                   "source_bridge": {
                     "status": "conditional",
-                    "reason": "Scalar Fourier projector and canonical structure are not an authenticated K95 action/domain/readout/current adapter."
+                    "reason": "Projected scalar action/domain and on-shell counterterm do not supply K95 action/domain/current/readout maps."
                   },
-                  "kill_review": "Joint compatibility holds in supplied comparator. No bet kill or native packet revival.",
+                  "kill_review": "Unchanged free admission fails local interacting tangency, but projected classical model and corrected endpoint are typed; no bet-wide joint-compatibility kill, no native packet revival.",
                   "prior_result": {
                     "status": "accepted_internal_T2",
-                    "actual_delta": "ESTABLISHED same reduced oscillator supports positive cyclic state, conserved current and separate differentiable boundary laws in both frozen first-class and second-class toys. Native derivative-direction transfer UNDETERMINED.",
+                    "actual_delta": "ESTABLISHED derivative-bearing scalar strict-cone joint witness with positive canonical energy, represented state/current and separate trace laws. Supplied nonlocal admission and full-field readout are explicit costs; native K95 transfer UNDETERMINED.",
                     "evidence": [
-                      "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
-                      "lab/process/lc-joint-witness-certificates.json"
+                      "explorations/conditional-build/lc-field-witness-2026-12-14.md",
+                      "lab/process/lc-field-witness-certificates.json"
                     ],
-                    "remaining_runs": 23,
-                    "new_action_variants_this_run": 2,
-                    "guessed_action_variants": 2,
-                    "bet_wide_verdict": "ESTABLISHED finite joint-witness benchmark only; native construction not tested",
-                    "last_run_date": "2026-12-13",
-                    "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed into lane B",
-                    "next": "Finite coexistence subtest complete; do not run oscillator variants. A further scientific test needs a named derivative-bearing constraint/readout adapter on a frozen field class. Ordinary B selection resumes at348; other active bets retain24 runs. No capped packet revived.",
+                    "remaining_runs": 22,
+                    "new_action_variants_this_run": 1,
+                    "guessed_action_variants": 3,
+                    "bet_wide_verdict": "ESTABLISHED finite and derivative-bearing free-field benchmarks only; native rule UNDETERMINED",
+                    "last_run_date": "2026-12-14",
+                    "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed",
+                    "next": "No further free-field/oscillator variants. Needs named interaction/domain or native canonical/readout bridge. Ordinary B368 resumes; active bet time boxes now tied22.",
                     "source_bridge": {
                       "status": "conditional",
-                      "reason": "Finite canonical coefficients are not K95 differentiation covectors; same-action canonical/domain/readout/current adapter unprovided."
+                      "reason": "Scalar Fourier projector and canonical structure are not an authenticated K95 action/domain/readout/current adapter."
+                    },
+                    "kill_review": "Joint compatibility holds in supplied comparator. No bet kill or native packet revival.",
+                    "prior_result": {
+                      "status": "accepted_internal_T2",
+                      "actual_delta": "ESTABLISHED same reduced oscillator supports positive cyclic state, conserved current and separate differentiable boundary laws in both frozen first-class and second-class toys. Native derivative-direction transfer UNDETERMINED.",
+                      "evidence": [
+                        "explorations/conditional-build/lc-joint-witness-2026-12-13.md",
+                        "lab/process/lc-joint-witness-certificates.json"
+                      ],
+                      "remaining_runs": 23,
+                      "new_action_variants_this_run": 2,
+                      "guessed_action_variants": 2,
+                      "bet_wide_verdict": "ESTABLISHED finite joint-witness benchmark only; native construction not tested",
+                      "last_run_date": "2026-12-13",
+                      "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed into lane B",
+                      "next": "Finite coexistence subtest complete; do not run oscillator variants. A further scientific test needs a named derivative-bearing constraint/readout adapter on a frozen field class. Ordinary B selection resumes at348; other active bets retain24 runs. No capped packet revived.",
+                      "source_bridge": {
+                        "status": "conditional",
+                        "reason": "Finite canonical coefficients are not K95 differentiation covectors; same-action canonical/domain/readout/current adapter unprovided."
+                      }
                     }
                   }
                 }
