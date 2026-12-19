@@ -11566,6 +11566,42 @@
           "owner_ref": "explorations/conditional-build/d2-background-conjugation-2026-12-19.md"
         }
       ]
+    },
+    {
+      "id": "d2-conjugation-transport-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "tested_statement": "ESTABLISHED actual D2 reference transport preserves linear Clifford conjugation including metric/frame and moving normal projectors; full coupled domain UNDETERMINED.",
+      "signature": {
+        "object": "d2-conjugation-transport",
+        "carrier": "D2 real connection one-form Clifford coefficients with actual induced reference covariant derivative",
+        "convention": "Complex-linear coefficient conjugation, native geometric reference, moving frame and normal retained",
+        "class": "Smooth local zero-matter D2 reference connection transport on nonnull-normal charts",
+        "premises": [
+          "lab/process/d2-conjugation-transport-preregistration-2026-12-19.json"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/d2-conjugation-transport-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_conjugation_transport_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "Reference derivative exactly; leading connection-row background only through hV1. Full background, metric row, matter and physical domain remain separate.",
+      "owner_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Full stationary background conjugation parity, then same-action coupled domain/current",
+          "owner_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md"
+        }
+      ]
     }
   ]
 }

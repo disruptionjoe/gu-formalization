@@ -1166,6 +1166,20 @@
       "test_granularity": "one preregistered bounded T2 coefficient/control test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-conjugation-transport-2026-12-19",
+      "source": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-conjugation-transport-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",
+      "recorded_actual_delta": "ESTABLISHED actual D2 reference transport preserves linear Clifford conjugation including metric/frame and moving normal projectors; full coupled domain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered bounded T2 coefficient/control test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2019,7 +2033,9 @@
     },
     "d2-conjugation-transport-2026-12-19": {
       "description": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",
-      "reported_attempt_ids": []
+      "reported_attempt_ids": [
+        "d2-conjugation-transport-2026-12-19"
+      ]
     }
   },
   "entries": [
@@ -9668,10 +9684,10 @@
       "source": "lab/process/d2-conjugation-transport-preregistration-2026-12-19.json",
       "recorded_at": "2026-12-19T18:39:24.866785+00:00",
       "registered_at": "2026-12-19T18:39:24.866785+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.007799999999999994,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
       "result_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
       "statement": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",

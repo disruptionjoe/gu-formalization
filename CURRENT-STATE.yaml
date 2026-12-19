@@ -40350,3 +40350,9 @@ d2_background_conjugation_2026_12_19:
   evidence: explorations/conditional-build/d2-background-conjugation-2026-12-19.md
   next_condition: Authenticate actual covariant transport of c and higher background coefficients; full hull and physical domain remain separate.
   scope: Coefficient algebra, not positive state or physical parity. Counter413; LB265.
+
+d2_conjugation_transport_2026_12_19:
+  status: ESTABLISHED actual reference covariant preservation of conjugation envelope
+  evidence: explorations/conditional-build/d2-conjugation-transport-2026-12-19.md
+  next_condition: Test full stationary recursion for c(Tstar)=-Tstar on the same owned germ; metric row, matter, current and boundary domain remain separate.
+  scope: Moving frame and nonnull normal retained; full coupled-domain closure UNDETERMINED. Counter414; LB266.
