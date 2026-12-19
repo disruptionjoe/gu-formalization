@@ -1124,6 +1124,20 @@
       "test_granularity": "one preregistered T2 native coefficient calculation",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-symbol-closure-2026-12-19",
+      "source": "explorations/conditional-build/d2-symbol-closure-2026-12-19.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-symbol-closure-2026-12-19"
+      ],
+      "recorded_expected_delta": "Can the minimal native source-generated invariant span under projected first-order and leading quadratic Schur coefficients be certified within the fixed exact enumeration cap?",
+      "recorded_actual_delta": "UNDETERMINED closure at fixed computation cap; exact generated dimension460 is a lower bound, no physical count.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered capped T2 coefficient orbit",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -1959,7 +1973,9 @@
     },
     "d2-symbol-closure-2026-12-19": {
       "description": "Can the minimal native source-generated invariant span under projected first-order and leading quadratic Schur coefficients be certified within the fixed exact enumeration cap?",
-      "reported_attempt_ids": []
+      "reported_attempt_ids": [
+        "d2-symbol-closure-2026-12-19"
+      ]
     }
   },
   "entries": [
@@ -9500,12 +9516,12 @@
       "source": "lab/process/d2-symbol-closure-preregistration-2026-12-19.json",
       "recorded_at": "2026-12-19T14:05:16.126440+00:00",
       "registered_at": "2026-12-19T14:05:16.126440+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.405,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-symbol-closure-2026-12-19.md",
       "statement": "Can the minimal native source-generated invariant span under projected first-order and leading quadratic Schur coefficients be certified within the fixed exact enumeration cap?",
       "forecast": {
         "predicted_outcome": "UNDETERMINED",

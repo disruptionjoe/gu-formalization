@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "artifact": "ACTION_CONSTRAINT_MATRIX",
   "version": "v1-seed",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "authorized_by": "Joe direct chat, 2026-11-09 (program_focus reset)",
   "claim_effect": "none",
   "action_class_ref": "lab/process/action-class.json",
@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 263,
+      "runs": 264,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 410,
+    "count": 411,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10534,5 +10534,11 @@
     "tier": "T2",
     "actual_delta": "RULED OUT preservation by complete leading-h tangential Schur polynomial on fixed V:63/91 coefficients leak; mixed evaluation enlarges12 to22. Seven-direction coefficient control preserved; full coupled domain UNDETERMINED.",
     "effect": "No scientific cell/intersection/shrinkage, SOURCE, grade, ledger, cap, priority, bet or physical-choice change."
+  },
+  "d2_symbol_closure_2026_12_19": {
+    "evidence": "explorations/conditional-build/d2-symbol-closure-2026-12-19.md",
+    "tier": "T2",
+    "actual_delta": "UNDETERMINED minimal invariant closure at6000 applications; exact460-dimensional generated lower bound and linear Clifford-conjugation envelope.",
+    "effect": "No scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, cap, priority, bet or physical-choice change."
   }
 }
