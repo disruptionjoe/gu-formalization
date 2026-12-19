@@ -1098,6 +1098,10 @@
     {
       "path": "lab/process/causal-volume-assessment-2026-12-19.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "lab/process/class-no-go-defense-assessment-2026-12-19.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [
