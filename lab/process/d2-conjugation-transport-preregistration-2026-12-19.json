@@ -1,0 +1,24 @@
+{
+  "id": "d2-conjugation-transport-2026-12-19",
+  "basis_revision": "0a15e3f8b80e46ac4e27db92117b16c5451c0cd1",
+  "registered_at": "2026-12-19T18:39:24.866785+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",
+  "criteria": {
+    "ESTABLISHED": "Authenticated reference connection and written intrinsic proof establish nabla c=0 with exact moving-frame and projector controls; combine only with owned lower-term order.",
+    "RULED OUT": "An exact reference-connection counterexample in the declared conventions.",
+    "UNDETERMINED": "Actual derivative or geometric identification cannot be authenticated, or exact controls fail without resolution."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.93,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.05
+  },
+  "forecast_disclosure": "Verification-informed after inspecting the actual spin/frame formula and standard algebra, before probe execution; not blind physics odds.",
+  "controls": "All14D bivector generators against one blade per grade; moving metric/frame product and projector identities; planted missing connection/frame terms; primary-minus but c-incompatible displacement and central exception.",
+  "cap": "At most1600 native Clifford commutator/defect tests plus small symbolic frame/projector controls. No full orbit enumeration, higher-background recursion, new domain or action.",
+  "class_covered": "Local zero-matter D2 connection row, B=A0[g] from ambient Levi-Civita spin connection; induced covariant derivative on End(S)-valued one-forms, smooth nonnull normal. Complex-linear Clifford conjugation, distinct from physical sharp.",
+  "operator_ceiling": "Reference transport exactly; connection-row leading background through hV1 only by prior result. Full Tstar parity and coupled solution-domain closure separate.",
+  "observer_readout_premise": "Not applicable to coefficient-envelope transport; no positive state or observer selected."
+}

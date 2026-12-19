@@ -2016,6 +2016,10 @@
       "reported_attempt_ids": [
         "d2-background-conjugation-2026-12-19"
       ]
+    },
+    "d2-conjugation-transport-2026-12-19": {
+      "description": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -9654,6 +9658,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Same D2 local connection coefficients, native eta, y=diag(-2,3,5,7), normals dx0/dx1, full leading T1 ordered-wedge multiplier. Linear Clifford conjugation, not physical adjoint."
+      }
+    },
+    {
+      "id": "d2-conjugation-transport-2026-12-19",
+      "kind": "prospective",
+      "requirement": "d2-conjugation-transport-2026-12-19",
+      "attempt_id": "d2-conjugation-transport-2026-12-19",
+      "source": "lab/process/d2-conjugation-transport-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-19T18:39:24.866785+00:00",
+      "registered_at": "2026-12-19T18:39:24.866785+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md",
+      "statement": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.93,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.05
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",
+        "provenance": {
+          "type": "Verification-informed after inspecting the actual spin/frame formula and standard algebra, before probe execution; not blind physics odds.",
+          "ref": "lab/process/d2-conjugation-transport-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local zero-matter D2 connection row, B=A0[g] from ambient Levi-Civita spin connection; induced covariant derivative on End(S)-valued one-forms, smooth nonnull normal. Complex-linear Clifford conjugation, distinct from physical sharp."
       }
     }
   ],
