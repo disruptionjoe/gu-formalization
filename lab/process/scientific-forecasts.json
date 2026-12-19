@@ -1110,6 +1110,20 @@
       "test_granularity": "one preregistered T2 coefficient/form substep",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-tangent-schur-2026-12-18",
+      "source": "explorations/conditional-build/d2-tangent-schur-2026-12-18.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-tangent-schur-2026-12-18"
+      ],
+      "recorded_expected_delta": "Does the complete leading small-h quadratic tangential Schur symbol preserve the fixed native source sector V for every tangential covector?",
+      "recorded_actual_delta": "RULED OUT fixed-sector preservation by the complete leading small-h quadratic symbol; full finite-h coupled operator remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered T2 native coefficient calculation",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -1939,7 +1953,9 @@
     },
     "d2-tangent-schur-2026-12-18": {
       "description": "Does the complete leading small-h quadratic tangential Schur symbol preserve the fixed native source sector V for every tangential covector?",
-      "reported_attempt_ids": []
+      "reported_attempt_ids": [
+        "d2-tangent-schur-2026-12-18"
+      ]
     }
   },
   "entries": [
@@ -9444,12 +9460,12 @@
       "source": "lab/process/d2-tangent-schur-preregistration-2026-12-18.json",
       "recorded_at": "2026-12-19T03:04:03.855467+00:00",
       "registered_at": "2026-12-19T03:04:03.855467+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.14,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-tangent-schur-2026-12-18.md",
       "statement": "Does the complete leading small-h quadratic tangential Schur symbol preserve the fixed native source sector V for every tangential covector?",
       "forecast": {
         "predicted_outcome": "RULED OUT",

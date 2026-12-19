@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 262,
+      "runs": 263,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 409,
+    "count": 410,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10528,5 +10528,11 @@
     "tier": "T2",
     "actual_delta": "RULED OUT fixed source-sector tangential preservation; nonzero isolated derivative and algebraic kernel return. Full covariant reduced system UNDETERMINED.",
     "effect": "Scientific cells, intersections, shrinkage, SOURCE, grade, ledger verdict, cap, priority and physical choices unchanged."
+  },
+  "d2_tangent_schur_2026_12_18": {
+    "evidence": "explorations/conditional-build/d2-tangent-schur-2026-12-18.md",
+    "tier": "T2",
+    "actual_delta": "RULED OUT preservation by complete leading-h tangential Schur polynomial on fixed V:63/91 coefficients leak; mixed evaluation enlarges12 to22. Seven-direction coefficient control preserved; full coupled domain UNDETERMINED.",
+    "effect": "No scientific cell/intersection/shrinkage, SOURCE, grade, ledger, cap, priority, bet or physical-choice change."
   }
 }
