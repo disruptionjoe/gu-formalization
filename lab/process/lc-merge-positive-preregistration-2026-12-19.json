@@ -1,0 +1,27 @@
+{
+  "id": "lc-merge-positive-2026-12-19",
+  "basis_revision": "4bf0e6c8dc834fbeb04803189b8a48120a1b9060",
+  "registered_at": "2026-12-19T22:07:56.622326+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "Does the owned rank768 joint predictive closure admit one positive conserved metric for all L_lambda=-i B_N-lambda B_C, with the two inherited minimum-quotient norms fixed?",
+  "criteria": {
+    "ESTABLISHED": "Exact strictly positive common metric/covariance and original two view-cost identities. Report whether any freedom remains.",
+    "RULED OUT": "Exact spectral/Jordan or linear/positive-cone certificate excludes the common positive metric, with or without costs; stop at first decisive screen.",
+    "UNDETERMINED": "Pair not authenticated or screen passes but bounded structured feasibility cannot decide the fixed problem."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.35,
+    "RULED OUT": 0.5,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Prospective after reading pair definition and conservation convention, before inspecting certificate matrix entries or executing any screen. Not physical odds.",
+  "conservation": "B_N dagger G=G B_N and B_C dagger G+G B_C=0, one Hermitian G>0 for all real lambda. Equivalently covariance Sigma=G^-1 obeys B_N Sigma=Sigma B_N dagger and B_C Sigma+Sigma B_C dagger=0.",
+  "screen": "Exact necessary spectra: B_N real semisimple; B_C imaginary semisimple. A certified obstruction stops solver work.",
+  "costs": "Only the two inherited q_plus/minus minimum-quotient unit norms, expressed by q Sigma q dagger=I256. No extra norm supplied.",
+  "controls": "Authenticate certificate dependency hashes and R N=B_N R, R C=B_C R; exact Clifford identities and obstructing vector or feasible form; planted convention/sign errors and original N-only positive control.",
+  "cap": "One exact spectral screen and, only if passed, one structured common-form feasibility derivation. No term census, alternate lambda-dependent form, dense768-square SDP or new action.",
+  "class_covered": "SPECULATIVE frozen coefficient quotient of E1920 rank768 under N6 and C4(T45); auxiliary coordinate dagger, not native physical current. Same fixed matrices, arbitrary complex quotient amplitudes.",
+  "operator_ceiling": "Not on-shell perturbed D2, full lower operator or native domain. No physical norm or state adopted.",
+  "observer_readout_premise": "Two supplied minimum-quotient view norms held fixed; no claim physical observers require this common metric."
+}

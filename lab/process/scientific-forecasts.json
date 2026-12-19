@@ -1194,6 +1194,20 @@
       "test_granularity": "one preregistered bounded T2 coefficient/control test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-merge-positive-2026-12-19",
+      "source": "lab/process/lc-merge-positive-preregistration-2026-12-19.json",
+      "source_commit": null,
+      "requirements": [
+        "lc-merge-positive-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does the owned rank768 joint predictive closure admit one positive conserved metric for all L_lambda=-i B_N-lambda B_C, with the two inherited minimum-quotient norms fixed?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered bounded LC common-metric test, T1 depth for possible scoped exclusion",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2055,6 +2069,12 @@
       "description": "Does the owned stationary background satisfy c(Tstar)=-Tstar beyond T1, giving full-background preservation in the fixed-metric D2 connection row?",
       "reported_attempt_ids": [
         "d2-stationary-conjugation-2026-12-19"
+      ]
+    },
+    "lc-merge-positive-2026-12-19": {
+      "description": "Does the owned rank768 joint predictive closure admit one positive conserved metric for all L_lambda=-i B_N-lambda B_C, with the two inherited minimum-quotient norms fixed?",
+      "reported_attempt_ids": [
+        "lc-merge-positive-2026-12-19"
       ]
     }
   },
@@ -9766,6 +9786,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native D2 own-wedge homogeneous small-h stationary germ in full real invariant E216; primary-minus sharp, complex-linear Clifford conjugation. W2 real59 family is a separately labeled coefficient control, not a D2 solution."
+      }
+    },
+    {
+      "id": "lc-merge-positive-2026-12-19",
+      "kind": "prospective",
+      "requirement": "lc-merge-positive-2026-12-19",
+      "attempt_id": "lc-merge-positive-2026-12-19",
+      "source": "lab/process/lc-merge-positive-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-19T22:07:56.622326+00:00",
+      "registered_at": "2026-12-19T22:07:56.622326+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the owned rank768 joint predictive closure admit one positive conserved metric for all L_lambda=-i B_N-lambda B_C, with the two inherited minimum-quotient norms fixed?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.35,
+          "RULED OUT": 0.5,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the owned rank768 joint predictive closure admit one positive conserved metric for all L_lambda=-i B_N-lambda B_C, with the two inherited minimum-quotient norms fixed?",
+        "provenance": {
+          "type": "Prospective after reading pair definition and conservation convention, before inspecting certificate matrix entries or executing any screen. Not physical odds.",
+          "ref": "lab/process/lc-merge-positive-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE frozen coefficient quotient of E1920 rank768 under N6 and C4(T45); auxiliary coordinate dagger, not native physical current. Same fixed matrices, arbitrary complex quotient amplitudes."
       }
     }
   ],
