@@ -1,0 +1,22 @@
+{
+  "id": "lc-channel-return-2026-12-19",
+  "basis_revision": "c667c636a013e98f1a332d93204263da89c52023",
+  "registered_at": "2026-12-19T16:41:09.344312+00:00",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Can the omitted-channel return and source-weight identity be authenticated on the unchanged M1 zero-momentum 0/2/4/6/8 compression, and does restoring its 2/6/8 channels alter the four-only response?",
+  "criteria": {
+    "ESTABLISHED": "Exact Schur and norm/imaginary-part identities with nonzero omitted-channel response on the fixed owned compression.",
+    "RULED OUT": "Exact failure of this typed identity/change claim.",
+    "UNDETERMINED": "Required typing or exact certificate unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification-informed after owner and algebra/formula inspection, before exact probe execution; not blind physics odds.",
+  "controls": "Exact rational/symbolic identities, independent normalization or graded reversal checks, planted overclaim controls, deterministic replay.",
+  "cap": "One fixed five-state LC compression; D2 formal graded-word proof and at most128 native unit-blade probes plus inherited source controls. No hull enumeration or new action/domain.",
+  "class": "Existing SPECULATIVE scalar Wick quartic, normalized Haar T2, M1 modes, occupation |j,j> j0..4; z=i, no diagonal counterterm, fixed finite compression only."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d2-background-conjugation-2026-12-19",
+  "basis_revision": "c667c636a013e98f1a332d93204263da89c52023",
+  "registered_at": "2026-12-19T16:41:09.344312+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does actual leading D2 background multiplication preserve the negative linear Clifford-conjugation envelope, Pi_plus V1 Pi_minus=0?",
+  "criteria": {
+    "ESTABLISHED": "Written graded-algebra proof and exact authenticated controls establish one-sided envelope preservation; stronger commutation only if independently proved.",
+    "RULED OUT": "Exact negative-to-positive witness on declared native coefficient carrier; no implication for actual generated hull without reachability.",
+    "UNDETERMINED": "Lift, conventions or proof unresolved within fixed probe cap."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Verification-informed after owner and algebra/formula inspection, before exact probe execution; not blind physics odds.",
+  "controls": "Exact rational/symbolic identities, independent normalization or graded reversal checks, planted overclaim controls, deterministic replay.",
+  "cap": "One fixed five-state LC compression; D2 formal graded-word proof and at most128 native unit-blade probes plus inherited source controls. No hull enumeration or new action/domain.",
+  "class": "Same D2 local connection coefficients, native eta, y=diag(-2,3,5,7), normals dx0/dx1, full leading T1 ordered-wedge multiplier. Linear Clifford conjugation, not physical adjoint."
+}
