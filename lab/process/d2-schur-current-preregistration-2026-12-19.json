@@ -1,0 +1,24 @@
+{
+  "id": "d2-schur-current-2026-12-19",
+  "basis_revision": "e221c8fbe73bdc7fb95cf512b92467056f04e3fb",
+  "registered_at": "2026-12-19T23:12:20.546946+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the owned D2 algebraic connection-kernel elimination carry an exact reduced variational current and reconstructed boundary-jet relation without dropping metric or fibre-face contributions?",
+  "criteria": {
+    "ESTABLISHED": "Authenticate native variational applicability and prove current/trace pullback for the existing local quadratic reconstruction, with exact controls and explicit analytic/domain ceilings.",
+    "RULED OUT": "An exact same-construction chain-rule or current defect invalidates the stated transport.",
+    "UNDETERMINED": "Missing native pairing/variation/trace identification prevents establishing the bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.13
+  },
+  "forecast_disclosure": "Verification-informed after inspecting the owned exact reconstruction, primitive action/potential and standard auxiliary-variable chain rule, before new symbolic or native coefficient tests.",
+  "controls": "Variable-coefficient scalar quadratic action with p_tt and r_y coupling to algebraic q: Euler/current chain rules, inverse derivatives and boundary jets; native c-negative normal-kernel versus tangential-flux witness. Intrinsic proof carries native result, not toy transfer.",
+  "cap": "One variational derivation, one scalar differential control and at most100 sparse native assertions. No global PDE, full boundary-rank census or exterior follow-up.",
+  "class_covered": "D2 own-wedge small-h zero-matter stationary background, epsilon=1 chart, fixed compact product regulator with uniform C_h inverse; local quadratic metric/connection system, p basic on X. Physical boundary domain not selected.",
+  "operator_ceiling": "Exact formal local current and trace relation only; no admissible-domain existence, well-posedness, canonical gauge count, positive energy or quantum state.",
+  "observer_readout_premise": "Not applicable: actual variational currents, no supplied observer norm or autonomous readout assumption."
+}

@@ -1208,6 +1208,20 @@
       "test_granularity": "one preregistered bounded LC common-metric test, T1 depth for possible scoped exclusion",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-schur-current-2026-12-19",
+      "source": "lab/process/d2-schur-current-preregistration-2026-12-19.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-schur-current-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does the owned D2 algebraic connection-kernel elimination carry an exact reduced variational current and reconstructed boundary-jet relation without dropping metric or fibre-face contributions?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one bounded T2 local variational/current bridge",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2075,6 +2089,12 @@
       "description": "Does the owned rank768 joint predictive closure admit one positive conserved metric for all L_lambda=-i B_N-lambda B_C, with the two inherited minimum-quotient norms fixed?",
       "reported_attempt_ids": [
         "lc-merge-positive-2026-12-19"
+      ]
+    },
+    "d2-schur-current-2026-12-19": {
+      "description": "Does the owned D2 algebraic connection-kernel elimination carry an exact reduced variational current and reconstructed boundary-jet relation without dropping metric or fibre-face contributions?",
+      "reported_attempt_ids": [
+        "d2-schur-current-2026-12-19"
       ]
     }
   },
@@ -9822,6 +9842,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE frozen coefficient quotient of E1920 rank768 under N6 and C4(T45); auxiliary coordinate dagger, not native physical current. Same fixed matrices, arbitrary complex quotient amplitudes."
+      }
+    },
+    {
+      "id": "d2-schur-current-2026-12-19",
+      "kind": "prospective",
+      "requirement": "d2-schur-current-2026-12-19",
+      "attempt_id": "d2-schur-current-2026-12-19",
+      "source": "lab/process/d2-schur-current-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-19T23:12:20.546946+00:00",
+      "registered_at": "2026-12-19T23:12:20.546946+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the owned D2 algebraic connection-kernel elimination carry an exact reduced variational current and reconstructed boundary-jet relation without dropping metric or fibre-face contributions?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.13
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the owned D2 algebraic connection-kernel elimination carry an exact reduced variational current and reconstructed boundary-jet relation without dropping metric or fibre-face contributions?",
+        "provenance": {
+          "type": "Verification-informed after inspecting the owned exact reconstruction, primitive action/potential and standard auxiliary-variable chain rule, before new symbolic or native coefficient tests.",
+          "ref": "lab/process/d2-schur-current-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 own-wedge small-h zero-matter stationary background, epsilon=1 chart, fixed compact product regulator with uniform C_h inverse; local quadratic metric/connection system, p basic on X. Physical boundary domain not selected."
       }
     }
   ],
