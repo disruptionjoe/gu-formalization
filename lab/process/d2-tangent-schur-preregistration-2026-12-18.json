@@ -1,0 +1,22 @@
+{
+  "id": "d2-tangent-schur-2026-12-18",
+  "basis_revision": "d7bf377e3eb13445fed8ad5e4e62080adb6a8c39",
+  "registered_at": "2026-12-19T03:04:03.855467+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the complete leading small-h quadratic tangential Schur symbol preserve the fixed native source sector V for every tangential covector?",
+  "criteria": {
+    "ESTABLISHED": "Every quadratic coefficient maps V into V, authenticated exactly.",
+    "RULED OUT": "An exact coefficient or tangent evaluation has output outside V.",
+    "UNDETERMINED": "Typing or exact coefficient computation unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.2,
+    "RULED OUT": 0.7,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_disclosure": "Verification-informed after predecessor inspection, before new polynomial computation.",
+  "controls": "Independent normal-symbol comparison, full mixed-term reconstruction, source-basis rank, separating functional, replay; no Fourier i.",
+  "cap": "One leading small-h principal coefficient calculation. Exact finite-h C_h and full covariant operator not numerically supplied.",
+  "class": "Same D2 zero-matter germ at base eta, fibre diag(-2,3,5,7), normal dx0; exact -Q P_eta Pi P_eta on rank12 V, all13 tangent directions and mixed monomials."
+}
