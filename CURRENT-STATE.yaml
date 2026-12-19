@@ -40368,3 +40368,9 @@ lc_merge_positive_2026_12_19:
   evidence: explorations/conditional-build/lc-merge-positive-2026-12-19.md
   next_condition: Changed owned operator/domain discriminator or same-action on-shell current bridge; no more norm tuning on this pair. Ordinary B resumes.
   scope: SPECULATIVE coefficient exclusion, not native physical positivity. Counter416; PositiveMerge8/24 active; LB267 unchanged.
+
+d2_schur_current_2026_12_19:
+  status: ESTABLISHED local variational-current and boundary-jet pullback under kernel elimination
+  evidence: explorations/conditional-build/d2-schur-current-2026-12-19.md
+  next_condition: Actual compatible solution-to-trace image for an existing boundary relation; retain integrated metric row and reconstructed jets. No domain existence or exterior completion yet.
+  scope: Native quadratic local bridge, not positive current or new boundary law. Counter417; LB268; bets unchanged.

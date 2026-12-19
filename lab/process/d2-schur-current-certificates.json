@@ -1,0 +1,61 @@
+{
+  "outcome": "ESTABLISHED",
+  "check_count": 24,
+  "checks": [
+    "eliminated density exact",
+    "kernel Euler row identity",
+    "metric-control Euler Schur identity",
+    "image-control Euler Schur identity",
+    "reconstructed current Green identity",
+    "reduced second-jet momentum",
+    "reduced tangential momentum",
+    "reduced first-time momentum",
+    "inverse derivatives cannot be dropped",
+    "same value control",
+    "same velocity control",
+    "second normal metric jet changes reconstructed trace",
+    "face current nonzero",
+    "discarding face flux breaks Green identity",
+    "discarding metric concomitant changes normal current",
+    "native q and dual are c-negative real grades",
+    "native normal kernel input",
+    "native normal current q-dual zero",
+    "native fibre-tangent current survives",
+    "native potential curl orientation 0",
+    "native alternating flux 0",
+    "native potential curl orientation 4",
+    "native alternating flux 4",
+    "planted delete-kernel-all-faces false"
+  ],
+  "native_fibre_flux": "-2",
+  "native_normal_flux": "0",
+  "native_q": [
+    [
+      1,
+      1,
+      "1"
+    ]
+  ],
+  "native_u": [
+    [
+      32,
+      48,
+      "1"
+    ]
+  ],
+  "scalar_reconstruction": "(-(y + 1)*Derivative(p(t, y), (t, 2)) - (t*y + 1)*Derivative(r(t, y), y))/(t**2 + y**2 + 2)",
+  "scalar_trace_difference": "(-2*y - 2)/(y**2 + 2)",
+  "scalar_omega_t": "(2*t**5*y**2 + 2*t**5*y - t**4*y**2 + 3*t**4*y + 5*t**4 - 2*t**3*y**2 - 2*t**3*y - 2*t**2*y**4 + t**2*y**3 - 5*t**2*y**2 - 13*t**2*y + t**2 - y**6 - 4*y**4 - 5*y**3 - 3*y**2 - 10*y + 2)/(t**4 + 2*t**2*y**2 + 4*t**2 + y**4 + 4*y**2 + 4)",
+  "scalar_omega_y": "(-2*t**2*y**3 - 3*t**2*y**2 - 4*t*y**2 - 6*t*y - 2*y - 3)/(t**2 + y**2 + 2)",
+  "scope": "Local quadratic-action current pullback under actual algebraic reconstruction; no domain existence or completed physical current.",
+  "dependencies": {
+    "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md": "b7ccbab0b0457206d6ad58df0f1af68578740f1dbd75b716d38dd5ce56f791ac",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "explorations/conditional-build/d2-connection-kinetic-2026-12-16.md": "62b921453c1157ab60fb2168cb7036973626b2039c1e386be8af21b5bbb8f696",
+    "explorations/conditional-build/d2-boundary-realization-2026-12-11.md": "1974da097c3ea4489a3e86c9611436b3ca5eb7ba918e2e921def0a32dd25cf8e",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "lab/process/d2-schur-current-preregistration-2026-12-19.json": "734a67e819db7c9fa952cc7a03f7a7d7af1520a6c0d89d3430ca11d5b2d4636e"
+  },
+  "probe_sha256": "3afde3113c2397cca95b8e5eb1ed4b7c738545c4f0240c1e9c6507354b53ea2e"
+}

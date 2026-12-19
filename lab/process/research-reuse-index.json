@@ -11677,6 +11677,43 @@
           "owner_ref": "explorations/conditional-build/lc-merge-positive-2026-12-19.md"
         }
       ]
+    },
+    {
+      "id": "d2-schur-current-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-schur-current-2026-12-19.md",
+      "tested_statement": "ESTABLISHED local quadratic variational-current pullback and reconstructed boundary jets under existing D2 kernel elimination; native eliminated coefficient retains nonzero fibre-face flux. Actual admitted solution domain remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-schur-current",
+        "carrier": "Basic metric and primary-minus connection tangent fields, normal kernel/image split",
+        "convention": "Original primitive current pulled back with full differential jet reconstruction and fibre/corner terms",
+        "class": "Local zero-matter native D2 quadratic action on small-h germ",
+        "premises": [
+          "lab/process/d2-schur-current-preregistration-2026-12-19.json",
+          "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-schur-current-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-schur-current-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/d2-schur-current-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_schur_current_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-schur-current-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-schur-current-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "Actual quadratic metric/connection reconstruction, fixed compact region and uniform kernel inverse; no current positivity, admissible-domain existence, exterior completion or new boundary realization.",
+      "owner_ref": "explorations/conditional-build/d2-schur-current-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual compatible solution-to-trace image and evolution-preserved domain for an existing boundary relation",
+          "owner_ref": "explorations/conditional-build/d2-schur-current-2026-12-19.md"
+        }
+      ]
     }
   ]
 }
