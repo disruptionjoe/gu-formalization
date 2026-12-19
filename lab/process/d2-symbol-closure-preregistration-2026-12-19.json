@@ -1,0 +1,25 @@
+{
+  "id": "d2-symbol-closure-2026-12-19",
+  "basis_revision": "79c2fa0ad525e37b6213c8044784360f7bd6d40f",
+  "registered_at": "2026-12-19T14:05:16.126440+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the minimal native source-generated invariant span under projected first-order and leading quadratic Schur coefficients be certified within the fixed exact enumeration cap?",
+  "criteria": {
+    "ESTABLISHED": "Exact generated basis stabilized and every generator preserves it; reachability proves minimality.",
+    "RULED OUT": "Reserved for an exact failure of inherited operator typing, not growth or cap exhaustion.",
+    "UNDETERMINED": "512 independent vectors or6000 applications reached without exhaustive closure, or unresolved typing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.45,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.55
+  },
+  "forecast_disclosure": "Verification-informed from predecessor, before orbit enumeration; completion odds, not physical odds.",
+  "caps": {
+    "independent_vectors": 512,
+    "applications": 6000
+  },
+  "controls": "Exact rational echelon and independent rank/normal-symbol controls; deterministic replay; retained finite-growth evidence if capped.",
+  "class": "Same D2 native point diag(-2,3,5,7), base eta, normal dx0; V rank12; generators QPjQ j0..13 and -Q(Pj Pi Pk+Pk Pi Pj)Q tangent1..13, diagonal once."
+}

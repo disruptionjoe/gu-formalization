@@ -166,6 +166,7 @@ Historical inventory: **78 committed report attempts**, December1–3 at `7dfd60
 |lc-four-particle-2026-12-18|1|1|UNDETERMINED|
 |d2-kernel-feedback-2026-12-18|1|1|UNDETERMINED|
 |d2-tangent-schur-2026-12-18|1|1|UNDETERMINED|
+|d2-symbol-closure-2026-12-19|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -375,6 +376,7 @@ Historical inventory: **78 committed report attempts**, December1–3 at `7dfd60
 |lc-four-particle-2026-12-18|prospective|ESTABLISHED / 0.85|ESTABLISHED|0.035000|
 |d2-kernel-feedback-2026-12-18|prospective|RULED OUT / 0.7|RULED OUT|0.135000|
 |d2-tangent-schur-2026-12-18|prospective|RULED OUT / 0.7|RULED OUT|0.140000|
+|d2-symbol-closure-2026-12-19|prospective|UNDETERMINED / 0.55|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 

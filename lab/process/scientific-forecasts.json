@@ -1956,6 +1956,10 @@
       "reported_attempt_ids": [
         "d2-tangent-schur-2026-12-18"
       ]
+    },
+    "d2-symbol-closure-2026-12-19": {
+      "description": "Can the minimal native source-generated invariant span under projected first-order and leading quadratic Schur coefficients be certified within the fixed exact enumeration cap?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -9486,6 +9490,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Same D2 zero-matter germ at base eta, fibre diag(-2,3,5,7), normal dx0; exact -Q P_eta Pi P_eta on rank12 V, all13 tangent directions and mixed monomials."
+      }
+    },
+    {
+      "id": "d2-symbol-closure-2026-12-19",
+      "kind": "prospective",
+      "requirement": "d2-symbol-closure-2026-12-19",
+      "attempt_id": "d2-symbol-closure-2026-12-19",
+      "source": "lab/process/d2-symbol-closure-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-19T14:05:16.126440+00:00",
+      "registered_at": "2026-12-19T14:05:16.126440+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Can the minimal native source-generated invariant span under projected first-order and leading quadratic Schur coefficients be certified within the fixed exact enumeration cap?",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.45,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.55
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the minimal native source-generated invariant span under projected first-order and leading quadratic Schur coefficients be certified within the fixed exact enumeration cap?",
+        "provenance": {
+          "type": "Verification-informed from predecessor, before orbit enumeration; completion odds, not physical odds.",
+          "ref": "lab/process/d2-symbol-closure-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same D2 native point diag(-2,3,5,7), base eta, normal dx0; V rank12; generators QPjQ j0..13 and -Q(Pj Pi Pk+Pk Pi Pj)Q tangent1..13, diagonal once."
       }
     }
   ],
