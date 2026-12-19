@@ -1976,6 +1976,14 @@
       "reported_attempt_ids": [
         "d2-symbol-closure-2026-12-19"
       ]
+    },
+    "lc-channel-return-2026-12-19": {
+      "description": "Can the omitted-channel return and source-weight identity be authenticated on the unchanged M1 zero-momentum 0/2/4/6/8 compression, and does restoring its 2/6/8 channels alter the four-only response?",
+      "reported_attempt_ids": []
+    },
+    "d2-background-conjugation-2026-12-19": {
+      "description": "Does actual leading D2 background multiplication preserve the negative linear Clifford-conjugation envelope, Pi_plus V1 Pi_minus=0?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
