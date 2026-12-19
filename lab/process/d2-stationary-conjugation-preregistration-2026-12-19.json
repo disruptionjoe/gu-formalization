@@ -1,0 +1,24 @@
+{
+  "id": "d2-stationary-conjugation-2026-12-19",
+  "basis_revision": "9e42f6b2a753f576c7b815333693087353497098",
+  "registered_at": "2026-12-19T21:59:26.372549+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the owned stationary background satisfy c(Tstar)=-Tstar beyond T1, giving full-background preservation in the fixed-metric D2 connection row?",
+  "criteria": {
+    "ESTABLISHED": "Owned reality/recurrence and exact family checks prove stationary parity beyond first order; authenticate D2 bridge and its connection-row consequence.",
+    "RULED OUT": "Exact opposite-parity component in the declared actual stationary family defeats preservation.",
+    "UNDETERMINED": "Missing action/reality identification or unresolved exact check prevents the claimed bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.95,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.04
+  },
+  "forecast_disclosure": "Verification-informed after reading November reality/unique-germ theorem and D2 background formula; before new probe. Not blind odds or a positivity forecast.",
+  "controls": "All59 basis vectors; rational source/K/N receiver and grade checks; eight Taylor coefficients; planted c-even and imaginary H-skew controls; intrinsic all-order argument.",
+  "cap": "One exact59-family support/replay audit and at most eight Taylor coefficients. No new root continuation, global domain or dense full-carrier matrix.",
+  "class_covered": "Owned W2 real/reflection-fixed homogeneous59 family used as zero-matter D2 stationary control, primary-minus sharp, complex-linear Clifford conjugation. Local fixed-metric connection row only.",
+  "operator_ceiling": "Full V_Tstar plus actual reference derivative on this family; metric forcing, matter, boundary/current, solution-domain and positivity remain separate.",
+  "observer_readout_premise": "Not applicable to coefficient-envelope transport; no positive state or observer selected."
+}

@@ -1180,6 +1180,20 @@
       "test_granularity": "one preregistered bounded T2 coefficient/control test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-stationary-conjugation-2026-12-19",
+      "source": "lab/process/d2-stationary-conjugation-preregistration-2026-12-19.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-stationary-conjugation-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does the owned stationary background satisfy c(Tstar)=-Tstar beyond T1, giving full-background preservation in the fixed-metric D2 connection row?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered bounded T2 coefficient/control test",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2035,6 +2049,12 @@
       "description": "Does the actual D2 reference covariant derivative preserve linear Clifford conjugation, including moving metric/frame and normal-projector transport?",
       "reported_attempt_ids": [
         "d2-conjugation-transport-2026-12-19"
+      ]
+    },
+    "d2-stationary-conjugation-2026-12-19": {
+      "description": "Does the owned stationary background satisfy c(Tstar)=-Tstar beyond T1, giving full-background preservation in the fixed-metric D2 connection row?",
+      "reported_attempt_ids": [
+        "d2-stationary-conjugation-2026-12-19"
       ]
     }
   },
@@ -9710,6 +9730,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local zero-matter D2 connection row, B=A0[g] from ambient Levi-Civita spin connection; induced covariant derivative on End(S)-valued one-forms, smooth nonnull normal. Complex-linear Clifford conjugation, distinct from physical sharp."
+      }
+    },
+    {
+      "id": "d2-stationary-conjugation-2026-12-19",
+      "kind": "prospective",
+      "requirement": "d2-stationary-conjugation-2026-12-19",
+      "attempt_id": "d2-stationary-conjugation-2026-12-19",
+      "source": "lab/process/d2-stationary-conjugation-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-19T21:59:26.372549+00:00",
+      "registered_at": "2026-12-19T21:59:26.372549+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the owned stationary background satisfy c(Tstar)=-Tstar beyond T1, giving full-background preservation in the fixed-metric D2 connection row?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.95,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.04
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the owned stationary background satisfy c(Tstar)=-Tstar beyond T1, giving full-background preservation in the fixed-metric D2 connection row?",
+        "provenance": {
+          "type": "Verification-informed after reading November reality/unique-germ theorem and D2 background formula; before new probe. Not blind odds or a positivity forecast.",
+          "ref": "lab/process/d2-stationary-conjugation-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Owned W2 real/reflection-fixed homogeneous59 family used as zero-matter D2 stationary control, primary-minus sharp, complex-linear Clifford conjugation. Local fixed-metric connection row only."
       }
     }
   ],
