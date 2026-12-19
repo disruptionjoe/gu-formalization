@@ -40362,3 +40362,9 @@ d2_stationary_conjugation_2026_12_19:
   evidence: explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md
   next_condition: Actual coupled constraint-propagating solution/current/boundary domain; native real metric-forcing parity already owned. LC due next.
   scope: Reuses native sigma reality through sigma=-c; W2 sheets separate controls. Counter415; LB267.
+
+lc_merge_positive_2026_12_19:
+  status: RULED OUT common positive conserved form on the frozen rank768 pair
+  evidence: explorations/conditional-build/lc-merge-positive-2026-12-19.md
+  next_condition: Changed owned operator/domain discriminator or same-action on-shell current bridge; no more norm tuning on this pair. Ordinary B resumes.
+  scope: SPECULATIVE coefficient exclusion, not native physical positivity. Counter416; PositiveMerge8/24 active; LB267 unchanged.

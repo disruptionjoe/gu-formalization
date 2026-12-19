@@ -1,0 +1,538 @@
+{
+  "outcome": "RULED OUT",
+  "claim": "No common strictly positive Hermitian metric for all -i B_N-lambda B_C on this rank768 frozen quotient; B_C alone obstructs it.",
+  "scope": "SPECULATIVE coefficient result; costs unnecessary to exclusion, individual fixed-lambda full generator not classified, no native D2 domain claim.",
+  "check_count": 26,
+  "checks": [
+    "owned closure dependencies",
+    "six native spinor pivots",
+    "natural and normalized quotient identical",
+    "natural independent row 0",
+    "natural independent row 1",
+    "natural independent row 2",
+    "natural independent row 3",
+    "natural independent row 4",
+    "natural independent row 5",
+    "natural two-sided coordinate inverse",
+    "native N intertwiner",
+    "native C intertwiner",
+    "joint N basis conjugation",
+    "joint C basis conjugation",
+    "N exact square positive one-half",
+    "C minimal polynomial factorization",
+    "real-square projector nonzero",
+    "real-square projector idempotent",
+    "C square on projector is plus one-eighth",
+    "C commutes with projector",
+    "projector exact rank256",
+    "trace C on projector zero",
+    "planted imaginary-square sign rejected",
+    "planted wrong normalization rejected",
+    "N self-adjoint and C skew-adjoint equations differ",
+    "owned N-only positive control replays"
+  ],
+  "C_minimal_polynomial": {
+    "0": "-1/4096",
+    "2": "49/18432",
+    "6": "-49/288",
+    "8": "1"
+  },
+  "spectral_obstruction": "C\u00b2 P=P/8; P\u00b2=P; rank P=256; C restricted to imP has real eigenvalues +/-1/sqrt8, each multiplicity128.",
+  "projector": [
+    [
+      0,
+      1,
+      [
+        [
+          17,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        [
+          33,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      2,
+      [
+        [
+          48,
+          "1/4"
+        ]
+      ]
+    ],
+    [
+      2,
+      1,
+      [
+        [
+          48,
+          "-1/4"
+        ]
+      ]
+    ],
+    [
+      2,
+      2,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      3,
+      0,
+      [
+        [
+          65,
+          "3/23"
+        ]
+      ]
+    ],
+    [
+      3,
+      1,
+      [
+        [
+          80,
+          "-1/92"
+        ]
+      ]
+    ],
+    [
+      3,
+      2,
+      [
+        [
+          96,
+          "1/4"
+        ]
+      ]
+    ],
+    [
+      3,
+      3,
+      [
+        [
+          0,
+          "16/23"
+        ]
+      ]
+    ],
+    [
+      3,
+      4,
+      [
+        [
+          33,
+          "-12/23"
+        ]
+      ]
+    ],
+    [
+      3,
+      5,
+      [
+        [
+          96,
+          "12/23"
+        ]
+      ]
+    ],
+    [
+      4,
+      0,
+      [
+        [
+          96,
+          "-3/92"
+        ]
+      ]
+    ],
+    [
+      4,
+      1,
+      [
+        [
+          113,
+          "-1/368"
+        ]
+      ]
+    ],
+    [
+      4,
+      2,
+      [
+        [
+          65,
+          "-1/8"
+        ]
+      ]
+    ],
+    [
+      4,
+      3,
+      [
+        [
+          33,
+          "-4/23"
+        ]
+      ]
+    ],
+    [
+      4,
+      4,
+      [
+        [
+          0,
+          "6/23"
+        ]
+      ]
+    ],
+    [
+      4,
+      5,
+      [
+        [
+          65,
+          "-6/23"
+        ]
+      ]
+    ],
+    [
+      5,
+      0,
+      [
+        [
+          33,
+          "-1/184"
+        ]
+      ]
+    ],
+    [
+      5,
+      1,
+      [
+        [
+          48,
+          "29/552"
+        ]
+      ]
+    ],
+    [
+      5,
+      2,
+      [
+        [
+          0,
+          "-1/12"
+        ]
+      ]
+    ],
+    [
+      5,
+      3,
+      [
+        [
+          96,
+          "-1/69"
+        ]
+      ]
+    ],
+    [
+      5,
+      4,
+      [
+        [
+          65,
+          "-1/46"
+        ]
+      ]
+    ],
+    [
+      5,
+      5,
+      [
+        [
+          0,
+          "1/23"
+        ]
+      ]
+    ]
+  ],
+  "C_projector": [
+    [
+      0,
+      1,
+      [
+        [
+          48,
+          "-1/8"
+        ]
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        [
+          0,
+          "1/4"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          33,
+          "-1/8"
+        ]
+      ]
+    ],
+    [
+      1,
+      2,
+      [
+        [
+          17,
+          "1/8"
+        ]
+      ]
+    ],
+    [
+      2,
+      1,
+      [
+        [
+          17,
+          "1/8"
+        ]
+      ]
+    ],
+    [
+      2,
+      2,
+      [
+        [
+          33,
+          "1/8"
+        ]
+      ]
+    ],
+    [
+      3,
+      0,
+      [
+        [
+          96,
+          "-3/92"
+        ]
+      ]
+    ],
+    [
+      3,
+      1,
+      [
+        [
+          113,
+          "-1/368"
+        ]
+      ]
+    ],
+    [
+      3,
+      2,
+      [
+        [
+          65,
+          "-1/8"
+        ]
+      ]
+    ],
+    [
+      3,
+      3,
+      [
+        [
+          33,
+          "-4/23"
+        ]
+      ]
+    ],
+    [
+      3,
+      4,
+      [
+        [
+          0,
+          "6/23"
+        ]
+      ]
+    ],
+    [
+      3,
+      5,
+      [
+        [
+          65,
+          "-6/23"
+        ]
+      ]
+    ],
+    [
+      4,
+      0,
+      [
+        [
+          65,
+          "3/184"
+        ]
+      ]
+    ],
+    [
+      4,
+      1,
+      [
+        [
+          80,
+          "-1/736"
+        ]
+      ]
+    ],
+    [
+      4,
+      2,
+      [
+        [
+          96,
+          "1/32"
+        ]
+      ]
+    ],
+    [
+      4,
+      3,
+      [
+        [
+          0,
+          "2/23"
+        ]
+      ]
+    ],
+    [
+      4,
+      4,
+      [
+        [
+          33,
+          "-3/46"
+        ]
+      ]
+    ],
+    [
+      4,
+      5,
+      [
+        [
+          96,
+          "3/46"
+        ]
+      ]
+    ],
+    [
+      5,
+      0,
+      [
+        [
+          0,
+          "-1/368"
+        ]
+      ]
+    ],
+    [
+      5,
+      1,
+      [
+        [
+          17,
+          "-29/1104"
+        ]
+      ]
+    ],
+    [
+      5,
+      2,
+      [
+        [
+          33,
+          "-1/48"
+        ]
+      ]
+    ],
+    [
+      5,
+      3,
+      [
+        [
+          65,
+          "-1/138"
+        ]
+      ]
+    ],
+    [
+      5,
+      4,
+      [
+        [
+          96,
+          "-1/184"
+        ]
+      ]
+    ],
+    [
+      5,
+      5,
+      [
+        [
+          33,
+          "1/92"
+        ]
+      ]
+    ]
+  ],
+  "projector_rank": 256,
+  "old_positive_control_checks": 50,
+  "solver_used": false,
+  "dependencies": {
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "lab/process/lc-connection-merge-certificates.json": "a892768090d40fba99ba690191ff40ee5a37fa04ea2a9267ecfa5810bc997dfb",
+    "lab/process/lc-conserved-merge-certificates.json": "6b297f913a68b67b164e184bfb277cc715602f22ead3fa7df1a815c94bc776aa",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/lc_predictive_merge_probe.py": "fe7733df95c16a14bc259e18d6a5b4d2c2790ea161d904f88c7677f97bc5915a",
+    "tests/program-focus/lc_conserved_merge_probe.py": "e1ec389a6ec780468c415d2b8428f12f6a9bfcfa7f9061d4f447c09bf458e42a",
+    "lab/process/lc-merge-positive-preregistration-2026-12-19.json": "c3a9aa44d330ecd5b4dae033f07f6aeb2e7df083691cfd59e4ced8bfc621feaf"
+  },
+  "probe_sha256": "ade221983718380830eb330bd167d1ee81628f0f79404d7b6818d8fe77b2d664"
+}
