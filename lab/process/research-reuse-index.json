@@ -11602,6 +11602,43 @@
           "owner_ref": "explorations/conditional-build/d2-conjugation-transport-2026-12-19.md"
         }
       ]
+    },
+    {
+      "id": "d2-stationary-conjugation-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md",
+      "tested_statement": "ESTABLISHED native stationary c parity to all germ orders, reusing native sigma reality through sigma=-c; full connection-row preservation. Physical solution-domain/current remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-stationary-conjugation",
+        "carrier": "Native D2 stationary connection germ; W2 family only as separate control",
+        "convention": "sharp=sigma c; on primary-minus real connection carrier sigma=-c",
+        "class": "Native homogeneous zero-matter germ and fixed-metric connection row",
+        "premises": [
+          "lab/process/d2-stationary-conjugation-preregistration-2026-12-19.json",
+          "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/d2-stationary-conjugation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_stationary_conjugation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "D2 own-wedge small-h germ; W2 real59 controls separate. Native real metric-forcing parity already owned. Actual coupled solution/current/boundary domain remains separate.",
+      "owner_ref": "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual coupled constraint-propagating solution/current/boundary domain",
+          "owner_ref": "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md"
+        }
+      ]
     }
   ]
 }

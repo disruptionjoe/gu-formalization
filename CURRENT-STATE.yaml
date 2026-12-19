@@ -40356,3 +40356,9 @@ d2_conjugation_transport_2026_12_19:
   evidence: explorations/conditional-build/d2-conjugation-transport-2026-12-19.md
   next_condition: Test full stationary recursion for c(Tstar)=-Tstar on the same owned germ; metric row, matter, current and boundary domain remain separate.
   scope: Moving frame and nonnull normal retained; full coupled-domain closure UNDETERMINED. Counter414; LB266.
+
+d2_stationary_conjugation_2026_12_19:
+  status: ESTABLISHED native all-order germ parity and full-background connection-row preservation
+  evidence: explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md
+  next_condition: Actual coupled constraint-propagating solution/current/boundary domain; native real metric-forcing parity already owned. LC due next.
+  scope: Reuses native sigma reality through sigma=-c; W2 sheets separate controls. Counter415; LB267.
