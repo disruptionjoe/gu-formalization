@@ -1,0 +1,82 @@
+{
+  "kind": "known_answer_reference_controls_and_owned_coefficient_replay",
+  "basis_commit": "9c8e0dc43b791d3a9066f71eba74a60f4ed627e2",
+  "scientific_counter_credit": 0,
+  "checks_passed": 35,
+  "checks": [
+    "nine_test_vectors_are_eta_null",
+    "cone_constraints_rank_nine",
+    "cone_kernel_contains_eta",
+    "volume_differential_removes_remaining_scale",
+    "trace_on_pure_scale",
+    "four_dimensional_determinant_scale",
+    "positive_scale_density_square",
+    "volume_log_differential_scale_direction",
+    "jacobi_determinant_differential",
+    "log_volume_differential",
+    "false_trace_factor_detected",
+    "fixed_volume_tangents_trace_free",
+    "fixed_volume_tangent_inertia_6_3_0",
+    "three_negative_tilts_remain",
+    "covector_null",
+    "relative_nilpotent_square_zero",
+    "kerr_schild_determinant_constant",
+    "kerr_schild_inverse",
+    "comparison_ray_eta_null",
+    "same_volume_different_null_cone",
+    "relative_operator_not_identity",
+    "nontrivial_jordan_not_positive_codiagonal",
+    "reference_time_axis_stays_timelike",
+    "reference_time_covector_stays_timelike",
+    "native_fibre_density_unchanged",
+    "induced_base_density_square_unchanged",
+    "owned_kerr_schild_B_all_210_pairs_zero",
+    "zero_form_does_not_mean_zero_sharp_curvature",
+    "owned_conformal_B_all_210_pairs_zero",
+    "same_volume_nonnull_control_det",
+    "same_volume_does_not_force_coefficient_zero",
+    "lorentz_endomorphism_bases_typed",
+    "null_dyad_KRK_zero",
+    "null_dyad_sharp_trace_pairs_zero",
+    "wrong_covector_raise_detected"
+  ],
+  "cone_constraint_rank": 9,
+  "cone_plus_volume_differential_rank": 10,
+  "fixed_volume_fibre_tangent_inertia": [
+    6,
+    3,
+    0
+  ],
+  "kerr_schild_metric": [
+    [
+      "-1/2",
+      "1/2",
+      "0",
+      "0"
+    ],
+    [
+      "1/2",
+      "3/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "kerr_schild_det": "-1",
+  "changed_null_ray_value": "1/2",
+  "owned_coefficient_pairs_checked_per_metric": 210,
+  "kerr_schild_coefficient_zero": true,
+  "equal_volume_control_nonzero_entries": 20,
+  "scope": "Pointwise four-dimensional Lorentz metrics; leading D2 coefficient replay only. Not a solution, gauge reduction or finite-h test."
+}

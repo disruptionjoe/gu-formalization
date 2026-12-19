@@ -211,3 +211,15 @@ Native hypotheses UNDETERMINED; no active priority change. [Assessment](robust-g
 | ROR-42 | Coupled regularity at a partial-response pole / LB-CLASS U01 | High / finite control complete; local medium, domain high | Attach existing source-span leakage continuation. Full claim requires actual lower blocks, fibre integration and common domain; a partial inverse pole alone does not decide it. |
 | ROR-43 | W2 branch action ordering / LB-CLASS existing fold proposal | Medium / bounded after multiplier authentication | Attach December14 action-coefficient proposal; no repeat fold test. Needs actual reduced action/Euler multiplier and common boundary normalization; not thermal preference. |
 | ROR-44 | Same-action thermal holonomy comparison / LB-CLASS state bridge | Conditional high / high, currently untyped | Park behind native thermal functional, evolution, holonomy, moment domain and controlled limit. Reuse ROR-22/23; no compactification or datum adopted. |
+
+## 2026-12-19 — causal structure/volume and conformal-ray scope
+
+[Assessment, prior owners and exact reference controls](causal-volume-assessment-2026-12-19.md), basis `9c8e0dc43b791d3a9066f71eba74a60f4ed627e2`. Attachments to W151, ROR-05 and the existing D2 coefficient/solution bridge, not new bets or priority entries. Native solution/readout hypotheses remain UNDETERMINED.
+
+| Existing home | Retained question | Impact / difficulty | Trigger / disposition |
+| --- | --- | --- | --- |
+| W151 / ROR-05 | Which owned observed readouts provide causal structure and normalized volume separately? | High / standard identities checked; native bridge high | ADAPT: a declared observed Lorentzian solution with theorem hypotheses and same-action readouts; no direct Malament transfer to ambient K95. |
+| D2 cone/spectral owners / LB-CLASS U01 | Which conformal and null rank-one leading-coefficient zeros persist in the full same-action operator on admitted solutions? | High / medium-to-high, domain dependent | ATTACH: full finite-h operator/background/domain before testing protection. Kerr–Schild coefficient zeros already have unchanged volume and changed cones; do not rerun unrestricted conformal-only selection. No capped work reopened. |
+| Rule ledger / object-routing T03 | Is scale gauge or observable? | High conditional / unresolved generator/readout bridge | REUSE: require a same-action preserved gauge identity or a distinguishing observable. Volume reconstruction is not positive-state construction. |
+
+Cheap dispatch consumed: 35 grouped exact checks, including three complete 210-entry coefficient replays. No scientific counter credit, new opportunity ID, datum, grade, SOURCE, cap or scheduled priority change. LC411 remains due.
