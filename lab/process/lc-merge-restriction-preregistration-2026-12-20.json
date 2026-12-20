@@ -1,0 +1,23 @@
+{
+  "id": "lc-merge-restriction-2026-12-20",
+  "basis_revision": "e7fc893269ed0eefbb456a91250f5bad6c966bbb",
+  "registered_at": "2026-12-20T23:38:38.250799+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
+  "criteria": {
+    "ESTABLISHED": "Exact stabilized kernel and dimension certificate, with original-view ranks. This outcome forecasts classification, not a nonzero positive space.",
+    "RULED OUT": "Exact inconsistency in the proposed inherited-sector premise.",
+    "UNDETERMINED": "Cannot certify invariant core or readout within bounded exact method."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.13
+  },
+  "forecast_disclosure": "Verification-informed by inherited degree8 C minimal polynomial and rational Clifford operators; no new core computation yet. Not a native-existence forecast.",
+  "controls": "Authenticate N,C from existing native quotient intertwiners and dependency hashes; replay minimal polynomial; iterated row constraints for C\u00b2+I/8 and right multiplication by N,C, exact rank witnesses; standalone C-only sector and sign-error controls.",
+  "cap": "One fixed pair, at most768 descending steps; no generator tuning, extra terms, native domain or new norm variants. Tier1 reviews and limited Lean for any exclusion.",
+  "class_covered": "SPECULATIVE complex S128^6 coefficient quotient; common invariant linear restrictions for all L_lambda=-iN-lambda C, real lambda. Static common positive form only.",
+  "observer_readout_premise": "Original O=(F,FN4,FN5), q\u00b1=(f,a\u00b1b); keep actual retention dimension explicit. This restriction differs from quotienting arbitrary original states. No action-derived restriction or physical state adoption."
+}

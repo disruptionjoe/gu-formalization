@@ -1418,6 +1418,20 @@
       "test_granularity": "one actual lower-term and mixing test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-merge-restriction-2026-12-20",
+      "source": "lab/process/lc-merge-restriction-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "lc-merge-restriction-2026-12-20"
+      ],
+      "recorded_expected_delta": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one maximal common invariant restriction",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2375,6 +2389,12 @@
       "description": "How do actual geometric and leading background lower terms act on the three native clock vectors, and do they mix outside the principal module?",
       "reported_attempt_ids": [
         "d2-clock-mixing-2026-12-20"
+      ]
+    },
+    "lc-merge-restriction-2026-12-20": {
+      "description": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
+      "reported_attempt_ids": [
+        "lc-merge-restriction-2026-12-20"
       ]
     }
   },
@@ -10662,6 +10682,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Actual D2 zero-matter homogeneous small-h branch; G0-invariant imaginary connection tangent sector, nonnull rho face, Gaussian whole-time Fourier profiles; fixed actual coefficients."
+      }
+    },
+    {
+      "id": "lc-merge-restriction-2026-12-20",
+      "kind": "prospective",
+      "requirement": "lc-merge-restriction-2026-12-20",
+      "attempt_id": "lc-merge-restriction-2026-12-20",
+      "source": "lab/process/lc-merge-restriction-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T23:38:38.250799+00:00",
+      "registered_at": "2026-12-20T23:38:38.250799+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.13
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
+        "provenance": {
+          "type": "Verification-informed by inherited degree8 C minimal polynomial and rational Clifford operators; no new core computation yet. Not a native-existence forecast.",
+          "ref": "lab/process/lc-merge-restriction-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE complex S128^6 coefficient quotient; common invariant linear restrictions for all L_lambda=-iN-lambda C, real lambda. Static common positive form only."
       }
     }
   ],
