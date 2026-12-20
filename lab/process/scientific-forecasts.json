@@ -1264,6 +1264,20 @@
       "test_granularity": "one full cutoff form/domain and all-channel identity",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-normal-prolongation-2026-12-19",
+      "source": "lab/process/d2-normal-prolongation-preregistration-2026-12-19.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-normal-prolongation-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does differentiating the native algebraic kernel constraint yield first-order evolution, or does an exact tangential second-order image term survive?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one native differentiated-constraint order test",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2155,6 +2169,12 @@
       "description": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
       "reported_attempt_ids": [
         "lc-full-cutoff-2026-12-19"
+      ]
+    },
+    "d2-normal-prolongation-2026-12-19": {
+      "description": "Does differentiating the native algebraic kernel constraint yield first-order evolution, or does an exact tangential second-order image term survive?",
+      "reported_attempt_ids": [
+        "d2-normal-prolongation-2026-12-19"
       ]
     }
   },
@@ -10046,6 +10066,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE existing strict-cone scalar Wick quartic on normalized Haar T2, unchanged positive free Fock representation, all occupation sectors at each finite M; inactive modes retain free dynamics."
+      }
+    },
+    {
+      "id": "d2-normal-prolongation-2026-12-19",
+      "kind": "prospective",
+      "requirement": "d2-normal-prolongation-2026-12-19",
+      "attempt_id": "d2-normal-prolongation-2026-12-19",
+      "source": "lab/process/d2-normal-prolongation-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-20T03:37:46.631942+00:00",
+      "registered_at": "2026-12-20T03:37:46.631942+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does differentiating the native algebraic kernel constraint yield first-order evolution, or does an exact tangential second-order image term survive?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does differentiating the native algebraic kernel constraint yield first-order evolution, or does an exact tangential second-order image term survive?",
+        "provenance": {
+          "type": "Verification-informed by the owned constant-rank identity and specialist feasibility reading, before native sparse tests; no forecast of actual solution existence.",
+          "ref": "lab/process/d2-normal-prolongation-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native K95 invariant imaginary connection tangent at real zero-matter D2 small-h germ; smooth nonnull base normal; exact actual coefficient operators. Native orthonormal principal probes use imaginary multiples of grade0/3."
       }
     }
   ],

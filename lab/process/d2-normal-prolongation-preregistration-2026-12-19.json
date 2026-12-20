@@ -1,0 +1,24 @@
+{
+  "id": "d2-normal-prolongation-2026-12-19",
+  "basis_revision": "11f1f10ca4b972699ca5d582e26250061f4cc287",
+  "registered_at": "2026-12-20T03:37:46.631942+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does differentiating the native algebraic kernel constraint yield first-order evolution, or does an exact tangential second-order image term survive?",
+  "criteria": {
+    "ESTABLISHED": "Exact differentiated equation, invariant kernel-to-kernel cancellation and a certified remaining-order conclusion on native imaginary symbols. A nonzero residual is an established order result, not a failure outcome.",
+    "RULED OUT": "Exact failure of the typed differentiation/cancellation premises in the declared class.",
+    "UNDETERMINED": "Required native symbol or remaining-order certification unresolved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Verification-informed by the owned constant-rank identity and specialist feasibility reading, before native sparse tests; no forecast of actual solution existence.",
+  "controls": "Pi P_eta G P_eta Pi; Pi P_eta G P_eta Q; test D r=0 for any witness to rule out simple factorization through the existing constraint. Small variable-coefficient differentiation and wrong-sign controls.",
+  "cap": "At most112 fixed sparse seeds: normal0, tangent1 then4; form slots0..13, blades 0,7,14,28 (grade0 or3), input projected to normal image. Stop at first certified nonzero witness, record whether D r=0. At most40 auxiliary exact checks; no full-census or PDE solve.",
+  "class_covered": "Native K95 invariant imaginary connection tangent at real zero-matter D2 small-h germ; smooth nonnull base normal; exact actual coefficient operators. Native orthonormal principal probes use imaginary multiples of grade0/3.",
+  "operator_ceiling": "A residual order result for one-step differentiated constraint, not a no-go for enlarged prolongations or analytic existence. No physical domain/current adoption.",
+  "observer_readout_premise": "Full reconstructed native imaginary tangent retained; no observed quotient or positive norm, no negative differentiation direction removed."
+}
