@@ -1323,16 +1323,16 @@
     },
     {
       "id": "d2-response-closure-2026-12-20",
-      "source": "lab/process/d2-response-closure-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-response-closure-2026-12-20"
       ],
       "recorded_expected_delta": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED minimal mixed principal response closure ranks8,9,11,12 and null-channel ranks5,6 on the owned19D module; actual variable-coefficient domain UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one bounded T2 principal response-closure bridge",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10300,12 +10300,12 @@
       "source": "lab/process/d2-response-closure-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T20:17:18.390343+00:00",
       "registered_at": "2026-12-20T20:17:18.390343+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.07279999999999998,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
       "statement": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

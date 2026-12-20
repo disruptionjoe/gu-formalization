@@ -11976,6 +11976,43 @@
           "owner_ref": "explorations/conditional-build/lc-merge-visibility-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-response-closure-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
+      "tested_statement": "ESTABLISHED minimal mixed principal response closure ranks8,9,11,12 and null-channel ranks5,6 on the owned19D module; actual variable-coefficient domain UNDETERMINED.",
+      "signature": {
+        "object": "d2-response-closure",
+        "carrier": "Native19D imaginary principal module with12 normal-image amplitudes",
+        "convention": "Exact rational simultaneous row closure under H1,H10, and fixed null controls",
+        "class": "D2 K95 P0/P1/P10 principal module; lower-term invariance not supplied",
+        "premises": [
+          "lab/process/d2-response-closure-preregistration-2026-12-20.json",
+          "explorations/conditional-build/d2-mixed-factor-2026-12-19.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-response-closure-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_response_closure_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Principal module and computational constraint readouts only. No actual lower-term invariance, first-order differential closure, convergent solution or physical admission.",
+      "owner_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual variable-coefficient convergence or existence estimate with reconstructed traces; real metric integrated constraints remain separate",
+          "owner_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md"
+        }
+      ]
     }
   ]
 }
