@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 271,
+      "runs": 272,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 421,
+    "count": 422,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10594,5 +10594,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED native differentiated-constraint kernel quadratic cancellation and nonzero image quadratic coefficient; factorization, first-order normal form and actual extension UNDETERMINED.",
     "effect": "Native local order diagnostic only; scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
+  },
+  "d2_constraint_factor_2026_12_19": {
+    "evidence": "explorations/conditional-build/d2-constraint-factor-2026-12-19.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED exact residual-through-constraint factorization on the closed six-dimensional native P0/P1 module; full-carrier mixed-direction and actual lower-term closure UNDETERMINED.",
+    "effect": "Fixed native principal-module factorization only; scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
   }
 }

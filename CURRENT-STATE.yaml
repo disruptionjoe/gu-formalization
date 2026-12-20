@@ -40398,3 +40398,9 @@ d2_normal_prolongation_2026_12_19:
   evidence: explorations/conditional-build/d2-normal-prolongation-2026-12-19.md
   next_condition: Test factorization through the existing constraint on an authenticated block, then mixed-covector and actual lower-term closure. Actual extension remains UNDETERMINED.
   scope: One-step raw equations are not first order; no exclusion of improved or enlarged normal forms. Counter421; LB271; bets unchanged.
+
+d2_constraint_factor_2026_12_19:
+  status: ESTABLISHED exact residual-through-constraint factor on native six-dimensional P0/P1 module
+  evidence: explorations/conditional-build/d2-constraint-factor-2026-12-19.md
+  next_condition: Mixed-direction common factor on a justified native module, then actual lower-term closure. Full carrier and analytic extension remain UNDETERMINED.
+  scope: RankD and stacked rank both2 on a four-dimensional normal image; positive principal test only. Counter422; LB272; bets unchanged.
