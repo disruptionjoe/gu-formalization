@@ -1,0 +1,24 @@
+{
+  "id": "d2-frozen-trace-2026-12-19",
+  "basis_revision": "560ee5e06e6d414feb439bc516df41007167df14",
+  "registered_at": "2026-12-20T02:03:29.737020+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the full constrained frozen native D2 imaginary-connection pencil supply a linear-in-frequency root bound and a local weighted-Fourier analytic trace-extension class with exact kernel reconstruction?",
+  "criteria": {
+    "ESTABLISHED": "Authenticate native hypotheses and derive full-pencil root/propagator bound and reconstructed analytic trace graph, including nonnormal controls.",
+    "RULED OUT": "Exact counterexample within the authenticated frozen class defeats the bound or trace theorem.",
+    "UNDETERMINED": "Required native rank, lower-block or coupled-decoupling bridge unavailable."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Verification-informed by inspected constant-rank determinant and algebraic-kernel owners; proposed root-bound route identified before new computations.",
+  "controls": "Exact3x3 constrained pencil with actual symbolic lower coefficients, Schur determinant, reconstruction, normal jets, two clock-sign controls and nilpotent-leading countercontrol. Native transfer is the invariant proof, not substitution of a toy lower matrix.",
+  "cap": "One invariant proof and at most50 small exact controls. No full native matrix assembly, PDE solver, global exterior or variable-coefficient propagation claim.",
+  "class_covered": "Constant-coefficient Noether-reduced frozen D2 quadratic imaginary connection sector on the owned sufficiently-small-h zero-matter germ; fixed nonnull base clock, full native zeroth matrix, whole frozen transverse R13 diagnostic.",
+  "operator_ceiling": "Analytic regularity class and local time existence only; not physical admission, invariant positive norm, actual variable-coefficient domain, exterior completion or stability.",
+  "observer_readout_premise": "Full frozen connection field retained; no reduced observer readout, positive state norm or mode deletion."
+}
