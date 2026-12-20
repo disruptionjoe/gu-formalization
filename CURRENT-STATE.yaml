@@ -40423,8 +40423,8 @@ u01_convergence_2026_12_19:
   local_and_canonical: 3
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
-  assessment: Local progress established; convergence to actual solutions and a preserved global domain not demonstrated.
-  continuation: B424 principal response closure completed; B425 is next. Prefer L1/L2 within existing selection; eight obligations remain and E1 is unspent.
+  assessment: Actual local analytic tangent solutions now established in the restricted clock-mode imaginary sector; unrestricted L1/L2 and preserved global domain remain UNDETERMINED.
+  continuation: B425 actual restricted clock-mode tangent solutions established; B426 is next. General L1/L2 remain open, eight obligations remain, E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40446,3 +40446,9 @@ d2_response_closure_2026_12_20:
   evidence: explorations/conditional-build/d2-response-closure-2026-12-20.md
   next_condition: Actual variable-coefficient estimate or enlarged differential formulation retaining derivative compatibility and lower terms; no repeated principal response rank test.
   scope: Joint response ranks8,9,11,12; null responses5,6. L1 and L2 remain UNDETERMINED. Counter425; LB274; bets9/24 unchanged; nextLC427.
+
+d2_clock_mode_2026_12_20:
+  status: ESTABLISHED actual local analytic tangent solutions in affine clock-mode imaginary D2 sector
+  evidence: explorations/conditional-build/d2-clock-mode-2026-12-20.md
+  next_condition: Controlled common-collar extension or bounded-frequency synthesis with retained native coefficients; full real-metric coupling and physical boundary admission remain separate.
+  scope: Actual restricted tangent solutions and fibre-normal trace graph; unrestricted L1/L2 UNDETERMINED. Counter426; LB275; bets9/24 unchanged; nextLC427.

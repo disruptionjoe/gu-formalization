@@ -1,0 +1,105 @@
+{
+  "checks": [
+    "clock covector fixed 0",
+    "clock norm invariant 0",
+    "positive determinant 0",
+    "cross terms removed 0",
+    "positive Schur complement congruence 0",
+    "dual normal norm 0",
+    "clock covector fixed 1",
+    "clock norm invariant 1",
+    "positive determinant 1",
+    "cross terms removed 1",
+    "positive Schur complement congruence 1",
+    "dual normal norm 1",
+    "representative normal positive",
+    "normal rank does not depend on clock frequency",
+    "nonzero native image witness",
+    "native imaginary grades preserved",
+    "witness tangential form slots",
+    "witness exact coefficient magnitudes",
+    "actual algebraic row",
+    "actual ODE row",
+    "fixed time mode",
+    "inverse derivative retained",
+    "frozen inverse fails actual algebraic row",
+    "wrong kernel trace rejected",
+    "omitted inverse derivative detected",
+    "nonzero real control at lambda2"
+  ],
+  "checks_passed": 26,
+  "id": "d2-clock-mode-2026-12-20",
+  "native_image_witness": [
+    [
+      2,
+      7,
+      "-2"
+    ],
+    [
+      3,
+      11,
+      "-2"
+    ],
+    [
+      4,
+      19,
+      "-2"
+    ],
+    [
+      5,
+      35,
+      "-2"
+    ],
+    [
+      6,
+      67,
+      "-2"
+    ],
+    [
+      7,
+      131,
+      "-2"
+    ],
+    [
+      8,
+      259,
+      "-2"
+    ],
+    [
+      9,
+      515,
+      "-2"
+    ],
+    [
+      10,
+      1027,
+      "-2"
+    ],
+    [
+      11,
+      2051,
+      "-2"
+    ],
+    [
+      12,
+      4099,
+      "-2"
+    ],
+    [
+      13,
+      8195,
+      "-2"
+    ]
+  ],
+  "normal_squared_norm": "rho^2/2",
+  "owner_hashes": {
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9",
+    "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md": "f46bde12a76875b78afcb99e830ed97185c93f0c48bc7dceb789607edf097fe9",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "lab/process/d2-clock-mode-preregistration-2026-12-20.json": "6fe73b58bcd00a16bdf266e1265225bd37b9913292a666de90b03153765aa929",
+    "tests/program-focus/d2_normal_prolongation_probe.py": "7452757eddfad0e66aedcbb38a440a102773c9394b38311e3cc03344c6f51d9e",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0"
+  },
+  "scope": "Exact controls plus reviewed invariant proof; no native lower matrix computation or quantitative exterior bound"
+}

@@ -207,3 +207,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December20 B424 update
 
 [Principal response closure](../../explorations/conditional-build/d2-response-closure-2026-12-20.md): mixed-plane response ranks8→9→11→12, individual null channels5→6. This sizes an enlargement after the failed pure factor, but finite amplitude closure does not lower derivative order or establish actual solutions. L1 and L2 remain UNDETERMINED; known open count stays8 (zero closed, zero newly discovered atomic obligations). U03 deferred; E1 unspent and not yet attemptable on this evidence. The December26 decision remains Joe’s. Next ordinary step needs actual lower terms/compatibility or an estimate, not another principal rank census.
+
+### December20 B425 update
+
+[Actual clock-mode realization](../../explorations/conditional-build/d2-clock-mode-2026-12-20.md) establishes nonzero analytic local tangent germs with full varying coefficients on the native affine clock-mode imaginary sector. Compatible traces on a fibre-normal rho face extend within that sector. This is an actual-solution foothold for L1, beyond formal jets, but not arbitrary base-time data or the full real-metric coupled domain. L1 and L2 remain UNDETERMINED at their full scope; count8 unchanged (zero atomic obligations closed or added). E1 unspent and not justified by this compact interior collar; U03 deferred, December26 Joe decision unchanged.

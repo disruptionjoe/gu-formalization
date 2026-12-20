@@ -12013,6 +12013,43 @@
           "owner_ref": "explorations/conditional-build/d2-response-closure-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-mode-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+      "tested_statement": "ESTABLISHED nonzero actual analytic local tangent solutions and compatible fibre-normal traces in the affine clock-mode imaginary D2 sector; unrestricted L1/L2 and exterior UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-mode",
+        "carrier": "G0-invariant full imaginary connection fields with fixed time eigenvalue",
+        "convention": "Analytic rho=-y^-1(dt,dt) collar; actual moving coefficients and kernel reconstruction",
+        "class": "Real zero-matter homogeneous D2 small-h branch on timelike dt locus",
+        "premises": [
+          "lab/process/d2-clock-mode-preregistration-2026-12-20.json",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-mode-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_mode_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Exact symmetry sector of actual variable-coefficient D2 tangent equations; local analytic rho collar and fixed time eigenvalue. No unrestricted base-Cauchy, nonlinear, physical-domain or exterior transfer.",
+      "owner_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Common-collar or bounded-frequency estimates, then extension beyond the declared clock-mode imaginary sector; full real metric integrated constraints and exterior remain separate",
+          "owner_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md"
+        }
+      ]
     }
   ]
 }

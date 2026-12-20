@@ -1337,16 +1337,16 @@
     },
     {
       "id": "d2-clock-mode-2026-12-20",
-      "source": "lab/process/d2-clock-mode-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-mode-2026-12-20"
       ],
       "recorded_expected_delta": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED nonzero actual analytic local tangent solutions and compatible fibre-normal traces in the affine clock-mode imaginary D2 sector; unrestricted L1/L2 and exterior UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one bounded T2 actual symmetry-reduced trace realization",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10356,12 +10356,12 @@
       "source": "lab/process/d2-clock-mode-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T20:25:12.192161+00:00",
       "registered_at": "2026-12-20T20:25:12.192161+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.21499999999999997,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
       "statement": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
