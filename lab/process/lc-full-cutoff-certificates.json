@@ -1,0 +1,39 @@
+{
+  "M1_potential": "3*r**2/8 - 3*r/2 + 3/4",
+  "M1_vacuum_source_norm_squared": "9/16",
+  "checks": [
+    "Wick square completion",
+    "planted positive-Wick inference rejected",
+    "M1 real-field quadratic normalization",
+    "M1 real-field quartic normalization",
+    "M1 Wick potential",
+    "vacuum mean exactly zero",
+    "vacuum source norm matches owned g4",
+    "M1 stronger radial potential bound",
+    "full M1 differential operator on vacuum",
+    "mode count k1",
+    "frequency lower comparison k1",
+    "mode count k2",
+    "frequency lower comparison k2",
+    "mode count k3",
+    "frequency lower comparison k3",
+    "mode count k4",
+    "frequency lower comparison k4",
+    "full block vacuum resolvent",
+    "source norm equals imaginary self-energy",
+    "full response norm retains hidden weight",
+    "imaginary resolvent identity",
+    "vacuum response upper bound",
+    "planted hidden-weight omission rejected"
+  ],
+  "checks_passed": 23,
+  "class_covered": "All occupation sectors at finite momentum cutoff; native transfer and infinite limit UNDETERMINED",
+  "id": "lc-full-cutoff-2026-12-19",
+  "owner_hashes": {
+    "explorations/conditional-build/lc-channel-return-2026-12-19.md": "5d94ae476006107150c5e410c9123a1558a25c540298f1d7636cb47d699fdbba",
+    "explorations/conditional-build/lc-four-particle-2026-12-18.md": "bed19a76136bf3170efc71d6684f2ca6c00f6fe4777b3a879e08a55ef91045fe",
+    "explorations/conditional-build/lc-wick-domain-2026-12-15.md": "951d1a054f968f2c6eb1e68b1b7f68ff6db2c602393374679e4902c7b4668d44",
+    "lab/process/lc-full-cutoff-preregistration-2026-12-19.json": "e34ffb6de457ed189d848ceb3e81835d35aa8ba0b2ffd3f93e3b26996ea4b8aa"
+  },
+  "proof_ceiling": "Infinite-dimensional form construction in owner proof, not certified by finite block controls"
+}

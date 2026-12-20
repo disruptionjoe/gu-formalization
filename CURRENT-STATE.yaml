@@ -40386,3 +40386,9 @@ d2_variable_jets_2026_12_19:
   evidence: explorations/conditional-build/d2-variable-jets-2026-12-19.md
   next_condition: LC419 due first; then actual variable-coefficient existence or convergence estimate with reconstructed traces. Real metric integrated constraints remain separate.
   scope: No additional finite-order independent normal constraint; actual solution domain UNDETERMINED. Counter419; LB270; bets unchanged.
+
+lc_full_cutoff_2026_12_19:
+  status: ESTABLISHED full occupation-space finite-cutoff scalar Wick form and full-channel response
+  evidence: explorations/conditional-build/lc-full-cutoff-2026-12-19.md
+  next_condition: Ordinary B420 returns to D2 variable-coefficient existence estimate. Joint Witness needs actual full-response cutoff-uniform control; Positive Merge16 leads next LC.
+  scope: SPECULATIVE comparator; infinite interacting limit UNDETERMINED. Counter420; LB270 unchanged; Joint9 of24. No native transfer.

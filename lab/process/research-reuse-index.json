@@ -11788,6 +11788,43 @@
           "owner_ref": "explorations/conditional-build/d2-variable-jets-2026-12-19.md"
         }
       ]
+    },
+    {
+      "id": "lc-full-cutoff-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+      "tested_statement": "ESTABLISHED full occupation-space finite-momentum-cutoff closed form and selfadjoint all-channel vacuum/excitation resolvent; uniform interacting limit UNDETERMINED.",
+      "signature": {
+        "object": "lc-full-cutoff",
+        "carrier": "Full existing scalar Fock space with finite active momentum modes and free complement",
+        "convention": "Normalized Haar T2, original vacuum Wick ordering, no counterterm or occupation cutoff",
+        "class": "SPECULATIVE existing strict-cone scalar quartic at every finite momentum cutoff",
+        "premises": [
+          "lab/process/lc-full-cutoff-preregistration-2026-12-19.json",
+          "explorations/conditional-build/lc-wick-domain-2026-12-15.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/lc-full-cutoff-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_full_cutoff_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "All occupation sectors at finite momentum cutoff; closed-form realization and exact full-channel identity only. Infinite interacting limit and native transfer UNDETERMINED.",
+      "owner_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Cutoff-uniform actual full excitation-response estimate or full resolvent convergence; native K95 bridge separate",
+          "owner_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md"
+        }
+      ]
     }
   ]
 }

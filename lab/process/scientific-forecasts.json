@@ -1253,16 +1253,16 @@
     },
     {
       "id": "lc-full-cutoff-2026-12-19",
-      "source": "lab/process/lc-full-cutoff-preregistration-2026-12-19.json",
+      "source": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
       "source_commit": null,
       "requirements": [
         "lc-full-cutoff-2026-12-19"
       ],
       "recorded_expected_delta": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED full occupation-space finite-momentum-cutoff closed form and selfadjoint all-channel vacuum/excitation resolvent; uniform interacting limit UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one full cutoff form/domain and all-channel identity",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10020,12 +10020,12 @@
       "source": "lab/process/lc-full-cutoff-preregistration-2026-12-19.json",
       "recorded_at": "2026-12-20T03:28:50.910143+00:00",
       "registered_at": "2026-12-20T03:28:50.910143+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.06979999999999999,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
       "statement": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
