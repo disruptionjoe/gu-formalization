@@ -1,0 +1,24 @@
+{
+  "id": "d2-clock-mode-2026-12-20",
+  "basis_revision": "299813092335ef463584ad4da00f4eb315556308",
+  "registered_at": "2026-12-20T20:25:12.192161+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
+  "criteria": {
+    "ESTABLISHED": "Authenticate exact symmetry reduction, analytic coefficients, nonnull normal and nonzero image, and prove actual local analytic solution germs with retained kernel equation.",
+    "RULED OUT": "Exact contradiction to an essential symmetry, normal or reconstruction premise defeats this ansatz only; T1 review before accepting a kill.",
+    "UNDETERMINED": "A required native equivariance, analytic transport, invertibility or coupled-row bridge is missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Verification-informed by owned affine homogeneity and imaginary-sector decoupling; new reduction and controls not yet computed.",
+  "controls": "Affine congruence with first row(1,0,0,0), rho invariance and transitivity argument; dual fibre normal norm; native P1 on i e0 scalar seed; variable-coefficient descriptor including inverse derivatives; wrong trace and omission controls.",
+  "cap": "At most40 exact grouped controls and invariant proof. No native dense assembly, second ansatz, new physical boundary realization or finite-h exterior attempt.",
+  "class_covered": "Local zero-matter D2 own-wedge small-h branch, imaginary connection tangent sector, dt timelike, G0-invariant and fixed time eigenvalue, compact rho collar.",
+  "operator_ceiling": "Actual symmetry-reduced local linear tangent solutions if proved; not arbitrary base-Cauchy data, unrestricted L1/L2, physical positivity, global domain, exterior bound or nonlinear solutions.",
+  "observer_readout_premise": "dt and rho are auxiliary coordinates for solution construction; no physical observer/clock or admission domain selected. Metric and matter tangent fields zero by owned sector decoupling."
+}

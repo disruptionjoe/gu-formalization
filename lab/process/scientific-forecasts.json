@@ -1334,6 +1334,20 @@
       "test_granularity": "one bounded T2 principal response-closure bridge",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-mode-2026-12-20",
+      "source": "lab/process/d2-clock-mode-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-mode-2026-12-20"
+      ],
+      "recorded_expected_delta": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one bounded T2 actual symmetry-reduced trace realization",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2255,6 +2269,12 @@
       "description": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
       "reported_attempt_ids": [
         "d2-response-closure-2026-12-20"
+      ]
+    },
+    "d2-clock-mode-2026-12-20": {
+      "description": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
+      "reported_attempt_ids": [
+        "d2-clock-mode-2026-12-20"
       ]
     }
   },
@@ -10326,6 +10346,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native19D P0/P1/P10 principal module of the D2 K95 imaginary connection sector, normal kernel7/image12; no lower-term-invariant sector asserted."
+      }
+    },
+    {
+      "id": "d2-clock-mode-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-clock-mode-2026-12-20",
+      "attempt_id": "d2-clock-mode-2026-12-20",
+      "source": "lab/process/d2-clock-mode-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T20:25:12.192161+00:00",
+      "registered_at": "2026-12-20T20:25:12.192161+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
+        "provenance": {
+          "type": "Verification-informed by owned affine homogeneity and imaginary-sector decoupling; new reduction and controls not yet computed.",
+          "ref": "lab/process/d2-clock-mode-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Local zero-matter D2 own-wedge small-h branch, imaginary connection tangent sector, dt timelike, G0-invariant and fixed time eigenvalue, compact rho collar."
       }
     }
   ],

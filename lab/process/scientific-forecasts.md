@@ -2,7 +2,7 @@
 
 Process only. No scientific grade, source verdict or posterior probability of GU follows. JSON is the sole editable ledger; regenerate this view.
 
-Historical inventory: **93 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
+Historical inventory: **94 committed report attempts**, December1–3 at `7dfd60b98f95`. This is a lower bound; subtests and undocumented abandoned lines are not fully reconstructed. Cross-target reports can count in more than one requirement, so counts are not additive.
 
 | Requirement | Historical report attempts | New registered attempts | Total including undocumented/older attempts |
 |---|---:|---:|---|
@@ -181,6 +181,7 @@ Historical inventory: **93 committed report attempts**, December1–3 at `7dfd60
 |d2-mixed-factor-2026-12-19|1|1|UNDETERMINED|
 |lc-merge-visibility-2026-12-20|1|1|UNDETERMINED|
 |d2-response-closure-2026-12-20|1|1|UNDETERMINED|
+|d2-clock-mode-2026-12-20|1|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -405,6 +406,7 @@ Historical inventory: **93 committed report attempts**, December1–3 at `7dfd60
 |d2-mixed-factor-2026-12-19|prospective|ESTABLISHED / 0.55|RULED OUT|0.905000|
 |lc-merge-visibility-2026-12-20|prospective|ESTABLISHED / 0.9|ESTABLISHED|0.015800|
 |d2-response-closure-2026-12-20|prospective|ESTABLISHED / 0.8|ESTABLISHED|0.072800|
+|d2-clock-mode-2026-12-20|prospective|ESTABLISHED / 0.65|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
