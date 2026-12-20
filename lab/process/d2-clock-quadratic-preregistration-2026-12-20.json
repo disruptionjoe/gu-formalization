@@ -1,0 +1,23 @@
+{
+  "id": "d2-clock-quadratic-2026-12-20",
+  "basis_revision": "62e5d6c91bf7766892565d4978f7e5cd94d46d28",
+  "registered_at": "2026-12-20T22:56:50.018446+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "What is the leading small-h quadratic clock-frequency coefficient on the invariant seed P1(i dt I), and what does it permit us to conclude about the actual reduced equation?",
+  "criteria": {
+    "ESTABLISHED": "Exact principal-module coefficient classification and authenticated F2(h)/h limit on the actual invariant sector.",
+    "RULED OUT": "Exact contradiction in the declared transfer; Tier1 required before kill acceptance.",
+    "UNDETERMINED": "Module cap or missing actual coefficient/invariant transfer."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.25
+  },
+  "forecast_disclosure": "Verification-informed by the owned frequency-degree formula and small-h kernel inverse; no growth or regularity-necessity forecast.",
+  "controls": "One seed i dt I, normal P1, time P0; cap64 basis/128 applications,40 grouped controls. Compute G P0 Pi P0 on the image and its square; include nilpotent-frequency and lower-term countercontrols.",
+  "cap": "One leading native quadratic coefficient; no full lower-term invariant-module claim, new sector, boundary, exterior or Gaussian necessity claim.",
+  "class_covered": "Actual D2 zero-matter homogeneous small-h branch; G0-invariant imaginary connection tangent sector, nonnull rho face, Gaussian whole-time Fourier profiles; fixed actual coefficients.",
+  "observer_readout_premise": "Auxiliary local fibre-normal trace, not a physical observer state or base-time initial datum; pointwise current quotient not global phase space."
+}

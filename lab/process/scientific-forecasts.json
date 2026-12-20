@@ -1390,6 +1390,20 @@
       "test_granularity": "one actual trace/current adapter",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-quadratic-2026-12-20",
+      "source": "lab/process/d2-clock-quadratic-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-quadratic-2026-12-20"
+      ],
+      "recorded_expected_delta": "What is the leading small-h quadratic clock-frequency coefficient on the invariant seed P1(i dt I), and what does it permit us to conclude about the actual reduced equation?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one leading actual frequency-coefficient test",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2335,6 +2349,12 @@
       "description": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
       "reported_attempt_ids": [
         "d2-clock-trace-2026-12-20"
+      ]
+    },
+    "d2-clock-quadratic-2026-12-20": {
+      "description": "What is the leading small-h quadratic clock-frequency coefficient on the invariant seed P1(i dt I), and what does it permit us to conclude about the actual reduced equation?",
+      "reported_attempt_ids": [
+        "d2-clock-quadratic-2026-12-20"
       ]
     }
   },
@@ -10547,6 +10567,42 @@
         "provenance": {
           "type": "Verification-informed by compact isotropy and the owned normal/current and Gaussian extension owners.",
           "ref": "lab/process/d2-clock-trace-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual D2 zero-matter homogeneous small-h branch; G0-invariant imaginary connection tangent sector, nonnull rho face, Gaussian whole-time Fourier profiles; fixed actual coefficients."
+      }
+    },
+    {
+      "id": "d2-clock-quadratic-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-clock-quadratic-2026-12-20",
+      "attempt_id": "d2-clock-quadratic-2026-12-20",
+      "source": "lab/process/d2-clock-quadratic-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T22:56:50.018446+00:00",
+      "registered_at": "2026-12-20T22:56:50.018446+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "What is the leading small-h quadratic clock-frequency coefficient on the invariant seed P1(i dt I), and what does it permit us to conclude about the actual reduced equation?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.25
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the leading small-h quadratic clock-frequency coefficient on the invariant seed P1(i dt I), and what does it permit us to conclude about the actual reduced equation?",
+        "provenance": {
+          "type": "Verification-informed by the owned frequency-degree formula and small-h kernel inverse; no growth or regularity-necessity forecast.",
+          "ref": "lab/process/d2-clock-quadratic-preregistration-2026-12-20.json"
         },
         "timing": "pre-execution",
         "odds_scope": "Actual D2 zero-matter homogeneous small-h branch; G0-invariant imaginary connection tangent sector, nonnull rho face, Gaussian whole-time Fourier profiles; fixed actual coefficients."
