@@ -40404,3 +40404,9 @@ d2_constraint_factor_2026_12_19:
   evidence: explorations/conditional-build/d2-constraint-factor-2026-12-19.md
   next_condition: Mixed-direction common factor on a justified native module, then actual lower-term closure. Full carrier and analytic extension remain UNDETERMINED.
   scope: RankD and stacked rank both2 on a four-dimensional normal image; positive principal test only. Counter422; LB272; bets unchanged.
+
+d2_mixed_factor_2026_12_19:
+  status: RULED OUT common principal residual factor on declared native mixed-sign plane
+  evidence: explorations/conditional-build/d2-mixed-factor-2026-12-19.md
+  next_condition: LC423 is due. Subsequent ordinary continuation needs enlarged closure or estimates handling the null obstruction, not separate-axis repeats.
+  scope: Native19D module; normal kernel7/image12; compatibility ranks14/16; null ranks5/6. Analytic existence UNDETERMINED. Counter423; LB273; bets unchanged.
