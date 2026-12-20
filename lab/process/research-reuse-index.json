@@ -12235,6 +12235,44 @@
           "owner_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "lc-merge-restriction-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+      "tested_statement": "ESTABLISHED C-only oscillatory sector dimension256, maximal N,C invariant core dimension0 by exact left inverse of [H;HN]. RULED OUT nonzero common static positive linear restrictions for the frozen pair, not native domains or original bet criterion.",
+      "signature": {
+        "object": "maximal common invariant oscillatory core",
+        "carrier": "S128^6 natural predictive quotient of E1920",
+        "convention": "N selfadjoint, C skew for one common positive form; H=C\u00b2+I/8",
+        "class": "Complex linear invariant restrictions, all real connection amplitudes",
+        "premises": [
+          "explorations/conditional-build/lc-merge-positive-2026-12-19.md",
+          "explorations/conditional-build/lc-connection-merge-2026-12-17.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/lc-merge-restriction-certificates.json",
+        "Lean/GUFormalization/LCMergeRestriction.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_merge_restriction_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "SPECULATIVE common static positive invariant restriction for frozen pair; no native admission or fixed-combination exclusion.",
+      "owner_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Changed on-shell generator/domain, fixed single generator or time-dependent form",
+          "owner_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md"
+        }
+      ]
     }
   ]
 }

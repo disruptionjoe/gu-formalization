@@ -40482,3 +40482,9 @@ d2_clock_mixing_2026_12_20:
   evidence: explorations/conditional-build/d2-clock-mixing-2026-12-20.md
   next_condition: LC431 due; later native L1 work must include actual mixing or estimate on full invariant carrier.
   scope: Leading interaction only; full finite-h closure and sharp frequency estimate UNDETERMINED. Counter431, LB279, bets unchanged.
+
+lc_merge_restriction_2026_12_20:
+  status: ESTABLISHED maximal common invariant oscillatory core has dimension zero
+  evidence: explorations/conditional-build/lc-merge-restriction-2026-12-20.md
+  limit: Frozen pair static common-positive restrictions only; native domain and fixed full generator UNDETERMINED. SPECULATIVE LC.
+  next_condition: Ordinary B432 native L1/L2. Both active bets10/24; E1 unspent, eight U01 obligations unchanged.

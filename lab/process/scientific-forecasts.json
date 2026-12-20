@@ -1421,16 +1421,16 @@
     },
     {
       "id": "lc-merge-restriction-2026-12-20",
-      "source": "lab/process/lc-merge-restriction-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "lc-merge-restriction-2026-12-20"
       ],
       "recorded_expected_delta": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED C-only oscillatory sector dimension256, maximal N,C invariant core dimension0 by exact left inverse of [H;HN]. RULED OUT nonzero common static positive linear restrictions for the frozen pair, not native domains or original bet criterion.",
       "forecast_status": "prospective",
       "test_granularity": "one maximal common invariant restriction",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10692,12 +10692,12 @@
       "source": "lab/process/lc-merge-restriction-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T23:38:38.250799+00:00",
       "registered_at": "2026-12-20T23:38:38.250799+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.03980000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
       "statement": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
