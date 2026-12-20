@@ -1,0 +1,230 @@
+{
+  "outcome": "ESTABLISHED",
+  "scope": "Original readouts see C real-square subspace; only invisible conserved quotient escape excluded.",
+  "check_count": 17,
+  "checks": [
+    "positive dependencies unchanged",
+    "closure dependencies unchanged",
+    "original triple authenticated",
+    "original plus authenticated",
+    "original minus authenticated",
+    "inherited projector identity",
+    "inherited C square",
+    "inherited C commutes",
+    "original triple detects obstruction",
+    "plus view detects obstruction",
+    "minus view detects obstruction",
+    "shared F detects obstruction",
+    "response square is one-half identity",
+    "response has exact two-sided inverse",
+    "projected witness stays in projector image",
+    "zero-projector negative control",
+    "omitting original rows loses test"
+  ],
+  "OP": [
+    [
+      0,
+      1,
+      [
+        [
+          17,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        [
+          33,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      2,
+      [
+        [
+          48,
+          "1/4"
+        ]
+      ]
+    ],
+    [
+      2,
+      1,
+      [
+        [
+          48,
+          "-1/4"
+        ]
+      ]
+    ],
+    [
+      2,
+      2,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ]
+  ],
+  "plusP": [
+    [
+      0,
+      1,
+      [
+        [
+          17,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        [
+          33,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "1/2"
+        ],
+        [
+          48,
+          "-1/4"
+        ]
+      ]
+    ],
+    [
+      1,
+      2,
+      [
+        [
+          0,
+          "1/2"
+        ],
+        [
+          48,
+          "1/4"
+        ]
+      ]
+    ]
+  ],
+  "minusP": [
+    [
+      0,
+      1,
+      [
+        [
+          17,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        [
+          33,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "1/2"
+        ],
+        [
+          48,
+          "1/4"
+        ]
+      ]
+    ],
+    [
+      1,
+      2,
+      [
+        [
+          0,
+          "-1/2"
+        ],
+        [
+          48,
+          "1/4"
+        ]
+      ]
+    ]
+  ],
+  "FP": [
+    [
+      0,
+      1,
+      [
+        [
+          17,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        [
+          33,
+          "1/2"
+        ]
+      ]
+    ]
+  ],
+  "witness": {
+    "column": 1,
+    "F_response": [
+      [
+        17,
+        "1/2"
+      ]
+    ],
+    "response_square": [
+      [
+        0,
+        "1/2"
+      ]
+    ]
+  },
+  "dependencies": {
+    "lab/process/lc-merge-positive-certificates.json": "49cbcb1fc39387bac915be84ad78e7aad7905ed47c2b46dae0b06382f5fef204",
+    "lab/process/lc-connection-merge-certificates.json": "a892768090d40fba99ba690191ff40ee5a37fa04ea2a9267ecfa5810bc997dfb",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "lab/process/lc-merge-visibility-preregistration-2026-12-20.json": "374f70033c235ea354bede21478e5219003977a6c34282323417f4c99c283f9f"
+  },
+  "probe_sha256": "e5b4fc0ea174d15e55ca1ffc051cf3bc0111e185b6e799ca13f56b577a5d228a"
+}

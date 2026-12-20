@@ -1158,6 +1158,10 @@
     {
       "path": "lab/process/u01-convergence-assessment-2026-12-19.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-merge-visibility-2026-12-20.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
     }
   ],
   "supplemental_context_notes": [
