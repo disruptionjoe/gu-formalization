@@ -1,0 +1,23 @@
+{
+  "id": "lc-response-floor-2026-12-20",
+  "basis_revision": "5be37b1183320e26ba075132d7953b25b4766c3b",
+  "registered_at": "2026-12-20T20:46:10.051984+00:00",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
+  "criteria": {
+    "ESTABLISHED": "Domain-correct variational estimate, dimension-independent fourth-chaos product bound and all-M source estimate yield an explicit positive uniform lower bound for the actual full response.",
+    "RULED OUT": "Exact in-class failure of the claimed response estimate; any kill requires Tier1 before acceptance.",
+    "UNDETERMINED": "Required product, source or operator-domain bridge missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.17
+  },
+  "forecast_disclosure": "Verification-informed by the owned source formula and preliminary Gaussian-chaos proof sketch; not blind and no limit-success forecast.",
+  "controls": "Exact Wick product coefficients, Gaussian Hermite fourth moments, contraction control, source constants and selfadjoint resolvent Cauchy bound; at most40 grouped controls. Fixed test vector g_M only.",
+  "cap": "One all-cutoff response lower bound; no occupation truncation, action variant, counterterm, solver, upper estimate or infinite-limit assertion.",
+  "class_covered": "SPECULATIVE existing strict-cone scalar Wick quartic on normalized Haar T2, unchanged positive free Fock representation, all occupation sectors at each finite M; inactive modes retain free dynamics.",
+  "observer_readout_premise": "Inherited full vacuum resolvent in supplied Fock representation; no native observer, slice autonomy, physical norm or state adoption. Classical storage and quantum positivity not identified."
+}

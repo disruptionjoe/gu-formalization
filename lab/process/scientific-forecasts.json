@@ -1362,6 +1362,20 @@
       "test_granularity": "one bounded T2 actual Fourier synthesis theorem",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-response-floor-2026-12-20",
+      "source": "lab/process/lc-response-floor-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "lc-response-floor-2026-12-20"
+      ],
+      "recorded_expected_delta": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one actual full-response uniform lower estimate",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2295,6 +2309,12 @@
       "description": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
       "reported_attempt_ids": [
         "d2-clock-synthesis-2026-12-20"
+      ]
+    },
+    "lc-response-floor-2026-12-20": {
+      "description": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
+      "reported_attempt_ids": [
+        "lc-response-floor-2026-12-20"
       ]
     }
   },
@@ -10438,6 +10458,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Actual variable-coefficient D2 affine-clock invariant imaginary tangent sector, fixed sufficiently small nonzero h, compact rho collar; Gaussian-weighted Fourier amplitudes in auxiliary base time."
+      }
+    },
+    {
+      "id": "lc-response-floor-2026-12-20",
+      "kind": "prospective",
+      "requirement": "lc-response-floor-2026-12-20",
+      "attempt_id": "lc-response-floor-2026-12-20",
+      "source": "lab/process/lc-response-floor-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T20:46:10.051984+00:00",
+      "registered_at": "2026-12-20T20:46:10.051984+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.17
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
+        "provenance": {
+          "type": "Verification-informed by the owned source formula and preliminary Gaussian-chaos proof sketch; not blind and no limit-success forecast.",
+          "ref": "lab/process/lc-response-floor-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE existing strict-cone scalar Wick quartic on normalized Haar T2, unchanged positive free Fock representation, all occupation sectors at each finite M; inactive modes retain free dynamics."
       }
     }
   ],
