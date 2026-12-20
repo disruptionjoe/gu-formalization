@@ -1365,16 +1365,16 @@
     },
     {
       "id": "lc-response-floor-2026-12-20",
-      "source": "lab/process/lc-response-floor-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "lc-response-floor-2026-12-20"
       ],
       "recorded_expected_delta": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED actual full excitation response B_M>=1/16208678 at every finite momentum cutoff, all occupation channels retained. Upper control and interacting limit UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one actual full-response uniform lower estimate",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10468,12 +10468,12 @@
       "source": "lab/process/lc-response-floor-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T20:46:10.051984+00:00",
       "registered_at": "2026-12-20T20:46:10.051984+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.06979999999999999,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
       "statement": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

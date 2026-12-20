@@ -1174,6 +1174,10 @@
     {
       "path": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
     }
   ],
   "supplemental_context_notes": [

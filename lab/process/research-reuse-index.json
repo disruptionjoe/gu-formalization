@@ -12087,6 +12087,43 @@
           "owner_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "lc-response-floor-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+      "tested_statement": "ESTABLISHED actual full excitation response B_M>=1/16208678 at every finite momentum cutoff, all occupation channels retained. Upper control and interacting limit UNDETERMINED.",
+      "signature": {
+        "object": "full excitation response floor",
+        "carrier": "full supplied scalar Fock space",
+        "convention": "actual selfadjoint excitation resolvent at i, unchanged Wick quartic",
+        "class": "All finite momentum cutoffs, no occupation truncation",
+        "premises": [
+          "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+          "explorations/conditional-build/lc-wick-form-2026-12-16.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/lc-response-floor-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_response_floor_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "SPECULATIVE scalar Wick full-cutoff Fock operator; lower response floor only.",
+      "owner_ref": "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual upper response control, interacting limit, renormalized domains and native K95 bridge",
+          "owner_ref": "explorations/conditional-build/lc-response-floor-2026-12-20.md"
+        }
+      ]
     }
   ]
 }

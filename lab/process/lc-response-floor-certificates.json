@@ -1,0 +1,46 @@
+{
+  "id": "lc-response-floor-2026-12-20",
+  "status": "ESTABLISHED",
+  "scope": "Exact algebra controls; all-cutoff proof in owner, no occupation approximation.",
+  "checks": {
+    "Wick_product_H4": true,
+    "chaos_orthogonality": true,
+    "H4_variance": true,
+    "H4_fourth_moment_saturates": true,
+    "fourth_chaos_constant": true,
+    "rounded_product_bound": true,
+    "missing_contractions_control": true,
+    "rank_one_contraction_all_r": true,
+    "source_box_constant": true,
+    "floor_M_over_9": true,
+    "large_M_source_constant": true,
+    "small_M_source_bound": true,
+    "energy_to_source_bound": true,
+    "uniform_floor": true,
+    "resolvent_Cauchy_0": true,
+    "adjoint_norm_identity_0": true,
+    "resolvent_Cauchy_1": true,
+    "adjoint_norm_identity_1": true,
+    "nonselfadjoint_planted_error": true
+  },
+  "check_count": 19,
+  "constants": {
+    "wick_product_coefficients": [
+      1,
+      16,
+      72,
+      96,
+      24
+    ],
+    "fourth_moment_numerator": 368064,
+    "fourth_chaos_ratio": 639,
+    "source_lower": "max(9/16,M^2/1000000)",
+    "Ag_bound": "4026*s_M",
+    "response_lower": "1/16208678"
+  },
+  "limitations": [
+    "No upper bound or interacting limit",
+    "No native K95 bridge",
+    "No bet-wide kill or new action variant"
+  ]
+}

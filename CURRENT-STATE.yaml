@@ -40458,3 +40458,9 @@ d2_clock_synthesis_2026_12_20:
   evidence: explorations/conditional-build/d2-clock-synthesis-2026-12-20.md
   next_condition: LC427 due; then test this actual trace family against an owned current/boundary obligation or extend its controlled domain. Full real-metric coupling remains separate.
   scope: Infinite-dimensional whole-time-profile trace class; no arbitrary base-Cauchy or physical-domain theorem. Counter427; LB276; bets9/24 unchanged.
+
+lc_response_floor_2026_12_20:
+  status: ESTABLISHED actual full excitation response lower bound B_M>=1/16208678 for all finite cutoffs
+  evidence: explorations/conditional-build/lc-response-floor-2026-12-20.md
+  limit: Upper response control and interacting limit UNDETERMINED; SPECULATIVE scalar comparator only.
+  next_condition: Ordinary B428 resumes native L1/L2. Joint10/24, PositiveMerge9/24. E1 unspent; eight U01 obligations unchanged.
