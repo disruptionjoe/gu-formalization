@@ -1320,6 +1320,20 @@
       "test_granularity": "one fixed projector original-view visibility test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-response-closure-2026-12-20",
+      "source": "lab/process/d2-response-closure-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-response-closure-2026-12-20"
+      ],
+      "recorded_expected_delta": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one bounded T2 principal response-closure bridge",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2235,6 +2249,12 @@
       "description": "Do the original coefficient views detect the inherited real-square C projector, so its removal cannot be an invisible null quotient?",
       "reported_attempt_ids": [
         "lc-merge-visibility-2026-12-20"
+      ]
+    },
+    "d2-response-closure-2026-12-20": {
+      "description": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
+      "reported_attempt_ids": [
+        "d2-response-closure-2026-12-20"
       ]
     }
   },
@@ -10270,6 +10290,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE rank768 coefficient quotient with C4(T45), inherited natural six outputs, arbitrary complex amplitudes. No new norm/domain/operator."
+      }
+    },
+    {
+      "id": "d2-response-closure-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-response-closure-2026-12-20",
+      "attempt_id": "d2-response-closure-2026-12-20",
+      "source": "lab/process/d2-response-closure-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T20:17:18.390343+00:00",
+      "registered_at": "2026-12-20T20:17:18.390343+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.18
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
+        "provenance": {
+          "type": "Verification-informed by the owned mixed-factor certificate; no closure calculation performed before registration.",
+          "ref": "lab/process/d2-response-closure-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native19D P0/P1/P10 principal module of the D2 K95 imaginary connection sector, normal kernel7/image12; no lower-term-invariant sector asserted."
       }
     }
   ],

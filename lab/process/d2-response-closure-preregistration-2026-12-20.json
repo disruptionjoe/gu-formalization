@@ -1,0 +1,24 @@
+{
+  "id": "d2-response-closure-2026-12-20",
+  "basis_revision": "c3df97c08b10e86dafee62690415929f7f76b013",
+  "registered_at": "2026-12-20T20:17:18.390343+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "What is the minimal joint row closure of D1,D10 under the native mixed-plane image principal generators, and what hidden response does the null constraint miss?",
+  "criteria": {
+    "ESTABLISHED": "Authenticate the owned19D module and certify minimal joint and null-channel response closures, with exact generators and hidden-response witness.",
+    "RULED OUT": "An exact contradiction invalidates a reused module or reduction identity.",
+    "UNDETERMINED": "Certified native input or closure authentication unavailable within cap."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.18
+  },
+  "forecast_disclosure": "Verification-informed by the owned mixed-factor certificate; no closure calculation performed before registration.",
+  "controls": "Replay native symbol certificate; retain full mixed plane and both null controls; planted omitted-response witness; verify Deta Heta equals minusSeta; quadratic terms factor through Deta for arbitrary kernel matrix.",
+  "cap": "One joint row closure and two null-channel closures, each at most13 rounds in12 image amplitudes. No new module, full lower-term assembly, physical domain or PDE solver.",
+  "class_covered": "Native19D P0/P1/P10 principal module of the D2 K95 imaginary connection sector, normal kernel7/image12; no lower-term-invariant sector asserted.",
+  "operator_ceiling": "Principal response closure only. Finite amplitude closure is not differential first-order closure, convergence, actual solutions or physical admission.",
+  "observer_readout_premise": "Constraint principal symbols are computational readouts, not physical observer outputs. No negative derivative direction is deleted."
+}
