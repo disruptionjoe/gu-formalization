@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 279,
+      "runs": 280,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 432,
+    "count": 433,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10642,5 +10642,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED actual geometric closure and leading background mixing beyond the3D clock span; quadratic seed remainder improves to O(h^4). Full frequency estimate UNDETERMINED.",
     "effect": "Actual local geometric and leading interaction coefficients only; scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
+  },
+  "d2_clock_nilpotent_2026_12_20": {
+    "evidence": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED full finite-h F2\u00b2=0 despite actual lower mixing and variable-coefficient frequency bound K s^(1/2) exp(M delta s^(3/2)); larger actual Fourier trace family. Optimal bound and full real-metric L1/L2 UNDETERMINED.",
+    "effect": "Improved actual local Fourier trace estimate only; scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
   }
 }

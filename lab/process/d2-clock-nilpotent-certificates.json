@@ -1,0 +1,151 @@
+{
+  "id": "d2-clock-nilpotent-2026-12-20",
+  "status": "ESTABLISHED",
+  "checks": [
+    "native normal group inverse",
+    "native full-kernel cancellation control",
+    "principal seed remains nonzero",
+    "kernel and image form a basis",
+    "complete middle cancellation",
+    "arbitrary noncommuting kernel inverse square zero",
+    "kernel inverse order retained",
+    "generic quadratic coefficient rank two",
+    "mixing preserves nilpotence",
+    "mixing crosses copy blocks",
+    "mass-only inverse is different",
+    "universal square contains zero middle word",
+    "variable coefficient square zero",
+    "coefficient genuinely varies",
+    "differentiated square-zero identity",
+    "augmented graph derivative exact",
+    "constraint zero on graph",
+    "augmented defect evolution exact",
+    "omitted derivative rejected",
+    "native Fourier reality control",
+    "lift Fourier reality control",
+    "all lifted frequency powers at most three halves",
+    "polynomial lift cost half power",
+    "square-zero alone admits three-halves spectral scale",
+    "native leading-remainder counterexample not square zero",
+    "owned actual lower mixing retained",
+    "larger Fourier weight exponent"
+  ],
+  "checks_passed": 27,
+  "native_middle": [
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "mixed_inverse_F2": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "2*c22/(c11*c22 - c12*c21)",
+      "0",
+      "-2*c12/(c11*c22 - c12*c21)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-2*c21/(c11*c22 - c12*c21)",
+      "0",
+      "2*c11/(c11*c22 - c12*c21)",
+      "0"
+    ]
+  ],
+  "mixed_example": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "6/5",
+      "0",
+      "-2/5",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-2/5",
+      "0",
+      "4/5",
+      "0"
+    ]
+  ],
+  "variable_N": [
+    [
+      "-rho",
+      "1"
+    ],
+    [
+      "-rho**2",
+      "rho"
+    ]
+  ],
+  "augmented_generator": [
+    [
+      "I*omega*rho + 1",
+      "I*omega + rho",
+      "-omega**2/v",
+      "0"
+    ],
+    [
+      "2*I*omega",
+      "-I*omega*rho - 1",
+      "0",
+      "-omega**2/v"
+    ],
+    [
+      "v*(-I*omega*rho**2 + 2*I*omega - rho - 1)",
+      "-v*(2*I*omega*rho + rho**2 + 1)",
+      "0",
+      "0"
+    ],
+    [
+      "rho*v*(-I*omega*rho**2 + 2*I*omega - rho - 2)",
+      "v*(-2*I*omega*rho**2 - rho**3 - rho + 1)",
+      "0",
+      "0"
+    ]
+  ],
+  "frequency_power": "3/2",
+  "input_lift_polynomial_power": "1/2",
+  "scope": "Exact full-carrier native square-zero transfer is reviewed invariant proof; doubled and variable2x2 matrices are controls, not native replacements. No optimality or physical state.",
+  "owner_hashes": {
+    "lab/process/d2-clock-quadratic-certificates.json": "7de5bfd7a44efcae66655108b19e203af82730d11c9af28d8bc91272c913f8f9",
+    "lab/process/d2-clock-mixing-certificates.json": "fcd7bca820e68cb8b429d9d0ca10b6e99651c93723c67a125f18c773548695a2",
+    "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+    "explorations/conditional-build/d2-clock-mode-2026-12-20.md": "9ecf03e681bf4639716fcb8d03f15a9b54df3584c281249a33f7ddb54882fca2",
+    "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md": "2f7ccc16c6e5cd01fcdfbb45b2e12d73677d0b9c889a88f95ad90063cd7260d3",
+    "lab/process/d2-clock-nilpotent-preregistration-2026-12-20.json": "a44b798b2574db605b5d06f16e7f10741411ce5c49b8949cec9ab7051b5f1008"
+  },
+  "probe_sha256": "2513f5a3181e9650109684cb6d06f2fe639189011af0277c81a931f5c6d33e8f"
+}

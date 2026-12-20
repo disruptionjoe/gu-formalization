@@ -166,3 +166,7 @@ The coefficient through h³ on this one vector is controlled. This does not esta
 **Next native step:** include the newly exhibited components in an authenticated actual invariant lower system, or prove an estimate on the full invariant carrier without a small-module closure. Do not use the three-dimensional principal propagator as the actual operator. Higher Tstar coefficients and normal dependence remain missing for a sharp finite-h estimate. This is the precise remaining L1 calculation, not an added U01 deliverable.
 
 Counter430->431, LB278->279; bets unchanged. LC431 is due next under most-remaining-time-box selection. Eight U01 obligations remain (zero added, zero closed); E1 unspent; full real-metric L2 and exterior remain UNDETERMINED. No scientific matrix-cell/intersection/shrinkage, SOURCE, ledger verdict, cap or priority change.
+
+### B432 correction — exact finite-h square-zero identity
+
+The earlier statement leaving finite-h F2² open is superseded by [full-kernel extraction](d2-clock-nilpotent-2026-12-20.md). The inherited identity Pi Pxi G Pxi Pi=0 gives D1 A^-1 B1=0 and hence F2²=0 for the actual kernel inverse, irrespective of its mixing. No small-module closure is required. The original seed calculation and actual lower-term mixing remain valid. A variable-coefficient lifting argument improves the sufficient Fourier exponent from2 to3/2; optimal regularity, general L1/L2 and exterior control remain UNDETERMINED.

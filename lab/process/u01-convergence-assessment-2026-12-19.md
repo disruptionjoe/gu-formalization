@@ -227,3 +227,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December20 B430 update
 
 [Actual clock lower terms](../../explorations/conditional-build/d2-clock-mixing-2026-12-20.md): geometric derivative maps the3 clock fields into their span; the leading action-owned interaction has explicit outside components. Scalar-normal cancellation improves the quadratic seed remainder to O(h^4), but complete finite-h mixing and a sharp solution estimate remain open. This prevents treating principal3D closure as actual closure. Count8 unchanged (zero added, zero closed); full L2 and E1 remain open, E1 unspent. LC431 next, checkpoint unchanged.
+
+### December20 B432 update
+
+[Exact finite-h nilpotence](../../explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md): the full inherited kernel identity resolves F2²=0 despite B430 mixing. A varying-coefficient lifting estimate improves the sufficient Fourier exponent2 to3/2, enlarging actual L1 local traces without a new lower-module ansatz. This corrects the earlier finite-h uncertainty; optimal regularity and full real-metric L2 stay open. Count8 unchanged (zero added, zero closed); E1 unspent and not justified by a compact collar. B433 ordinary native work next; December26 checkpoint unchanged.

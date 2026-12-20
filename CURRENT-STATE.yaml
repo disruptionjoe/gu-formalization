@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Infinite-dimensional actual local analytic trace family now established in the restricted clock-mode imaginary sector; unrestricted L1/L2 and preserved global domain remain UNDETERMINED.
-  continuation: B430 actual clock lower terms show leading mixing outside3D span; LC431 next. General L1/L2 remain open, eight obligations remain, E1 unspent.
+  continuation: B432 full native identity gives finite-h F2 squared zero and actual3/2 frequency bound; B433 L1/L2 next. General L1/L2 remain open, eight obligations remain, E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40488,3 +40488,9 @@ lc_merge_restriction_2026_12_20:
   evidence: explorations/conditional-build/lc-merge-restriction-2026-12-20.md
   limit: Frozen pair static common-positive restrictions only; native domain and fixed full generator UNDETERMINED. SPECULATIVE LC.
   next_condition: Ordinary B432 native L1/L2. Both active bets10/24; E1 unspent, eight U01 obligations unchanged.
+
+d2_clock_nilpotent_2026_12_20:
+  status: ESTABLISHED exact finite-h F2 squared zero and actual3/2 frequency upper bound
+  evidence: explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md
+  next_condition: B433 native L1/L2; sharper estimates require additional full-coefficient structure, full real-metric L2 stays open.
+  scope: Larger actual local Fourier class, not optimality or physical admission. Counter433, LB280, bets unchanged.

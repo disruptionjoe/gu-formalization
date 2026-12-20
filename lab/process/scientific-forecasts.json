@@ -1435,16 +1435,16 @@
     },
     {
       "id": "d2-clock-nilpotent-2026-12-20",
-      "source": "lab/process/d2-clock-nilpotent-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-nilpotent-2026-12-20"
       ],
       "recorded_expected_delta": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED full finite-h F2\u00b2=0 despite actual lower mixing and variable-coefficient frequency bound K s^(1/2) exp(M delta s^(3/2)); larger actual Fourier trace family. Optimal bound and full real-metric L1/L2 UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one exact finite-h identity and analytic frequency estimate",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10748,12 +10748,12 @@
       "source": "lab/process/d2-clock-nilpotent-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T23:54:32.002949+00:00",
       "registered_at": "2026-12-20T23:54:32.002949+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.06979999999999999,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
       "statement": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

@@ -118,3 +118,7 @@ The owned Gaussian synthesis remains a valid sufficient class. **Next informativ
 [Independent T2 review](../../lab/process/hostile-reviews/2026-12-20-d2-clock-quadratic-review.md) checks the actual transfer and claim limits; exact replay and process gates accompany acceptance. No full native lower matrix, numerical coupling radius, Lean proof or external-expert certification is claimed.
 
 Counter429->430, LB277->278; bets unchanged. Eight U01 obligations remain (zero added, zero closed); E1 unspent, U03 deferred, December26 checkpoint unchanged. General actual L1, coupled L2, physical admission and exterior remain UNDETERMINED. No scientific cell/intersection/shrinkage or priority change.
+
+### B432 correction — exact finite-h square-zero identity
+
+The earlier statement leaving finite-h F2² open is superseded by [full-kernel extraction](d2-clock-nilpotent-2026-12-20.md). The inherited identity Pi Pxi G Pxi Pi=0 gives D1 A^-1 B1=0 and hence F2²=0 for the actual kernel inverse, irrespective of its mixing. No small-module closure is required. The original seed calculation and actual lower-term mixing remain valid. A variable-coefficient lifting argument improves the sufficient Fourier exponent from2 to3/2; optimal regularity, general L1/L2 and exterior control remain UNDETERMINED.

@@ -12273,6 +12273,44 @@
           "owner_ref": "explorations/conditional-build/lc-merge-restriction-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-nilpotent-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
+      "tested_statement": "ESTABLISHED full finite-h F2\u00b2=0 despite actual lower mixing and variable-coefficient frequency bound K s^(1/2) exp(M delta s^(3/2)); larger actual Fourier trace family. Optimal bound and full real-metric L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-nilpotent",
+        "carrier": "G0-invariant imaginary connection fields, Fourier weight exp(a s^(3/2))",
+        "convention": "Actual kernel inverse, full equivariant principal identity, augmented variable with F2 derivative",
+        "class": "Actual homogeneous D2 small-h branch on compact nonnull rho collar",
+        "premises": [
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+          "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-nilpotent-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_nilpotent_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Full native kernel identity gives exact finite-h square zero and variable-coefficient3/2 bound; not optimality or physical admission.",
+      "owner_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Sharper actual analytic-radius estimate, full real-metric L2 and global boundary/exterior control",
+          "owner_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md"
+        }
+      ]
     }
   ]
 }
