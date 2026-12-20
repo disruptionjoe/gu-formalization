@@ -1,0 +1,23 @@
+{
+  "id": "d2-clock-nilpotent-2026-12-20",
+  "basis_revision": "e1c2bf8f5cd28b410e7a5137a2e69e1fdde96711",
+  "registered_at": "2026-12-20T23:54:32.002949+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
+  "criteria": {
+    "ESTABLISHED": "Full native finite-h square-zero identity, actual varying-coefficient bound exp(C delta s^(3/2)) up to polynomial prefactor, and compatible Fourier trace synthesis.",
+    "RULED OUT": "Exact contradiction in proposed native identity or estimate; T1 before kill acceptance.",
+    "UNDETERMINED": "Missing native typing or variable-coefficient proof."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.17
+  },
+  "forecast_disclosure": "Verification-informed by inherited Pi Pxi G Pxi Pi=0 and a proposed augmented-variable estimate; no new exact controls run. Not an optimality forecast.",
+  "controls": "At most50 grouped exact controls: native principal replay, arbitrary noncommuting kernel inverse, varying square-zero coefficient with its derivative, augmented graph identity, wrong-sign and dropped-derivative controls; preserve actual lower matrices symbolically.",
+  "cap": "One invariant native imaginary clock sector and one estimate. No lower-module census, physical admission, Sobolev necessity, numerical h threshold or exterior.",
+  "class_covered": "Actual D2 zero-matter homogeneous small-h branch, G0-invariant imaginary connection fields on a compact nonnull rho collar; actual kernel inverse and varying lower terms.",
+  "observer_readout_premise": "Whole-time Fourier profile on a fibre-normal face, not base-time initial data or a physical norm."
+}

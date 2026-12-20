@@ -1432,6 +1432,20 @@
       "test_granularity": "one maximal common invariant restriction",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-nilpotent-2026-12-20",
+      "source": "lab/process/d2-clock-nilpotent-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-nilpotent-2026-12-20"
+      ],
+      "recorded_expected_delta": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one exact finite-h identity and analytic frequency estimate",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2395,6 +2409,12 @@
       "description": "What is the maximal N,C invariant subspace contained in ker(C\u00b2+I/8) of the existing rank768 quotient, and which original views survive?",
       "reported_attempt_ids": [
         "lc-merge-restriction-2026-12-20"
+      ]
+    },
+    "d2-clock-nilpotent-2026-12-20": {
+      "description": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
+      "reported_attempt_ids": [
+        "d2-clock-nilpotent-2026-12-20"
       ]
     }
   },
@@ -10718,6 +10738,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE complex S128^6 coefficient quotient; common invariant linear restrictions for all L_lambda=-iN-lambda C, real lambda. Static common positive form only."
+      }
+    },
+    {
+      "id": "d2-clock-nilpotent-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-clock-nilpotent-2026-12-20",
+      "attempt_id": "d2-clock-nilpotent-2026-12-20",
+      "source": "lab/process/d2-clock-nilpotent-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T23:54:32.002949+00:00",
+      "registered_at": "2026-12-20T23:54:32.002949+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.17
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
+        "provenance": {
+          "type": "Verification-informed by inherited Pi Pxi G Pxi Pi=0 and a proposed augmented-variable estimate; no new exact controls run. Not an optimality forecast.",
+          "ref": "lab/process/d2-clock-nilpotent-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual D2 zero-matter homogeneous small-h branch, G0-invariant imaginary connection fields on a compact nonnull rho collar; actual kernel inverse and varying lower terms."
       }
     }
   ],
