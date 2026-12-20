@@ -40423,8 +40423,8 @@ u01_convergence_2026_12_19:
   local_and_canonical: 3
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
-  assessment: Actual local analytic tangent solutions now established in the restricted clock-mode imaginary sector; unrestricted L1/L2 and preserved global domain remain UNDETERMINED.
-  continuation: B425 actual restricted clock-mode tangent solutions established; B426 is next. General L1/L2 remain open, eight obligations remain, E1 unspent.
+  assessment: Infinite-dimensional actual local analytic trace family now established in the restricted clock-mode imaginary sector; unrestricted L1/L2 and preserved global domain remain UNDETERMINED.
+  continuation: B426 common-collar Fourier trace class established; LC427 is due next. General L1/L2 remain open, eight obligations remain, E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40452,3 +40452,9 @@ d2_clock_mode_2026_12_20:
   evidence: explorations/conditional-build/d2-clock-mode-2026-12-20.md
   next_condition: Controlled common-collar extension or bounded-frequency synthesis with retained native coefficients; full real-metric coupling and physical boundary admission remain separate.
   scope: Actual restricted tangent solutions and fibre-normal trace graph; unrestricted L1/L2 UNDETERMINED. Counter426; LB275; bets9/24 unchanged; nextLC427.
+
+d2_clock_synthesis_2026_12_20:
+  status: ESTABLISHED common-collar Gaussian synthesis of actual D2 clock modes
+  evidence: explorations/conditional-build/d2-clock-synthesis-2026-12-20.md
+  next_condition: LC427 due; then test this actual trace family against an owned current/boundary obligation or extend its controlled domain. Full real-metric coupling remains separate.
+  scope: Infinite-dimensional whole-time-profile trace class; no arbitrary base-Cauchy or physical-domain theorem. Counter427; LB276; bets9/24 unchanged.

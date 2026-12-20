@@ -12050,6 +12050,43 @@
           "owner_ref": "explorations/conditional-build/d2-clock-mode-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-synthesis-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
+      "tested_statement": "ESTABLISHED common-collar Gaussian Fourier synthesis and reconstructed trace graph for an infinite-dimensional actual D2 clock-mode tangent class; unrestricted L1/L2 and exterior UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-synthesis",
+        "carrier": "G0-invariant imaginary connection fields with Gaussian Fourier time profiles",
+        "convention": "Common complex rho collar; exact polynomial frequency degree and decreasing Gaussian weight",
+        "class": "Real zero-matter homogeneous D2 small-h branch on timelike dt locus",
+        "premises": [
+          "lab/process/d2-clock-synthesis-preregistration-2026-12-20.json",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-synthesis-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_synthesis_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Gaussian Fourier synthesis of actual variable-coefficient D2 clock modes on a common complex rho collar. Whole time-profile traces, not base-time initial data; no physical domain or exterior transfer.",
+      "owner_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual trace-family current or boundary compatibility, controlled domain extension and the full real-metric coupled sector; no unrestricted base-Cauchy or exterior inference",
+          "owner_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md"
+        }
+      ]
     }
   ]
 }

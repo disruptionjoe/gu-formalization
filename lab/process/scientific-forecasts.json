@@ -1351,16 +1351,16 @@
     },
     {
       "id": "d2-clock-synthesis-2026-12-20",
-      "source": "lab/process/d2-clock-synthesis-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-synthesis-2026-12-20"
       ],
       "recorded_expected_delta": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED common-collar Gaussian Fourier synthesis and reconstructed trace graph for an infinite-dimensional actual D2 clock-mode tangent class; unrestricted L1/L2 and exterior UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one bounded T2 actual Fourier synthesis theorem",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10412,12 +10412,12 @@
       "source": "lab/process/d2-clock-synthesis-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T20:34:22.282043+00:00",
       "registered_at": "2026-12-20T20:34:22.282043+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.03980000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md",
       "statement": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

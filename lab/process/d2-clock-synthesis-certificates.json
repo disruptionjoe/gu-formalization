@@ -1,0 +1,48 @@
+{
+  "checks": [
+    "ordered degree expansion",
+    "noncommuting order matters",
+    "frequency polynomial degree at most2",
+    "reconstruction degree at most1",
+    "complex Fourier reality",
+    "kernel reconstruction reality",
+    "propagator recursion at order2",
+    "naive commuting exponential rejected",
+    "propagator initial normalization",
+    "Fourier algebraic row",
+    "Fourier image row",
+    "Gaussian initial value",
+    "frequency-dependent common budget",
+    "Gaussian transform PDE",
+    "physical-coordinate algebraic row",
+    "physical-coordinate image row",
+    "inverse derivative not disposable",
+    "frozen inverse countercontrol",
+    "inconsistent trace countercontrol",
+    "linear frequency absorbed",
+    "two-sided collar loss",
+    "Gaussian margin absorbs imaginary time"
+  ],
+  "checks_passed": 22,
+  "degree_bound": 2,
+  "gaussian_control_width": "a+log((1+rho)/2), required positive",
+  "id": "d2-clock-synthesis-2026-12-20",
+  "ordered_exponential_defect": [
+    [
+      "-omega**2/12",
+      "0"
+    ],
+    [
+      "0",
+      "omega**2/12"
+    ]
+  ],
+  "owner_hashes": {
+    "explorations/conditional-build/d2-clock-mode-2026-12-20.md": "9ecf03e681bf4639716fcb8d03f15a9b54df3584c281249a33f7ddb54882fca2",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "lab/process/d2-clock-mode-certificates.json": "037552fd4e88c1bef30a959ee60412ebfa5f27dc38d04429c496d7b092967368",
+    "lab/process/d2-clock-synthesis-preregistration-2026-12-20.json": "10187b6d828b970cfdaf58acf7a4c05b6cb538d502caa88dca427f6b33b55911"
+  },
+  "reconstruction_degree_bound": 1,
+  "scope": "Exact controls for reviewed native theorem; auxiliary descriptor is not a D2 replacement; no numeric native radius"
+}

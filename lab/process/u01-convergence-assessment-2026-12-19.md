@@ -211,3 +211,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December20 B425 update
 
 [Actual clock-mode realization](../../explorations/conditional-build/d2-clock-mode-2026-12-20.md) establishes nonzero analytic local tangent germs with full varying coefficients on the native affine clock-mode imaginary sector. Compatible traces on a fibre-normal rho face extend within that sector. This is an actual-solution foothold for L1, beyond formal jets, but not arbitrary base-time data or the full real-metric coupled domain. L1 and L2 remain UNDETERMINED at their full scope; count8 unchanged (zero atomic obligations closed or added). E1 unspent and not justified by this compact interior collar; U03 deferred, December26 Joe decision unchanged.
+
+### December20 B426 update
+
+[Common-collar synthesis](../../explorations/conditional-build/d2-clock-synthesis-2026-12-20.md) upgrades individual actual clock modes to an infinite-dimensional Gaussian Fourier trace class on one controlled local neighborhood. Exact kernel and coupled imaginary-sector rows survive synthesis. This is actual L1 sector progress, but the input is a whole time profile on a fibre-normal face; arbitrary base-time data and full real-metric L2 remain unproved. Count8 unchanged (zero atomic obligations closed or added). E1 unspent; this does not supply its exterior bound. LC427 due next, December26 checkpoint unchanged.
