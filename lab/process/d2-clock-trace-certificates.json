@@ -1,0 +1,35 @@
+{
+  "id": "d2-clock-trace-2026-12-20",
+  "status": "ESTABLISHED",
+  "check_count": 17,
+  "checks": {
+    "compact_group_invariance": true,
+    "average_projection": true,
+    "average_selfadjoint_W": true,
+    "fixed_pairing_nondegenerate": true,
+    "normal_equivariance": true,
+    "normal_skew_duality": true,
+    "zero_semisimple": true,
+    "restricted_current_radical": true,
+    "image_current_nondegenerate": true,
+    "doubled_diagonal_isotropic": true,
+    "doubled_diagonal_maximal": true,
+    "reconstructed_normal_current": true,
+    "one_time_value_countercontrol": true,
+    "noninvariant_pairing_countercontrol": true,
+    "noncompact_fixed_null_countercontrol": true,
+    "derivative_reconstruction": true,
+    "moving_coefficients_not_frozen": true
+  },
+  "scope": "Auxiliary exact algebra controls; native applicability is the compact-isotropy and actual-solution proof in owner.",
+  "native_conclusions": [
+    "Normal current on the actual invariant image is nondegenerate",
+    "Same Gaussian profile has a unique local two-sided continuation within the inherited Fourier class, with matching jets",
+    "Doubled image-current diagonal is pointwise maximal isotropic"
+  ],
+  "limitations": [
+    "No numeric invariant-image dimension computed",
+    "No physical Lagrangian admission, positivity or exterior bound",
+    "No full real-metric L2 or global trace theorem"
+  ]
+}

@@ -215,3 +215,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December20 B426 update
 
 [Common-collar synthesis](../../explorations/conditional-build/d2-clock-synthesis-2026-12-20.md) upgrades individual actual clock modes to an infinite-dimensional Gaussian Fourier trace class on one controlled local neighborhood. Exact kernel and coupled imaginary-sector rows survive synthesis. This is actual L1 sector progress, but the input is a whole time profile on a fibre-normal face; arbitrary base-time data and full real-metric L2 remain unproved. Count8 unchanged (zero atomic obligations closed or added). E1 unspent; this does not supply its exterior bound. LC427 due next, December26 checkpoint unchanged.
+
+### December20 B428 update
+
+[Actual clock trace/current](../../explorations/conditional-build/d2-clock-trace-2026-12-20.md): ESTABLISHED nondegenerate normal image current and unique same-profile local analytic transmission with full matching jets in the existing Gaussian sector. This connects actual L1 fields to their primitive current, beyond the older formal pullback. Maximality only holds in the doubled finite image-current quotient; no global E3, physical admission or full real-metric L2 follows. Count8 unchanged (zero added, zero closed). E1 unspent; December26 checkpoint unchanged.

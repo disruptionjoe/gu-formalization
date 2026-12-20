@@ -1379,16 +1379,16 @@
     },
     {
       "id": "d2-clock-trace-2026-12-20",
-      "source": "lab/process/d2-clock-trace-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-trace-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-trace-2026-12-20"
       ],
       "recorded_expected_delta": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED nondegenerate normal current on the actual invariant image and unique same-profile local transmission with matching primitive jets; unrestricted L1/L2 and exterior UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one actual trace/current adapter",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10524,12 +10524,12 @@
       "source": "lab/process/d2-clock-trace-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T20:53:33.397980+00:00",
       "registered_at": "2026-12-20T20:53:33.397980+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.06979999999999999,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-trace-2026-12-20.md",
       "statement": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

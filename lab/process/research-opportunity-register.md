@@ -285,3 +285,5 @@ December20 U01 L1: [common-collar Fourier synthesis](../../explorations/conditio
 ## 2026-12-20 — actual full response floor (LC427)
 
 [Response-floor owner](../../explorations/conditional-build/lc-response-floor-2026-12-20.md): ESTABLISHED B_M>=1/16208678 on the unchanged full cutoff scalar Wick Hamiltonian, all occupation channels retained. No native transfer or bet-wide verdict. The next distinct comparator gate is upper/full-resolvent convergence control, including real self-energy where needed; repeating source divergence or finite compressions is not that gate. Native B428 remains L1/L2.
+
+December20 B428: [actual clock traces](../../explorations/conditional-build/d2-clock-trace-2026-12-20.md) carry a nondegenerate normal image current and extend uniquely through the same face with matching primitive jets. Doubled diagonal maximality is finite and pointwise, not full boundary admission. Next distinct L1 work concerns actual frequency estimates or a larger solution domain; full real-metric L2 and E1 remain separate. No repeat of formal Schur pullback or compact-isotropy algebra.
