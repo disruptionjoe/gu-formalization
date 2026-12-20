@@ -184,3 +184,22 @@ The following exact ID sets override the default construction/result proxy. All 
 ## Validation and limits
 
 Checked referenced owners and pinned historical availability; all eight open rows have owner pointers and no claim of theorem completion. The existing atlas renderer/check/self-test, routing/frontmatter/public-path gates and diff check validate the documentary change. Scientific matrix, counters, forecasts and discovery-bets are untouched. No new mathematical result or experiment is claimed. The overhead appendix is a transparent manual estimate, not a calibrated workload measure.
+
+## December20 — accepted checkpoint and focus through December26
+
+Authority: Joe direct chat2026-12-20. Basis `8d9bd95ebed515c0cb9685f2ce46ebb32964deb1`. This dated update governs the current process reading of the historical snapshot above; it does not change its scientific outcomes.
+
+| Item | Disposition and reason |
+|---|---|
+| December26 checkpoint | **Adopt accepted decision.** Joe decides whether actual solution/domain control makes the finite-coupling E1 bound attemptable; no automatic stop or target outcome. |
+| No new chat-originated ideas | **Record Joe intention.** Existing captures may stay deferred; no processing is owed on Joe behalf before checkpoint. This is not a new intake prohibition and does not override a later direct request. The22–36% figure remains a completed-work proxy, not recoverable time capacity. |
+| L1/L2 main-lane emphasis | **Adopt within existing discretion.** Record in existing selection_explanation; Tier1, LC cadence, eligibility, budgets and caps still govern. L3/E2–E5 are not selected by this note. |
+| Optional bounded U03 comparison | **Defer before checkpoint.** Existing atlas says common216 geometry and both recipes are owned, but the exact common residual dictionary/closure is uncomputed. Independently workable does not certify one-run readiness. No spare slot that would avoid displacing eligible L1/L2 work is identified, so no new frame audit or residual computation is dispatched. |
+| Unspent E1 follow-up | **Retain existing authority.** Do not spend it merely to meet the date. If actual L1/L2 control supplies a properly typed coupled tangent class early, the existing single bounded permission can be used without asking Joe again. |
+| Checkpoint update | **Attach here and to the existing convergence entry.** Report open-count changes including additions, exact L1/L2 successes or failures, U03 only if actually run, and whether E1 has an owned solution/current domain on which to test. No new document type or review body. |
+
+**Cadence correction:** the note says LC423 next, but [LC423 completed](../../explorations/conditional-build/lc-merge-visibility-2026-12-20.md). Current counter424 is ordinary B; both active bets are9/24. Existing rules therefore supersede the stale slot reference. This documentary update consumes no scientific slot and changes no bet.
+
+**Count remains8:** three local/canonical and five exterior/domain obligations. LC423 is a coefficient-view result and closes none of those native obligations. Actual L1 solution realization and full L2 constraint preservation remain **UNDETERMINED**. The current obstacle is the mixed-sign null-symbol failure of the pure constraint factor; enlarged formulations or estimates remain open. No repeated parity, kernel-rank or one-axis factor check is selected.
+
+No conflict with existing rules is introduced. K95 held; K77 control only. No SOURCE, grade, scientific matrix, ledger verdict, cap or physical-choice change. The date is recorded for the existing checkpoint process; no separate reminder or automated job was requested or created.

@@ -269,7 +269,12 @@ program_focus:
     assumption_view: lab/process/action-constraint-matrix.json#source_relevance_assumption_view
     maintenance: Update linked assumptions when their evidence changes; refresh existing weekly metrics
       at weekly review. Labels and presence checks are not proof of relevance.
-  selection_explanation: 'In the existing preflight/handoff state briefly: mandatory basis; prior-result
+  selection_explanation: 'Joe direct chat2026-12-20: through the December26 evidence checkpoint,
+    where existing run selection leaves a choice, emphasize U01 L1 actual local solution realization
+    and L2 full coupled constraint preservation. Tier1, LC precedence, eligibility and all caps govern
+    unchanged. Checkpoint is a Joe decision on E1 readiness, not an automatic stop or positive-result target.
+    See lab/process/u01-convergence-assessment-2026-12-19.md December20 update.
+    In the existing preflight/handoff state briefly: mandatory basis; prior-result
     lookup and premise difference; class/scope; source relevance separately from mathematical breadth;
     shared prerequisite; possible outcomes and their decision or evidence effects; remaining cost and
     strongest eligible alternative. Prefer source-relevant class tests by expected decisiveness and reach
@@ -40419,8 +40424,16 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Local progress established; convergence to actual solutions and a preserved global domain not demonstrated.
-  continuation: LC423 remains due. Same-action/domain continuation unchanged; no scientific slot or cap consumed.
-  suggested_checkpoint: December26 evidence review for Joe's decision only; no scheduled task or stopping rule.
+  continuation: LC423 completed at 8d9bd95eb; B424 is next. Prefer L1/L2 within existing selection; no scientific slot or cap consumed by this update.
+  checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
+  focus_update_2026_12_20:
+    authority: joe_direct_chat_2026_12_20_checkpoint_focus
+    evidence: lab/process/u01-convergence-assessment-2026-12-19.md
+    idea_intake: Joe intends no new chat-originated ideas before checkpoint; already captured ideas may remain deferred. Not a ban on later direct instructions.
+    U03: Deferred before checkpoint to avoid displacing L1/L2; no common-frame residual calculation selected or credited.
+    E1: Separate bounded follow-up remains unspent; may be attempted if actual control and existing authorization suffice. No deadline to spend it.
+    checkpoint_update: Same convergence entry; report count and additions, L1/L2 outcomes, U03 if run, and evidence for or against E1 attemptability.
+    limits: L3 and E2-E5 not requested for this focus window; no new cap, bet, schedule, governance or scientific status.
 
 lc_merge_visibility_2026_12_20:
   status: ESTABLISHED surjective shared F visibility of the C real-square obstruction
