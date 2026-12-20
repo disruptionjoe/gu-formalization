@@ -1250,6 +1250,20 @@
       "test_granularity": "one bounded T2 variable-coefficient formal-jet bridge",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-full-cutoff-2026-12-19",
+      "source": "lab/process/lc-full-cutoff-preregistration-2026-12-19.json",
+      "source_commit": null,
+      "requirements": [
+        "lc-full-cutoff-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one full cutoff form/domain and all-channel identity",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2135,6 +2149,12 @@
       "description": "Does the actual variable-coefficient D2 imaginary tangent sector admit unique formal normal prolongation from compatible value traces without additional finite-order normal constraints?",
       "reported_attempt_ids": [
         "d2-variable-jets-2026-12-19"
+      ]
+    },
+    "lc-full-cutoff-2026-12-19": {
+      "description": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
+      "reported_attempt_ids": [
+        "lc-full-cutoff-2026-12-19"
       ]
     }
   },
@@ -9990,6 +10010,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Actual smooth variable-coefficient Noether-reduced imaginary connection tangent sector of the real zero-matter D2 small-h germ on a compact local chart, nonnull base normal and uniform algebraic inverse."
+      }
+    },
+    {
+      "id": "lc-full-cutoff-2026-12-19",
+      "kind": "prospective",
+      "requirement": "lc-full-cutoff-2026-12-19",
+      "attempt_id": "lc-full-cutoff-2026-12-19",
+      "source": "lab/process/lc-full-cutoff-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-20T03:28:50.910143+00:00",
+      "registered_at": "2026-12-20T03:28:50.910143+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.17
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
+        "provenance": {
+          "type": "Verification-informed by normal-order polynomial and preliminary domain review; no infinite-limit success forecast.",
+          "ref": "lab/process/lc-full-cutoff-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE existing strict-cone scalar Wick quartic on normalized Haar T2, unchanged positive free Fock representation, all occupation sectors at each finite M; inactive modes retain free dynamics."
       }
     }
   ],

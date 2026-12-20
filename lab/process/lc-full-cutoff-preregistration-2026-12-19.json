@@ -1,0 +1,23 @@
+{
+  "id": "lc-full-cutoff-2026-12-19",
+  "basis_revision": "41225ef341c3e26762725a856b2dc7f1885819ab",
+  "registered_at": "2026-12-20T03:28:50.910143+00:00",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Does the unchanged finite-momentum-cutoff Wick quartic admit a full occupation-space selfadjoint form realization and a domain-correct all-channel vacuum Schur formula?",
+  "criteria": {
+    "ESTABLISHED": "Closed densely defined semibounded cutoff form, vacuum operator-domain membership and actual full excitation resolvent identity; distinguish nonuniform lower certificate.",
+    "RULED OUT": "Exact contradiction in the declared finite-cutoff realization or identity.",
+    "UNDETERMINED": "Required form/operator-domain or splitting proof missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.17
+  },
+  "forecast_disclosure": "Verification-informed by normal-order polynomial and preliminary domain review; no infinite-limit success forecast.",
+  "controls": "Exact square completion, real oscillator normalization, M1 polynomial and Gaussian vacuum check, finite block Schur signs and cutoff count bounds; at most32 checks.",
+  "cap": "One all-finite-momentum-cutoff theorem; no occupation cutoff sequence, new action or counterterm, solver or infinite-limit assertion.",
+  "class_covered": "SPECULATIVE existing strict-cone scalar Wick quartic on normalized Haar T2, unchanged positive free Fock representation, all occupation sectors at each finite M; inactive modes retain free dynamics.",
+  "observer_readout_premise": "Inherited full vacuum resolvent in supplied Fock representation; no native observer, slice autonomy, physical norm or state adoption. Classical storage and quantum positivity not identified."
+}
