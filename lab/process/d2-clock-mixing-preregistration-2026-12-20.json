@@ -1,0 +1,23 @@
+{
+  "id": "d2-clock-mixing-2026-12-20",
+  "basis_revision": "59a1023f765e3ceb04441fb03001a45e87be3403",
+  "registered_at": "2026-12-20T23:07:18.334405+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "How do actual geometric and leading background lower terms act on the three native clock vectors, and do they mix outside the principal module?",
+  "criteria": {
+    "ESTABLISHED": "Exact native Levi-Civita and leading action-background actions, with authenticated limited mixing/closure conclusions.",
+    "RULED OUT": "Exact contradiction in the declared transfer; Tier1 required before kill acceptance.",
+    "UNDETERMINED": "Missing actual geometry/action bridge or execution cap; higher finite-h terms remain separately open."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Verification-informed by exact metric, closed clock/normal forms and owned T1; no sharp growth estimate forecast.",
+  "controls": "One representative rho=1 and the3 B429 invariant fields; <=60 grouped checks. Actual metric derivatives/Koszul, clock and normal Hessians, sparse covariant symbol action and full ordered V_T1. No carrier-wide census.",
+  "cap": "One actual lower-term discriminator; no full finite-h closure, new sector, boundary, exterior or Gaussian necessity claim.",
+  "class_covered": "Actual D2 zero-matter homogeneous small-h branch; G0-invariant imaginary connection tangent sector, nonnull rho face, Gaussian whole-time Fourier profiles; fixed actual coefficients.",
+  "observer_readout_premise": "Auxiliary local fibre-normal trace, not a physical observer state or base-time initial datum; pointwise current quotient not global phase space."
+}
