@@ -1134,6 +1134,10 @@
     {
       "path": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

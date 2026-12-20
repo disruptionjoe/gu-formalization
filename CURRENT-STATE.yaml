@@ -40380,3 +40380,9 @@ d2_frozen_trace_2026_12_19:
   evidence: explorations/conditional-build/d2-frozen-trace-2026-12-19.md
   next_condition: Actual variable-coefficient propagation and boundary geometry; retain reconstruction and integrated real metric constraints. Frozen-domain control complete.
   scope: Linear-frequency spectral growth bound with nonnormal polynomial prefactor and analytic radius loss; no positive physical norm. Counter418; LB269; bets unchanged.
+
+d2_variable_jets_2026_12_19:
+  status: ESTABLISHED formal normal compatibility in actual variable-coefficient native imaginary connection sector
+  evidence: explorations/conditional-build/d2-variable-jets-2026-12-19.md
+  next_condition: LC419 due first; then actual variable-coefficient existence or convergence estimate with reconstructed traces. Real metric integrated constraints remain separate.
+  scope: No additional finite-order independent normal constraint; actual solution domain UNDETERMINED. Counter419; LB270; bets unchanged.

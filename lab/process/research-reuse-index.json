@@ -11751,6 +11751,43 @@
           "owner_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md"
         }
       ]
+    },
+    {
+      "id": "d2-variable-jets-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+      "tested_statement": "ESTABLISHED unique actual-variable-coefficient formal normal extension from compatible value data in the native imaginary connection sector; convergence and actual solution domain UNDETERMINED.",
+      "signature": {
+        "object": "d2-variable-jets",
+        "carrier": "Native invariant imaginary primary-minus connection tangent sector",
+        "convention": "Smooth transverse germs, ordinary formal normal Taylor coefficients; inverse and projector derivatives retained",
+        "class": "Local zero-matter D2 stationary small-h germ, nonnull base conormal",
+        "premises": [
+          "lab/process/d2-variable-jets-preregistration-2026-12-19.json",
+          "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/d2-variable-jets-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_variable_jets_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "Actual smooth variable coefficients; formal normal jets and finite-jet realization only. No convergent solution, physical admission, exterior completion or boundary realization.",
+      "owner_ref": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual variable-coefficient convergence or existence estimate with reconstructed traces; real metric integrated constraints remain separate",
+          "owner_ref": "explorations/conditional-build/d2-variable-jets-2026-12-19.md"
+        }
+      ]
     }
   ]
 }

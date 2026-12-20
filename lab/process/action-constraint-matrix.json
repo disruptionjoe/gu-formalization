@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 269,
+      "runs": 270,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 418,
+    "count": 419,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10582,5 +10582,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED full frozen constrained root bound and sufficient Fourier-analytic trace-extension graph in the native imaginary connection sector; actual variable-coefficient coupled domain remains UNDETERMINED.",
     "effect": "Frozen analytic extension diagnostic only; scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
+  },
+  "d2_variable_jets_2026_12_19": {
+    "evidence": "explorations/conditional-build/d2-variable-jets-2026-12-19.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED unique actual-variable-coefficient formal normal extension from compatible value data in the native imaginary connection sector; convergence and actual solution domain UNDETERMINED.",
+    "effect": "Formal compatibility bridge only; scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
   }
 }

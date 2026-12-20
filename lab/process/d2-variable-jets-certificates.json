@@ -1,0 +1,57 @@
+{
+  "checks": [
+    "kernel row exactly zero for finite truncation",
+    "image row 0 coefficient 0",
+    "image row 1 coefficient 0",
+    "image row 0 coefficient 1",
+    "image row 1 coefficient 1",
+    "image row 0 coefficient 2",
+    "image row 1 coefficient 2",
+    "image row 0 coefficient 3",
+    "image row 1 coefficient 3",
+    "arbitrary declared image value retained",
+    "kernel initial value reconstructed",
+    "inverse derivative contributes at initial face",
+    "planted omission inverse derivative rejected",
+    "planted inconsistent prescribed first jet rejected",
+    "normal coefficient freezing detected at second jet",
+    "reconstructed q first jet includes coefficient derivative",
+    "finite image residual not identically zero",
+    "finite residual leading order is nonzero",
+    "differentiated residual loses one order",
+    "mismatched coefficient germs alter next jet",
+    "heat formal coefficient ratio",
+    "heat derivative control 0",
+    "heat derivative control 1",
+    "heat derivative control 2",
+    "heat derivative control 3",
+    "heat ratios unbounded"
+  ],
+  "checks_passed": 26,
+  "control_first_jet": [
+    "-2*x**3 + 9*x**2 + 6*x - 2",
+    "x**2*(x + 1)"
+  ],
+  "control_initial_data": [
+    "x**2",
+    "x**3 + 1"
+  ],
+  "control_second_coefficient": [
+    "-(x**4 + 2*x**2 - 9*x - 4)/2",
+    "-(2*x**4 - 7*x**3 - 16*x**2 - 4*x + 2)/2"
+  ],
+  "heat_control_scope": "Not native D2: rejects formal-to-convergent inference only.",
+  "id": "d2-variable-jets-2026-12-19",
+  "independent_image_residual_order": 4,
+  "kernel_residual": "identically zero",
+  "native_scope": "Actual variable-coefficient formal normal jets; invariant proof, not control substitution.",
+  "normal_truncation_degree": 4,
+  "owner_hashes": {
+    "explorations/conditional-build/d2-frozen-trace-2026-12-19.md": "e238a9e4cd0995c1d6c1f1add94d8b21ecde123854badff2decdbbf4f1b4fad1",
+    "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md": "b7ccbab0b0457206d6ad58df0f1af68578740f1dbd75b716d38dd5ce56f791ac",
+    "explorations/conditional-build/d2-schur-current-2026-12-19.md": "bbebbec8ef70edfad40b4a0948453eea8d23ef88d8805607fb03f7b666cc5ecd",
+    "explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md": "c6828438de715429bf1c3e171a5e4260c375730bd8519ff37a3610ffa46a6508",
+    "explorations/conditional-build/wedge-coupled-sector-2026-11-28.md": "f46bde12a76875b78afcb99e830ed97185c93f0c48bc7dceb789607edf097fe9",
+    "lab/process/d2-variable-jets-preregistration-2026-12-19.json": "297a61c2d9ca98d0335a3679f67e4dbc090100129de4019d8fb0094812a6a2f8"
+  }
+}
