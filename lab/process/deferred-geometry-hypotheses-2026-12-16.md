@@ -292,3 +292,65 @@ A character divisor sum is **not adopted as the complete table formula**. An ide
 The [criticality-pattern result](../../explorations/conditional-build/criticality-pattern-2026-12-12.md) already attributes the cubic pole/secular term to a nonzero projected forcing on a constructed nonzero shell and transports it by joint scaling. Principal Jordan blocks and the quartic mean slope have separately typed origins. Meyer supplies no missing explanation for that calculation.
 
 **Continuation:** preserve the per-shell formula adapter and the typed multi-phase trigger under ROR-20. Neither beats the actual same-action variable-coefficient solution/domain continuation on present information per run. Scientific counters, forecasts, bets, caps, ledger and priority remain unchanged.
+
+## 2026-12-19 — gauge-null quotient and light-ray steelman
+
+Authority: Joe direct chat December19, save corrected gauge-reduction hypothesis, audit readiness and take inexpensive nonduplicative checks. T3 / LB-CLASS documentary support with elementary exact comparator verification. K95 held; K77 control only. No scientific dispatch/counter credit, SOURCE, grade, ledger verdict, matrix, cap, bet, priority or physical-choice change.
+
+**GU-COMPARATOR-ROUTING:** Classification: `BRIDGE_OR_SEMANTIC_BOUNDARY`; [method](../methods/source-native-comparator-routing.md). Linearized Einstein gravity is a conventional comparator, not a source-native equation or a verdict about GU. No physical current, domain or gauge quotient is adopted.
+
+program_target: LB-CLASS; tier: T3; expected_delta: preserve the corrected ROR-15/39 bridge and distinguish ready algebra from missing physical inputs; actual_delta: elementary quotient verified, native physical test remains UNDETERMINED.
+
+### Result and reuse
+
+**ESTABLISHED (elementary comparator):** for a nonzero null base covector, the four-dimensional symmetrized-gradient plane is totally null for the trace-reversed tensor form, and its orthogonal quotient has signature (2,0). **UNDETERMINED (native):** the corresponding positive physical reduction of the full coupled D2 solution space. Native principal-symbol kernel membership is owned but is not that reduction.
+
+Bounded owner search: [D2 Schur](../../explorations/conditional-build/d2-schur-leading-2026-12-13.md), [null mixed](../../explorations/conditional-build/d2-null-mixed-2026-12-15.md), [weighted saddle](../../explorations/conditional-build/d2-weighted-saddle-2026-12-15.md), [fibre mirror](../../explorations/conditional-build/fibre-mirror-2026-12-14.md), [generator/pairing audit](generator-pairing-audit-assessment-2026-12-16.md), and the [latest frozen trace extension](../../explorations/conditional-build/d2-frozen-trace-2026-12-19.md), together with the [atlas](../../docs/construction-atlas.md) and [rule ledger](../../docs/selection-rule-ledger.md). This is not a claim that the whole historical repository lacks graviton counting. Reuse the owned kernel and saddle calculations; none is recomputed here.
+
+### Exact comparator and controls
+
+Carrier: real Sym²(T*), dimension10, at a fixed four-dimensional Lorentz metric g. Pairing G(h,l)=tr(g^-1 h g^-1 l)-(1/2)tr(g^-1 h)tr(g^-1 l), inertia(6,4). All k, xi, eta in the following display are covectors; no fermion or connection carrier is identified with this space. Put B_k xi=k tensor xi+xi tensor k. Direct contraction gives
+
+    G(B_k xi,B_k eta)=2 g^-1(k,k) g^-1(xi,eta).
+
+More generally replacing 1/2 by alpha adds (2-4alpha)(k.xi)(k.eta). Thus trace reversal is essential to this identity. For nonzero k, B_k is injective. If k²=0, N=im B_k is a maximal totally null four-plane. The positive space is **N-perp/N**, not Sym²/N: dim N-perp=6, dim quotient=2. Restriction precedes quotient. In the adapted eta=diag(-1,1,1,1), k=(1,1,0,0) control, representatives h22=-h33=1 and h23=h32=1 have Gram2I and, together with N, span N-perp. The radical of the restricted form is exactly N. This recovers the linearized-Einstein polarization benchmark only when the equations/gauge conditions select the corresponding space; it is not a derivation of those equations from G.
+
+Off the null cone, the gauge-plane Gram is nondegenerate, not zero. Therefore this particular N-perp/N construction is not defined there: N is not contained in N-perp. That does not exclude other constrained reductions, nor imply physical gravity is defined only on light rays.
+
+**Criteria fixed before arithmetic:** verify the symbolic identity, rank4/nullity, complement dimension6, positive quotient rank2, and reject missing trace reversal and off-cone nullity. Check the inherited D2 point without assembling its operator. Verification forecast E/R/U=.95/.04/.01, not a scored scientific trial or bet. Outcome: all17 exact checks pass. Reproduce with the repository SymPy dependency:
+
+    python tests/program-focus/gauge_quotient_comparator_check.py
+
+The [checker](../../tests/program-focus/gauge_quotient_comparator_check.py) writes no files and uses exact rational/symbolic arithmetic. The calculation is standard comparator algebra and object-typing, not a new native physical result.
+
+### Cheap native-point typing: three different uses of null
+
+The null-mixed owner fixes y=eta+ww^T/16, w=(1,1,0,0), and derivative covector dt. Its deformation covector satisfies w^T eta^-1 w=0, but
+
+    dt^T y^-1 dt=-17/16.
+
+Consequently, applying the *tensor* identity with g=y at that already-owned point yields a rank4, non-null gauge-plane Gram. This is not an obstruction to native gauge symmetry: the tensor form is not yet an action-derived physical solution current, and the mixed map's kernel is not a pairing radical. It does prevent importing the null-k Einstein quotient onto that dt test merely because its background is Kerr-Schild.
+
+Keep apart (a) the reference-null deformation covector w, (b) a characteristic covector of an actual differential operator, and (c) a null variation of the fibre pairing. Even the conformal tangent h=g has G(g,g)=-4, so conformal leading-coefficient cancellation is not universally explained by nullity of fibre tangents. The [global zero theorem](../../explorations/conditional-build/d2-global-zero-2026-12-17.md) is a statement about positive measures cancelling one leading coefficient on A, not a physical positive norm or a theorem that only fibre-null motion is admissible.
+
+### Native readiness table
+
+| Required object | Already owned | Readiness / first step |
+| --- | --- | --- |
+| Metric symmetrized-gradient symbol and tensor G | Four kernel vectors in the declared Schur/mixed classes; fibre form and comparator identity | Ready and consumed here; no further fixed-clock variants needed |
+| Full coupled gauge image N in metric, connection and matter variables | Local primitive blocks and limited gauge-symbol identities | Full same-action solution/gauge complex still needed; the metric projection alone is insufficient |
+| Characteristic amplitude space W on the same background | Frozen connection-sector trace extension, local mixed symbols | These do not supply the full real coupled constrained W; specify weighted orders and constraints before calling a covector characteristic |
+| Pairing H on W with N contained in rad(H restricted to W) | Fibre G, independent-dual E2 current, coefficient saddle and boundary form each exist on their own objects | No licensed identification of them; derive the compatible current/presymplectic reduction and its physical pairing on that W |
+| Preserved quotient and physical interpretation | Finite controls and frozen analytic extension | Same domain, boundary flux, full gauge action and readout descent remain separate checks; no quantum state follows from a tensor signature |
+
+**One missing object:** a same-action coupled solution/gauge complex on a declared domain with a compatible descended conserved pairing. Its slots above are sub-obligations, not separate invented packets. The frozen imaginary connection-sector extension does not complete the real metric/connection constraint sector. The owned mixed rank6 and weighted(6,6) saddle survive at the Kerr-Schild zero; they require treatment, but are not physical ghost or instability theorems.
+
+**Retained hypothesis (UNDETERMINED), attached to ROR-15/39:** on a specified action-owned characteristic/constrained solution space W, the full gauge image N is contained in W and in the radical of its restricted pairing, and the descended form on W/N is positive. The special identity W=N-perp is an additional claim to test, not part of the definition of gauge reduction. First typable native step when the object is supplied: check P B=0, the actual constraints selecting W, inclusion of N, and pairing descent; only then compute quotient inertia. A nonzero gauge-pairing defect or surviving negative quotient direction rejects this hypothesis for that realization. A missing current or domain leaves it UNDETERMINED. A local positive symbol quotient alone does not prove global preservation or quantum positivity.
+
+### Adjacent proposals and priority
+
+- **Light-ray rule: reshape.** [Hartman-Kundu-Tajdini](https://arxiv.org/abs/1610.05308) derives averaged null energy positivity in a unitary Lorentz-invariant flat-spacetime QFT under its hypotheses. This is not a construction of positive state space from arbitrary indefinite dynamics; importing it here would assume part of the sought bridge. A coefficient zero is not a stress tensor or a complete null-geodesic integral. Null-cone structure alone does not select a state, volume, or time orientation.
+- **Krein-sign test: retain behind its actual input gate.** Opposite Krein signs diagnose a Hamiltonian-Hopf collision under the appropriate Hamiltonian/pairing hypotheses; not every instability needs such a collision. The resonance catalog labels frequency shells, not action-energy-normalized modes. Before attaching signs, supply one same-action generator and conserved energy on those same modes. The existing ROR-39 pairing audit already distinguishes these objects. No invented signs, new census or priority slot.
+- **Historical and engineering lenses:** analogies, not support for the native hypothesis. Neither “all ghosts were removed by symmetry” nor “all complete integrals are convention-free” is adopted. Kerr-Schild algebra alone does not supply a black hole or a quantum state.
+
+**Closeout:** the useful low-cost outcome is the exact quotient benchmark plus the correction that null deformation and null propagation are different tests. Native positive reduction remains UNDETERMINED. The existing same-action variable-coefficient solution/domain continuation stays first; this capture creates no scientific slot, no new hypothesis ID and no cap reopening. Counter418/LB269 and the LC cadence are unchanged.
