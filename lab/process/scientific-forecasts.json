@@ -1393,16 +1393,16 @@
     },
     {
       "id": "d2-clock-quadratic-2026-12-20",
-      "source": "lab/process/d2-clock-quadratic-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-quadratic-2026-12-20"
       ],
       "recorded_expected_delta": "What is the leading small-h quadratic clock-frequency coefficient on the invariant seed P1(i dt I), and what does it permit us to conclude about the actual reduced equation?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED nonzero rank-one square-zero leading quadratic frequency coefficient on the invariant clock principal module and actual small-h nonvanishing; sharp frequency estimate UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one leading actual frequency-coefficient test",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10580,12 +10580,12 @@
       "source": "lab/process/d2-clock-quadratic-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T22:56:50.018446+00:00",
       "registered_at": "2026-12-20T22:56:50.018446+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.15500000000000003,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
       "statement": "What is the leading small-h quadratic clock-frequency coefficient on the invariant seed P1(i dt I), and what does it permit us to conclude about the actual reduced equation?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

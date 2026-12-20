@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Infinite-dimensional actual local analytic trace family now established in the restricted clock-mode imaginary sector; unrestricted L1/L2 and preserved global domain remain UNDETERMINED.
-  continuation: B428 actual clock trace/current and local transmission established; B429 native L1/L2 next. General L1/L2 remain open, eight obligations remain, E1 unspent.
+  continuation: B429 leading actual clock quadratic coefficient established; B430 native L1/L2 next, LC431 follows. General L1/L2 remain open, eight obligations remain, E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40470,3 +40470,9 @@ d2_clock_trace_2026_12_20:
   evidence: explorations/conditional-build/d2-clock-trace-2026-12-20.md
   next_condition: B429 native L1/L2; improve or evaluate the actual frequency bound or enlarge the controlled solution domain.
   scope: Maximality only in doubled finite image-current quotient; no physical boundary domain. Counter429, LB277, bets unchanged.
+
+d2_clock_quadratic_2026_12_20:
+  status: ESTABLISHED nonzero leading quadratic frequency coefficient, rank1 and square-zero on clock principal module
+  evidence: explorations/conditional-build/d2-clock-quadratic-2026-12-20.md
+  next_condition: B430 native L1/L2; actual lower coefficients and mixing needed for sharper frequency estimate. LC431 follows.
+  scope: Actual small-h quadratic term nonzero; finite-h nilpotence and Gaussian necessity unproved. Counter430, LB278, bets unchanged.

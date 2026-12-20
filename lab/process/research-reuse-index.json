@@ -12161,6 +12161,43 @@
           "owner_ref": "explorations/conditional-build/d2-clock-trace-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-quadratic-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
+      "tested_statement": "ESTABLISHED nonzero rank-one square-zero leading quadratic frequency coefficient on the invariant clock principal module and actual small-h nonvanishing; sharp frequency estimate UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-quadratic",
+        "carrier": "G0-invariant imaginary connection fields with Gaussian Fourier time profiles",
+        "convention": "Native P1/P0, group inverse and actual small-h C inverse limit",
+        "class": "Real zero-matter homogeneous D2 small-h branch on timelike dt locus",
+        "premises": [
+          "lab/process/d2-clock-quadratic-preregistration-2026-12-20.json",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-quadratic-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_quadratic_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Leading small-h quadratic coefficient on a3D invariant principal seed module, not full lower-term closure or a sharp estimate.",
+      "owner_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Larger actual solution domain, explicit frequency estimate, full real-metric L2 and physical boundary domain remain separate",
+          "owner_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md"
+        }
+      ]
     }
   ]
 }
