@@ -40392,3 +40392,9 @@ lc_full_cutoff_2026_12_19:
   evidence: explorations/conditional-build/lc-full-cutoff-2026-12-19.md
   next_condition: Ordinary B420 returns to D2 variable-coefficient existence estimate. Joint Witness needs actual full-response cutoff-uniform control; Positive Merge16 leads next LC.
   scope: SPECULATIVE comparator; infinite interacting limit UNDETERMINED. Counter420; LB270 unchanged; Joint9 of24. No native transfer.
+
+d2_normal_prolongation_2026_12_19:
+  status: ESTABLISHED nonzero native image quadratic term after constraint differentiation; kernel quadratic term cancels
+  evidence: explorations/conditional-build/d2-normal-prolongation-2026-12-19.md
+  next_condition: Test factorization through the existing constraint on an authenticated block, then mixed-covector and actual lower-term closure. Actual extension remains UNDETERMINED.
+  scope: One-step raw equations are not first order; no exclusion of improved or enlarged normal forms. Counter421; LB271; bets unchanged.

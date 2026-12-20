@@ -11825,6 +11825,43 @@
           "owner_ref": "explorations/conditional-build/lc-full-cutoff-2026-12-19.md"
         }
       ]
+    },
+    {
+      "id": "d2-normal-prolongation-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-normal-prolongation-2026-12-19.md",
+      "tested_statement": "ESTABLISHED native differentiated-constraint kernel quadratic cancellation and nonzero image quadratic coefficient; factorization, first-order normal form and actual extension UNDETERMINED.",
+      "signature": {
+        "object": "d2-normal-prolongation",
+        "carrier": "Native invariant imaginary primary-minus connection tangent sector",
+        "convention": "Real differential symbols with global i for native carrier; exact Pi/G, actual coefficient compositions retained",
+        "class": "Local zero-matter D2 small-h germ, nonnull base normal; exact orthonormal principal witness",
+        "premises": [
+          "lab/process/d2-normal-prolongation-preregistration-2026-12-19.json",
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-normal-prolongation-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-normal-prolongation-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/d2-normal-prolongation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_normal_prolongation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-normal-prolongation-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-normal-prolongation-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "Native unmodified one-step differentiated constraint has a second-order image term. No exclusion of factorization through constraints, enlarged prolongations or actual analytic existence.",
+      "owner_ref": "explorations/conditional-build/d2-normal-prolongation-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Factor residual through the existing constraint with common tangential symbol and lower-term closure; enlarged normal form or direct variable-coefficient estimate",
+          "owner_ref": "explorations/conditional-build/d2-normal-prolongation-2026-12-19.md"
+        }
+      ]
     }
   ]
 }

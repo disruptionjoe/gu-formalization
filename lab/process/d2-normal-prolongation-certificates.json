@@ -1,0 +1,111 @@
+{
+  "checks": [
+    "fixed seed budget",
+    "native remaining quadratic witness",
+    "normal image input",
+    "native imaginary carrier",
+    "output in kernel",
+    "kernel quadratic cancellation on intermediate",
+    "differentiated constraint identity",
+    "differentiated C term not optional",
+    "evolution sign control",
+    "wrong evolution sign rejected"
+  ],
+  "checks_passed": 10,
+  "exact_blocks_checked": 5,
+  "factorization_obstruction": false,
+  "id": "d2-normal-prolongation-2026-12-19",
+  "native_seed_tests": 9,
+  "owner_hashes": {
+    "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md": "b7ccbab0b0457206d6ad58df0f1af68578740f1dbd75b716d38dd5ce56f791ac",
+    "explorations/conditional-build/d2-variable-jets-2026-12-19.md": "a105f5b3f66049e4c7e40e1741b1952f2933fb011484754159ce5a470c3f5704",
+    "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+    "lab/process/d2-normal-prolongation-preregistration-2026-12-19.json": "d80f6cab997c924eba13ec4a518caddc6058706904769bd9e65ab30770aa8ea7",
+    "tests/program-focus/boundary_admission_wave_probe.py": "8a9df1fe639fc493076d59ee7e4d89d349d80f905e568bce6e271ffc59020e52",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0"
+  },
+  "scope": "Native principal order only; actual analytic existence and enlarged prolongation UNDETERMINED",
+  "witness": {
+    "D_r": [
+      [
+        0,
+        7,
+        "-2"
+      ]
+    ],
+    "r": [
+      [
+        2,
+        0,
+        "1"
+      ]
+    ],
+    "residual": [
+      [
+        1,
+        7,
+        "11/6"
+      ],
+      [
+        3,
+        13,
+        "1/6"
+      ],
+      [
+        4,
+        21,
+        "1/6"
+      ],
+      [
+        5,
+        37,
+        "1/6"
+      ],
+      [
+        6,
+        69,
+        "1/6"
+      ],
+      [
+        7,
+        133,
+        "1/6"
+      ],
+      [
+        8,
+        261,
+        "1/6"
+      ],
+      [
+        9,
+        517,
+        "1/6"
+      ],
+      [
+        10,
+        1029,
+        "1/6"
+      ],
+      [
+        11,
+        2053,
+        "1/6"
+      ],
+      [
+        12,
+        4101,
+        "1/6"
+      ],
+      [
+        13,
+        8197,
+        "1/6"
+      ]
+    ],
+    "seed": [
+      2,
+      0
+    ],
+    "tangent": 1
+  }
+}
