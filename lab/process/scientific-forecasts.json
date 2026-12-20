@@ -1348,6 +1348,20 @@
       "test_granularity": "one bounded T2 actual symmetry-reduced trace realization",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-synthesis-2026-12-20",
+      "source": "lab/process/d2-clock-synthesis-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-synthesis-2026-12-20"
+      ],
+      "recorded_expected_delta": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one bounded T2 actual Fourier synthesis theorem",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2275,6 +2289,12 @@
       "description": "Does the affine clock-preserving subgroup and a fixed time eigenvalue reduce actual D2 imaginary tangent equations to a nontrivial analytic ODE in rho=-y^-1(dt,dt), with full equation and trace reconstruction?",
       "reported_attempt_ids": [
         "d2-clock-mode-2026-12-20"
+      ]
+    },
+    "d2-clock-synthesis-2026-12-20": {
+      "description": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
+      "reported_attempt_ids": [
+        "d2-clock-synthesis-2026-12-20"
       ]
     }
   },
@@ -10382,6 +10402,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Local zero-matter D2 own-wedge small-h branch, imaginary connection tangent sector, dt timelike, G0-invariant and fixed time eigenvalue, compact rho collar."
+      }
+    },
+    {
+      "id": "d2-clock-synthesis-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-clock-synthesis-2026-12-20",
+      "attempt_id": "d2-clock-synthesis-2026-12-20",
+      "source": "lab/process/d2-clock-synthesis-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T20:34:22.282043+00:00",
+      "registered_at": "2026-12-20T20:34:22.282043+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.13
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
+        "provenance": {
+          "type": "Verification-informed by the owned clock-mode analytic ODE and frequency-independent kernel inverse; no new controls computed.",
+          "ref": "lab/process/d2-clock-synthesis-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual variable-coefficient D2 affine-clock invariant imaginary tangent sector, fixed sufficiently small nonzero h, compact rho collar; Gaussian-weighted Fourier amplitudes in auxiliary base time."
       }
     }
   ],

@@ -1,0 +1,24 @@
+{
+  "id": "d2-clock-synthesis-2026-12-20",
+  "basis_revision": "d371f725921e7657c89e0494f76d6edaa26b8756",
+  "registered_at": "2026-12-20T20:34:22.282043+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Do Gaussian Fourier data synthesize actual D2 clock-mode tangent solutions on one common collar with exact reconstructed traces?",
+  "criteria": {
+    "ESTABLISHED": "Owned quadratic frequency bound and analytic coefficients yield a common-collar ordered propagator estimate, convergent real synthesis, trace reconstruction and uniqueness within the stated Fourier class.",
+    "RULED OUT": "An exact in-class counterexample defeats the stated synthesis; T1 review before kill acceptance.",
+    "UNDETERMINED": "Required native coefficient-degree, analyticity, reality or domination bridge missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.13
+  },
+  "forecast_disclosure": "Verification-informed by the owned clock-mode analytic ODE and frequency-independent kernel inverse; no new controls computed.",
+  "controls": "Degree expansion with noncommuting blocks; variable-coefficient Gaussian descriptor, inverse derivative and incorrect-trace controls; ordered versus naive exponential propagator; reality and weight-margin arithmetic.",
+  "cap": "At most40 exact grouped controls and one analytic estimate. No full native assembly, different symmetry sector, physical norm, domain adoption or E1 run.",
+  "class_covered": "Actual variable-coefficient D2 affine-clock invariant imaginary tangent sector, fixed sufficiently small nonzero h, compact rho collar; Gaussian-weighted Fourier amplitudes in auxiliary base time.",
+  "operator_ceiling": "Sufficient analytical trace space with radius loss; not necessary regularity, physical positive state, arbitrary base-Cauchy data, full real-metric dynamics or exterior control.",
+  "observer_readout_premise": "Same computational clock and fibre-normal face as B425; Gaussian norm is an auxiliary analytic estimate, not a physical state norm."
+}
