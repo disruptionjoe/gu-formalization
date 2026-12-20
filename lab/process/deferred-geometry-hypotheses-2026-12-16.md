@@ -400,3 +400,52 @@ The old [Cartan-twistor guardrail](../../explorations/cartan-twistor-g2/cartan-t
 Joe's supersession applies to the earlier chat framings, not deletion or reversal of owned results. No new generalized-free-field, fibre-spectrum or affine-representation priority is created. Existing independent corrections and registered spectral questions remain as historical/scoped evidence.
 
 **Closeout:** exact signature and real-versus-complex distinctions are reused and verified; all six readings and four tests are scoped and captured. No native positivity, temperature, preferred time, dimension-selection or SOURCE claim. Counters418/LB269, LC cadence and current continuation remain unchanged.
+
+## 2026-12-19 — recent-thread extraction and the section mass dictionary
+
+Authority: Joe direct chat, record what remains from the last interactions and take low-hanging checks. Basis `98e1e7504096c5aeee3c46a705c807e5a5a693e0`. T3 / LB-CLASS documentary support and elementary dictionary verification. Existing comparator routing applies. K95 held; K77 control only. No native scientific dispatch, counter credit, SOURCE, grade, matrix, ledger verdict, cap, bet, priority or physical-choice change. Attach the independently useful spectral/readout question to ROR-12/17 and existing admission work; the superseded generalized-free-field interpretation is not revived as a priority.
+
+### Capture inventory: reuse first
+
+| Recent thread | Durable disposition |
+| --- | --- |
+| Light-ray positivity and null support | Already captured in the preceding gauge-quotient section: positive measures cancelling a leading coefficient are not positive quantum states; ANEC requires its own QFT hypotheses; retained mixed rank6 and coefficient(6,6) saddle are not re-run. |
+| Gravity-like N-perp/N | Already captured under ROR-15/39 with17 exact checks, corrected null objects and the full coupled gauge/current/domain gate. No second gauge test. |
+| Scale clock / observer Wick rotation | Already captured immediately above: six readings, four scoped tests, exact K708/709 reuse and the distinction between a Euclidean base, total(13,1) and OS correlators. No second signature/temperature calculation. |
+| Generalized free field / no particles | The read-only chat correction was not yet preserved in detail. Record the arithmetic below and keep only the gated spectral/readout comparison. The “no particles” consequence is unsupported, not an owned no-go. |
+
+### Cheap exact check: what mass does the existing toy actually assign?
+
+The [field witness](../../explorations/conditional-build/lc-field-witness-2026-12-14.md) is a real scalar on R_t times T²_(x,z), with supplied strict integer cone k²>ell² and supplied whole-field Fock quantization. Its equation is u_tt-u_xx+u_zz=0, so omega²=k²-ell². Relative to the **unchanged observed base metric**, a Klein–Gordon mass would satisfy omega²=k²+M². Therefore
+
+    M² = -ell².
+
+In particular the owner's admitted (k,ell)=(2,1) mode has real frequency sqrt3 but M²=-1. The ell=0 sector is massless. Replacing the extra time by an extra spatial direction would reverse this sign, but changes the toy equation. Real frequencies on the admitted cone do not imply nonnegative base mass-squared. This is the exact obstruction to the proposed dictionary, not a statement that the admitted toy has growing time evolution.
+
+The earlier line ell=alpha k gives omega²=(1-alpha²)k² and M²=-alpha²k². For alpha=1/2, the autonomous slice has speed²=3/4; its inferred masses at k=2 and4 are -1 and -4. It is not one fixed-mass Klein–Gordon field on the original base. Reinterpreting its effective propagation metric changes the comparison. Likewise a fixed frequency shell omega²=c has M²=c-k², so fixed frequency and fixed relativistic mass are distinct conditions.
+
+**Criteria fixed before computation:** verify the symbolic mass identity, the massless control, the owned admitted negative-M² mode, an extra-spatial sign control, the line-speed/momentum-dependent-mass distinction, and reject a planted positive-mass assignment using direct differentiation. Reuse the owner's section Cauchy-data/acceleration mismatch as a control, not a new time-slice theorem. Verification forecast E/R/U=.98/.01/.01; not a scored scientific trial. **Outcome:12 exact checks pass**, with [reproducible checker](../../tests/program-focus/section_mass_dictionary_check.py):
+
+    python tests/program-focus/section_mass_dictionary_check.py
+
+No native matrix, new domain, state, density or two-point function was constructed. The **literal nonnegative-mass dictionary for the full admitted toy is RULED OUT by this algebra**; native GU generalized-free-field identification remains **UNDETERMINED**. This rejects a chat interpretation only, not an existing physical claim or a broader class of Gaussian systems.
+
+### What the literature comparison would actually require
+
+[Dütsch–Rehren, §§1 and5.2](https://arxiv.org/html/math-ph/0209035) supplies the precise comparator: generalized free fields with Gaussian correlation hierarchy and two-point function W(x)=integral_(M²>=0) W_M(x) d rho(M²), for a positive appropriately bounded mass measure, in the stated relativistic setting. It discusses failure of the time-slice property in its generalized-free-field constructions and a particular AdS connection. Neither “any non-autonomous readout is such a field” nor “all holography has this form” follows. Generalized free fields need not have a smooth, purely continuous mass measure; ordinary free-field/discrete cases require separate treatment.
+
+Three gates remain distinct:
+
+1. **Geometry/spectral condition.** The owned witness has integer momenta on a torus, not the claimed noncompact continuum; its nonzero transverse modes also fail the ordinary nonnegative base-mass dictionary. Do not silently replace it with a continuum spacelike-fibre model.
+2. **Quantum restriction/locality.** The witness supplies a positive Fock state for the whole admitted field. Literal section evaluation is established on smooth classical histories, not as a bounded trace on the full energy completion or automatically as a quantum operator-valued distribution. A positive covariance alone does not prove base Lorentz covariance, the relativistic spectrum condition or spacelike commutator vanishing. To test those, first define a legitimate section smearing/readout and its two-point distribution on the same supplied state. Wick/Gaussian structure must also be stated, not inferred from non-autonomy.
+3. **Time-slice versus instantaneous data.** The witness proves failure of autonomous second-order determination from section value and velocity. The [admission/readout owner](admission-readout-assessment-2026-12-14.md) already shows higher-jet closure at each integer k, with order2|k| unbounded over k, and separates hidden forcing from memory kernels. The algebraic QFT time-slice axiom concerns observables in an open neighborhood of a Cauchy surface. Failure of the two-jet readout alone is not its failure. Do not re-run the Vandermonde/memory calculation as a new GFF test.
+
+### No-particle conclusion: premise corrected, question retained
+
+ROR-12 already corrects the assertion that the fibre has no square-integrable modes: the relative discrete-series rank criterion does not exclude L² functions, all normalizable solutions or discrete spectrum of every possible operator. Noncompactness alone does not force a purely continuous spectrum; potentials and boundary/domain choices matter. An atom of an observed mass spectral measure has its usual stable-mass interpretation only in the properly typed relativistic spectral setting. Identifying it with a normalizable fibre eigenmode additionally requires a separation/spectral-transform theorem and a nonzero coupling to the readout. A fibre eigenmode invisible to the readout would not supply that atom. No such complete native bridge is owned by these chat arguments.
+
+**Retained question, UNDETERMINED:** for an owned solution/readout/state, what is the observed spectral measure, and does it satisfy the needed covariance, spectrum and locality conditions? Preserve under ROR-12/17; no new bet. First step after a valid section field is supplied: compute its two-point spectral support with the base metric and normalization fixed. Only then compare mass atoms, continuous spectrum, locality and time-slice properties. The original full-toy positive-mass identification need not be tested further; any revised comparison must name what changed.
+
+### Ordering and closeout
+
+The useful low-hanging work is completed: exact sign and single-mass checks, plus durable capture of the distinction between readout autonomy and the QFT time-slice axiom. The remaining native questions need the existing same-action solution/domain and state/readout bridges; no independent high-impact cheap native test emerged from these last exchanges. Keep the active variable-coefficient continuation first. Counters418/LB269, LC cadence and all caps remain unchanged. This is a corrected comparator map, not a negative particle prediction or a derived quantum state.
