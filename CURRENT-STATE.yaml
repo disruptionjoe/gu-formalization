@@ -40374,3 +40374,9 @@ d2_schur_current_2026_12_19:
   evidence: explorations/conditional-build/d2-schur-current-2026-12-19.md
   next_condition: Actual compatible solution-to-trace image for an existing boundary relation; retain integrated metric row and reconstructed jets. No domain existence or exterior completion yet.
   scope: Native quadratic local bridge, not positive current or new boundary law. Counter417; LB268; bets unchanged.
+
+d2_frozen_trace_2026_12_19:
+  status: ESTABLISHED analytic trace-extension graph for the frozen native imaginary connection sector
+  evidence: explorations/conditional-build/d2-frozen-trace-2026-12-19.md
+  next_condition: Actual variable-coefficient propagation and boundary geometry; retain reconstruction and integrated real metric constraints. Frozen-domain control complete.
+  scope: Linear-frequency spectral growth bound with nonnormal polynomial prefactor and analytic radius loss; no positive physical norm. Counter418; LB269; bets unchanged.

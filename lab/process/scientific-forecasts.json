@@ -1225,16 +1225,16 @@
     },
     {
       "id": "d2-frozen-trace-2026-12-19",
-      "source": "lab/process/d2-frozen-trace-preregistration-2026-12-19.json",
+      "source": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
       "source_commit": null,
       "requirements": [
         "d2-frozen-trace-2026-12-19"
       ],
       "recorded_expected_delta": "Does the full constrained frozen native D2 imaginary-connection pencil supply a linear-in-frequency root bound and a local weighted-Fourier analytic trace-extension class with exact kernel reconstruction?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED full frozen constrained root bound and sufficient Fourier-analytic trace-extension graph in the native imaginary connection sector; actual variable-coefficient coupled domain remains UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one bounded T2 frozen analytic trace-extension bridge",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -9908,12 +9908,12 @@
       "source": "lab/process/d2-frozen-trace-preregistration-2026-12-19.json",
       "recorded_at": "2026-12-20T02:03:29.737020+00:00",
       "registered_at": "2026-12-20T02:03:29.737020+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.10500000000000001,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
       "statement": "Does the full constrained frozen native D2 imaginary-connection pencil supply a linear-in-frequency root bound and a local weighted-Fourier analytic trace-extension class with exact kernel reconstruction?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

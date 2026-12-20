@@ -11714,6 +11714,43 @@
           "owner_ref": "explorations/conditional-build/d2-schur-current-2026-12-19.md"
         }
       ]
+    },
+    {
+      "id": "d2-frozen-trace-2026-12-19",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
+      "tested_statement": "ESTABLISHED full frozen constrained root bound and sufficient Fourier-analytic trace-extension graph in the native imaginary connection sector; actual variable-coefficient coupled domain remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-frozen-trace",
+        "carrier": "Native imaginary primary-minus connection one-forms, Noether-reduced frozen coupled diagnostic",
+        "convention": "Freeze original independent equations then reduce; full native zeroth matrix, conjugate Fourier reality, analytic radius loss",
+        "class": "Constant-coefficient zero-matter native D2 tangent diagnostic on small-h germ",
+        "premises": [
+          "lab/process/d2-frozen-trace-preregistration-2026-12-19.json",
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
+      "certificate_refs": [
+        "lab/process/d2-frozen-trace-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_frozen_trace_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
+      "superseded_by": null,
+      "scope_note": "Whole frozen imaginary-sector pencil with complete native lower matrix; finite analytic-radius loss, no native variable-coefficient propagation, physical admission, exterior completion or new boundary realization.",
+      "owner_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Variable-coefficient analytic propagation with actual reconstructed kernel and boundary geometry; real metric block additionally needs integrated constraints",
+          "owner_ref": "explorations/conditional-build/d2-frozen-trace-2026-12-19.md"
+        }
+      ]
     }
   ]
 }
