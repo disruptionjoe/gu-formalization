@@ -1,0 +1,22 @@
+{
+  "id": "lc-merge-visibility-2026-12-20",
+  "basis_revision": "3e671f53e4e810af70d4ab39f68820c680ac27e9",
+  "registered_at": "2026-12-20T17:33:12.763919+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "Do the original coefficient views detect the inherited real-square C projector, so its removal cannot be an invisible null quotient?",
+  "criteria": {
+    "ESTABLISHED": "Exact QP nonzero with original Q=(F,A,B), report q\u00b1 separately; this excludes retaining arbitrary original views through a positive common conserved quotient.",
+    "RULED OUT": "QP=0 exactly: this obstruction is invisible only; no positive quotient existence follows.",
+    "UNDETERMINED": "Readout/projector identification or bounded exact test cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.9,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.07
+  },
+  "forecast_disclosure": "Prior-informed by predictive minimality; before computing original views on the C projector. Not native physical odds.",
+  "scope": "SPECULATIVE rank768 coefficient quotient with C4(T45), inherited natural six outputs, arbitrary complex amplitudes. No new norm/domain/operator.",
+  "cap": "One inherited projector and original three readouts/two views; no alternate modes or fixed-lambda search.",
+  "limits": "A quotient retaining all views differs from restricting admissible initial states. No bet-wide kill, physical domain or native dynamics claim."
+}

@@ -1306,6 +1306,20 @@
       "test_granularity": "one native mixed-sign common-factor test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-merge-visibility-2026-12-20",
+      "source": "lab/process/lc-merge-visibility-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "lc-merge-visibility-2026-12-20"
+      ],
+      "recorded_expected_delta": "Do the original coefficient views detect the inherited real-square C projector, so its removal cannot be an invisible null quotient?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed projector original-view visibility test",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -10214,6 +10228,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native K95 imaginary connection principal module for fixed nonnull base normal and mixed-sign tangential two-plane at the real zero-matter D2 small-h germ."
+      }
+    },
+    {
+      "id": "lc-merge-visibility-2026-12-20",
+      "kind": "prospective",
+      "requirement": "lc-merge-visibility-2026-12-20",
+      "attempt_id": "lc-merge-visibility-2026-12-20",
+      "source": "lab/process/lc-merge-visibility-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T17:33:12.763919+00:00",
+      "registered_at": "2026-12-20T17:33:12.763919+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Do the original coefficient views detect the inherited real-square C projector, so its removal cannot be an invisible null quotient?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.07
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do the original coefficient views detect the inherited real-square C projector, so its removal cannot be an invisible null quotient?",
+        "provenance": {
+          "type": "Prior-informed by predictive minimality; before computing original views on the C projector. Not native physical odds.",
+          "ref": "lab/process/lc-merge-visibility-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE rank768 coefficient quotient with C4(T45), inherited natural six outputs, arbitrary complex amplitudes. No new norm/domain/operator."
       }
     }
   ],
