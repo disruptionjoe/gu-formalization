@@ -1,0 +1,24 @@
+{
+  "id": "d2-variable-jets-2026-12-19",
+  "basis_revision": "73ba7d5c6581550e36527f95917f4f208c3be9ee",
+  "registered_at": "2026-12-20T02:50:38.686757+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the actual variable-coefficient D2 imaginary tangent sector admit unique formal normal prolongation from compatible value traces without additional finite-order normal constraints?",
+  "criteria": {
+    "ESTABLISHED": "Authenticate invariant native reduction and prove unique formal Taylor extension, prescribed-jet recursion and finite residual realization with actual coefficient derivatives.",
+    "RULED OUT": "An exact in-class normal compatibility obstruction defeats formal prolongation.",
+    "UNDETERMINED": "Required invariant-sector, invertible normal or algebraic reconstruction bridge unavailable."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.17
+  },
+  "forecast_disclosure": "Verification-informed by exact variable-coefficient reduction and initial specialist scope review; smooth formal jets, not analytic convergence.",
+  "controls": "Small variable-coefficient descriptor controls, coefficient/inverse derivative retention, inconsistent prescribed jets, truncation and differentiated residual; heat divergence warns against convergence inference. Native applicability rests on owned reduction, not substitute matrices.",
+  "cap": "One formal proof and at most40 exact controls through normal order5. No full native assembly, new domain, PDE solver, global exterior or convergence claim.",
+  "class_covered": "Actual smooth variable-coefficient Noether-reduced imaginary connection tangent sector of the real zero-matter D2 small-h germ on a compact local chart, nonnull base normal and uniform algebraic inverse.",
+  "operator_ceiling": "Formal Taylor and finite-jet realization only; not convergent solutions, a physical domain, positivity, stability or exterior completion.",
+  "observer_readout_premise": "Full reconstructed imaginary connection tangent retained; other tangent fields zero by exact symmetry. No physical readout, positive norm or deletion of negative derivative directions."
+}

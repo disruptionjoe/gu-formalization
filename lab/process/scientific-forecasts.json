@@ -1236,6 +1236,20 @@
       "test_granularity": "one bounded T2 frozen analytic trace-extension bridge",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-variable-jets-2026-12-19",
+      "source": "lab/process/d2-variable-jets-preregistration-2026-12-19.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-variable-jets-2026-12-19"
+      ],
+      "recorded_expected_delta": "Does the actual variable-coefficient D2 imaginary tangent sector admit unique formal normal prolongation from compatible value traces without additional finite-order normal constraints?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one bounded T2 variable-coefficient formal-jet bridge",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2115,6 +2129,12 @@
       "description": "Does the full constrained frozen native D2 imaginary-connection pencil supply a linear-in-frequency root bound and a local weighted-Fourier analytic trace-extension class with exact kernel reconstruction?",
       "reported_attempt_ids": [
         "d2-frozen-trace-2026-12-19"
+      ]
+    },
+    "d2-variable-jets-2026-12-19": {
+      "description": "Does the actual variable-coefficient D2 imaginary tangent sector admit unique formal normal prolongation from compatible value traces without additional finite-order normal constraints?",
+      "reported_attempt_ids": [
+        "d2-variable-jets-2026-12-19"
       ]
     }
   },
@@ -9934,6 +9954,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Constant-coefficient Noether-reduced frozen D2 quadratic imaginary connection sector on the owned sufficiently-small-h zero-matter germ; fixed nonnull base clock, full native zeroth matrix, whole frozen transverse R13 diagnostic."
+      }
+    },
+    {
+      "id": "d2-variable-jets-2026-12-19",
+      "kind": "prospective",
+      "requirement": "d2-variable-jets-2026-12-19",
+      "attempt_id": "d2-variable-jets-2026-12-19",
+      "source": "lab/process/d2-variable-jets-preregistration-2026-12-19.json",
+      "recorded_at": "2026-12-20T02:50:38.686757+00:00",
+      "registered_at": "2026-12-20T02:50:38.686757+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the actual variable-coefficient D2 imaginary tangent sector admit unique formal normal prolongation from compatible value traces without additional finite-order normal constraints?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.17
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the actual variable-coefficient D2 imaginary tangent sector admit unique formal normal prolongation from compatible value traces without additional finite-order normal constraints?",
+        "provenance": {
+          "type": "Verification-informed by exact variable-coefficient reduction and initial specialist scope review; smooth formal jets, not analytic convergence.",
+          "ref": "lab/process/d2-variable-jets-preregistration-2026-12-19.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual smooth variable-coefficient Noether-reduced imaginary connection tangent sector of the real zero-matter D2 small-h germ on a compact local chart, nonnull base normal and uniform algebraic inverse."
       }
     }
   ],
