@@ -12198,6 +12198,43 @@
           "owner_ref": "explorations/conditional-build/d2-clock-quadratic-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-mixing-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
+      "tested_statement": "ESTABLISHED actual geometric closure and leading background mixing beyond the3D clock span; quadratic seed remainder improves to O(h^4). Full frequency estimate UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-mixing",
+        "carrier": "G0-invariant imaginary connection fields with Gaussian Fourier time profiles",
+        "convention": "Native Koszul geometry, moving clock/normal fields, ordered action derivative and T1 Einstein background",
+        "class": "Real zero-matter homogeneous D2 small-h branch on timelike dt locus",
+        "premises": [
+          "lab/process/d2-clock-mixing-preregistration-2026-12-20.json",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-mixing-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_mixing_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Actual metric/Hessian and ordered V_T1 computation on3 invariant fields; mixing explicit, not full finite-h closure or estimate.",
+      "owner_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Larger actual solution domain, explicit frequency estimate, full real-metric L2 and physical boundary domain remain separate",
+          "owner_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md"
+        }
+      ]
     }
   ]
 }

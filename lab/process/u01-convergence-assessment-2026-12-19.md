@@ -223,3 +223,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December20 B429 update
 
 [Leading clock quadratic coefficient](../../explorations/conditional-build/d2-clock-quadratic-2026-12-20.md): actual F2(h) is nonzero for sufficiently small nonzero h, witnessed by a rank-one square-zero leading coefficient on an exact invariant principal module. This is a concrete prerequisite to sharpening the L1 frequency bound, not proof of Gaussian necessity, finite-h nilpotence or lower-term closure. Count8 unchanged (zero added, zero closed). Full L2 and E1 remain open, E1 unspent; B430 then LC431.
+
+### December20 B430 update
+
+[Actual clock lower terms](../../explorations/conditional-build/d2-clock-mixing-2026-12-20.md): geometric derivative maps the3 clock fields into their span; the leading action-owned interaction has explicit outside components. Scalar-normal cancellation improves the quadratic seed remainder to O(h^4), but complete finite-h mixing and a sharp solution estimate remain open. This prevents treating principal3D closure as actual closure. Count8 unchanged (zero added, zero closed); full L2 and E1 remain open, E1 unspent. LC431 next, checkpoint unchanged.

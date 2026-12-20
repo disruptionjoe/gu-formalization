@@ -1407,16 +1407,16 @@
     },
     {
       "id": "d2-clock-mixing-2026-12-20",
-      "source": "lab/process/d2-clock-mixing-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-mixing-2026-12-20"
       ],
       "recorded_expected_delta": "How do actual geometric and leading background lower terms act on the three native clock vectors, and do they mix outside the principal module?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED actual geometric closure and leading background mixing beyond the3D clock span; quadratic seed remainder improves to O(h^4). Full frequency estimate UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one actual lower-term and mixing test",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10636,12 +10636,12 @@
       "source": "lab/process/d2-clock-mixing-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-20T23:07:18.334405+00:00",
       "registered_at": "2026-12-20T23:07:18.334405+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.21499999999999997,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-mixing-2026-12-20.md",
       "statement": "How do actual geometric and leading background lower terms act on the three native clock vectors, and do they mix outside the principal module?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
