@@ -1,0 +1,23 @@
+{
+  "id": "d2-clock-trace-2026-12-20",
+  "basis_revision": "f1a50d13828b7a80fc57326602b140843d8f4cef",
+  "registered_at": "2026-12-20T20:53:33.397980+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
+  "criteria": {
+    "ESTABLISHED": "Native pairing/isotropy proof, nondegenerate normal-image current and actual matching trace extension with primitive jets in the declared Gaussian class.",
+    "RULED OUT": "Exact contradiction in the declared transfer; Tier1 required before kill acceptance.",
+    "UNDETERMINED": "Missing same-action pairing or actual-domain bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.17
+  },
+  "forecast_disclosure": "Verification-informed by compact isotropy and the owned normal/current and Gaussian extension owners.",
+  "controls": "At most40 grouped exact checks of invariant pairing restriction, kernel/image current, doubled diagonal and derivative-bearing reconstruction; existing native symbol/synthesis checks replayed as reused evidence.",
+  "cap": "One actual restricted-sector local trace/current bridge; no new boundary realization, exterior run, physical norm, action or sector.",
+  "class_covered": "Actual D2 zero-matter homogeneous small-h branch; G0-invariant imaginary connection tangent sector, nonnull rho face, Gaussian whole-time Fourier profiles; fixed actual coefficients.",
+  "observer_readout_premise": "Auxiliary local fibre-normal trace, not a physical observer state or base-time initial datum; pointwise current quotient not global phase space."
+}

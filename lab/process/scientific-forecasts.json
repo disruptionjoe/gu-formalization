@@ -1376,6 +1376,20 @@
       "test_granularity": "one actual full-response uniform lower estimate",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-trace-2026-12-20",
+      "source": "lab/process/d2-clock-trace-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-trace-2026-12-20"
+      ],
+      "recorded_expected_delta": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one actual trace/current adapter",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2315,6 +2329,12 @@
       "description": "Is the actual all-channel excitation response B_M uniformly bounded below by a strictly positive constant, using the unchanged full cutoff Wick Hamiltonian?",
       "reported_attempt_ids": [
         "lc-response-floor-2026-12-20"
+      ]
+    },
+    "d2-clock-trace-2026-12-20": {
+      "description": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
+      "reported_attempt_ids": [
+        "d2-clock-trace-2026-12-20"
       ]
     }
   },
@@ -10494,6 +10514,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE existing strict-cone scalar Wick quartic on normalized Haar T2, unchanged positive free Fock representation, all occupation sectors at each finite M; inactive modes retain free dynamics."
+      }
+    },
+    {
+      "id": "d2-clock-trace-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-clock-trace-2026-12-20",
+      "attempt_id": "d2-clock-trace-2026-12-20",
+      "source": "lab/process/d2-clock-trace-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-20T20:53:33.397980+00:00",
+      "registered_at": "2026-12-20T20:53:33.397980+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.17
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the actual Gaussian clock trace family carry a nondegenerate normal-current quotient and unique local identity-transmission extension?",
+        "provenance": {
+          "type": "Verification-informed by compact isotropy and the owned normal/current and Gaussian extension owners.",
+          "ref": "lab/process/d2-clock-trace-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual D2 zero-matter homogeneous small-h branch; G0-invariant imaginary connection tangent sector, nonnull rho face, Gaussian whole-time Fourier profiles; fixed actual coefficients."
       }
     }
   ],
