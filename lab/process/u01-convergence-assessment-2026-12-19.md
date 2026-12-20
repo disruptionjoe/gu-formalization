@@ -1,0 +1,186 @@
+---
+title: U01 convergence — remaining obligations and documentary baseline
+status: process
+doc_type: assessment
+created: '2026-12-19'
+tier: T3
+program_target: LB-CLASS
+classification: BRIDGE_OR_SEMANTIC_BOUNDARY
+basis_revision: 4456a6e18dd3efb36a979b01a61298ef171e3e33
+---
+
+# U01 is advancing locally; convergence to completion is not yet demonstrated
+
+**Eight currently identified open obligations: three local/canonical and five exterior/domain obligations.** This is a finite inventory of known needs, not a proof that eight steps suffice or a percentage-complete estimate. New obligations can emerge. Local algebra and formal compatibility have advanced; actual variable-coefficient solutions and a preserved global boundary domain remain **UNDETERMINED**. The latest result closes one shortcut, not the domain problem.
+
+Joe's December19 request is adopted as documentary visibility in the existing atlas/current-state structure. No new ledger, governance or selection rule. This note supports U01/LB-CLASS at T3; no scientific slot or forecast experiment is consumed. Counter423/LB273 and LC423 precedence are unchanged. K95 held, K77 control only; no SOURCE, grade, matrix, ledger verdict, cap, bet, priority or physical-choice change.
+
+**GU-COMPARATOR-ROUTING.** Classification: `BRIDGE_OR_SEMANTIC_BOUNDARY`; [lab/methods/source-native-comparator-routing.md](../methods/source-native-comparator-routing.md). This is an assessment of owned scopes, not a new bridge theorem.
+
+## 1. What has actually closed
+
+The [atlas](../../docs/construction-atlas.md) already owns U01 and U02–U05; the [selection-rule ledger](../../docs/selection-rule-ledger.md) already owns the broader success criteria. This note supplies the missing dated convergence view. The atlas's original local-block dispatch and original closeout are historical; use the dated continuation here.
+
+| Owned result | What is established | What it does not close |
+|---|---|---|
+| [Primitive coupled blocks](../../explorations/conditional-build/d2-primitive-blocks-2026-12-12.md) | Local weak metric/connection blocks with geometric second variations and the matter source | A global evolution/domain theorem |
+| [Normal kernel](../../explorations/conditional-build/d2-normal-kernel-2026-12-16.md) | Zero semisimplicity for the Hodge-raised nonnull normal; leading metric-source range compatibility | Null normals or physical gauge classification |
+| [Lower kernel row](../../explorations/conditional-build/d2-kernel-lower-2026-12-16.md) | Local small-h algebraic determination of kernel coefficients with actual lower terms | Uniform inversion over the exterior or removal of negative differentiation directions |
+| [Reduced equations](../../explorations/conditional-build/d2-reduced-symbol-2026-12-16.md) | Exact local differential Schur equivalence; retained tangential second derivatives | First-order coupled evolution in all directions |
+| [Native preservation](../../explorations/conditional-build/d2-stationary-conjugation-2026-12-19.md) | Own-wedge germ parity and fixed-metric connection-row preservation | A physical, constraint-preserving coupled domain |
+| [Current and trace reconstruction](../../explorations/conditional-build/d2-schur-current-2026-12-19.md) | Local quadratic current pullback and boundary jets transported through the same reconstruction | Which full coupled traces extend to solutions; finite outer charges |
+| [Frozen trace extension](../../explorations/conditional-build/d2-frozen-trace-2026-12-19.md) | Analytic extension in its declared frozen sector | Actual variable-coefficient or full coupled extension |
+| [Actual formal jets](../../explorations/conditional-build/d2-variable-jets-2026-12-19.md) | Unique compatible formal normal jets in the invariant imaginary tangent sector | Convergence, existence or well-posedness for those data |
+| [Differentiated constraint](../../explorations/conditional-build/d2-normal-prolongation-2026-12-19.md) | Kernel quadratic term cancels; image quadratic term survives | A closed first-order formulation |
+| [One-axis factor](../../explorations/conditional-build/d2-constraint-factor-2026-12-19.md) and [mixed test](../../explorations/conditional-build/d2-mixed-factor-2026-12-19.md) | ESTABLISHED one-axis factor; RULED OUT common pure factor across the tested mixed-sign plane, with exact null witness | Analytic nonexistence, enlarged-system failure or exhaustion of recovery routes |
+
+These are nested, differently scoped results, not ten interchangeable milestones toward a percentage. In particular, formal jets cannot be counted as actual solutions, and a one-axis factor cannot be counted as general constraint propagation.
+
+## 2. Current open inventory
+
+All eight scientific outcomes below are **UNDETERMINED**. Labels are local row labels for this assessment, not new registry IDs. Count a named deliverable once; child tests remain evidence beneath it. The distinction between local and exterior is organizational, not a claim of independence.
+
+| Item | Closing result required | Finite, open-ended or unknown? | Owner / dependency |
+|---|---|---|---|
+| L1. Actual local solution realization | Convergence/existence, uniqueness and a stated estimate for the actual variable-coefficient reduced imaginary sector and its compatible data; handle the null tangential obstruction | **Unknown** effort/termination; the theorem can be stated finitely | Formal-jets and mixed-factor owners above; enlarged formulation or estimate still needed |
+| L2. Full coupled constraint preservation | Extend from that sector to the declared metric/connection/matter tangent equations, retaining the integrated metric row, and prove reconstruction and constraints persist on an admitted local domain | **Open-ended** at current readiness: sector closure may reveal further compatibility obligations | Reduced-symbol, stationary-conjugation and Schur-current owners; L1 alone is insufficient |
+| L3. Canonical tilt/trace classification | Same-action Legendre/constraint algebra and boundary-charge compatibility sufficient to classify the declared tilt/trace directions and any reduction | **Unknown**; no finite canonical completion recipe is owned | Kernel-lower §6 and exterior-corner owner; coefficient elimination is not gauge reduction |
+| E1. Finite-coupling radial current bound | Uniform radial bound for the full finite-h primitive metric/connection current on coupled tangent solutions | **Finite target**, completion effort unknown; separately authorized one bounded follow-up, not a promised successful run | [Exterior corner §3](../../explorations/conditional-build/exterior-corner-completion-2026-12-11.md); L1/L2 supply needed solution control |
+| E2. Global geometric completion | Patch corners and control other fibre ends in the same realization | **Open-ended** until a global cover/domain is specified | Exterior-corner §3 and [primitive radial owner](../../explorations/conditional-build/primitive-radial-2026-12-11.md); a bound at one end is insufficient |
+| E3. Actual full trace relation | Determine the image of actual coupled solutions in the reconstructed boundary trace space, including the relevant radical/maximality conditions | **Unknown**; formal jet matching is not actual extendibility | Schur-current §§4–7; shared with U04, counted once here |
+| E4. Preserved exterior domain | Prove evolution preserves the declared global boundary/admission domain with the required estimates | **Unknown**; no ready global theorem | Atlas U01, E1–E3, and local L1/L2 |
+| E5. Differentiable finite generators | Establish finite integrable charges/generators and compatible current on that same domain | **Unknown**; depends on finite-h current and global trace/domain control | Exterior-corner and primitive-radial owners; shared with requirement(iii) |
+
+L1 is a scoped stepping stone, not a replacement definition of full U01. E3 asks which traces exist; E4 asks whether the chosen domain is preserved; E5 asks whether its generators are finite and differentiable. They are distinct predicates even if one proof eventually closes several. L3 is a dependent canonical obligation associated with U01, not a prerequisite to every local PDE statement. Positive state/adjoint selection and physical representation remain U05 and are **not** added to this U01 count. U02 growth transfer and U03 branch identification are likewise excluded from it.
+
+**Caps:** boundary construction3/3 and exterior follow-ups2/2 are consumed; E2 packet2/2 is closed; D3 is gated, not completed. [Drift follow-up](drift-followup-2026-12-11.md) and atlas authority retain one separate, unspent finite-h radial-bound follow-up. E1 is the scope of that permission, not permission for unlimited E2–E5 work or a second realization. Broader capped work needs the existing changed-owned-discriminator/revival route or Joe's explicit bounded authority. This note neither spends nor resets it.
+
+The latest mixed-factor obstruction is a newly resolved question beneath L1, not an additional global obligation or a license to discard null covectors. Enlarged closure/estimates remain open; no claim of construction-space exhaustion is made.
+
+## 3. Count over time and what it means
+
+Counting convention: the eight named deliverables in §2, once each; do not count every diagnostic, route, counterexample or new symbol matrix. If a future result exposes a genuinely additional deliverable, add it and record the increase. If it closes or splits one, preserve the old row and explain the count change. This is a suggested use of the existing documentary fields, not a new acceptance or review rule.
+
+| Snapshot | Open U01 obligations | Evidence and comparability |
+|---|---:|---|
+| Dec5, revision `21b7332825d1f732b2b83ef069afff05161fe8c4` | **Not recoverable on a comparable basis** | Atlas/U01 did not yet exist at that revision. This is not zero obligations. Earlier physical-state problems are not retrospectively relabeled U01. |
+| Dec12, revision `14de900991e581d13a63f1da4c22a98e2bfa7a6f` | **Not recoverable on a comparable basis** | Atlas bundled integrated blocks, coupled solution/trace estimates, charges and preserved domain; no atomic count. Primitive blocks had just been established. Counting its noun phrases would fabricate a trend. |
+| Dec19, revision `4456a6e18dd3efb36a979b01a61298ef171e3e33` | **8 known open: 3 local/canonical + 5 exterior/domain** | First explicit baseline with the scope above; unknown completeness. |
+
+**Convergence judgment:** rigorous and moving locally; convergence of the full bridge is **not demonstrated**. We have crossed from uncomputed local blocks to a precise formal extension and a concrete obstruction to one shortcut. We have not yet crossed from formal jets to actual variable-coefficient solutions, or from local currents to a preserved exterior domain. No empirical downward count trend can be asserted from these records. The finite inventory does not establish a finite or bounded-cost completion path.
+
+The dated `CURRENT-STATE.u01_convergence_2026_12_19` entry gives the count and this pointer. A later ordinary result can append one dated count/change line there or in this assessment; no extra scientific run is needed merely to maintain it.
+
+## 4. U02–U05
+
+| Bridge | Current status and dependency |
+|---|---|
+| U02: prescribed John growth → coupled D2 | **UNDETERMINED.** Local source/response inputs advanced; actual instability transfer waits on U01's same-action solution/response estimates. Documentary typing remains independently workable; frozen growth is not coupled growth. |
+| U03: W2 → own-wedge stationary comparison | **UNDETERMINED. Independently workable** as an exact same-frame residual/dictionary comparison. No automatic branch identification; U01 is not a logical prerequisite. No dispatch selected here. |
+| U04: frozen boundary form → full coupled trace space | **UNDETERMINED, partially advanced.** Current/trace reconstruction is owned; full solution trace/radical/maximality and exterior realization wait on U01. Local identities can be studied independently. |
+| U05: D2 algebra → positive physical history/state | **UNDETERMINED.** A same-action solution algebra/domain from U01 is necessary for this native test but insufficient: star/state, representation and current compatibility remain separate. Finite toy positivity does not discharge it. |
+
+Owner scopes are the atlas U02–U05 entries, updated here only by the cited native stationary/current/formal-jet results. No edge status is promoted.
+
+## 5. Suggested decision point — Joe decides
+
+Recommend an **evidence checkpoint on December26**, rather than a promised completion date or automatic stop. This date is a suggestion, not a scheduled task. By then a compact reachability assessment should be possible from existing owners and any intervening eligible results; a successful exterior theorem cannot be promised. LC precedence remains unchanged.
+
+The useful evidence is: (a) an actual local solution theorem or a sharply scoped reason it is unavailable; (b) an admissible coupled tangent class on which E1 can really be evaluated; (c) the finite-h radial test's outcome if ready and used, or its exact unmet prerequisite if not; (d) whether E2–E5 have concrete finite statements and ownership rather than another untyped object. Count changes should show newly discovered obligations as well as closures.
+
+If those inputs are still unavailable, my recommendation would be to write up the accepted local results and the exterior as **UNDETERMINED**, preserving the exact revival conditions. That is an honest report now too; writing it does not require proving failure. Joe would decide whether to continue allocating effort to the exterior. No calendar deadline, stopping rule or priority change is adopted here.
+
+## 6. Recent documentary overhead — bounded proxy, not time accounting
+
+Audited commit subjects reachable from the pinned basis for **December12–18 inclusive**, using explicit America/Chicago offsets: `git log --since=2026-12-12T00:00:00-06:00 --until=2026-12-19T00:00:00-06:00 --format='%h %s' 4456a6e18`. It returns **180 commits**, not197. Including December19 through this basis gives216. The assistant's unspecified window cannot be reconciled exactly.
+
+Manual subject categories below are reproducible from the listed IDs. They are a rough **assessment-origin proxy**, not authenticated chat provenance for every result and not a scientific reclassification. A construction may itself originate in chat. Exclude preregistration, intermediate drafts, acceptance corrections, integration and merges from the completed-work denominator; these are not fresh tests. One commit can contain multiple activities and one Run can span several commits.
+
+| Category | Commits | Share of all180 | Share of102 remaining result proxies |
+|---|---:|---:|---:|
+| Predominantly documentary idea/comparator assessments | 22 | 12.2% | 21.6% |
+| Mixed idea assessments plus exact controls | 15 | 8.3% | 14.7% |
+| Construction/result proxies | 62 | 34.4% | 60.8% |
+| Other documentary/publication work | 3 | 1.7% | 2.9% |
+| Preregistration/intermediate/integration | 78 | 43.3% | excluded |
+
+**Interpretation:** roughly one fifth of completed-work proxies were predominantly documentary idea assessments; roughly one third if mixed assessments are included. The assistant's one-fifth **commit** estimate is plausible only under the broad mixed category (37/180=20.6%). It is not evidence that one fifth of research time was spent that way. Exact Run or wall-time shares require a deeper receipt audit and are not claimed here. No proposal to limit Joe's ideas follows automatically: capture with a trigger can be useful even when immediate computation is not.
+
+### Reproduction of the manual categories
+
+The following exact ID sets override the default construction/result proxy. All remaining subjects containing `preregister` (case-insensitive) count as preregistration/integration. No classification is inferred from the scientific outcome.
+
+**documentary idea assessment:**
+
+- `623429286` — Preserve qualified polarization and invariant-subspace opportunities
+- `aa1b59487` — Retain scoped observer implementability and unitarity follow-ups
+- `0c73c6f04` — Preserve scoped Helly, causal admission and merge-order comparisons
+- `104c9f88e` — Preserve robust gluing and bounded observer comparator questions
+- `899668873` — Retain five path-integral and automata comparator opportunities
+- `1bb2f7175` — Preserve ten deferred geometry research opportunities with triggers
+- `f2b12982a` — Expand arithmetic tensor comparator with pinned toolkit and reuse conditions
+- `175aa6ecd` — LB-CLASS: Assess arithmetic tensor bounds against native readout closure
+- `05965a968` — LB-CLASS: Type equivalence-principle and metric-bundle transport readings
+- `5ced80e9f` — Assess five mathematical proposals against native bridges
+- `1008087c4` — Preserve configuration-space hypotheses and reassess native priorities
+- `fff73df62` — Reconcile Bell controls with native quantum-state obligations
+- `d4bc749e0` — Assess observer-render framings against owned constructions
+- `cced70a52` — LB-CLASS: Preserve Poincare Maxwell comparator and stress boundary
+- `4f3a17932` — Assess Schanuel methods against the owned nonlinear evolution gap
+- `40c273021` — Assess owned operator symmetry classes before statistical scouts
+- `f0b4ec968` — Record QCD topological dark energy sources and scoped GU connections
+- `d5c1797ed` — docs: assess eight December observations and map rank provenance
+- `6ab94998e` — docs: map constructions and scoped bridges in a generated atlas
+- `93316df10` — Assess PT parity density and entropy connections against current owners
+- `910d24b5c` — Scope modular geodesics and conformal-measure transfer prerequisites
+- `17d1d2da0` — Clarify finite-rotation and discriminant-five comparator scope
+
+**mixed assessment and exact control:**
+
+- `1d8decf3b` — Assess Hawking-Page connections and verify finite reference controls
+- `3e14395c9` — Correct ChainAlpha charge standing and audit response-weight provenance
+- `6912d2359` — Audit ChainAlpha photon bridge and chain response normalization
+- `9371fdf77` — Audit ChainAlpha arithmetic and separate its physical identification
+- `adccac6d0` — Audit the owned independent-dual generator and neutral invariant halves
+- `3cf86721e` — LB-CLASS: Test gyroscopic and dispersive-energy comparators within scope
+- `d12f911fd` — LB-CLASS: Audit passivity ports and separate scattering from storage
+- `6092e22d2` — LB-CLASS: Extract positivity cone certificates and assess utility comparators
+- `aae341e43` — LB-CLASS: Type holonomy readout test and verify transport countercontrols
+- `ae75341a9` — LB-CLASS: Extract unitarity and fixed readout compatibility checks
+- `0f045029d` — LB-CLASS: Clarify scalar admission readout closure and native transfer limits
+- `2d5e232ae` — Test kernel transport, observer minimization and scale separation
+- `65fb28dc7` — Verify fibre mirror identities and test the full frozen generator
+- `e9628d3ab` — Extract boundary steelmen tests, exact controls and ranked native obligations
+- `88cd47029` — LB-CLASS: Complete three exact connection tests and type two native gaps
+
+**other documentary/publication:**
+
+- `361b4fe8a` — LB-CLASS: Prepare symmetry-rigidity manuscript and assess companion papers
+- `55f34a05e` — Make dispatch routing classification machine-readable
+- `ff616bbcb` — Type D2 order-membership dispatch and separate remaining obligations
+
+**preregistration/integration:**
+
+- `4c01e08d8` — Clarify the D2 coefficient carrier and close validation
+- `2ff19ac8e` — LB-CLASS: Integrate second specialist review into the accepted D2 regulator-class note
+- `01980d5bb` — Merge remote-tracking branch 'origin/main' into claude/d2-regulator-questions
+- `0c5baa4a6` — LB-CLASS: Apply specialist review to the D2 regulator-class note and record the review
+- `ae9ba4559` — Merge remote-tracking branch 'origin/main' into work/d2-regulator-review
+- `8ed4e9771` — LB-CLASS: Draft D2 regulator-class note, Lean arithmetic and predecessor erratum (pre-review)
+- `a43791a8a` — LB-CLASS: Add exact probe and certificate for the D2 regulator-class questions (in progress)
+- `da5033bb2` — Clarify reduced-symbol forecast question
+- `50bd7dfd2` — Complete prospective forecast requirement and view
+- `ba7b992ba` — Complete forecast requirement registration before computation
+- `132657fba` — LB-CLASS: Complete forecast registration index
+- `1f5783ce6` — LB-CLASS: Review pending D2 proofs and specify acceptance corrections
+- `3076b3d4e` — LB-CLASS: Use the allowed action-owner token in both D2 notes
+- `1fca96609` — LB-CLASS: Record T1 cone and spectral review with exact corrections
+- `f598fe367` — LB-CLASS: Correct D2 cone-decision note after T1 review
+- `b8b685c25` — LB-CLASS: Draft spectral form and near-section sign of the D2 coefficient (pre-review)
+- `e4ca8b2e9` — LB-CLASS: Draft exact decision of the D2 seven-invariant cone (pre-review)
+- `30e41b2f7` — WI-291: adopt the shared git workflow (v1)
+- `ae896d0b5` — Fix independent keystone verification scope before replay
+
+## Validation and limits
+
+Checked referenced owners and pinned historical availability; all eight open rows have owner pointers and no claim of theorem completion. The existing atlas renderer/check/self-test, routing/frontmatter/public-path gates and diff check validate the documentary change. Scientific matrix, counters, forecasts and discovery-bets are untouched. No new mathematical result or experiment is claimed. The overhead appendix is a transparent manual estimate, not a calibrated workload measure.
