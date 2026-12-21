@@ -1,0 +1,45 @@
+{
+  "id": "lc-spectral-escape-2026-12-21",
+  "registered_at": "2026-12-21T20:06:40.325564+00:00",
+  "basis_revision": "4eedd15cf0b2037263e615cf00a47d9979167b68",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T1",
+  "question": "Do the owned full-cutoff spectral moment bounds force non-tight fixed-vacuum measures and exclude subsequential selfadjoint strong-resolvent limits on the unchanged Fock space?",
+  "class_covered": "Existing supplied strict-cone Wick quartic on normalized Haar T2, full occupation H_M, no energy shift/counterterm, fixed Fock identification and unit vacuum, M_j tending to infinity.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate domains and moments, prove a fixed positive escaping spectral mass and no densely defined selfadjoint strong-resolvent limit on this fixed Hilbert space.",
+    "RULED_OUT": "An exact in-class failure of the proposed moment or tightness argument.",
+    "UNDETERMINED": "Necessary operator domain, moment bound or convergence implication is unproved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.92,
+    "RULED_OUT": 0.01,
+    "UNDETERMINED": 0.07
+  },
+  "forecast_disclosure": "Readiness-informed proof forecast after one independent analytical review, before exact controls. Not blind discovery or general interacting-theory odds.",
+  "controls": [
+    "actual block second/fourth spectral moment identity",
+    "Paley-Zygmund inequality via elementary Cauchy-Schwarz on squared energy",
+    "fixed positive-tail and vanishing rare-tail controls",
+    "moving eigenvector strong-resolvent countercontrol",
+    "bounded continuous compact spectral-window contradiction",
+    "limited Lean arithmetic only"
+  ],
+  "cap_grouped_controls": 40,
+  "kill_condition": "Only unchanged full-cutoff subsequential strong-resolvent limit to a densely defined selfadjoint operator on the same full Fock space; no original bet kill or construction-space exhaustion.",
+  "new_action_variants": 0,
+  "selection": "LC447 due; Joint Witness13 remaining versus Positive Merge12. B448 returns to native U01 integrated quadratic metric compatibility.",
+  "excluded_inferences": [
+    "vacuum resolvent tends to zero",
+    "all vacuum spectral mass escapes",
+    "full excitation response diverges",
+    "no strong operator limit of resolvents whatsoever",
+    "counterterms or changed representations fail",
+    "native K95 or physical quantum-state exclusion"
+  ],
+  "reuse": [
+    "lc-full-cutoff-2026-12-19",
+    "lc-response-floor-2026-12-20",
+    "lc-cutoff-form-2026-12-21"
+  ]
+}
