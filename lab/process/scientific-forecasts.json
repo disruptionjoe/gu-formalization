@@ -1628,6 +1628,20 @@
       "test_granularity": "one preregistered native receiver, exact conormal pairing and forced PDE reduction",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-right-multiplier-2026-12-21",
+      "source": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-right-multiplier-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does a finite native right multiplier give actual local analytic forced connection responses and, conditionally, a nonlinear connection family tangent to the owned modes?",
+      "recorded_actual_delta": "ESTABLISHED actual local analytic forced connection response and nonlinear connection family through every analytic connection tangent, at fixed basic metric and sufficiently small nonzero h. Full coupled L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered native right-multiplier construction, analytic forced theorem and dependent nonlinear extension",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2675,6 +2689,12 @@
       "description": "Is the actual quadratic tangential coefficient nonzero on the native real SO2 receiver, and does the exact two-direction principal module admit the common flag used in the one-clock estimate?",
       "reported_attempt_ids": [
         "d2-two-clock-symbol-2026-12-21"
+      ]
+    },
+    "d2-right-multiplier-2026-12-21": {
+      "description": "Does a finite native right multiplier give actual local analytic forced connection responses and, conditionally, a nonlinear connection family tangent to the owned modes?",
+      "reported_attempt_ids": [
+        "d2-right-multiplier-2026-12-21"
       ]
     }
   },
@@ -11502,6 +11522,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 B444 two-clock receiver on the zero-matter small-h branch, at eta with positive normal index1, tilt index6 and null determinant direction index2+index9; seed e0 gamma0, real primary-minus carrier."
+      }
+    },
+    {
+      "id": "d2-right-multiplier-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-right-multiplier-2026-12-21",
+      "attempt_id": "d2-right-multiplier-2026-12-21",
+      "source": "lab/process/d2-right-multiplier-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T19:53:28.547214+00:00",
+      "registered_at": "2026-12-21T19:53:28.547214+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.215,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "statement": "Does a finite native right multiplier give actual local analytic forced connection responses and, conditionally, a nonlinear connection family tangent to the owned modes?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does a finite native right multiplier give actual local analytic forced connection responses and, conditionally, a nonlinear connection family tangent to the owned modes?",
+        "provenance": {
+          "type": "Readiness-informed analytical route derived before registration, not a blind discovery forecast. No new polynomial, graph census or exact composition controls run. Published 8b620c020 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-right-multiplier-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Unchanged analytic D2 zero-matter own-wedge branch, fixed constant basic metric, sufficiently small nonzero h; local nonnull analytic normal and real primary-minus carrier, including the two-clock invariant receiver."
       }
     }
   ],

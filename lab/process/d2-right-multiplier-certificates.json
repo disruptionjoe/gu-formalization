@@ -1,0 +1,220 @@
+{
+  "id": "d2-right-multiplier-2026-12-21",
+  "checks": [
+    "distinct positive native constants",
+    "native graph polynomial p0",
+    "native annihilator p0",
+    "native graph polynomial p1",
+    "native annihilator p1",
+    "native graph polynomial p2",
+    "native annihilator p2",
+    "native graph polynomial p3",
+    "native annihilator p3",
+    "native graph polynomial p4",
+    "native annihilator p4",
+    "native graph polynomial p5",
+    "native annihilator p5",
+    "native graph polynomial p6",
+    "native annihilator p6",
+    "native graph polynomial p7",
+    "native annihilator p7",
+    "native graph polynomial p8",
+    "native annihilator p8",
+    "native graph polynomial p9",
+    "native annihilator p9",
+    "native graph polynomial p10",
+    "native annihilator p10",
+    "native graph polynomial p11",
+    "native annihilator p11",
+    "native graph polynomial p12",
+    "native annihilator p12",
+    "native graph polynomial p13",
+    "native annihilator p13",
+    "signed normal block annihilator (-1, 0)",
+    "signed normal block annihilator (-1, 1)",
+    "signed normal block annihilator (-1, 2)",
+    "signed normal block annihilator (-1, 3)",
+    "signed normal block annihilator (-1, 4)",
+    "signed normal block annihilator (-1, 5)",
+    "signed normal block annihilator (-1, 6)",
+    "signed normal block annihilator (-1, 7)",
+    "signed normal block annihilator (-1, 8)",
+    "signed normal block annihilator (-1, 9)",
+    "signed normal block annihilator (-1, 10)",
+    "signed normal block annihilator (-1, 11)",
+    "signed normal block annihilator (-1, 12)",
+    "signed normal block annihilator (-1, 13)",
+    "signed normal block annihilator (1, 0)",
+    "signed normal block annihilator (1, 1)",
+    "signed normal block annihilator (1, 2)",
+    "signed normal block annihilator (1, 3)",
+    "signed normal block annihilator (1, 4)",
+    "signed normal block annihilator (1, 5)",
+    "signed normal block annihilator (1, 6)",
+    "signed normal block annihilator (1, 7)",
+    "signed normal block annihilator (1, 8)",
+    "signed normal block annihilator (1, 9)",
+    "signed normal block annihilator (1, 10)",
+    "signed normal block annihilator (1, 11)",
+    "signed normal block annihilator (1, 12)",
+    "signed normal block annihilator (1, 13)",
+    "exact formal right quotient",
+    "weighted differential order34",
+    "top multiplier independent of kappa",
+    "top scalar coefficient nonzero",
+    "zero normal slot included",
+    "factor sign error rejected",
+    "variable polynomial cancels only top order",
+    "noncommuting ordered identity exact",
+    "D and Box do not commute",
+    "actual geometry remainder nonzero",
+    "actual normal coefficient formula",
+    "small h normalized normal limit",
+    "dropping geometric remainder changes principal coefficient",
+    "reversing Box order changes exact operator",
+    "right reconstructed residual identical",
+    "left multiplied residual can vanish falsely",
+    "nonlinear highest jet Jacobian at zero",
+    "parameter first derivative zero forcing",
+    "parameter second derivative matches quadratic source"
+  ],
+  "checks_passed": 76,
+  "constants": [
+    4,
+    16,
+    36,
+    48,
+    64,
+    88,
+    100,
+    120,
+    144,
+    160,
+    168,
+    196,
+    256,
+    324,
+    400,
+    484,
+    576
+  ],
+  "factor_count": 17,
+  "annihilator_order": 35,
+  "multiplier_order": 34,
+  "polynomial_coefficients": [
+    1,
+    -3184,
+    4544112,
+    -3856294272,
+    2176992111360,
+    -866504900321280,
+    251425835900866560,
+    -54218104898090926080,
+    8774369022389496053760,
+    -1068088090146446245888000,
+    97340257660824143144157184,
+    -6561691439889913391691595776,
+    320276614522546625285883691008,
+    -10938189140816576575944479735808,
+    247408834382665032960970472816640,
+    -3376958008263852152734577432985600,
+    23285660612704519510921995878400000,
+    -52447916933068253228458573824000000
+  ],
+  "graph_checks": [
+    {
+      "p": 0,
+      "rank": 13
+    },
+    {
+      "p": 1,
+      "rank": 2
+    },
+    {
+      "p": 2,
+      "rank": 13
+    },
+    {
+      "p": 3,
+      "rank": 2
+    },
+    {
+      "p": 4,
+      "rank": 13
+    },
+    {
+      "p": 5,
+      "rank": 2
+    },
+    {
+      "p": 6,
+      "rank": 13
+    },
+    {
+      "p": 7,
+      "rank": 2
+    },
+    {
+      "p": 8,
+      "rank": 13
+    },
+    {
+      "p": 9,
+      "rank": 2
+    },
+    {
+      "p": 10,
+      "rank": 13
+    },
+    {
+      "p": 11,
+      "rank": 2
+    },
+    {
+      "p": 12,
+      "rank": 12
+    },
+    {
+      "p": 13,
+      "rank": 0
+    }
+  ],
+  "auxiliary_geometry_remainder": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-x**2"
+    ]
+  ],
+  "auxiliary_multiplier_top": [
+    [
+      "-x**2",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "auxiliary_composed_top": [
+    [
+      "-x**2*(h*x + kappa)",
+      "0"
+    ],
+    [
+      "-2*h*x**2",
+      "-x**2*(kappa + 1)"
+    ]
+  ],
+  "scope": "Full native polynomial via owned graph theorem; exact auxiliary noncommuting differential controls. Actual analytic solution theorem is reviewed proof, not numerical integration.",
+  "owner_hashes": {
+    "explorations/conditional-build/d2-normal-kernel-2026-12-16.md": "86f0d07e1f35cf88f605692f9a0a832bc623b01145f24aba35ce5e95f4af6f4c",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/d2-quadratic-source-2026-12-21.md": "c636c96f622e7a4a291010d26102f895ad23f61783e4144635754be07983cf0f",
+    "lab/process/d2-right-multiplier-preregistration-2026-12-21.json": "7434b4fa9dae9d70c7873cc231171dfb08c54e3f0425baec611187cdae6a7938"
+  },
+  "probe_sha256": "d1f90733a20ab35402cf548e262a3eb1e86ca537c7782489cbc3fee8e339a7dc"
+}

@@ -12853,6 +12853,47 @@
           "owner_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-right-multiplier-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "tested_statement": "ESTABLISHED actual local analytic forced connection response and nonlinear connection family through every analytic connection tangent, at fixed basic metric and sufficiently small nonzero h. Full coupled L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-right-multiplier",
+        "carrier": "Full real primary-minus connection one-form carrier on a local analytic K95 patch",
+        "convention": "Differential symbols without Fourier i; fixed small h and basic metric, real analytic nonnull normal, ordered D powers then Box powers",
+        "class": "Unchanged analytic D2 zero-matter own-wedge branch, fixed constant basic metric, sufficiently small nonzero h; local nonnull analytic normal and real primary-minus carrier, including the two-clock invariant receiver.",
+        "premises": [
+          "d2-normal-kernel-2026-12-16",
+          "wedge-kernel-constraint-2026-11-28",
+          "d2-kernel-lower-2026-12-16",
+          "d2-quadratic-source-2026-12-21",
+          "d2-two-clock-2026-12-21",
+          "d2-two-clock-symbol-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-right-multiplier-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_right_multiplier_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Native order35 polynomial and ordered right multiplier give an order34 noncharacteristic analytic auxiliary equation. Full geometry and O(h) interaction retained; forced response and nonlinear tangent integration at fixed metric, no integrated metric closure.",
+      "owner_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Integrated quadratic metric compatibility of actual connection corrections on a common regulator/domain",
+          "owner_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
