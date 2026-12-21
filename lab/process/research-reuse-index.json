@@ -13494,6 +13494,46 @@
           "owner_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-metric-initial-jets-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "tested_statement": "ESTABLISHED actual nonlinear connection families with exact vanishing initial metric time jets through every finite order and nonzero next jet; full coupled L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-metric-initial-jets",
+        "carrier": "Native real primary-minus actual connection solutions at fixed basic metric and ordinary regulator",
+        "convention": "One fixed periodic analytic solution map, full original integrated ten-row metric residual; finite initial time jets",
+        "class": "B457/B458 fixed small-h constant-eta zero-matter one-clock analytic solution map, ordinary fixed regulator, original ten-row integrated metric residual; all finite initial time-jet orders.",
+        "premises": [
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-common-harmonics-2026-12-21",
+          "d2-quantitative-harmonics-2026-12-21",
+          "d2-temporal-response-2026-12-21",
+          "d2-compatible-traces-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-metric-initial-jets-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_metric_initial_jets_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Finite harmonic right inverse and analytic implicit-function theorem give exact finite initial metric matching with a nonzero next residual jet; no full coupled or exterior theorem.",
+      "owner_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual full coupled extension or an additional action-owned preserved restriction",
+          "owner_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -331,3 +331,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B461 update
 
 [Compatible analytic trace extension](../../explorations/conditional-build/d2-compatible-traces-2026-12-21.md): ESTABLISHED actual nonlinear fixed-metric connection solutions for every sufficiently small analytic image trace, with its kernel trace constrained, analytic uniqueness and common-domain estimates. All tangential variables and native lower terms retained. This closes the general connection trace-realization/uniqueness subgate, not the full coupled metric obligation L1/L2. Eight full obligations remain, zero additions/closures. E1 unspent/not ready; U03 follow-ups deferred. Counter462, LB302, bets14/13 unchanged. B462 returns to the integrated metric compatibility problem; LC463 then due.
+
+### December21 B462 update
+
+[Initial metric-jet preservation test](../../explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md): ESTABLISHED actual nonlinear connection families with all ten original metric residual jets0..m exactly zero initially and a nonzero next jet, for every finite m on one fixed small-h system. Thus the connection constraint preservation from B461 does not supply full integrated metric preservation. No full coupled or canonical constraint exclusion. Eight full obligations remain, zero additions/closures. E1 unspent/not ready; U03 follow-ups deferred. Counter463, LB303, bets14/13 unchanged. LC463 due next; then actual coupled extension or additional action-owned preserved restriction.

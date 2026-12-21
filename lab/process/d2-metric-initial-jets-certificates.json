@@ -1,0 +1,124 @@
+{
+  "id": "d2-metric-initial-jets-2026-12-21",
+  "result": "PASS",
+  "grouped_controls": 51,
+  "checks": [
+    "m0: Vandermonde determinant",
+    "m0: all real basis jets reconstructed",
+    "m0: finite nonzero-frequency support",
+    "m0: exact first nonzero jet",
+    "m0: half-conjugate completion and doubled-error detection",
+    "m1: Vandermonde determinant",
+    "m1: all real basis jets reconstructed",
+    "m1: finite nonzero-frequency support",
+    "m1: exact first nonzero jet",
+    "m1: half-conjugate completion and doubled-error detection",
+    "m2: Vandermonde determinant",
+    "m2: all real basis jets reconstructed",
+    "m2: finite nonzero-frequency support",
+    "m2: exact first nonzero jet",
+    "m2: half-conjugate completion and doubled-error detection",
+    "m3: Vandermonde determinant",
+    "m3: all real basis jets reconstructed",
+    "m3: finite nonzero-frequency support",
+    "m3: exact first nonzero jet",
+    "m3: half-conjugate completion and doubled-error detection",
+    "m4: Vandermonde determinant",
+    "m4: all real basis jets reconstructed",
+    "m4: finite nonzero-frequency support",
+    "m4: exact first nonzero jet",
+    "m4: half-conjugate completion and doubled-error detection",
+    "m5: Vandermonde determinant",
+    "m5: all real basis jets reconstructed",
+    "m5: finite nonzero-frequency support",
+    "m5: exact first nonzero jet",
+    "m5: half-conjugate completion and doubled-error detection",
+    "m6: Vandermonde determinant",
+    "m6: all real basis jets reconstructed",
+    "m6: finite nonzero-frequency support",
+    "m6: exact first nonzero jet",
+    "m6: half-conjugate completion and doubled-error detection",
+    "m7: Vandermonde determinant",
+    "m7: all real basis jets reconstructed",
+    "m7: finite nonzero-frequency support",
+    "m7: exact first nonzero jet",
+    "m7: half-conjugate completion and doubled-error detection",
+    "m8: Vandermonde determinant",
+    "m8: all real basis jets reconstructed",
+    "m8: finite nonzero-frequency support",
+    "m8: exact first nonzero jet",
+    "m8: half-conjugate completion and doubled-error detection",
+    "raw h and volume normalization",
+    "omitting h changes response",
+    "omitting volume changes response",
+    "nonlinear exact matching control",
+    "next jet first-order tangent survives correction",
+    "zero mean does not imply zero initial value"
+  ],
+  "finite_orders": [
+    {
+      "m": 0,
+      "jet_dimension_per_row": 1,
+      "next_jet_at_omega_1": "1",
+      "max_harmonic": 2
+    },
+    {
+      "m": 1,
+      "jet_dimension_per_row": 2,
+      "next_jet_at_omega_1": "2",
+      "max_harmonic": 3
+    },
+    {
+      "m": 2,
+      "jet_dimension_per_row": 3,
+      "next_jet_at_omega_1": "6",
+      "max_harmonic": 4
+    },
+    {
+      "m": 3,
+      "jet_dimension_per_row": 4,
+      "next_jet_at_omega_1": "24",
+      "max_harmonic": 5
+    },
+    {
+      "m": 4,
+      "jet_dimension_per_row": 5,
+      "next_jet_at_omega_1": "120",
+      "max_harmonic": 6
+    },
+    {
+      "m": 5,
+      "jet_dimension_per_row": 6,
+      "next_jet_at_omega_1": "720",
+      "max_harmonic": 7
+    },
+    {
+      "m": 6,
+      "jet_dimension_per_row": 7,
+      "next_jet_at_omega_1": "5040",
+      "max_harmonic": 8
+    },
+    {
+      "m": 7,
+      "jet_dimension_per_row": 8,
+      "next_jet_at_omega_1": "40320",
+      "max_harmonic": 9
+    },
+    {
+      "m": 8,
+      "jet_dimension_per_row": 9,
+      "next_jet_at_omega_1": "362880",
+      "max_harmonic": 10
+    }
+  ],
+  "dependency_sha256": {
+    "lab/process/d2-metric-initial-jets-preregistration-2026-12-21.json": "9458341cd4a5c816f36beeec9c9d6372039b6a5488bf724ea03679e8f73c9fc8",
+    "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md": "d6fb3bff2ad86cd22219e0369b9587851cb9389c38e49be395c20074de229ef0",
+    "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md": "42b9441f975535415ea1c786daea04ad30ab9ec0b4355f8947d6838a35964047",
+    "explorations/conditional-build/d2-temporal-response-2026-12-21.md": "60c58e434345193c8b4bc57c2d2181e1c691ef337bd1a5c7551f46a80906deec",
+    "explorations/conditional-build/d2-compatible-traces-2026-12-21.md": "73607f114a33851716df5a28b41ea6c387ea061014e92ef33c28bb35f3829a58",
+    "tests/program-focus/d2_metric_initial_jets_probe.py": "7c8ed9f868db15614772c9ea0ac92508b1080ab19c4baf7665085ec7a2e7a16c"
+  },
+  "scope": "Exact finite algebra controls m=0..8; the written Vandermonde and analytic implicit-function proof covers every finite m. No native PDE assembly, infinite-order limit, or full coupled preservation is certified by sampling.",
+  "native_inference": "Reuse one fixed B457/B458 analytic connection solution map and raw ten-row response; finite IFT supplies actual corrected families. Native applicability requires independent proof review."
+}

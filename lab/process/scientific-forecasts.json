@@ -1852,6 +1852,20 @@
       "test_granularity": "one native compatible-trace analytic existence and residual-propagation theorem",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-metric-initial-jets-2026-12-21",
+      "source": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-metric-initial-jets-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can actual native nonlinear connection solutions have every metric residual time jet through any prescribed finite order zero initially but a nonzero next jet?",
+      "recorded_actual_delta": "ESTABLISHED actual nonlinear connection families with exact vanishing initial metric time jets through every finite order and nonzero next jet; full coupled L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one actual native nonlinear finite initial metric-jet matching theorem",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2995,6 +3009,12 @@
       "description": "Does left regularization plus residual propagation give unique actual nonlinear native connection germs from arbitrary sufficiently small compatible analytic image traces?",
       "reported_attempt_ids": [
         "d2-compatible-traces-2026-12-21"
+      ]
+    },
+    "d2-metric-initial-jets-2026-12-21": {
+      "description": "Can actual native nonlinear connection solutions have every metric residual time jet through any prescribed finite order zero initially but a nonzero next jet?",
+      "reported_attempt_ids": [
+        "d2-metric-initial-jets-2026-12-21"
       ]
     }
   },
@@ -12398,6 +12418,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native D2 zero-matter constant-basic-metric sufficiently small nonzero h, analytic nonnull normal, full connection carrier and all tangential variables; connection equation only."
+      }
+    },
+    {
+      "id": "d2-metric-initial-jets-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-metric-initial-jets-2026-12-21",
+      "attempt_id": "d2-metric-initial-jets-2026-12-21",
+      "source": "lab/process/d2-metric-initial-jets-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T22:52:12.509338+00:00",
+      "registered_at": "2026-12-21T22:52:12.509338+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0182,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md",
+      "statement": "Can actual native nonlinear connection solutions have every metric residual time jet through any prescribed finite order zero initially but a nonzero next jet?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.09
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can actual native nonlinear connection solutions have every metric residual time jet through any prescribed finite order zero initially but a nonzero next jet?",
+        "provenance": {
+          "type": "Readiness-informed by explicit trigonometric/Vandermonde and finite-parameter IFT argument; exact controls and review not run. Published 62a5ad28c before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-metric-initial-jets-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "B457/B458 fixed small-h constant-eta zero-matter one-clock analytic solution map, ordinary fixed regulator, original ten-row integrated metric residual; all finite initial time-jet orders."
       }
     }
   ],
