@@ -1477,16 +1477,16 @@
     },
     {
       "id": "lc-merge-subquotient-2026-12-20",
-      "source": "lab/process/lc-merge-subquotient-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "lc-merge-subquotient-2026-12-20"
       ],
       "recorded_expected_delta": "Does the unchanged frozen N,C pair exclude every nonzero common positive invariant subquotient for all real connection amplitudes?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "UNDETERMINED common positive invariant subquotient existence. ESTABLISHED (PNP)^2=P/2 and exact separator excluding I from degree<=6 two-sided H-word span (rank40, augmented41); no full-ideal or positivity inference.",
       "forecast_status": "prospective",
       "test_granularity": "one common positive invariant subquotient test",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10916,12 +10916,12 @@
       "source": "lab/process/lc-merge-subquotient-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-21T00:57:18.495562+00:00",
       "registered_at": "2026-12-21T00:57:18.495562+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 1.205,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
       "statement": "Does the unchanged frozen N,C pair exclude every nonzero common positive invariant subquotient for all real connection amplitudes?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",

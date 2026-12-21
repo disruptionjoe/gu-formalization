@@ -12393,6 +12393,49 @@
           "owner_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "lc-merge-subquotient-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
+      "tested_statement": "UNDETERMINED common positive invariant subquotient existence. ESTABLISHED (PNP)^2=P/2 and exact separator excluding I from degree<=6 two-sided H-word span (rank40, augmented41); no full-ideal or positivity inference.",
+      "signature": {
+        "object": "common invariant positive subquotient via generated-algebra identities",
+        "carrier": "S128^6 natural predictive quotient of E1920; proper invariant S/R",
+        "convention": "N selfadjoint, C skew for one common positive form; H=C\u00b2+I/8 and fixed polynomial P",
+        "class": "Invariant complex subquotients and static form, every real connection amplitude",
+        "premises": [
+          "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+          "explorations/conditional-build/lc-connection-merge-2026-12-17.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1_UNDETERMINED",
+      "status_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/lc-merge-subquotient-certificates.json",
+        "Lean/GUFormalization/LCMergeSubquotient.lean"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_merge_subquotient_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "SPECULATIVE subquotient test main outcome UNDETERMINED; exact compression identity and degree<=6 certificate nonexistence, not full-ideal separation.",
+      "owner_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
+      "exclusions": [
+        {
+          "statement": "Identity in the span of AHB words with total N,C degree at most6",
+          "owner_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Actual positive invariant S/R with view descent, all-degree ideal/module classification, fixed generator or time-dependent form",
+          "owner_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md"
+        }
+      ]
     }
   ]
 }
