@@ -1,0 +1,37 @@
+{
+  "id": "u03-shared-residual-2026-12-21",
+  "registered_at": "2026-12-21T22:36:26.355935+00:00",
+  "basis_revision": "6ef8772bf02d1fc191b153a84767860aa6979766",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the W2 and own-wedge stationary equations be compared exactly in the owned common homogeneous frame through the first three branch coefficients?",
+  "class_covered": "Held K95 homogeneous constant-base geometry; identity displacement dictionary, native Hodge and oriented volume; W2 branch through h^3 compared with own-wedge residual through h^2.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate common frame and report exact source/linear/quadratic residual coefficients, whether agreement or disagreement; no full action identity or finite-h branch transfer.",
+    "RULED OUT": "No physical/class kill sought.",
+    "UNDETERMINED": "Common frame, normalization or required operation cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.19
+  },
+  "forecast_disclosure": "Readiness-informed by owned exact geometry, algebra and branch coefficients; new own-wedge contractions not run.",
+  "fixed_family": "Source and fixed three W2 branch coefficients; no choice of point, normalizations or candidate after results.",
+  "cap_grouped_controls": 60,
+  "selection": "B460 bounded independently ready U03 under December20 authority; no U03 follow-ups before checkpoint. Native L1/L2 resumes B461.",
+  "kill_condition": "Finite-order agreement does not establish branch equality; disagreement binds only the held identity dictionary.",
+  "observer_readout_premise": "Full ambient stationary residual, no projected observer or physical state.",
+  "reuse": [
+    "source-action-homogeneous-analytic-vacuum-2026-11-25",
+    "source-action-endpoint-cubic-2026-11-27",
+    "wedge-shiab-dynamics-2026-11-27",
+    "construction-atlas U03"
+  ],
+  "limits": [
+    "No real59 closure assumed for own-wedge",
+    "No W2 fold transferred to D2",
+    "Eight U01 obligations unchanged; E1 unspent",
+    "No native h1/12 or global boundary conclusion"
+  ]
+}
