@@ -1,0 +1,87 @@
+{
+  "id": "d2-clock-compatibility-2026-12-21",
+  "registered_at": "2026-12-21T18:20:56.800910+00:00",
+  "basis_revision": "9355b2c808e4d5bf016c66c16f06c70ecd89fa0c",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "slot": "B437",
+  "question": "Does the native real homogeneous clock family have more than ten independent normal-image data, yielding nonzero actual coupled tangents through the full regulated metric moment map?",
+  "class_covered": "D2 zero-matter real small-h branch; fixed nonzero real lambda, local timelike-clock chart, fixed relatively compact fibre regulator with interior; interior connection tests and compact basic metric tests",
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Verification-informed by B436 and weak primitive Hessian; no seed ranks evaluated before publication.",
+  "criteria": {
+    "ESTABLISHED": "Certify native actual real invariant image dimension >10, construct exact weak ten-row compatibility map with all terms retained, and prove injective analytic solution reconstruction gives nonzero p=0 coupled tangents. State nonzero p range condition without claiming it solved.",
+    "RULED OUT": "Only after T1 review: a proved obstruction to the stated construction. Rank<=10 alone is inconclusive.",
+    "UNDETERMINED": "Any missing native invariance, rank, common regulator or weak-row bridge."
+  },
+  "fixed_probe": {
+    "signature": [
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "normal": 1,
+    "clock": 0,
+    "invariant_blade_blocks": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    ],
+    "seeds": "e^0 gamma_I for all unions of the six blocks with grade mod4 in {1,2}; apply actual P_1; exact sparse rank, no adaptive seed additions",
+    "limits": "at most64 seeds, 40 grouped controls; no full carrier matrices"
+  },
+  "controls": [
+    "SO3 infinitesimal action on vectors and spin2 symmetric-traceless module",
+    "native Clifford symbol matches anticommutator formula",
+    "normal image nonzero independent columns",
+    "real grade and exact rank certificate",
+    "base derivative moment extraction and retained fibre boundary control",
+    "rank alone cannot prove forced metric surjectivity"
+  ],
+  "scope_limits": [
+    "no nonzero metric feasibility implied",
+    "no full L2 or nonlinear integrability",
+    "no numerical metric moment matrix claimed without evaluation",
+    "no physical boundary law, instability, state or E1"
+  ],
+  "next_if_success": "Actual obstruction map from metric amplitudes to coker Q_lambda; quantify common-regulator domain first.",
+  "kill_condition": "Failure binds only this fixed invariant seed/metric-moment construction; escalate actual kill to T1."
+}
