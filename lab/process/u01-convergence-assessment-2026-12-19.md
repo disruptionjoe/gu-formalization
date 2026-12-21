@@ -355,3 +355,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC467 cadence update
 
 [Fixed smoothed classical flow](../../explorations/conditional-build/lc-smoothed-flow-2026-12-21.md) supplies an actual global classical comparator domain and endpoint correction, not a native coupled solution or quantum current/domain bridge. Eight U01 obligations unchanged; zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter468; Joint15/24, Merge14/24, LB306 unchanged. B468 resumes native L1/L2.
+
+### December21 B468 update
+
+[Full real null-seed family](../../explorations/conditional-build/d2-null-span-2026-12-21.md): uniform definite source derivative closes the exact affine shortcut for the entire inherited three-dimensional real bank. It does not exclude corrected nonlinear coupled families or decide full L1/L2. Eight full obligations remain, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter469/LB307, bets15/14 unchanged. Next actual nonlinear coupled realization; no further mixture variants in this closed bank.

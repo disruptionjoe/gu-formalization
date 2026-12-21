@@ -13738,6 +13738,51 @@
           "owner_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-null-span-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "tested_statement": "ESTABLISHED definite source-derivative form and uniform actual small-h transfer; RULED OUT exact affine continuation on the inherited real three-dimensional null-seed family only.",
+      "signature": {
+        "object": "d2-null-span",
+        "carrier": "Full real invariant native connection kernel/image bundle",
+        "convention": "Original ordered interaction and full variable-coefficient ODE; normal rescaling and reconstructed kernel retained",
+        "class": "Actual native homogeneous small-h linearized connection solutions at exponent1, initial image in real span(r3,r4,r5), full kernel reconstruction and normal variable s=h tau. Not all native tangents or coupled solutions.",
+        "premises": [
+          "d2-self-null-screen-2026-12-21",
+          "d2-clock-mode-2026-12-20",
+          "d2-clock-source-2026-12-21",
+          "d2-clock-compatibility-2026-12-21",
+          "d2-kernel-lower-2026-12-16"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-null-span-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_null_span_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Definite full real three-parameter source derivative transfers uniformly through actual reconstructed ODE. Only fixed bank affine continuation excluded; nonlinear correction and other banks remain open.",
+      "owner_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "exclusions": [
+        {
+          "statement": "Nonzero exact affine nonlinear connection families from the inherited real three-seed bank at fixed normal/exponent and sufficiently small h",
+          "owner_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Actual nonlinear coupled realization, retaining full connection corrections and constant-J metric condition",
+          "owner_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

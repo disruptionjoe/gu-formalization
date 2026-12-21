@@ -1936,6 +1936,20 @@
       "test_granularity": "one fixed Wick-polynomial classical flow/current/endpoint test; zero new ansatz or native adoption",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-null-span-2026-12-21",
+      "source": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-null-span-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the full real inherited three-dimensional seed span have a uniformly nonzero actual rescaled quadratic-source derivative, excluding every nonzero straight-line continuation in this family?",
+      "recorded_actual_delta": "ESTABLISHED definite source-derivative form and uniform actual small-h transfer; RULED OUT exact affine continuation on the inherited real three-dimensional null-seed family only.",
+      "forecast_status": "prospective",
+      "test_granularity": "one full real quadratic-form computation with uniform actual C1 ODE transfer",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3115,6 +3129,12 @@
       "description": "Does the unchanged smoothed Wick interaction admit global classical energy-space flow, a conserved integrated symplectic current and its determined endpoint correction?",
       "reported_attempt_ids": [
         "lc-smoothed-flow-2026-12-21"
+      ]
+    },
+    "d2-null-span-2026-12-21": {
+      "description": "Does the full real inherited three-dimensional seed span have a uniformly nonzero actual rescaled quadratic-source derivative, excluding every nonzero straight-line continuation in this family?",
+      "reported_attempt_ids": [
+        "d2-null-span-2026-12-21"
       ]
     }
   },
@@ -12734,6 +12754,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE LC455 strict-cone real scalar comparator on normalized Haar T2; fixed S, C and Wick potential; energy space D(Omega) x L2."
+      }
+    },
+    {
+      "id": "d2-null-span-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-null-span-2026-12-21",
+      "attempt_id": "d2-null-span-2026-12-21",
+      "source": "lab/process/d2-null-span-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T23:49:55.233524+00:00",
+      "registered_at": "2026-12-21T23:49:55.233524+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.105,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md",
+      "statement": "Does the full real inherited three-dimensional seed span have a uniformly nonzero actual rescaled quadratic-source derivative, excluding every nonzero straight-line continuation in this family?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the full real inherited three-dimensional seed span have a uniformly nonzero actual rescaled quadratic-source derivative, excluding every nonzero straight-line continuation in this family?",
+        "provenance": {
+          "type": "Readiness-informed by three known diagonal entries; cross coefficients and uniform family criterion not computed. Published ca26a6c9b before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-null-span-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual native homogeneous small-h linearized connection solutions at exponent1, initial image in real span(r3,r4,r5), full kernel reconstruction and normal variable s=h tau. Not all native tangents or coupled solutions."
       }
     }
   ],
