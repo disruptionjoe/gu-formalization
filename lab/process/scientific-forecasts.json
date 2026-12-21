@@ -1782,6 +1782,20 @@
       "test_granularity": "one uniform linear analytic-domain and countable analytic-parameter argument; no sampled-frequency extrapolation or nonlinear existence",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-nonlinear-domain-2026-12-21",
+      "source": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-nonlinear-domain-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does one uniform nonlinear auxiliary CK map give consistent coupled formal corrections to every order and actual connection approximants on one fixed native domain and regulator?",
+      "recorded_actual_delta": "ESTABLISHED one common-domain formal coupled solution with nonzero first variation and actual connection realizations of every finite truncation; coupled convergence UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one uniform nonlinear analytic-data map and consistent all-order formal recursion; not actual coupled convergence",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2895,6 +2909,12 @@
       "description": "Can the fixed B454 ten-column family be realized on a common local domain so that one parameter triple gives invertible original integrated metric response at every nonzero integer temporal harmonic?",
       "reported_attempt_ids": [
         "d2-common-harmonics-2026-12-21"
+      ]
+    },
+    "d2-nonlinear-domain-2026-12-21": {
+      "description": "Does one uniform nonlinear auxiliary CK map give consistent coupled formal corrections to every order and actual connection approximants on one fixed native domain and regulator?",
+      "reported_attempt_ids": [
+        "d2-nonlinear-domain-2026-12-21"
       ]
     }
   },
@@ -12118,6 +12138,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native D2 zero-matter constant-eta small-positive-h branch; fixed B454 rho-normal ten auxiliary seeds, ordinary fixed-center fibre balls, one positive fundamental frequency and all its nonzero integer harmonics."
+      }
+    },
+    {
+      "id": "d2-nonlinear-domain-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-nonlinear-domain-2026-12-21",
+      "attempt_id": "d2-nonlinear-domain-2026-12-21",
+      "source": "lab/process/d2-nonlinear-domain-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T22:02:03.536468+00:00",
+      "registered_at": "2026-12-21T22:02:03.536468+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1202,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "statement": "Does one uniform nonlinear auxiliary CK map give consistent coupled formal corrections to every order and actual connection approximants on one fixed native domain and regulator?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.24
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does one uniform nonlinear auxiliary CK map give consistent coupled formal corrections to every order and actual connection approximants on one fixed native domain and regulator?",
+        "provenance": {
+          "type": "Readiness-informed from B446/B456 and independent preliminary CK review; new exact controls not run. Published 8092af690 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-nonlinear-domain-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native D2 zero-matter constant-eta small-positive-h branch; fixed analytic auxiliary jet33 data, B454 correction columns, B453 independent image directions, one nonzero harmonic clock and ordinary fixed fibre ball."
       }
     }
   ],

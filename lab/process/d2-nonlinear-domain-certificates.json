@@ -1,0 +1,49 @@
+{
+  "id": "d2-nonlinear-domain-2026-12-21",
+  "checks": [
+    "boundary response retains h and volume",
+    "dropping h changes response",
+    "dropping volume changes response",
+    "triangular repair order2",
+    "prior data unchanged order2",
+    "triangular repair order3",
+    "prior data unchanged order3",
+    "triangular repair order4",
+    "prior data unchanged order4",
+    "triangular repair order5",
+    "prior data unchanged order5",
+    "triangular repair order6",
+    "prior data unchanged order6",
+    "triangular repair order7",
+    "prior data unchanged order7",
+    "triangular repair order8",
+    "prior data unchanged order8",
+    "same sequence matches analytic example",
+    "ordered cubic cross terms",
+    "noncommuting order matters",
+    "finite harmonic support and parity",
+    "positive derivative kills zero character",
+    "factorial ratio diverges",
+    "geometric coefficients have bounded ratio",
+    "auxiliary kernel blocks necessity inference",
+    "weight exponent induction",
+    "superexponential exceeds fixed exponential"
+  ],
+  "check_count": 27,
+  "scalar_repair_coefficients": {
+    "2": "-1",
+    "3": "1",
+    "4": "-1",
+    "5": "1",
+    "6": "-1",
+    "7": "1",
+    "8": "-1"
+  },
+  "dependencies": {
+    "explorations/conditional-build/d2-common-harmonics-2026-12-21.md": "a79e193314d48054d4f8f433a0f9a512f4bf46f2b027a3ed3a9fa5336c2b8dd6",
+    "explorations/conditional-build/d2-right-multiplier-2026-12-21.md": "6996930644157e26f4ffa7538455a24498e623250926c2f2dbb53ecdf0a26694",
+    "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md": "959b5c2d79149f59b83cccb0e51d50abb2d46aa32a81015ab47b0a7855b6886d",
+    "lab/process/d2-nonlinear-domain-preregistration-2026-12-21.json": "996e140f6fb500a9e17005cb640ae8e6aa462d2a557a921c6ddeb2140caa86e3"
+  },
+  "limits": "Finite exact control systems, not native coefficients. Uniform nonlinear CK, analytic parameter choice and infinite formal recursion rely on written proof/review. No native convergence certificate."
+}

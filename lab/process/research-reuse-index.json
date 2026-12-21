@@ -13296,6 +13296,46 @@
           "owner_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-nonlinear-domain-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "tested_statement": "ESTABLISHED one common-domain formal coupled solution with nonzero first variation and actual connection realizations of every finite truncation; coupled convergence UNDETERMINED.",
+      "signature": {
+        "object": "d2-nonlinear-domain",
+        "carrier": "Native real primary-minus connection fields and basic metric tests on a fixed local product regulator",
+        "convention": "One-clock analytic boundary-data ball; full nonlinear auxiliary equation; raw response retains h and coordinate volume; no fibre integration by parts",
+        "class": "Native D2 zero-matter constant-eta small-positive-h branch; fixed analytic auxiliary jet33 data, B454 correction columns, B453 independent image directions, one nonzero harmonic clock and ordinary fixed fibre ball.",
+        "premises": [
+          "d2-right-multiplier-2026-12-21",
+          "d2-common-harmonics-2026-12-21",
+          "d2-image-values-2026-12-21",
+          "d2-temporal-response-2026-12-21",
+          "d2-higher-compatibility-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-nonlinear-domain-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_nonlinear_domain_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "One fixed nonlinear map supplies consistent all-order coupled formal jets and actual connection approximants on a common domain. Truncation amplitude radii may shrink; no convergence or actual coupled solution.",
+      "owner_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantitative inverse estimates sufficient for actual convergence, or a different coupled existence mechanism",
+          "owner_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -311,3 +311,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B456 update
 
 [Common harmonic response](../../explorations/conditional-build/d2-common-harmonics-2026-12-21.md): ESTABLISHED a common local homogeneous solution domain and a dense residual set of triples (h,omega,R) with rank ten at all nonzero integer harmonics. This removes frequency-by-frequency domain/parameter selection for the homogeneous correction. It does not control inverse norms, forced recursion neighborhoods or nonlinear convergence. Those remain within L1/L2, not new top-level obligations. Eight full obligations remain, zero additions/closures. U03 deferred, E1 unspent/not ready. Counter457, LB298, bets13/24 each unchanged.
+
+### December21 B457 update
+
+[One nonlinear auxiliary map](../../explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md): ESTABLISHED common-domain formal coupled compatibility with nonzero first variation and actual nonlinear connection approximants to every finite order. This closes the repeated forced-domain shrinkage seam for the formal construction, not L1 or L2: no boundary-series convergence bound or exact nonlinear coupled family is established. Eight full obligations remain, zero additions/closures. U03 deferred, E1 unspent/not ready. Counter458, LB299, bets13/24 each unchanged. Next B458 tests quantitative inverse/convergence control; LC459 remains due.
