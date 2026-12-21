@@ -1460,6 +1460,20 @@
       "test_granularity": "one full principal flag and actual analytic frequency estimate",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-metric-2026-12-20",
+      "source": "lab/process/d2-clock-metric-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-metric-2026-12-20"
+      ],
+      "recorded_expected_delta": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one native metric source-closure test and top-jet kernel",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2435,6 +2449,12 @@
       "description": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
       "reported_attempt_ids": [
         "d2-clock-analytic-2026-12-20"
+      ]
+    },
+    "d2-clock-metric-2026-12-20": {
+      "description": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
+      "reported_attempt_ids": [
+        "d2-clock-metric-2026-12-20"
       ]
     }
   },
@@ -10830,6 +10850,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Actual D2 zero-matter homogeneous small-h branch, G0-invariant imaginary connection fields on a compact nonnull rho collar; actual lower terms retained symbolically."
+      }
+    },
+    {
+      "id": "d2-clock-metric-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-clock-metric-2026-12-20",
+      "attempt_id": "d2-clock-metric-2026-12-20",
+      "source": "lab/process/d2-clock-metric-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-21T00:45:50.417071+00:00",
+      "registered_at": "2026-12-21T00:45:50.417071+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.05,
+          "RULED OUT": 0.8,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
+        "provenance": {
+          "type": "Verification-informed by the already-owned section vanishing and rank6 off-section source at a different rho. No new same-orbit source evaluations yet.",
+          "ref": "lab/process/d2-clock-metric-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 zero-matter real homogeneous small-h background; basic real metric variations p(t), connection Euler dual source on timelike dt locus. G0-invariant clock target; source real, prior actual solutions imaginary."
       }
     }
   ],

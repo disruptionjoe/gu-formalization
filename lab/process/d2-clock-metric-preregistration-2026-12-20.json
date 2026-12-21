@@ -1,0 +1,23 @@
+{
+  "id": "d2-clock-metric-2026-12-20",
+  "basis_revision": "654236ca69a55675ab4af75d4740b1016c3ef027",
+  "registered_at": "2026-12-21T00:45:50.417071+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "question": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
+  "criteria": {
+    "ESTABLISHED": "Proved preservation of the declared clock source symmetry for every basic amplitude and analytic time profile.",
+    "RULED OUT": "Actual source has zero and nonzero values at points of the same G0 orbit for a fixed analytic metric perturbation; highest temporal jet isolates it from all lower terms.",
+    "UNDETERMINED": "Missing native source/variation/transport typing or inconclusive finite check."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.05,
+    "RULED OUT": 0.8,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification-informed by the already-owned section vanishing and rank6 off-section source at a different rho. No new same-orbit source evaluations yet.",
+  "controls": "At most50 grouped exact controls. Fix eta and y=diag(-1,2,3,4), rho1, dt. Fixed isotropic spatial amplitude first; all10 metric amplitudes classify the top-jet kernel. Native Clifford Euler source reused. Time profile t^3 exp(-t^2)/6 isolates the cubic source at t0. Check native real test pairing, same-orbit matrix, puregauge controls and planted commutator/lower-jet errors.",
+  "cap": "One native local source-closure test. No source solver, exterior bound, new boundary choice, numerical h threshold or general coupled no-go.",
+  "class_covered": "D2 zero-matter real homogeneous small-h background; basic real metric variations p(t), connection Euler dual source on timelike dt locus. G0-invariant clock target; source real, prior actual solutions imaginary.",
+  "observer_readout_premise": "Declared auxiliary clock t and orbit invariant rho; source closure needed before transferring an invariant-sector solution estimate. No physical admission or observer selection."
+}
