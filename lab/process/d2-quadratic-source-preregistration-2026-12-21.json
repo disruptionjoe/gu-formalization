@@ -1,0 +1,43 @@
+{
+  "id": "d2-quadratic-source-2026-12-21",
+  "registered_at": "2026-12-21T19:10:55.290475+00:00",
+  "basis_revision": "6ce899e2ae50cfbe3e90ce1f50908d87c6f224d3",
+  "program_target": "LB-CLASS",
+  "tier": "T2; escalate T1 before any support-closure exclusion",
+  "question": "Does the exact native polarized quadratic connection source on B437 image seeds have a coordinate component of rank greater than20, forcing interaction on any two codimension-ten coupled kernels?",
+  "class_covered": "D2 K95 fixed basic metric, zero matter, adapted orthonormal frame and exact33 independent B437 normal-image seeds. Small-h actual-value transfer only with common initial point and original weak metric moments.",
+  "criteria": {
+    "ESTABLISHED": "An exact coordinate component rank>20 with a certified nonzero minor, and valid transfer to actual compatible subspaces.",
+    "RULED OUT": "Reserved for a rigorously scoped native exclusion with T1 review; rank<=20 alone is not an exclusion.",
+    "UNDETERMINED": "No registered rank certificate, or missing actual-value/domain bridge. Preserve full computed tensor and ranks."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.4,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.6
+  },
+  "forecast_disclosure": "Readiness-informed; no native quadratic tensor computed before registration.",
+  "controls": [
+    "independent direct exterior/Clifford and specialized contraction implementations",
+    "polarization symmetry and diagonal factor",
+    "Hodge inverse and real primary-minus grade",
+    "exact component ranks and nonzero minors",
+    "codimension rank bound and its converse failure",
+    "common-point small-h versus displaced-normal-face distinction"
+  ],
+  "cap_grouped_controls": 60,
+  "kill_condition": "No general L1/L2 or nonlinear-solution kill; insufficient rank is inconclusive.",
+  "selection": "B442 ordinary L1/L2, no open Tier1; U03 deferred and E1 unspent. LC443 next.",
+  "limits": [
+    "Finite deterministic test: all nonzero coordinate functionals of the polarized tensor on the frozen33 seeds; no adaptive linear combinations included.",
+    "Output coordinates in inherited exterior/Clifford bitmask basis; overall nonzero volume normalization immaterial to rank but recorded.",
+    "Actual p=0 family differs from B44116-column metric family.",
+    "No packet transfer from plane modes without proof; no forced second-order solvability conclusion."
+  ],
+  "reuse": [
+    "d2-clock-compatibility-2026-12-21",
+    "d2-clock-source-2026-12-21",
+    "d2-clock-spatial-2026-12-21",
+    "wedge-shiab-dynamics-2026-11-27"
+  ]
+}
