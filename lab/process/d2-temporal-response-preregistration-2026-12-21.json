@@ -1,0 +1,63 @@
+{
+  "id": "d2-temporal-response-2026-12-21",
+  "registered_at": "2026-12-21T21:34:00.482233+00:00",
+  "basis_revision": "1b6103f3947653fd864825962f6acb7cef514387",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the complete leading-small-h weak temporal metric response on a fixed native normal-image family complete the six spatial response directions to rank ten?",
+  "class_covered": "Native zero-matter D2 small-h branch, ydiag(-1,4,9,16), fixed temporal character, actual homogeneous normal-image germs and ordinary common local regulator; original weak variation retained.",
+  "criteria": {
+    "ESTABLISHED": "Native shear and actual first-jet bridges proved; exact joint leading coefficient rank10 and finite-frequency/small-h/common-regulator transfer established.",
+    "RULED OUT": "Not a global exclusion; no native class kill sought.",
+    "UNDETERMINED": "Rank10 not proved or a geometry/actual-family bridge missing; record evaluated rank and surviving hypotheses."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.4,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.59
+  },
+  "forecast_disclosure": "Readiness-informed by B453 point-value realization and native coframe/naturality formulas; exact response entries not evaluated.",
+  "fixed_bank": {
+    "point": [
+      -1,
+      4,
+      9,
+      16
+    ],
+    "normals": [
+      "drho at rho1",
+      "tilt coframe8",
+      "tilt coframe9",
+      "tilt coframe10"
+    ],
+    "seed_family": "all196 one-form_i times gamma_j real grade1 seeds; v=P_n^2 seed, normal derivative limit d=-P_n seed",
+    "metric_rows": "six spatial cubic source pairings, four temporal full linear shear/kinetic coefficients",
+    "adaptive_search": false
+  },
+  "controls": [
+    "flat-coordinate shear typing",
+    "Hodge commutator and stationary leading branch identity",
+    "actual normal derivative limit",
+    "all ordered derivative terms",
+    "exact rank and retained minor",
+    "mass-only and wrong-sign countercontrols",
+    "no inference from sampled rank failure"
+  ],
+  "cap_grouped_controls": 100,
+  "selection": "B454 native L1/L2 afterB453; LC455 due next; no T1 displaced.",
+  "kill_condition": "No full metric-surjectivity or coupled-domain no-go from a failed finite bank.",
+  "reuse": [
+    "d2-image-values-2026-12-21",
+    "d2-clock-feedback-2026-12-21",
+    "d2-primitive-blocks-2026-12-12",
+    "d2-kernel-lower-2026-12-16",
+    "wedge-shiab-dynamics-2026-11-27"
+  ],
+  "observer_readout_premise": "Not applicable: native weak metric response, no state/readout admission.",
+  "limits": [
+    "Fixed finite bank and leading smallh transfer only",
+    "No numerical h1/12 claim",
+    "No nonlinear convergence, boundary realization or capped Ward classification",
+    "Eight full U01 obligations open; U03 deferred; E1 unspent"
+  ]
+}
