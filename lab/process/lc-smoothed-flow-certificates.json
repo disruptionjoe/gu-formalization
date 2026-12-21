@@ -1,0 +1,43 @@
+{
+  "id": "lc-smoothed-flow-2026-12-21",
+  "status": "ESTABLISHED algebra controls; analytic scope in owner",
+  "checks": [
+    "square completion",
+    "Wick force",
+    "Wick Hessian",
+    "endpoint Euler defect",
+    "radial endpoint derivative",
+    "cubic divided difference",
+    "upper energy shift",
+    "outer smoothing chain rule",
+    "omitted outer S detected",
+    "self-adjoint force derivative",
+    "finite exact energy identity",
+    "linearized symplectic identity",
+    "endpoint quadratic cancellation",
+    "full potential is wrong endpoint integrand",
+    "current residual spatial mean",
+    "current residual polynomial nonzero",
+    "residual factor",
+    "lowest covariance contribution",
+    "nonzero at actual covariance lower bound",
+    "nonlocal flux divergence -4",
+    "nonlocal flux divergence 2",
+    "nonlocal flux divergence -2",
+    "nonlocal flux divergence 4",
+    "cosine quartic potential",
+    "cosine radial defect",
+    "nearest cone boundary frequency",
+    "strict cone zero mode excluded",
+    "smoothing Fourier norm"
+  ],
+  "count": 28,
+  "current_residual": {
+    "-4": "3*C/8 + 3*sqrt(5)*(1 - 8*C)/320 - 3/64",
+    "-2": "3*C/8 + 3*sqrt(5)*(1 - 8*C)/320 - 3/64",
+    "2": "3*C/8 + 3*sqrt(5)*(1 - 8*C)/320 - 3/64",
+    "4": "3*C/8 + 3*sqrt(5)*(1 - 8*C)/320 - 3/64"
+  },
+  "radial_defect": "3/32",
+  "scope": "No finite sampling proof of global PDE existence or quantum field-domain claim."
+}

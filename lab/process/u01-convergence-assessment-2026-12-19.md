@@ -351,3 +351,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B466 update
 
 [Actual null-seed transport](../../explorations/conditional-build/d2-self-null-transport-2026-12-21.md): each of the three B465 seed trajectories has a nonzero native quadratic source at small h, proved through a controlled normal rescaling of the full ODE. This is an actual connection-field statement, but the three tangents are not established metric-compatible and no coupled nonlinear solution follows. Eight full obligations remain, zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter467/LB306; bets14/14 unchanged, LC467 due.
+
+### December21 LC467 cadence update
+
+[Fixed smoothed classical flow](../../explorations/conditional-build/lc-smoothed-flow-2026-12-21.md) supplies an actual global classical comparator domain and endpoint correction, not a native coupled solution or quantum current/domain bridge. Eight U01 obligations unchanged; zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter468; Joint15/24, Merge14/24, LB306 unchanged. B468 resumes native L1/L2.

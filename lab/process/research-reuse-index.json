@@ -13700,6 +13700,44 @@
           "owner_ref": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-smoothed-flow-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "tested_statement": "ESTABLISHED global classical energy-space flow, conserved weak symplectic form and determined endpoint correction for the fixed Wick polynomial; quantum field-current and native transfer UNDETERMINED.",
+      "signature": {
+        "object": "lc-smoothed-flow",
+        "carrier": "Full real strict-cone classical energy space D(Omega) x L2",
+        "convention": "Normalized Haar T2, fixed S and C Wick polynomial; classical Galerkin uses fixed C, not quantum cutoff C_M",
+        "class": "SPECULATIVE LC455 strict-cone real scalar comparator on normalized Haar T2; fixed S, C and Wick potential; energy space D(Omega) x L2.",
+        "premises": [
+          "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+          "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+          "explorations/conditional-build/lc-interaction-domain-2026-12-14.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-smoothed-flow-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_smoothed_flow_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Fixed c-number Wick polynomial, strict-cone classical energy space, global flow and determined endpoint correction. Not the bare classical quartic; no quantum/native transfer.",
+      "owner_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantum field-current/domain realization on fixed interaction; native transfer separately",
+          "owner_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

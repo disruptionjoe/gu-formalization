@@ -1338,6 +1338,10 @@
     {
       "path": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
     }
   ],
   "supplemental_context_notes": [

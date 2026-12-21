@@ -1922,6 +1922,20 @@
       "test_granularity": "one native inverse-flow computation and actual small-h ODE transfer",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-smoothed-flow-2026-12-21",
+      "source": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-smoothed-flow-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the unchanged smoothed Wick interaction admit global classical energy-space flow, a conserved integrated symplectic current and its determined endpoint correction?",
+      "recorded_actual_delta": "ESTABLISHED global classical energy-space flow, conserved weak symplectic form and determined endpoint correction for the fixed Wick polynomial; quantum field-current and native transfer UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed Wick-polynomial classical flow/current/endpoint test; zero new ansatz or native adoption",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3095,6 +3109,12 @@
       "description": "Does actual small-h native normal propagation of at least one B465 null seed develop nonzero quadratic self-interaction?",
       "reported_attempt_ids": [
         "d2-self-null-transport-2026-12-21"
+      ]
+    },
+    "lc-smoothed-flow-2026-12-21": {
+      "description": "Does the unchanged smoothed Wick interaction admit global classical energy-space flow, a conserved integrated symplectic current and its determined endpoint correction?",
+      "reported_attempt_ids": [
+        "lc-smoothed-flow-2026-12-21"
       ]
     }
   },
@@ -12678,6 +12698,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Original D2 real homogeneous small-h connection ODE, fixed lambda=1 and three inherited null image seeds, full reconstructed fields on s=h tau local collars."
+      }
+    },
+    {
+      "id": "lc-smoothed-flow-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-smoothed-flow-2026-12-21",
+      "attempt_id": "lc-smoothed-flow-2026-12-21",
+      "source": "lab/process/lc-smoothed-flow-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T23:42:45.361107+00:00",
+      "registered_at": "2026-12-21T23:42:45.361107+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0422,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md",
+      "statement": "Does the unchanged smoothed Wick interaction admit global classical energy-space flow, a conserved integrated symplectic current and its determined endpoint correction?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.14
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the unchanged smoothed Wick interaction admit global classical energy-space flow, a conserved integrated symplectic current and its determined endpoint correction?",
+        "provenance": {
+          "type": "Readiness-informed by smoothing bounds and existing square completion; no new exact controls run. Published7e5967ea8 before controls; registry copy at closeout.",
+          "ref": "lab/process/lc-smoothed-flow-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE LC455 strict-cone real scalar comparator on normalized Haar T2; fixed S, C and Wick potential; energy space D(Omega) x L2."
       }
     }
   ],
