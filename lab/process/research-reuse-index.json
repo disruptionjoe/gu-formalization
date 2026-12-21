@@ -13621,6 +13621,45 @@
           "owner_ref": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-self-null-screen-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "tested_statement": "ESTABLISHED three-dimensional native real quadratic-null seed subspace and explicit principal-generated nonzero source; actual propagation and coupled realization UNDETERMINED.",
+      "signature": {
+        "object": "d2-self-null-screen",
+        "carrier": "Native real primary-minus 33-column image coefficient family",
+        "convention": "Original wedge interaction, adapted K95 Gram and complete native tensor; principal images only",
+        "class": "Fixed native K95 primary-minus real coefficient seed space at the owned reference point, with original wedge interaction; not an evolution-invariant sector.",
+        "premises": [
+          "d2-clock-compatibility-2026-12-21",
+          "d2-quadratic-source-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-metric-first-integral-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-self-null-screen-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_self_null_screen_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Three inherited real single-leg image seeds have zero native N, while a principal image has nonzero N. No finite-h or actual propagation inference; no full coupled existence or positivity claim.",
+      "owner_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual finite-h kernel reconstruction and propagation of quadratic-null seeds, with integrated metric equation retained",
+          "owner_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,424 @@
+{
+  "checks": [
+    "native diagonal tensor replay 0",
+    "native diagonal tensor replay 1",
+    "native diagonal tensor replay 2",
+    "native diagonal tensor replay 3",
+    "native diagonal tensor replay 4",
+    "native diagonal tensor replay 5",
+    "native diagonal tensor replay 6",
+    "native diagonal tensor replay 7",
+    "native diagonal tensor replay 8",
+    "native diagonal tensor replay 9",
+    "native diagonal tensor replay 10",
+    "native diagonal tensor replay 11",
+    "native diagonal tensor replay 12",
+    "native diagonal tensor replay 13",
+    "native diagonal tensor replay 14",
+    "native diagonal tensor replay 15",
+    "native diagonal tensor replay 16",
+    "native diagonal tensor replay 17",
+    "native diagonal tensor replay 18",
+    "native diagonal tensor replay 19",
+    "native diagonal tensor replay 20",
+    "native diagonal tensor replay 21",
+    "native diagonal tensor replay 22",
+    "native diagonal tensor replay 23",
+    "native diagonal tensor replay 24",
+    "native diagonal tensor replay 25",
+    "native diagonal tensor replay 26",
+    "native diagonal tensor replay 27",
+    "native diagonal tensor replay 28",
+    "native diagonal tensor replay 29",
+    "native diagonal tensor replay 30",
+    "native diagonal tensor replay 31",
+    "native diagonal tensor replay 32",
+    "complete coordinate null list",
+    "null subspace polarization (3, 3)",
+    "null subspace polarization (3, 4)",
+    "null subspace polarization (3, 5)",
+    "null subspace polarization (4, 4)",
+    "null subspace polarization (4, 5)",
+    "null subspace polarization (5, 5)",
+    "three independent single-leg native seeds",
+    "arbitrary single-leg sample self-null",
+    "principal image primary-minus (3, 0)",
+    "principal image primary-minus (3, 1)",
+    "principal image primary-minus (4, 0)",
+    "principal image primary-minus (4, 1)",
+    "principal image primary-minus (5, 0)",
+    "principal image primary-minus (5, 1)",
+    "principal-generated source exact witness",
+    "linear-combination failure control",
+    "quadratic homogeneity",
+    "sign flip cannot erase quadratic source",
+    "distinct source convention retained"
+  ],
+  "checks_passed": 53,
+  "coordinate_null_indices": [
+    3,
+    4,
+    5
+  ],
+  "coordinate_seed_count": 33,
+  "id": "d2-self-null-screen-2026-12-21",
+  "normalization": "N3 is three times native N; inherited tensor is three times polarization B",
+  "null_basis": [
+    [
+      [
+        2,
+        3,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        2,
+        -2
+      ]
+    ],
+    [
+      [
+        2,
+        1,
+        -2
+      ]
+    ]
+  ],
+  "owner_hashes": {
+    "lab/process/d2-clock-compatibility-certificates.json": "d2fb320917de2a5487c98acc0572c0a9ed7c33c26a72f70d1f03210ccd65c8d7",
+    "lab/process/d2-quadratic-source-certificates.json": "a62d256eaa2b358ed1a6336463c3dfbb5dd42605feeda95a1c2c0895d5147fe3",
+    "lab/process/d2-self-null-screen-preregistration-2026-12-21.json": "0da0228a2cbc3e56076136c7888d2b622417ae0b3b2a204522ff866cf59cc9c4",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0"
+  },
+  "principal_images": [
+    {
+      "field": [
+        [
+          1,
+          4,
+          4
+        ]
+      ],
+      "principal": 0,
+      "seed": 3,
+      "three_N": []
+    },
+    {
+      "field": [
+        [
+          0,
+          4,
+          4
+        ]
+      ],
+      "principal": 1,
+      "seed": 3,
+      "three_N": []
+    },
+    {
+      "field": [
+        [
+          1,
+          5,
+          4
+        ]
+      ],
+      "principal": 0,
+      "seed": 4,
+      "three_N": []
+    },
+    {
+      "field": [
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          3,
+          12,
+          -4
+        ],
+        [
+          4,
+          20,
+          -4
+        ],
+        [
+          5,
+          36,
+          -4
+        ],
+        [
+          6,
+          68,
+          -4
+        ],
+        [
+          7,
+          132,
+          -4
+        ],
+        [
+          8,
+          260,
+          -4
+        ],
+        [
+          9,
+          516,
+          -4
+        ],
+        [
+          10,
+          1028,
+          -4
+        ],
+        [
+          11,
+          2052,
+          -4
+        ],
+        [
+          12,
+          4100,
+          -4
+        ],
+        [
+          13,
+          8196,
+          -4
+        ]
+      ],
+      "principal": 1,
+      "seed": 4,
+      "three_N": [
+        [
+          0,
+          1,
+          3520
+        ],
+        [
+          1,
+          2,
+          4224
+        ],
+        [
+          2,
+          4,
+          12672
+        ],
+        [
+          3,
+          8,
+          3520
+        ],
+        [
+          4,
+          16,
+          3520
+        ],
+        [
+          5,
+          32,
+          3520
+        ],
+        [
+          6,
+          64,
+          3520
+        ],
+        [
+          7,
+          128,
+          3520
+        ],
+        [
+          8,
+          256,
+          3520
+        ],
+        [
+          9,
+          512,
+          3520
+        ],
+        [
+          10,
+          1024,
+          3520
+        ],
+        [
+          11,
+          2048,
+          3520
+        ],
+        [
+          12,
+          4096,
+          3520
+        ],
+        [
+          13,
+          8192,
+          3520
+        ]
+      ]
+    },
+    {
+      "field": [
+        [
+          1,
+          6,
+          4
+        ],
+        [
+          3,
+          12,
+          -4
+        ],
+        [
+          4,
+          20,
+          -4
+        ],
+        [
+          5,
+          36,
+          -4
+        ],
+        [
+          6,
+          68,
+          -4
+        ],
+        [
+          7,
+          132,
+          -4
+        ],
+        [
+          8,
+          260,
+          -4
+        ],
+        [
+          9,
+          516,
+          -4
+        ],
+        [
+          10,
+          1028,
+          -4
+        ],
+        [
+          11,
+          2052,
+          -4
+        ],
+        [
+          12,
+          4100,
+          -4
+        ],
+        [
+          13,
+          8196,
+          -4
+        ]
+      ],
+      "principal": 0,
+      "seed": 5,
+      "three_N": [
+        [
+          0,
+          1,
+          4224
+        ],
+        [
+          1,
+          2,
+          3520
+        ],
+        [
+          2,
+          4,
+          12672
+        ],
+        [
+          3,
+          8,
+          3520
+        ],
+        [
+          4,
+          16,
+          3520
+        ],
+        [
+          5,
+          32,
+          3520
+        ],
+        [
+          6,
+          64,
+          3520
+        ],
+        [
+          7,
+          128,
+          3520
+        ],
+        [
+          8,
+          256,
+          3520
+        ],
+        [
+          9,
+          512,
+          3520
+        ],
+        [
+          10,
+          1024,
+          3520
+        ],
+        [
+          11,
+          2048,
+          3520
+        ],
+        [
+          12,
+          4096,
+          3520
+        ],
+        [
+          13,
+          8192,
+          3520
+        ]
+      ]
+    },
+    {
+      "field": [
+        [
+          0,
+          6,
+          4
+        ]
+      ],
+      "principal": 1,
+      "seed": 5,
+      "three_N": []
+    }
+  ],
+  "probe_sha256": "b9dad61dac5e63986b463ee05db447582eceb0e5efc2a4fce7fd753a417c3a38",
+  "scope": "Initial-point real coefficient cone; principal images only, no actual lower-term-invariant or metric-preserving domain",
+  "search": "33 coordinate candidates; no pair search or LP needed after exact witnesses"
+}

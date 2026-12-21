@@ -343,3 +343,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B464 update
 
 [Native metric first integral](../../explorations/conditional-build/d2-metric-first-integral-2026-12-21.md): exact full weak coefficients A1/A2/A3 yield E_g=partial_t J and the temporal endpoint expression. Coupled homogeneous realization is exactly constancy of J, with its value determined by the solution; no free physical datum count or conservation under connection evolution alone. Harmonic division changes estimates only polynomially, so convergence remains open. Eight full obligations remain, zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter465, LB304, bets14/14 unchanged; LC467 precedence unchanged.
+
+### December21 B465 update
+
+[Self-null screen](../../explorations/conditional-build/d2-self-null-screen-2026-12-21.md): three native seed directions have identically zero quadratic interaction on their span; a principal image self-interacts. This leaves an exact noninteracting solution shortcut open but unproved: finite-h kernel reconstruction, actual propagation and the metric row remain necessary. No actual coupled solution obtained. Eight full obligations remain, zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter466/LB305, bets14/14 unchanged; LC467 precedence unchanged.

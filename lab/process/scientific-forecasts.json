@@ -1894,6 +1894,20 @@
       "test_granularity": "one full native weak metric primitive and endpoint extraction",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-self-null-screen-2026-12-21",
+      "source": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-self-null-screen-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the complete native quadratic self-interaction have a nonzero real null seed in the inherited 33-column B437/B442 image family?",
+      "recorded_actual_delta": "ESTABLISHED three-dimensional native real quadratic-null seed subspace and explicit principal-generated nonzero source; actual propagation and coupled realization UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one inherited native quadratic-null cone screen and principal-image check",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3055,6 +3069,12 @@
       "description": "Does the full original homogeneous weak metric equation admit an exact first-integral reduction with retained endpoint terms, and what does it change in the nonlinear correction problem?",
       "reported_attempt_ids": [
         "d2-metric-first-integral-2026-12-21"
+      ]
+    },
+    "d2-self-null-screen-2026-12-21": {
+      "description": "Does the complete native quadratic self-interaction have a nonzero real null seed in the inherited 33-column B437/B442 image family?",
+      "reported_attempt_ids": [
+        "d2-self-null-screen-2026-12-21"
       ]
     }
   },
@@ -12566,6 +12586,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native D2 zero-matter constant basic eta, spatially homogeneous actual fields, fixed ordinary fibre regulator and full original weak variation."
+      }
+    },
+    {
+      "id": "d2-self-null-screen-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-self-null-screen-2026-12-21",
+      "attempt_id": "d2-self-null-screen-2026-12-21",
+      "source": "lab/process/d2-self-null-screen-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T23:24:38.903161+00:00",
+      "registered_at": "2026-12-21T23:24:38.903161+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.135,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md",
+      "statement": "Does the complete native quadratic self-interaction have a nonzero real null seed in the inherited 33-column B437/B442 image family?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.15,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the complete native quadratic self-interaction have a nonzero real null seed in the inherited 33-column B437/B442 image family?",
+        "provenance": {
+          "type": "Readiness-informed by the owned complete bilinear tensor, no self-null search run. Published 730cb5072 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-self-null-screen-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Fixed native K95 primary-minus real coefficient seed space at the owned reference point, with original wedge interaction; not an evolution-invariant sector."
       }
     }
   ],
