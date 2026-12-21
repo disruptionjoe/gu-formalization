@@ -1,0 +1,23 @@
+{
+  "id": "d2-clock-analytic-2026-12-20",
+  "basis_revision": "1547f08f63ae60fb3d69cb106e2547543158ad8d",
+  "registered_at": "2026-12-21T00:24:49.146836+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
+  "criteria": {
+    "ESTABLISHED": "Constant-rank moment identities, actual native analytic flag, full F1 flag preservation and bound K s exp(M delta s), with Fourier-analytic trace synthesis.",
+    "RULED OUT": "Exact contradiction in proposed native flag/estimate; T1 before kill acceptance.",
+    "UNDETERMINED": "Missing native constant-rank/transport bridge or analytic estimate."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Verification-informed by owned constant-rank pencil and proposed principal flag proof; no new exact controls yet. Not an optimality forecast.",
+  "controls": "At most50 grouped controls: native principal flag, constant-rank moment relation, arbitrary actual-style lower blocks and kernel mixing, moving flag derivative, frequency rescaling and planted non-invariant flag. General native proof remains separate from controls.",
+  "cap": "One full invariant native clock sector; no explicit full-carrier census, physical admission, extra action, numerical h threshold or exterior follow-up.",
+  "class_covered": "Actual D2 zero-matter homogeneous small-h branch, G0-invariant imaginary connection fields on a compact nonnull rho collar; actual lower terms retained symbolically.",
+  "observer_readout_premise": "Whole-time Fourier-analytic profile on a fibre-normal face; not arbitrary base-time initial data, positive state or global boundary law."
+}

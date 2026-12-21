@@ -1446,6 +1446,20 @@
       "test_granularity": "one exact finite-h identity and analytic frequency estimate",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-analytic-2026-12-20",
+      "source": "lab/process/d2-clock-analytic-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-analytic-2026-12-20"
+      ],
+      "recorded_expected_delta": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one full principal flag and actual analytic frequency estimate",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2415,6 +2429,12 @@
       "description": "Does the inherited full kernel identity force exact finite-h F2\u00b2=0 despite actual lower mixing, and yield an order3/2 variable-coefficient Fourier majorant?",
       "reported_attempt_ids": [
         "d2-clock-nilpotent-2026-12-20"
+      ]
+    },
+    "d2-clock-analytic-2026-12-20": {
+      "description": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
+      "reported_attempt_ids": [
+        "d2-clock-analytic-2026-12-20"
       ]
     }
   },
@@ -10774,6 +10794,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Actual D2 zero-matter homogeneous small-h branch, G0-invariant imaginary connection fields on a compact nonnull rho collar; actual kernel inverse and varying lower terms."
+      }
+    },
+    {
+      "id": "d2-clock-analytic-2026-12-20",
+      "kind": "prospective",
+      "requirement": "d2-clock-analytic-2026-12-20",
+      "attempt_id": "d2-clock-analytic-2026-12-20",
+      "source": "lab/process/d2-clock-analytic-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-21T00:24:49.146836+00:00",
+      "registered_at": "2026-12-21T00:24:49.146836+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
+        "provenance": {
+          "type": "Verification-informed by owned constant-rank pencil and proposed principal flag proof; no new exact controls yet. Not an optimality forecast.",
+          "ref": "lab/process/d2-clock-analytic-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual D2 zero-matter homogeneous small-h branch, G0-invariant imaginary connection fields on a compact nonnull rho collar; actual lower terms retained symbolically."
       }
     }
   ],
