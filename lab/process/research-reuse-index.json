@@ -12545,6 +12545,44 @@
           "owner_ref": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-feedback-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "tested_statement": "ESTABLISHED rank-six native mixed pairing and actual regulated coupled tangents with at least6 compatible metric amplitudes and at least2 linearized base-curvature directions. Full L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-feedback",
+        "carrier": "Basic metric amplitudes and real connection families labelled by Sym2(ker dt)dual",
+        "convention": "Full original weak Hessian; fixed generic time exponent; hsmall then sufficiently small ball; same-action analytic response",
+        "class": "D2 real zero-matter small-h branch, fixed generic nonzero real lambda, finite spatial symmetric tensor-label family; for each h sufficiently small ordinary fibre balls fixed during variation, allowed radius dependence on h.",
+        "premises": [
+          "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+          "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+          "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-feedback-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_feedback_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Native six-label pairing determinant1265/16384; original weak lower-term limit preserves cubic rank; sufficiently small balls give rankQ6 and at least2 base-curvature tangent directions. No uniform fixed ball, nonlinear or physical-domain theorem.",
+      "owner_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantitative fixed common regulator and temporal input class; nonlinear realization and unrestricted L1/L2",
+          "owner_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

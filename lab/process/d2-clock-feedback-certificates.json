@@ -1,0 +1,428 @@
+{
+  "checks": [
+    "native K95 signature",
+    "normal squared one half",
+    "fixed six seed family",
+    "all real seed grades",
+    "all real image grades",
+    "nontrivial paired family",
+    "registered rank-six criterion",
+    "six actual image vectors independent",
+    "Hodge inverse slot 0",
+    "Hodge inverse slot 1",
+    "Hodge inverse slot 4",
+    "Hodge inverse slot 7",
+    "Hodge inverse slot 8",
+    "Hodge inverse slot 13",
+    "clock orbit sends representative to target",
+    "label transport invertible",
+    "odd temporal transpose sign",
+    "lower-degree correction leaves top determinant",
+    "six metric dimensions in full-rank control",
+    "four gauge amplitudes cannot exhaust six dimensions",
+    "pointwise nonuniform regulator control",
+    "nonuniform fixed-radius zero sequence",
+    "wrong even transpose rejected",
+    "wrong normal square rejected",
+    "rank of source alone insufficient control",
+    "initial kernel reconstruction vanishes",
+    "weighted image derivative finite",
+    "kernel derivative remains bounded",
+    "full descriptor cubic coefficient survives",
+    "unweighted derivative is singular control",
+    "linearized curvature (1, 1)",
+    "linearized curvature (1, 2)",
+    "linearized curvature (1, 3)",
+    "linearized curvature (2, 2)",
+    "linearized curvature (2, 3)",
+    "linearized curvature (3, 3)"
+  ],
+  "checks_passed": 36,
+  "id": "d2-clock-feedback-2026-12-21",
+  "images": [
+    [
+      [
+        256,
+        2,
+        "1/2"
+      ]
+    ],
+    [
+      [
+        256,
+        4,
+        "1/3"
+      ],
+      [
+        512,
+        2,
+        "1/3"
+      ]
+    ],
+    [
+      [
+        256,
+        8,
+        "1/4"
+      ],
+      [
+        1024,
+        2,
+        "1/4"
+      ]
+    ],
+    [
+      [
+        512,
+        4,
+        "2/9"
+      ]
+    ],
+    [
+      [
+        512,
+        8,
+        "1/6"
+      ],
+      [
+        1024,
+        4,
+        "1/6"
+      ]
+    ],
+    [
+      [
+        1024,
+        8,
+        "1/8"
+      ]
+    ]
+  ],
+  "metric": [
+    "-1",
+    "4",
+    "9",
+    "16",
+    "2",
+    "6",
+    "12",
+    "-4",
+    "-1/2",
+    "-2/9",
+    "-1/8",
+    "1/18",
+    "1/32",
+    "1/72"
+  ],
+  "normal": [
+    [
+      16,
+      0,
+      "-1"
+    ],
+    [
+      32,
+      0,
+      "-1"
+    ],
+    [
+      64,
+      0,
+      "-1"
+    ],
+    [
+      128,
+      0,
+      "-1"
+    ]
+  ],
+  "owner_hashes": {
+    "explorations/conditional-build/d2-clock-source-2026-12-21.md": "290434fdc8bff184dad44d85edfe6f89da21ff1fd7234c8b4f37d496c756e667",
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "lab/process/d2-clock-feedback-preregistration-2026-12-21.json": "d6c3fefc718264b513c30912e44858c7321d30d7a11a211f7278fb0501ef60bb",
+    "tests/program-focus/d2_principal_order_probe.py": "ff6700a881097bc39d296201850ca889328214d5ffcb7188086780d5060180dd",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0"
+  },
+  "pairing_determinant": "1265/16384",
+  "pairing_matrix": [
+    [
+      "3/8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "11/12",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "9/8",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "4/9",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "23/24",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "15/32"
+    ]
+  ],
+  "pairing_rank": 6,
+  "pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "point": [
+    -1,
+    4,
+    9,
+    16
+  ],
+  "probe_sha256": "68984e8600a7ee656775bdbec0c796d4a31ebd106893ef06ab5002d171dae051",
+  "rank6_criterion": true,
+  "scope": "Native cubic pairing only; full metric-moment and actual lower-term transfer require owner proof; no Q/R numerical evaluation",
+  "seeds": [
+    [
+      [
+        2,
+        272,
+        "-2"
+      ],
+      [
+        2,
+        288,
+        "-2/3"
+      ],
+      [
+        2,
+        320,
+        "-1/3"
+      ],
+      [
+        2,
+        384,
+        "1"
+      ]
+    ],
+    [
+      [
+        2,
+        528,
+        "-3"
+      ],
+      [
+        2,
+        544,
+        "-1"
+      ],
+      [
+        2,
+        576,
+        "-1/2"
+      ],
+      [
+        2,
+        640,
+        "3/2"
+      ],
+      [
+        4,
+        272,
+        "-3"
+      ],
+      [
+        4,
+        288,
+        "-1"
+      ],
+      [
+        4,
+        320,
+        "-1/2"
+      ],
+      [
+        4,
+        384,
+        "3/2"
+      ]
+    ],
+    [
+      [
+        2,
+        1040,
+        "-4"
+      ],
+      [
+        2,
+        1056,
+        "-4/3"
+      ],
+      [
+        2,
+        1088,
+        "-2/3"
+      ],
+      [
+        2,
+        1152,
+        "2"
+      ],
+      [
+        8,
+        272,
+        "-4"
+      ],
+      [
+        8,
+        288,
+        "-4/3"
+      ],
+      [
+        8,
+        320,
+        "-2/3"
+      ],
+      [
+        8,
+        384,
+        "2"
+      ]
+    ],
+    [
+      [
+        4,
+        528,
+        "-9/2"
+      ],
+      [
+        4,
+        544,
+        "-3/2"
+      ],
+      [
+        4,
+        576,
+        "-3/4"
+      ],
+      [
+        4,
+        640,
+        "9/4"
+      ]
+    ],
+    [
+      [
+        4,
+        1040,
+        "-6"
+      ],
+      [
+        4,
+        1056,
+        "-2"
+      ],
+      [
+        4,
+        1088,
+        "-1"
+      ],
+      [
+        4,
+        1152,
+        "3"
+      ],
+      [
+        8,
+        528,
+        "-6"
+      ],
+      [
+        8,
+        544,
+        "-2"
+      ],
+      [
+        8,
+        576,
+        "-1"
+      ],
+      [
+        8,
+        640,
+        "3"
+      ]
+    ],
+    [
+      [
+        8,
+        1040,
+        "-8"
+      ],
+      [
+        8,
+        1056,
+        "-8/3"
+      ],
+      [
+        8,
+        1088,
+        "-4/3"
+      ],
+      [
+        8,
+        1152,
+        "4"
+      ]
+    ]
+  ],
+  "source_keys_normalization": "common nonzero frame volume suppressed, inverse Hodge restores connection1-form"
+}

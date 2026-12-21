@@ -1516,6 +1516,20 @@
       "test_granularity": "one native integrated metric compatibility construction",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-feedback-2026-12-21",
+      "source": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-feedback-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does a six-label native normal-image family have rank6 cubic metric pairing, transferring through actual lower terms to curvature-bearing coupled tangents on sufficiently small fixed local regulators?",
+      "recorded_actual_delta": "ESTABLISHED rank-six native mixed pairing and actual regulated coupled tangents with at least6 compatible metric amplitudes and at least2 linearized base-curvature directions. Full L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native mixed-rank and actual coupled-feedback transfer",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2515,6 +2529,12 @@
       "description": "Does the native real homogeneous clock family have more than ten independent normal-image data, yielding nonzero actual coupled tangents through the full regulated metric moment map?",
       "reported_attempt_ids": [
         "d2-clock-compatibility-2026-12-21"
+      ]
+    },
+    "d2-clock-feedback-2026-12-21": {
+      "description": "Does a six-label native normal-image family have rank6 cubic metric pairing, transferring through actual lower terms to curvature-bearing coupled tangents on sufficiently small fixed local regulators?",
+      "reported_attempt_ids": [
+        "d2-clock-feedback-2026-12-21"
       ]
     }
   },
@@ -11054,6 +11074,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 zero-matter real small-h branch; fixed nonzero real lambda, local timelike-clock chart, fixed relatively compact fibre regulator with interior; interior connection tests and compact basic metric tests"
+      }
+    },
+    {
+      "id": "d2-clock-feedback-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-clock-feedback-2026-12-21",
+      "attempt_id": "d2-clock-feedback-2026-12-21",
+      "source": "lab/process/d2-clock-feedback-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T18:32:54.543566+00:00",
+      "registered_at": "2026-12-21T18:32:54.543566+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.365,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md",
+      "statement": "Does a six-label native normal-image family have rank6 cubic metric pairing, transferring through actual lower terms to curvature-bearing coupled tangents on sufficiently small fixed local regulators?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.55,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does a six-label native normal-image family have rank6 cubic metric pairing, transferring through actual lower terms to curvature-bearing coupled tangents on sufficiently small fixed local regulators?",
+        "provenance": {
+          "type": "Verification-informed from native mixed symbol and original weak Hessian, independent readiness review; no new six-label pairing evaluated. Published a1e40515a before computation; central registry copied at closeout.",
+          "ref": "lab/process/d2-clock-feedback-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 real zero-matter small-h branch, fixed generic nonzero real lambda, finite spatial symmetric tensor-label family; for each h sufficiently small ordinary fibre balls fixed during variation, allowed radius dependence on h."
       }
     }
   ],

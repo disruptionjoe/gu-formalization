@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 75130baa2
+revision_basis: a1e40515a
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B437 gives regulated real p=0 coupled tangents through ten metric moments; nonzero metric feasibility needs the actual Q/R moment map or its cokernel. Eight obligations open, E1 unspent, U03 deferred; next LC439.
+  continuation: B438 establishes local curvature-bearing coupled tangents using rank-six metric coupling; quantitative common regulator and temporal-domain control remain. Eight obligations open, E1 unspent, U03 deferred; LC439 due.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40524,3 +40524,9 @@ d2_clock_compatibility_2026_12_21:
   evidence: explorations/conditional-build/d2-clock-compatibility-2026-12-21.md
   next_condition: Evaluate or structurally constrain original weak Q/R moments on the common regulator; determine nonzero metric feasibility. B438 next, LC439 due afterward.
   scope: Fixed nonzero real time exponent, small-h real D2 branch, local product regulator, full actual lower terms; no physical boundary or nonlinear solution claim. Counter438, LB284, bets unchanged.
+
+d2_clock_feedback_2026_12_21:
+  status: ESTABLISHED regulated local coupled tangents with at least2 base-curvature directions; full L1/L2 UNDETERMINED
+  evidence: explorations/conditional-build/d2-clock-feedback-2026-12-21.md
+  next_condition: LC439 due; then quantify a fixed common regulator and compatible temporal metric-input domain rather than repeat pointwise ranks.
+  scope: Generic fixed nonzero real exponent, small positive h, sufficiently small regulator radius potentially depending on h; full lower terms, no nonlinear or physical-domain claim. Counter439, LB285, bets unchanged.
