@@ -13218,6 +13218,45 @@
           "owner_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-smoothed-witness-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "tested_statement": "ESTABLISHED uncutoff closed semibounded form, associated selfadjoint Hamiltonian with vacuum in its operator domain, and tight cutoff vacuum measures for one fixed smoothed quartic. Cutoff resolvent convergence and native joint realization UNDETERMINED.",
+      "signature": {
+        "object": "lc-smoothed-witness",
+        "carrier": "Full supplied strict-cone scalar Fock space",
+        "convention": "Normalized Haar T2, each cutoff Wick ordered with smoothed covariance, fixed S=(1-Delta)^(-1/2), unshifted Hamiltonian",
+        "class": "SPECULATIVE strict-cone scalar Fock comparator on normalized Haar T2, omega=sqrt(k\u00b2-l\u00b2), same K=dGamma(omega); replace the interaction field by Sq with w=(1+k\u00b2+l\u00b2)^(-1/2), coefficient1, all occupation sectors.",
+        "premises": [
+          "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+          "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+          "explorations/conditional-build/lc-interaction-domain-2026-12-14.md",
+          "explorations/conditional-build/lc-wick-domain-2026-12-15.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-smoothed-witness-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_smoothed_witness_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Fixed inverse-square-root spatial smoothing in quartic only; full Fock space, finite covariance, closed form and tight vacuum measures. No cutoff resolvent convergence or native transfer.",
+      "owner_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Cutoff form/domain convergence; current and endpoint realization on this fixed interaction; native transfer separately",
+          "owner_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

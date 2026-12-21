@@ -1754,6 +1754,20 @@
       "test_granularity": "one fixed native response bank with geometric and actual-first-jet transfer; no nonlinear convergence claim",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-smoothed-witness-2026-12-21",
+      "source": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-smoothed-witness-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does one fixed smoothing of the scalar quartic give a densely defined closed semibounded uncutoff Hamiltonian with vacuum in its operator domain and tight cutoff vacuum spectral probabilities?",
+      "recorded_actual_delta": "ESTABLISHED uncutoff closed semibounded form, associated selfadjoint Hamiltonian with vacuum in its operator domain, and tight cutoff vacuum measures for one fixed smoothed quartic. Cutoff resolvent convergence and native joint realization UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed nonlocal interaction ansatz, full uncutoff form and vacuum tightness; no exponent scan or native adoption",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2855,6 +2869,12 @@
       "description": "Does the complete leading-small-h weak temporal metric response on a fixed native normal-image family complete the six spatial response directions to rank ten?",
       "reported_attempt_ids": [
         "d2-temporal-response-2026-12-21"
+      ]
+    },
+    "lc-smoothed-witness-2026-12-21": {
+      "description": "Does one fixed smoothing of the scalar quartic give a densely defined closed semibounded uncutoff Hamiltonian with vacuum in its operator domain and tight cutoff vacuum spectral probabilities?",
+      "reported_attempt_ids": [
+        "lc-smoothed-witness-2026-12-21"
       ]
     }
   },
@@ -12006,6 +12026,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2 small-h branch, ydiag(-1,4,9,16), fixed temporal character, actual homogeneous normal-image germs and ordinary common local regulator; original weak variation retained."
+      }
+    },
+    {
+      "id": "lc-smoothed-witness-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-smoothed-witness-2026-12-21",
+      "attempt_id": "lc-smoothed-witness-2026-12-21",
+      "source": "lab/process/lc-smoothed-witness-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T21:47:49.878690+00:00",
+      "registered_at": "2026-12-21T21:47:49.878690+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0398,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+      "statement": "Does one fixed smoothing of the scalar quartic give a densely defined closed semibounded uncutoff Hamiltonian with vacuum in its operator domain and tight cutoff vacuum spectral probabilities?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.13
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does one fixed smoothing of the scalar quartic give a densely defined closed semibounded uncutoff Hamiltonian with vacuum in its operator domain and tight cutoff vacuum spectral probabilities?",
+        "provenance": {
+          "type": "Readiness-informed by summable covariance and closed-form proof outline, including independent readiness review; exact controls not yet evaluated. Published073be040a before controls; registry copy at closeout.",
+          "ref": "lab/process/lc-smoothed-witness-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE strict-cone scalar Fock comparator on normalized Haar T2, omega=sqrt(k\u00b2-l\u00b2), same K=dGamma(omega); replace the interaction field by Sq with w=(1+k\u00b2+l\u00b2)^(-1/2), coefficient1, all occupation sectors."
       }
     }
   ],

@@ -1,0 +1,74 @@
+{
+  "id": "lc-smoothed-witness-2026-12-21",
+  "check_count": 20,
+  "checks": [
+    "square completion retains negative shift",
+    "Wick quartic not positive",
+    "Gaussian Wick mean zero",
+    "direct same-point cross Wick covariance",
+    "direct fourth-chaos difference norm",
+    "quartic coefficient normalization",
+    "lowest-mode Wick mean",
+    "lowest-mode source norm",
+    "smoothing scales four fields",
+    "finite exact frequency and smoothing comparisons",
+    "telescoping shell bound control",
+    "variance bound",
+    "lower bound proof shift",
+    "uniform second moment",
+    "L2 tail bound constant",
+    "fourth power difference factorization",
+    "smoothed force has outer S",
+    "omitting outer S fails",
+    "unsmoothed force differs",
+    "tight nonconvergent control"
+  ],
+  "shell_upper_bounds": [
+    [
+      1,
+      "2"
+    ],
+    [
+      2,
+      "4/5"
+    ],
+    [
+      3,
+      "2/5"
+    ],
+    [
+      4,
+      "4/17"
+    ],
+    [
+      5,
+      "2/13"
+    ],
+    [
+      6,
+      "4/37"
+    ],
+    [
+      7,
+      "2/25"
+    ],
+    [
+      8,
+      "4/65"
+    ]
+  ],
+  "constants": {
+    "variance_upper": 8,
+    "tail_numerator": 4,
+    "form_lower_bound": -96,
+    "vacuum_second_moment_upper": 6144,
+    "potential_L2_tail_squared_numerator": 12288,
+    "lowest_mode_source_norm_squared": "9/256"
+  },
+  "dependencies": {
+    "explorations/conditional-build/lc-full-cutoff-2026-12-19.md": "4b613a470bf5caeaa081b028e888f3f707dc0743bdfb54f9085a92e0faf44a8b",
+    "explorations/conditional-build/lc-spectral-escape-2026-12-21.md": "d194fba92472bc660452d25eae8afe271fdef42d6ba8cc0a094c1655dcb8d307",
+    "lab/process/lc-smoothed-witness-preregistration-2026-12-21.json": "5781859ca09a1a73a9038222c1e66e8520a0bc333226ebbbbfc30cde29bec3ff"
+  },
+  "limits": "Finite exact controls only. Summability, domain density, closed-form realization and tightness require the written proof. No strong-resolvent convergence or native transfer."
+}

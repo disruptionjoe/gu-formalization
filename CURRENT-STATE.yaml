@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: b7558fc24
+revision_basis: 073be040a
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B454 establishes rank-ten native integrated metric correction at generic nonzero finite frequency, after choosing small h and one common regulator. Next obtain common-domain frequency control or an actual nonlinear existence argument; zero and exceptional frequencies are not covered by the determinant. Eight full obligations remain, U03 deferred and E1 unspent; LC455 due next.
+  continuation: B454 establishes rank-ten native integrated metric correction at generic nonzero finite frequency, after choosing small h and one common regulator. Next obtain common-domain frequency control or an actual nonlinear existence argument; zero and exceptional frequencies are not covered by the determinant. Eight full obligations remain, U03 deferred and E1 unspent; LC455 completed; B456 resumes native L1/L2.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40626,3 +40626,9 @@ d2_temporal_response_2026_12_21:
   evidence: explorations/conditional-build/d2-temporal-response-2026-12-21.md
   next_condition: Common-domain frequency-controlled correction or a different actual nonlinear existence theorem; retain zero-channel scope.
   scope: Native sufficiently-small-h fixed-frequency local class, regulator may depend on h; no physical domain or nonlinear coupled solution. Counter455, LB297, bets unchanged; LC455 due next.
+
+lc_smoothed_witness_2026_12_21:
+  status: ESTABLISHED modified-model uncutoff Hamiltonian and vacuum tightness; native joint realization UNDETERMINED
+  evidence: explorations/conditional-build/lc-smoothed-witness-2026-12-21.md
+  next_condition: Fixed-model cutoff convergence or current/endpoint law on future LC; B456 resumes native L1/L2 common-domain/nonlinear work.
+  scope: SPECULATIVE scalar comparator, one new nonlocal interaction ansatz; no native adoption or original-bet completion. Counter456; Joint13/24 and Merge13/24, LB297 unchanged.

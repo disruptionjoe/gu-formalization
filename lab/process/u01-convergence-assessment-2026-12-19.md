@@ -303,3 +303,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B454 update
 
 [Native full metric response](../../explorations/conditional-build/d2-temporal-response-2026-12-21.md): ESTABLISHED rank-ten integrated linear correction on actual homogeneous connection fields at suitable fixed nonzero frequency, sufficiently small h and one ordinary local regulator. This closes the four missing response rows in that class, not the full L1 or L2 obligations. The27-control exact certificate and two internal specialist reviews support the transfer. Zero-frequency response vanishes; the determinant cannot correct it, and the B452 separate finite-order cancellation retains its original scope. Next requires common-domain frequency estimates or an actual nonlinear existence theorem. Eight full obligations remain, zero top-level additions/closures. E1 unspent/not ready, U03 deferred. Counter455, LB297, bets unchanged; LC455 due next.
+
+### December21 LC455 cadence update
+
+[Fixed smoothed scalar control](../../explorations/conditional-build/lc-smoothed-witness-2026-12-21.md) gives an uncutoff Hamiltonian after one explicitly changed nonlocal interaction. It does not close any native obligation or change U01 readiness: eight remain, U03 deferred, E1 unspent/not ready. B456 resumes B454's native rank-ten correction toward common-domain estimates or actual nonlinear existence. Counter456; Joint13/24 and Merge13/24, LB297 unchanged.
