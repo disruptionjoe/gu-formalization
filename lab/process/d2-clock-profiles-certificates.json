@@ -1,0 +1,59 @@
+{
+  "result": "PASS",
+  "grouped_checks": 29,
+  "checks": [
+    "maximal_rank_three",
+    "Q_rank_two",
+    "pivot_includes_all_Q",
+    "minor_is_nonzero_polynomial",
+    "all_rows_syzygy",
+    "free_block_delta_identity",
+    "entire_polynomial_generators",
+    "generic_generator_rank_two",
+    "metric_projection_injective",
+    "determinant_zero_identity_retained",
+    "exceptional_rank_not_promoted",
+    "Fourier_real_type",
+    "planted_missing_adjugate_detected",
+    "planted_nonmaximal_pivot_detected",
+    "homogeneous_degree_two",
+    "fixed_label_forcing_degree_three",
+    "metric_embedding_forcing_degree_four",
+    "kernel_inverse_frequency_independent",
+    "forced_ordered_scalar_control",
+    "forced_initial_value",
+    "all_time_constraint_multiplier",
+    "forcing_degree_not_exponential_degree",
+    "Gaussian_width_loss_control",
+    "negative_collar_requires_strict_margin",
+    "metric_curvature_dimension_rank_6",
+    "metric_curvature_dimension_rank_7",
+    "metric_curvature_dimension_rank_8",
+    "metric_curvature_dimension_rank_9",
+    "metric_curvature_dimension_rank_10"
+  ],
+  "auxiliary_minor": "lambda",
+  "auxiliary_syzygies": [
+    [
+      "-lambda**2 - 1",
+      "-lambda - 2"
+    ],
+    [
+      "lambda",
+      "0"
+    ],
+    [
+      "0",
+      "lambda"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "lambda + 2"
+    ]
+  ],
+  "scope": "Auxiliary exact controls only; actual native integrated M, maximal rank, minor and Gaussian constants not numerically evaluated."
+}

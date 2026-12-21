@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 285,
+      "runs": 286,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 440,
+    "count": 441,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10684,5 +10684,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED eventual full-cutoff matrix-element stabilization on D_alg; RULED OUT lower-semibounded form extensions containing D_alg and retaining those elements. Actual interacting resolvent limit UNDETERMINED.",
     "effect": "SPECULATIVE scalar comparator only; no scientific cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap or priority change. U01 eight obligations unchanged."
+  },
+  "d2_clock_profiles_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED actual full real coupled Gaussian clock profiles on one fixed regulated domain, with at least6 metric channels and2 curvature channels. Full L1/L2 UNDETERMINED.",
+    "effect": "Actual whole-time coupled profiles on fixed local regulator; Gaussian threshold existential, no uniform h theorem. Eight full U01 obligations remain. No matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }

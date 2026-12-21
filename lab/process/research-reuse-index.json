@@ -12621,6 +12621,43 @@
           "owner_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-profiles-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "tested_statement": "ESTABLISHED actual full real coupled Gaussian clock profiles on one fixed regulated domain, with at least6 metric channels and2 curvature channels. Full L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-profiles",
+        "carrier": "Basic metric whole-time profiles and real tensor-labelled connection responses",
+        "convention": "Fixed permitted small h and fixed ordinary compact fibre ball; original weak Hessian; sufficient Gaussian Fourier multiplier class",
+        "class": "D2 real zero-matter small-h branch, same tensor-labelled homogeneous6 and particular metric10 families, fixed permitted h and fixed ordinary local fibre ball, original weak integrated metric row, Gaussian Fourier histories.",
+        "premises": [
+          "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+          "explorations/conditional-build/d2-clock-feedback-2026-12-21.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-profiles-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_profiles_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Entire actual10x16 moment matrix, maximal-minor adjugate syzygies and Gaussian bounds give real coupled histories on one fixed regulator. Native rank/minor/constants not numerically evaluated; no nonlinear or physical-domain theorem.",
+      "owner_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "General spatial/tangential dependence, nonlinear integrability and full initial-domain preservation",
+          "owner_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

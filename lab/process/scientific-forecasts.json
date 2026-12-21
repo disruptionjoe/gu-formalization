@@ -1544,6 +1544,20 @@
       "test_granularity": "one common-domain cutoff comparison and extension test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-profiles-2026-12-21",
+      "source": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-profiles-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can entire compatibility generators synthesize actual full real coupled clock profiles on one fixed local regulator, with nonzero basic curvature?",
+      "recorded_actual_delta": "ESTABLISHED actual full real coupled Gaussian clock profiles on one fixed regulated domain, with at least6 metric channels and2 curvature channels. Full L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one common-domain entire compatibility and coupled profile synthesis",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2555,6 +2569,12 @@
       "description": "Do unchanged full-cutoff Wick forms stabilize on the common dense algebraic occupation domain, and can any semibounded form extension retain that domain and those matrix elements?",
       "reported_attempt_ids": [
         "lc-cutoff-form-2026-12-21"
+      ]
+    },
+    "d2-clock-profiles-2026-12-21": {
+      "description": "Can entire compatibility generators synthesize actual full real coupled clock profiles on one fixed local regulator, with nonzero basic curvature?",
+      "reported_attempt_ids": [
+        "d2-clock-profiles-2026-12-21"
       ]
     }
   },
@@ -11166,6 +11186,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Existing scalar strict-cone projected Wick quartic Fock comparator, normalized Haar T2, all occupation channels, fixed unshifted H_M; D_alg finite linear span of finite-support occupation basis vectors."
+      }
+    },
+    {
+      "id": "d2-clock-profiles-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-clock-profiles-2026-12-21",
+      "attempt_id": "d2-clock-profiles-2026-12-21",
+      "source": "lab/process/d2-clock-profiles-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T18:52:42.989839+00:00",
+      "registered_at": "2026-12-21T18:52:42.989839+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0698,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+      "statement": "Can entire compatibility generators synthesize actual full real coupled clock profiles on one fixed local regulator, with nonzero basic curvature?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.17
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can entire compatibility generators synthesize actual full real coupled clock profiles on one fixed local regulator, with nonzero basic curvature?",
+        "provenance": {
+          "type": "Verification-informed from B436/B438 and specialist readiness review of the adjugate construction; no blind novelty prediction. Published 268a32ec7 before computation; central registry copied at closeout.",
+          "ref": "lab/process/d2-clock-profiles-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 real zero-matter small-h branch, same tensor-labelled homogeneous6 and particular metric10 families, fixed permitted h and fixed ordinary local fibre ball, original weak integrated metric row, Gaussian Fourier histories."
       }
     }
   ],

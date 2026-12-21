@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: c884803cd
+revision_basis: 268a32ec7
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B438 establishes local curvature-bearing coupled tangents using rank-six metric coupling; quantitative common regulator and temporal-domain control remain. Eight obligations open, E1 unspent, U03 deferred; LC439 completed, ordinary B440 resumes.
+  continuation: B440 establishes actual real coupled Gaussian clock profiles on a fixed regulator; general spatial/tangential and nonlinear control remain. Eight obligations open, E1 unspent, U03 deferred; B441 next.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40536,3 +40536,9 @@ lc_cutoff_form_2026_12_21:
   evidence: explorations/conditional-build/lc-cutoff-form-2026-12-21.md
   next_condition: Actual full resolvent control or justified domain change; no interacting-limit nonexistence inferred. B440 resumes native U01 common-domain control.
   scope: SPECULATIVE scalar comparator only; Joint Witness11/24, Positive Merge11/24; counter440, LB285 unchanged. E1 unspent and U03 deferred.
+
+d2_clock_profiles_2026_12_21:
+  status: ESTABLISHED actual real coupled clock profiles on a fixed regulated domain; full L1/L2 UNDETERMINED
+  evidence: explorations/conditional-build/d2-clock-profiles-2026-12-21.md
+  next_condition: Test spatially varying inputs or nonlinear compatibility beyond the homogeneous clock family; no repeat of fixed-frequency rank or temporal synthesis.
+  scope: Fixed permitted h and local regulator, sufficient Gaussian decay above aggregate growth threshold; no numerical constants, uniform-h or physical-domain result. Counter441, LB286, bets unchanged.
