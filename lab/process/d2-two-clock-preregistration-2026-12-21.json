@@ -1,0 +1,45 @@
+{
+  "id": "d2-two-clock-2026-12-21",
+  "registered_at": "2026-12-21T19:33:43.286802+00:00",
+  "basis_revision": "92ece032147689729c6c3169e1d0b82d7d8c9c4d",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the actual two-clock quadratic source have a finite SO2-equivariant receiver over three Gram variables, with an exact native forced kernel/image PDE and computable conormal geometry?",
+  "class_covered": "D2 real zero-matter small-h homogeneous branch; two independent individually timelike covectors spanning a Lorentzian plane; local analytic Gram patch and fixed ordinary fibre regulator.",
+  "criteria": {
+    "ESTABLISHED": "Prove native common-orbit/source bridge and forced reduction; independently verify Gram pairing and normal conditions. State genuine remaining existence/metric compatibility gaps.",
+    "RULED OUT": "A rigorous failure of the stated receiver or identity; no full domain or nonlinear exclusion.",
+    "UNDETERMINED": "Missing native equivariance, source typing or exact reduction; no substitution by a frozen toy."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Readiness-informed from owned affine recipes and specialist inspection, before new exact controls. Not a blind discovery probability.",
+  "controls": [
+    "Schur-complement orbit representative and stabilizer",
+    "direct ten-coordinate inverse-DeWitt versus invariant Gram formula",
+    "general symbolic rank and determinant radical, both timelike incoming covectors",
+    "nonnull normal and coordinate-change distinction",
+    "forced variable-coefficient Schur product rule, including differentiated source",
+    "mixed principal coefficient and constant-rank pencil identities; no generic CK assertion"
+  ],
+  "cap_grouped_controls": 50,
+  "kill_condition": "Only this receiver/identity; no scientific cell or full L1/L2 kill.",
+  "selection": "B444 ordinary native L1/L2; LC447 remains due next. Eight full obligations, U03 deferred, E1 unspent.",
+  "limits": [
+    "A finite coefficient bundle is not a finite-dimensional solution space.",
+    "Restricted Gram radical is not ambient metric degeneracy or permission to discard a variable.",
+    "One-clock analytic/ODE bounds are not automatically multi-clock PDE bounds.",
+    "Fixed-regulator metric equation is separate and not made equivariant by connection naturality."
+  ],
+  "reuse": [
+    "d2-clock-mode-2026-12-20",
+    "d2-clock-analytic-2026-12-20",
+    "d2-clock-source-2026-12-21",
+    "d2-clock-compatibility-2026-12-21",
+    "d2-quadratic-source-2026-12-21",
+    "d2-kernel-lower-2026-12-16"
+  ]
+}
