@@ -1,0 +1,47 @@
+{
+  "id": "d2-two-clock-symbol-2026-12-21",
+  "registered_at": "2026-12-21T19:42:31.171296+00:00",
+  "basis_revision": "8769a8ccd2cdef47864333e0faddf6df131f32d8",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Is the actual quadratic tangential coefficient nonzero on the native real SO2 receiver, and does the exact two-direction principal module admit the common flag used in the one-clock estimate?",
+  "class_covered": "D2 B444 two-clock receiver on the zero-matter small-h branch, at eta with positive normal index1, tilt index6 and null determinant direction index2+index9; seed e0 gamma0, real primary-minus carrier.",
+  "criteria": {
+    "ESTABLISHED": "Exact native nonzero leading coefficient with valid actual small-h transfer, plus a resolved common-flag criterion on the declared principal seed module. Either flag outcome is recorded; no full PDE no-go.",
+    "RULED OUT": "Reserved for a precise hypothesis failure established at its full declared scope; zero on a seed is not full native vanishing.",
+    "UNDETERMINED": "Seed has no nonzero certificate, closure cap reached or native geometric/lower transfer missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.55,
+    "RULED OUT": 0.0,
+    "UNDETERMINED": 0.45
+  },
+  "forecast_disclosure": "Readiness-informed from B433/B444 principal structure; no new module or composite evaluated before registration.",
+  "controls": [
+    "exact Clifford anticommutator versus inherited symbol",
+    "native SO2 fixed covectors and real seed",
+    "normal kernel projection and group inverse",
+    "single-direction and joint symbol closure",
+    "mixed Krylov flag with D_j V test",
+    "actual C^-1/h to identity transfer, without pretending full lower coefficients close on the seed module"
+  ],
+  "cap_grouped_controls": 60,
+  "module_dimension_cap": 128,
+  "symbol_application_cap": 1200,
+  "deterministic_order": "First close P1,P6 on e0 gamma0; then P1,P6,P2+P9 on same seed. Stop a closure at cap and preserve partial evidence. No other seeds or action tuning.",
+  "kill_condition": "No full L1/L2, admitted-domain or nonlinear-solvability kill. Failure of the common flag concerns only that estimate mechanism.",
+  "selection": "B445 ordinary L1/L2; LC447 precedence unchanged; U03 deferred and E1 unspent.",
+  "limits": [
+    "Principal invariant module need not be invariant under actual lower terms or C inverse.",
+    "Any leading nonzero coefficient transfer is on full native receiver using C^-1/h->I.",
+    "Null determinant differential is not removed from the PDE.",
+    "If a common principal flag exists on this seed module, it is not a full receiver theorem."
+  ],
+  "reuse": [
+    "d2-two-clock-2026-12-21",
+    "d2-clock-quadratic-2026-12-20",
+    "d2-clock-analytic-2026-12-20",
+    "d2-clock-compatibility-2026-12-21",
+    "d2-kernel-lower-2026-12-16"
+  ]
+}
