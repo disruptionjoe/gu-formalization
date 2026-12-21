@@ -1,0 +1,37 @@
+{
+  "id": "lc-smoothed-limit-2026-12-21",
+  "registered_at": "2026-12-21T22:22:43.698365+00:00",
+  "basis_revision": "ce05d5cf4f98412f3db6399e75909e32bc714516",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Do the existing fixed smoothed-quartic cutoff Hamiltonians converge strongly to the owned form-sum Hamiltonian, with quantitative imaginary-time/resolvent control and valid real-time/vacuum consequences?",
+  "class_covered": "SPECULATIVE LC455 strict-cone scalar Fock comparator on normalized Haar T2; fixed smoothing, all occupation sectors, unchanged K and covariance-specific Wick ordering.",
+  "criteria": {
+    "ESTABLISHED": "Identify cutoff and limit form-sum semigroups on the same Gaussian space, prove strong cutoff convergence and state exactly which operator/domain and spectral consequences follow.",
+    "RULED OUT": "No original-bet or native kill sought.",
+    "UNDETERMINED": "The common process, form identification or convergence bridge cannot be justified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.14
+  },
+  "forecast_disclosure": "Readiness-informed by existing L2 potential convergence and preliminary specialist OU/form review; new exact controls not run.",
+  "fixed_change": "No change this run: keep LC455 V=(1/4)integral :(Sq)^4:, S=(1-Delta_T2)^(-1/2), free field, Fock representation, cone and coupling.",
+  "new_action_variants": 0,
+  "cap_grouped_controls": 50,
+  "selection": "LC459 mandatory; Joint and Merge both13/24 with11 remaining. Joint selected for ready fixed-model convergence test; B460 resumes native L1/L2.",
+  "kill_condition": "No inference of native dynamics, form cores, norm-resolvent convergence or current/endpoint closure from strong convergence.",
+  "observer_readout_premise": "Fixed supplied Fock vacuum spectral probability, not an autonomous slice or native observer.",
+  "reuse": [
+    "lc-smoothed-witness-2026-12-21",
+    "lc-full-cutoff-2026-12-19",
+    "lc-spectral-escape-2026-12-21"
+  ],
+  "limits": [
+    "No new interaction, smoothing exponent or counterterm",
+    "Monotone truncation is in potential height, not the momentum cutoff",
+    "Rate is for bounded Gaussian vectors, not the L2 operator norm",
+    "U01/U03 scope, caps and eight obligations unchanged"
+  ]
+}
