@@ -1,0 +1,116 @@
+{
+  "id": "d2-two-clock-2026-12-21",
+  "status": "ESTABLISHED",
+  "checks": [
+    "general invariant Gram entries",
+    "determinant differential is restricted radical",
+    "rank two symbolically",
+    "timelike patch mixed minor has negative determinant",
+    "actual two timelike covectors span Lorentzian plane",
+    "three Gram differentials independent",
+    "direct inverse ten-coordinate DeWitt equals formula",
+    "ambient DeWitt nondegenerate",
+    "restricted radical is nonzero ambient covector",
+    "radical pairs nontrivially with some omitted direction",
+    "wrong sign trace term rejected",
+    "offdiagonal factor error rejected",
+    "adapted coordinates locally independent",
+    "adapted conormal diagonal",
+    "s=-Q11 is nonnull normal",
+    "orbit map fixes both clock covectors",
+    "orbit map removes off-block and normalizes Schur complement",
+    "SO2 stabilizer fixes representative",
+    "quotient dimensions",
+    "forced Schur identity with all product derivatives",
+    "algebraic reconstruction",
+    "omitted inverse derivative detected",
+    "omitted differentiated forcing detected",
+    "auxiliary pencil sandwich",
+    "auxiliary all-direction Schur rank identity",
+    "auxiliary quadratic Schur principal square zero",
+    "auxiliary rank-one images span full image plane",
+    "auxiliary directional kernels have zero common intersection",
+    "auxiliary square-zero does not vanish"
+  ],
+  "checks_passed": 29,
+  "Gram": [
+    [
+      "x**2/2",
+      "x*y/2",
+      "-(x*z - 2*y**2)/2"
+    ],
+    [
+      "x*y/2",
+      "x*z/2",
+      "y*z/2"
+    ],
+    [
+      "-(x*z - 2*y**2)/2",
+      "y*z/2",
+      "z**2/2"
+    ]
+  ],
+  "radical": [
+    [
+      "z/(x*z - y**2)"
+    ],
+    [
+      "-2*y/(x*z - y**2)"
+    ],
+    [
+      "x/(x*z - y**2)"
+    ]
+  ],
+  "adapted_Gram": [
+    [
+      "1/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "(x*z - y**2)/(2*x**2)",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "two_timelike_example": [
+    [
+      "-1",
+      "-1"
+    ],
+    [
+      "-1",
+      "-3/4"
+    ]
+  ],
+  "restricted_inertia": [
+    1,
+    1,
+    1
+  ],
+  "inertia_convention": "positive, negative, zero; restricted conormal form only",
+  "auxiliary_quadratic_symbol": [
+    [
+      "eta*xi/c",
+      "-xi**2/c"
+    ],
+    [
+      "eta**2/c",
+      "-eta*xi/c"
+    ]
+  ],
+  "scope": "Exact native conormal geometry and algebraic forced reduction controls. No actual PDE solvability or native common flag certified.",
+  "owner_hashes": {
+    "lab/process/d2-two-clock-preregistration-2026-12-21.json": "40a74c81d67402141cd6d40939535cf337afdf90f93636c1f669b41aac1a9021",
+    "explorations/conditional-build/d2-clock-source-2026-12-21.md": "290434fdc8bff184dad44d85edfe6f89da21ff1fd7234c8b4f37d496c756e667",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/d2-clock-analytic-2026-12-20.md": "7d1454e6ab41487b837214e73175320738dfa9a09eb7a9bbcd51923ddd52cbf9",
+    "explorations/conditional-build/d2-quadratic-source-2026-12-21.md": "c636c96f622e7a4a291010d26102f895ad23f61783e4144635754be07983cf0f"
+  },
+  "probe_sha256": "2c90850613e14fe5a9d7b3b1c4cd991f294228aa2d87dcfabe41106c6c091582"
+}

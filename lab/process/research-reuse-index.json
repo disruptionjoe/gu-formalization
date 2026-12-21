@@ -12772,6 +12772,47 @@
           "owner_ref": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-two-clock-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-two-clock-2026-12-21.md",
+      "tested_statement": "ESTABLISHED native three-Gram-variable source receiver, restricted conormal inertia (1,1,1), and full forced Schur PDE with square-zero quadratic tangential symbol; actual nonlinear L1/L2 solution UNDETERMINED.",
+      "signature": {
+        "object": "d2-two-clock",
+        "carrier": "SO2-equivariant real primary-minus connection family, plus torsion-free connection tensor labels for basic metric forcing",
+        "convention": "Two independent timelike covectors; fixed small h, local analytic Gram patch and original ordinary regulator",
+        "class": "D2 real zero-matter small-h homogeneous branch; two independent individually timelike covectors spanning a Lorentzian plane; local analytic Gram patch and fixed ordinary fibre regulator.",
+        "premises": [
+          "d2-clock-mode-2026-12-20",
+          "d2-clock-analytic-2026-12-20",
+          "d2-clock-source-2026-12-21",
+          "d2-clock-compatibility-2026-12-21",
+          "d2-quadratic-source-2026-12-21",
+          "d2-kernel-lower-2026-12-16"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-two-clock-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-two-clock-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-two-clock-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_two_clock_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-two-clock-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-two-clock-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Common two-clock affine quotient has three Gram variables and SO2 stabilizer. Restricted conormal null direction is not an eliminated variable. Exact forced reduction and directional square-zero principal symbol do not establish PDE existence or integrated metric compatibility.",
+      "owner_ref": "explorations/conditional-build/d2-two-clock-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual mixed tangential estimate and forced solution with integrated quadratic metric compatibility",
+          "owner_ref": "explorations/conditional-build/d2-two-clock-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

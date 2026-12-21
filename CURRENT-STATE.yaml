@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 40179570d
+revision_basis: dc49c21ee
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B442 establishes a nonzero native quadratic source on actual coupled p=0 tangents, including a spacelike cross-frequency. Type its two-clock receiver and test full forced correction at B444; LC443 completed the all-degree merge-ideal test. Eight obligations open, E1 unspent, U03 deferred.
+  continuation: B444 types the actual two-clock source in a three-variable Gram receiver and derives its forced PDE with square-zero quadratic tangential symbol. Next test the native mixed tangential estimate and actual correction, retaining integrated metric compatibility. Eight obligations open, E1 unspent, U03 deferred; ordinary B445 next, LC447 Joint Witness leads if unchanged.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40560,3 +40560,9 @@ lc_merge_ideal_2026_12_21:
   evidence: explorations/conditional-build/lc-merge-ideal-2026-12-21.md
   next_condition: Ordinary B444 resumes native two-clock quadratic source typing and forced correction. Positive Merge needs original-view descent and fixed-cost compatibility, not more ideal words.
   scope: SPECULATIVE lane C; original bet and native physical state remain UNDETERMINED. Counter444, LB288 unchanged, Merge12/24 and Joint11/24; nextLC447 Joint leads if unchanged.
+
+d2_two_clock_2026_12_21:
+  status: ESTABLISHED native source receiver and forced Schur structure; actual nonlinear solution UNDETERMINED
+  evidence: explorations/conditional-build/d2-two-clock-2026-12-21.md
+  next_condition: Test actual mixed tangential flag/estimate and forced correction with the original integrated quadratic metric row; no automatic ODE or CK transfer.
+  scope: Same D2 small-h zero-matter class, two-clock SO2 coefficient families over three Gram variables. Restricted conormal inertia (1,1,1) does not remove a variable. Counter445, LB289, bets unchanged.
