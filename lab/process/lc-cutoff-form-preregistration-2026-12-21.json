@@ -1,0 +1,44 @@
+{
+  "id": "lc-cutoff-form-2026-12-21",
+  "registered_at": "2026-12-21T18:45:05.463474+00:00",
+  "basis_revision": "aa13978ef7d1b5c0a47fe029fc262e22a3a8a167",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T1",
+  "question": "Do unchanged full-cutoff Wick forms stabilize on the common dense algebraic occupation domain, and can any semibounded form extension retain that domain and those matrix elements?",
+  "class_covered": "Existing scalar strict-cone projected Wick quartic Fock comparator, normalized Haar T2, all occupation channels, fixed unshifted H_M; D_alg finite linear span of finite-support occupation basis vectors.",
+  "criteria": {
+    "ESTABLISHED": "Exact eventual stabilization and normalized trial energies tending to minus infinity, excluding only semibounded extensions retaining D_alg and its matrix elements.",
+    "RULED OUT": "Exact failure of the proposed stabilization or variational argument in the declared class.",
+    "UNDETERMINED": "A required domain or estimate is not established."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.9,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.08
+  },
+  "forecast_disclosure": "Verification-informed: preliminary algebra and common-domain argument independently reviewed before registration; not a blind prediction or forecast of interacting-limit nonexistence.",
+  "controls": [
+    "normal-ordered external-mode annihilation and creation selection",
+    "planted non-normal-ordered vacuum contraction",
+    "normalized Rayleigh quotient with nonzero source and finite bound",
+    "finite block control is a trial inequality only",
+    "limited Lean exact arithmetic, not Fock-domain formalization"
+  ],
+  "cap_grouped_controls": 40,
+  "kill_condition": "Only semibounded form extensions containing D_alg and preserving stabilized matrix elements are tested; original bet is not killed.",
+  "new_action_variants": 0,
+  "selection": "LC439 due; Joint Witness14 remaining versus Positive Merge13. No open Tier1 on inspected chains. Highest-priority native work resumes at ordinary B440.",
+  "excluded_inferences": [
+    "strong-resolvent failure",
+    "operator convergence from matrix elements",
+    "physical quantum-state failure",
+    "native K95 transfer",
+    "uniform lower bound after a new counterterm"
+  ],
+  "reuse": [
+    "lc-full-cutoff-2026-12-19",
+    "lc-response-floor-2026-12-20",
+    "lc-wick-domain-2026-12-15",
+    "lc-wick-form-2026-12-16"
+  ]
+}
