@@ -12695,6 +12695,43 @@
           "owner_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-quadratic-source-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "tested_statement": "ESTABLISHED rank30 native quadratic coordinate coupling and rank-at-least10 restriction on actual coupled tangent kernels; nonzero spacelike cross-frequency source. Full nonlinear L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-quadratic-source",
+        "carrier": "B437 real primary-minus connection tangent family, complexified and restored by conjugate modes",
+        "convention": "Common initial point eta/rho1, fixed small h and same ordinary regulator, original weak metric moments",
+        "class": "D2 K95 fixed basic metric, zero matter, adapted orthonormal frame and exact33 independent B437 normal-image seeds. Small-h actual-value transfer only with common initial point and original weak metric moments.",
+        "premises": [
+          "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+          "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-quadratic-source-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_quadratic_source_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "All456 coordinate components on33 native B437 seeds, max rank30. Initial-value small-h transport and codimension bound force nonzero source on actual compatible kernels. No explicit Q kernel, second-order correction, full physical domain or support exclusion.",
+      "owner_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Type actual two-clock product source and solve full coupled second-order correction, including quadratic metric forcing and its cokernel",
+          "owner_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

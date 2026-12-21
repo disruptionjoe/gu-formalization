@@ -1572,6 +1572,20 @@
       "test_granularity": "one native spatial-direction extension and fixed-regulator packet test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-quadratic-source-2026-12-21",
+      "source": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-quadratic-source-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the exact native polarized quadratic connection source on B437 image seeds have a coordinate component of rank greater than20, forcing interaction on any two codimension-ten coupled kernels?",
+      "recorded_actual_delta": "ESTABLISHED rank30 native quadratic coordinate coupling and rank-at-least10 restriction on actual coupled tangent kernels; nonzero spacelike cross-frequency source. Full nonlinear L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered native quadratic tensor and actual compatible-source transfer",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2595,6 +2609,12 @@
       "description": "Can the native coupled profile family support genuine spatially varying analytic packets on one fixed regulator through a small open timelike direction cone?",
       "reported_attempt_ids": [
         "d2-clock-spatial-2026-12-21"
+      ]
+    },
+    "d2-quadratic-source-2026-12-21": {
+      "description": "Does the exact native polarized quadratic connection source on B437 image seeds have a coordinate component of rank greater than20, forcing interaction on any two codimension-ten coupled kernels?",
+      "reported_attempt_ids": [
+        "d2-quadratic-source-2026-12-21"
       ]
     }
   },
@@ -11278,6 +11298,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 real zero-matter small-h branch, full transported metric10/homogeneous6 response families, one unchanged local fibre ball, compact timelike direction parameters and sufficient Gaussian temporal-frequency decay."
+      }
+    },
+    {
+      "id": "d2-quadratic-source-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-quadratic-source-2026-12-21",
+      "attempt_id": "d2-quadratic-source-2026-12-21",
+      "source": "lab/process/d2-quadratic-source-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T19:10:55.290475+00:00",
+      "registered_at": "2026-12-21T19:10:55.290475+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.72,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md",
+      "statement": "Does the exact native polarized quadratic connection source on B437 image seeds have a coordinate component of rank greater than20, forcing interaction on any two codimension-ten coupled kernels?",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.4,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.6
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the exact native polarized quadratic connection source on B437 image seeds have a coordinate component of rank greater than20, forcing interaction on any two codimension-ten coupled kernels?",
+        "provenance": {
+          "type": "Readiness-informed; no native quadratic tensor computed before registration. Published aa6cdd55d before computation; central registry copied at closeout.",
+          "ref": "lab/process/d2-quadratic-source-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 K95 fixed basic metric, zero matter, adapted orthonormal frame and exact33 independent B437 normal-image seeds. Small-h actual-value transfer only with common initial point and original weak metric moments."
       }
     }
   ],
