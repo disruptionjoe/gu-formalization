@@ -1684,6 +1684,20 @@
       "test_granularity": "one preregistered sufficient-family second-order compatibility theorem; not all amplitudes or exact nonlinear coupled solutions",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-cubic-compatibility-2026-12-21",
+      "source": "explorations/conditional-build/d2-cubic-compatibility-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-cubic-compatibility-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does a nonconstant real one-clock actual nonlinear connection family satisfy all ten integrated metric equations through cubic order on one common ordinary regulator, after native homogeneous cubic corrections?",
+      "recorded_actual_delta": "ESTABLISHED nonconstant real one-frequency actual connection families with all ten integrated metric rows vanishing through cubic order; exact nonlinear coupled realization remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered sufficient-family cubic compatibility theorem; not all amplitudes or exact nonlinear coupled solutions",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2755,6 +2769,12 @@
       "description": "Do nonzero one-frequency real tangent amplitudes exist whose actual nonlinear connection family satisfies all ten integrated metric rows through second order on a common regulator?",
       "reported_attempt_ids": [
         "d2-quadratic-amplitudes-2026-12-21"
+      ]
+    },
+    "d2-cubic-compatibility-2026-12-21": {
+      "description": "Does a nonconstant real one-clock actual nonlinear connection family satisfy all ten integrated metric equations through cubic order on one common ordinary regulator, after native homogeneous cubic corrections?",
+      "reported_attempt_ids": [
+        "d2-cubic-compatibility-2026-12-21"
       ]
     }
   },
@@ -11726,6 +11746,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Same zero-matter D2 small-h real branch, constant basic metric, one nonzero timelike base frequency from B437 full real response carrier, conjugate completion, fibre-only analytic Cauchy surface, fixed ordinary compact local regulator."
+      }
+    },
+    {
+      "id": "d2-cubic-compatibility-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-cubic-compatibility-2026-12-21",
+      "attempt_id": "d2-cubic-compatibility-2026-12-21",
+      "source": "lab/process/d2-cubic-compatibility-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T20:53:34.989029+00:00",
+      "registered_at": "2026-12-21T20:53:34.989029+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.2318,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-cubic-compatibility-2026-12-21.md",
+      "statement": "Does a nonconstant real one-clock actual nonlinear connection family satisfy all ten integrated metric equations through cubic order on one common ordinary regulator, after native homogeneous cubic corrections?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.33
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does a nonconstant real one-clock actual nonlinear connection family satisfy all ten integrated metric equations through cubic order on one common ordinary regulator, after native homogeneous cubic corrections?",
+        "provenance": {
+          "type": "Readiness-informed after specialist identified equivariant-cokernel route and primary Komiya Proposition1.2 was checked; not blind discovery. No new cubic exact probes performed. Published 27d0bea13 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-cubic-compatibility-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same D2 zero-matter small-h branch, constant basic eta, one nonzero imaginary temporal frequency and its conjugate, fibre-only CK surface, original weak fixed-regulator metric equation; suitable frequency and sufficiently small h chosen existentially."
       }
     }
   ],

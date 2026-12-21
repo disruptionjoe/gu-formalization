@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 8fe3d9e14
+revision_basis: 27d0bea13
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B449 proves nonconstant real one-frequency connection families satisfy all ten integrated metric rows through second order on one common regulator. Full nonlinear metric stationarity remains UNDETERMINED; next test third-order compatibility or nonzero interaction on that amplitude cone. B448 distinct-clock response remains open. Eight full obligations open, E1 unspent, U03 deferred; ordinary B450 next, LC451 retains precedence.
+  continuation: B450 proves nonconstant real one-clock actual connection families satisfy all ten integrated metric rows through cubic order using native six-channel homogeneous corrections and circle-equivariant compatibility. Full nonlinear metric stationarity remains UNDETERMINED; next seek higher-order correction control or an obstruction, without inferring convergence from finite order. Eight full obligations open, E1 unspent, U03 deferred; LC451 due next.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40596,3 +40596,9 @@ d2_quadratic_amplitudes_2026_12_21:
   evidence: explorations/conditional-build/d2-quadratic-amplitudes-2026-12-21.md
   next_condition: Test third-order metric residual and correction freedom, or whether the quadratic-compatible cone escapes the full source-null variety.
   scope: Same D2 zero-matter small-h branch. Exact connection solutions with metric residual O(tau cubed), no physical domain or exterior bound. Counter450, LB293, bets unchanged.
+
+d2_cubic_compatibility_2026_12_21:
+  status: ESTABLISHED sufficient-family cubic compatibility; exact nonlinear coupled realization UNDETERMINED
+  evidence: explorations/conditional-build/d2-cubic-compatibility-2026-12-21.md
+  next_condition: Identify a higher-order continuing correction mechanism or nonzero obstruction, retaining full equations on the same domain; LC451 first.
+  scope: Native D2 zero-matter small-h branch, suitable one-clock frequency. Exact connection solutions with metric residual O(tau fourth), no physical domain or exterior bound. Counter451, LB294, bets unchanged.
