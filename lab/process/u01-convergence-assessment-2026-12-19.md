@@ -327,3 +327,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B460 bounded U03 update
 
 [Shared residual comparison](../../explorations/conditional-build/u03-shared-residual-2026-12-21.md): ESTABLISHED common homogeneous frame, equal sources and equal first three stationary branch coefficients under the identity displacement dictionary. Full U03 identification remains UNDETERMINED; no W2 fold or finite-h solution transfers. Joe’s one ready U03 run is spent, with follow-ups deferred until after checkpoint. Native L1/L2 remains the main continuation at B461. Eight U01 obligations remain, zero additions/closures; E1 unspent/not ready. Counter461, LB301, bets14/13 unchanged.
+
+### December21 B461 update
+
+[Compatible analytic trace extension](../../explorations/conditional-build/d2-compatible-traces-2026-12-21.md): ESTABLISHED actual nonlinear fixed-metric connection solutions for every sufficiently small analytic image trace, with its kernel trace constrained, analytic uniqueness and common-domain estimates. All tangential variables and native lower terms retained. This closes the general connection trace-realization/uniqueness subgate, not the full coupled metric obligation L1/L2. Eight full obligations remain, zero additions/closures. E1 unspent/not ready; U03 follow-ups deferred. Counter462, LB302, bets14/13 unchanged. B462 returns to the integrated metric compatibility problem; LC463 then due.

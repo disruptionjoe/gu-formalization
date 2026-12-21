@@ -13454,6 +13454,46 @@
           "owner_ref": "explorations/conditional-build/u03-shared-residual-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-compatible-traces-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "tested_statement": "ESTABLISHED actual nonlinear extension, analytic uniqueness and kernel-constraint preservation for arbitrary small compatible analytic connection traces; full coupled L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-compatible-traces",
+        "carrier": "Native real primary-minus connection fields at fixed basic metric, arbitrary small analytic image trace",
+        "convention": "Analytic nonnull initial hypersurface; exact nonlinear kernel constraint; full all-variable lower terms and finite compatible jets",
+        "class": "Native D2 zero-matter constant-basic-metric sufficiently small nonzero h, analytic nonnull normal, full connection carrier and all tangential variables; connection equation only.",
+        "premises": [
+          "d2-right-multiplier-2026-12-21",
+          "d2-kernel-lower-2026-12-16",
+          "d2-reduced-symbol-2026-12-16",
+          "d2-normal-kernel-2026-12-16",
+          "d2-nonlinear-domain-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-compatible-traces-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_compatible_traces_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Left/right order34 regularization, finite compatible jets and residual uniqueness give actual nonlinear connection extension; no full integrated metric equation or exterior domain.",
+      "owner_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Full integrated metric equation on the actual compatible-trace solution domain, or coupled analytic extension theorem",
+          "owner_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

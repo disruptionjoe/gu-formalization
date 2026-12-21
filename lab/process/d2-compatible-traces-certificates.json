@@ -1,0 +1,59 @@
+{
+  "id": "d2-compatible-traces-2026-12-21",
+  "checks": [
+    "curl polynomial annihilator",
+    "right regularizer",
+    "left regularizer",
+    "nonnull kernel semisimple",
+    "highest regularizer kernel projection",
+    "zero sandwich tangential symbol",
+    "nonlinear compatible zero residual trace",
+    "nonlinear compatible first residual jet",
+    "nonlinear regularized trace equation",
+    "missing highest matched jet detected",
+    "nonlinear highest coefficient determinant",
+    "nonlinear highest coefficient invertible at origin",
+    "left equation alone admits spurious residual",
+    "spurious residual initial jet is nonzero",
+    "variable principal annihilator",
+    "both order-three terms cancel",
+    "right highest small-h scalar",
+    "left highest small-h scalar",
+    "left-right order-two commutator independent of kappa",
+    "commutator genuinely nonzero",
+    "Leibniz composition right",
+    "Leibniz composition left",
+    "dropping coefficient derivative changes square",
+    "noncommuting lower term retained"
+  ],
+  "check_count": 24,
+  "nonlinear_control": {
+    "initial": [
+      "1/10",
+      "z**2/20",
+      "-21*z/100"
+    ],
+    "first_jet": [
+      "-z**3/220 - z/11",
+      "-441*z**2/10000 + 21*z/50",
+      "z**4/400 + z**2/10"
+    ],
+    "second_jet": [
+      "-z**6/53240 - z**4/1331 + 441*z**3/55000 - 8623*z**2/133100 + 441*z/5500 - 21/55",
+      "-z**4/200 + 21*z**3*(z**2 + 40)/20000 - 47*z**2/220 - 1/11",
+      "21*z*(z**2*(200 - 21*z) - 420*z + 4000)/100000"
+    ]
+  },
+  "variable_control": {
+    "LM_high": "Matrix([[h*s + k, 0, 0], [0, k, 0], [h + 2, 0, k]])",
+    "ML_high": "Matrix([[k, h, 0], [0, h*s + k, 0], [0, 0, k]])"
+  },
+  "dependencies": {
+    "explorations/conditional-build/d2-right-multiplier-2026-12-21.md": "6996930644157e26f4ffa7538455a24498e623250926c2f2dbb53ecdf0a26694",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/d2-reduced-symbol-2026-12-16.md": "b7ccbab0b0457206d6ad58df0f1af68578740f1dbd75b716d38dd5ce56f791ac",
+    "lab/process/d2-compatible-traces-preregistration-2026-12-21.json": "edf1904a0ade6b046c1824101f976f69366d7ff2c08d8fe67cf70db679fb9e87"
+  },
+  "outcome": "ESTABLISHED",
+  "limits": "Finite controls authenticate algebra and finite jets; native analytic extension uses the written projector/polynomial/CK proof. No full coupled metric or physical domain result."
+}

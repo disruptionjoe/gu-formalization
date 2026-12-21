@@ -1838,6 +1838,20 @@
       "test_granularity": "one bounded same-frame U03 source and branch-coefficient comparison",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-compatible-traces-2026-12-21",
+      "source": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-compatible-traces-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does left regularization plus residual propagation give unique actual nonlinear native connection germs from arbitrary sufficiently small compatible analytic image traces?",
+      "recorded_actual_delta": "ESTABLISHED actual nonlinear extension, analytic uniqueness and kernel-constraint preservation for arbitrary small compatible analytic connection traces; full coupled L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native compatible-trace analytic existence and residual-propagation theorem",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2975,6 +2989,12 @@
       "description": "Can the W2 and own-wedge stationary equations be compared exactly in the owned common homogeneous frame through the first three branch coefficients?",
       "reported_attempt_ids": [
         "u03-shared-residual-2026-12-21"
+      ]
+    },
+    "d2-compatible-traces-2026-12-21": {
+      "description": "Does left regularization plus residual propagation give unique actual nonlinear native connection germs from arbitrary sufficiently small compatible analytic image traces?",
+      "reported_attempt_ids": [
+        "d2-compatible-traces-2026-12-21"
       ]
     }
   },
@@ -12342,6 +12362,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Held K95 homogeneous constant-base geometry; identity displacement dictionary, native Hodge and oriented volume; W2 branch through h^3 compared with own-wedge residual through h^2."
+      }
+    },
+    {
+      "id": "d2-compatible-traces-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-compatible-traces-2026-12-21",
+      "attempt_id": "d2-compatible-traces-2026-12-21",
+      "source": "lab/process/d2-compatible-traces-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T22:44:13.615127+00:00",
+      "registered_at": "2026-12-21T22:44:13.615127+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.2382,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-compatible-traces-2026-12-21.md",
+      "statement": "Does left regularization plus residual propagation give unique actual nonlinear native connection germs from arbitrary sufficiently small compatible analytic image traces?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.34
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does left regularization plus residual propagation give unique actual nonlinear native connection germs from arbitrary sufficiently small compatible analytic image traces?",
+        "provenance": {
+          "type": "Readiness-informed by preliminary left/right polynomial regularization argument; independent review and new exact controls not run. Published ccc751e1a before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-compatible-traces-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native D2 zero-matter constant-basic-metric sufficiently small nonzero h, analytic nonnull normal, full connection carrier and all tangential variables; connection equation only."
       }
     }
   ],

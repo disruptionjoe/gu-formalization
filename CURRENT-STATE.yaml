@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: f5a8e982f
+revision_basis: ccc751e1a
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B460 supplies the bounded U03 common-frame comparison; sources and first three branch coefficients agree, full identification remains open. B461 returns to native L1/L2 time-dependent coupled existence. Eight obligations remain, E1 unspent; U03 follow-ups deferred until after checkpoint.
+  continuation: B461 gives actual nonlinear connection extension and analytic uniqueness for arbitrary small compatible traces, retaining all tangential variables. Full integrated metric compatibility remains open. B462 resumes native coupled L1/L2; eight obligations remain, E1 unspent and U03 follow-ups deferred.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40662,3 +40662,9 @@ u03_shared_residual_2026_12_21:
   evidence: explorations/conditional-build/u03-shared-residual-2026-12-21.md
   next_condition: Native L1/L2 resumes; U03 higher-order or full-map comparison deferred until after checkpoint.
   scope: K95 homogeneous analytic germs, identity dictionary; no finite-h fold transfer. Counter461, LB301, bets unchanged.
+
+d2_compatible_traces_2026_12_21:
+  status: ESTABLISHED nonlinear analytic connection trace extension and uniqueness; full coupled L1/L2 UNDETERMINED
+  evidence: explorations/conditional-build/d2-compatible-traces-2026-12-21.md
+  next_condition: Impose the full integrated metric equation on the actual compatible-trace domain or establish coupled analytic extension.
+  scope: Fixed basic metric, nonnull normal, small nonzero h and analytic data; no physical boundary law. Counter462, LB302, bets unchanged.
