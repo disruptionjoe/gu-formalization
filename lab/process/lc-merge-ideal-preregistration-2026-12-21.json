@@ -45,5 +45,8 @@
     "lc-merge-restriction-2026-12-20",
     "lc-merge-visibility-2026-12-20",
     "lc-connection-merge-2026-12-17"
-  ]
+  ],
+  "conditional_branch_registered_at": "2026-12-21T19:20:23.446500+00:00",
+  "conditional_branch": "Before any new products: if J is proper, also close A=alg(I,N,C) by finite generator saturation, form A/J, and evaluate the induced product T=-4iNC. Exact unit-circle classification of T on this quotient may decide abstract positive composition factors. No original-view descent inferred. If exact spectral typing is unavailable, report that part UNDETERMINED without changing the primary ideal criterion.",
+  "conditional_branch_forecast_unscored": "Given proper J, 0.60 that quotient size and spectrum admit an exact positive-composition-factor decision in this run."
 }
