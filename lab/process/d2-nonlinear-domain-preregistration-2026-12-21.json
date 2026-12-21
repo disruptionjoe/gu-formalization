@@ -1,0 +1,38 @@
+{
+  "id": "d2-nonlinear-domain-2026-12-21",
+  "registered_at": "2026-12-21T22:02:03.536468+00:00",
+  "basis_revision": "c8e152675fddf787ecc9a474fe4be6fc8c7934f5",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does one uniform nonlinear auxiliary CK map give consistent coupled formal corrections to every order and actual connection approximants on one fixed native domain and regulator?",
+  "class_covered": "Native D2 zero-matter constant-eta small-positive-h branch; fixed analytic auxiliary jet33 data, B454 correction columns, B453 independent image directions, one nonzero harmonic clock and ordinary fixed fibre ball.",
+  "criteria": {
+    "ESTABLISHED": "Prove uniform analytic-data solution map on a fixed domain, simultaneous response and nonzero tangent selection, consistent all-order formal correction and actual connection approximants with vanishing metric jets. State convergence requirements separately.",
+    "RULED OUT": "No class or original theory kill sought.",
+    "UNDETERMINED": "A uniform nonlinear-domain, parameter or recursion bridge cannot be justified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.24
+  },
+  "forecast_disclosure": "Readiness-informed from B446/B456 and independent preliminary CK review; new exact controls not run.",
+  "fixed_family": "Same action and auxiliary operator. B454 ten rho-normal correction data plus eleven independent B453 image-frame data for a nonzero kernel tangent. No regulator-shape or coefficient tuning.",
+  "cap_grouped_controls": 60,
+  "selection": "B457 native L1/L2; Counter457/LB298, both bets13/24; LC459 next.",
+  "kill_condition": "Formal solvability is not convergent nonlinear existence; no inference from a chosen auxiliary series having zero radius to physical nonexistence.",
+  "observer_readout_premise": "Original integrated native metric row, not physical state or observer admission.",
+  "reuse": [
+    "d2-right-multiplier-2026-12-21",
+    "d2-common-harmonics-2026-12-21",
+    "d2-image-values-2026-12-21",
+    "d2-temporal-response-2026-12-21",
+    "d2-higher-compatibility-2026-12-21"
+  ],
+  "limits": [
+    "No uniform harmonic inverse estimate presumed",
+    "Boundary-series convergence sufficient, not necessary for every physical realization",
+    "No held h1/12 numerical claim or global solution",
+    "Eight full U01 obligations unchanged; U03 deferred and E1 unspent"
+  ]
+}
