@@ -1,0 +1,31 @@
+{
+  "id": "d2-self-null-screen-2026-12-21",
+  "registered_at": "2026-12-21T23:24:38.903161+00:00",
+  "basis_revision": "5724f87f6dd3bfef2eccd7e8372b07062752baba",
+  "program_target": "LB-CLASS",
+  "tier": "T2; T1 required for exclusion",
+  "question": "Does the complete native quadratic self-interaction have a nonzero real null seed in the inherited 33-column B437/B442 image family?",
+  "class_covered": "Fixed native K95 primary-minus real coefficient seed space at the owned reference point, with original wedge interaction; not an evolution-invariant sector.",
+  "criteria": {
+    "ESTABLISHED": "Exhibit a nonzero real seed with every component of N(v,v) exactly zero.",
+    "RULED OUT": "Exact definite separating combination or exact real infeasibility certificate excludes every nonzero seed in this class.",
+    "UNDETERMINED": "Neither witness nor exclusion obtained within the bounded search."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.15,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Readiness-informed by the owned complete bilinear tensor, no self-null search run.",
+  "fixed_test": "All stored native component quadrics; coordinate and two-coordinate rational seeds first, optional one LP for diagonal definite combination, exact replay. If null witness found, test its principal P0/P1 closure and quadratic polarization without assuming full lower-term invariance.",
+  "cap_grouped_controls": 60,
+  "search_cap": "50000 sparse rational candidates and at most one LP; no failed search as no-go.",
+  "selection": "B465 native L1; counter465/LB304; both bets14/24; LC467 next.",
+  "reuse": [
+    "d2-clock-compatibility-2026-12-21",
+    "d2-quadratic-source-2026-12-21",
+    "d2-nonlinear-domain-2026-12-21",
+    "d2-metric-first-integral-2026-12-21"
+  ],
+  "kill_condition": "Pointwise self-nullity is necessary only; no full finite-h mode, propagated self-null sector, integrated metric solution or physical-state claim without its separate proof."
+}
