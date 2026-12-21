@@ -1,0 +1,39 @@
+{
+  "id": "d2-quantitative-harmonics-2026-12-21",
+  "registered_at": "2026-12-21T22:13:54.414705+00:00",
+  "basis_revision": "35ed11db08cfeb2a04494062c85efafb1da5d618",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the owned entire response give quantitative common-clock inverse and formal coefficient bounds strong enough to settle native time-dependent coupled convergence?",
+  "class_covered": "Native D2 zero-matter constant-eta small-positive-h branch, fixed rho-normal correction seeds, ordinary local regulator and one harmonic clock; stationary controls kept separate.",
+  "criteria": {
+    "ESTABLISHED": "Derive a native quantitative inverse estimate and test its actual convergence consequences, with explicit hypotheses and countercontrols; do not count formal or stationary existence as time-dependent convergence.",
+    "RULED OUT": "No native class kill sought.",
+    "UNDETERMINED": "Quantitative inverse bridge cannot be justified from owned analytic family."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.29
+  },
+  "forecast_disclosure": "Readiness-informed by B456/B457 and preliminary specialist minimum-modulus assessment; new exact controls not run.",
+  "fixed_family": "Inherited B454/B457 ten correction seeds and independent tangent data; no new action, regulator shape or native coefficient tuning.",
+  "cap_grouped_controls": 60,
+  "selection": "B458 native L1/L2; Counter458/LB299, both bets13/24. LC459 due next.",
+  "kill_condition": "Entire-type countermodels exclude an inference only, not the native family; stationary controls do not resolve nonzero-clock convergence.",
+  "observer_readout_premise": "Original integrated native metric row, not physical state or observer admission.",
+  "reuse": [
+    "d2-right-multiplier-2026-12-21",
+    "d2-common-harmonics-2026-12-21",
+    "d2-image-values-2026-12-21",
+    "d2-temporal-response-2026-12-21",
+    "d2-higher-compatibility-2026-12-21",
+    "d2-nonlinear-domain-2026-12-21"
+  ],
+  "limits": [
+    "No exponential inverse estimate presumed",
+    "No new physical periodicity or boundary admission",
+    "Stationary exact coupled control distinct from the time-dependent objective",
+    "No held h1/12 or exterior claim; eight full obligations unchanged"
+  ]
+}
