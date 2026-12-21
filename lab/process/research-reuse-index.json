@@ -13138,6 +13138,46 @@
           "owner_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-image-values-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-image-values-2026-12-21.md",
+      "tested_statement": "ESTABLISHED full native normal-image point-value realization by actual homogeneous fields, plus an exact value/first-jet recipe. Additional integrated metric-response rank remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-image-values",
+        "carrier": "Native real primary-minus connection fields and basic metric tests on a fixed local product regulator",
+        "convention": "Complexification of real coefficient equations, character-preserving right solver, normal-order auxiliary jets0 through35, original weak integrated metric rows",
+        "class": "Same zero-matter D2 small-h branch, fixed analytic geometry and nonnull fibre-only normal, fixed clock character and finite h-independent analytic extension family; no arbitrary surface trace or metric rank claim.",
+        "premises": [
+          "d2-right-multiplier-2026-12-21",
+          "d2-normal-kernel-2026-12-16",
+          "d2-kernel-lower-2026-12-16",
+          "d2-clock-feedback-2026-12-21",
+          "d2-higher-compatibility-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-image-values-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-image-values-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-image-values-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_image_values_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-image-values-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-image-values-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Actual homogeneous solutions span all122850 normal-image values at a point, by auxiliary jet33 and projected subleading inverse. First-jet response needs constrained auxiliary jets34/35. No full metric rank or arbitrary surface-trace claim",
+      "owner_ref": "explorations/conditional-build/d2-image-values-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Controlled right inverse for integrated metric response on actual connection solutions; exact coupled realization and distinct-clock response remain open",
+          "owner_ref": "explorations/conditional-build/d2-image-values-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
