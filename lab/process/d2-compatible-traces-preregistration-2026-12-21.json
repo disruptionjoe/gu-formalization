@@ -1,0 +1,38 @@
+{
+  "id": "d2-compatible-traces-2026-12-21",
+  "registered_at": "2026-12-21T22:44:13.615127+00:00",
+  "basis_revision": "4e4d5e31bf7fa6abdcc7c12d580e555cc689f35f",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does left regularization plus residual propagation give unique actual nonlinear native connection germs from arbitrary sufficiently small compatible analytic image traces?",
+  "class_covered": "Native D2 zero-matter constant-basic-metric sufficiently small nonzero h, analytic nonnull normal, full connection carrier and all tangential variables; connection equation only.",
+  "criteria": {
+    "ESTABLISHED": "Prove the left noncharacteristic coefficient, finite compatible jet lift, zero-residual propagation and analytic uniqueness/common-domain dependence for small analytic image traces.",
+    "RULED OUT": "No native physical/class kill sought.",
+    "UNDETERMINED": "A required regularization, compatibility or analytic-existence step remains unproved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.34
+  },
+  "forecast_disclosure": "Readiness-informed by preliminary left/right polynomial regularization argument; independent review and new exact controls not run.",
+  "fixed_family": "Owned order34 right multiplier, exact nonlinear fixed-metric connection equation and kernel/image projections; no new action or boundary law.",
+  "cap_grouped_controls": 60,
+  "selection": "B461 native L1/L2 trace-domain subgate; counter461/LB301. U03 bounded comparison complete; no follow-ups before checkpoint. LC463 due after B462.",
+  "kill_condition": "Failure of a regularization proof is not nonexistence; connection-only success is not full coupled L1/L2.",
+  "observer_readout_premise": "Compatible native connection coefficient traces, not a state/readout/positive norm.",
+  "reuse": [
+    "d2-right-multiplier-2026-12-21",
+    "d2-kernel-lower-2026-12-16",
+    "d2-reduced-symbol-2026-12-16",
+    "d2-normal-kernel-2026-12-16",
+    "d2-nonlinear-domain-2026-12-21"
+  ],
+  "limits": [
+    "No smooth/Sobolev well-posedness or null-normal assertion",
+    "No numerical h1/12 threshold",
+    "Full integrated metric equation and physical boundary domain separate",
+    "No U01 obligation closure without its full scope"
+  ]
+}
