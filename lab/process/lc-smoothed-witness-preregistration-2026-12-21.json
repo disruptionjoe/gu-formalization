@@ -1,0 +1,38 @@
+{
+  "id": "lc-smoothed-witness-2026-12-21",
+  "registered_at": "2026-12-21T21:47:49.878690+00:00",
+  "basis_revision": "89a3b0ea64e124681e4e87dcc9f9d620eab1ce33",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Does one fixed smoothing of the scalar quartic give a densely defined closed semibounded uncutoff Hamiltonian with vacuum in its operator domain and tight cutoff vacuum spectral probabilities?",
+  "class_covered": "SPECULATIVE strict-cone scalar Fock comparator on normalized Haar T2, omega=sqrt(k\u00b2-l\u00b2), same K=dGamma(omega); replace the interaction field by Sq with w=(1+k\u00b2+l\u00b2)^(-1/2), coefficient1, all occupation sectors.",
+  "criteria": {
+    "ESTABLISHED": "Prove finite covariance, L2 Wick-potential convergence, dense closed semibounded form, vacuum operator-domain membership and uniform second-moment tightness.",
+    "RULED OUT": "No original bet or native kill sought; an exact failure binds this fixed candidate only.",
+    "UNDETERMINED": "A named domain, limit or positivity bridge remains missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.13
+  },
+  "forecast_disclosure": "Readiness-informed by summable covariance and closed-form proof outline, including independent readiness review; exact controls not yet evaluated.",
+  "fixed_change": "One interaction ansatz: V=(1/4)integral :(Sq)^4:, S=(1-Delta_T2)^(-1/2). Free field, Fock representation, cone and coupling unchanged.",
+  "new_action_variants": 1,
+  "cap_grouped_controls": 40,
+  "selection": "LC455 due; Joint12 runs remaining versus Merge11; no T1 displaced.",
+  "kill_condition": "No broad exclusion or original-bet closure from this modified scalar model.",
+  "observer_readout_premise": "Fixed supplied Fock vacuum spectral probability, not an autonomous slice or native observer.",
+  "reuse": [
+    "lc-full-cutoff-2026-12-19",
+    "lc-spectral-escape-2026-12-21",
+    "lc-interaction-domain-2026-12-14",
+    "lc-wick-domain-2026-12-15"
+  ],
+  "limits": [
+    "No original local-interaction rescue",
+    "No strong-resolvent convergence inferred from tightness",
+    "No optimal smoothing threshold or other ansatz",
+    "No native current/boundary/state bridge; U01/U03 unchanged"
+  ]
+}
