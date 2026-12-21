@@ -1698,6 +1698,20 @@
       "test_granularity": "one preregistered sufficient-family cubic compatibility theorem; not all amplitudes or exact nonlinear coupled solutions",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-merge-map-2026-12-21",
+      "source": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-merge-map-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can an explicit nonzero intertwiner from the unchanged six-S128 coefficient module to the owned positive simple pair be constructed in the fixed even-Clifford coefficient algebra, with authenticated image, kernel and readout scope?",
+      "recorded_actual_delta": "ESTABLISHED explicit rank256 positive invariant quotient with kernel512, native right inverse and factorization through original joint readout. Original-view information is lost; native physical transfer UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed96-coefficient intertwiner test with exact native rank/kernel and readout authentication",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2775,6 +2789,12 @@
       "description": "Does a nonconstant real one-clock actual nonlinear connection family satisfy all ten integrated metric equations through cubic order on one common ordinary regulator, after native homogeneous cubic corrections?",
       "reported_attempt_ids": [
         "d2-cubic-compatibility-2026-12-21"
+      ]
+    },
+    "lc-merge-map-2026-12-21": {
+      "description": "Can an explicit nonzero intertwiner from the unchanged six-S128 coefficient module to the owned positive simple pair be constructed in the fixed even-Clifford coefficient algebra, with authenticated image, kernel and readout scope?",
+      "reported_attempt_ids": [
+        "lc-merge-map-2026-12-21"
       ]
     }
   },
@@ -11782,6 +11802,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Same D2 zero-matter small-h branch, constant basic eta, one nonzero imaginary temporal frequency and its conjugate, fibre-only CK surface, original weak fixed-regulator metric equation; suitable frequency and sufficiently small h chosen existentially."
+      }
+    },
+    {
+      "id": "lc-merge-map-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-merge-map-2026-12-21",
+      "attempt_id": "lc-merge-map-2026-12-21",
+      "source": "lab/process/lc-merge-map-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T21:03:05.217605+00:00",
+      "registered_at": "2026-12-21T21:03:05.217605+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1688,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "statement": "Can an explicit nonzero intertwiner from the unchanged six-S128 coefficient module to the owned positive simple pair be constructed in the fixed even-Clifford coefficient algebra, with authenticated image, kernel and readout scope?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.28
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can an explicit nonzero intertwiner from the unchanged six-S128 coefficient module to the owned positive simple pair be constructed in the fixed even-Clifford coefficient algebra, with authenticated image, kernel and readout scope?",
+        "provenance": {
+          "type": "Readiness-informed after LC443 abstract factor and specialist module-typing review; no intertwiner products or solver executed. Prereg c21f7cf47 published before coefficient construction and solve.",
+          "ref": "lab/process/lc-merge-map-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE frozen natural N6/C4(T45), six complex S128 coordinates, 2x6 intertwiners over the eight even blades on indices0,4,5,6; auxiliary target n,c and diag(1,2) fixed from LC443."
       }
     }
   ],

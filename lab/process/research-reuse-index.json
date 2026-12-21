@@ -13058,6 +13058,46 @@
           "owner_ref": "explorations/conditional-build/d2-cubic-compatibility-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-merge-map-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "tested_statement": "ESTABLISHED explicit rank256 positive invariant quotient with kernel512, native right inverse and factorization through original joint readout. Original-view information is lost; native physical transfer UNDETERMINED.",
+      "signature": {
+        "object": "lc-merge-map",
+        "carrier": "Unchanged six-S128 complex frozen N/C module and target two-S128 module",
+        "convention": "Fixed rational coefficient map and native right inverse; inherited positive target form for all real amplitudes",
+        "class": "SPECULATIVE frozen natural N6/C4(T45), six complex S128 coordinates, 2x6 intertwiners over the eight even blades on indices0,4,5,6; auxiliary target n,c and diag(1,2) fixed from LC443.",
+        "premises": [
+          "lc-connection-merge-2026-12-17",
+          "lc-merge-visibility-2026-12-20",
+          "lc-merge-restriction-2026-12-20",
+          "lc-merge-subquotient-2026-12-20",
+          "lc-merge-ideal-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-merge-map-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_merge_map_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Explicit native intertwiner, right inverse, rank256/kernel512, autonomous compression of original joint O and visible discarded family. Auxiliary target norm does not preserve fixed view costs; no physical transfer.",
+      "owner_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual invariant filtration with original O/q descent and fixed supplied view costs; native same-action solution/domain adapter",
+          "owner_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

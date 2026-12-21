@@ -1695,239 +1695,259 @@
       "why_lane_C": "A hypothesized observer merge is not a source-selected physical operation. A finite completion classification supplies a control and design obligation only.",
       "speculative_scope": "SPECULATIVE merge hypothesis on declared finite objects; local positive restrictions are not physical states.",
       "status": "active",
-      "runs_used": 12,
+      "runs_used": 13,
       "zero_delta_streak": 0,
       "time_box_runs": 24,
       "authorized_by": "Joe direct chat 2026-12-11 retained optional LC-refill authorization",
       "registration_ref": "lab/process/priority-reconciliation-refill-2026-12-11.md",
       "result": {
-        "status": "accepted_internal_T1",
-        "actual_delta": "ESTABLISHED full ideal dimension64 inside algebra68, exact all-degree separator, quotient M2(C) and a positive simple invariant subquotient of the original faithful module. Original-view descent and native transfer UNDETERMINED.",
+        "status": "accepted_internal_T2",
+        "actual_delta": "ESTABLISHED explicit rank256 positive invariant quotient with kernel512, native right inverse and factorization through original joint readout. Original-view information is lost; native physical transfer UNDETERMINED.",
         "evidence": [
-          "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
-          "lab/process/lc-merge-ideal-certificates.json"
+          "explorations/conditional-build/lc-merge-map-2026-12-21.md",
+          "lab/process/lc-merge-map-certificates.json"
         ],
-        "remaining_runs": 12,
+        "remaining_runs": 11,
         "new_action_variants_this_run": 0,
         "guessed_action_variants": 0,
-        "bet_wide_verdict": "No original bet completion or kill. Abstract positive factor exists; supplied original-view norms and descent remain unproved.",
+        "bet_wide_verdict": "No original bet completion or kill. Explicit positive quotient exists but discards original view information; fixed view costs not preserved.",
         "last_run_date": "2026-12-21",
         "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-        "next": "Extract invariant filtration or equivalent module maps and test original O/q views and fixed-cost compatibility. Do not repeat ideal saturation or infer S proper; whole-state quotient discarding F remains possible. Ordinary B444 native L1/L2; Joint13 remaining leads next LC447 if unchanged.",
+        "next": "Need an invariant admitted restriction followed by a radical quotient with original-view descent/costs or changed owned generator/domain; do not repeat this map system. B452 native L1/L2 resumes; Joint12 remaining leads next LC455 if unchanged.",
         "source_bridge": {
           "status": "conditional",
-          "reason": "Frozen coefficient composition factor, no native solution/domain/current/physical-adjoint or original-view map."
+          "reason": "Frozen coefficient quotient with auxiliary norm; no native solution/domain/current/physical-adjoint or original-view preservation."
         },
-        "kill_review": "All-degree identity route is unavailable, but positive factor is exhibited algebraically and transferred existentially to original faithful module. No original bet-wide or native exclusion.",
+        "kill_review": "Constructive whole-state positive quotient; prior original-view exclusion reused, not broadened. No bet-wide or native kill.",
         "prior_result": {
-          "status": "accepted_internal_T1_UNDETERMINED",
-          "actual_delta": "UNDETERMINED common positive invariant subquotient existence. ESTABLISHED (PNP)^2=P/2 and exact separator excluding I from degree<=6 two-sided H-word span (rank40, augmented41); no full-ideal or positivity inference.",
+          "status": "accepted_internal_T1",
+          "actual_delta": "ESTABLISHED full ideal dimension64 inside algebra68, exact all-degree separator, quotient M2(C) and a positive simple invariant subquotient of the original faithful module. Original-view descent and native transfer UNDETERMINED.",
           "evidence": [
-            "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
-            "lab/process/lc-merge-subquotient-certificates.json"
+            "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
+            "lab/process/lc-merge-ideal-certificates.json"
           ],
-          "remaining_runs": 13,
+          "remaining_runs": 12,
           "new_action_variants_this_run": 0,
           "guessed_action_variants": 0,
-          "bet_wide_verdict": "Original instantaneous merge/composition criterion unchanged; no bet-wide kill. Main subquotient question UNDETERMINED with exact intermediate delta.",
-          "last_run_date": "2026-12-20",
+          "bet_wide_verdict": "No original bet completion or kill. Abstract positive factor exists; supplied original-view norms and descent remain unproved.",
+          "last_run_date": "2026-12-21",
           "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-          "next": "No inference from bounded ideal search or compression alone. Need actual invariant S/R with positive form and view descent, or an all-degree generated-algebra/module argument; do not just raise a word cutoff. Ordinary B436 native L1/L2. Joint14 remaining leads next LC if unchanged.",
+          "next": "Extract invariant filtration or equivalent module maps and test original O/q views and fixed-cost compatibility. Do not repeat ideal saturation or infer S proper; whole-state quotient discarding F remains possible. Ordinary B444 native L1/L2; Joint13 remaining leads next LC447 if unchanged.",
           "source_bridge": {
             "status": "conditional",
-            "reason": "Frozen coefficient pair; no native solution/domain/physical-adjoint transfer."
+            "reason": "Frozen coefficient composition factor, no native solution/domain/current/physical-adjoint or original-view map."
           },
-          "kill_review": "No original kill criterion met. Degree<=6 certificate route excluded only; full positive subquotient and all-degree obstruction remain UNDETERMINED.",
+          "kill_review": "All-degree identity route is unavailable, but positive factor is exhibited algebraically and transferred existentially to original faithful module. No original bet-wide or native exclusion.",
           "prior_result": {
-            "status": "accepted_internal_T1",
-            "actual_delta": "ESTABLISHED C-only oscillatory sector dimension256, maximal N,C invariant core dimension0 by exact left inverse of [H;HN]. RULED OUT nonzero common static positive linear restrictions for the frozen pair, not native domains or original bet criterion.",
+            "status": "accepted_internal_T1_UNDETERMINED",
+            "actual_delta": "UNDETERMINED common positive invariant subquotient existence. ESTABLISHED (PNP)^2=P/2 and exact separator excluding I from degree<=6 two-sided H-word span (rank40, augmented41); no full-ideal or positivity inference.",
             "evidence": [
-              "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
-              "lab/process/lc-merge-restriction-certificates.json"
+              "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md",
+              "lab/process/lc-merge-subquotient-certificates.json"
             ],
-            "remaining_runs": 14,
+            "remaining_runs": 13,
             "new_action_variants_this_run": 0,
             "guessed_action_variants": 0,
-            "bet_wide_verdict": "Original instantaneous merge/composition criterion unchanged; no bet-wide kill.",
+            "bet_wide_verdict": "Original instantaneous merge/composition criterion unchanged; no bet-wide kill. Main subquotient question UNDETERMINED with exact intermediate delta.",
             "last_run_date": "2026-12-20",
             "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-            "next": "No full-space static common form, full-state null quotient or strictly positive common-form invariant restriction repeats on this pair. Proper invariant subquotients remain unclassified, not scheduled. Need an authenticated changed dynamical/domain discriminator. Ordinary B432 resumes native L1/L2.",
+            "next": "No inference from bounded ideal search or compression alone. Need actual invariant S/R with positive form and view descent, or an all-degree generated-algebra/module argument; do not just raise a word cutoff. Ordinary B436 native L1/L2. Joint14 remaining leads next LC if unchanged.",
             "source_bridge": {
               "status": "conditional",
               "reason": "Frozen coefficient pair; no native solution/domain/physical-adjoint transfer."
             },
-            "kill_review": "T1 scoped restriction exclusion only; fixed full generator, time-dependent forms and native admission remain UNDETERMINED.",
+            "kill_review": "No original kill criterion met. Degree<=6 certificate route excluded only; full positive subquotient and all-degree obstruction remain UNDETERMINED.",
             "prior_result": {
               "status": "accepted_internal_T1",
-              "actual_delta": "ESTABLISHED shared original F detects C real-square obstruction surjectively on S128; RULED OUT invisible-null common-positive quotient retaining arbitrary original views. Restricted/native domains UNDETERMINED.",
+              "actual_delta": "ESTABLISHED C-only oscillatory sector dimension256, maximal N,C invariant core dimension0 by exact left inverse of [H;HN]. RULED OUT nonzero common static positive linear restrictions for the frozen pair, not native domains or original bet criterion.",
               "evidence": [
-                "explorations/conditional-build/lc-merge-visibility-2026-12-20.md",
-                "lab/process/lc-merge-visibility-certificates.json"
+                "explorations/conditional-build/lc-merge-restriction-2026-12-20.md",
+                "lab/process/lc-merge-restriction-certificates.json"
               ],
-              "remaining_runs": 15,
+              "remaining_runs": 14,
               "new_action_variants_this_run": 0,
               "guessed_action_variants": 0,
               "bet_wide_verdict": "Original instantaneous merge/composition criterion unchanged; no bet-wide kill.",
               "last_run_date": "2026-12-20",
               "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-              "next": "No invisible-null quotient or common-form repeats. Need authenticated changed operator/domain discriminator retaining stated view content. Ordinary B424 resumes native U01.",
+              "next": "No full-space static common form, full-state null quotient or strictly positive common-form invariant restriction repeats on this pair. Proper invariant subquotients remain unclassified, not scheduled. Need an authenticated changed dynamical/domain discriminator. Ordinary B432 resumes native L1/L2.",
               "source_bridge": {
                 "status": "conditional",
-                "reason": "Frozen coefficient pair, not same-action physical history/domain/current."
+                "reason": "Frozen coefficient pair; no native solution/domain/physical-adjoint transfer."
               },
-              "kill_review": "Only arbitrary-amplitude view-preserving positive common quotient excluded; restricted admitted states and original merge criterion unchanged.",
+              "kill_review": "T1 scoped restriction exclusion only; fixed full generator, time-dependent forms and native admission remain UNDETERMINED.",
               "prior_result": {
                 "status": "accepted_internal_T1",
-                "actual_delta": "RULED OUT common positive conserved metric on owned rank768 N6/C4(T45) quotient: C has a rank256 positive-square subspace C\u00b2=1/8. No solver; physical native positivity UNDETERMINED.",
+                "actual_delta": "ESTABLISHED shared original F detects C real-square obstruction surjectively on S128; RULED OUT invisible-null common-positive quotient retaining arbitrary original views. Restricted/native domains UNDETERMINED.",
                 "evidence": [
-                  "explorations/conditional-build/lc-merge-positive-2026-12-19.md",
-                  "lab/process/lc-merge-positive-certificates.json"
+                  "explorations/conditional-build/lc-merge-visibility-2026-12-20.md",
+                  "lab/process/lc-merge-visibility-certificates.json"
                 ],
-                "remaining_runs": 16,
+                "remaining_runs": 15,
                 "new_action_variants_this_run": 0,
                 "guessed_action_variants": 0,
-                "bet_wide_verdict": "No original instantaneous merge/composition kill; common-dynamics positive requirement fails on this pair only.",
-                "last_run_date": "2026-12-19",
+                "bet_wide_verdict": "Original instantaneous merge/composition criterion unchanged; no bet-wide kill.",
+                "last_run_date": "2026-12-20",
                 "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-                "next": "Stop common-positive searches on this rank768 pair. A further native test needs an actual same-action on-shell generator/readout/current/domain or changed owned discriminator; no norm tuning. Ordinary B416 resumes.",
+                "next": "No invisible-null quotient or common-form repeats. Need authenticated changed operator/domain discriminator retaining stated view content. Ordinary B424 resumes native U01.",
                 "source_bridge": {
                   "status": "conditional",
-                  "reason": "Frozen off-shell principal plus one connection variation; no full native on-shell operator/domain."
+                  "reason": "Frozen coefficient pair, not same-action physical history/domain/current."
                 },
-                "kill_review": "Exact common-dynamics exclusion does not establish a forced negative direction in the original instantaneous merge or staged/direct incompatibility. Original bet criterion and active status retained.",
+                "kill_review": "Only arbitrary-amplitude view-preserving positive common quotient excluded; restricted admitted states and original merge criterion unchanged.",
                 "prior_result": {
                   "status": "accepted_internal_T1",
-                  "actual_delta": "RULED OUT fixed512 predictive quotient closure under nonzero owned C4(T45); ESTABLISHED exact minimal common N6/C extension768,256 additional complex coordinates.",
+                  "actual_delta": "RULED OUT common positive conserved metric on owned rank768 N6/C4(T45) quotient: C has a rank256 positive-square subspace C\u00b2=1/8. No solver; physical native positivity UNDETERMINED.",
                   "evidence": [
-                    "explorations/conditional-build/lc-connection-merge-2026-12-17.md",
-                    "lab/process/lc-connection-merge-certificates.json"
+                    "explorations/conditional-build/lc-merge-positive-2026-12-19.md",
+                    "lab/process/lc-merge-positive-certificates.json"
                   ],
-                  "remaining_runs": 17,
+                  "remaining_runs": 16,
                   "new_action_variants_this_run": 0,
                   "guessed_action_variants": 0,
-                  "bet_wide_verdict": "No bet-wide kill; existing principal-only and instantaneous merge results preserved. Common coefficient pair only, no full D2 domain.",
-                  "last_run_date": "2026-12-17",
+                  "bet_wide_verdict": "No original instantaneous merge/composition kill; common-dynamics positive requirement fails on this pair only.",
+                  "last_run_date": "2026-12-19",
                   "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-                  "next": "Authenticate which connection responses are admitted by same-action solution/domain and whether the corresponding current descends. Reuse six-view certificate; no norm variants or connection census. Ordinary B404 next; Joint Witness18 remaining leads next LC.",
+                  "next": "Stop common-positive searches on this rank768 pair. A further native test needs an actual same-action on-shell generator/readout/current/domain or changed owned discriminator; no norm tuning. Ordinary B416 resumes.",
                   "source_bridge": {
                     "status": "conditional",
-                    "reason": "Owned action connection vertex but frozen off-shell coefficient control, not a global solution, physical domain/current or observer law."
+                    "reason": "Frozen off-shell principal plus one connection variation; no full native on-shell operator/domain."
                   },
-                  "kill_review": "Fixed readout continuation fails, not the original positive-completion claim or whole bet. Minimality is common N6/C closure, not each isolated lambda.",
+                  "kill_review": "Exact common-dynamics exclusion does not establish a forced negative direction in the original instantaneous merge or staged/direct incompatibility. Original bet criterion and active status retained.",
                   "prior_result": {
-                    "status": "accepted_internal_T2",
-                    "actual_delta": "ESTABLISHED a positive conserved metric family on owned frozen N6 predictive quotient with unchanged original minimum-quotient view norms; nonunique and auxiliary only.",
+                    "status": "accepted_internal_T1",
+                    "actual_delta": "RULED OUT fixed512 predictive quotient closure under nonzero owned C4(T45); ESTABLISHED exact minimal common N6/C extension768,256 additional complex coordinates.",
                     "evidence": [
-                      "explorations/conditional-build/lc-conserved-merge-2026-12-16.md",
-                      "lab/process/lc-conserved-merge-certificates.json"
+                      "explorations/conditional-build/lc-connection-merge-2026-12-17.md",
+                      "lab/process/lc-connection-merge-certificates.json"
                     ],
-                    "remaining_runs": 18,
+                    "remaining_runs": 17,
                     "new_action_variants_this_run": 0,
                     "guessed_action_variants": 0,
-                    "bet_wide_verdict": "No bet-wide kill or completed physical merge; instantaneous and predictive operations remain distinct.",
-                    "last_run_date": "2026-12-16",
+                    "bet_wide_verdict": "No bet-wide kill; existing principal-only and instantaneous merge results preserved. Common coefficient pair only, no full D2 domain.",
+                    "last_run_date": "2026-12-17",
                     "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-                    "next": "Same-construction lower-term/domain/current bridge; no auxiliary norm variants. Ordinary B396 next. Joint Witness19 remaining leads next LC if unchanged.",
+                    "next": "Authenticate which connection responses are admitted by same-action solution/domain and whether the corresponding current descends. Reuse six-view certificate; no norm variants or connection census. Ordinary B404 next; Joint Witness18 remaining leads next LC.",
                     "source_bridge": {
                       "status": "conditional",
-                      "reason": "Frozen principal-only finite Fourier matrix; no globally invariant D2 sector or action-derived physical domain/current."
+                      "reason": "Owned action connection vertex but frozen off-shell coefficient control, not a global solution, physical domain/current or observer law."
                     },
-                    "kill_review": "Fixed-norm conserved compatibility established on declared quotient; no physical state or bet-wide kill.",
+                    "kill_review": "Fixed readout continuation fails, not the original positive-completion claim or whole bet. Minimality is common N6/C closure, not each isolated lambda.",
                     "prior_result": {
                       "status": "accepted_internal_T2",
-                      "actual_delta": "ESTABLISHED exact frozen N6 predictive quotient512 and natural FN6 extension:128 additional complex coordinates beyond O; no physical positive/current classification.",
+                      "actual_delta": "ESTABLISHED a positive conserved metric family on owned frozen N6 predictive quotient with unchanged original minimum-quotient view norms; nonunique and auxiliary only.",
                       "evidence": [
-                        "explorations/conditional-build/lc-predictive-merge-2026-12-16.md",
-                        "lab/process/lc-predictive-merge-certificates.json"
+                        "explorations/conditional-build/lc-conserved-merge-2026-12-16.md",
+                        "lab/process/lc-conserved-merge-certificates.json"
                       ],
-                      "remaining_runs": 19,
+                      "remaining_runs": 18,
                       "new_action_variants_this_run": 0,
                       "guessed_action_variants": 0,
                       "bet_wide_verdict": "No bet-wide kill or completed physical merge; instantaneous and predictive operations remain distinct.",
                       "last_run_date": "2026-12-16",
                       "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-                      "next": "Test conserved positive form on the exact closed four-view flow with previously supplied view norms fixed; preregister compatibility first, no norm fitting or direction census. Ordinary B392 resumes.",
+                      "next": "Same-construction lower-term/domain/current bridge; no auxiliary norm variants. Ordinary B396 next. Joint Witness19 remaining leads next LC if unchanged.",
                       "source_bridge": {
                         "status": "conditional",
                         "reason": "Frozen principal-only finite Fourier matrix; no globally invariant D2 sector or action-derived physical domain/current."
                       },
-                      "kill_review": "Exact predictive closure holds in its class. Original positive extension/composition kill criteria unchanged; no physical positivity implication.",
+                      "kill_review": "Fixed-norm conserved compatibility established on declared quotient; no physical state or bet-wide kill.",
                       "prior_result": {
-                        "status": "accepted_internal_T1",
-                        "actual_delta": "ESTABLISHED exact five-plane principal descent locus and affine constant-lower extension; RULED OUT nonzero Lebesgue-L2 support-only autonomous quotient with arbitrary amplitudes in frozen reference class.",
+                        "status": "accepted_internal_T2",
+                        "actual_delta": "ESTABLISHED exact frozen N6 predictive quotient512 and natural FN6 extension:128 additional complex coordinates beyond O; no physical positive/current classification.",
                         "evidence": [
-                          "explorations/conditional-build/lc-support-descent-2026-12-15.md",
-                          "lab/process/lc-support-descent-certificates.json"
+                          "explorations/conditional-build/lc-predictive-merge-2026-12-16.md",
+                          "lab/process/lc-predictive-merge-certificates.json"
                         ],
-                        "remaining_runs": 20,
+                        "remaining_runs": 19,
                         "new_action_variants_this_run": 0,
                         "guessed_action_variants": 0,
-                        "bet_wide_verdict": "No bet-wide kill; instantaneous positive merge and nonautonomous views unaffected.",
-                        "last_run_date": "2026-12-15",
+                        "bet_wide_verdict": "No bet-wide kill or completed physical merge; instantaneous and predictive operations remain distinct.",
+                        "last_run_date": "2026-12-16",
                         "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-                        "next": "No more momentum-only inequalities or K variants for this frozen autonomous quotient. Need an action-compatible amplitude admission or dynamic readout/current bridge; ordinary B384 resumes.",
+                        "next": "Test conserved positive form on the exact closed four-view flow with previously supplied view norms fixed; preregister compatibility first, no norm fitting or direction census. Ordinary B392 resumes.",
                         "source_bridge": {
                           "status": "conditional",
-                          "reason": "Frozen reference D2 matter matrices; no native global domain or physical-autonomy requirement."
+                          "reason": "Frozen principal-only finite Fourier matrix; no globally invariant D2 sector or action-derived physical domain/current."
                         },
-                        "kill_review": "Scoped support-only autonomous interpretation fails; original instantaneous merge/composition criterion unchanged.",
+                        "kill_review": "Exact predictive closure holds in its class. Original positive extension/composition kill criteria unchanged; no physical positivity implication.",
                         "prior_result": {
-                          "status": "accepted_internal_T2",
-                          "actual_delta": "ESTABLISHED exact joint-readout principal defects: zero1-5, nonzero6-13, explicit hidden128-spinor response and local analytic-jet transfer; physical merge remains UNDETERMINED.",
+                          "status": "accepted_internal_T1",
+                          "actual_delta": "ESTABLISHED exact five-plane principal descent locus and affine constant-lower extension; RULED OUT nonzero Lebesgue-L2 support-only autonomous quotient with arbitrary amplitudes in frozen reference class.",
                           "evidence": [
-                            "explorations/conditional-build/lc-view-jets-2026-12-14.md",
-                            "lab/process/lc-view-jets-certificates.json"
+                            "explorations/conditional-build/lc-support-descent-2026-12-15.md",
+                            "lab/process/lc-support-descent-certificates.json"
                           ],
-                          "remaining_runs": 21,
+                          "remaining_runs": 20,
                           "new_action_variants_this_run": 0,
                           "guessed_action_variants": 0,
-                          "bet_wide_verdict": "ESTABLISHED native quotient principal diagnostic only; no physical observer autonomy demanded.",
-                          "last_run_date": "2026-12-14",
+                          "bet_wide_verdict": "No bet-wide kill; instantaneous positive merge and nonautonomous views unaffected.",
+                          "last_run_date": "2026-12-15",
                           "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-                          "next": "No further K variants or unmotivated hull census. Need admitted-domain or dynamic-readout/current bridge; ordinary B resumes and reconciles independently published cone work.",
+                          "next": "No more momentum-only inequalities or K variants for this frozen autonomous quotient. Need an action-compatible amplitude admission or dynamic readout/current bridge; ordinary B384 resumes.",
                           "source_bridge": {
                             "status": "conditional",
-                            "reason": "Same fixed-background D2 matter principal map, not a selected physical observer or full coupled system."
+                            "reason": "Frozen reference D2 matter matrices; no native global domain or physical-autonomy requirement."
                           },
-                          "kill_review": "Original instantaneous completion/composition criterion unchanged; added autonomous interpretation has a hidden derivative defect, not a bet-wide physical kill.",
+                          "kill_review": "Scoped support-only autonomous interpretation fails; original instantaneous merge/composition criterion unchanged.",
                           "prior_result": {
                             "status": "accepted_internal_T2",
-                            "actual_delta": "ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q\u00b1, common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer UNDETERMINED.",
+                            "actual_delta": "ESTABLISHED exact joint-readout principal defects: zero1-5, nonzero6-13, explicit hidden128-spinor response and local analytic-jet transfer; physical merge remains UNDETERMINED.",
                             "evidence": [
-                              "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
-                              "lab/process/lc-quotient-merge-certificates.json"
+                              "explorations/conditional-build/lc-view-jets-2026-12-14.md",
+                              "lab/process/lc-view-jets-certificates.json"
                             ],
-                            "remaining_runs": 22,
+                            "remaining_runs": 21,
                             "new_action_variants_this_run": 0,
                             "guessed_action_variants": 0,
-                            "bet_wide_verdict": "ESTABLISHED auxiliary coefficient quotient classification only; native physical merge UNDETERMINED",
+                            "bet_wide_verdict": "ESTABLISHED native quotient principal diagnostic only; no physical observer autonomy demanded.",
                             "last_run_date": "2026-12-14",
                             "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
-                            "next": "Finite quotient family complete. Do not vary K for another slot. Further test needs action-derived current/domain or same-construction dynamics that adds a discriminating constraint. Ordinary B364; JOINT-WITNESS23 remaining.",
+                            "next": "No further K variants or unmotivated hull census. Need admitted-domain or dynamic-readout/current bridge; ordinary B resumes and reconciles independently published cone work.",
                             "source_bridge": {
                               "status": "conditional",
-                              "reason": "Owned q\u00b1/O adapter; supplied unit norms/minimum interpretation not a physical state/current/domain."
+                              "reason": "Same fixed-background D2 matter principal map, not a selected physical observer or full coupled system."
                             },
-                            "kill_review": "Classification established; no original bet kill or automatic closure. Existing unchanged-current obstruction reused at original scope.",
+                            "kill_review": "Original instantaneous completion/composition criterion unchanged; added autonomous interpretation has a hidden derivative defect, not a bet-wide physical kill.",
                             "prior_result": {
                               "status": "accepted_internal_T2",
-                              "actual_delta": "ESTABLISHED finite free-merge contraction classification, full-relation radical descent and staged feasible-set composition. Native physical merge/current adapter UNDETERMINED.",
+                              "actual_delta": "ESTABLISHED complete auxiliary positive minimum-quotient metric family on owned q\u00b1, common-pullback rank bound and switch-invariant nonuniqueness; physical state/current/domain transfer UNDETERMINED.",
                               "evidence": [
-                                "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
-                                "lab/process/lc-positive-merge-certificates.json"
+                                "explorations/conditional-build/lc-quotient-merge-2026-12-14.md",
+                                "lab/process/lc-quotient-merge-certificates.json"
                               ],
-                              "remaining_runs": 23,
+                              "remaining_runs": 22,
                               "new_action_variants_this_run": 0,
                               "guessed_action_variants": 0,
-                              "bet_wide_verdict": "ESTABLISHED finite algebraic classification only; native physical merge UNDETERMINED",
-                              "last_run_date": "2026-12-13",
-                              "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed into lane B",
-                              "next": "Finite algebraic completion subtest complete; no more correlation triangles. Further test requires a named view-to-common-space relation or dynamics/current adapter. Ordinary B resumes352; TWO-SHEET-FERMION retains24.",
+                              "bet_wide_verdict": "ESTABLISHED auxiliary coefficient quotient classification only; native physical merge UNDETERMINED",
+                              "last_run_date": "2026-12-14",
+                              "scientific_matrix_or_ledger_effect": "none; SPECULATIVE LC not absorbed",
+                              "next": "Finite quotient family complete. Do not vary K for another slot. Further test needs action-derived current/domain or same-construction dynamics that adds a discriminating constraint. Ordinary B364; JOINT-WITNESS23 remaining.",
                               "source_bridge": {
                                 "status": "conditional",
-                                "reason": "No native physical restriction embeddings, full relation kernel and dynamics/current-preserving adapter."
+                                "reason": "Owned q\u00b1/O adapter; supplied unit norms/minimum interpretation not a physical state/current/domain."
                               },
-                              "kill_review": "Previously owned negative controls reused; the tested classification and set-valued composition hold. No new native or bet-wide kill and no automatic closure from an inherited control."
+                              "kill_review": "Classification established; no original bet kill or automatic closure. Existing unchanged-current obstruction reused at original scope.",
+                              "prior_result": {
+                                "status": "accepted_internal_T2",
+                                "actual_delta": "ESTABLISHED finite free-merge contraction classification, full-relation radical descent and staged feasible-set composition. Native physical merge/current adapter UNDETERMINED.",
+                                "evidence": [
+                                  "explorations/conditional-build/lc-positive-merge-2026-12-13.md",
+                                  "lab/process/lc-positive-merge-certificates.json"
+                                ],
+                                "remaining_runs": 23,
+                                "new_action_variants_this_run": 0,
+                                "guessed_action_variants": 0,
+                                "bet_wide_verdict": "ESTABLISHED finite algebraic classification only; native physical merge UNDETERMINED",
+                                "last_run_date": "2026-12-13",
+                                "scientific_matrix_or_ledger_effect": "none; SPECULATIVE comparator not absorbed into lane B",
+                                "next": "Finite algebraic completion subtest complete; no more correlation triangles. Further test requires a named view-to-common-space relation or dynamics/current adapter. Ordinary B resumes352; TWO-SHEET-FERMION retains24.",
+                                "source_bridge": {
+                                  "status": "conditional",
+                                  "reason": "No native physical restriction embeddings, full relation kernel and dynamics/current-preserving adapter."
+                                },
+                                "kill_review": "Previously owned negative controls reused; the tested classification and set-valued composition hold. No new native or bet-wide kill and no automatic closure from an inherited control."
+                              }
                             }
                           }
                         }

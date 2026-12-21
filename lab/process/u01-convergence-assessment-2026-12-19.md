@@ -287,3 +287,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December21 B450 update
 
 [Cubic metric compatibility](../../explorations/conditional-build/d2-cubic-compatibility-2026-12-21.md): ESTABLISHED nonconstant real actual connection families with all ten integrated metric equations vanishing through cubic order on one common ordinary regulator. Existing homogeneous responses remove six components at each cubic frequency; circle-equivariant topology supplies a simultaneous amplitude zero for the remaining constraints. This closes a finite-order sufficient-family subgate, not exact coupled realization or all-order constraint preservation. Eight full obligations remain, zero top-level additions/closures. Next requires higher-order correction control or a genuine obstruction; finite-order amplitude existence does not establish convergence. E1 remains unspent and not attemptable on this evidence; U03 deferred. Counter451, LB294, bets unchanged; LC451 due next.
+
+### December21 LC451 cadence update
+
+Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map-2026-12-21.md) supplies an explicit positive frozen-coefficient quotient with visible original-data loss. It is not a native action/domain bridge and changes no U01 obligation. Eight remain open; B450 cubic compatibility remains the latest native result. Ordinary B452 resumes higher-order correction control; U03 deferred and E1 unspent. Counter452, LB294 unchanged, Merge13/24, Joint12/24; LC455 Joint leads if unchanged.
