@@ -1,0 +1,144 @@
+{
+  "id": "d2-quadratic-amplitudes-2026-12-21",
+  "checks": [
+    "real-completed square has exactly three output characters",
+    "positive harmonic is holomorphic in positive amplitude",
+    "zero harmonic carries conjugate dependence",
+    "mixed real-completed pair positive harmonic",
+    "mixed real-completed pair zero harmonic",
+    "negative harmonic conjugates positive",
+    "zero character has zero base derivative",
+    "double character derivative keeps frequency",
+    "distinct nonzero k separates positive and negative modes",
+    "homogeneous quadratic scales exactly",
+    "positive harmonic independent of conjugate symbols",
+    "linear zero-jet response preserves quadratic amplitude",
+    "zero-jet response at double character",
+    "response is quadratic rather than sesquilinear",
+    "complex isotropic witness for sum of squares",
+    "same witness is not Hermitian null",
+    "real sum of squares may have only origin",
+    "first-order complex kernel dimension bound",
+    "affine quadratic zero cone lower dimension",
+    "projective lower dimension",
+    "real parameter count",
+    "dimension theorem survives smaller metric rank",
+    "isotropic cone not generally closed under addition",
+    "quadratic differential vanishes at origin",
+    "registered native component is e0 gamma0",
+    "native symmetric component",
+    "native rank matches owned certificate",
+    "independent exact root counts agree with congruence inertia",
+    "native source component indefinite",
+    "single source component has three-dimensional radical",
+    "inertia does not furnish a positive Hermitian certificate"
+  ],
+  "check_count": 31,
+  "kernel_dimension_lower_bound": 23,
+  "affine_zero_cone_dimension_lower_bound": 13,
+  "projective_dimension_lower_bound": 12,
+  "native_component": [
+    0,
+    1
+  ],
+  "native_component_inertia_positive_negative_zero": [
+    17,
+    13,
+    3
+  ],
+  "congruence_pivots": [
+    [
+      "-2112"
+    ],
+    [
+      "6336"
+    ],
+    [
+      "6336"
+    ],
+    [
+      "-96"
+    ],
+    [
+      "896"
+    ],
+    [
+      "-2688"
+    ],
+    [
+      "-2688"
+    ],
+    [
+      "96"
+    ],
+    [
+      "-896"
+    ],
+    [
+      "2688"
+    ],
+    [
+      "2688"
+    ],
+    [
+      "480"
+    ],
+    [
+      "-672"
+    ],
+    [
+      "960"
+    ],
+    [
+      "960"
+    ],
+    [
+      "-320"
+    ],
+    [
+      "480"
+    ],
+    [
+      "-192"
+    ],
+    [
+      "576"
+    ],
+    [
+      "576"
+    ],
+    [
+      "-3456"
+    ],
+    [
+      "-3456"
+    ],
+    [
+      "1152"
+    ],
+    [
+      "192"
+    ],
+    [
+      "-576"
+    ],
+    [
+      "-576"
+    ],
+    [
+      "3456"
+    ],
+    [
+      "3456"
+    ],
+    [
+      "-1152"
+    ],
+    [
+      "1760"
+    ]
+  ],
+  "source_certificate_sha256": "a62d256eaa2b358ed1a6336463c3dfbb5dd42605feeda95a1c2c0895d5147fe3",
+  "outcome": "ESTABLISHED sufficient one-frequency second-order compatibility; full nonlinear metric realization UNDETERMINED",
+  "limits": "No evaluated native quadratic coefficients, explicit amplitude, nonzero self-interaction guarantee, two-clock solution, all-order metric theorem or physical admission."
+}

@@ -1670,6 +1670,20 @@
       "test_granularity": "one preregistered nonlinear coupled metric compatibility attempt; exact source and zero-output partial result, full cancellation unresolved",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-quadratic-amplitudes-2026-12-21",
+      "source": "explorations/conditional-build/d2-quadratic-amplitudes-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-quadratic-amplitudes-2026-12-21"
+      ],
+      "recorded_expected_delta": "Do nonzero one-frequency real tangent amplitudes exist whose actual nonlinear connection family satisfies all ten integrated metric rows through second order on a common regulator?",
+      "recorded_actual_delta": "ESTABLISHED nonconstant real one-frequency actual connection families with all ten integrated metric rows vanishing through second order; exact nonlinear coupled realization remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered sufficient-family second-order compatibility theorem; not all amplitudes or exact nonlinear coupled solutions",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2735,6 +2749,12 @@
       "description": "Can the actual nonlinear connection correction satisfy the second-order integrated metric row on one common fixed regulator, using available homogeneous/metric response freedom?",
       "reported_attempt_ids": [
         "d2-metric-quadratic-2026-12-21"
+      ]
+    },
+    "d2-quadratic-amplitudes-2026-12-21": {
+      "description": "Do nonzero one-frequency real tangent amplitudes exist whose actual nonlinear connection family satisfies all ten integrated metric rows through second order on a common regulator?",
+      "reported_attempt_ids": [
+        "d2-quadratic-amplitudes-2026-12-21"
       ]
     }
   },
@@ -11670,6 +11690,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Same D2 zero-matter real small-h branch, constant basic eta at first order, analytic connection tangents including B442 interacting pair, original weak primitive metric variation and fixed compact local regulator inside a common analytic germ."
+      }
+    },
+    {
+      "id": "d2-quadratic-amplitudes-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-quadratic-amplitudes-2026-12-21",
+      "attempt_id": "d2-quadratic-amplitudes-2026-12-21",
+      "source": "lab/process/d2-quadratic-amplitudes-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T20:34:25.018802+00:00",
+      "registered_at": "2026-12-21T20:34:25.018802+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0698,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-quadratic-amplitudes-2026-12-21.md",
+      "statement": "Do nonzero one-frequency real tangent amplitudes exist whose actual nonlinear connection family satisfies all ten integrated metric rows through second order on a common regulator?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.03,
+          "UNDETERMINED": 0.17
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do nonzero one-frequency real tangent amplitudes exist whose actual nonlinear connection family satisfies all ten integrated metric rows through second order on a common regulator?",
+        "provenance": {
+          "type": "Readiness-informed structural route and specialist check, not blind discovery. Primary height theorem verified; no new exact source inertia or controls performed. Published 8fe3d9e14 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-quadratic-amplitudes-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same zero-matter D2 small-h real branch, constant basic metric, one nonzero timelike base frequency from B437 full real response carrier, conjugate completion, fibre-only analytic Cauchy surface, fixed ordinary compact local regulator."
       }
     }
   ],
