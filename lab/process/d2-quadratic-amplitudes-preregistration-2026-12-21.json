@@ -1,0 +1,51 @@
+{
+  "id": "d2-quadratic-amplitudes-2026-12-21",
+  "registered_at": "2026-12-21T20:34:25.018802+00:00",
+  "basis_revision": "ba7e2ceb6c95e2abb11e47fc5b6d2d96e4a9e9a7",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Do nonzero one-frequency real tangent amplitudes exist whose actual nonlinear connection family satisfies all ten integrated metric rows through second order on a common regulator?",
+  "class_covered": "Same zero-matter D2 small-h real branch, constant basic metric, one nonzero timelike base frequency from B437 full real response carrier, conjugate completion, fibre-only analytic Cauchy surface, fixed ordinary compact local regulator.",
+  "criteria": {
+    "ESTABLISHED": "Prove common domain, character-preserving forced solver, holomorphic ten-quadric metric residual on a complex tangent kernel of dimension at least23, nonzero common zeros and real nonconstant families with metric residual O(tau^3).",
+    "RULED OUT": "Exact failure of this declared sufficient-family construction, with native review before any kill claim.",
+    "UNDETERMINED": "Any required native analytic, character, algebraic or real-completion bridge remains unproved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.17
+  },
+  "forecast_disclosure": "Readiness-informed structural route and specialist check, not blind discovery. Primary height theorem verified; no new exact source inertia or controls performed.",
+  "route": [
+    "Use full33 complex mode family and conjugates in66-real-parameter B446 CK before choosing V",
+    "Impose actual Q(V,k) kernel of codimension at most10",
+    "Use zero auxiliary jets and fibre-only normal to prove character preservation",
+    "Separate +2k holomorphic quadrics, zero output, conjugate -2k",
+    "Apply Krull height and scale nonzero amplitude into analytic neighborhood"
+  ],
+  "optional_source_test": "Compute exact inertia of the already catalogued first rank30 component. It is only a source-null diagnostic; no N(v,v) nonzero claim without a valid additional containment/positivity bridge.",
+  "controls": [
+    "character addition and real conjugation",
+    "quadratic homogeneity and linear right-solver dependence",
+    "complex versus real homogeneous zero countercontrol",
+    "dimension counts and projective scaling",
+    "exact source component reconstruction and congruence inertia if feasible"
+  ],
+  "cap_grouped_controls": 70,
+  "kill_condition": "No full U01 or state-domain kill. All-order metric preservation and the distinct-clock spacelike interaction remain separate.",
+  "selection": "B449 native L1/L2 sufficient-family theorem; LC451 precedence unchanged; U03 deferred, E1 unspent.",
+  "limits": [
+    "No claim all compatible tangents extend",
+    "No guaranteed nonzero self-interaction or explicit selected amplitudes without further proof",
+    "O(tau^3) metric residual is not an exact nonlinear coupled solution",
+    "No uniform h radius, numerical h1/12 threshold, physical state/domain, or changed action"
+  ],
+  "reuse": [
+    "d2-clock-compatibility-2026-12-21",
+    "d2-quadratic-source-2026-12-21",
+    "d2-right-multiplier-2026-12-21",
+    "d2-metric-quadratic-2026-12-21"
+  ],
+  "literature": "Stacks Project Lemma10.60.12, https://stacks.math.columbia.edu/tag/00KD"
+}
