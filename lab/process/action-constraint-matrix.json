@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 294,
+      "runs": 295,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 452,
+    "count": 453,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10756,5 +10756,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED explicit rank256 positive invariant quotient with kernel512, native right inverse and factorization through original joint readout. Original-view information is lost; native physical transfer UNDETERMINED.",
     "effect": "SPECULATIVE frozen comparator only; no scientific cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap or priority change. No lane-B absorption."
+  },
+  "d2_higher_compatibility_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED nonconstant real one-frequency actual connection families with all ten integrated metric rows vanishing through fourth order; exact nonlinear coupled realization remains UNDETERMINED.",
+    "effect": "Sufficient-family fourth-order compatibility, not full nonlinear coupled realization. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }

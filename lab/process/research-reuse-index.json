@@ -13098,6 +13098,46 @@
           "owner_ref": "explorations/conditional-build/lc-merge-map-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-higher-compatibility-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "tested_statement": "ESTABLISHED nonconstant real one-frequency actual connection families with all ten integrated metric rows vanishing through fourth order; exact nonlinear coupled realization remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-higher-compatibility",
+        "carrier": "Native real primary-minus connection fields and basic metric tests on a fixed local product regulator",
+        "convention": "Complexification of real coefficient equations, character-preserving right solver, coefficients through tau fourth, original weak integrated metric rows",
+        "class": "Same D2 zero-matter sufficiently-small-h branch, constant basic eta, suitable single imaginary clock frequency/conjugate, finite harmonic family, fibre-only CK surface and fixed ordinary compact local regulator.",
+        "premises": [
+          "d2-clock-feedback-2026-12-21",
+          "d2-right-multiplier-2026-12-21",
+          "d2-metric-quadratic-2026-12-21",
+          "d2-quadratic-amplitudes-2026-12-21",
+          "d2-cubic-compatibility-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-higher-compatibility-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_higher_compatibility_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Recursive off-locus native homogeneous repair; at order4 circle target dimension20 is below the kernel lower bound23. Actual connection solutions have metric residual O(tau fifth). At order5 target dimension32 exceeds the guaranteed lower bound; this is not a no-go or convergence proof.",
+      "owner_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Controlled right inverse for integrated metric response on actual connection solutions; exact coupled realization and distinct-clock response remain open",
+          "owner_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,140 @@
+{
+  "id": "d2-higher-compatibility-2026-12-21",
+  "checks": [
+    "independent fourth metric coefficient decomposition",
+    "all three ordered direct cubic positions retained",
+    "no direct quartic metric vertex",
+    "quadratic w w coefficient appears once",
+    "fourth connection source full polarization plus square",
+    "mass fourth term keeps ordered cross and square",
+    "omitting square detected",
+    "omitting cubic cross detected",
+    "all differentiated-test orders kill zero output",
+    "adding zeroth test term destroys zero-channel identity",
+    "nonzero output is not killed generically",
+    "support stays bounded by order",
+    "support parity equals order",
+    "zero appears exactly at even order",
+    "fourth positive harmonics are two and four",
+    "fifth positive harmonics are one three five",
+    "all allowed bidegrees have correct real degree and phase weight",
+    "native-image model repair defined for every residual",
+    "projected residual retains exactly quotient",
+    "image correction does not change quotient",
+    "repair need not vanish off zero locus",
+    "second repair enters linearly at own order",
+    "third repair uses prior second repair",
+    "fourth repair retains all previous effects",
+    "fourth repair does not change earlier coefficients",
+    "second seed reused at fourth order consistently",
+    "closed counting formula",
+    "fourth-order target count",
+    "fifth-order lower-bound guarantee absent",
+    "larger actual kernel could restore fifth-order inequality",
+    "finite count is not an all-order bound",
+    "twenty strictly positive weights",
+    "Euler factor nonzero at one",
+    "Euler vanishing order twenty less than kernel dimension",
+    "zero-weight countercontrol invalidates obstruction",
+    "joint fourth-order parameter budget",
+    "finite-order remainder can be genuinely nonzero"
+  ],
+  "check_count": 37,
+  "harmonics": {
+    "1": [
+      -1,
+      1
+    ],
+    "2": [
+      -2,
+      0,
+      2
+    ],
+    "3": [
+      -3,
+      -1,
+      1,
+      3
+    ],
+    "4": [
+      -4,
+      -2,
+      0,
+      2,
+      4
+    ],
+    "5": [
+      -5,
+      -3,
+      -1,
+      1,
+      3,
+      5
+    ],
+    "6": [
+      -6,
+      -4,
+      -2,
+      0,
+      2,
+      4,
+      6
+    ],
+    "7": [
+      -7,
+      -5,
+      -3,
+      -1,
+      1,
+      3,
+      5,
+      7
+    ],
+    "8": [
+      -8,
+      -6,
+      -4,
+      -2,
+      0,
+      2,
+      4,
+      6,
+      8
+    ]
+  },
+  "target_dimensions": {
+    "2": 4,
+    "3": 12,
+    "4": 20,
+    "5": 32,
+    "6": 44,
+    "7": 60,
+    "8": 76
+  },
+  "fourth_order_weights": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    4,
+    4
+  ],
+  "kernel_dimension_lower_bound": 23,
+  "parameter_real_dimension": 114,
+  "outcome": "ESTABLISHED recursive finite-order criterion and fourth-order sufficient family; full coupled realization UNDETERMINED",
+  "limits": "No native coefficient evaluation, all-order amplitude, common infinite-order domain, interaction guarantee, numerical h threshold or convergence proof."
+}

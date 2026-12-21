@@ -1712,6 +1712,20 @@
       "test_granularity": "one fixed96-coefficient intertwiner test with exact native rank/kernel and readout authentication",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-higher-compatibility-2026-12-21",
+      "source": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-higher-compatibility-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does recursive native homogeneous repair yield nonconstant real actual connection families satisfying all integrated metric equations through fourth order, and what is the precise sufficiency ceiling of the present amplitude-dimension argument?",
+      "recorded_actual_delta": "ESTABLISHED nonconstant real one-frequency actual connection families with all ten integrated metric rows vanishing through fourth order; exact nonlinear coupled realization remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered sufficient-family fourth-order compatibility theorem; not all amplitudes or exact nonlinear coupled solutions",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2795,6 +2809,12 @@
       "description": "Can an explicit nonzero intertwiner from the unchanged six-S128 coefficient module to the owned positive simple pair be constructed in the fixed even-Clifford coefficient algebra, with authenticated image, kernel and readout scope?",
       "reported_attempt_ids": [
         "lc-merge-map-2026-12-21"
+      ]
+    },
+    "d2-higher-compatibility-2026-12-21": {
+      "description": "Does recursive native homogeneous repair yield nonconstant real actual connection families satisfying all integrated metric equations through fourth order, and what is the precise sufficiency ceiling of the present amplitude-dimension argument?",
+      "reported_attempt_ids": [
+        "d2-higher-compatibility-2026-12-21"
       ]
     }
   },
@@ -11838,6 +11858,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE frozen natural N6/C4(T45), six complex S128 coordinates, 2x6 intertwiners over the eight even blades on indices0,4,5,6; auxiliary target n,c and diag(1,2) fixed from LC443."
+      }
+    },
+    {
+      "id": "d2-higher-compatibility-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-higher-compatibility-2026-12-21",
+      "attempt_id": "d2-higher-compatibility-2026-12-21",
+      "source": "lab/process/d2-higher-compatibility-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T21:11:03.108252+00:00",
+      "registered_at": "2026-12-21T21:11:03.108252+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1688,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-higher-compatibility-2026-12-21.md",
+      "statement": "Does recursive native homogeneous repair yield nonconstant real actual connection families satisfying all integrated metric equations through fourth order, and what is the precise sufficiency ceiling of the present amplitude-dimension argument?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.28
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does recursive native homogeneous repair yield nonconstant real actual connection families satisfying all integrated metric equations through fourth order, and what is the precise sufficiency ceiling of the present amplitude-dimension argument?",
+        "provenance": {
+          "type": "Readiness-informed extension of reviewed B450 topology and native rank; no new recurrence/source controls executed. Published 6fa7ae3e8 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-higher-compatibility-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same D2 zero-matter sufficiently-small-h branch, constant basic eta, suitable single imaginary clock frequency/conjugate, finite harmonic family, fibre-only CK surface and fixed ordinary compact local regulator."
       }
     }
   ],
