@@ -1,0 +1,47 @@
+{
+  "id": "d2-metric-quadratic-2026-12-21",
+  "registered_at": "2026-12-21T20:21:09.999531+00:00",
+  "basis_revision": "2122766d24ad6f3147078605ec3f517a9daeb155",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the actual nonlinear connection correction satisfy the second-order integrated metric row on one common fixed regulator, using available homogeneous/metric response freedom?",
+  "class_covered": "Same D2 zero-matter real small-h branch, constant basic eta at first order, analytic connection tangents including B442 interacting pair, original weak primitive metric variation and fixed compact local regulator inside a common analytic germ.",
+  "criteria": {
+    "ESTABLISHED": "Prove actual second-order metric compatibility for a non-base-independent interacting tangent family, with all ten rows and common domain retained. Exact source formula or rank six alone is insufficient.",
+    "RULED OUT": "Exact nonzero residual outside the full declared correction image excludes that scoped family only, requiring Tier1 review before kill acceptance.",
+    "UNDETERMINED": "Source extracted or controls pass but actual integrated residual, full correction image or common-domain compatibility not proved; retain partial results without cancellation claim."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.25,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.7
+  },
+  "forecast_disclosure": "Readiness-informed from B436-B446 and original weak action; no new exact coefficient or native residual calculation yet. Prior Ward cap and rank-six limitation verified.",
+  "source_recipe": "Extract epsilon squared of delta_g L at Tstar+epsilon v+epsilon squared w, separating linear H_gT w from quadratic v source. Theta_a, S_a and b_a retained; compare independent free-word coefficient extraction.",
+  "controls": [
+    "ordered quadratic metric source versus independent direct action variation",
+    "polarized two-tangent source and epsilon normalization",
+    "Hodge mass variation and reference-connection omission controls",
+    "zero-base-frequency stationary control without claiming dynamic cancellation",
+    "actual response-image criterion including fixed-regulator Ward remainder"
+  ],
+  "cap_grouped_controls": 60,
+  "kill_condition": "No global U01, SOURCE or state-domain kill. Capped lower Ward/Dirac and exterior work untouched.",
+  "selection": "B448 ordinary native L1/L2; LC451 next. U03 deferred; E1 unspent.",
+  "limits": [
+    "A stationary nonlinear family is a control, not replacement for spatially varying interacting compatibility.",
+    "No fitted regulator or new physical boundary data.",
+    "No claim that six independent response columns solve ten arbitrary equations.",
+    "A particular correction is not canonical; compatibility is independent of its change by homogeneous solutions."
+  ],
+  "reuse": [
+    "d2-primitive-blocks-2026-12-12",
+    "d2-clock-feedback-2026-12-21",
+    "d2-clock-profiles-2026-12-21",
+    "d2-clock-spatial-2026-12-21",
+    "d2-quadratic-source-2026-12-21",
+    "d2-right-multiplier-2026-12-21",
+    "dirac-residual-boundary-2026-12-03",
+    "wedge-shiab-dynamics-2026-11-27"
+  ]
+}
