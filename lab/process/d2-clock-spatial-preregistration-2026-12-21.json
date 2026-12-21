@@ -1,0 +1,44 @@
+{
+  "id": "d2-clock-spatial-2026-12-21",
+  "registered_at": "2026-12-21T18:59:32.898178+00:00",
+  "basis_revision": "a35841e8d3415dee2150070aa13d906275680b65",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the native coupled profile family support genuine spatially varying analytic packets on one fixed regulator through a small open timelike direction cone?",
+  "class_covered": "D2 real zero-matter small-h branch, full transported metric10/homogeneous6 response families, one unchanged local fibre ball, compact timelike direction parameters and sufficient Gaussian temporal-frequency decay.",
+  "criteria": {
+    "ESTABLISHED": "Actual pointwise connection solutions, fixed-regulator metric compatibility and four-dimensional Fourier synthesis yield nonzero spatially varying coupled profiles with six metric and two curvature channels.",
+    "RULED OUT": "Exact owned covariance, domain or compatibility failure defeats this construction; any kill escalates T1.",
+    "UNDETERMINED": "Missing native transport/domain/rank or synthesis premise identified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.04,
+    "UNDETERMINED": 0.21
+  },
+  "forecast_disclosure": "Verification-informed from B440 and independent specialist readiness review; not a blind prediction.",
+  "controls": [
+    "proper Lorentz transport and temporal eigenvalue normalization",
+    "parameter-dependent fibre clock norm and fixed chart",
+    "four-dimensional frequency Jacobian and conjugate reality",
+    "parameter-dependent adjugate identities and exceptional-set limits",
+    "linearized curvature symbol rank6/kernel4 and gauge controls",
+    "fixed-regulator integration versus invalid moving-regulator substitution"
+  ],
+  "cap_grouped_controls": 45,
+  "kill_condition": "Only declared spatial packet construction; no general L1/L2 exclusion.",
+  "selection": "B441 ordinary native L1/L2 after B440. No open Tier1. U03 atlas still lacks evaluated common residual dictionary and may not displace ready L1/L2.",
+  "limits": [
+    "Fixed small h and fixed ball before direction cone/synthesis",
+    "Original weak metric row recomputed on V, not obtained by covariance of regulator",
+    "Parameter exceptional sets not claimed discrete in several variables",
+    "No unrestricted spectrum, arbitrary Cauchy data, nonlinear or physical-domain result",
+    "E1 unspent, U03 deferred, eight full obligations unchanged"
+  ],
+  "reuse": [
+    "d2-clock-mode-2026-12-20",
+    "d2-clock-source-2026-12-21",
+    "d2-clock-feedback-2026-12-21",
+    "d2-clock-profiles-2026-12-21"
+  ]
+}
