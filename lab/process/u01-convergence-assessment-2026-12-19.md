@@ -339,3 +339,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC463 cadence update
 
 [Original-view subquotient test](../../explorations/conditional-build/lc-merge-view-descent-2026-12-21.md) closes one frozen-coefficient positive-merge refinement, with no native transfer. Eight U01 obligations unchanged, zero additions/closures. B464 resumes actual coupled extension or an action-owned preserved restriction after B462. E1 unspent/not ready; U03 follow-ups deferred. Counter464, LB303, Joint14/24 and Merge14/24.
+
+### December21 B464 update
+
+[Native metric first integral](../../explorations/conditional-build/d2-metric-first-integral-2026-12-21.md): exact full weak coefficients A1/A2/A3 yield E_g=partial_t J and the temporal endpoint expression. Coupled homogeneous realization is exactly constancy of J, with its value determined by the solution; no free physical datum count or conservation under connection evolution alone. Harmonic division changes estimates only polynomially, so convergence remains open. Eight full obligations remain, zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter465, LB304, bets14/14 unchanged; LC467 precedence unchanged.

@@ -13579,6 +13579,48 @@
           "owner_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-metric-first-integral-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md",
+      "tested_statement": "ESTABLISHED exact original homogeneous metric primitive and temporal endpoint identity; actual coupled realization and full L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-metric-first-integral",
+        "carrier": "Native real primary-minus actual connection solutions at fixed basic metric and ordinary regulator",
+        "convention": "Fixed basic eta and ordinary fibre regulator; all original geometric variation terms; time derivatives and endpoints retained",
+        "class": "Native D2 zero-matter constant basic eta, spatially homogeneous actual fields, fixed ordinary fibre regulator and full original weak variation.",
+        "premises": [
+          "d2-primitive-blocks-2026-12-12",
+          "d2-metric-quadratic-2026-12-21",
+          "d2-higher-compatibility-2026-12-21",
+          "d2-temporal-response-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-quantitative-harmonics-2026-12-21",
+          "d2-metric-initial-jets-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-metric-first-integral-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_metric_first_integral_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Full original weak action gives J=-A1+A2 prime-A3 double prime and explicit temporal endpoint terms. No fibre integration by parts, automatic conservation, nonlinear convergence or physical charge claim.",
+      "owner_ref": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual constant-J connection family or fully evolving coupled metric/domain theorem",
+          "owner_ref": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 303,
+      "runs": 304,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 464,
+    "count": 465,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10828,5 +10828,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED finite observability; RULED OUT nonzero positive common invariant subquotients retaining both original views for the frozen pair. Native transfer UNDETERMINED.",
     "effect": "SPECULATIVE LC result only; no scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger, cap or priority change."
+  },
+  "d2_metric_first_integral_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-metric-first-integral-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED exact original homogeneous metric primitive and temporal endpoint identity; actual coupled realization and full L1/L2 UNDETERMINED.",
+    "effect": "Full homogeneous metric stationarity is exactly constant J on actual connection fields; constant-level realization remains open. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }
