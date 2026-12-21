@@ -1198,6 +1198,10 @@
     {
       "path": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [

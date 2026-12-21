@@ -161,3 +161,7 @@ Square-zero alone does not prove a linear-frequency bound: the auxiliary real-co
 **Continuation:** L1 now has a larger actual local trace family; sharp analytic-radius control and the full real-metric coupled L2 remain open. Do not assemble more leading seed blocks solely to decide F2²: that identity is now settled in this sector. An improved bound needs additional full-coefficient structure; the full metric/domain continuation remains eligible. Eight U01 obligations remain, zero added or closed. E1 is unspent and not licensed by this compact collar. December26 checkpoint unchanged.
 
 Counter432→433, LB279→280; bets unchanged10/24 each; next ordinary B433. No scientific matrix-cell/intersection/shrinkage, SOURCE, grade, ledger verdict, cap, priority or physical-choice change.
+
+### B433 strengthening — ordinary Fourier-analytic profiles
+
+[Full principal flag](d2-clock-analytic-2026-12-20.md) extracts all constant-rank moment identities, proves preservation of the resulting flag by the actual frequency-linear term, and retains moving-frame derivatives. The sufficient variable-coefficient exponent improves further from3/2 to1 on the same clock sector. The square-zero identity and3/2 bound above remain valid; optimality, general tangential data, full real-metric L2 and exterior remain open.

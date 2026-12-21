@@ -1,0 +1,202 @@
+{
+  "id": "d2-clock-analytic-2026-12-20",
+  "status": "ESTABLISHED",
+  "checks": [
+    "native kernel sandwich",
+    "native moments",
+    "native flag nonzero rank one",
+    "native pencil Schur identically zero",
+    "long flag has two generators",
+    "constant-rank Schur control",
+    "normal image block invertible polynomial",
+    "all control moments via Cayley Hamilton",
+    "flag invariant under T",
+    "flag annihilated by D",
+    "actual-form F1 preserves principal flag",
+    "F2 image inside flag",
+    "F2 kills flag",
+    "exact square zero",
+    "lower blocks genuinely mix",
+    "mixed kernel inverse flag dimension",
+    "mixed kernel inverse F1 preserves flag",
+    "mixed kernel inverse F2 annihilates flag",
+    "moving flag conjugation exact",
+    "dropped frame derivative rejected",
+    "all rescaled powers at most linear",
+    "linear bound includes arbitrary F0 mixing",
+    "planted non-invariant F1 creates quadratic frequency",
+    "real Fourier coefficients",
+    "constant-rank flag scaling",
+    "affine clock norm scales",
+    "normalized clock preserved",
+    "log normal preserved",
+    "analytic weight strictly weaker"
+  ],
+  "checks_passed": 29,
+  "native_seed_flag_rank": 1,
+  "auxiliary_long_flag_rank": 2,
+  "auxiliary_T": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0"
+    ]
+  ],
+  "auxiliary_U": [
+    [
+      "1"
+    ],
+    [
+      "0"
+    ],
+    [
+      "0"
+    ],
+    [
+      "0"
+    ]
+  ],
+  "auxiliary_D": [
+    [
+      "0",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "auxiliary_F1": [
+    [
+      "2/c",
+      "3/c",
+      "5/c",
+      "18/c"
+    ],
+    [
+      "-1",
+      "0",
+      "0",
+      "13/c"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "17/c"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "19/c"
+    ]
+  ],
+  "auxiliary_F2": [
+    [
+      "0",
+      "0",
+      "0",
+      "1/c"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "moving_frame": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "rho",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "rho",
+      "0",
+      "1"
+    ]
+  ],
+  "scaled_generator": [
+    [
+      "(c + 2*I*omega)/c",
+      "2 + 3*I*omega/c",
+      "(3*c + 5*I*omega)/(c*q)",
+      "(4*c - omega**2 + 18*I*omega)/(c*q)"
+    ],
+    [
+      "-I*omega + 5",
+      "6",
+      "7/q",
+      "(8*c + 13*I*omega)/(c*q)"
+    ],
+    [
+      "8*q",
+      "10*q",
+      "11",
+      "12 + 17*I*omega/c"
+    ],
+    [
+      "13*q",
+      "13*q",
+      "-I*omega + 15",
+      "16 + 19*I*omega/c"
+    ]
+  ],
+  "maximum_scaled_laurent_degree": 1,
+  "frequency_power": 1,
+  "scope": "General native principal flag and transport proved in owner; finite controls do not classify full invariant dimension or physical modes.",
+  "owner_hashes": {
+    "lab/process/d2-clock-quadratic-certificates.json": "7de5bfd7a44efcae66655108b19e203af82730d11c9af28d8bc91272c913f8f9",
+    "explorations/conditional-build/wedge-retained-symbol-2026-11-28.md": "40f3b6b6d4d65d0deaf500f79e988199cb9349ddadf7e95c5f20bb1922f9ec78",
+    "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md": "88d91695d22f6eedab9883aeeace52a0488521b82bf0870bd7cbeb6e36e67eb4",
+    "explorations/conditional-build/d2-clock-mode-2026-12-20.md": "9ecf03e681bf4639716fcb8d03f15a9b54df3584c281249a33f7ddb54882fca2",
+    "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md": "2f7ccc16c6e5cd01fcdfbb45b2e12d73677d0b9c889a88f95ad90063cd7260d3",
+    "lab/process/d2-clock-analytic-preregistration-2026-12-20.json": "1f388b465e731a4ff4c17739983cacf68a9558622b69347cbf2949aa2250b6f0"
+  },
+  "probe_sha256": "84a72aa2da323a610489f7d694e1ea68db18d8ba6dfcab6f73538820abb2a8d9"
+}

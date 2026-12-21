@@ -231,3 +231,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December20 B432 update
 
 [Exact finite-h nilpotence](../../explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md): the full inherited kernel identity resolves F2²=0 despite B430 mixing. A varying-coefficient lifting estimate improves the sufficient Fourier exponent2 to3/2, enlarging actual L1 local traces without a new lower-module ansatz. This corrects the earlier finite-h uncertainty; optimal regularity and full real-metric L2 stay open. Count8 unchanged (zero added, zero closed); E1 unspent and not justified by a compact collar. B433 ordinary native work next; December26 checkpoint unchanged.
+
+### December20 B433 update
+
+[Full principal flag and actual analytic domain](../../explorations/conditional-build/d2-clock-analytic-2026-12-20.md): constant-rank moment identities give a native analytic flag preserved by the actual frequency-linear term. Derivative-aware rescaling improves the sufficient exponent3/2 to1 and constructs ordinary Fourier-analytic whole-time traces on the same collar. L1 still includes general tangential/null-direction dependence beyond G0; full real-metric L2 remains open. Count8 unchanged, zero added/closed; E1 unspent and not justified by this collar. B434 next, LC435 follows; December26 checkpoint unchanged.

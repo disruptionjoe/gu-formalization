@@ -12311,6 +12311,44 @@
           "owner_ref": "explorations/conditional-build/d2-clock-nilpotent-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-analytic-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
+      "tested_statement": "ESTABLISHED full native principal flag, preservation by actual F1 and ordered bound K s exp(M delta s); actual Fourier-analytic trace family. General tangential and full real-metric L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-analytic",
+        "carrier": "G0-invariant imaginary connection fields, Fourier weight exp(a s)",
+        "convention": "Actual kernel inverse, principal moment flag, frequency rescaling with moving-frame derivative",
+        "class": "Actual homogeneous D2 small-h branch on compact nonnull rho collar",
+        "premises": [
+          "explorations/conditional-build/wedge-kernel-constraint-2026-11-28.md",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+          "explorations/conditional-build/d2-clock-synthesis-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-analytic-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_analytic_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Constant-rank principal flag and actual F1 preservation yield order1 analytic estimate; no physical admission.",
+      "owner_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "General tangential/null-direction L1, full real-metric L2 and global boundary/exterior control",
+          "owner_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md"
+        }
+      ]
     }
   ]
 }

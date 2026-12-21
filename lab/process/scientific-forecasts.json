@@ -1449,16 +1449,16 @@
     },
     {
       "id": "d2-clock-analytic-2026-12-20",
-      "source": "lab/process/d2-clock-analytic-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-analytic-2026-12-20"
       ],
       "recorded_expected_delta": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "ESTABLISHED full native principal flag, preservation by actual F1 and ordered bound K s exp(M delta s); actual Fourier-analytic trace family. General tangential and full real-metric L1/L2 UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one full principal flag and actual analytic frequency estimate",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10804,12 +10804,12 @@
       "source": "lab/process/d2-clock-analytic-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-21T00:24:49.146836+00:00",
       "registered_at": "2026-12-21T00:24:49.146836+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.21499999999999997,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md",
       "statement": "Does a full native constant-rank principal flag survive the actual lower terms and yield an order1 variable-coefficient clock frequency bound?",
       "forecast": {
         "predicted_outcome": "ESTABLISHED",
