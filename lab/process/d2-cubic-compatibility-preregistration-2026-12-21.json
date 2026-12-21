@@ -1,0 +1,54 @@
+{
+  "id": "d2-cubic-compatibility-2026-12-21",
+  "registered_at": "2026-12-21T20:53:34.989029+00:00",
+  "basis_revision": "6b298227a28d5f26a81bd525c3e3709e9acbadbd",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does a nonconstant real one-clock actual nonlinear connection family satisfy all ten integrated metric equations through cubic order on one common ordinary regulator, after native homogeneous cubic corrections?",
+  "class_covered": "Same D2 zero-matter small-h branch, constant basic eta, one nonzero imaginary temporal frequency and its conjugate, fibre-only CK surface, original weak fixed-regulator metric equation; suitable frequency and sufficiently small h chosen existentially.",
+  "criteria": {
+    "ESTABLISHED": "Native cubic extraction, simultaneous rank-six corrections at k and3k, common CK/regulator ordering, circle-equivariant zero and actual real connection family with metric residual O(tau^4) proved.",
+    "RULED OUT": "Exact failure of this declared construction; no global or full L1/L2 kill.",
+    "UNDETERMINED": "Any required native analytic, simultaneous-rank, topological or actual-family bridge missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.33
+  },
+  "forecast_disclosure": "Readiness-informed after specialist identified equivariant-cokernel route and primary Komiya Proposition1.2 was checked; not blind discovery. No new cubic exact probes performed.",
+  "route": [
+    "Extract cubic weak metric coefficient retaining noncommutative order and factorial conventions",
+    "Choose i\u03c9 and3i\u03c9 outside finite zero set of B438 limiting determinant before h and domain",
+    "Common CK family including33 tangent and12 homogeneous correction labels before fixed small V",
+    "Quadratic weight2 residual plus cubic weight1 and3 cokernel residuals, target complex dimension at most18 versus kernel dimension at least23",
+    "Use circle Euler-class divisibility to force a nonzero common zero, restore cubic homogeneous corrections and realize as actual connection family"
+  ],
+  "controls": [
+    "ordered cubic coefficient and polarization",
+    "harmonic weights and conjugation",
+    "mixed nonholomorphic fundamental countercontrol",
+    "fixed six-column quotient and correction reconstruction",
+    "Laurent vanishing multiplicity and zero-weight countercontrol",
+    "actual analytic parameter-curve control"
+  ],
+  "cap_grouped_controls": 70,
+  "kill_condition": "No full U01/state/domain kill; a finite-order sufficient family only.",
+  "selection": "B450 native L1/L2; no ready T1 or hosting bridge displaced. LC451 next due, U03 deferred, E1 unspent.",
+  "limits": [
+    "Not every B449 amplitude extends",
+    "No explicit native amplitudes/moments or numerical h=1/12 threshold",
+    "No exact nonlinear metric stationarity or full constraint propagation",
+    "No guaranteed nonzero self-interaction, distinct-clock solution or physical admission"
+  ],
+  "reuse": [
+    "d2-clock-compatibility-2026-12-21",
+    "d2-clock-feedback-2026-12-21",
+    "d2-clock-profiles-2026-12-21",
+    "d2-right-multiplier-2026-12-21",
+    "d2-metric-quadratic-2026-12-21",
+    "d2-quadratic-amplitudes-2026-12-21"
+  ],
+  "literature": "Komiya1998 Proposition1.2, https://ems.press/content/serial-article-files/40691",
+  "observer_readout_premise": "Not applicable: local variational solution compatibility, no observer-state or readout admission claim."
+}
