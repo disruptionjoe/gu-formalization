@@ -12436,6 +12436,39 @@
           "owner_ref": "explorations/conditional-build/lc-merge-subquotient-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "desitter-constraint-comparator-2026-12-21",
+      "kind": "assessment",
+      "path": "lab/process/desitter-constraint-comparator-2026-12-21.md",
+      "tested_statement": "Documentary LITERATURE comparator: constrained negative-direction response can change a reduced Hessian; native D2 application UNDETERMINED, no new scientific test.",
+      "signature": {
+        "object": "constrained response and reduced Hessian literature comparator",
+        "carrier": "M-theory external warp and internal fluctuations versus separately typed native D2 primitive variables",
+        "convention": "Constrained elimination and actual same-domain inverse; classical stability distinct from quantum positive state",
+        "class": "LITERATURE source and native prerequisite comparison only",
+        "premises": [
+          "explorations/conditional-build/d2-field-coordinate-2026-12-13.md",
+          "explorations/conditional-build/d2-clock-metric-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "documentary_T3_native_UNDETERMINED",
+      "status_ref": "lab/process/desitter-constraint-comparator-2026-12-21.md",
+      "source_bridge_ref": "lab/process/desitter-constraint-comparator-2026-12-21.md",
+      "certificate_refs": [],
+      "control_refs": [],
+      "survivors_ref": "lab/process/desitter-constraint-comparator-2026-12-21.md",
+      "reopen_condition_ref": "lab/process/desitter-constraint-comparator-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "arXiv2612.30255v1 section5.4, local-source/EFT assumptions; no native transfer, quantum positivity or full-paper Lean certification.",
+      "owner_ref": "lab/process/desitter-constraint-comparator-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual native constraint map, real forced response/inverse domain and controlled reduced Hessian",
+          "owner_ref": "lab/process/desitter-constraint-comparator-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -305,3 +305,7 @@ December20 B434: [native metric-source clock test](../../explorations/conditiona
 ## 2026-12-20 — positive subquotient bounded test (LC435)
 
 [Subquotient owner](../../explorations/conditional-build/lc-merge-subquotient-2026-12-20.md): main question UNDETERMINED. Compression obeys (PNP)^2=P/2 despite leakage; a two-coordinate separator excludes I from all129 AHB words through total degree6. No full-ideal or positive-state inference. An actual invariant S/R with positive form and view descent, or an all-degree module/ideal argument, is the remaining discriminator; merely raising the cutoff is not the default. Native B436 returns to L1/L2. Positive11/24, Joint10/24; no original bet kill or priority change.
+
+## 2026-12-21 — constrained-response literature comparator
+
+[arXiv2612.30255 comparator](desitter-constraint-comparator-2026-12-21.md) records the external constrained-Hessian mechanism and links the existing D2 Schur bridge to B434's real-source/domain gap. Native application UNDETERMINED. First distinguish actual constraints from propagating variables, then prove the same-domain real response and bound the reduced correction. Documentary attachment to existing L1/L2 only; no new priority, scientific slot or counter. B436 remains next, E1 unspent.
