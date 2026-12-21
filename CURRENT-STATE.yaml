@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 62a5ad28c
+revision_basis: 5cfba248c
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B462 establishes actual connection solutions matching any finite initial metric time jet but failing the next. Full coupled preservation needs more than initial matching. LC463 is due next; subsequent native work seeks actual coupled extension or an action-owned preserved restriction. Eight obligations remain, E1 unspent and U03 follow-ups deferred.
+  continuation: LC463 closes original-two-view-preserving common-static positive invariant subquotients on the frozen pair only. B464 returns to native actual coupled extension or action-owned preserved restriction; initial metric matching alone is insufficient. Eight U01 obligations remain, E1 unspent and U03 follow-ups deferred.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40674,3 +40674,9 @@ d2_metric_initial_jets_2026_12_21:
   evidence: explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md
   next_condition: Actual coupled extension or an additional action-owned preserved restriction.
   scope: One fixed small-h analytic connection system, all finite initial time-jet orders; not a canonical constraint classification. Counter463, LB303, bets unchanged.
+
+lc_merge_view_descent_2026_12_21:
+  status: ESTABLISHED observability and scoped RULED OUT positive view-preserving subquotients; native transfer UNDETERMINED
+  evidence: explorations/conditional-build/lc-merge-view-descent-2026-12-21.md
+  next_condition: Changed owned generator/domain/view premise before another positive-merge dynamical test; native B464 first.
+  scope: Frozen six-S128 pair, all real amplitudes, static form, both original views; no original bet kill. Counter464, LB303, both active bets14/24.

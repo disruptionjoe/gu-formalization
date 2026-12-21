@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 463,
+    "count": 464,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10822,5 +10822,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED actual nonlinear connection families with exact vanishing initial metric time jets through every finite order and nonzero next jet; full coupled L1/L2 UNDETERMINED.",
     "effect": "Finite initial metric time-jet matching is not automatically preserved by connection solutions; full integrated metric matching remains open. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "lc_merge_view_descent_2026_12_21": {
+    "evidence": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED finite observability; RULED OUT nonzero positive common invariant subquotients retaining both original views for the frozen pair. Native transfer UNDETERMINED.",
+    "effect": "SPECULATIVE LC result only; no scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger, cap or priority change."
   }
 }

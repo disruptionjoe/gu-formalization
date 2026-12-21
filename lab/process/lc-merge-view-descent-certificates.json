@@ -1,0 +1,155 @@
+{
+  "id": "lc-merge-view-descent-2026-12-21",
+  "outcome": "ESTABLISHED",
+  "scoped_verdict": "RULED OUT nonzero common-static positive invariant subquotient retaining both original views",
+  "checks": [
+    "inherited dependency hashes",
+    "native N intertwiner",
+    "native C intertwiner",
+    "FN is coordinate c",
+    "FNC is coordinate d",
+    "FNCN is coordinate e",
+    "observable stack is identity",
+    "both original views reconstruct O",
+    "inherited H HN matrix authenticated",
+    "owned no-positive-restriction left inverse",
+    "hidden coordinate 3 initially invisible",
+    "hidden coordinate 3 later visible",
+    "hidden coordinate 4 initially invisible",
+    "hidden coordinate 4 later visible",
+    "hidden coordinate 5 initially invisible",
+    "hidden coordinate 5 later visible",
+    "omitted last word detector"
+  ],
+  "check_count": 17,
+  "observable_words": [
+    "O",
+    "FN",
+    "FNC",
+    "FNCN"
+  ],
+  "observable_stack": [
+    [
+      0,
+      0,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ],
+    [
+      2,
+      2,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ],
+    [
+      3,
+      3,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ],
+    [
+      4,
+      4,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ],
+    [
+      5,
+      5,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ]
+  ],
+  "view_decoder": [
+    [
+      0,
+      0,
+      [
+        [
+          0,
+          "1"
+        ]
+      ]
+    ],
+    [
+      1,
+      1,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      1,
+      3,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      2,
+      1,
+      [
+        [
+          0,
+          "1/2"
+        ]
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        [
+          0,
+          "-1/2"
+        ]
+      ]
+    ]
+  ],
+  "dependencies": {
+    "lab/process/lc-connection-merge-certificates.json": "a892768090d40fba99ba690191ff40ee5a37fa04ea2a9267ecfa5810bc997dfb",
+    "lab/process/lc-merge-restriction-certificates.json": "a64a220b0cff6940ec38b6ced72d51bd6a1a3734ac73957611097a38de8d650e",
+    "lab/process/lc-merge-map-certificates.json": "73064522b4da0b92826a321c90c3704ab3825ea9979b2c8a92e95a32bb39fe84",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/compact_invariant_state_probe.py": "3d9ddd2c8d1901c9e6c184e800b4ab648447cdd50dd3ff78e70b5836da00c29b",
+    "lab/process/lc-merge-view-descent-preregistration-2026-12-21.json": "ac84ea99e858316c7b24110ad5e8f023feca7209ec06c0576adeb11f350df880"
+  },
+  "probe_sha256": "4bca23cfc688682ba8b4188f15aaa37e79680edac808ce839d55fe3e45e06667",
+  "scope": "Fixed frozen six-S128 pair; exact observability controls plus inherited restriction theorem. Not native physical-domain or original bet exclusion."
+}

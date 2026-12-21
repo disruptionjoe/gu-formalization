@@ -1866,6 +1866,20 @@
       "test_granularity": "one actual native nonlinear finite initial metric-jet matching theorem",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-merge-view-descent-2026-12-21",
+      "source": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-merge-view-descent-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can a nonzero common invariant linear subquotient retain both original views and a static positive conserved form for all real lambda?",
+      "recorded_actual_delta": "ESTABLISHED finite observability; RULED OUT nonzero positive common invariant subquotients retaining both original views for the frozen pair. Native transfer UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one frozen original-view-preserving invariant subquotient decision",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3015,6 +3029,12 @@
       "description": "Can actual native nonlinear connection solutions have every metric residual time jet through any prescribed finite order zero initially but a nonzero next jet?",
       "reported_attempt_ids": [
         "d2-metric-initial-jets-2026-12-21"
+      ]
+    },
+    "lc-merge-view-descent-2026-12-21": {
+      "description": "Can a nonzero common invariant linear subquotient retain both original views and a static positive conserved form for all real lambda?",
+      "reported_attempt_ids": [
+        "lc-merge-view-descent-2026-12-21"
       ]
     }
   },
@@ -12454,6 +12474,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B457/B458 fixed small-h constant-eta zero-matter one-clock analytic solution map, ordinary fixed regulator, original ten-row integrated metric residual; all finite initial time-jet orders."
+      }
+    },
+    {
+      "id": "lc-merge-view-descent-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-merge-view-descent-2026-12-21",
+      "attempt_id": "lc-merge-view-descent-2026-12-21",
+      "source": "lab/process/lc-merge-view-descent-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T23:02:19.863340+00:00",
+      "registered_at": "2026-12-21T23:02:19.863340+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0182,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "statement": "Can a nonzero common invariant linear subquotient retain both original views and a static positive conserved form for all real lambda?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.09
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can a nonzero common invariant linear subquotient retain both original views and a static positive conserved form for all real lambda?",
+        "provenance": {
+          "type": "Readiness-informed proof synthesis; no new products run. Forecast concerns certified decision, not a preferred physical outcome. Published5cfba248c before products; registry copy at closeout.",
+          "ref": "lab/process/lc-merge-view-descent-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE unchanged six-S128 frozen N/C pair, invariant R subset S, both original q+ and q- descend, static positive Hermitian form conserved for every -iN-lambda C."
       }
     }
   ],

@@ -13534,6 +13534,51 @@
           "owner_ref": "explorations/conditional-build/d2-metric-initial-jets-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-merge-view-descent-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "tested_statement": "ESTABLISHED finite observability; RULED OUT nonzero positive common invariant subquotients retaining both original views for the frozen pair. Native transfer UNDETERMINED.",
+      "signature": {
+        "object": "lc-merge-view-descent",
+        "carrier": "Six complex S128 frozen predictive coordinates",
+        "convention": "Common invariant complex linear R subset S; both q views descend; one static positive form for all real lambda",
+        "class": "SPECULATIVE unchanged six-S128 frozen N/C pair, invariant R subset S, both original q+ and q- descend, static positive Hermitian form conserved for every -iN-lambda C.",
+        "premises": [
+          "lc-connection-merge-2026-12-17",
+          "lc-merge-restriction-2026-12-20",
+          "lc-merge-ideal-2026-12-21",
+          "lc-merge-map-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-merge-view-descent-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_merge_view_descent_probe.py",
+        "Lean/GUFormalization/LCMergeViewDescent.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Finite observability forces an original-view-invisible invariant radical to zero; owned positive-restriction exclusion then applies. Positive view-losing compression survives.",
+      "owner_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md",
+      "exclusions": [
+        {
+          "statement": "Nonzero positive common invariant subquotient retaining both original views in the declared frozen class",
+          "owner_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Fixed generator, time-dependent forms, nonlinear/on-shell admission, changed action-owned domain or physical readout",
+          "owner_ref": "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
