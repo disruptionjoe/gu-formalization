@@ -1,0 +1,37 @@
+{
+  "id": "lc-smoothed-flow-2026-12-21",
+  "registered_at": "2026-12-21T23:42:45.361107+00:00",
+  "basis_revision": "00a5d5018fde1272e4b9797ef807244602374c55",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Does the unchanged smoothed Wick interaction admit global classical energy-space flow, a conserved integrated symplectic current and its determined endpoint correction?",
+  "class_covered": "SPECULATIVE LC455 strict-cone real scalar comparator on normalized Haar T2; fixed S, C and Wick potential; energy space D(Omega) x L2.",
+  "criteria": {
+    "ESTABLISHED": "Prove global classical flow on the declared energy space and derive its conserved symplectic form, flux scope and endpoint correction without changing the interaction.",
+    "RULED OUT": "No native or original bet kill sought.",
+    "UNDETERMINED": "A domain, continuation or current/endpoint step remains unjustified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.14
+  },
+  "forecast_disclosure": "Readiness-informed by smoothing bounds and existing square completion; no new exact controls run.",
+  "fixed_change": "No change this run: keep LC455 V=(1/4)integral :(Sq)^4:, S=(1-Delta_T2)^(-1/2), free field, Fock representation, cone and coupling.",
+  "new_action_variants": 0,
+  "cap_grouped_controls": 40,
+  "selection": "LC467 due; both active bets14/24. Select Joint for fixed-model current/domain bridge. B468 resumes native L1/L2.",
+  "kill_condition": "No inference of quantum local current, endpoint operator domains or native joint realization from classical flow.",
+  "observer_readout_premise": "Full classical admitted field; not autonomous slice data.",
+  "reuse": [
+    "lc-smoothed-witness-2026-12-21",
+    "lc-smoothed-limit-2026-12-21",
+    "lc-interaction-domain-2026-12-14"
+  ],
+  "limits": [
+    "No new action variant, smoothing or counterterm",
+    "Global bounded-below classical energy is not pointwise positivity",
+    "Quantum current and native transfer remain separate",
+    "U01 eight obligations, U03 deferral and caps unchanged"
+  ]
+}
