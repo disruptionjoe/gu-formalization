@@ -1,0 +1,52 @@
+{
+  "id": "lc-merge-map-2026-12-21",
+  "registered_at": "2026-12-21T21:03:05.217605+00:00",
+  "basis_revision": "006c724d0cad5bc338ec54b2b4ce059208b21893",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "question": "Can an explicit nonzero intertwiner from the unchanged six-S128 coefficient module to the owned positive simple pair be constructed in the fixed even-Clifford coefficient algebra, with authenticated image, kernel and readout scope?",
+  "class_covered": "SPECULATIVE frozen natural N6/C4(T45), six complex S128 coordinates, 2x6 intertwiners over the eight even blades on indices0,4,5,6; auxiliary target n,c and diag(1,2) fixed from LC443.",
+  "criteria": {
+    "ESTABLISHED": "Exhibit and exactly verify nonzero Q with QN=nQ and QC=cQ; authenticate positive conserved target image and original carrier rank/kernel/readout scope.",
+    "RULED OUT": "No broad kill sought; a negative ansatz result is only an exact linear-algebra finding.",
+    "UNDETERMINED": "No explicit map in this ansatz or missing native representation/rank bridge; positive subquotient theorem remains intact."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.28
+  },
+  "forecast_disclosure": "Readiness-informed after LC443 abstract factor and specialist module-typing review; no intertwiner products or solver executed.",
+  "route": [
+    "Authenticate owned pair and original views",
+    "Solve96 rational coefficients in row-column-mask lexicographic order",
+    "Choose first standard exact nullspace basis vector without adaptive search",
+    "Verify intertwining by original Clifford multiplication",
+    "Compute regular-algebra image and kernel, prove any conversion to original S128 dimensions",
+    "Exhibit inherited target positivity and record original-view limits, reusing prior exclusion"
+  ],
+  "controls": [
+    "fixture hashes and original intertwiners",
+    "full coefficient equation matrix and exact nullspace basis",
+    "direct independent substitution of selected map",
+    "faithful regular representation and rank conversion",
+    "target adjoint relations, zero-map and altered-sign controls"
+  ],
+  "cap_grouped_controls": 70,
+  "kill_condition": "No original-bet, native, action, physical-state or all-subquotient exclusion. Zero coefficient Hom routes to intermediate filtration.",
+  "selection": "LC451 due; both active bets12 remaining. Positive Merge explicit module-map task is ready, while Joint Witness needs a changed construction premise.",
+  "limits": [
+    "No native physical state or original norm adoption",
+    "No nonzero-map implies full surjectivity shortcut",
+    "No view-retaining quotient claim contrary to owned visibility theorem",
+    "No new action variant or matrix/ledger absorption"
+  ],
+  "reuse": [
+    "lc-connection-merge-2026-12-17",
+    "lc-merge-visibility-2026-12-20",
+    "lc-merge-restriction-2026-12-20",
+    "lc-merge-subquotient-2026-12-20",
+    "lc-merge-ideal-2026-12-21"
+  ],
+  "observer_readout_premise": "Original O=(f,a,b), q\u00b1=(f,a\u00b1b), fixed view costs retained as requirements, not replaced by target norm; common static positive conserved target only, no native observer interpretation."
+}
