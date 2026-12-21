@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: d9d27a27cf6471fefe2c7c42fef056af4c3bd916
+revision_basis: 8cec8bcf0dc7104fbe88dcaf9a5f79fe25ab5cd4
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40423,8 +40423,8 @@ u01_convergence_2026_12_19:
   local_and_canonical: 3
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
-  assessment: Infinite-dimensional actual local analytic trace family now established in the restricted clock-mode imaginary sector; unrestricted L1/L2 and preserved global domain remain UNDETERMINED.
-  continuation: B434 actual metric forcing leaves the fixed G0 clock target; a real source-compatible adapter remains needed for L2. LC435 due; eight obligations remain, E1 unspent.
+  assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
+  continuation: B436 supplies tensor-equivariant real forced connection germs; same-domain fibre-integrated metric preservation remains next. Eight obligations open, E1 unspent, U03 deferred; next LC439.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40512,3 +40512,9 @@ lc_merge_subquotient_2026_12_20:
   evidence: explorations/conditional-build/lc-merge-subquotient-2026-12-20.md
   limit: Finite frozen pair, no full-ideal nonmembership or positive survivor. SPECULATIVE LC, no native domain transfer.
   next_condition: Ordinary B436 native L1/L2. Positive11/24, Joint10/24; E1 unspent, eight U01 obligations unchanged.
+
+d2_clock_source_2026_12_21:
+  status: ESTABLISHED local tensor-equivariant real forced connection response; full L2 UNDETERMINED
+  evidence: explorations/conditional-build/d2-clock-source-2026-12-21.md
+  next_condition: B437 native L1/L2; determine the same-domain integrated metric residual and compatible basic inputs without assuming an exterior inverse. LC439 next.
+  scope: W40 auxiliary labels, full native lower terms, small-h local forced ODE and sufficient Gaussian metric-input synthesis; not a coupled metric solution. Counter437, LB283, bets unchanged.

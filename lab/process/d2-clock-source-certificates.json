@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "checks": 27,
+  "check_names": [
+    "torsion-free tensor envelope dimension40",
+    "metric connection variation torsion free",
+    "metric amplitude embedding has rank10 before curvature contraction",
+    "G0 fixes clock 0",
+    "exact metric connection tensor covariance 0",
+    "tensor action stays symmetric 0",
+    "G0 fixes clock 1",
+    "exact metric connection tensor covariance 1",
+    "tensor action stays symmetric 1",
+    "G0 fixes clock 2",
+    "exact metric connection tensor covariance 2",
+    "tensor action stays symmetric 2",
+    "tensor representation composes",
+    "inverse tensor action returns original",
+    "native ambient metric first variation is qT M plus M q",
+    "triangular coframe has determinant one",
+    "constant metric variation has zero connection source input",
+    "coframe inverse exact under arbitrary tensor variation",
+    "SO3 tensor multiplicities 3 5 3 1",
+    "SO3 decomposition dimension40",
+    "B434 metric jet maps to second Gamma jet",
+    "exponential Gamma source adds one frequency factor",
+    "forced reconstructed kernel row",
+    "forced image ODE identity",
+    "complete differentiated reconstruction",
+    "tensor orbit terms do not spoil small-h mass limit",
+    "real coefficient frequency reflection"
+  ],
+  "planted_failures": [
+    "holding eta fixed is not simultaneous covariance",
+    "dropping forced kernel trace",
+    "dropping source derivative",
+    "freezing inverse in variable coefficient row"
+  ],
+  "tensor_dimension": 40,
+  "metric_embedding_rank": 10,
+  "SO3_multiplicities": {
+    "0": 3,
+    "1": 5,
+    "2": 3,
+    "3": 1
+  },
+  "probe_sha256": "ccc6a886d650154b7939240dbe4febcb8ec86f812052b61001049172c0d7cda1",
+  "dependencies": {
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "explorations/conditional-build/d2-clock-mode-2026-12-20.md": "9ecf03e681bf4639716fcb8d03f15a9b54df3584c281249a33f7ddb54882fca2",
+    "explorations/conditional-build/d2-kernel-lower-2026-12-16.md": "a3a1f6cf5b7b131f963a802f7e9af84d03101b48364818defaf21844e039149d",
+    "explorations/conditional-build/d2-clock-metric-2026-12-20.md": "cd296c4a878ce33899dc810b46ad22736dea5f1f9a2077ed2a5cdab520ddc55d",
+    "lab/process/d2-clock-source-preregistration-2026-12-21.json": "5267b7aa73a91d182fb8a9ea52ab04dd21820f6d53b6025c575c8dfc7d7304f5"
+  },
+  "limits": [
+    "No numerical native receiver or response matrix assembled.",
+    "Descriptor is a control; native theorem uses the complete geometric dependency and equivariant proof.",
+    "No integrated metric equation, global boundary inverse or full L2 certificate."
+  ]
+}

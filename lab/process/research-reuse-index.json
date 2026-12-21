@@ -12469,6 +12469,44 @@
           "owner_ref": "lab/process/desitter-constraint-comparator-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-source-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+      "tested_statement": "ESTABLISHED finite tensor-equivariant real source family, actual local forced connection response and sufficient Gaussian synthesis. Fibre-integrated metric preservation and full L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-source",
+        "carrier": "Real primary-minus connection fields with W=V tensor Sym2 Vdual labels",
+        "convention": "Actual D2 lower terms, native Hodge, tensor-equivariant families and affine forced traces",
+        "class": "D2 real homogeneous zero-matter small-h germ; real basic p(t)=exp(lambda t)p0, timelike dt fibre locus, compact rho collar. Full connection row with actual lower terms.",
+        "premises": [
+          "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+          "explorations/conditional-build/d2-kernel-lower-2026-12-16.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-source-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_source_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Full primitive source factors through Gamma variation; Hom_SO3(W,Ereal) yields actual local forced response with small-h kernel inverse. No numerical native matrix or integrated metric solution.",
+      "owner_ref": "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain fibre-integrated metric residual and homogeneous-response freedom; general tangential L1",
+          "owner_ref": "explorations/conditional-build/d2-clock-source-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
