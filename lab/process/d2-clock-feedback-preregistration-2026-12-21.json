@@ -1,0 +1,48 @@
+{
+  "id": "d2-clock-feedback-2026-12-21",
+  "registered_at": "2026-12-21T18:32:54.543566+00:00",
+  "basis_revision": "0df00f41f6bb2cacfd4e419f8b7748661629ee92",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "slot": "B438",
+  "question": "Does a six-label native normal-image family have rank6 cubic metric pairing, transferring through actual lower terms to curvature-bearing coupled tangents on sufficiently small fixed local regulators?",
+  "class_covered": "D2 real zero-matter small-h branch, fixed generic nonzero real lambda, finite spatial symmetric tensor-label family; for each h sufficiently small ordinary fibre balls fixed during variation, allowed radius dependence on h.",
+  "forecast": {
+    "ESTABLISHED": 0.55,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.4
+  },
+  "forecast_disclosure": "Verification-informed from native mixed symbol and original weak Hessian, independent readiness review; no new six-label pairing evaluated.",
+  "fixed_probe": {
+    "point": [
+      -1,
+      4,
+      9,
+      16
+    ],
+    "clock": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "normal_components": "d rho has components -1 in rational scalar-shape slots4..7, zero elsewhere",
+    "labels": "six symmetric3x3 matrix units (i,j)=11,12,13,22,23,33; SO3 intertwiner in Z=Sym2(ker dt)*",
+    "seed": "sum_ij Aij ehat_spatial_i c(n_unit) gammahat_tilt_j; rational coefficients -sqrt(di*dj)/metric[a] at form i, Clifford a wedge tilt_j, a4..7. Here square roots2,3,4 are rational. Apply full P(d rho).",
+    "pairing": "native wedge real trace of image with M3(p_ij), metric amplitude order same six spatial units",
+    "limits": "six sources and six seeds; at most50 grouped controls; no adaptive seed/point changes"
+  },
+  "criteria": {
+    "ESTABLISHED": "Exact rank6 pairing and valid full small-h weak-metric transfer, yielding at least6 compatible metric amplitudes and at least2 independent linearized base curvature directions.",
+    "RULED OUT": "A scoped obstruction accepted only after T1 escalation; seed rank failure alone not a physical kill.",
+    "UNDETERMINED": "Rank<6 or unproved full transfer; retain observed rank and precise limitation."
+  },
+  "scope_limits": [
+    "new family not presumed inside B437 selected33 directions",
+    "only h-dependent sufficiently small ball radius, not uniform fixed-regulator limit",
+    "no held h=1/12 threshold or explicit Q/R matrix",
+    "no physical quotient, state, boundary law, nonlinear integrability, unrestricted L1/L2 or E1"
+  ],
+  "next_if_success": "Quantify a fixed common regulator and admissible metric subspace or transfer to general temporal input; LC439 takes precedence.",
+  "kill_condition": "Failure of rank or lower-term transfer defeats only this fixed test; no cap or verdict change."
+}
