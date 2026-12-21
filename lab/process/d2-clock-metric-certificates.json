@@ -1,0 +1,555 @@
+{
+  "status": "PASS",
+  "checks": 29,
+  "check_names": [
+    "same-clock group fixes dt",
+    "orientation-preserving orbit map",
+    "contragredient orbit sends eta to y",
+    "both points have rho one",
+    "orbit map is not a symmetry of the fixed basic eta",
+    "actual analytic profile isolates third temporal jet",
+    "arbitrary lower source coefficients drop out at t zero",
+    "fixed isotropic spatial source is nonzero off section",
+    "same source is zero at section on same orbit",
+    "source uses real native Clifford grade one",
+    "fixed allowed-real test pairs nontrivially",
+    "test gamma1 spatial square positive",
+    "section source zero for amplitude (0, 0)",
+    "section source zero for amplitude (0, 1)",
+    "section source zero for amplitude (0, 2)",
+    "section source zero for amplitude (0, 3)",
+    "section source zero for amplitude (1, 1)",
+    "section source zero for amplitude (1, 2)",
+    "section source zero for amplitude (1, 3)",
+    "section source zero for amplitude (2, 2)",
+    "section source zero for amplitude (2, 3)",
+    "section source zero for amplitude (3, 3)",
+    "off-section source rank six",
+    "four pure-time gauge columns vanish",
+    "all six spatial metric amplitudes independent",
+    "explicit six by six minor nonzero",
+    "direct isotropic source equals matrix image",
+    "actual source is cubic in the base covector",
+    "curvature commutator vanishes but Euler anticommutator does not"
+  ],
+  "planted_failures": [
+    "using t squared retains a lower source term",
+    "wrong commutator substitutes zero source",
+    "section sampling misses actual source",
+    "all metric amplitudes are clock-source compatible"
+  ],
+  "profile": "t**3*exp(-t**2)/6",
+  "jets": [
+    "0",
+    "0",
+    "0",
+    "1"
+  ],
+  "points": {
+    "section": [
+      -1,
+      1,
+      1,
+      1
+    ],
+    "off_section": [
+      -1,
+      2,
+      3,
+      4
+    ],
+    "rho": 1
+  },
+  "orbit_matrix": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "sqrt(2)/2",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "sqrt(3)/3",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1/2"
+    ]
+  ],
+  "amplitude_order": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "source_keys": [
+    [
+      15359,
+      2
+    ],
+    [
+      15359,
+      4
+    ],
+    [
+      15359,
+      8
+    ],
+    [
+      15871,
+      2
+    ],
+    [
+      15871,
+      4
+    ],
+    [
+      15871,
+      8
+    ],
+    [
+      16127,
+      2
+    ],
+    [
+      16127,
+      4
+    ],
+    [
+      16127,
+      8
+    ],
+    [
+      16375,
+      256
+    ],
+    [
+      16375,
+      512
+    ],
+    [
+      16375,
+      1024
+    ],
+    [
+      16379,
+      256
+    ],
+    [
+      16379,
+      512
+    ],
+    [
+      16379,
+      1024
+    ],
+    [
+      16381,
+      256
+    ],
+    [
+      16381,
+      512
+    ],
+    [
+      16381,
+      1024
+    ]
+  ],
+  "source_matrix": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "3/8",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/4",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "3/16"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/4",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/6",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/8",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/12",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/16",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/16",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/8",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3/16"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/12",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/6",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/4",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/4",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-3/8",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "source_rank": 6,
+  "kernel_amplitudes": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "spatial_minor_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "spatial_minor": [
+    [
+      "0",
+      "0",
+      "3/8",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/4",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "3/16"
+    ],
+    [
+      "0",
+      "-1/4",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-1/6",
+      "0",
+      "0"
+    ],
+    [
+      "1/8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "spatial_minor_determinant": "3/32768",
+  "isotropic_witness": [
+    [
+      15359,
+      8,
+      "3/16"
+    ],
+    [
+      15871,
+      4,
+      "-1/6"
+    ],
+    [
+      16127,
+      2,
+      "1/8"
+    ],
+    [
+      16375,
+      1024,
+      "-3/16"
+    ],
+    [
+      16379,
+      512,
+      "1/6"
+    ],
+    [
+      16381,
+      256,
+      "-1/8"
+    ]
+  ],
+  "allowed_test": {
+    "form_index": 8,
+    "Clifford_index": 1,
+    "normalized_trace_pairing": "1/4"
+  },
+  "normalization": "Native Euler 13-form source, common nonzero adapted volume factor omitted; same producer as principal-order owner.",
+  "limits": [
+    "Top-jet kernel is not a full lower-source or coupled-solution classification.",
+    "Fixed basic eta is not transformed in this test; this is not a failure of simultaneous diffeomorphism covariance.",
+    "Source real, existing clock solutions imaginary; even ignoring that distinction source fails G0 invariance.",
+    "No physical gauge quotient, integrated metric Hessian rank, exterior or SOURCE inference."
+  ],
+  "probe_sha256": "19e5e0b73d282be9ebf8a9e43f7b369e48b0584b20a802b41832cc13e77a6a89",
+  "dependencies": {
+    "tests/program-focus/d2_principal_order_probe.py": "ff6700a881097bc39d296201850ca889328214d5ffcb7188086780d5060180dd",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "tests/program-focus/wedge_shiab_action_recheck_probe.py": "1d6eaf8d75be07f0e51166a09fe3e68097a18ecb5f733803e746b8984eb98b73",
+    "explorations/conditional-build/d2-principal-order-2026-12-13.md": "221d3b171ef422c77b32fc85f10e7ac77d568a0b69c687218bb5624006c03c8c",
+    "explorations/conditional-build/d2-clock-mode-2026-12-20.md": "9ecf03e681bf4639716fcb8d03f15a9b54df3584c281249a33f7ddb54882fca2",
+    "explorations/conditional-build/d2-clock-analytic-2026-12-20.md": "7d1454e6ab41487b837214e73175320738dfa9a09eb7a9bbcd51923ddd52cbf9",
+    "lab/process/d2-clock-metric-preregistration-2026-12-20.json": "3204131c7bb8853fd66b4c11c10b665101d01723ce1dab531a7d055d8baa7b82"
+  }
+}

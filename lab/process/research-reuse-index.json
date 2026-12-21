@@ -12349,6 +12349,50 @@
           "owner_ref": "explorations/conditional-build/d2-clock-analytic-2026-12-20.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-metric-2026-12-20",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
+      "tested_statement": "RULED OUT universal G0-invariant native metric-source closure; ESTABLISHED exact actual analytic-jet witness and rank6 top-jet source with gauge4 kernel. Full real coupled L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-metric",
+        "carrier": "Real basic metric variations and native connection Euler dual source; fixed G0 clock target",
+        "convention": "Actual degree3 source, arbitrary lower terms removed by vanishing jets, primary-minus real pairing",
+        "class": "Actual homogeneous D2 small-h background, fixed eta, dt and rho1 orbit",
+        "premises": [
+          "explorations/conditional-build/d2-principal-order-2026-12-13.md",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md",
+          "explorations/conditional-build/d2-clock-analytic-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-metric-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_metric_probe.py",
+        "Lean/GUFormalization/D2ClockMetric.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
+      "superseded_by": null,
+      "scope_note": "Exact same-orbit zero/nonzero source for actual cubic-isolated analytic jet. Fixed-background source symmetry, not simultaneous diffeomorphism covariance or full L2 exclusion.",
+      "owner_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
+      "exclusions": [
+        {
+          "statement": "Universal real basic-metric source closure into the fixed G0-invariant clock target",
+          "owner_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Real source-compatible enlarged/transported sector, actual forced solution and fibre-integrated metric constraint",
+          "owner_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md"
+        }
+      ]
     }
   ]
 }

@@ -235,3 +235,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December20 B433 update
 
 [Full principal flag and actual analytic domain](../../explorations/conditional-build/d2-clock-analytic-2026-12-20.md): constant-rank moment identities give a native analytic flag preserved by the actual frequency-linear term. Derivative-aware rescaling improves the sufficient exponent3/2 to1 and constructs ordinary Fourier-analytic whole-time traces on the same collar. L1 still includes general tangential/null-direction dependence beyond G0; full real-metric L2 remains open. Count8 unchanged, zero added/closed; E1 unspent and not justified by this collar. B434 next, LC435 follows; December26 checkpoint unchanged.
+
+### December20 B434 update
+
+[Actual metric forcing leaves the clock source sector](../../explorations/conditional-build/d2-clock-metric-2026-12-20.md): a real analytic metric perturbation isolates the exact mixed cubic source; it is zero and nonzero at two points on one clock orbit. Top-jet map rank6, kernel4, allowed real pairing1/4. This closes only the automatic fixed-G0 transfer shortcut, not an enumerated U01 obligation. L2 now explicitly needs a real source-compatible enlargement or transported ansatz before the actual forced response and fibre-integrated metric constraint can be controlled. L1 clock solutions stand. Count8 unchanged, zero added/closed; E1 unspent and not justified. LC435 due; December26 checkpoint unchanged.

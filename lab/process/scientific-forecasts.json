@@ -1463,16 +1463,16 @@
     },
     {
       "id": "d2-clock-metric-2026-12-20",
-      "source": "lab/process/d2-clock-metric-preregistration-2026-12-20.json",
+      "source": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
       "source_commit": null,
       "requirements": [
         "d2-clock-metric-2026-12-20"
       ],
       "recorded_expected_delta": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
-      "recorded_actual_delta": null,
+      "recorded_actual_delta": "RULED OUT universal G0-invariant native metric-source closure; ESTABLISHED exact actual analytic-jet witness and rank6 top-jet source with gauge4 kernel. Full real coupled L2 UNDETERMINED.",
       "forecast_status": "prospective",
       "test_granularity": "one native metric source-closure test and top-jet kernel",
-      "disposition": "registered",
+      "disposition": "completed",
       "abandonment_reason": null
     }
   ],
@@ -10860,12 +10860,12 @@
       "source": "lab/process/d2-clock-metric-preregistration-2026-12-20.json",
       "recorded_at": "2026-12-21T00:45:50.417071+00:00",
       "registered_at": "2026-12-21T00:45:50.417071+00:00",
-      "actual_outcome": null,
-      "brier_score": null,
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.06499999999999997,
       "score_exclusion": null,
-      "attempt_status": "registered",
+      "attempt_status": "completed",
       "attempt_count_at_registration": 1,
-      "result_ref": null,
+      "result_ref": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
       "statement": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
       "forecast": {
         "predicted_outcome": "RULED OUT",

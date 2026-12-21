@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 281,
+      "runs": 282,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 434,
+    "count": 435,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10654,5 +10654,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED full native principal flag, preservation by actual F1 and ordered bound K s exp(M delta s); actual Fourier-analytic trace family. General tangential and full real-metric L1/L2 UNDETERMINED.",
     "effect": "Actual Fourier-analytic local trace theorem only; scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
+  },
+  "d2_clock_metric_2026_12_20": {
+    "evidence": "explorations/conditional-build/d2-clock-metric-2026-12-20.md",
+    "tier": "T1",
+    "actual_delta": "RULED OUT universal G0-invariant native metric-source closure; ESTABLISHED exact actual analytic-jet witness and rank6 top-jet source with gauge4 kernel. Full real coupled L2 UNDETERMINED.",
+    "effect": "Source-sector bridge only; no D2/L2 exhaustion. Scientific cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets and physical choices unchanged."
   }
 }
