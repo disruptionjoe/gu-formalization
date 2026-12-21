@@ -13178,6 +13178,46 @@
           "owner_ref": "explorations/conditional-build/d2-image-values-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-temporal-response-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "tested_statement": "ESTABLISHED full rank-ten integrated native metric response on actual homogeneous connection solutions at suitable fixed nonzero frequency and sufficiently small h; uniform inverse and nonlinear convergence UNDETERMINED.",
+      "signature": {
+        "object": "d2-temporal-response",
+        "carrier": "Native real primary-minus connection fields and basic metric tests on a fixed local product regulator",
+        "convention": "Native adapted coframe with trace slot7, full weak temporal derivative response, original product order and base weak transpose; no fibre integration by parts",
+        "class": "Native zero-matter D2 small-h branch, ydiag(-1,4,9,16), fixed temporal character, actual homogeneous normal-image germs and ordinary common local regulator; original weak variation retained.",
+        "premises": [
+          "d2-image-values-2026-12-21",
+          "d2-clock-feedback-2026-12-21",
+          "d2-primitive-blocks-2026-12-12",
+          "d2-kernel-lower-2026-12-16",
+          "wedge-shiab-dynamics-2026-11-27"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-temporal-response-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_temporal_response_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Exact rank ten transferred to actual finite-frequency solutions and one small ordinary common regulator. Zero and exceptional frequencies excluded; no common-domain uniform inverse or nonlinear convergence",
+      "owner_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Common-domain frequency-controlled right inverse or another actual nonlinear coupled existence theorem; compatibility outside the owned constant-eta class remains open",
+          "owner_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

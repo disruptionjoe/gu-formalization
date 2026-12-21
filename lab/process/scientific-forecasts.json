@@ -1740,6 +1740,20 @@
       "test_granularity": "one preregistered point-value realization theorem and constrained first-jet recipe; not arbitrary surface traces or metric surjectivity",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-temporal-response-2026-12-21",
+      "source": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-temporal-response-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the complete leading-small-h weak temporal metric response on a fixed native normal-image family complete the six spatial response directions to rank ten?",
+      "recorded_actual_delta": "ESTABLISHED full rank-ten integrated native metric response on actual homogeneous connection solutions at suitable fixed nonzero frequency and sufficiently small h; uniform inverse and nonlinear convergence UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed native response bank with geometric and actual-first-jet transfer; no nonlinear convergence claim",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2835,6 +2849,12 @@
       "description": "Do free auxiliary Cauchy jets realize the full native normal-image value at a point by actual homogeneous connection fields, and supply a complete value/first-jet recipe for testing the remaining integrated metric response?",
       "reported_attempt_ids": [
         "d2-image-values-2026-12-21"
+      ]
+    },
+    "d2-temporal-response-2026-12-21": {
+      "description": "Does the complete leading-small-h weak temporal metric response on a fixed native normal-image family complete the six spatial response directions to rank ten?",
+      "reported_attempt_ids": [
+        "d2-temporal-response-2026-12-21"
       ]
     }
   },
@@ -11950,6 +11970,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Same zero-matter D2 small-h branch, fixed analytic geometry and nonnull fibre-only normal, fixed clock character and finite h-independent analytic extension family; no arbitrary surface trace or metric rank claim."
+      }
+    },
+    {
+      "id": "d2-temporal-response-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-temporal-response-2026-12-21",
+      "attempt_id": "d2-temporal-response-2026-12-21",
+      "source": "lab/process/d2-temporal-response-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T21:34:00.482233+00:00",
+      "registered_at": "2026-12-21T21:34:00.482233+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.7082,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-temporal-response-2026-12-21.md",
+      "statement": "Does the complete leading-small-h weak temporal metric response on a fixed native normal-image family complete the six spatial response directions to rank ten?",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.4,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.59
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the complete leading-small-h weak temporal metric response on a fixed native normal-image family complete the six spatial response directions to rank ten?",
+        "provenance": {
+          "type": "Readiness-informed by B453 point-value realization and native coframe/naturality formulas; exact response entries not evaluated. Published b7558fc24 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-temporal-response-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2 small-h branch, ydiag(-1,4,9,16), fixed temporal character, actual homogeneous normal-image germs and ordinary common local regulator; original weak variation retained."
       }
     }
   ],
