@@ -12507,6 +12507,44 @@
           "owner_ref": "explorations/conditional-build/d2-clock-source-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-compatibility-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+      "tested_statement": "ESTABLISHED exact finite integrated metric compatibility and at least23 independent real p=0 coupled tangents from33 certified initial image data. Nonzero metric feasibility and full L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-compatibility",
+        "carrier": "Real primary-minus invariant connection fields and basic metric perturbations",
+        "convention": "Original weak Hessian; base IBP only; fixed local compact fibre regulator; actual lower terms",
+        "class": "D2 zero-matter real small-h branch; fixed nonzero real lambda, local timelike-clock chart, fixed relatively compact fibre regulator with interior; interior connection tests and compact basic metric tests",
+        "premises": [
+          "explorations/conditional-build/d2-clock-source-2026-12-21.md",
+          "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-compatibility-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_compatibility_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Native real invariant initial image rank33; exact original weak metric map to10 rows; kernel>=23 gives actual regulated p=0 coupled tangents. Q and R not evaluated.",
+      "owner_ref": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual Q/R moment matrices and nonzero metric compatibility; enlarged homogeneous family; unrestricted L1/L2",
+          "owner_ref": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

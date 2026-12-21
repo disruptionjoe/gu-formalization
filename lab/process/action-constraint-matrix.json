@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 283,
+      "runs": 284,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 437,
+    "count": 438,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10666,5 +10666,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED finite tensor-equivariant real source family, actual local forced connection response and sufficient Gaussian synthesis. Fibre-integrated metric preservation and full L2 UNDETERMINED.",
     "effect": "Actual local forced connection row only. Eight full U01 obligations remain; no matrix cells/intersections/shrinkage, SOURCE, grade, ledger verdict, caps, priority, bets or physical choices changed."
+  },
+  "d2_clock_compatibility_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-clock-compatibility-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED exact finite integrated metric compatibility and at least23 independent real p=0 coupled tangents from33 certified initial image data. Nonzero metric feasibility and full L1/L2 UNDETERMINED.",
+    "effect": "Regulated local coupled tangents only; eight full U01 obligations remain. No cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }
