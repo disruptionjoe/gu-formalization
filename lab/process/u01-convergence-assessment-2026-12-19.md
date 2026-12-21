@@ -323,3 +323,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC459 cadence update
 
 [Fixed smoothed cutoff limit](../../explorations/conditional-build/lc-smoothed-limit-2026-12-21.md) proves operator and dynamical convergence inside the existing scalar comparator, with zero new interaction variants. It supplies no native D2 solution/domain estimate. Eight full obligations remain, U03 deferred, E1 unspent/not ready. B460 resumes the B458 native time-dependent inverse/existence question. Counter460; Joint14/24 and Merge13/24, LB300 unchanged.
+
+### December21 B460 bounded U03 update
+
+[Shared residual comparison](../../explorations/conditional-build/u03-shared-residual-2026-12-21.md): ESTABLISHED common homogeneous frame, equal sources and equal first three stationary branch coefficients under the identity displacement dictionary. Full U03 identification remains UNDETERMINED; no W2 fold or finite-h solution transfers. Joe’s one ready U03 run is spent, with follow-ups deferred until after checkpoint. Native L1/L2 remains the main continuation at B461. Eight U01 obligations remain, zero additions/closures; E1 unspent/not ready. Counter461, LB301, bets14/13 unchanged.

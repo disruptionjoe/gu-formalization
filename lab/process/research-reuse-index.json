@@ -13415,6 +13415,45 @@
           "owner_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "u03-shared-residual-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/u03-shared-residual-2026-12-21.md",
+      "tested_statement": "ESTABLISHED shared-frame W2/own-wedge source and first-three branch coefficient agreement; full U03 identification UNDETERMINED.",
+      "signature": {
+        "object": "u03-shared-residual",
+        "carrier": "Full homogeneous primary-minus connection coefficient forms of W2 and own-wedge",
+        "convention": "Identity coefficient dictionary, full exterior/Clifford forms, native orientation and T/h order shift",
+        "class": "Held K95 homogeneous constant-base geometry; identity displacement dictionary, native Hodge and oriented volume; W2 branch through h^3 compared with own-wedge residual through h^2.",
+        "premises": [
+          "source-action-homogeneous-analytic-vacuum-2026-11-25",
+          "source-action-endpoint-cubic-2026-11-27",
+          "wedge-shiab-dynamics-2026-11-27",
+          "construction-atlas U03"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/u03-shared-residual-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/u03-shared-residual-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/u03-shared-residual-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/u03_shared_residual_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/u03-shared-residual-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/u03-shared-residual-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Identity dictionary, same K95 homogeneous geometry and Hodge; T_w-T_W2=O(h^4), E_w(T_W2)=O(h^3). No full map or finite-h transfer.",
+      "owner_ref": "explorations/conditional-build/u03-shared-residual-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Higher-order or full residual-map comparison after the checkpoint; no W2 fold transfer",
+          "owner_ref": "explorations/conditional-build/u03-shared-residual-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 04f00b9a4
+revision_basis: f5a8e982f
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B458 gives almost-every-clock inverse and formal coefficient bounds, with exact stationary coupled controls. Time-dependent convergence remains open and needs stronger native estimates or a different existence mechanism. LC459 completed; B460 resumes native L1/L2; eight full obligations remain, U03 deferred, E1 unspent.
+  continuation: B460 supplies the bounded U03 common-frame comparison; sources and first three branch coefficients agree, full identification remains open. B461 returns to native L1/L2 time-dependent coupled existence. Eight obligations remain, E1 unspent; U03 follow-ups deferred until after checkpoint.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40656,3 +40656,9 @@ lc_smoothed_limit_2026_12_21:
   evidence: explorations/conditional-build/lc-smoothed-limit-2026-12-21.md
   next_condition: Fixed-model field-current and endpoint law on future LC; B460 resumes native time-dependent coupled existence.
   scope: SPECULATIVE scalar comparator, zero new variants; no native adoption or original-bet completion. Counter460; Joint14/24 and Merge13/24, LB300 unchanged.
+
+u03_shared_residual_2026_12_21:
+  status: ESTABLISHED common frame and first-three-coefficient agreement; full U03 UNDETERMINED
+  evidence: explorations/conditional-build/u03-shared-residual-2026-12-21.md
+  next_condition: Native L1/L2 resumes; U03 higher-order or full-map comparison deferred until after checkpoint.
+  scope: K95 homogeneous analytic germs, identity dictionary; no finite-h fold transfer. Counter461, LB301, bets unchanged.
