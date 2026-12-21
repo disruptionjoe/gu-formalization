@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 730cb5072
+revision_basis: e4aed90fc
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B465 finds native quadratic-null seeds but no propagated null sector. B466 should test actual kernel reconstruction and normal propagation if ready; otherwise continue the constant-J nonlinear realization. Eight U01 obligations remain, E1 unspent, U03 follow-ups deferred; LC467 next.
+  continuation: B466 proves nonzero quadratic source on three actual reconstructed null-seed tangents. Full nonlinear correction and constant-J coupled realization remain open. LC467 is due before the next ordinary B slot. Eight U01 obligations remain, E1 unspent, U03 follow-ups deferred.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40692,3 +40692,9 @@ d2_self_null_screen_2026_12_21:
   evidence: explorations/conditional-build/d2-self-null-screen-2026-12-21.md
   next_condition: Actual finite-h reconstructed-field and propagation test, then integrated metric preservation.
   scope: Inherited real33-column coefficient family, not a solution domain. Counter466, LB305, bets14/14 unchanged.
+
+d2_self_null_transport_2026_12_21:
+  status: ESTABLISHED actual small-h source generation on three native connection tangents; full coupled nonlinear realization UNDETERMINED
+  evidence: explorations/conditional-build/d2-self-null-transport-2026-12-21.md
+  next_condition: LC467 precedence, then actual nonlinear coupled realization with integrated metric preservation.
+  scope: Fixed three seeds and exponent1 on an O(h) fibre collar; not all mixtures or a physical domain. Counter467, LB306, bets14/14 unchanged.

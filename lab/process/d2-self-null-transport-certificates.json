@@ -1,0 +1,520 @@
+{
+  "checks": [
+    "native P squared seed 3",
+    "native inverse solves 3",
+    "image certificate 3",
+    "inverse squared 3",
+    "initial native null 3",
+    "exact rescaled derivative 3",
+    "no square term in selected coordinate 3",
+    "exact inverse-flow component 3",
+    "first derivative nonzero 3",
+    "zero initial source 3",
+    "actual limiting ODE first coefficient 3",
+    "actual limiting ODE second coefficient 3",
+    "ordered quadratic polarization 3",
+    "principal is not the inverse 3",
+    "sign convention detector 3",
+    "native P squared seed 4",
+    "native inverse solves 4",
+    "image certificate 4",
+    "inverse squared 4",
+    "initial native null 4",
+    "exact rescaled derivative 4",
+    "no square term in selected coordinate 4",
+    "exact inverse-flow component 4",
+    "first derivative nonzero 4",
+    "zero initial source 4",
+    "actual limiting ODE first coefficient 4",
+    "actual limiting ODE second coefficient 4",
+    "ordered quadratic polarization 4",
+    "principal is not the inverse 4",
+    "sign convention detector 4",
+    "native P squared seed 5",
+    "native inverse solves 5",
+    "image certificate 5",
+    "inverse squared 5",
+    "initial native null 5",
+    "exact rescaled derivative 5",
+    "no square term in selected coordinate 5",
+    "exact inverse-flow component 5",
+    "first derivative nonzero 5",
+    "zero initial source 5",
+    "actual limiting ODE first coefficient 5",
+    "actual limiting ODE second coefficient 5",
+    "ordered quadratic polarization 5",
+    "principal is not the inverse 5",
+    "sign convention detector 5",
+    "full kernel reconstruction identity",
+    "derivative of kernel coefficients retained",
+    "scaled kernel derivative vanishes at limit",
+    "kernel value vanishes at limit",
+    "scaled image derivative retained"
+  ],
+  "checks_passed": 50,
+  "id": "d2-self-null-transport-2026-12-21",
+  "normalization": "three_N and three_B use original native interaction with factor3; s=sqrt(2)(rho-1), s=h tau",
+  "owner_hashes": {
+    "lab/process/d2-clock-compatibility-certificates.json": "d2fb320917de2a5487c98acc0572c0a9ed7c33c26a72f70d1f03210ccd65c8d7",
+    "lab/process/d2-self-null-screen-certificates.json": "7e6df8da0933f7deda77c8748af4b68b11b711d4e9873be809ae711d418cd50e",
+    "lab/process/d2-self-null-transport-preregistration-2026-12-21.json": "fdcde10208648e45bf006533014c89ca5ff9d652f0b2276c663e7c35735a9d10",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0"
+  },
+  "probe_sha256": "eb8ca5e6e6610d6127c2b27960f9dc2ed390a42288e8ae3723bb9af558affdc4",
+  "rows": [
+    {
+      "G_r": [
+        [
+          0,
+          4,
+          "1"
+        ]
+      ],
+      "P_r": [
+        [
+          0,
+          4,
+          "4"
+        ]
+      ],
+      "c": 4,
+      "r": [
+        [
+          2,
+          3,
+          "2"
+        ]
+      ],
+      "rescaled_derivative": "-8",
+      "seed": 3,
+      "source_coordinate": [
+        3,
+        10
+      ],
+      "source_formula": "-8*sinh(tau)",
+      "three_B": [
+        [
+          3,
+          10,
+          "8"
+        ],
+        [
+          4,
+          18,
+          "8"
+        ],
+        [
+          5,
+          34,
+          "8"
+        ],
+        [
+          6,
+          66,
+          "8"
+        ],
+        [
+          7,
+          130,
+          "8"
+        ],
+        [
+          8,
+          258,
+          "8"
+        ],
+        [
+          9,
+          514,
+          "8"
+        ],
+        [
+          10,
+          1026,
+          "8"
+        ],
+        [
+          11,
+          2050,
+          "8"
+        ],
+        [
+          12,
+          4098,
+          "8"
+        ],
+        [
+          13,
+          8194,
+          "8"
+        ]
+      ],
+      "three_N_G": []
+    },
+    {
+      "G_r": [
+        [
+          0,
+          5,
+          "1/12"
+        ],
+        [
+          3,
+          12,
+          "-1/12"
+        ],
+        [
+          4,
+          20,
+          "-1/12"
+        ],
+        [
+          5,
+          36,
+          "-1/12"
+        ],
+        [
+          6,
+          68,
+          "-1/12"
+        ],
+        [
+          7,
+          132,
+          "-1/12"
+        ],
+        [
+          8,
+          260,
+          "-1/12"
+        ],
+        [
+          9,
+          516,
+          "-1/12"
+        ],
+        [
+          10,
+          1028,
+          "-1/12"
+        ],
+        [
+          11,
+          2052,
+          "-1/12"
+        ],
+        [
+          12,
+          4100,
+          "-1/12"
+        ],
+        [
+          13,
+          8196,
+          "-1/12"
+        ]
+      ],
+      "P_r": [
+        [
+          0,
+          5,
+          "4"
+        ],
+        [
+          3,
+          12,
+          "-4"
+        ],
+        [
+          4,
+          20,
+          "-4"
+        ],
+        [
+          5,
+          36,
+          "-4"
+        ],
+        [
+          6,
+          68,
+          "-4"
+        ],
+        [
+          7,
+          132,
+          "-4"
+        ],
+        [
+          8,
+          260,
+          "-4"
+        ],
+        [
+          9,
+          516,
+          "-4"
+        ],
+        [
+          10,
+          1028,
+          "-4"
+        ],
+        [
+          11,
+          2052,
+          "-4"
+        ],
+        [
+          12,
+          4100,
+          "-4"
+        ],
+        [
+          13,
+          8196,
+          "-4"
+        ]
+      ],
+      "c": 48,
+      "r": [
+        [
+          2,
+          2,
+          "-2"
+        ]
+      ],
+      "rescaled_derivative": "-22/3",
+      "seed": 4,
+      "source_coordinate": [
+        3,
+        10
+      ],
+      "source_formula": "-44*sqrt(3)*sinh(sqrt(3)*tau/6)/3",
+      "three_B": [
+        [
+          0,
+          3,
+          "-22/3"
+        ],
+        [
+          3,
+          10,
+          "22/3"
+        ],
+        [
+          4,
+          18,
+          "22/3"
+        ],
+        [
+          5,
+          34,
+          "22/3"
+        ],
+        [
+          6,
+          66,
+          "22/3"
+        ],
+        [
+          7,
+          130,
+          "22/3"
+        ],
+        [
+          8,
+          258,
+          "22/3"
+        ],
+        [
+          9,
+          514,
+          "22/3"
+        ],
+        [
+          10,
+          1026,
+          "22/3"
+        ],
+        [
+          11,
+          2050,
+          "22/3"
+        ],
+        [
+          12,
+          4098,
+          "22/3"
+        ],
+        [
+          13,
+          8194,
+          "22/3"
+        ]
+      ],
+      "three_N_G": [
+        [
+          0,
+          1,
+          "55/36"
+        ],
+        [
+          1,
+          2,
+          "11/6"
+        ],
+        [
+          2,
+          4,
+          "11/2"
+        ],
+        [
+          3,
+          8,
+          "55/36"
+        ],
+        [
+          4,
+          16,
+          "55/36"
+        ],
+        [
+          5,
+          32,
+          "55/36"
+        ],
+        [
+          6,
+          64,
+          "55/36"
+        ],
+        [
+          7,
+          128,
+          "55/36"
+        ],
+        [
+          8,
+          256,
+          "55/36"
+        ],
+        [
+          9,
+          512,
+          "55/36"
+        ],
+        [
+          10,
+          1024,
+          "55/36"
+        ],
+        [
+          11,
+          2048,
+          "55/36"
+        ],
+        [
+          12,
+          4096,
+          "55/36"
+        ],
+        [
+          13,
+          8192,
+          "55/36"
+        ]
+      ]
+    },
+    {
+      "G_r": [
+        [
+          0,
+          6,
+          "1"
+        ]
+      ],
+      "P_r": [
+        [
+          0,
+          6,
+          "4"
+        ]
+      ],
+      "c": 4,
+      "r": [
+        [
+          2,
+          1,
+          "-2"
+        ]
+      ],
+      "rescaled_derivative": "-8",
+      "seed": 5,
+      "source_coordinate": [
+        3,
+        10
+      ],
+      "source_formula": "-8*sinh(tau)",
+      "three_B": [
+        [
+          3,
+          10,
+          "8"
+        ],
+        [
+          4,
+          18,
+          "8"
+        ],
+        [
+          5,
+          34,
+          "8"
+        ],
+        [
+          6,
+          66,
+          "8"
+        ],
+        [
+          7,
+          130,
+          "8"
+        ],
+        [
+          8,
+          258,
+          "8"
+        ],
+        [
+          9,
+          514,
+          "8"
+        ],
+        [
+          10,
+          1026,
+          "8"
+        ],
+        [
+          11,
+          2050,
+          "8"
+        ],
+        [
+          12,
+          4098,
+          "8"
+        ],
+        [
+          13,
+          8194,
+          "8"
+        ]
+      ],
+      "three_N_G": []
+    }
+  ],
+  "scope": "Exact native group-inverse flow; actual finite-h transfer uses full ODE estimate in owner, not replacement of full operator by principal symbol"
+}

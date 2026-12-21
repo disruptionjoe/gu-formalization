@@ -347,3 +347,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B465 update
 
 [Self-null screen](../../explorations/conditional-build/d2-self-null-screen-2026-12-21.md): three native seed directions have identically zero quadratic interaction on their span; a principal image self-interacts. This leaves an exact noninteracting solution shortcut open but unproved: finite-h kernel reconstruction, actual propagation and the metric row remain necessary. No actual coupled solution obtained. Eight full obligations remain, zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter466/LB305, bets14/14 unchanged; LC467 precedence unchanged.
+
+### December21 B466 update
+
+[Actual null-seed transport](../../explorations/conditional-build/d2-self-null-transport-2026-12-21.md): each of the three B465 seed trajectories has a nonzero native quadratic source at small h, proved through a controlled normal rescaling of the full ODE. This is an actual connection-field statement, but the three tangents are not established metric-compatible and no coupled nonlinear solution follows. Eight full obligations remain, zero additions/closures. E1 unspent/not ready, U03 follow-ups deferred. Counter467/LB306; bets14/14 unchanged, LC467 due.

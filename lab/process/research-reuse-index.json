@@ -13660,6 +13660,46 @@
           "owner_ref": "explorations/conditional-build/d2-self-null-screen-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-self-null-transport-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md",
+      "tested_statement": "ESTABLISHED nonzero quadratic source on three actual reconstructed small-h connection tangents; full coupled nonlinear realization UNDETERMINED.",
+      "signature": {
+        "object": "d2-self-null-transport",
+        "carrier": "Full real invariant native connection kernel/image bundle",
+        "convention": "Original ordered interaction and full variable-coefficient ODE; normal rescaling and reconstructed kernel retained",
+        "class": "Original D2 real homogeneous small-h connection ODE, fixed lambda=1 and three inherited null image seeds, full reconstructed fields on s=h tau local collars.",
+        "premises": [
+          "d2-self-null-screen-2026-12-21",
+          "d2-clock-mode-2026-12-20",
+          "d2-clock-source-2026-12-21",
+          "d2-clock-compatibility-2026-12-21",
+          "d2-kernel-lower-2026-12-16"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-self-null-transport-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_self_null_transport_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Full native homogeneous ODE has controlled s=h tau inverse-flow limit; exact nonzero source transfers to three actual small-h connection tangents. Not a coupled solution or universal no-go.",
+      "owner_ref": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual nonlinear coupled realization, retaining full connection corrections and constant-J metric condition",
+          "owner_ref": "explorations/conditional-build/d2-self-null-transport-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
