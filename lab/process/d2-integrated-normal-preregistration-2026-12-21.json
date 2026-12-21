@@ -1,0 +1,31 @@
+{
+  "id": "d2-integrated-normal-2026-12-21",
+  "registered_at": "2026-12-21T23:58:09.235322+00:00",
+  "basis_revision": "204a575789faa2f0977e3c744bc9ed4d7e4bc2cc",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the full leading formal fourth-normal metric coefficient survive fibre integration on the existing small ordinary coordinate-ball class with a nonsingular six-spatial-metric block?",
+  "class_covered": "Native zero-matter D2 stationary small-h branch, eta section, base conormal dt, ordinary ball in ten independent symmetric y coordinates centered at eta. Formal normal Schur coefficient only, not an actual inverse.",
+  "criteria": {
+    "ESTABLISHED": "Exact leading small-ball matrix and rank, with original-density transfer and specified h/R quantifiers; expose shape sensitivity with fixed Frobenius control.",
+    "RULED OUT": "No native or route kill sought; zero leading coefficient is scoped arithmetic only.",
+    "UNDETERMINED": "Full coefficient or original-density/face-term transfer cannot be justified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Readiness-informed by owned H=-B/8 and formal S4 leading term; averaged quadratic matrix not computed.",
+  "fixed_test": "Compute Omega linear in fibre displacement at eta and B quadratic using frozen eta contractions. Integrate via covariance R\u00b2/12 times identity in unscaled ten symmetric coordinates. Check all ten metric amplitudes and six spatial minor. Frobenius ball uses diagonal variance1, offdiagonal1/2 as fixed control. No alternative weights searched.",
+  "cap_grouped_controls": 60,
+  "search_cap": "One native ball class and one declared normalization control; no regulator optimization.",
+  "selection": "B469 native L1/L2 evolving-metric coefficient prerequisite; counter469/LB307; bets15/14 unchanged; LC471 next.",
+  "reuse": [
+    "d2-fourth-normal-2026-12-16",
+    "d2-normal-transfer-2026-12-17",
+    "d2-fibre-moment-2026-12-13",
+    "d2-common-harmonics-2026-12-21"
+  ],
+  "kill_condition": "No actual Schur inverse, coupled characteristic/CK theorem, physical regulator or positive energy inferred; limits R then h kept explicit."
+}
