@@ -13377,6 +13377,44 @@
           "owner_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-smoothed-limit-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "tested_statement": "ESTABLISHED quantitative bounded-vector semigroup/resolvent convergence, norm-resolvent convergence by compactness, real-time unitary and vacuum spectral convergence for the fixed smoothed model; native current/endpoint realization UNDETERMINED.",
+      "signature": {
+        "object": "lc-smoothed-limit",
+        "carrier": "Full supplied strict-cone scalar Fock space",
+        "convention": "Normalized Haar T2, each cutoff Wick ordered with smoothed covariance, fixed S=(1-Delta)^(-1/2), unshifted Hamiltonian",
+        "class": "SPECULATIVE LC455 strict-cone scalar Fock comparator on normalized Haar T2; fixed smoothing, all occupation sectors, unchanged K and covariance-specific Wick ordering.",
+        "premises": [
+          "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+          "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+          "explorations/conditional-build/lc-spectral-escape-2026-12-21.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-smoothed-limit-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_smoothed_limit_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Unchanged fixed smoothed quartic on full Fock space; norm-resolvent and strong real-time convergence, compact spectra and vacuum moments. No native/current/endpoint transfer.",
+      "owner_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Field-current and differentiable endpoint realization on this fixed interaction; native transfer separately",
+          "owner_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

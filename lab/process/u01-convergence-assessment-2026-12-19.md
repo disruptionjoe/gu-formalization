@@ -319,3 +319,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B458 update
 
 [Quantitative harmonic control](../../explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md): ESTABLISHED native almost-every-clock inverse and formal coefficient bounds, an exact periodic zero-mean identity and actual base-independent coupled families. The latter demonstrate exact stationary compatibility only. Time-dependent convergence and general constraint preservation remain open; the derived upper bound is not evidence of divergence. Eight full obligations remain, zero additions/closures. U03 deferred, E1 unspent/not ready. Counter459, LB300, bets13/24 each unchanged. LC459 next, then stronger native inverse/existence control.
+
+### December21 LC459 cadence update
+
+[Fixed smoothed cutoff limit](../../explorations/conditional-build/lc-smoothed-limit-2026-12-21.md) proves operator and dynamical convergence inside the existing scalar comparator, with zero new interaction variants. It supplies no native D2 solution/domain estimate. Eight full obligations remain, U03 deferred, E1 unspent/not ready. B460 resumes the B458 native time-dependent inverse/existence question. Counter460; Joint14/24 and Merge13/24, LB300 unchanged.

@@ -1,0 +1,43 @@
+{
+  "id": "lc-smoothed-limit-2026-12-21",
+  "check_count": 31,
+  "checks": [
+    "variance-half OU Hermite degree0",
+    "variance-half OU Hermite degree1",
+    "variance-half OU Hermite degree2",
+    "variance-half OU Hermite degree3",
+    "variance-half OU Hermite degree4",
+    "variance-half OU Hermite degree5",
+    "variance-half OU Hermite degree6",
+    "wrong OU diffusion fails",
+    "conditional Wick covariance addition",
+    "wrong fixed covariance detected",
+    "momentum potentials not pointwise increasing",
+    "momentum potentials not pointwise decreasing",
+    "Laplace rate integral",
+    "resolvent spectral energy maximum",
+    "common lower shift square completion",
+    "uniform lower constant",
+    "tail and rate constants",
+    "finite Markov generator preserves constants",
+    "finite Markov spectrum nonnegative",
+    "potential does not commute with free generator",
+    "factorized exponential second-order error",
+    "resolvent identity1",
+    "resolvent identity2",
+    "resolvent identity4",
+    "spike resolvent norm persists",
+    "spike L2 squared decays",
+    "strict cone minimum frequency",
+    "admitting cone boundary produces zero frequencies",
+    "free-energy tail constant",
+    "martingale norm Pythagoras",
+    "weak convergence alone misses second moment"
+  ],
+  "dependencies": {
+    "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md": "82e024d955ac3549508400e4ca7876a37a74c5ceb7ec97f9cf006cabcdc54b71",
+    "explorations/conditional-build/lc-full-cutoff-2026-12-19.md": "4b613a470bf5caeaa081b028e888f3f707dc0743bdfb54f9085a92e0faf44a8b",
+    "lab/process/lc-smoothed-limit-preregistration-2026-12-21.json": "f989b5811d6009e1348fe10af616d5332c2aaabe644d43efb8be3e1b031ccc9c"
+  },
+  "limits": "Finite exact normalization, operator and inference controls; no infinite-mode simulation. Product OU/form identification, strong/norm resolvent and unitary convergence use owner proofs and review. No native transfer or numerical norm rate."
+}

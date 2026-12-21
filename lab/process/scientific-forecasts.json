@@ -1810,6 +1810,20 @@
       "test_granularity": "one native entire-response inverse estimate, periodic analytic map and formal growth test, with separate exact stationary control",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-smoothed-limit-2026-12-21",
+      "source": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-smoothed-limit-2026-12-21"
+      ],
+      "recorded_expected_delta": "Do the existing fixed smoothed-quartic cutoff Hamiltonians converge strongly to the owned form-sum Hamiltonian, with quantitative imaginary-time/resolvent control and valid real-time/vacuum consequences?",
+      "recorded_actual_delta": "ESTABLISHED quantitative bounded-vector semigroup/resolvent convergence, norm-resolvent convergence by compactness, real-time unitary and vacuum spectral convergence for the fixed smoothed model; native current/endpoint realization UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed-model cutoff convergence test with separate compactness and spectral consequences; zero new ansatz or native adoption",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2935,6 +2949,12 @@
       "description": "Can the owned entire response give quantitative common-clock inverse and formal coefficient bounds strong enough to settle native time-dependent coupled convergence?",
       "reported_attempt_ids": [
         "d2-quantitative-harmonics-2026-12-21"
+      ]
+    },
+    "lc-smoothed-limit-2026-12-21": {
+      "description": "Do the existing fixed smoothed-quartic cutoff Hamiltonians converge strongly to the owned form-sum Hamiltonian, with quantitative imaginary-time/resolvent control and valid real-time/vacuum consequences?",
+      "reported_attempt_ids": [
+        "lc-smoothed-limit-2026-12-21"
       ]
     }
   },
@@ -12230,6 +12250,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native D2 zero-matter constant-eta small-positive-h branch, fixed rho-normal correction seeds, ordinary local regulator and one harmonic clock; stationary controls kept separate."
+      }
+    },
+    {
+      "id": "lc-smoothed-limit-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-smoothed-limit-2026-12-21",
+      "attempt_id": "lc-smoothed-limit-2026-12-21",
+      "source": "lab/process/lc-smoothed-limit-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T22:22:43.698365+00:00",
+      "registered_at": "2026-12-21T22:22:43.698365+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0422,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+      "statement": "Do the existing fixed smoothed-quartic cutoff Hamiltonians converge strongly to the owned form-sum Hamiltonian, with quantitative imaginary-time/resolvent control and valid real-time/vacuum consequences?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.14
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do the existing fixed smoothed-quartic cutoff Hamiltonians converge strongly to the owned form-sum Hamiltonian, with quantitative imaginary-time/resolvent control and valid real-time/vacuum consequences?",
+        "provenance": {
+          "type": "Readiness-informed by existing L2 potential convergence and preliminary specialist OU/form review; new exact controls not run. Published04f00b9a4 before controls; registry copy at closeout.",
+          "ref": "lab/process/lc-smoothed-limit-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE LC455 strict-cone scalar Fock comparator on normalized Haar T2; fixed smoothing, all occupation sectors, unchanged K and covariance-specific Wick ordering."
       }
     }
   ],

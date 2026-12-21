@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 459,
+    "count": 460,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10798,5 +10798,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED almost-every-clock inverse and formal coefficient bounds, exact periodic zero-mean identity and actual stationary coupled families; time-dependent coupled convergence UNDETERMINED.",
     "effect": "Quantitative harmonic and formal coefficient bounds; exact stationary coupled controls, no time-dependent convergence proof. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "lc_smoothed_limit_2026_12_21": {
+    "evidence": "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED quantitative bounded-vector semigroup/resolvent convergence, norm-resolvent convergence by compactness, real-time unitary and vacuum spectral convergence for the fixed smoothed model; native current/endpoint realization UNDETERMINED.",
+    "effect": "SPECULATIVE modified scalar comparator; no scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap or priority change. Eight U01 obligations unchanged."
   }
 }
