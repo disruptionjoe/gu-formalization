@@ -1,0 +1,44 @@
+{
+  "id": "d2-image-values-2026-12-21",
+  "registered_at": "2026-12-21T21:23:04.061660+00:00",
+  "basis_revision": "4577928f50dafe8093c9cac64b26bb44da7fa1f7",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Do free auxiliary Cauchy jets realize the full native normal-image value at a point by actual homogeneous connection fields, and supply a complete value/first-jet recipe for testing the remaining integrated metric response?",
+  "class_covered": "Same zero-matter D2 small-h branch, fixed analytic geometry and nonnull fibre-only normal, fixed clock character and finite h-independent analytic extension family; no arbitrary surface trace or metric rank claim.",
+  "criteria": {
+    "ESTABLISHED": "Projected subleading polynomial and mixed-jet controls plus CK prove full normal-image point-value realization; constrained auxiliary34/35 jet recipe retains original mixed metric terms.",
+    "RULED OUT": "No native/global exclusion sought.",
+    "UNDETERMINED": "Point-value or response-recipe bridge unproved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.19
+  },
+  "forecast_disclosure": "Readiness-informed by independent specialist assessment of the free-jet derivation; no new exact controls executed.",
+  "controls": [
+    "native annihilating polynomial and subleading inverse",
+    "zero lower jets and kappa order",
+    "mixed tangential derivative control",
+    "constrained34/35-jet recurrence",
+    "point versus surface inverse countercontrol",
+    "rank versus metric-image countercontrol"
+  ],
+  "cap_grouped_controls": 80,
+  "selection": "B453 after B452; native L1/L2, no ready T1 displaced; LC455 precedence.",
+  "kill_condition": "No class kill; large image-value realization does not imply full metric response or exact coupled solutions.",
+  "reuse": [
+    "d2-right-multiplier-2026-12-21",
+    "d2-normal-kernel-2026-12-16",
+    "d2-kernel-lower-2026-12-16",
+    "d2-clock-feedback-2026-12-21",
+    "d2-higher-compatibility-2026-12-21"
+  ],
+  "observer_readout_premise": "Not applicable: auxiliary solution construction, no physical state/readout admission.",
+  "limits": [
+    "Point value only, not arbitrary analytic traces",
+    "No numerical threshold at h1/12 or full metric rank",
+    "Eight full U01 obligations open; U03 deferred; E1 unspent"
+  ]
+}
