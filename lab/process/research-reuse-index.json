@@ -12894,6 +12894,47 @@
           "owner_ref": "explorations/conditional-build/d2-right-multiplier-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-spectral-escape-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "tested_statement": "ESTABLISHED fixed positive vacuum spectral escape; RULED OUT every cutoff-diverging subsequential strong-resolvent limit to a densely defined selfadjoint operator on the same unchanged Fock space. Altered constructions and native transfer UNDETERMINED.",
+      "signature": {
+        "object": "lc-spectral-escape",
+        "carrier": "Full supplied scalar Fock space with fixed vacuum spectral measure",
+        "convention": "Unshifted full-cutoff H_M, fixed Hilbert identification, M tending to infinity",
+        "class": "Existing supplied strict-cone Wick quartic on normalized Haar T2, full occupation H_M, no energy shift/counterterm, fixed Fock identification and unit vacuum, M_j tending to infinity.",
+        "premises": [
+          "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+          "explorations/conditional-build/lc-response-floor-2026-12-20.md",
+          "explorations/conditional-build/lc-cutoff-form-2026-12-21.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-spectral-escape-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_spectral_escape_probe.py",
+        "Lean/GUFormalization/LCSpectralEscape.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Owned full-operator second/fourth moments give a fixed vacuum escape floor1/64834708 beyond M/(1000sqrt2). No semiboundedness or limiting-vacuum-domain premise. Counterterms and changed identifications not tested.",
+      "owner_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "exclusions": [
+        "Same-Fock densely defined selfadjoint strong-resolvent subsequential limit of unchanged H_M"
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Changed moment sequence via interaction/counterterm, changed Hilbert identification or admission, each requiring a new typed discriminator",
+          "owner_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

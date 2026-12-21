@@ -1642,6 +1642,20 @@
       "test_granularity": "one preregistered native right-multiplier construction, analytic forced theorem and dependent nonlinear extension",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-spectral-escape-2026-12-21",
+      "source": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-spectral-escape-2026-12-21"
+      ],
+      "recorded_expected_delta": "Do the owned full-cutoff spectral moment bounds force non-tight fixed-vacuum measures and exclude subsequential selfadjoint strong-resolvent limits on the unchanged Fock space?",
+      "recorded_actual_delta": "ESTABLISHED fixed positive vacuum spectral escape; RULED OUT every cutoff-diverging subsequential strong-resolvent limit to a densely defined selfadjoint operator on the same unchanged Fock space. Altered constructions and native transfer UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one unchanged full-cutoff spectral moment/tightness test, no new action variant",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2695,6 +2709,12 @@
       "description": "Does a finite native right multiplier give actual local analytic forced connection responses and, conditionally, a nonlinear connection family tangent to the owned modes?",
       "reported_attempt_ids": [
         "d2-right-multiplier-2026-12-21"
+      ]
+    },
+    "lc-spectral-escape-2026-12-21": {
+      "description": "Do the owned full-cutoff spectral moment bounds force non-tight fixed-vacuum measures and exclude subsequential selfadjoint strong-resolvent limits on the unchanged Fock space?",
+      "reported_attempt_ids": [
+        "lc-spectral-escape-2026-12-21"
       ]
     }
   },
@@ -11558,6 +11578,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Unchanged analytic D2 zero-matter own-wedge branch, fixed constant basic metric, sufficiently small nonzero h; local nonnull analytic normal and real primary-minus carrier, including the two-clock invariant receiver."
+      }
+    },
+    {
+      "id": "lc-spectral-escape-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-spectral-escape-2026-12-21",
+      "attempt_id": "lc-spectral-escape-2026-12-21",
+      "source": "lab/process/lc-spectral-escape-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T20:06:40.325564+00:00",
+      "registered_at": "2026-12-21T20:06:40.325564+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0114,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md",
+      "statement": "Do the owned full-cutoff spectral moment bounds force non-tight fixed-vacuum measures and exclude subsequential selfadjoint strong-resolvent limits on the unchanged Fock space?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.92,
+          "UNDETERMINED": 0.07,
+          "RULED OUT": 0.01
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do the owned full-cutoff spectral moment bounds force non-tight fixed-vacuum measures and exclude subsequential selfadjoint strong-resolvent limits on the unchanged Fock space?",
+        "provenance": {
+          "type": "Readiness-informed proof forecast after one independent analytical review, before exact controls. Not blind discovery or general interacting-theory odds. Published38a274846 before controls; registry copy at closeout. Preregistration enum spelling RULED_OUT normalized to registry RULED OUT without changing its0.01 probability.",
+          "ref": "lab/process/lc-spectral-escape-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Existing supplied strict-cone Wick quartic on normalized Haar T2, full occupation H_M, no energy shift/counterterm, fixed Fock identification and unit vacuum, M_j tending to infinity."
       }
     }
   ],

@@ -1,0 +1,76 @@
+{
+  "id": "lc-spectral-escape-2026-12-21",
+  "checks": [
+    "fourth moment constant",
+    "escape floor",
+    "positive nontrivial floor",
+    "threshold from inherited source bound",
+    "Hermitian full block",
+    "source norm is second spectral moment",
+    "second application retains vacuum return",
+    "orthogonal fourth moment decomposition",
+    "omitting vacuum return rejected",
+    "block fourth moment bound",
+    "exact tail inequality 0",
+    "exact tail inequality 1",
+    "exact tail inequality 2",
+    "exact tail inequality 3",
+    "fixed tail and bounded ratio 2",
+    "rare tail lacks uniform ratio 2",
+    "fixed tail and bounded ratio 4",
+    "rare tail lacks uniform ratio 4",
+    "fixed tail and bounded ratio 16",
+    "rare tail lacks uniform ratio 16",
+    "fixed tail and bounded ratio 64",
+    "rare tail lacks uniform ratio 64",
+    "moving projection control 1",
+    "moving projection control 2",
+    "moving projection control 3",
+    "moving projection control 4",
+    "fixed vector normalized geometric series",
+    "compact-window gap",
+    "half threshold loss is not full escape",
+    "subprobability escape control retains local mass"
+  ],
+  "checks_passed": 30,
+  "C": 4026,
+  "D": 16208677,
+  "escape_floor": "1/64834708",
+  "threshold_squared_lower": "M^2/2000000",
+  "finite_distributions": [
+    {
+      "m2": "1/2",
+      "m4": "1/2",
+      "tail": "1/2",
+      "lower": "1/8"
+    },
+    {
+      "m2": "3",
+      "m4": "27",
+      "tail": "1/3",
+      "lower": "1/12"
+    },
+    {
+      "m2": "59/10",
+      "m4": "487/2",
+      "tail": "3/10",
+      "lower": "3481/97400"
+    },
+    {
+      "m2": "16",
+      "m4": "256",
+      "tail": "1",
+      "lower": "1/4"
+    }
+  ],
+  "block_second_moment": "13",
+  "block_fourth_moment": "282",
+  "scope": "Exact algebraic controls; actual full-cutoff domain, moment transfer and infinite-dimensional no-limit proof are reviewed mathematics in owner.",
+  "owner_hashes": {
+    "explorations/conditional-build/lc-full-cutoff-2026-12-19.md": "4b613a470bf5caeaa081b028e888f3f707dc0743bdfb54f9085a92e0faf44a8b",
+    "explorations/conditional-build/lc-response-floor-2026-12-20.md": "98ff9e22d06755615b46a42e475e0668460cbfdf6a0e82c70839fa43fa774e0c",
+    "explorations/conditional-build/lc-cutoff-form-2026-12-21.md": "1a96351d21b79600aaa30e2a0bfee853efb09577c6b98a4ea40c0d8614b48b23",
+    "lab/process/lc-spectral-escape-preregistration-2026-12-21.json": "5128c916723c5ed02afaccc3441be04cee80e1484efec0a60ce75c0e72a08173"
+  },
+  "probe_sha256": "29df72c38bd705f684d8d5f12b7eea54b735292ab6afbdf7ca58760a4cb741fb"
+}

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 8b620c020
+revision_basis: 38a274846
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B446 proves actual local analytic forced connection response and nonlinear tangent integration at fixed basic metric using a native right multiplier, retaining all lower terms. Next ordinary test is integrated quadratic metric compatibility and available homogeneous or metric-response freedom on one common regulator/domain. Eight full obligations open, E1 unspent, U03 deferred; LC447 Joint Witness next if unchanged.
+  continuation: B446 proves actual local analytic forced connection response and nonlinear tangent integration at fixed basic metric using a native right multiplier, retaining all lower terms. Next ordinary test is integrated quadratic metric compatibility and available homogeneous or metric-response freedom on one common regulator/domain. Eight full obligations open, E1 unspent, U03 deferred; LC447 completed, ordinary B448 next.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40578,3 +40578,9 @@ d2_right_multiplier_2026_12_21:
   evidence: explorations/conditional-build/d2-right-multiplier-2026-12-21.md
   next_condition: Integrated quadratic metric compatibility of the actual connection correction, including common regulator/domain and homogeneous correction freedom.
   scope: Full actual connection operator at fixed basic metric, sufficiently small nonzero h. No arbitrary physical traces, stability, exterior bound or numerical h1/12 threshold. Counter447, LB291, bets unchanged.
+
+lc_spectral_escape_2026_12_21:
+  status: ESTABLISHED fixed vacuum spectral escape; RULED OUT unchanged same-Fock selfadjoint strong-resolvent subsequential limit
+  evidence: explorations/conditional-build/lc-spectral-escape-2026-12-21.md
+  next_condition: A changed moment or Hilbert-identification premise with a fixed discriminator before further Joint Witness limit work; B448 resumes native U01 integrated metric compatibility.
+  scope: SPECULATIVE scalar comparator, all occupation channels. No original bet kill, counterterm failure, native transfer or physical exclusion. Counter448; Joint Witness12/24, Positive Merge12/24, LB291.
