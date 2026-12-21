@@ -13336,6 +13336,47 @@
           "owner_ref": "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-quantitative-harmonics-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "tested_statement": "ESTABLISHED almost-every-clock inverse and formal coefficient bounds, exact periodic zero-mean identity and actual stationary coupled families; time-dependent coupled convergence UNDETERMINED.",
+      "signature": {
+        "object": "d2-quantitative-harmonics",
+        "carrier": "Native real primary-minus connection fields and basic metric tests on a fixed local product regulator",
+        "convention": "Periodic analytic boundary data, original raw response with h and volume; analytic zero-count estimate, no fibre integration by parts",
+        "class": "Native D2 zero-matter constant-eta small-positive-h branch, fixed rho-normal correction seeds, ordinary local regulator and one harmonic clock; stationary controls kept separate.",
+        "premises": [
+          "d2-right-multiplier-2026-12-21",
+          "d2-common-harmonics-2026-12-21",
+          "d2-image-values-2026-12-21",
+          "d2-temporal-response-2026-12-21",
+          "d2-higher-compatibility-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-quantitative-harmonics-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_quantitative_harmonics_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Almost-every-clock inverse exp(C j log j), formal coefficients bounded by A^n exp(C n\u00b2 log(n+1)); exact stationary families are separate controls, not dynamic L1/L2 closure.",
+      "owner_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantitative inverse estimates sufficient for actual convergence, or a different coupled existence mechanism",
+          "owner_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

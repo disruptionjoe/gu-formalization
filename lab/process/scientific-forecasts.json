@@ -1796,6 +1796,20 @@
       "test_granularity": "one uniform nonlinear analytic-data map and consistent all-order formal recursion; not actual coupled convergence",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-quantitative-harmonics-2026-12-21",
+      "source": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-quantitative-harmonics-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can the owned entire response give quantitative common-clock inverse and formal coefficient bounds strong enough to settle native time-dependent coupled convergence?",
+      "recorded_actual_delta": "ESTABLISHED almost-every-clock inverse and formal coefficient bounds, exact periodic zero-mean identity and actual stationary coupled families; time-dependent coupled convergence UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native entire-response inverse estimate, periodic analytic map and formal growth test, with separate exact stationary control",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2915,6 +2929,12 @@
       "description": "Does one uniform nonlinear auxiliary CK map give consistent coupled formal corrections to every order and actual connection approximants on one fixed native domain and regulator?",
       "reported_attempt_ids": [
         "d2-nonlinear-domain-2026-12-21"
+      ]
+    },
+    "d2-quantitative-harmonics-2026-12-21": {
+      "description": "Can the owned entire response give quantitative common-clock inverse and formal coefficient bounds strong enough to settle native time-dependent coupled convergence?",
+      "reported_attempt_ids": [
+        "d2-quantitative-harmonics-2026-12-21"
       ]
     }
   },
@@ -12174,6 +12194,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native D2 zero-matter constant-eta small-positive-h branch; fixed analytic auxiliary jet33 data, B454 correction columns, B453 independent image directions, one nonzero harmonic clock and ordinary fixed fibre ball."
+      }
+    },
+    {
+      "id": "d2-quantitative-harmonics-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-quantitative-harmonics-2026-12-21",
+      "attempt_id": "d2-quantitative-harmonics-2026-12-21",
+      "source": "lab/process/d2-quantitative-harmonics-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T22:13:54.414705+00:00",
+      "registered_at": "2026-12-21T22:13:54.414705+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1742,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md",
+      "statement": "Can the owned entire response give quantitative common-clock inverse and formal coefficient bounds strong enough to settle native time-dependent coupled convergence?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.29
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the owned entire response give quantitative common-clock inverse and formal coefficient bounds strong enough to settle native time-dependent coupled convergence?",
+        "provenance": {
+          "type": "Readiness-informed by B456/B457 and preliminary specialist minimum-modulus assessment; new exact controls not run. Published 2ed037103 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-quantitative-harmonics-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native D2 zero-matter constant-eta small-positive-h branch, fixed rho-normal correction seeds, ordinary local regulator and one harmonic clock; stationary controls kept separate."
       }
     }
   ],
