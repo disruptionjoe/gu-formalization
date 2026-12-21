@@ -1,0 +1,48 @@
+{
+  "id": "d2-right-multiplier-2026-12-21",
+  "registered_at": "2026-12-21T19:53:28.547214+00:00",
+  "basis_revision": "740b4e2b309a89e8d4b8d5019f64f08f96848f2c",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does a finite native right multiplier give actual local analytic forced connection responses and, conditionally, a nonlinear connection family tangent to the owned modes?",
+  "class_covered": "Unchanged analytic D2 zero-matter own-wedge branch, fixed constant basic metric, sufficiently small nonzero h; local nonnull analytic normal and real primary-minus carrier, including the two-clock invariant receiver.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate native polynomial and ordered right-composition theorem, prove small-h noncharacteristic analytic response; record whether the registered nonlinear tangent extension follows. No metric closure inferred.",
+    "RULED OUT": "A scoped exact failure of the proposed construction only, with required review before any kill promotion.",
+    "UNDETERMINED": "Native polynomial, order coefficient, analytic theorem or response reconstruction not proved; keep partial controls without existence claim."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Readiness-informed analytical route derived before registration, not a blind discovery forecast. No new polynomial, graph census or exact composition controls run.",
+  "constants_recipe": "Union of positive clique 4j\u00b2 (j1..12) and bipartite 4p(13-p) (p1..12); overinclusive is acceptable, deduplicate exactly after registration.",
+  "ordering": "D^k Box^j, with actual rough Laplacian Box on the right; M is formal quotient of F(X,Q)-F(-kappa,Q) by X+kappa.",
+  "conditional_nonlinear": "After forced theorem passes: set T=Tstar+epsilon v+M a, use exact quadratic N, solve analytic highest-normal-derivative equation for a with zero auxiliary normal jets; prove a=O(epsilon\u00b2). Fixed basic metric, original metric Euler row remains open.",
+  "controls": [
+    "all normal graph blocks and signs annihilated",
+    "formal quotient and highest weighted symbol",
+    "ordered noncommuting composition with variable coefficients",
+    "right-versus-left residual countercontrol",
+    "small-h normal coefficient domination without dropping geometric remainder",
+    "nonlinear highest-jet implicit Jacobian and parameter derivative"
+  ],
+  "cap_grouped_controls": 100,
+  "kill_condition": "No full L1/L2 or physical-domain kill.",
+  "selection": "B446 native L1/L2; LC447 Joint Witness next if unchanged; U03 deferred, E1 unspent.",
+  "limits": [
+    "Existence of some analytic response does not prescribe arbitrary original traces or prove uniqueness.",
+    "Auxiliary jets are proof choices, not physical boundary data.",
+    "No numerical h1/12 threshold, uniform exterior estimate or integrated metric solution.",
+    "Connection-only nonlinear family is not a coupled D2 solution."
+  ],
+  "reuse": [
+    "d2-normal-kernel-2026-12-16",
+    "wedge-kernel-constraint-2026-11-28",
+    "d2-kernel-lower-2026-12-16",
+    "d2-quadratic-source-2026-12-21",
+    "d2-two-clock-2026-12-21",
+    "d2-two-clock-symbol-2026-12-21"
+  ]
+}
