@@ -12658,6 +12658,43 @@
           "owner_ref": "explorations/conditional-build/d2-clock-profiles-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-clock-spatial-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "tested_statement": "ESTABLISHED actual spatially varying real coupled packets on one fixed regulator over an open timelike frequency region, with six metric and two curvature channels. Full L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-clock-spatial",
+        "carrier": "Spatially varying basic metric and real connection packet fields",
+        "convention": "One fixed permitted small h and ordinary fibre ball; compact timelike direction parameters, original weak metric row and sufficient Fourier decay",
+        "class": "D2 real zero-matter small-h branch, full transported metric10/homogeneous6 response families, one unchanged local fibre ball, compact timelike direction parameters and sufficient Gaussian temporal-frequency decay.",
+        "premises": [
+          "explorations/conditional-build/d2-clock-profiles-2026-12-21.md",
+          "explorations/conditional-build/d2-clock-mode-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-clock-spatial-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_clock_spatial_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Analytic proper Lorentz-direction families, metric moments recomputed on unchanged V, holomorphic adjugate compatibility and four-dimensional Fourier synthesis. No native moment entries or numerical Gaussian constants evaluated; no nonlinear/Cauchy/physical claim.",
+      "owner_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Nonlinear/second-order coupled compatibility, arbitrary fibre-tangential data and full Cauchy domain",
+          "owner_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

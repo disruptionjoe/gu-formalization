@@ -1558,6 +1558,20 @@
       "test_granularity": "one common-domain entire compatibility and coupled profile synthesis",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-clock-spatial-2026-12-21",
+      "source": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-clock-spatial-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can the native coupled profile family support genuine spatially varying analytic packets on one fixed regulator through a small open timelike direction cone?",
+      "recorded_actual_delta": "ESTABLISHED actual spatially varying real coupled packets on one fixed regulator over an open timelike frequency region, with six metric and two curvature channels. Full L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native spatial-direction extension and fixed-regulator packet test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2575,6 +2589,12 @@
       "description": "Can entire compatibility generators synthesize actual full real coupled clock profiles on one fixed local regulator, with nonzero basic curvature?",
       "reported_attempt_ids": [
         "d2-clock-profiles-2026-12-21"
+      ]
+    },
+    "d2-clock-spatial-2026-12-21": {
+      "description": "Can the native coupled profile family support genuine spatially varying analytic packets on one fixed regulator through a small open timelike direction cone?",
+      "reported_attempt_ids": [
+        "d2-clock-spatial-2026-12-21"
       ]
     }
   },
@@ -11222,6 +11242,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 real zero-matter small-h branch, same tensor-labelled homogeneous6 and particular metric10 families, fixed permitted h and fixed ordinary local fibre ball, original weak integrated metric row, Gaussian Fourier histories."
+      }
+    },
+    {
+      "id": "d2-clock-spatial-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-clock-spatial-2026-12-21",
+      "attempt_id": "d2-clock-spatial-2026-12-21",
+      "source": "lab/process/d2-clock-spatial-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T18:59:32.898178+00:00",
+      "registered_at": "2026-12-21T18:59:32.898178+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1082,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-clock-spatial-2026-12-21.md",
+      "statement": "Can the native coupled profile family support genuine spatially varying analytic packets on one fixed regulator through a small open timelike direction cone?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.04,
+          "UNDETERMINED": 0.21
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the native coupled profile family support genuine spatially varying analytic packets on one fixed regulator through a small open timelike direction cone?",
+        "provenance": {
+          "type": "Verification-informed from B440 and independent specialist readiness review; not a blind prediction. Published 521b070ce before computation; central registry copied at closeout.",
+          "ref": "lab/process/d2-clock-spatial-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 real zero-matter small-h branch, full transported metric10/homogeneous6 response families, one unchanged local fibre ball, compact timelike direction parameters and sufficient Gaussian temporal-frequency decay."
       }
     }
   ],
