@@ -1,0 +1,36 @@
+{
+  "id": "lc-merge-view-descent-2026-12-21",
+  "registered_at": "2026-12-21T23:02:19.863340+00:00",
+  "basis_revision": "8d88483efc63bc921a25d2f30673d6e1269f3bf8",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "Can a nonzero common invariant linear subquotient retain both original views and a static positive conserved form for all real lambda?",
+  "class_covered": "SPECULATIVE unchanged six-S128 frozen N/C pair, invariant R subset S, both original q+ and q- descend, static positive Hermitian form conserved for every -iN-lambda C.",
+  "criteria": {
+    "ESTABLISHED": "Exact scoped decision from authenticated observability and invariant restriction certificate, with countercontrols and T1 review.",
+    "RULED OUT": "A false observability or transfer premise is refuted; no broader bet kill.",
+    "UNDETERMINED": "Missing exact finite certificate or required review."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.9,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.09
+  },
+  "forecast_disclosure": "Readiness-informed proof synthesis; no new products run. Forecast concerns certified decision, not a preferred physical outcome.",
+  "fixed_test": "Authenticate rows O=(f,a,b), FN, FNC, FNCN as identity on six natural coordinates. Invisible common invariant radicals must vanish; combine with owned no-positive-invariant-restriction certificate.",
+  "cap_grouped_controls": 40,
+  "selection": "LC463; Merge13/24 has11 remaining, Joint14/24 has10; no new action variant.",
+  "reuse": [
+    "lc-connection-merge-2026-12-17",
+    "lc-merge-restriction-2026-12-20",
+    "lc-merge-ideal-2026-12-21",
+    "lc-merge-map-2026-12-21"
+  ],
+  "kill_condition": "Scoped common-static original-two-view-preserving subquotient exclusion only. Original instantaneous merge/composition bet, fixed lambda, time-dependent forms and native domains unchanged.",
+  "limits": [
+    "No view or cost replacement",
+    "No positivity inferred from observability",
+    "No lane-B absorption",
+    "Eight full U01 obligations unchanged"
+  ]
+}
