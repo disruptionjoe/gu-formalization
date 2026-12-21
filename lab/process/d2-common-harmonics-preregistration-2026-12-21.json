@@ -1,0 +1,38 @@
+{
+  "id": "d2-common-harmonics-2026-12-21",
+  "registered_at": "2026-12-21T21:55:00.152899+00:00",
+  "basis_revision": "a2917da949fccf28a995db033172a88e015f73ee",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the fixed B454 ten-column family be realized on a common local domain so that one parameter triple gives invertible original integrated metric response at every nonzero integer temporal harmonic?",
+  "class_covered": "Native D2 zero-matter constant-eta small-positive-h branch; fixed B454 rho-normal ten auxiliary seeds, ordinary fixed-center fibre balls, one positive fundamental frequency and all its nonzero integer harmonics.",
+  "criteria": {
+    "ESTABLISHED": "Prove uniform linear analytic CK domain and analytic parameter dependence; prove each determinant nontrivial on connected admissible parameter space and simultaneous nonvanishing by countable avoidance.",
+    "RULED OUT": "No native or broad class kill sought.",
+    "UNDETERMINED": "A common-domain or analytic-family bridge is missing; record it without replacing the target by finite sampled frequencies."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.29
+  },
+  "forecast_disclosure": "Readiness-informed by B454 determinant, CK majorant proof and independent readiness review; new controls not run.",
+  "fixed_family": "Same ten rho-normal seeds and analytic extensions, no frequency-by-frequency point inverse or adaptive regulator shape; h,omega,R are existential proof parameters, not physical data.",
+  "cap_grouped_controls": 50,
+  "selection": "B456 native L1/L2 after mandatory LC455; Counter456/LB297, bets13/24 each.",
+  "kill_condition": "No uniform inverse or nonlinear solution inference from nonzero determinants.",
+  "observer_readout_premise": "Original native weak metric row, not state/readout admission.",
+  "reuse": [
+    "d2-temporal-response-2026-12-21",
+    "d2-image-values-2026-12-21",
+    "d2-right-multiplier-2026-12-21",
+    "d2-higher-compatibility-2026-12-21"
+  ],
+  "limits": [
+    "No numerical held h1/12 certificate",
+    "No inverse norm or nonlinear convergence guarantee",
+    "Zero frequency excluded; prior zero-channel cancellation retains its scope",
+    "Forced/nonlinear common-domain recursion is a separate obligation",
+    "Eight full U01 obligations unchanged; U03 deferred and E1 unspent"
+  ]
+}
