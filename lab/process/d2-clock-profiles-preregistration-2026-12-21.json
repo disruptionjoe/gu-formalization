@@ -1,0 +1,43 @@
+{
+  "id": "d2-clock-profiles-2026-12-21",
+  "registered_at": "2026-12-21T18:52:42.989839+00:00",
+  "basis_revision": "1a0320d43a91a49ca9286b4104aec2fa8a10fe9d",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can entire compatibility generators synthesize actual full real coupled clock profiles on one fixed local regulator, with nonzero basic curvature?",
+  "class_covered": "D2 real zero-matter small-h branch, same tensor-labelled homogeneous6 and particular metric10 families, fixed permitted h and fixed ordinary local fibre ball, original weak integrated metric row, Gaussian Fourier histories.",
+  "criteria": {
+    "ESTABLISHED": "Common-domain entire moment matrix and division-free syzygies with sufficient Gaussian bound yield actual coupled linearized profiles; at least6 independent metric channels and2 curvature channels generically.",
+    "RULED OUT": "An exact owned dependency or identity defeats the proposed synthesis in this family. Any kill escalates T1.",
+    "UNDETERMINED": "Missing common-domain, growth or rank premise named precisely."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.03,
+    "UNDETERMINED": 0.17
+  },
+  "forecast_disclosure": "Verification-informed from B436/B438 and specialist readiness review of the adjugate construction; no blind novelty prediction.",
+  "controls": [
+    "maximal-rank adjugate kernel identities and pivot selection including Q",
+    "planted nonmaximal-rank and omitted-adjugate mistakes",
+    "entire multipliers at determinant zeros, no denominator",
+    "full homogeneous degree2 and forced degree4 with actual reconstruction pattern",
+    "Gaussian margin including determinant products and reality",
+    "rank/nullity metric-curvature channel bounds"
+  ],
+  "cap_grouped_controls": 45,
+  "kill_condition": "Failure of the declared coupled history construction only; no unrestricted L1/L2 or GU kill.",
+  "selection": "B440 ordinary after LC439; highest ready native common-domain and temporal-input test. No open Tier1; U03 cannot displace L1/L2.",
+  "limits": [
+    "Fixed h,V first; Gaussian weight exceeds aggregate growth threshold",
+    "No arbitrary prescribed metric profile or exhaustive kernel classification",
+    "No fixed radius uniform as h tends to0, held coupling bound, nonlinear or physical-domain theorem",
+    "E1 unspent; eight full U01 obligations unchanged"
+  ],
+  "reuse": [
+    "d2-clock-source-2026-12-21",
+    "d2-clock-feedback-2026-12-21",
+    "d2-clock-compatibility-2026-12-21",
+    "d2-clock-synthesis-2026-12-20"
+  ]
+}
