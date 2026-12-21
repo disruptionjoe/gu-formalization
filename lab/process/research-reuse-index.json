@@ -12732,6 +12732,46 @@
           "owner_ref": "explorations/conditional-build/d2-quadratic-source-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-merge-ideal-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
+      "tested_statement": "ESTABLISHED full ideal dimension64 inside algebra68, exact all-degree separator, quotient M2(C) and a positive simple invariant subquotient of the original faithful module. Original-view descent and native transfer UNDETERMINED.",
+      "signature": {
+        "object": "lc-merge-ideal",
+        "carrier": "Unchanged six-S128 complex frozen N/C module and its generated algebra",
+        "convention": "One common static positive form for all real amplitudes on an invariant subquotient",
+        "class": "SPECULATIVE unchanged six-S128 complex coefficient pair N6/C4(T45), common invariant complex subquotients and one positive conserved Hermitian form for all real lambda.",
+        "premises": [
+          "lc-merge-subquotient-2026-12-20",
+          "lc-merge-restriction-2026-12-20",
+          "lc-merge-visibility-2026-12-20",
+          "lc-connection-merge-2026-12-17"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-merge-ideal-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_merge_ideal_probe.py",
+        "Lean/GUFormalization/LCMergeIdeal.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Exact generated ideal closure, algebra quotient and positive simple factor. Faithfulness transfers existence to some S/R; R nonzero, S may equalV. No original-view/fixed-cost/native transfer.",
+      "owner_ref": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual invariant filtration with original O/q descent and fixed supplied view costs; native same-action solution/domain adapter",
+          "owner_ref": "explorations/conditional-build/lc-merge-ideal-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
