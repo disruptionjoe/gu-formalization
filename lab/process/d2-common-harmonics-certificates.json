@@ -1,0 +1,38 @@
+{
+  "id": "d2-common-harmonics-2026-12-21",
+  "checks": [
+    "replay owned ten-column minor",
+    "same rho-normal seed columns",
+    "mixed row degrees give22",
+    "imaginary harmonic leading coefficient",
+    "no zero-frequency determinant inference",
+    "nonzero harmonic rescaling 1",
+    "nonzero harmonic rescaling 2",
+    "nonzero harmonic rescaling 3",
+    "nonzero harmonic rescaling 7",
+    "fixed-domain normalized pullback",
+    "normalized radius limit",
+    "complex modulus real analytic",
+    "finite response right inverse",
+    "correction sign",
+    "raw integrated inverse retains volume",
+    "omitted volume changes residual",
+    "small inverse multiplier 1",
+    "small inverse multiplier 2",
+    "small inverse multiplier 4",
+    "analytic residual becomes growing correction",
+    "separate domains can shrink",
+    "uncountable exclusion countercontrol",
+    "harmonic root pullback"
+  ],
+  "check_count": 23,
+  "inherited_minor": "2652950875/262144",
+  "harmonic_degree": 22,
+  "dependencies": {
+    "explorations/conditional-build/d2-temporal-response-2026-12-21.md": "60c58e434345193c8b4bc57c2d2181e1c691ef337bd1a5c7551f46a80906deec",
+    "lab/process/d2-temporal-response-certificates.json": "acc822d0859f5726588e7bdce9ce5c25b5033420700e3cef60ac021357bc0e4f",
+    "explorations/conditional-build/d2-right-multiplier-2026-12-21.md": "6996930644157e26f4ffa7538455a24498e623250926c2f2dbb53ecdf0a26694",
+    "lab/process/d2-common-harmonics-preregistration-2026-12-21.json": "3553ff589132060ba64a112802e97c645012c434e9c2f8853b0c43204694b40a"
+  },
+  "limits": "Exact finite algebraic controls only; common CK domain, analytic dependence and Baire require written proof and review. No inverse bounds or nonlinear solution."
+}

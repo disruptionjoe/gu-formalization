@@ -1768,6 +1768,20 @@
       "test_granularity": "one fixed nonlocal interaction ansatz, full uncutoff form and vacuum tightness; no exponent scan or native adoption",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-common-harmonics-2026-12-21",
+      "source": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-common-harmonics-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can the fixed B454 ten-column family be realized on a common local domain so that one parameter triple gives invertible original integrated metric response at every nonzero integer temporal harmonic?",
+      "recorded_actual_delta": "ESTABLISHED one common native homogeneous domain and a dense residual set of parameter triples with full metric response at every nonzero integer harmonic; controlled inverse and forced/nonlinear common-domain realization UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one uniform linear analytic-domain and countable analytic-parameter argument; no sampled-frequency extrapolation or nonlinear existence",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2875,6 +2889,12 @@
       "description": "Does one fixed smoothing of the scalar quartic give a densely defined closed semibounded uncutoff Hamiltonian with vacuum in its operator domain and tight cutoff vacuum spectral probabilities?",
       "reported_attempt_ids": [
         "lc-smoothed-witness-2026-12-21"
+      ]
+    },
+    "d2-common-harmonics-2026-12-21": {
+      "description": "Can the fixed B454 ten-column family be realized on a common local domain so that one parameter triple gives invertible original integrated metric response at every nonzero integer temporal harmonic?",
+      "reported_attempt_ids": [
+        "d2-common-harmonics-2026-12-21"
       ]
     }
   },
@@ -12062,6 +12082,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE strict-cone scalar Fock comparator on normalized Haar T2, omega=sqrt(k\u00b2-l\u00b2), same K=dGamma(omega); replace the interaction field by Sq with w=(1+k\u00b2+l\u00b2)^(-1/2), coefficient1, all occupation sectors."
+      }
+    },
+    {
+      "id": "d2-common-harmonics-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-common-harmonics-2026-12-21",
+      "attempt_id": "d2-common-harmonics-2026-12-21",
+      "source": "lab/process/d2-common-harmonics-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T21:55:00.152899+00:00",
+      "registered_at": "2026-12-21T21:55:00.152899+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1742,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "statement": "Can the fixed B454 ten-column family be realized on a common local domain so that one parameter triple gives invertible original integrated metric response at every nonzero integer temporal harmonic?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.29
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the fixed B454 ten-column family be realized on a common local domain so that one parameter triple gives invertible original integrated metric response at every nonzero integer temporal harmonic?",
+        "provenance": {
+          "type": "Readiness-informed by B454 determinant, CK majorant proof and independent readiness review; new controls not run. Published cdd97e680 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-common-harmonics-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native D2 zero-matter constant-eta small-positive-h branch; fixed B454 rho-normal ten auxiliary seeds, ordinary fixed-center fibre balls, one positive fundamental frequency and all its nonzero integer harmonics."
       }
     }
   ],

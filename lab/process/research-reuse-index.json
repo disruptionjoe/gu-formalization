@@ -13257,6 +13257,45 @@
           "owner_ref": "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-common-harmonics-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "tested_statement": "ESTABLISHED one common native homogeneous domain and a dense residual set of parameter triples with full metric response at every nonzero integer harmonic; controlled inverse and forced/nonlinear common-domain realization UNDETERMINED.",
+      "signature": {
+        "object": "d2-common-harmonics",
+        "carrier": "Native real primary-minus connection fields and basic metric tests on a fixed local product regulator",
+        "convention": "Fixed B454 ten rho-normal seeds; full auxiliary PDE with frequency in Cauchy data; normalized ordinary ball integrals; no fibre integration by parts",
+        "class": "Native D2 zero-matter constant-eta small-positive-h branch; fixed B454 rho-normal ten auxiliary seeds, ordinary fixed-center fibre balls, one positive fundamental frequency and all its nonzero integer harmonics.",
+        "premises": [
+          "d2-temporal-response-2026-12-21",
+          "d2-image-values-2026-12-21",
+          "d2-right-multiplier-2026-12-21",
+          "d2-higher-compatibility-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-common-harmonics-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_common_harmonics_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "One fixed parameter triple supports all nonzero integer harmonics on a common homogeneous domain. Nonconstructive residual-set existence, no inverse bounds, forced-domain closure or nonlinear convergence",
+      "owner_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantitative inverse estimates and common-domain forced/nonlinear CK map, or a different actual nonlinear existence theorem",
+          "owner_ref": "explorations/conditional-build/d2-common-harmonics-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
