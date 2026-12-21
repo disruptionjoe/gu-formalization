@@ -1,0 +1,32 @@
+{
+  "id": "d2-self-null-transport-2026-12-21",
+  "registered_at": "2026-12-21T23:31:27.479843+00:00",
+  "basis_revision": "70c88b6a8091ca308929ba77138330acb52a31d0",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does actual small-h native normal propagation of at least one B465 null seed develop nonzero quadratic self-interaction?",
+  "class_covered": "Fixed native K95 primary-minus real coefficient seed space at the owned reference point, with original wedge interaction; not an evolution-invariant sector.",
+  "criteria": {
+    "ESTABLISHED": "Exact nonzero source in the rescaled inverse-symbol flow plus uniform convergence of actual reconstructed native fields proves a nonzero actual finite-h source.",
+    "RULED OUT": "All three actual trajectories proved quadratic-null throughout a declared neighborhood.",
+    "UNDETERMINED": "No source detected through the bounded exact test or actual-transfer hypotheses missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.3
+  },
+  "forecast_disclosure": "Readiness-informed by actual ODE mass dominance and B465 principal images, native inverse-flow test not computed.",
+  "fixed_test": "Inherited three null seeds, fixed real clock exponent lambda=1, s=sqrt(2)(rho-1) at rho1. Actual homogeneous connection ODE with q reconstructed. Limit s=h tau, r_tau=-G r where G is actual native normal group inverse at the point. Exact source Taylor coefficients through order4, extend to8 only if necessary. Uniform finite-h transfer required.",
+  "cap_grouped_controls": 80,
+  "search_cap": "One fixed seed set and normal; no alternate ansatz.",
+  "selection": "B466 native L1; counter466/LB305; LC467 next; both bets14/24.",
+  "reuse": [
+    "d2-self-null-screen-2026-12-21",
+    "d2-clock-mode-2026-12-20",
+    "d2-clock-source-2026-12-21",
+    "d2-clock-compatibility-2026-12-21",
+    "d2-kernel-lower-2026-12-16"
+  ],
+  "kill_condition": "No universal exclusion, metric preservation or full nonlinear coupled solution inferred; source is evaluated on actual linearized connection fields only."
+}
