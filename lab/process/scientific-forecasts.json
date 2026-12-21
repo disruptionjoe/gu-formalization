@@ -1474,6 +1474,20 @@
       "test_granularity": "one native metric source-closure test and top-jet kernel",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-merge-subquotient-2026-12-20",
+      "source": "lab/process/lc-merge-subquotient-preregistration-2026-12-20.json",
+      "source_commit": null,
+      "requirements": [
+        "lc-merge-subquotient-2026-12-20"
+      ],
+      "recorded_expected_delta": "Does the unchanged frozen N,C pair exclude every nonzero common positive invariant subquotient for all real connection amplitudes?",
+      "recorded_actual_delta": null,
+      "forecast_status": "prospective",
+      "test_granularity": "one common positive invariant subquotient test",
+      "disposition": "registered",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2455,6 +2469,12 @@
       "description": "Does the actual native basic-metric forcing map into the G0-invariant clock source sector for arbitrary analytic time profiles?",
       "reported_attempt_ids": [
         "d2-clock-metric-2026-12-20"
+      ]
+    },
+    "lc-merge-subquotient-2026-12-20": {
+      "description": "Does the unchanged frozen N,C pair exclude every nonzero common positive invariant subquotient for all real connection amplitudes?",
+      "reported_attempt_ids": [
+        "lc-merge-subquotient-2026-12-20"
       ]
     }
   },
@@ -10886,6 +10906,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 zero-matter real homogeneous small-h background; basic real metric variations p(t), connection Euler dual source on timelike dt locus. G0-invariant clock target; source real, prior actual solutions imaginary."
+      }
+    },
+    {
+      "id": "lc-merge-subquotient-2026-12-20",
+      "kind": "prospective",
+      "requirement": "lc-merge-subquotient-2026-12-20",
+      "attempt_id": "lc-merge-subquotient-2026-12-20",
+      "source": "lab/process/lc-merge-subquotient-preregistration-2026-12-20.json",
+      "recorded_at": "2026-12-21T00:57:18.495562+00:00",
+      "registered_at": "2026-12-21T00:57:18.495562+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Does the unchanged frozen N,C pair exclude every nonzero common positive invariant subquotient for all real connection amplitudes?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.2
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the unchanged frozen N,C pair exclude every nonzero common positive invariant subquotient for all real connection amplitudes?",
+        "provenance": {
+          "type": "Structural proof sketch based on owned C spectral projector and N square; no new compressed products or polynomial evaluated.",
+          "ref": "lab/process/lc-merge-subquotient-preregistration-2026-12-20.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE complex invariant subquotients S/R of frozen pair N6,C4(T45), one strictly positive conserved Hermitian form for every Llambda=-iN-lambda C, lambda real."
       }
     }
   ],

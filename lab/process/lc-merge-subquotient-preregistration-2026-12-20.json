@@ -1,0 +1,23 @@
+{
+  "id": "lc-merge-subquotient-2026-12-20",
+  "basis_revision": "87e71b27da128a9b53822f715ae37915e48cdcf9",
+  "registered_at": "2026-12-21T00:57:18.495562+00:00",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "Does the unchanged frozen N,C pair exclude every nonzero common positive invariant subquotient for all real connection amplitudes?",
+  "criteria": {
+    "ESTABLISHED": "An exact identity in alg(N,C) forces every positive common invariant subquotient to be zero; include explicit certificate and subquotient proof.",
+    "RULED OUT": "An explicitly typed nonzero invariant subquotient with a common positive conserved form refutes universal exclusion.",
+    "UNDETERMINED": "Bounded certificate search fails or domain/algebra transfer is missing; failure of a search is not absence."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Structural proof sketch based on owned C spectral projector and N square; no new compressed products or polynomial evaluated.",
+  "controls": "Same frozen S128^6 pair. Compute polynomial of (PNP)^2 on imP up to degree16; optional two-sided ideal-word certificate with total N,C length at most6. At most50 grouped exact controls, no full numerical spectrum. Check identities transfer through restrictions and quotients; arbitrary external left inverses do not suffice.",
+  "cap": "One algebraic domain discriminator; no guessed action variant, norm fit, new connection, physical admission or native transfer.",
+  "class_covered": "SPECULATIVE complex invariant subquotients S/R of frozen pair N6,C4(T45), one strictly positive conserved Hermitian form for every Llambda=-iN-lambda C, lambda real.",
+  "observer_readout_premise": "Original views O and q\u00b1 remain fixed; if all positive subquotients are zero none can retain a nonzero view. No necessity of this static common-form requirement for native physics is assumed."
+}
