@@ -12583,6 +12583,44 @@
           "owner_ref": "explorations/conditional-build/d2-clock-feedback-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-cutoff-form-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "tested_statement": "ESTABLISHED eventual full-cutoff matrix-element stabilization on D_alg; RULED OUT lower-semibounded form extensions containing D_alg and retaining those elements. Actual interacting resolvent limit UNDETERMINED.",
+      "signature": {
+        "object": "lc-cutoff-form",
+        "carrier": "Full supplied scalar Fock space and dense algebraic finite-support occupation domain",
+        "convention": "Unchanged normal-ordered quartic and unshifted cutoff Hamiltonians",
+        "class": "Existing scalar strict-cone projected Wick quartic Fock comparator, normalized Haar T2, all occupation channels, fixed unshifted H_M; D_alg finite linear span of finite-support occupation basis vectors.",
+        "premises": [
+          "explorations/conditional-build/lc-full-cutoff-2026-12-19.md",
+          "explorations/conditional-build/lc-response-floor-2026-12-20.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-cutoff-form-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_cutoff_form_probe.py",
+        "Lean/GUFormalization/LCCutoffForm.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Exact eventual scalar matrix elements; normalized full-domain trial energy<=-M/4027000. No strong-resolvent failure, original bet kill or native transfer.",
+      "owner_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual strong-resolvent limit, changed domain or representation, separately authorized renormalized interaction",
+          "owner_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

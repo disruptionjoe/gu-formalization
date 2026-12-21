@@ -1530,6 +1530,20 @@
       "test_granularity": "one native mixed-rank and actual coupled-feedback transfer",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-cutoff-form-2026-12-21",
+      "source": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-cutoff-form-2026-12-21"
+      ],
+      "recorded_expected_delta": "Do unchanged full-cutoff Wick forms stabilize on the common dense algebraic occupation domain, and can any semibounded form extension retain that domain and those matrix elements?",
+      "recorded_actual_delta": "ESTABLISHED eventual full-cutoff matrix-element stabilization on D_alg; RULED OUT lower-semibounded form extensions containing D_alg and retaining those elements. Actual interacting resolvent limit UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one common-domain cutoff comparison and extension test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2535,6 +2549,12 @@
       "description": "Does a six-label native normal-image family have rank6 cubic metric pairing, transferring through actual lower terms to curvature-bearing coupled tangents on sufficiently small fixed local regulators?",
       "reported_attempt_ids": [
         "d2-clock-feedback-2026-12-21"
+      ]
+    },
+    "lc-cutoff-form-2026-12-21": {
+      "description": "Do unchanged full-cutoff Wick forms stabilize on the common dense algebraic occupation domain, and can any semibounded form extension retain that domain and those matrix elements?",
+      "reported_attempt_ids": [
+        "lc-cutoff-form-2026-12-21"
       ]
     }
   },
@@ -11110,6 +11130,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 real zero-matter small-h branch, fixed generic nonzero real lambda, finite spatial symmetric tensor-label family; for each h sufficiently small ordinary fibre balls fixed during variation, allowed radius dependence on h."
+      }
+    },
+    {
+      "id": "lc-cutoff-form-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-cutoff-form-2026-12-21",
+      "attempt_id": "lc-cutoff-form-2026-12-21",
+      "source": "lab/process/lc-cutoff-form-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T18:45:05.463474+00:00",
+      "registered_at": "2026-12-21T18:45:05.463474+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0168,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-cutoff-form-2026-12-21.md",
+      "statement": "Do unchanged full-cutoff Wick forms stabilize on the common dense algebraic occupation domain, and can any semibounded form extension retain that domain and those matrix elements?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.9,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.08
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do unchanged full-cutoff Wick forms stabilize on the common dense algebraic occupation domain, and can any semibounded form extension retain that domain and those matrix elements?",
+        "provenance": {
+          "type": "Verification-informed: preliminary algebra and common-domain argument independently reviewed before registration; not a blind prediction or forecast of interacting-limit nonexistence. Published c884803cd before execution; registry copied at closeout.",
+          "ref": "lab/process/lc-cutoff-form-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Existing scalar strict-cone projected Wick quartic Fock comparator, normalized Haar T2, all occupation channels, fixed unshifted H_M; D_alg finite linear span of finite-support occupation basis vectors."
       }
     }
   ],
