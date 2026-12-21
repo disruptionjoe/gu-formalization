@@ -1,0 +1,23 @@
+{
+  "id": "d2-clock-source-2026-12-21",
+  "basis_revision": "31515e84701b8fd223045724073794cd74bbd6f5",
+  "registered_at": "2026-12-21T18:05:27.913126+00:00",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the complete native basic-metric source for time exponential profiles factor through a finite tensor-equivariant real sector supporting actual local forced connection solutions?",
+  "criteria": {
+    "ESTABLISHED": "Full primitive source factorization through torsion-free base connection variation, equivariant finite receiver, invertible real algebraic kernel row and actual local analytic forced response with exact reconstruction.",
+    "RULED OUT": "A certified failure of the proposed source factorization or finite equivariance in this declared class. Requires T1 review before accepting an exclusion.",
+    "UNDETERMINED": "A necessary source, real-form, symmetry or analytic-domain step is unproved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.1,
+    "UNDETERMINED": 0.25
+  },
+  "forecast_disclosure": "Verification-informed by primitive formulas and the existing invariant-clock ODE. Proposed tensor-module enlargement not yet verified; no fresh native computation performed.",
+  "controls": "One W=R4 tensor Sym2(R4 dual) module (dimension40), fixed dt; exact affine tensor transformation, actual metric jet embedding, source dependence and forced descriptor reconstruction controls, planted invariant-only and missing-source-derivative errors. At most60 grouped controls.",
+  "cap": "One B436 native response construction, no second action or boundary realization; no integrated metric equation solution, exterior or physical admission claim. Sufficient synthesis estimate only if supported; no sharp exponent claim.",
+  "class_covered": "D2 real homogeneous zero-matter small-h germ; real basic p(t)=exp(lambda t)p0, timelike dt fibre locus, compact rho collar. Full connection row with actual lower terms.",
+  "observer_readout_premise": "Auxiliary clock and coefficient-family bookkeeping only. No physical observer, positive pairing, autonomous readout or state selected."
+}
