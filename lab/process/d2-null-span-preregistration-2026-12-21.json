@@ -1,0 +1,32 @@
+{
+  "id": "d2-null-span-2026-12-21",
+  "registered_at": "2026-12-21T23:49:55.233524+00:00",
+  "basis_revision": "d8489fb598c64d3a8b4986664163fecd0d78b658",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "question": "Does the full real inherited three-dimensional seed span have a uniformly nonzero actual rescaled quadratic-source derivative, excluding every nonzero straight-line continuation in this family?",
+  "class_covered": "Actual native homogeneous small-h linearized connection solutions at exponent1, initial image in real span(r3,r4,r5), full kernel reconstruction and normal variable s=h tau. Not all native tangents or coupled solutions.",
+  "criteria": {
+    "ESTABLISHED": "Exact definite source-derivative quadratic form with positive margin and uniform full-ODE C1 transfer over the seed sphere; scoped family exclusion after T1 acceptance.",
+    "RULED OUT": "No such definite certificate and an actual nonzero quadratic-null trajectory in the named family is exhibited.",
+    "UNDETERMINED": "Indefinite/degenerate leading form or unproved actual uniform transfer leaves family undecided."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.2
+  },
+  "forecast_disclosure": "Readiness-informed by three known diagonal entries; cross coefficients and uniform family criterion not computed.",
+  "fixed_test": "Compute Q(a)=[-3B(r(a),G r(a))]_(3,10) with all mixed coefficients, G native group inverse on inherited image. If definite use exact gap and C1 actual reconstruction estimate to exclude source-identically-zero trajectories uniformly in real amplitudes. One fixed coordinate, no search.",
+  "cap_grouped_controls": 60,
+  "search_cap": "Full inherited real three-dimensional span only; no additional seeds, coordinates or normals.",
+  "selection": "B468 native L1 continuation; counter468/LB306; bets15/14 unchanged, LC471 next.",
+  "reuse": [
+    "d2-self-null-screen-2026-12-21",
+    "d2-clock-mode-2026-12-20",
+    "d2-clock-source-2026-12-21",
+    "d2-clock-compatibility-2026-12-21",
+    "d2-kernel-lower-2026-12-16"
+  ],
+  "kill_condition": "Only exact affine nonlinear connection families Tstar+epsilon w from this specified reconstructed tangent family can be excluded. Nonlinear corrections, other seeds, metric compatibility and native physical domains remain open."
+}
