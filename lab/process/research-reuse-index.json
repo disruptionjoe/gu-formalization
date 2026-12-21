@@ -12935,6 +12935,49 @@
           "owner_ref": "explorations/conditional-build/lc-spectral-escape-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-metric-quadratic-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "tested_statement": "UNDETERMINED full second-order coupled cancellation. ESTABLISHED exact quadratic metric source, at most two metric-test derivatives, common-domain nonlinear connection family with interacting coupled-compatible first variations, and zero-output metric cancellation.",
+      "signature": {
+        "object": "d2-metric-quadratic",
+        "carrier": "Native real primary-minus connection fields and basic metric tests on a fixed local product regulator",
+        "convention": "Original weak variation, coefficient tau squared, base integration by parts only, full geometric responses retained",
+        "class": "Same D2 zero-matter real small-h branch, constant basic eta at first order, analytic connection tangents including B442 interacting pair, original weak primitive metric variation and fixed compact local regulator inside a common analytic germ.",
+        "premises": [
+          "d2-primitive-blocks-2026-12-12",
+          "d2-clock-feedback-2026-12-21",
+          "d2-clock-profiles-2026-12-21",
+          "d2-clock-spatial-2026-12-21",
+          "d2-quadratic-source-2026-12-21",
+          "d2-right-multiplier-2026-12-21",
+          "dirac-residual-boundary-2026-12-03",
+          "wedge-shiab-dynamics-2026-11-27"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-metric-quadratic-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_metric_quadratic_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Exact ordered weak metric source, at most two test derivatives; zero-output forced channel cancels. Parametric analytic existence before regulator/amplitude selection supplies interacting coupled-compatible first variations on one common regulator. Nonzero-output integrated response/cokernel remains unevaluated.",
+      "owner_ref": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Evaluate common-regulator nonzero-output forced metric response with compatible first-order amplitudes",
+          "owner_ref": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

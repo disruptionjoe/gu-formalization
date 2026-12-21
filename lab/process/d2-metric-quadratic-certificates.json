@@ -1,0 +1,110 @@
+{
+  "id": "d2-metric-quadratic-2026-12-21",
+  "checks": [
+    "ordered quadratic metric source equals independent differentiation",
+    "reference curvature variation absent at quadratic connection order",
+    "background derivative absent at quadratic connection order",
+    "moving insertion retained",
+    "reference connection response retained",
+    "central reference term has unit coefficient",
+    "three background cubic positions retained",
+    "actual epsilon squared correction splits into Hessian plus source",
+    "mass metric source and linear correction",
+    "omitting mass metric variation changes coefficient",
+    "reference omission detected before trace simplification",
+    "insertion omission detected before trace simplification",
+    "polarized source at equal tangents is twice quadratic coefficient",
+    "source contains no metric third-derivative symbol Fa",
+    "zero output momentum kills quadratic source",
+    "nonzero momentum does not automatically kill quadratic source",
+    "source derivative order at most two in metric test",
+    "rank six is not ten-row forced surjectivity",
+    "rank augmented criterion detects compatibility",
+    "left annihilator gives four remaining tests in rank-six control",
+    "left annihilator detects bad forcing",
+    "left annihilator accepts good forcing",
+    "particular response shift leaves cokernel class unchanged",
+    "enlarged correction family can repair finite countercontrol",
+    "two codimension-ten restrictions can attain the rank-ten lower bound",
+    "rank loss bound remains positive for owned dimensions",
+    "complex tangent parameters realify to 132 real coordinates"
+  ],
+  "check_count": 27,
+  "ordered_quadratic_wedge_words": [
+    {
+      "word": [
+        "H",
+        "b",
+        "v",
+        "v"
+      ],
+      "coefficient": "1/2"
+    },
+    {
+      "word": [
+        "H",
+        "v",
+        "b",
+        "v"
+      ],
+      "coefficient": "1"
+    },
+    {
+      "word": [
+        "H",
+        "v",
+        "v",
+        "b"
+      ],
+      "coefficient": "1/2"
+    },
+    {
+      "word": [
+        "Ha",
+        "Dv",
+        "v"
+      ],
+      "coefficient": "1/2"
+    },
+    {
+      "word": [
+        "Ha",
+        "T",
+        "v",
+        "v"
+      ],
+      "coefficient": "2/3"
+    },
+    {
+      "word": [
+        "Ha",
+        "v",
+        "Dv"
+      ],
+      "coefficient": "1/2"
+    },
+    {
+      "word": [
+        "Ha",
+        "v",
+        "T",
+        "v"
+      ],
+      "coefficient": "2/3"
+    },
+    {
+      "word": [
+        "Ha",
+        "v",
+        "v",
+        "T"
+      ],
+      "coefficient": "2/3"
+    }
+  ],
+  "mass_source": "kappa/2 tr(v S_a v)",
+  "native_integrated_metric_residual": "UNEVALUATED",
+  "native_response_image": "UNCLASSIFIED",
+  "cancellation_outcome": "UNDETERMINED",
+  "scope": "Exact ordered variational identities and algebra controls; no native moment values, full response rank, boundary admission or coupled nonlinear cancellation certificate."
+}

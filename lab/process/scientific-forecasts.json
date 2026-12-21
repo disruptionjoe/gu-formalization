@@ -1656,6 +1656,20 @@
       "test_granularity": "one unchanged full-cutoff spectral moment/tightness test, no new action variant",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-metric-quadratic-2026-12-21",
+      "source": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-metric-quadratic-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can the actual nonlinear connection correction satisfy the second-order integrated metric row on one common fixed regulator, using available homogeneous/metric response freedom?",
+      "recorded_actual_delta": "UNDETERMINED full second-order coupled cancellation. ESTABLISHED exact quadratic metric source, at most two metric-test derivatives, common-domain nonlinear connection family with interacting coupled-compatible first variations, and zero-output metric cancellation.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered nonlinear coupled metric compatibility attempt; exact source and zero-output partial result, full cancellation unresolved",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2715,6 +2729,12 @@
       "description": "Do the owned full-cutoff spectral moment bounds force non-tight fixed-vacuum measures and exclude subsequential selfadjoint strong-resolvent limits on the unchanged Fock space?",
       "reported_attempt_ids": [
         "lc-spectral-escape-2026-12-21"
+      ]
+    },
+    "d2-metric-quadratic-2026-12-21": {
+      "description": "Can the actual nonlinear connection correction satisfy the second-order integrated metric row on one common fixed regulator, using available homogeneous/metric response freedom?",
+      "reported_attempt_ids": [
+        "d2-metric-quadratic-2026-12-21"
       ]
     }
   },
@@ -11614,6 +11634,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Existing supplied strict-cone Wick quartic on normalized Haar T2, full occupation H_M, no energy shift/counterterm, fixed Fock identification and unit vacuum, M_j tending to infinity."
+      }
+    },
+    {
+      "id": "d2-metric-quadratic-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-metric-quadratic-2026-12-21",
+      "attempt_id": "d2-metric-quadratic-2026-12-21",
+      "source": "lab/process/d2-metric-quadratic-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T20:21:09.999531+00:00",
+      "registered_at": "2026-12-21T20:21:09.999531+00:00",
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.155,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md",
+      "statement": "Can the actual nonlinear connection correction satisfy the second-order integrated metric row on one common fixed regulator, using available homogeneous/metric response freedom?",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.7
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the actual nonlinear connection correction satisfy the second-order integrated metric row on one common fixed regulator, using available homogeneous/metric response freedom?",
+        "provenance": {
+          "type": "Readiness-informed from B436-B446 and original weak action; no new exact coefficient or native residual calculation yet. Prior Ward cap and rank-six limitation verified. Published dedf4c4c3 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-metric-quadratic-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same D2 zero-matter real small-h branch, constant basic eta at first order, analytic connection tangents including B442 interacting pair, original weak primitive metric variation and fixed compact local regulator inside a common analytic germ."
       }
     }
   ],
