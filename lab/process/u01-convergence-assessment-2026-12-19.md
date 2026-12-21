@@ -267,3 +267,7 @@ No conflict with existing rules is introduced. K95 held; K77 control only. No SO
 ### December21 B444 update
 
 [Two-clock receiver](../../explorations/conditional-build/d2-two-clock-2026-12-21.md): ESTABLISHED a native source-compatible finite coefficient bundle over three fibre Gram variables, restricted conormal inertia (1,1,1), and exact forced Schur PDE with directional square-zero quadratic symbol. This closes the source-typing prerequisite identified by B442, not the nonlinear existence obligation. Actual mixed tangential estimates and integrated quadratic metric compatibility remain within L1/L2. Count8 unchanged, zero atomic additions/closures. No E1 attempt justified; U03deferred. Next B445 tests the actual forced PDE, with LC447 precedence unchanged.
+
+### December21 B445 update
+
+[Native mixed tangential test](../../explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md): ESTABLISHED actual small-h quadratic coefficient nonvanishing and a nonzero mixed D1U2 map. The proposed shared one-clock flag criterion fails; alternatives and actual solvability remain UNDETERMINED. The next L1/L2 work must handle full mixed-direction/lower coefficients, rather than repeat one-clock estimates or delete the null determinant variable. Eight full obligations unchanged, zero atomic additions/closures. E1 unspent and not yet justified; U03deferred. B446 ordinary next, LC447 precedence unchanged.

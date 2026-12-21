@@ -1614,6 +1614,20 @@
       "test_granularity": "one preregistered native receiver, exact conormal pairing and forced PDE reduction",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-two-clock-symbol-2026-12-21",
+      "source": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-two-clock-symbol-2026-12-21"
+      ],
+      "recorded_expected_delta": "Is the actual quadratic tangential coefficient nonzero on the native real SO2 receiver, and does the exact two-direction principal module admit the common flag used in the one-clock estimate?",
+      "recorded_actual_delta": "ESTABLISHED native quadratic tangential nonvanishing at small h and exact mixed flag criterion failure on the real SO2 receiver; actual nonlinear L1/L2 solution UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one preregistered native receiver, exact conormal pairing and forced PDE reduction",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -2655,6 +2669,12 @@
       "description": "Does the actual two-clock quadratic source have a finite SO2-equivariant receiver over three Gram variables, with an exact native forced kernel/image PDE and computable conormal geometry?",
       "reported_attempt_ids": [
         "d2-two-clock-2026-12-21"
+      ]
+    },
+    "d2-two-clock-symbol-2026-12-21": {
+      "description": "Is the actual quadratic tangential coefficient nonzero on the native real SO2 receiver, and does the exact two-direction principal module admit the common flag used in the one-clock estimate?",
+      "reported_attempt_ids": [
+        "d2-two-clock-symbol-2026-12-21"
       ]
     }
   },
@@ -11446,6 +11466,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 real zero-matter small-h homogeneous branch; two independent individually timelike covectors spanning a Lorentzian plane; local analytic Gram patch and fixed ordinary fibre regulator."
+      }
+    },
+    {
+      "id": "d2-two-clock-symbol-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-two-clock-symbol-2026-12-21",
+      "attempt_id": "d2-two-clock-symbol-2026-12-21",
+      "source": "lab/process/d2-two-clock-symbol-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T19:42:31.171296+00:00",
+      "registered_at": "2026-12-21T19:42:31.171296+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.405,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "statement": "Is the actual quadratic tangential coefficient nonzero on the native real SO2 receiver, and does the exact two-direction principal module admit the common flag used in the one-clock estimate?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.55,
+          "RULED OUT": 0.0,
+          "UNDETERMINED": 0.45
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is the actual quadratic tangential coefficient nonzero on the native real SO2 receiver, and does the exact two-direction principal module admit the common flag used in the one-clock estimate?",
+        "provenance": {
+          "type": "Readiness-informed from B433/B444 principal structure; no new module or composite evaluated before registration. Published bdc31db70 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-two-clock-symbol-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "D2 B444 two-clock receiver on the zero-matter small-h branch, at eta with positive normal index1, tilt index6 and null determinant direction index2+index9; seed e0 gamma0, real primary-minus carrier."
       }
     }
   ],

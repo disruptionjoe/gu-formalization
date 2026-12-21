@@ -12813,6 +12813,46 @@
           "owner_ref": "explorations/conditional-build/d2-two-clock-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-two-clock-symbol-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "tested_statement": "ESTABLISHED native quadratic tangential nonvanishing at small h and exact mixed flag criterion failure on the real SO2 receiver; actual nonlinear L1/L2 solution UNDETERMINED.",
+      "signature": {
+        "object": "d2-two-clock-symbol",
+        "carrier": "SO2-equivariant real primary-minus connection family, plus torsion-free connection tensor labels for basic metric forcing",
+        "convention": "Two independent timelike covectors; fixed small h, local analytic Gram patch and original ordinary regulator",
+        "class": "D2 B444 two-clock receiver on the zero-matter small-h branch, at eta with positive normal index1, tilt index6 and null determinant direction index2+index9; seed e0 gamma0, real primary-minus carrier.",
+        "premises": [
+          "d2-two-clock-2026-12-21",
+          "d2-clock-quadratic-2026-12-20",
+          "d2-clock-analytic-2026-12-20",
+          "d2-clock-compatibility-2026-12-21",
+          "d2-kernel-lower-2026-12-16"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-two-clock-symbol-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_two_clock_symbol_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Real principal modules12 and26 certify rank4 leading quadratic coefficient and rank4 mixed D1U2. Actual small-h nonvanishing transfers through full C inverse; no actual lower-term invariant truncation or solution-domain exclusion.",
+      "owner_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual mixed tangential estimate and forced solution with integrated quadratic metric compatibility",
+          "owner_ref": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

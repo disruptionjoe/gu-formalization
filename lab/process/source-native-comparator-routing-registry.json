@@ -1250,6 +1250,10 @@
     {
       "path": "explorations/conditional-build/d2-two-clock-2026-12-21.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-two-clock-symbol-2026-12-21.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
