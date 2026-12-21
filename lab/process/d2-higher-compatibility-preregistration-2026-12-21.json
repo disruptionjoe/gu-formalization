@@ -1,0 +1,54 @@
+{
+  "id": "d2-higher-compatibility-2026-12-21",
+  "registered_at": "2026-12-21T21:11:03.108252+00:00",
+  "basis_revision": "e4b10044c5d9dec1ca1546244e4cef674ebab15f",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does recursive native homogeneous repair yield nonconstant real actual connection families satisfying all integrated metric equations through fourth order, and what is the precise sufficiency ceiling of the present amplitude-dimension argument?",
+  "class_covered": "Same D2 zero-matter sufficiently-small-h branch, constant basic eta, suitable single imaginary clock frequency/conjugate, finite harmonic family, fibre-only CK surface and fixed ordinary compact local regulator.",
+  "criteria": {
+    "ESTABLISHED": "Full weak zero-output identity, recursive off-locus polynomial corrections, simultaneous native rank-six moment maps, equivariant finite-order theorem and actual real family with metric residual O(tau^5) proved, with dimension-method ceiling stated without a no-go.",
+    "RULED OUT": "No full native or class kill sought; a failed sufficient construction must not become one.",
+    "UNDETERMINED": "A required native zero-output, domain, recursive or actual-family bridge remains missing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.28
+  },
+  "forecast_disclosure": "Readiness-informed extension of reviewed B450 topology and native rank; no new recurrence/source controls executed.",
+  "route": [
+    "Use original metric variation to prove zero-output cancellation at any perturbation order",
+    "Fix frequencies j omega j1..r, then h, joint parametric CK domain, small V and tangent kernel",
+    "Apply fixed homogeneous left inverses at every order/harmonic, with corrections polynomially defined off the zero locus",
+    "Count residual circle weights and apply existing Komiya obstruction when target dimension is smaller than tangent kernel",
+    "Certify r4 and state why guaranteed d>=23 alone does not settle r5 or convergence"
+  ],
+  "controls": [
+    "ordered quartic metric coefficient",
+    "noncommutative connection recurrence",
+    "all-order derivative multiplier at zero output",
+    "recursive correction triangularity and homogeneous degrees",
+    "harmonic parity and nonzero circle weights",
+    "target dimension ceiling and countercontrol",
+    "actual finite analytic parameter curve"
+  ],
+  "cap_grouped_controls": 80,
+  "kill_condition": "No full U01, coupled-solution or physical-domain exclusion; failure of a dimension inequality is inconclusive.",
+  "selection": "B452 after mandatory LC451; native L1/L2 preference, no ready T1 displaced. LC455 precedence, U03 deferred, E1 unspent.",
+  "limits": [
+    "No claim every cubic family extends",
+    "No formal infinite solution or convergent coupled series",
+    "No explicit native amplitudes, guaranteed interaction or numeric h1/12 threshold",
+    "No new datum, action, regulator shape or physical state"
+  ],
+  "reuse": [
+    "d2-clock-feedback-2026-12-21",
+    "d2-right-multiplier-2026-12-21",
+    "d2-metric-quadratic-2026-12-21",
+    "d2-quadratic-amplitudes-2026-12-21",
+    "d2-cubic-compatibility-2026-12-21"
+  ],
+  "observer_readout_premise": "Not applicable: native local variational compatibility, not state/readout admission.",
+  "literature": "Komiya1998 Proposition1.2, primary text already verified in B450: https://ems.press/content/serial-article-files/40691"
+}
