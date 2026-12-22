@@ -1992,6 +1992,20 @@
       "test_granularity": "one fixed-generator large-amplitude moving-form/fixed-cost theorem, zero new action variants",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-shrinking-normal-2026-12-21",
+      "source": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-shrinking-normal-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the full formal fourth-normal spatial-six coefficient remain nonsingular uniformly on the shrinking ordinary balls of the existing native common harmonic domain?",
+      "recorded_actual_delta": "ESTABLISHED uniform shrinking-ball formal fourth-normal spatial-six invertibility including native face contributions on the existing common harmonic domain. Actual coupled inverse and L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one exact center matrix with independent curvature implementation and uniform native face/domain proof",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3195,6 +3209,12 @@
       "description": "Can a time-dependent positive conserved form retain both unchanged minimum-quotient view costs for the fixed frozen L_lambda=-iN-lambda C at sufficiently large absolute lambda?",
       "reported_attempt_ids": [
         "lc-moving-merge-2026-12-21"
+      ]
+    },
+    "d2-shrinking-normal-2026-12-21": {
+      "description": "Does the full formal fourth-normal spatial-six coefficient remain nonsingular uniformly on the shrinking ordinary balls of the existing native common harmonic domain?",
+      "reported_attempt_ids": [
+        "d2-shrinking-normal-2026-12-21"
       ]
     }
   },
@@ -12958,6 +12978,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE full six-S128 frozen quotient, arbitrary C1 positive Hermitian G(t), original qpm and unit minimum-quotient costs on a nonempty open time interval; one fixed real lambda per flow, large absolute lambda regime."
+      }
+    },
+    {
+      "id": "d2-shrinking-normal-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-shrinking-normal-2026-12-21",
+      "attempt_id": "d2-shrinking-normal-2026-12-21",
+      "source": "lab/process/d2-shrinking-normal-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T00:30:32.814430+00:00",
+      "registered_at": "2026-12-22T00:30:32.814430+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.2382,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "statement": "Does the full formal fourth-normal spatial-six coefficient remain nonsingular uniformly on the shrinking ordinary balls of the existing native common harmonic domain?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.34
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the full formal fourth-normal spatial-six coefficient remain nonsingular uniformly on the shrinking ordinary balls of the existing native common harmonic domain?",
+        "provenance": {
+          "type": "Readiness-informed by B393, B404, B456 and independent native ambient-face review; specific-center matrix not yet computed. Published 984b3682e before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-shrinking-normal-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native D2 zero-matter small-h branch, basic eta, spatially homogeneous p(t), dt conormal, y0=diag(-1,4,9,16), fixed ordinary coordinate-ball class and original density; formal coefficient only."
       }
     }
   ],

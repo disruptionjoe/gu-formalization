@@ -13910,6 +13910,47 @@
           "owner_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-shrinking-normal-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "tested_statement": "ESTABLISHED uniform shrinking-ball formal fourth-normal spatial-six invertibility including native face contributions on the existing common harmonic domain. Actual coupled inverse and L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-shrinking-normal",
+        "carrier": "Ten real basic metric amplitudes and full native connection coefficient carrier",
+        "convention": "Original density, formal normal Schur order, unscaled symmetric fibre coordinates",
+        "class": "Native D2 zero-matter small-h branch, basic eta, spatially homogeneous p(t), dt conormal, y0=diag(-1,4,9,16), fixed ordinary coordinate-ball class and original density; formal coefficient only.",
+        "premises": [
+          "d2-fourth-normal-2026-12-16",
+          "d2-normal-transfer-2026-12-17",
+          "d2-principal-order-2026-12-13",
+          "wedge-shiab-dynamics-2026-11-27",
+          "d2-common-harmonics-2026-12-21",
+          "d2-integrated-normal-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-shrinking-normal-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_shrinking_normal_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Uniform independent small h and small radius at B456 off-section center, including native face contribution. Formal coefficient only, not actual Schur elimination.",
+      "owner_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain actual coupled evolution or inverse, all remaining metric rows and fibre-face terms",
+          "owner_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

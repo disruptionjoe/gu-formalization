@@ -371,3 +371,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC471 cadence update
 
 [Moving positive merge](../../explorations/conditional-build/lc-moving-merge-2026-12-21.md) excludes unchanged-view-cost positive transport in a large-amplitude frozen comparator, not native dynamics. Eight U01 obligations unchanged; zero additions/closures. E1 unspent/not ready, U03 deferred. Counter472, both bets15/24, LB309 unchanged. B472 resumes all-ten-row coupled realization or admitted-domain preservation.
+
+### December21 B472 update
+
+[Shrinking-domain formal coefficient](../../explorations/conditional-build/d2-shrinking-normal-2026-12-21.md): the uniform small-h/small-radius estimate includes the native face term and intersects the existing actual common harmonic domain. This closes the coefficient/domain compatibility seam, not a full U01 obligation. Eight full obligations remain, zero additions/closures. Actual coupled inverse, all-ten-row nonlinear realization and full preservation remain open. E1 unspent/not ready; U03 follow-ups deferred. Counter473/LB310, both bets15/24; LC475 next.
