@@ -395,3 +395,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B477 update
 
 [Actual shift-family residual](../../explorations/conditional-build/d2-shift-residual-2026-12-21.md): nonzero quadratic11 metric coefficient transfers to actual family nonstationarity with fixed regulator and amplitude, then small h. The exact connection family is not a coupled solution by linear shift zeros. Eight open, zero additions/closures; actual nonlinear compensation and L2 remain open. U03 deferred,E1 unspent/not ready. Counter478/LB314; Joint16/24, Merge15/24 unchanged; LC479 next.
+
+### December21 B478 update
+
+[Regulator balance](../../explorations/conditional-build/d2-regulator-balance-2026-12-21.md): four temporal metric rows obey a boundary-forced ODE when six spatial rows hold; zero source plus zero initial temporal rows suffices conditionally. B470 proves the source is nonzero on some actual linear connection tangents. No admitted zero-source domain constructed. Eight open, zero additions/closures; U03 deferred,E1 unspent/not ready. Counter479/LB315; Joint16/24, Merge15/24; LC479 due.

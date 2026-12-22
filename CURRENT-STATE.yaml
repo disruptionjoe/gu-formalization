@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: a2e80d1c7
+revision_basis: 0903a4716
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B477 finds a nonzero quadratic metric residual on the actual natural shift connection family. Next native work must construct nonlinear all-ten-row compensation on a controlled common domain; linear shift zeros do not supply a coupled solution. Eight U01 obligations remain; U03 deferred and E1 unspent.
+  continuation: B478 identifies the original fibre-boundary source driving four temporal metric rows and its nonzero linearization on B470 counterfields. Next native work must realize a controlled solution/trace domain or full nonlinear correction; no zero-source law adopted. LC479 next; eight U01 obligations remain,U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40764,3 +40764,9 @@ d2_shift_residual_2026_12_21:
   evidence: explorations/conditional-build/d2-shift-residual-2026-12-21.md
   next_condition: Construct controlled nonlinear all-ten-row compensation, retaining the original domain and faces.
   scope: Fix regulator, then small amplitude, then sufficiently small coupling; no held-coupling or full-class exclusion. Counter478/LB314; Joint16/24, Merge15/24 unchanged.
+
+d2_regulator_balance_2026_12_21:
+  status: ESTABLISHED boundary-source balance and conditional homogeneous preservation; admitted domain UNDETERMINED
+  evidence: explorations/conditional-build/d2-regulator-balance-2026-12-21.md
+  next_condition: Establish actual solution-extension and preservation for the original boundary source, or solve all ten nonlinear metric rows together.
+  scope: Fixed regulator, original base-only-IBP metric row; no capped classification reopened or boundary law adopted. Counter479/LB315; Joint16/24, Merge15/24 unchanged.

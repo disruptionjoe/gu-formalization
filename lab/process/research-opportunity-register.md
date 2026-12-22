@@ -393,3 +393,5 @@ December21 LC475: [quantum field equations](../../explorations/conditional-build
 December21 B476: [spatial compensation](../../explorations/conditional-build/d2-spatial-compensation-2026-12-21.md) cancels six spatial rows but leaves the lapse row nonzero in the regular-small-h coefficient. Retain all ten equations; next test actual shift-family metric residual or control homogeneous correction. No physical exclusion.
 
 December21 B477: [actual shift-family residual](../../explorations/conditional-build/d2-shift-residual-2026-12-21.md) has spatial11 coefficient99/2 at order h epsilon². Original all-ten-row stationarity fails on this particular uncompensated family in the sequential small-parameter class; nonlinear/domain-controlled compensation remains open.
+
+December21 B478: [regulator balance](../../explorations/conditional-build/d2-regulator-balance-2026-12-21.md) identifies the exact boundary source in homogeneous temporal metric-row preservation; B470 counterfields have nonzero linearized source. Actual zero-source solution/trace domains remain unproved. LC479 first; no new boundary law or cap change.

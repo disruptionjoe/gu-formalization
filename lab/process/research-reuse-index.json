@@ -14166,6 +14166,47 @@
           "owner_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-regulator-balance-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "tested_statement": "ESTABLISHED native finite-regulator metric-divergence balance, homogeneous four-row ODE and nonzero linearized boundary source on B470 counterfields; admitted-domain existence remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-regulator-balance",
+        "carrier": "Ten real basic metric amplitudes and full native connection coefficient carrier",
+        "convention": "Original base-only-IBP metric tensor density and connection boundary potential; full natural spin/frame variation",
+        "class": "Native zero-matter D2, original base-only-IBP metric row and fixed compact fibre regulator; spatially homogeneous g(t) and fields for the propagation specialization.",
+        "premises": [
+          "dilation-local-identity-2026-12-03",
+          "boundary-phase-space-2026-12-03",
+          "wedge-shiab-action-recheck-2026-11-27",
+          "d2-longitudinal-lift-2026-12-21",
+          "d2-partial-propagation-2026-12-21",
+          "d2-compatible-traces-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-regulator-balance-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_regulator_balance_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Original base-only-IBP metric row and full natural lift on fixed fibre regulator; homogeneous propagation criterion, no adopted boundary law.",
+      "owner_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual solution-extension and all-time preservation of a zero-boundary-source trace domain, or full nonlinear all-ten-row compensation",
+          "owner_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

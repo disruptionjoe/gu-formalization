@@ -1,0 +1,43 @@
+{
+  "id": "d2-regulator-balance-2026-12-21",
+  "checks": [
+    "undifferentiated vector coefficient 0",
+    "vector derivative coefficient 0",
+    "undifferentiated vector coefficient 1",
+    "vector derivative coefficient 1",
+    "undifferentiated vector coefficient 2",
+    "vector derivative coefficient 2",
+    "undifferentiated vector coefficient 3",
+    "vector derivative coefficient 3",
+    "nonconstant metric homogeneous ODE 0",
+    "nonconstant metric homogeneous ODE 1",
+    "nonconstant metric homogeneous ODE 2",
+    "flat coordinate-slot factors",
+    "compact-test base integration by parts",
+    "reversed boundary-source sign rejected",
+    "direct metric row retains geometric face",
+    "double-counted geometric face rejected",
+    "actual-witness source jet 1",
+    "actual-witness source jet 2",
+    "actual-witness source jet 3",
+    "actual-witness source jet 4",
+    "actual-witness source jet 5"
+  ],
+  "check_count": 21,
+  "flat_source": [
+    "2 q00_prime",
+    "-q01_prime",
+    "-q02_prime",
+    "-q03_prime"
+  ],
+  "compact_ibp": "1/15",
+  "geometric_face_control": "-1/30",
+  "dependencies": {
+    "explorations/conditional-build/dilation-local-identity-2026-12-03.md": "ff7e80129fc3ced7ac925288720c190c0579a04486f8e4355af01cf96cc0e5df",
+    "explorations/conditional-build/boundary-phase-space-2026-12-03.md": "30ec9513c1e894138ca661b000584cd3799d1de8934e9a79d4b0ab8d983149b3",
+    "explorations/conditional-build/d2-partial-propagation-2026-12-21.md": "19fd8987902609e3f366f622a34e576d94e42660e2c5ede9d6c3f88de49ace7b",
+    "lab/process/d2-regulator-balance-preregistration-2026-12-21.json": "35083cc116dd0cb7551e7495454aec0d34cb975cc989bbbb91de33659d94090e"
+  },
+  "producer_sha256": "07eb98b01bab678f670f15c6eb80848a2e97a2fbb5712c278dc2cba55cf2ecc5",
+  "scope": "Coordinate controls for written native integrated identity; no new boundary condition or actual nonlinear domain."
+}

@@ -2076,6 +2076,20 @@
       "test_granularity": "one actual-family leading-coupling quadratic-shift residual test, with all original metric rows retained",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-regulator-balance-2026-12-21",
+      "source": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-regulator-balance-2026-12-21"
+      ],
+      "recorded_expected_delta": "What exact boundary-defect source drives the four temporal original metric rows on connection solutions, and when do those rows propagate?",
+      "recorded_actual_delta": "ESTABLISHED native finite-regulator metric-divergence balance, homogeneous four-row ODE and nonzero linearized boundary source on B470 counterfields; admitted-domain existence remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native integrated boundary-source and homogeneous residual-propagation derivation with exact controls",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3315,6 +3329,12 @@
       "description": "Does the actual native natural shift family satisfy all original metric rows, as tested by the quadratic shift-amplitude coefficient at leading coupling?",
       "reported_attempt_ids": [
         "d2-shift-residual-2026-12-21"
+      ]
+    },
+    "d2-regulator-balance-2026-12-21": {
+      "description": "What exact boundary-defect source drives the four temporal original metric rows on connection solutions, and when do those rows propagate?",
+      "reported_attempt_ids": [
+        "d2-regulator-balance-2026-12-21"
       ]
     }
   },
@@ -13294,6 +13314,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Actual D2 zero-matter natural shift family N=1,b=(epsilon exp(t),0,0), original basic metric variations and fixed regulator, leading coupling and quadratic amplitude at y=diag(-1,4,9,16)."
+      }
+    },
+    {
+      "id": "d2-regulator-balance-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-regulator-balance-2026-12-21",
+      "attempt_id": "d2-regulator-balance-2026-12-21",
+      "source": "lab/process/d2-regulator-balance-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T01:44:45.619549+00:00",
+      "registered_at": "2026-12-22T01:44:45.619549+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0422,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md",
+      "statement": "What exact boundary-defect source drives the four temporal original metric rows on connection solutions, and when do those rows propagate?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.14
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What exact boundary-defect source drives the four temporal original metric rows on connection solutions, and when do those rows propagate?",
+        "provenance": {
+          "type": "Verification-informed: readiness derivation of integrated identity and ODE already available; prospective exact controls and independent acceptance remain. Published 0903a4716 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-regulator-balance-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2, original base-only-IBP metric row and fixed compact fibre regulator; spatially homogeneous g(t) and fields for the propagation specialization."
       }
     }
   ],
