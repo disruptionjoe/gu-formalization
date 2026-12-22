@@ -1,0 +1,33 @@
+{
+  "id": "d2-shrinking-normal-2026-12-21",
+  "registered_at": "2026-12-22T00:30:32.814430+00:00",
+  "basis_revision": "8c4871f1df401e4f09d9a1d77536672c64b7325c",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the full formal fourth-normal spatial-six coefficient remain nonsingular uniformly on the shrinking ordinary balls of the existing native common harmonic domain?",
+  "class_covered": "Native D2 zero-matter small-h branch, basic eta, spatially homogeneous p(t), dt conormal, y0=diag(-1,4,9,16), fixed ordinary coordinate-ball class and original density; formal coefficient only.",
+  "criteria": {
+    "ESTABLISHED": "Exact nonsingular spatial-six block and uniform h/R estimate including native face terms, implying intersection with actual common harmonic domain.",
+    "RULED OUT": "No physical route kill sought; exact coefficient counterexample only.",
+    "UNDETERMINED": "Uniform bound or native face transfer lacks a required input; record missing object without claiming same-domain compatibility."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.34
+  },
+  "forecast_disclosure": "Readiness-informed by B393, B404, B456 and independent native ambient-face review; specific-center matrix not yet computed.",
+  "fixed_test": "Exact ten-by-ten H=-B/8 at the fixed B456 center; spatial-six determinant. Uniform compact finite-jet and Stokes argument for full formal coefficient including faces. Controls reject omitted factor, dropped face, and arbitrary surface-density uniformity. Intersect open coefficient region with existing dense common-harmonic set.",
+  "cap_grouped_controls": 40,
+  "search_cap": "One existing center and regulator class; no frequency or regulator optimization.",
+  "selection": "B472/LB309, Joint15 and Merge15 unchanged, LC475 next; no unfinished T1.",
+  "reuse": [
+    "d2-fourth-normal-2026-12-16",
+    "d2-normal-transfer-2026-12-17",
+    "d2-principal-order-2026-12-13",
+    "wedge-shiab-dynamics-2026-11-27",
+    "d2-common-harmonics-2026-12-21",
+    "d2-integrated-normal-2026-12-21"
+  ],
+  "kill_condition": "No actual inverse, coupled Cauchy theorem, physical boundary adoption or preservation inferred."
+}
