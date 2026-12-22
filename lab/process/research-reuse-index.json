@@ -13866,6 +13866,50 @@
           "owner_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-moving-merge-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-moving-merge-2026-12-21.md",
+      "tested_statement": "ESTABLISHED visible fixed-generator cluster and moving-covariance obstruction; RULED OUT full-state moving positive conserved form with unchanged original view costs for sufficiently large absolute lambda. Native transfer UNDETERMINED.",
+      "signature": {
+        "object": "lc-moving-merge",
+        "carrier": "Full six complex S128 frozen predictive quotient",
+        "convention": "Positive-coordinate dagger, fixed qpm and unit minimum-quotient norms; covariance transported by fixed L_lambda",
+        "class": "SPECULATIVE full six-S128 frozen quotient, arbitrary C1 positive Hermitian G(t), original qpm and unit minimum-quotient costs on a nonempty open time interval; one fixed real lambda per flow, large absolute lambda regime.",
+        "premises": [
+          "explorations/conditional-build/lc-connection-merge-2026-12-17.md",
+          "explorations/conditional-build/lc-merge-positive-2026-12-19.md",
+          "explorations/conditional-build/lc-merge-visibility-2026-12-20.md",
+          "explorations/conditional-build/lc-merge-view-descent-2026-12-21.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-moving-merge-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_moving_merge_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Each fixed sufficiently large absolute lambda; arbitrary lambda-dependent positive initial metric and C1 moving metric allowed. Fixed original minimum-quotient costs on open interval impossible; no numerical threshold or all-nonzero-lambda claim.",
+      "owner_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md",
+      "exclusions": [
+        {
+          "statement": "Full-state moving positive conserved metric with fixed original view costs for each sufficiently large absolute lambda",
+          "owner_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Small/intermediate amplitudes, restricted domains, changed view maps/costs, nonlinear action-owned current",
+          "owner_ref": "explorations/conditional-build/lc-moving-merge-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -367,3 +367,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B470 update
 
 [Partial-row propagation](../../explorations/conditional-build/d2-partial-propagation-2026-12-21.md): actual linear partial-equation witnesses exclude automatic propagation of four remaining rows from the six spatial rows on the owned B456 domain. Not a nonlinear failure or a result on B469 eta-centered balls. Eight obligations remain, zero additions/closures; E1 unspent/not ready, U03 deferred. Counter471/LB309, bets15/14 unchanged; LC471 next.
+
+### December21 LC471 cadence update
+
+[Moving positive merge](../../explorations/conditional-build/lc-moving-merge-2026-12-21.md) excludes unchanged-view-cost positive transport in a large-amplitude frozen comparator, not native dynamics. Eight U01 obligations unchanged; zero additions/closures. E1 unspent/not ready, U03 deferred. Counter472, both bets15/24, LB309 unchanged. B472 resumes all-ten-row coupled realization or admitted-domain preservation.

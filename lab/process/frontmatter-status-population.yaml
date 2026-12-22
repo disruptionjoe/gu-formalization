@@ -1,11 +1,11 @@
 schema_version: '1.0'
 frozen_revision: 14778ad8a4308d2d88357bba8a81819cedbc3f40
 scope: tracked Markdown files with a scalar top-level frontmatter status
-mapping_digest_sha256: 4e43ba95bf784ca1953467ffb551d75c23feb122d1dc3522b0acc5f0966dbb2a
+mapping_digest_sha256: d57b8cfd1b094db8d619c57aab25ad190a36f7f9c7d990600a60815220644158
 counts:
-  tracked_markdown: 6655
-  status_bearing: 5237
-  document_role: 3666
+  tracked_markdown: 6657
+  status_bearing: 5239
+  document_role: 3668
   legacy_untyped: 1571
   distinct_values: 928
   distinct_legacy_values: 921

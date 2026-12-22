@@ -1,0 +1,40 @@
+{
+  "id": "lc-moving-merge-2026-12-21",
+  "check_count": 25,
+  "checks": [
+    "inherited visibility certificate replay",
+    "real cluster projector",
+    "commuting cluster",
+    "squared cluster eigenvalue",
+    "scaled involution square",
+    "projector mixed terms",
+    "visible exact Clifford block",
+    "visible block square",
+    "nonzero view cluster",
+    "inherited exact N square",
+    "real roots isolated from other factors",
+    "split projector identities",
+    "moving conservation",
+    "positive covariance transport",
+    "fixed view cost fails",
+    "transported view cost survives",
+    "wrong metric transport detected",
+    "growth visible already at first derivative",
+    "invisible growth moving control",
+    "compact fixed metric control",
+    "non diagonal covariance positive",
+    "transport does not refit initial form",
+    "original initial costs feasible 1",
+    "original initial costs feasible -1",
+    "initial full positivity feasible"
+  ],
+  "inherited_checks": 17,
+  "scope": "Exact algebra and transport controls; large-lambda visible cluster and local-to-global covariance proof are written finite-dimensional analysis, no numerical lambda threshold.",
+  "dependencies": {
+    "lab/process/lc-moving-merge-preregistration-2026-12-21.json": "8ecea4918016672f425097548ebeceaf51e17cda62f677fa2da4f26536201901",
+    "lab/process/lc-connection-merge-certificates.json": "a892768090d40fba99ba690191ff40ee5a37fa04ea2a9267ecfa5810bc997dfb",
+    "lab/process/lc-merge-visibility-certificates.json": "4ce01208359666048165e56cfe931b3f5be75496c81fcf201c5d3e8a2fab8d68",
+    "tests/program-focus/lc_merge_visibility_probe.py": "e5b4fc0ea174d15e55ca1ffc051cf3bc0111e185b6e799ca13f56b577a5d228a"
+  },
+  "probe_sha256": "9cffda01acc260c6b9e1e2d2268f6a09fd041e10c53a410af469bd1226eca527"
+}
