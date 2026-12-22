@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 7a4cf2c2c
+revision_basis: f9ac26b87
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B494 establishes a bounded nonzero rank-four ordered leading mixed-response limit and exact vanishing correction-correction bank. Fixed-h/fixed-regulator control remains open. LC495 next; next ordinary B targets persistence of this cancellation or remainder control. Eight U01 obligations,U03 deferred,E1 unspent.
+  continuation: LC495 establishes a same-action nonlocal shifted-energy form measure on the fixed scalar Q, with only kinematic distributional flux. B496 resumes native fixed-h/fixed-regulator mixed-response control after B494. Eight U01 obligations,U03 deferred,E1 unspent; Joint18/Merge18.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40866,3 +40866,9 @@ d2_mixed_leading_2026_12_21:
   evidence: explorations/conditional-build/d2-mixed-leading-2026-12-21.md
   next_condition: After LC495, test finite-h persistence of the native cancellation or a controlled fixed-regulator remainder.
   scope: R to zero then h to zero then large frequency; 1000 correction-correction coefficients zero,11 extra-label entries nonzero. Counter495/LB327; Joint17/Merge18 unchanged.
+
+lc_nonlocal_energy_2026_12_21:
+  status: ESTABLISHED comparator nonlocal shifted-energy form measure; canonical local current/endpoint and native transfer UNDETERMINED
+  evidence: explorations/conditional-build/lc-nonlocal-energy-2026-12-21.md
+  next_condition: B496 resumes native fixed-parameter mixed response; later Joint work needs specified quantum endpoint or stronger action-current bridge.
+  scope: Same scalar H and full Q, changed nonlocal observable, existing96 proof shift. Counter496/LB327; Joint18/Merge18.

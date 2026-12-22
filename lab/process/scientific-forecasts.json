@@ -2314,6 +2314,20 @@
       "test_granularity": "one ordered native leading preconditioned-response test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-nonlocal-energy-2026-12-21",
+      "source": "explorations/conditional-build/lc-nonlocal-energy-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-nonlocal-energy-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the fixed same-action nonlocal energy density define a positive shifted-energy form measure on full Q, with a distributional conserved longitudinal current?",
+      "recorded_actual_delta": "ESTABLISHED positive nonlocal shifted-energy form measure on unchanged full Q and kinematically reconstructed distributional longitudinal conservation. Canonical local current, quantum endpoint and native transfer UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed same-action nonlocal energy observable test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3655,6 +3669,12 @@
       "description": "Does the full native mixed response, after input preconditioning, remain bounded at large frequency in the ordered point/small-h limit?",
       "reported_attempt_ids": [
         "d2-mixed-leading-2026-12-21"
+      ]
+    },
+    "lc-nonlocal-energy-2026-12-21": {
+      "description": "Does the fixed same-action nonlocal energy density define a positive shifted-energy form measure on full Q, with a distributional conserved longitudinal current?",
+      "reported_attempt_ids": [
+        "lc-nonlocal-energy-2026-12-21"
       ]
     }
   },
@@ -14246,6 +14266,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B493 W196 coupled seed and full W tensor W response on B457 constant-eta zero-matter D2 map; ordered R->0 then h->0 at fixed frequencies then |lambda|->infinity."
+      }
+    },
+    {
+      "id": "lc-nonlocal-energy-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-nonlocal-energy-2026-12-21",
+      "attempt_id": "lc-nonlocal-energy-2026-12-21",
+      "source": "lab/process/lc-nonlocal-energy-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T05:14:43.543504+00:00",
+      "registered_at": "2026-12-22T05:14:43.543504+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0422,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-nonlocal-energy-2026-12-21.md",
+      "statement": "Does the fixed same-action nonlocal energy density define a positive shifted-energy form measure on full Q, with a distributional conserved longitudinal current?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.85,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.14
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the fixed same-action nonlocal energy density define a positive shifted-energy form measure on full Q, with a distributional conserved longitudinal current?",
+        "provenance": {
+          "type": "Readiness-informed by the explicit annihilation-map and square-completion argument and independent preliminary domain review; no new exact controls run. Published f9ac26b87 before controls; registry copy at closeout.",
+          "ref": "lab/process/lc-nonlocal-energy-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE fixed LC455/459 strict-cone full Fock/Gaussian Hamiltonian on normalized Haar T2, unchanged S,C,V and Q=D(K^.5) intersect D((V+96)^.5); real finite-Fourier smearings."
       }
     }
   ],

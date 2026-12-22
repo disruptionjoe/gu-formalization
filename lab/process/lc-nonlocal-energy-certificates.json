@@ -1,0 +1,125 @@
+{
+  "id": "lc-nonlocal-energy-2026-12-21",
+  "checks": [
+    "exact pointwise shifted Wick square",
+    "existing variance bound permits shift",
+    "unshifted density need not be positive",
+    "positive-frequency annihilation normalization",
+    "normal-ordered free density equals c dagger c",
+    "vacuum pair creation cancels identically",
+    "new integrated density is same free K",
+    "original integrated density is same free K",
+    "improvement zero spatial mean",
+    "changed density is genuinely different",
+    "exact nonlocal divergence improvement",
+    "Omega uses inherited hyperbolic frequency",
+    "not Euclidean gradient frequency",
+    "quartic Wick vacuum output pure degree four",
+    "quartic and proof shift have no vacuum two-particle term",
+    "old near-cone obstruction still nonzero n=2",
+    "new pair coefficient zero n=2",
+    "old near-cone obstruction still nonzero n=3",
+    "new pair coefficient zero n=3",
+    "old near-cone obstruction still nonzero n=5",
+    "new pair coefficient zero n=5",
+    "annihilation Parseval occupation (0, 0)",
+    "annihilation Parseval occupation (1, 2)",
+    "annihilation Parseval occupation (3, 1)",
+    "positive spatial test yields positive Gram",
+    "positive density does not make signed smearing positive",
+    "longitudinal flux cancels energy time derivative",
+    "divergence-free addition is unconstrained",
+    "existing graph norm relation"
+  ],
+  "check_count": 29,
+  "planted_controls": [
+    "omit Wick quadratic subtraction",
+    "wrong proof shift",
+    "reverse improvement sign",
+    "reverse flux sign"
+  ],
+  "mode_bank": [
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      -2,
+      -1
+    ]
+  ],
+  "frequencies": [
+    "1",
+    "1",
+    "sqrt(3)",
+    "sqrt(3)"
+  ],
+  "improvement_frequencies": [
+    [
+      -4,
+      -2
+    ],
+    [
+      -3,
+      -1
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "near_cone_control": [
+    [
+      2,
+      "sqrt(2)*3**(3/4)*(4 - 2*sqrt(3))/24",
+      "0"
+    ],
+    [
+      3,
+      "2**(1/4)*5**(3/4)*(7 - 2*sqrt(10))/40",
+      "0"
+    ],
+    [
+      5,
+      "sqrt(3)/24",
+      "0"
+    ]
+  ],
+  "proof_shift": 96,
+  "outcome": "ESTABLISHED",
+  "dependencies": {
+    "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md": "82e024d955ac3549508400e4ca7876a37a74c5ceb7ec97f9cf006cabcdc54b71",
+    "explorations/conditional-build/lc-quantum-fields-2026-12-21.md": "ae0513905882143c10c367af2146c0904415939017a143bbc2569b1abc598c2c",
+    "explorations/conditional-build/lc-quantum-current-2026-12-21.md": "c4ac8162a6e82a2fe60b6aeed29bff62896be99f9608fae33ac7f5699395d435",
+    "lab/process/lc-nonlocal-energy-preregistration-2026-12-21.json": "bc7484492d0919cc27b99850d7cf6ee0ac28a34aec806fd05dd6299deb9e1dda"
+  },
+  "limits": "Finite exact normalization and improvement controls only; full-Q measure and time-distribution proof is analytic. No positivity of unshifted H, canonical local Noether current, full-Q cutoff convergence, or native bridge."
+}
