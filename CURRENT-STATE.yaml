@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 15736181d
+revision_basis: 9321c1c7a
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B496 assembles eleven real-seed geometric lower columns with full label derivatives and an exact background-interaction evaluator. Actual finite-h stationary background, invariant field closure and fixed-regulator estimate remain open. B497 next. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
+  continuation: B497 supplies an executable full native stationary-background oracle with explicit small-h tail and frame-transport bounds. B498 targets transport-aware field closure and actual descriptor assembly before fixed-regulator mixed-response control. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40878,3 +40878,9 @@ d2_native_lower_2026_12_21:
   evidence: explorations/conditional-build/d2-native-lower-2026-12-21.md
   next_condition: Supply full native stationary background and transport-aware field closure before testing the fixed-regulator cancellation.
   scope: Eleven natural real tensor seeds at B454 point; no finite-h stationary substitution or closure claim. Counter497/LB328; Joint18/Merge18 unchanged.
+
+d2_background_oracle_2026_12_21:
+  status: ESTABLISHED error-certified native background oracle; full descriptor and nonlinear coupled solution UNDETERMINED
+  evidence: explorations/conditional-build/d2-background-oracle-2026-12-21.md
+  next_condition: Assemble transport-aware closed field family and actual kernel/image blocks using the certified native background.
+  scope: Explicit conservative small-h interval; exact native Picard iterates and coefficient transport, no h=1/12 certificate or full U01 closure. Counter498/LB329; Joint18/Merge18 unchanged.

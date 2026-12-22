@@ -471,3 +471,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B496 update
 
 [Native lower-action assembly](../../explorations/conditional-build/d2-native-lower-2026-12-21.md): exact geometric actions on the eleven real seeds are now executable, with a full-background interaction evaluator. The full stationary background has not been evaluated and invariant field closure is not established. The fixed-h/fixed-regulator nonlinear estimate remains UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter497/LB328; Joint18/Merge18 unchanged. B497 next.
+
+### December21 B497 update
+
+[Certified native stationary background](../../explorations/conditional-build/d2-background-oracle-2026-12-21.md): the full own-wedge background is now executable at fixed sufficiently small h with a rigorous coefficient tail and interaction-error bound; frame transport to B496 is explicit. This removes the unevaluated-background prerequisite at that scope. Field closure, full descriptor and nonlinear coupled convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter498/LB329; Joint18/Merge18 unchanged. B498 next, LC499 due after it.

@@ -2342,6 +2342,20 @@
       "test_granularity": "one native real-seed lower-action assembly",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-background-oracle-2026-12-21",
+      "source": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-background-oracle-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can the full native stationary background be supplied as an exact fixed-small-h coefficient oracle with a rigorous convergence and interaction-error certificate?",
+      "recorded_actual_delta": "ESTABLISHED executable full native stationary-background oracle with explicit small-h contraction, coefficient and interaction error bounds, exact iterates, and transport to B496. Full descriptor and fixed-regulator nonlinear estimate remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one certified native background oracle",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3695,6 +3709,12 @@
       "description": "Can the actual geometric lower action on the eleven real tensor seeds and an untruncated background-interaction evaluator be assembled exactly?",
       "reported_attempt_ids": [
         "d2-native-lower-2026-12-21"
+      ]
+    },
+    "d2-background-oracle-2026-12-21": {
+      "description": "Can the full native stationary background be supplied as an exact fixed-small-h coefficient oracle with a rigorous convergence and interaction-error certificate?",
+      "reported_attempt_ids": [
+        "d2-background-oracle-2026-12-21"
       ]
     }
   },
@@ -14358,6 +14378,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "D2 zero-matter connection operator; B482 natural tensor seeds at B454 point, constant-coordinate tensor labels; full interaction on a supplied native background."
+      }
+    },
+    {
+      "id": "d2-background-oracle-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-background-oracle-2026-12-21",
+      "attempt_id": "d2-background-oracle-2026-12-21",
+      "source": "lab/process/d2-background-oracle-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T05:44:14.189544+00:00",
+      "registered_at": "2026-12-22T05:44:14.189544+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0728,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "statement": "Can the full native stationary background be supplied as an exact fixed-small-h coefficient oracle with a rigorous convergence and interaction-error certificate?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.18
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the full native stationary background be supplied as an exact fixed-small-h coefficient oracle with a rigorous convergence and interaction-error certificate?",
+        "provenance": {
+          "type": "Readiness-informed by native owner formulas and independent read-only review before new exact controls. Published 9321c1c7a before controls; registry copy at closeout.",
+          "ref": "lab/process/d2-background-oracle-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native own-wedge invariant zero-matter branch on the flat-base K95 metric bundle, original real coefficient carrier and product-regulator metric variation."
       }
     }
   ],

@@ -14917,6 +14917,43 @@
           "owner_ref": "explorations/conditional-build/d2-native-lower-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-background-oracle-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "tested_statement": "ESTABLISHED executable full native stationary-background oracle with explicit small-h contraction, coefficient and interaction error bounds, exact iterates, and transport to B496. Full descriptor and fixed-regulator nonlinear estimate remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-background-oracle",
+        "carrier": "Native invariant zero-matter connection background",
+        "convention": "Fixed small h; exact Picard residual; rigorous coefficient and frame-transport error bounds",
+        "class": "Native own-wedge invariant zero-matter branch on the flat-base K95 metric bundle, original real coefficient carrier and product-regulator metric variation.",
+        "premises": [
+          "wedge-shiab-dynamics-2026-11-27",
+          "d2-native-lower-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-background-oracle-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_background_oracle_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Evaluated own-wedge l1 constants, exact fixed-h Picard arrays, geometric tail and interaction bounds, explicit frame transport to B496. No h=1/12 or full descriptor claim.",
+      "owner_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Fixed-h fixed-regulator preconditioned mixed-response estimate and higher remainder",
+          "owner_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
