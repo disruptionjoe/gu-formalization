@@ -1,0 +1,33 @@
+{
+  "id": "d2-longitudinal-lift-2026-12-21",
+  "registered_at": "2026-12-22T00:46:26.986815+00:00",
+  "basis_revision": "5f48b40a92c2300442013a3106ef91c33caaf230",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does native affine transport give an exact arbitrary-time longitudinal metric-to-connection response wholly in the normal kernel, and what original metric/boundary residual remains?",
+  "class_covered": "Native zero-matter D2 small-h own-wedge invariant branch, homogeneous flat lapse/shift metric family, local oriented spin lift, fixed original fibre regulator; linearized response at eta and full native weak boundary terms.",
+  "criteria": {
+    "ESTABLISHED": "Exact natural response Lw+M[p]=0, P_dt w=0, reduced image forcing zero, and correctly retained original metric/boundary obligation.",
+    "RULED OUT": "No native or physical route kill sought.",
+    "UNDETERMINED": "Affine/spin transport or native variation identity fails to supply the proposed response; name missing object."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.29
+  },
+  "forecast_disclosure": "Readiness-informed by full affine invariance and B454 point shear identities; arbitrary-time cancellation and mixed Green identity not yet independently checked.",
+  "fixed_test": "Symbolic flat lapse/shift geometry, natural fibre Jacobian/coframe identity, exact dt-only response and reduced-kernel cancellation, plus boundary mixed-variation identity with omission controls. No matrix census or fitted parameters.",
+  "cap_grouped_controls": 60,
+  "search_cap": "One flat family, no new boundary law or alternate action.",
+  "selection": "B473/LB310 after B472; both bets15/24; LC475 next.",
+  "reuse": [
+    "source-action-homogeneous-analytic-vacuum-2026-11-25",
+    "wedge-shiab-dynamics-2026-11-27",
+    "d2-temporal-response-2026-12-21",
+    "d2-kernel-lower-2026-12-16",
+    "d2-field-coordinate-2026-12-13",
+    "d2-primitive-blocks-2026-12-12"
+  ],
+  "kill_condition": "Do not infer original integrated metric stationarity, physical gauge equivalence, all-ten-row coupled solution or boundary admission from connection covariance."
+}
