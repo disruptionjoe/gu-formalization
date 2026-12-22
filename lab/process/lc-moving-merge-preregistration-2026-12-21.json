@@ -1,0 +1,30 @@
+{
+  "id": "lc-moving-merge-2026-12-21",
+  "registered_at": "2026-12-22T00:18:11.541949+00:00",
+  "basis_revision": "789a21bf02c5d903de51b7ae1dab6440eb191c45",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T1",
+  "question": "Can a time-dependent positive conserved form retain both unchanged minimum-quotient view costs for the fixed frozen L_lambda=-iN-lambda C at sufficiently large absolute lambda?",
+  "class_covered": "SPECULATIVE full six-S128 frozen quotient, arbitrary C1 positive Hermitian G(t), original qpm and unit minimum-quotient costs on a nonempty open time interval; one fixed real lambda per flow, large absolute lambda regime.",
+  "criteria": {
+    "ESTABLISHED": "Exact projector visibility, analytic fixed-generator perturbation and covariance transport decide the large-amplitude moving-form route with explicit surviving controls.",
+    "RULED OUT": "No native or original bet kill is requested.",
+    "UNDETERMINED": "Visible cluster or positive-covariance/fixed-cost inference cannot be justified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.19
+  },
+  "forecast_disclosure": "Readiness-informed from owned hyperbolic projector and visible F block; moving-cost proof proposed, not yet certified.",
+  "fixed_test": "Replay P^2=P,C^2 P=P/8 and F P j_a=(gamma0 gamma4)/2. Split P into its real plus/minus clusters algebraically, retain a visible cluster under C+iN/lambda. Prove fixed F covariance bounds F exp(tL), then contradict visible off-axis cluster. Exact scalar controls distinguish moving metric, moving view and wrong transport signs.",
+  "cap_grouped_controls": 50,
+  "reuse": [
+    "lc-connection-merge-2026-12-17",
+    "lc-merge-positive-2026-12-19",
+    "lc-merge-visibility-2026-12-20",
+    "lc-merge-view-descent-2026-12-21"
+  ],
+  "kill_condition": "Only unchanged full-state frozen moving-form/fixed-view-cost route at sufficiently large absolute lambda. No numerical threshold, no claim for all nonzero lambda, no native domain or original instantaneous bet kill.",
+  "selection": "LC471 Merge14/24 versus Joint15/24; counter471/LB309, no new action variant."
+}
