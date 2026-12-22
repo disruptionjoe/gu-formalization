@@ -1,0 +1,31 @@
+{
+  "id": "d2-tensor-response-2026-12-21",
+  "registered_at": "2026-12-22T02:29:26.306487+00:00",
+  "basis_revision": "d7e73140625ea2bb52b1c2988c0bb5f5c322dab6",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can one lawful finite W196 tensor-label clock ODE realize the complete native ten-row response, including the singular normal-jet contribution?",
+  "class_covered": "Zero-matter constant-eta sufficiently-small-h D2 branch, one clock, local W196-equivariant real connection families, ten fixed B454 labels and one ordinary regulator.",
+  "criteria": {
+    "ESTABLISHED": "Lawful canonical tensor family, exact native ODE with actual lower terms, authenticated first-jet transfer and rank-ten integrated response.",
+    "RULED OUT": "Authenticated failure of this stated family or transfer, not native nonexistence.",
+    "UNDETERMINED": "Missing equivariance, image-trace, jet or rank bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.33
+  },
+  "forecast_disclosure": "Readiness-informed by B436 tensor ODE and independent W196 construction review; transfer not yet certified.",
+  "fixed_test": "Use U=V plus Sym2(V*), W=U* tensor U, grade-one injection with ambient G_y, initial family P(d rho)^2 I_y and ten distinct fixed labels matching B454 at diag(-1,4,9,16). Retain all label/orbit/frame terms, actual C_h inverse and original weak metric integration. Prove small-h fixed-frequency first-jet limit before rank transfer. Independently assess B433 flag transfer for a forward estimate; no inverse bound or nonlinear W closure inferred.",
+  "cap_grouped_controls": 40,
+  "reuse": [
+    "d2-clock-source-2026-12-21",
+    "d2-clock-compatibility-2026-12-21",
+    "d2-clock-analytic-2026-12-20",
+    "d2-temporal-response-2026-12-21",
+    "d2-nonlinear-mixing-2026-12-21"
+  ],
+  "kill_condition": "No inference of nonlinear convergence, physical admission, exterior estimate, full U01 closure or h=1/12 theorem.",
+  "selection": "B482/LB317; LC483 next; no unfinished Tier1, bets16/24 each unchanged."
+}
