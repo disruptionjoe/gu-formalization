@@ -1,0 +1,38 @@
+{
+  "id": "d2-spatial-compensation-2026-12-21",
+  "registered_at": "2026-12-22T01:27:01.621055+00:00",
+  "basis_revision": "61591888067e5e0ed516b53dde5c3f94657fd253",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the full leading regular-small-h spatial compensation to the native lapse input satisfy the retained longitudinal metric rows?",
+  "class_covered": "Native zero-matter D2 regular small-h germ, basic eta, original coordinate fibre at diag(-1,4,9,16), temporal characters of frequency1, all ten basic metric slots.",
+  "criteria": {
+    "ESTABLISHED": "Certify spatial compensation compatibility or obstruction including every retained metric row, with exact full coefficient and scoped regulator transfer.",
+    "RULED OUT": "No physical or native route kill sought.",
+    "UNDETERMINED": "Same-action reduction or exact coefficient/compatibility cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.24
+  },
+  "forecast_disclosure": "Readiness-informed: leading curvature assembly owned; new spatial coefficients and Schur residual not evaluated.",
+  "fixed_test": "Reuse B474 ten-by-four coefficients. Prove spatial-reflection character splitting and time-reflection/Hessian symmetry; evaluate six symmetric spatial diagonal coefficients and three offdiagonal self-coefficients plus reversed-pair and parity controls. Solve spatial compensation to unit lapse and retain all four longitudinal rows. If singular, exact augmented compatibility test; no frequency/point search.",
+  "cap_grouped_controls": 40,
+  "search_cap": "One flat family, no new boundary law or alternate action.",
+  "selection": "B476/LB312; Joint16/24, Merge15/24 unchanged; LC479 next.",
+  "reuse": [
+    "source-action-homogeneous-analytic-vacuum-2026-11-25",
+    "wedge-shiab-dynamics-2026-11-27",
+    "d2-temporal-response-2026-12-21",
+    "d2-kernel-lower-2026-12-16",
+    "d2-field-coordinate-2026-12-13",
+    "d2-primitive-blocks-2026-12-12",
+    "d2-longitudinal-lift-2026-12-21",
+    "d2-metric-fourth-2026-12-13",
+    "d2-longitudinal-metric-2026-12-21",
+    "d2-temporal-response-2026-12-21",
+    "d2-shrinking-normal-2026-12-21"
+  ],
+  "kill_condition": "No native route kill. A nonzero Schur residual binds only the declared regular-small-h coefficient class; actual singular homogeneous connection corrections remain available."
+}
