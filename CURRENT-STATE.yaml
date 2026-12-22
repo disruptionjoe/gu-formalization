@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 968deee42
+revision_basis: fe4959e03
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B482 supplies a finite W196 clock ODE carrying the complete ten-row response. Native inverse lower bounds and nonlinear convergence remain UNDETERMINED. Eight U01 obligations remain,U03 deferred,E1 unspent; LC483 due next.
+  continuation: B482 supplies a finite W196 clock ODE carrying the complete ten-row response. Native inverse lower bounds and nonlinear convergence remain UNDETERMINED. LC483 excludes only the scalar comparator spatial energy composite on Q. Eight U01 obligations remain,U03 deferred,E1 unspent; B484 resumes the native inverse estimate.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40794,3 +40794,9 @@ d2_tensor_response_2026_12_21:
   evidence: explorations/conditional-build/d2-tensor-response-2026-12-21.md
   next_condition: Analyze the actual finite ODE/output response for inverse bounds and nonlinear-compatible continuation; LC483 first.
   scope: Same fixed small-h zero-matter constant-eta system, W196 labels and ordinary regulator. Counter483/LB318; both bets16/24 unchanged.
+
+lc_quantum_current_2026_12_21:
+  status: RULED OUT continuous full-Q fixed spatial energy composite; total H and native status unchanged
+  evidence: explorations/conditional-build/lc-quantum-current-2026-12-21.md
+  next_condition: A further local-current test needs an explicit stronger domain or changed action-related density; no dilation/endpoint identification. B484 resumes native finite-ODE inverse estimate.
+  scope: SPECULATIVE scalar comparator only. Counter484, LB318 unchanged, Joint17/24 and Merge16/24.

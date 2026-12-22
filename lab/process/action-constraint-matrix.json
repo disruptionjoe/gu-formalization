@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 483,
+    "count": 484,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10942,5 +10942,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED finite W196 tensor-label native ODE realization of the complete ten-row metric response, including initial singular normal jets; nonlinear inverse remains UNDETERMINED.",
     "effect": "Finite native response realization supplied; no lower singular-value bound or nonlinear family closure established. Eight full U01 obligations remain; no scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "lc_quantum_current_2026_12_21": {
+    "evidence": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+    "tier": "T1",
+    "actual_delta": "RULED OUT continuous full-Q extension of the fixed equal-time spatial Wick energy composite; total Hamiltonian, stronger domains and native transfer unaffected.",
+    "effect": "SPECULATIVE scalar comparator only; no scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap or priority change. Eight U01 obligations remain."
   }
 }

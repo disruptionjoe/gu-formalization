@@ -14367,6 +14367,46 @@
           "owner_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-quantum-current-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "tested_statement": "RULED OUT continuous full-Q extension of the fixed equal-time spatial Wick energy composite; total Hamiltonian, stronger domains and native transfer unaffected.",
+      "signature": {
+        "object": "lc-quantum-current",
+        "carrier": "LC455 scalar strict-cone Fock space",
+        "convention": "Free-vacuum Wick ordering; fixed spatial cos z test; full Hamiltonian form domain",
+        "class": "SPECULATIVE LC455/475 strict-cone scalar on normalized Haar T2; same S,C,V,Fock space and Q; equal-time spatial f=cos z, constant control, standard free-vacuum Wick ordering.",
+        "premises": [
+          "lc-field-witness-2026-12-14",
+          "lc-smoothed-witness-2026-12-21",
+          "lc-smoothed-flow-2026-12-21",
+          "lc-quantum-fields-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-quantum-current-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_quantum_current_probe.py",
+        "Lean/GUFormalization/LCQuantumCurrent.lean"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Only fixed equal-time spatial Wick energy as continuous form on Q; total H, stronger domains, altered densities and native transfer not excluded.",
+      "owner_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Stronger invariant composite domain, spacetime smearing, action-related improved or nonlocal density, native transfer",
+          "owner_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

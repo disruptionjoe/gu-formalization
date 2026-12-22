@@ -2146,6 +2146,20 @@
       "test_granularity": "one native finite ODE response realization with tensor naturality, first-jet transfer and inherited minor controls",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-quantum-current-2026-12-21",
+      "source": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-quantum-current-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the fixed spatially smeared cutoff energy have a continuous extension as a form on the existing full quantum energy domain Q?",
+      "recorded_actual_delta": "RULED OUT continuous full-Q extension of the fixed equal-time spatial Wick energy composite; total Hamiltonian, stronger domains and native transfer unaffected.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed composite/domain extension test with exact near-cone sequence and domain bounds",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3415,6 +3429,12 @@
       "description": "Can one lawful finite W196 tensor-label clock ODE realize the complete native ten-row response, including the singular normal-jet contribution?",
       "reported_attempt_ids": [
         "d2-tensor-response-2026-12-21"
+      ]
+    },
+    "lc-quantum-current-2026-12-21": {
+      "description": "Does the fixed spatially smeared cutoff energy have a continuous extension as a form on the existing full quantum energy domain Q?",
+      "reported_attempt_ids": [
+        "lc-quantum-current-2026-12-21"
       ]
     }
   },
@@ -13574,6 +13594,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Zero-matter constant-eta sufficiently-small-h D2 branch, one clock, local W196-equivariant real connection families, ten fixed B454 labels and one ordinary regulator."
+      }
+    },
+    {
+      "id": "lc-quantum-current-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-quantum-current-2026-12-21",
+      "attempt_id": "lc-quantum-current-2026-12-21",
+      "source": "lab/process/lc-quantum-current-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T02:42:56.770036+00:00",
+      "registered_at": "2026-12-22T02:42:56.770036+00:00",
+      "actual_outcome": "RULED OUT",
+      "brier_score": 0.135,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md",
+      "statement": "Does the fixed spatially smeared cutoff energy have a continuous extension as a form on the existing full quantum energy domain Q?",
+      "forecast": {
+        "predicted_outcome": "RULED OUT",
+        "probabilities": {
+          "ESTABLISHED": 0.15,
+          "RULED OUT": 0.7,
+          "UNDETERMINED": 0.15
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the fixed spatially smeared cutoff energy have a continuous extension as a form on the existing full quantum energy domain Q?",
+        "provenance": {
+          "type": "Verification forecast, not blind discovery: hand preflight suggests near-cone vacuum-to-two-particle growth; no exact controls run. Readiness review corrected the endpoint/dilation identification. Published fe4959e03 before exact probes; verification forecast, registry copy at closeout.",
+          "ref": "lab/process/lc-quantum-current-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE LC455/475 strict-cone scalar on normalized Haar T2; same S,C,V,Fock space and Q; equal-time spatial f=cos z, constant control, standard free-vacuum Wick ordering."
       }
     }
   ],
