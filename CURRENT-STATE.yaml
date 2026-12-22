@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 0903a4716
+revision_basis: 48869ee6d
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B478 identifies the original fibre-boundary source driving four temporal metric rows and its nonzero linearization on B470 counterfields. Next native work must realize a controlled solution/trace domain or full nonlinear correction; no zero-source law adopted. LC479 next; eight U01 obligations remain,U03 deferred,E1 unspent.
+  continuation: B478 remains the native frontier; realize actual solution/trace control of the boundary source or full nonlinear all-ten-row correction. LC479 classified the finite principal-only merge family, with no native transfer. Eight U01 obligations remain,U03 deferred,E1 unspent; B480 next.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40770,3 +40770,9 @@ d2_regulator_balance_2026_12_21:
   evidence: explorations/conditional-build/d2-regulator-balance-2026-12-21.md
   next_condition: Establish actual solution-extension and preservation for the original boundary source, or solve all ten nonlinear metric rows together.
   scope: Fixed regulator, original base-only-IBP metric row; no capped classification reopened or boundary law adopted. Counter479/LB315; Joint16/24, Merge15/24 unchanged.
+
+lc_merge_family_2026_12_21:
+  status: ESTABLISHED full conserved fixed-cost covariance family, real dimension32768; native transport UNDETERMINED
+  evidence: explorations/conditional-build/lc-merge-family-2026-12-21.md
+  next_condition: Finite classification complete. New tomography requires specified views/costs; native adapter remains gated on solution/domain/current. B480 resumes native L1/L2.
+  scope: SPECULATIVE principal-only rank512 quotient. Counter480/LB315 unchanged; both active bets16/24.

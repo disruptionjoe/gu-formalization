@@ -2090,6 +2090,20 @@
       "test_granularity": "one native integrated boundary-source and homogeneous residual-propagation derivation with exact controls",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-merge-family-2026-12-21",
+      "source": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-merge-family-2026-12-21"
+      ],
+      "recorded_expected_delta": "Classify all conserved positive covariances on the owned rank-512 principal predictive quotient preserving both original minimum-quotient unit costs.",
+      "recorded_actual_delta": "ESTABLISHED complete arbitrary-complex conserved covariance family with fixed original quotient costs; exact positivity and real dimension32768. Native physical transport remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one full arbitrary-complex fixed-cost conserved covariance classification with exact completeness and dimension",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3335,6 +3349,12 @@
       "description": "What exact boundary-defect source drives the four temporal original metric rows on connection solutions, and when do those rows propagate?",
       "reported_attempt_ids": [
         "d2-regulator-balance-2026-12-21"
+      ]
+    },
+    "lc-merge-family-2026-12-21": {
+      "description": "Classify all conserved positive covariances on the owned rank-512 principal predictive quotient preserving both original minimum-quotient unit costs.",
+      "reported_attempt_ids": [
+        "lc-merge-family-2026-12-21"
       ]
     }
   },
@@ -13350,6 +13370,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2, original base-only-IBP metric row and fixed compact fibre regulator; spatially homogeneous g(t) and fields for the propagation specialization."
+      }
+    },
+    {
+      "id": "lc-merge-family-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-merge-family-2026-12-21",
+      "attempt_id": "lc-merge-family-2026-12-21",
+      "source": "lab/process/lc-merge-family-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T01:55:20.238886+00:00",
+      "registered_at": "2026-12-22T01:55:20.238886+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1202,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "statement": "Classify all conserved positive covariances on the owned rank-512 principal predictive quotient preserving both original minimum-quotient unit costs.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.24
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Classify all conserved positive covariances on the owned rank-512 principal predictive quotient preserving both original minimum-quotient unit costs.",
+        "provenance": {
+          "type": "Readiness-informed: M squared and one positive feasible line are owned; full constrained family not yet computed. Published 48869ee6d before computation; registry copy at closeout.",
+          "ref": "lab/process/lc-merge-family-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE complex S128^4, owned M, qpm=(f,a+-b), arbitrary Hermitian covariance Sigma, auxiliary positive-coordinate dagger, no lower connection terms."
       }
     }
   ],

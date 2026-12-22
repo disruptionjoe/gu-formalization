@@ -395,3 +395,5 @@ December21 B476: [spatial compensation](../../explorations/conditional-build/d2-
 December21 B477: [actual shift-family residual](../../explorations/conditional-build/d2-shift-residual-2026-12-21.md) has spatial11 coefficient99/2 at order h epsilon². Original all-ten-row stationarity fails on this particular uncompensated family in the sequential small-parameter class; nonlinear/domain-controlled compensation remains open.
 
 December21 B478: [regulator balance](../../explorations/conditional-build/d2-regulator-balance-2026-12-21.md) identifies the exact boundary source in homogeneous temporal metric-row preservation; B470 counterfields have nonzero linearized source. Actual zero-source solution/trace domains remain unproved. LC479 first; no new boundary law or cap change.
+
+December21 LC479: [full conserved merge family](../../explorations/conditional-build/lc-merge-family-2026-12-21.md) completes the retained rank512 classification, with32768 real parameters and exact positive cone. No further norm variants; native transport needs the same-action solution/domain/current adapter. B480 returns to L1/L2; no cap or priority change.

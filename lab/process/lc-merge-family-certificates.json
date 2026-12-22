@@ -1,0 +1,59 @@
+{
+  "outcome": "ESTABLISHED",
+  "scope": "SPECULATIVE full arbitrary complex covariance family on owned principal-only rank512 quotient; no lower-term or native transfer",
+  "checks": [
+    "inherited fixture hashes",
+    "exact owned M coefficients",
+    "D Hermitian square half",
+    "invertible U4 exchanges D eigenspaces",
+    "old t=one-half witness recovered exactly",
+    "scalar Hermitian",
+    "scalar exact conservation",
+    "scalar both fixed view norms",
+    "noncommuting_X Hermitian",
+    "noncommuting_X exact conservation",
+    "noncommuting_X both fixed view norms",
+    "unequal_A Hermitian",
+    "unequal_A exact conservation",
+    "unequal_A both fixed view norms",
+    "skew_K Hermitian",
+    "skew_K exact conservation",
+    "skew_K both fixed view norms",
+    "unrestricted complex Hermitian small-model nullity eight",
+    "small-model witness positive by exact principal minors",
+    "arbitrary complex example conservation",
+    "full Schur congruence",
+    "eight independent parameter directions exhaust small-model kernel",
+    "complex parameters not restricted to old line",
+    "noncommuting A fails conservation but keeps costs",
+    "Hermitian instead of skew cross block breaks both costs",
+    "identity covariance is not a fixed-cost conserved solution",
+    "old line positivity boundary recovered"
+  ],
+  "check_count": 27,
+  "spinor_complex_dimension": 128,
+  "D_eigenspace_dimensions": [
+    64,
+    64
+  ],
+  "real_affine_dimension": 32768,
+  "parameter_dimensions": {
+    "X_Hermitian": 16384,
+    "A_Hermitian_commuting_D": 8192,
+    "K_skew_Hermitian_commuting_D": 8192
+  },
+  "small_model": {
+    "spinor_dimension": 2,
+    "unrestricted_real_variables": 64,
+    "constraint_rank": 56,
+    "nullity": 8
+  },
+  "positive_condition": "Three-by-three Schur block >0, as displayed in owner; strictly positive locus relatively open and nonempty",
+  "sha256": {
+    "lab/process/lc-merge-family-preregistration-2026-12-21.json": "e8a349e1011008e40dd590cd6d82e09af0e7a561ad5f20193ea556573f9aa239",
+    "lab/process/lc-predictive-merge-certificates.json": "a6ba167d004809c32e815ed2be0af9a229f0233e1a7b018e313332ec6f7536cc",
+    "lab/process/lc-conserved-merge-certificates.json": "6b297f913a68b67b164e184bfb277cc715602f22ead3fa7df1a815c94bc776aa",
+    "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582",
+    "tests/program-focus/lc_merge_family_probe.py": "7a64383a49086829a884cc042b789309a7683fbabe5772ec6824faf5d59c96a9"
+  }
+}

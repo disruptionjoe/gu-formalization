@@ -399,3 +399,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B478 update
 
 [Regulator balance](../../explorations/conditional-build/d2-regulator-balance-2026-12-21.md): four temporal metric rows obey a boundary-forced ODE when six spatial rows hold; zero source plus zero initial temporal rows suffices conditionally. B470 proves the source is nonzero on some actual linear connection tangents. No admitted zero-source domain constructed. Eight open, zero additions/closures; U03 deferred,E1 unspent/not ready. Counter479/LB315; Joint16/24, Merge15/24; LC479 due.
+
+### December21 LC479 cadence update
+
+[Full conserved merge family](../../explorations/conditional-build/lc-merge-family-2026-12-21.md) closes the retained finite coefficient classification, not a native bridge. Eight U01 obligations unchanged, zero additions/closures; B478 remains native frontier. U03 deferred,E1 unspent/not ready. Counter480, LB315 unchanged, both bets16/24. B480 resumes actual boundary-compatible solutions or full coupled correction.

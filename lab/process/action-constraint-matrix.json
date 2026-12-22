@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 479,
+    "count": 480,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10918,5 +10918,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED native finite-regulator metric-divergence balance, homogeneous four-row ODE and nonzero linearized boundary source on B470 counterfields; admitted-domain existence remains UNDETERMINED.",
     "effect": "The four temporal metric rows have an exact finite-regulator boundary source; B470 counterfields carry nonzero linearized source. Full coupled existence and propagation remain open. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "lc_merge_family_2026_12_21": {
+    "evidence": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED complete arbitrary-complex conserved covariance family with fixed original quotient costs; exact positivity and real dimension32768. Native physical transport remains UNDETERMINED.",
+    "effect": "SPECULATIVE principal-only rank512 coefficient family; no scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap or priority change. Eight U01 obligations remain."
   }
 }

@@ -14207,6 +14207,44 @@
           "owner_ref": "explorations/conditional-build/d2-regulator-balance-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-merge-family-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "tested_statement": "ESTABLISHED complete arbitrary-complex conserved covariance family with fixed original quotient costs; exact positivity and real dimension32768. Native physical transport remains UNDETERMINED.",
+      "signature": {
+        "object": "lc-merge-family",
+        "carrier": "Four complex S128 predictive coordinates",
+        "convention": "Auxiliary positive-coordinate dagger; covariance compression gives minimum-quotient costs",
+        "class": "SPECULATIVE complex S128^4, owned M, qpm=(f,a+-b), arbitrary Hermitian covariance Sigma, auxiliary positive-coordinate dagger, no lower connection terms.",
+        "premises": [
+          "lc-conserved-merge-2026-12-16",
+          "lc-quotient-merge-2026-12-14",
+          "positive-merge-selection-assessment-2026-12-19"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-merge-family-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_merge_family_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Complete arbitrary complex covariance family, fixed M and original qpm costs; no lower terms or native current transfer.",
+      "owner_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-action solution/domain/current adapter; additional tomography only with independently specified views and costs",
+          "owner_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
