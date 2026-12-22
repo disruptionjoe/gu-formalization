@@ -1,0 +1,29 @@
+{
+  "id": "lc-merge-family-2026-12-21",
+  "registered_at": "2026-12-22T01:55:20.238886+00:00",
+  "basis_revision": "16d9a7fd63ff7f66814250059a03891c4dae5852",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "question": "Classify all conserved positive covariances on the owned rank-512 principal predictive quotient preserving both original minimum-quotient unit costs.",
+  "class_covered": "SPECULATIVE complex S128^4, owned M, qpm=(f,a+-b), arbitrary Hermitian covariance Sigma, auxiliary positive-coordinate dagger, no lower connection terms.",
+  "criteria": {
+    "ESTABLISHED": "Complete affine parameterization, exact positive cone and real affine dimension, with proof covering arbitrary complex Hermitian matrices.",
+    "RULED OUT": "An authenticated fixed premise fails; no native or bet-wide kill.",
+    "UNDETERMINED": "Completeness, positivity characterization or exact dimension remains unproved."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.24
+  },
+  "forecast_disclosure": "Readiness-informed: M squared and one positive feasible line are owned; full constrained family not yet computed.",
+  "fixed_test": "Solve M Sigma=Sigma Mdagger and qpm Sigma qpm dagger=I. Use exact block/spectral algebra, prove completeness beyond a Clifford ansatz, determine real affine dimension and positivity; recover existing affine line. Controls must catch omission of either norm, wrong dagger/conservation and restricted ansatz. No new view or norm.",
+  "cap_grouped_controls": 60,
+  "reuse": [
+    "lc-conserved-merge-2026-12-16",
+    "lc-quotient-merge-2026-12-14",
+    "positive-merge-selection-assessment-2026-12-19"
+  ],
+  "kill_condition": "No physical-state, native transfer, original bet kill or lower-term repair inferred.",
+  "selection": "LC479 due; Merge15/24 versus Joint16/24; LB315 unchanged, no new action variants."
+}
