@@ -379,3 +379,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B473 update
 
 [Exact longitudinal lift](../../explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md): arbitrary analytic lapse/shift metric variations have a local native connection response in the algebraic normal kernel; the reduced image forcing vanishes. A finite flat-metric connection family and exact mixed boundary identity support the result. The original metric residual remains uncomputed, so no full obligation closes. Eight open, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter474/LB311, both bets15/24; LC475 next.
+
+### December21 B474 update
+
+[Longitudinal metric residual](../../explorations/conditional-build/d2-longitudinal-metric-2026-12-21.md): full 10-by-4 leading-h coefficient computed at the existing point/frequency. Three diagonal spatial rows respond to the lapse input; all other37 entries vanish only in this test. The natural connection family needs metric/connection compensation. Eight open, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter475/LB312, both bets15/24; LC475 retains precedence.

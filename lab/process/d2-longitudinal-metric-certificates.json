@@ -1,0 +1,94 @@
+{
+  "id": "d2-longitudinal-metric-2026-12-21",
+  "producer_sha256": "18597dad4d221054891b954d53e4dba27ea0ee6107d6c9fbef3b295a3bb1d319",
+  "checks": [
+    "independent symbolic fibre K mixed/repeated derivatives",
+    "noncommuting dual inverse both sides",
+    "direct symbolic diagonal Gamma mixed temporal derivatives",
+    "all40 background Ricci eigenvalues/scalar/leading density",
+    "all40 exact metric inverse",
+    "all40 independent raised-index Ricci contraction",
+    "all40 reversed Ricci components",
+    "all40 connection trace identities",
+    "omitted mixed geometry changes native coefficient"
+  ],
+  "check_count": 9,
+  "omitted_mixed_geometry_value": "-2613/32",
+  "dependencies": {
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "explorations/conditional-build/d2-primitive-blocks-2026-12-12.md": "d52e3dbbcfae691124ca448ad498d7c757d86f8e23da285b0b1ff752e3c95a93",
+    "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md": "6371276ceab62e11e8373299d20f0be51383f7a102b00dd883ba855005d71a95",
+    "lab/process/d2-longitudinal-metric-preregistration-2026-12-21.json": "af5a4c8b44ff6693ce8c4b7acf7d1676184d2e99c0cd52eb09c637c2439d3aef"
+  },
+  "matrix": [
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "297/64",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "11/2",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1485/256",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "point": [
+    -1,
+    4,
+    9,
+    16
+  ],
+  "normalization": "-ReTr/128; coefficient of h times native volume",
+  "background_scalar": "-10",
+  "scope": "Full coordinate curvature leading-h mixed coefficients at frequency1; no finite-h stationarity or regulator integration."
+}

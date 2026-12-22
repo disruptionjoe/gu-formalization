@@ -2020,6 +2020,20 @@
       "test_granularity": "one nonlinear flat-metric transport, arbitrary-time differential response and exact mixed boundary identity",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-longitudinal-metric-2026-12-21",
+      "source": "explorations/conditional-build/d2-longitudinal-metric-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-longitudinal-metric-2026-12-21"
+      ],
+      "recorded_expected_delta": "What is the full leading-h original metric residual of the exact longitudinal connection lift, including the six spatial test rows?",
+      "recorded_actual_delta": "ESTABLISHED full leading-h 10-by-4 native metric coefficient: lapse input leaves three nonzero diagonal spatial residuals. Exact connection lift does not automatically close metric equations; coupled compensation and L1/L2 remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one exact full mixed coordinate-curvature calculation with forty coefficients and independent controls",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3235,6 +3249,12 @@
       "description": "Does native affine transport give an exact arbitrary-time longitudinal metric-to-connection response wholly in the normal kernel, and what original metric/boundary residual remains?",
       "reported_attempt_ids": [
         "d2-longitudinal-lift-2026-12-21"
+      ]
+    },
+    "d2-longitudinal-metric-2026-12-21": {
+      "description": "What is the full leading-h original metric residual of the exact longitudinal connection lift, including the six spatial test rows?",
+      "reported_attempt_ids": [
+        "d2-longitudinal-metric-2026-12-21"
       ]
     }
   },
@@ -13070,6 +13090,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2 small-h own-wedge invariant branch, homogeneous flat lapse/shift metric family, local oriented spin lift, fixed original fibre regulator; linearized response at eta and full native weak boundary terms."
+      }
+    },
+    {
+      "id": "d2-longitudinal-metric-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-longitudinal-metric-2026-12-21",
+      "attempt_id": "d2-longitudinal-metric-2026-12-21",
+      "source": "lab/process/d2-longitudinal-metric-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T01:00:47.072534+00:00",
+      "registered_at": "2026-12-22T01:00:47.072534+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.3122,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-longitudinal-metric-2026-12-21.md",
+      "statement": "What is the full leading-h original metric residual of the exact longitudinal connection lift, including the six spatial test rows?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.39
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the full leading-h original metric residual of the exact longitudinal connection lift, including the six spatial test rows?",
+        "provenance": {
+          "type": "Readiness-informed: native leading algebraic elimination and curvature contraction already owned; new full mixed curvature assembly not computed. Published 7d576274c before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-longitudinal-metric-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2 small-h germ, basic eta, original coordinate fibre metric at y=diag(-1,4,9,16), homogeneous temporal coefficient tests, four longitudinal inputs and all ten metric rows."
       }
     }
   ],
