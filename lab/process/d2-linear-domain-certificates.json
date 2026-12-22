@@ -1,0 +1,42 @@
+{
+  "id": "d2-linear-domain-2026-12-21",
+  "outcome": "ESTABLISHED",
+  "checks": [
+    "owned ten-row rank with four temporal rows",
+    "both h and regulator volume in right inverse",
+    "projection annihilates full response",
+    "projection idempotent",
+    "projection fixes every response-null vector",
+    "projection kills correction image",
+    "omitting h breaks normalization",
+    "omitting volume breaks normalization",
+    "wrong correction sign doubles residual",
+    "forced metric is preserved by pair projection",
+    "full metric residual vanishes after pair projection",
+    "full pair projection idempotent",
+    "ordered forced right composition",
+    "reversing differential order changes forcing",
+    "quartic Young remainder nonnegative factorization",
+    "linear Young remainder nonnegative square",
+    "log one-plus bound derivative",
+    "Gaussian weight convolution inequality",
+    "real translation phase modulus one",
+    "conjugate character repair",
+    "zero temporal residual gives zero linearized boundary source",
+    "constant nonzero temporal residual also has zero source",
+    "nonzero harmonic distinguishes boundary source from value",
+    "nonlinear analytic map produces all harmonics",
+    "zero-mean complex input need not be closed under real quadratic products"
+  ],
+  "check_count": 25,
+  "gaussian_loss_constant": "27*C^4/(32*delta^3)+C^2/(2*delta)",
+  "scope": "Actual native linearized coupled Fourier completion on one fixed local domain; analytic proof in owner, no nonlinear integrability or exterior claim",
+  "dependencies": {
+    "lab/process/d2-linear-domain-preregistration-2026-12-21.json": "ecf048e33e2fd6c89f96c3350a9653bb32e3275365cceeae4edc6e53be1a1565",
+    "lab/process/d2-temporal-response-certificates.json": "acc822d0859f5726588e7bdce9ce5c25b5033420700e3cef60ac021357bc0e4f",
+    "explorations/conditional-build/d2-common-harmonics-2026-12-21.md": "a79e193314d48054d4f8f433a0f9a512f4bf46f2b027a3ed3a9fa5336c2b8dd6",
+    "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md": "42b9441f975535415ea1c786daea04ad30ab9ec0b4355f8947d6838a35964047",
+    "explorations/conditional-build/d2-regulator-balance-2026-12-21.md": "8f0e001925ef575da096252ba85627276e9c7bbad2159533951bcdee168b9c8f",
+    "tests/program-focus/d2_linear_domain_probe.py": "71014587fb297669e55378b184e3d3f5261ce0d47da7025c6f822b5f77716df3"
+  }
+}

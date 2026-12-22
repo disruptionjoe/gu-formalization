@@ -2104,6 +2104,20 @@
       "test_granularity": "one full arbitrary-complex fixed-cost conserved covariance classification with exact completeness and dimension",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-linear-domain-2026-12-21",
+      "source": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-linear-domain-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the owned native finite-harmonic coupled correction extend to a controlled infinite-harmonic actual linear solution/trace class with zero linearized boundary source?",
+      "recorded_actual_delta": "ESTABLISHED actual infinite-harmonic native coupled linear solution/trace construction, Gaussian-scale correction and zero linearized boundary source; nonlinear realization remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native infinite-harmonic coupled linear completion with full metric forcing and exact scale controls",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3355,6 +3369,12 @@
       "description": "Classify all conserved positive covariances on the owned rank-512 principal predictive quotient preserving both original minimum-quotient unit costs.",
       "reported_attempt_ids": [
         "lc-merge-family-2026-12-21"
+      ]
+    },
+    "d2-linear-domain-2026-12-21": {
+      "description": "Does the owned native finite-harmonic coupled correction extend to a controlled infinite-harmonic actual linear solution/trace class with zero linearized boundary source?",
+      "reported_attempt_ids": [
+        "d2-linear-domain-2026-12-21"
       ]
     }
   },
@@ -13406,6 +13426,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE complex S128^4, owned M, qpm=(f,a+-b), arbitrary Hermitian covariance Sigma, auxiliary positive-coordinate dagger, no lower connection terms."
+      }
+    },
+    {
+      "id": "d2-linear-domain-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-linear-domain-2026-12-21",
+      "attempt_id": "d2-linear-domain-2026-12-21",
+      "source": "lab/process/d2-linear-domain-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T02:04:35.540937+00:00",
+      "registered_at": "2026-12-22T02:04:35.540937+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1742,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "statement": "Does the owned native finite-harmonic coupled correction extend to a controlled infinite-harmonic actual linear solution/trace class with zero linearized boundary source?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.29
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the owned native finite-harmonic coupled correction extend to a controlled infinite-harmonic actual linear solution/trace class with zero linearized boundary source?",
+        "provenance": {
+          "type": "Readiness-informed from B458 inverse bound and B446/B456 uniform CK; new completed linear domain not yet certified. Published 01f3f6166 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-linear-domain-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Same native zero-matter constant-eta small-h branch, one fixed ordinary regulator and real clock, zero-mean ultrarapid Fourier basic metric variations and auxiliary connection data, full original metric row."
       }
     }
   ],

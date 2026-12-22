@@ -14245,6 +14245,46 @@
           "owner_ref": "explorations/conditional-build/lc-merge-family-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-linear-domain-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "tested_statement": "ESTABLISHED actual infinite-harmonic native coupled linear solution/trace construction, Gaussian-scale correction and zero linearized boundary source; nonlinear realization remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-linear-domain",
+        "carrier": "Ten basic metric Fourier profiles and full native connection fields on one local analytic domain",
+        "convention": "Original base-only-IBP metric residual, full primitive connection derivative; both h and regulator-volume normalization retained",
+        "class": "Same native zero-matter constant-eta small-h branch, one fixed ordinary regulator and real clock, zero-mean ultrarapid Fourier basic metric variations and auxiliary connection data, full original metric row.",
+        "premises": [
+          "d2-right-multiplier-2026-12-21",
+          "d2-common-harmonics-2026-12-21",
+          "d2-quantitative-harmonics-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-regulator-balance-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-linear-domain-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_linear_domain_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Same fixed native system, full metric forcing, original integrated metric row, scale-continuous linear correction; no nonlinear or physical admission claim.",
+      "owner_ref": "explorations/conditional-build/d2-linear-domain-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Nonlinear integrability and same-domain coupled solution preservation beyond the completed linear class",
+          "owner_ref": "explorations/conditional-build/d2-linear-domain-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

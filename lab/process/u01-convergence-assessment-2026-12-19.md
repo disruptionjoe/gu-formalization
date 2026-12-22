@@ -403,3 +403,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC479 cadence update
 
 [Full conserved merge family](../../explorations/conditional-build/lc-merge-family-2026-12-21.md) closes the retained finite coefficient classification, not a native bridge. Eight U01 obligations unchanged, zero additions/closures; B478 remains native frontier. U03 deferred,E1 unspent/not ready. Counter480, LB315 unchanged, both bets16/24. B480 resumes actual boundary-compatible solutions or full coupled correction.
+
+### December21 B480 update
+
+[Native infinite-harmonic linear domain](../../explorations/conditional-build/d2-linear-domain-2026-12-21.md) completes the finite-Fourier right inverse on a Gaussian analytic scale, including full metric forcing. Actual linear fields satisfy all ten metric rows and delta boundary source zero. Nonlinear integrability and actual nonlinear zero-source admission remain UNDETERMINED. Eight open, zero additions/full closures; U03 deferred,E1 unspent/not ready. Counter481/LB316; both bets16/24 unchanged. B481 returns to nonlinear realization; LC483 precedence retained.

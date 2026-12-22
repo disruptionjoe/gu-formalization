@@ -397,3 +397,5 @@ December21 B477: [actual shift-family residual](../../explorations/conditional-b
 December21 B478: [regulator balance](../../explorations/conditional-build/d2-regulator-balance-2026-12-21.md) identifies the exact boundary source in homogeneous temporal metric-row preservation; B470 counterfields have nonzero linearized source. Actual zero-source solution/trace domains remain unproved. LC479 first; no new boundary law or cap change.
 
 December21 LC479: [full conserved merge family](../../explorations/conditional-build/lc-merge-family-2026-12-21.md) completes the retained rank512 classification, with32768 real parameters and exact positive cone. No further norm variants; native transport needs the same-action solution/domain/current adapter. B480 returns to L1/L2; no cap or priority change.
+
+December21 B480: [native linear completion](../../explorations/conditional-build/d2-linear-domain-2026-12-21.md) supplies actual infinite-harmonic coupled linear fields, arbitrary zero-mean ultrarapid basic metric profiles and zero linearized boundary source. Nonlinear integrability remains open; no further weight variants, boundary-law adoption or cap change.
