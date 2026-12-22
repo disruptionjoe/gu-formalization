@@ -2048,6 +2048,20 @@
       "test_granularity": "one fixed-model all-Q quantum field/domain test, zero new variants",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-spatial-compensation-2026-12-21",
+      "source": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-spatial-compensation-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the full leading regular-small-h spatial compensation to the native lapse input satisfy the retained longitudinal metric rows?",
+      "recorded_actual_delta": "ESTABLISHED exact full leading spatial compensation leaves nonzero lapse Schur residual -90634002624/27964214323; actual finite-h coupled solutions and preservation remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one exact same-action spatial compensation calculation with all retained rows and symmetry controls",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3275,6 +3289,12 @@
       "description": "Do the fixed smoothed quantum fields satisfy their smeared force equations for all states in the invariant Hamiltonian form domain?",
       "reported_attempt_ids": [
         "lc-quantum-fields-2026-12-21"
+      ]
+    },
+    "d2-spatial-compensation-2026-12-21": {
+      "description": "Does the full leading regular-small-h spatial compensation to the native lapse input satisfy the retained longitudinal metric rows?",
+      "reported_attempt_ids": [
+        "d2-spatial-compensation-2026-12-21"
       ]
     }
   },
@@ -13182,6 +13202,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE fixed LC455/459 strict-cone full Fock/Gaussian Hamiltonian on normalized Haar T2, unchanged S,C,V and Q=D(K^.5) intersect D((V+96)^.5); real finite-Fourier smearings."
+      }
+    },
+    {
+      "id": "d2-spatial-compensation-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-spatial-compensation-2026-12-21",
+      "attempt_id": "d2-spatial-compensation-2026-12-21",
+      "source": "lab/process/d2-spatial-compensation-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T01:27:01.621055+00:00",
+      "registered_at": "2026-12-22T01:27:01.621055+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1202,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "statement": "Does the full leading regular-small-h spatial compensation to the native lapse input satisfy the retained longitudinal metric rows?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.24
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the full leading regular-small-h spatial compensation to the native lapse input satisfy the retained longitudinal metric rows?",
+        "provenance": {
+          "type": "Readiness-informed: leading curvature assembly owned; new spatial coefficients and Schur residual not evaluated. Published 71a32a928 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-spatial-compensation-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2 regular small-h germ, basic eta, original coordinate fibre at diag(-1,4,9,16), temporal characters of frequency1, all ten basic metric slots."
       }
     }
   ],

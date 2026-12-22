@@ -14073,6 +14073,52 @@
           "owner_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-spatial-compensation-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "tested_statement": "ESTABLISHED exact full leading spatial compensation leaves nonzero lapse Schur residual -90634002624/27964214323; actual finite-h coupled solutions and preservation remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-spatial-compensation",
+        "carrier": "Ten real basic metric amplitudes and full native connection coefficient carrier",
+        "convention": "Original coordinate curvature density with -ReTr/128 whole-action normalization; no fibre integration by parts",
+        "class": "Native zero-matter D2 regular small-h germ, basic eta, original coordinate fibre at diag(-1,4,9,16), temporal characters of frequency1, all ten basic metric slots.",
+        "premises": [
+          "source-action-homogeneous-analytic-vacuum-2026-11-25",
+          "wedge-shiab-dynamics-2026-11-27",
+          "d2-temporal-response-2026-12-21",
+          "d2-kernel-lower-2026-12-16",
+          "d2-field-coordinate-2026-12-13",
+          "d2-primitive-blocks-2026-12-12",
+          "d2-longitudinal-lift-2026-12-21",
+          "d2-metric-fourth-2026-12-13",
+          "d2-longitudinal-metric-2026-12-21",
+          "d2-temporal-response-2026-12-21",
+          "d2-shrinking-normal-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-spatial-compensation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_spatial_compensation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Full ten-slot leading coefficient and spatial compensation at fixed point/frequency, original fibre derivatives retained.",
+      "owner_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain actual coupled compensation and constraint preservation beyond the tested leading coefficient",
+          "owner_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

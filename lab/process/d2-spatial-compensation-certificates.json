@@ -1,0 +1,248 @@
+{
+  "id": "d2-spatial-compensation-2026-12-21",
+  "producer_sha256": "019249db16fb1dacbe4456b0c381814dd7b01703f46115d00356aaa3ca88a879",
+  "dependencies": {
+    "tests/program-focus/d2_longitudinal_metric_probe.py": "18597dad4d221054891b954d53e4dba27ea0ee6107d6c9fbef3b295a3bb1d319",
+    "lab/process/d2-longitudinal-metric-certificates.json": "455efc51393a8c6f497ff3689921b18a2526af025656bc03fa66a27ed795a693",
+    "lab/process/d2-spatial-compensation-preregistration-2026-12-21.json": "22674bff2f6f23f6c924ea9aff6af4a6cab73d2c0cea9538d330b7a7eb09dd1e"
+  },
+  "checks": [
+    "authenticated B474 producer and dependencies",
+    "all eight spatial reflections preserve both backgrounds and split characters",
+    "nine new spatial coefficients with inherited coordinate-curvature controls",
+    "three reversed-pair reciprocity controls including the lapse row",
+    "two forbidden-character curvature coefficients vanish",
+    "full ten-slot symmetry and character support",
+    "exact six-row compensation and all four retained rows",
+    "compensation-sign planted error detected"
+  ],
+  "check_count": 8,
+  "calculated": [
+    [
+      4,
+      4,
+      "1101/64"
+    ],
+    [
+      4,
+      7,
+      "1931/576"
+    ],
+    [
+      4,
+      9,
+      "1543/512"
+    ],
+    [
+      7,
+      7,
+      "578/27"
+    ],
+    [
+      7,
+      9,
+      "4751/2304"
+    ],
+    [
+      9,
+      9,
+      "23547/1024"
+    ],
+    [
+      5,
+      5,
+      "1277/32"
+    ],
+    [
+      6,
+      6,
+      "15473/256"
+    ],
+    [
+      8,
+      8,
+      "5669/128"
+    ],
+    [
+      7,
+      4,
+      "1931/576"
+    ],
+    [
+      9,
+      7,
+      "4751/2304"
+    ],
+    [
+      0,
+      4,
+      "297/64"
+    ],
+    [
+      1,
+      4,
+      "0"
+    ],
+    [
+      5,
+      7,
+      "0"
+    ]
+  ],
+  "matrix": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "297/64",
+      "0",
+      "0",
+      "11/2",
+      "0",
+      "1485/256"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "297/64",
+      "0",
+      "0",
+      "0",
+      "1101/64",
+      "0",
+      "0",
+      "1931/576",
+      "0",
+      "1543/512"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1277/32",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "15473/256",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "11/2",
+      "0",
+      "0",
+      "0",
+      "1931/576",
+      "0",
+      "0",
+      "578/27",
+      "0",
+      "4751/2304"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "5669/128",
+      "0"
+    ],
+    [
+      "1485/256",
+      "0",
+      "0",
+      "0",
+      "1543/512",
+      "0",
+      "0",
+      "4751/2304",
+      "0",
+      "23547/1024"
+    ]
+  ],
+  "result": {
+    "spatial_rank": 6,
+    "augmented_rank": 6,
+    "spatial_determinant": "303840901562869718267219/356241767399424",
+    "compensation": [
+      "-5396376744/27964214323",
+      "0",
+      "0",
+      "-5778027189/27964214323",
+      "0",
+      "-5828920416/27964214323"
+    ],
+    "full_residual": [
+      "-90634002624/27964214323",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "schur_residual": "-90634002624/27964214323"
+  },
+  "point": [
+    -1,
+    4,
+    9,
+    16
+  ],
+  "frequency": 1,
+  "scope": "Leading regular-small-h fixed-frequency coefficient; no actual finite-h inverse, solution or propagation claim."
+}

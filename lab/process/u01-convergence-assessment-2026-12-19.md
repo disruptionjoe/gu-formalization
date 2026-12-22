@@ -387,3 +387,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC475 cadence update
 
 [Fixed quantum field equations](../../explorations/conditional-build/lc-quantum-fields-2026-12-21.md) close a comparator field/domain seam, not native L1/L2. Eight obligations unchanged, zero additions/closures. E1 unspent/not ready; U03 deferred. Counter476, Joint16/24, Merge15/24, LB312 unchanged. B476 returns to compensating the native B474 lapse residual.
+
+### December21 B476 update
+
+[Spatial compensation](../../explorations/conditional-build/d2-spatial-compensation-2026-12-21.md): exact six-row correction leaves a nonzero lapse Schur residual, including after sufficiently small fixed-regulator integration. This limits only the regular-small-h fixed-frequency compensation, not B454 homogeneous corrections. Eight open, zero additions/closures; actual L1/L2 and E1 readiness unresolved. U03 deferred. Counter477/LB313; Joint16/24, Merge15/24 unchanged.
