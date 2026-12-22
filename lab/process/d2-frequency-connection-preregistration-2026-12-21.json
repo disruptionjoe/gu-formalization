@@ -1,0 +1,38 @@
+{
+  "id": "d2-frequency-connection-2026-12-21",
+  "registered_at": "2026-12-22T02:53:45.336528+00:00",
+  "basis_revision": "743a50af97492e73a90c1a7c7dcf0922de4acc59",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does full native affine dilation yield a rational scaled-frequency connection and finite-order differential control of the fixed ball-integrated response?",
+  "class_covered": "Native zero-matter constant-eta small-h D2, B482 W196 tensor-label family, all lower terms, same original weak output and fixed ordinary coordinate-ball regulator.",
+  "criteria": {
+    "ESTABLISHED": "Prove exact constant-block dilation reduction with retained frame/label terms, authenticate holonomic closure through original fixed integral and extract scoped zero-multiplicity consequences.",
+    "RULED OUT": "An exact native covariance or output-closure identity fails. No full construction kill sought.",
+    "UNDETERMINED": "Name an unproved full-lower or algebraic-output bridge; do not substitute principal covariance or generic entire type."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.55,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.4
+  },
+  "forecast_disclosure": "Verification-informed by hand covariance reasoning and read-only owner audit; no exact controls run. Closure literature checked against primary Koutschan2013 Theorems1-2 and boundary discussion; not a blind discovery forecast.",
+  "selection": "B484 ordinary B after LC483; LB318. Actual inverse prerequisite for U01, no cell movement claimed. U03 deferred,E1 unspent.",
+  "fixed_test": "Transport native carrier, W dual labels and residual by full dilation (t,rho)->(a t,a\u00b2rho); fixed h. Seek rho r_rho=(A0+lambda sqrt(rho)A1+lambda\u00b2rho A2)r. Set z=lambda sqrt(rho); retain diag(zIflag,I) derivative. Use moving z endpoints and original algebraic density on fixed coordinate ball. No regulator covariance assumption.",
+  "reuse": [
+    "d2-tensor-response-2026-12-21",
+    "d2-clock-source-2026-12-21",
+    "d2-clock-mode-2026-12-20",
+    "d2-clock-analytic-2026-12-20",
+    "d2-quantitative-harmonics-2026-12-21"
+  ],
+  "cap_grouped_controls": 45,
+  "limits": [
+    "No numerical coefficient census, fixed h=1/12 claim, or computed scalar annihilator promised",
+    "Holonomic does not mean rational transfer or exponential polynomial",
+    "Bounded exact zero multiplicity is not zero separation or a uniform inverse",
+    "Different Q_ODE does not inherit old auxiliary-bank zeros or nonlinear parameterization automatically",
+    "No new action, physical datum, cap, bet, priority or full U01 closure"
+  ],
+  "kill_condition": "A finite-order differential relation alone cannot be promoted to nonlinear convergence or full L1/L2."
+}
