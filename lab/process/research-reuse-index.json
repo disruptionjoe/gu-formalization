@@ -14119,6 +14119,53 @@
           "owner_ref": "explorations/conditional-build/d2-spatial-compensation-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-shift-residual-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "tested_statement": "ESTABLISHED quadratic shift coefficient 99/2 in spatial11 and sequential actual nonstationarity of this uncompensated natural family; full coupled L1/L2 remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-shift-residual",
+        "carrier": "Ten real basic metric amplitudes and full native connection coefficient carrier",
+        "convention": "Original coordinate curvature density with -ReTr/128 whole-action normalization; no fibre integration by parts",
+        "class": "Actual D2 zero-matter natural shift family N=1,b=(epsilon exp(t),0,0), original basic metric variations and fixed regulator, leading coupling and quadratic amplitude at y=diag(-1,4,9,16).",
+        "premises": [
+          "source-action-homogeneous-analytic-vacuum-2026-11-25",
+          "wedge-shiab-dynamics-2026-11-27",
+          "d2-temporal-response-2026-12-21",
+          "d2-kernel-lower-2026-12-16",
+          "d2-field-coordinate-2026-12-13",
+          "d2-primitive-blocks-2026-12-12",
+          "d2-longitudinal-lift-2026-12-21",
+          "d2-metric-fourth-2026-12-13",
+          "d2-longitudinal-metric-2026-12-21",
+          "d2-temporal-response-2026-12-21",
+          "d2-shrinking-normal-2026-12-21",
+          "d2-spatial-compensation-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-shift-residual-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_shift_residual_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Original ten metric rows on the actual natural shift family, leading h and quadratic amplitude, direct curvature with original fibre derivatives.",
+      "owner_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain actual coupled compensation and constraint preservation beyond the tested leading coefficient",
+          "owner_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

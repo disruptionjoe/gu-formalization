@@ -1,0 +1,85 @@
+{
+  "id": "d2-shift-residual-2026-12-21",
+  "producer_sha256": "cbef0c1607a2af1c35ba4af2fc2499af4e6a84c2c19b0950998b47ce674751cb",
+  "dependencies": {
+    "tests/program-focus/d2_longitudinal_metric_probe.py": "18597dad4d221054891b954d53e4dba27ea0ee6107d6c9fbef3b295a3bb1d319",
+    "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md": "6371276ceab62e11e8373299d20f0be51383f7a102b00dd883ba855005d71a95",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "lab/process/d2-shift-residual-preregistration-2026-12-21.json": "ca9e14fe2be364d4982e67881e5eb9223e4d6023fa1ce0f4909a84cf93ec7f1e"
+  },
+  "checks": [
+    "eight-component noncommuting inverse both sides",
+    "two-variable algebra agrees with owned B474 implementation",
+    "equal-direction polarization factor two",
+    "nonlinear shift metric and independent symbolic inverse",
+    "quadratic shift has trivial spatial-reflection character",
+    "four diagonal cubic curvature jets and flat-family invariant controls",
+    "two forbidden offdiagonal quadratic coefficients",
+    "omitted nonlinear-chain coefficient explicitly compared"
+  ],
+  "check_count": 8,
+  "calculated": [
+    {
+      "row": 0,
+      "omit_chain": false,
+      "mixed_derivative": "0",
+      "epsilon_squared_coefficient": "0"
+    },
+    {
+      "row": 4,
+      "omit_chain": false,
+      "mixed_derivative": "99",
+      "epsilon_squared_coefficient": "99/2"
+    },
+    {
+      "row": 7,
+      "omit_chain": false,
+      "mixed_derivative": "0",
+      "epsilon_squared_coefficient": "0"
+    },
+    {
+      "row": 9,
+      "omit_chain": false,
+      "mixed_derivative": "0",
+      "epsilon_squared_coefficient": "0"
+    },
+    {
+      "row": 1,
+      "omit_chain": false,
+      "mixed_derivative": "0",
+      "epsilon_squared_coefficient": "0"
+    },
+    {
+      "row": 5,
+      "omit_chain": false,
+      "mixed_derivative": "0",
+      "epsilon_squared_coefficient": "0"
+    },
+    {
+      "row": 4,
+      "omit_chain": true,
+      "mixed_derivative": "495/8",
+      "epsilon_squared_coefficient": "495/16"
+    }
+  ],
+  "quadratic_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "99/2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "omitted_chain_discriminates": true,
+  "point": [
+    -1,
+    4,
+    9,
+    16
+  ],
+  "scope": "Order h epsilon\u00b2 of original metric row on actual natural shift family; sequential fixed regulator/amplitude then small h only."
+}

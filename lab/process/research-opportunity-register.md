@@ -391,3 +391,5 @@ December21 B474: [longitudinal metric residual](../../explorations/conditional-b
 December21 LC475: [quantum field equations](../../explorations/conditional-build/lc-quantum-fields-2026-12-21.md) hold on the full invariant form domain of the fixed scalar Hamiltonian. Weyl Q-continuity and polynomial form differentiation supply the domain bridge; force remains form-valued. Local quantum composite-current/endpoint and native transfer remain separate. B476 resumes native compensation.
 
 December21 B476: [spatial compensation](../../explorations/conditional-build/d2-spatial-compensation-2026-12-21.md) cancels six spatial rows but leaves the lapse row nonzero in the regular-small-h coefficient. Retain all ten equations; next test actual shift-family metric residual or control homogeneous correction. No physical exclusion.
+
+December21 B477: [actual shift-family residual](../../explorations/conditional-build/d2-shift-residual-2026-12-21.md) has spatial11 coefficient99/2 at order h epsilon². Original all-ten-row stationarity fails on this particular uncompensated family in the sequential small-parameter class; nonlinear/domain-controlled compensation remains open.

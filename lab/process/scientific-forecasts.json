@@ -2062,6 +2062,20 @@
       "test_granularity": "one exact same-action spatial compensation calculation with all retained rows and symmetry controls",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-shift-residual-2026-12-21",
+      "source": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-shift-residual-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the actual native natural shift family satisfy all original metric rows, as tested by the quadratic shift-amplitude coefficient at leading coupling?",
+      "recorded_actual_delta": "ESTABLISHED quadratic shift coefficient 99/2 in spatial11 and sequential actual nonstationarity of this uncompensated natural family; full coupled L1/L2 remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one actual-family leading-coupling quadratic-shift residual test, with all original metric rows retained",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3295,6 +3309,12 @@
       "description": "Does the full leading regular-small-h spatial compensation to the native lapse input satisfy the retained longitudinal metric rows?",
       "reported_attempt_ids": [
         "d2-spatial-compensation-2026-12-21"
+      ]
+    },
+    "d2-shift-residual-2026-12-21": {
+      "description": "Does the actual native natural shift family satisfy all original metric rows, as tested by the quadratic shift-amplitude coefficient at leading coupling?",
+      "reported_attempt_ids": [
+        "d2-shift-residual-2026-12-21"
       ]
     }
   },
@@ -13238,6 +13258,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2 regular small-h germ, basic eta, original coordinate fibre at diag(-1,4,9,16), temporal characters of frequency1, all ten basic metric slots."
+      }
+    },
+    {
+      "id": "d2-shift-residual-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-shift-residual-2026-12-21",
+      "attempt_id": "d2-shift-residual-2026-12-21",
+      "source": "lab/process/d2-shift-residual-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T01:33:47.048318+00:00",
+      "registered_at": "2026-12-22T01:33:47.048318+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1742,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-shift-residual-2026-12-21.md",
+      "statement": "Does the actual native natural shift family satisfy all original metric rows, as tested by the quadratic shift-amplitude coefficient at leading coupling?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.29
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the actual native natural shift family satisfy all original metric rows, as tested by the quadratic shift-amplitude coefficient at leading coupling?",
+        "provenance": {
+          "type": "Readiness-informed: actual family and leading variation equivalence owned; cubic mixed curvature coefficient not computed. Published a2e80d1c7 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-shift-residual-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Actual D2 zero-matter natural shift family N=1,b=(epsilon exp(t),0,0), original basic metric variations and fixed regulator, leading coupling and quadratic amplitude at y=diag(-1,4,9,16)."
       }
     }
   ],
