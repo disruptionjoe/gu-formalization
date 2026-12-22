@@ -1,0 +1,31 @@
+{
+  "id": "d2-linear-domain-2026-12-21",
+  "registered_at": "2026-12-22T02:04:35.540937+00:00",
+  "basis_revision": "66759208b3ae9e54f727aacaee63290522918619",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the owned native finite-harmonic coupled correction extend to a controlled infinite-harmonic actual linear solution/trace class with zero linearized boundary source?",
+  "class_covered": "Same native zero-matter constant-eta small-h branch, one fixed ordinary regulator and real clock, zero-mean ultrarapid Fourier basic metric variations and auxiliary connection data, full original metric row.",
+  "criteria": {
+    "ESTABLISHED": "Uniform forced and homogeneous forward bounds, scale-continuous actual summation/correction, idempotent homogeneous data projection and linearized boundary-source vanishing, with precise scope.",
+    "RULED OUT": "An authenticated fixed native premise fails. No native existence or physical-state kill.",
+    "UNDETERMINED": "Common-domain forward map, completion estimate or native row identity cannot be justified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.29
+  },
+  "forecast_disclosure": "Readiness-informed from B458 inverse bound and B446/B456 uniform CK; new completed linear domain not yet certified.",
+  "fixed_test": "Freeze one common forced/homogeneous analytic patch before h,V,clock. Full Hodge-raised H_Tg includes all primitive geometry; H_gg and H_gT use original base-only-IBP metric row. Solve A=L M against -H_Tg[p] with zero auxiliary jets, then correct its ten-row residual by h-seed data times inverse(v_R Q_j). Gaussian weighted l1 scales and their Frechet intersection; no same-Banach projection claim. Extend every finite derivative/integral, prove reality/translation, kernel projection, and delta B=0. Nontrivial infinite physical kernel requires excluding all harmonic zeros of eleven-image minor. No zero harmonic or nonlinear domain claimed.",
+  "cap_grouped_controls": 50,
+  "reuse": [
+    "d2-right-multiplier-2026-12-21",
+    "d2-common-harmonics-2026-12-21",
+    "d2-quantitative-harmonics-2026-12-21",
+    "d2-nonlinear-domain-2026-12-21",
+    "d2-regulator-balance-2026-12-21"
+  ],
+  "kill_condition": "No inference of nonlinear convergence, physical admission, exterior estimate, full U01 closure or h=1/12 theorem.",
+  "selection": "B480/LB315 after LC479, no unfinished Tier1; bets16/24 each unchanged."
+}
