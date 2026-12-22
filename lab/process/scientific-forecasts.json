@@ -2300,6 +2300,20 @@
       "test_granularity": "one native full mixed-response realization test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-mixed-leading-2026-12-21",
+      "source": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-mixed-leading-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the full native mixed response, after input preconditioning, remain bounded at large frequency in the ordered point/small-h limit?",
+      "recorded_actual_delta": "ESTABLISHED bounded rank-four leading input-preconditioned mixed response in the ordered point/small-h/frequency limit; all 1000 correction-correction leading entries vanish. Fixed-parameter inverse and nonlinear convergence UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one ordered native leading preconditioned-response test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3635,6 +3649,12 @@
       "description": "Can an explicit native coupled tangent and its full mixed metric response be realized by a finite forced tensor descriptor on the same nonlinear map?",
       "reported_attempt_ids": [
         "d2-mixed-tensor-2026-12-21"
+      ]
+    },
+    "d2-mixed-leading-2026-12-21": {
+      "description": "Does the full native mixed response, after input preconditioning, remain bounded at large frequency in the ordered point/small-h limit?",
+      "reported_attempt_ids": [
+        "d2-mixed-leading-2026-12-21"
       ]
     }
   },
@@ -14190,6 +14210,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B457 zero-matter constant-eta small-h D2 analytic map, B482 W196 family and W196 tensor W196, same ordinary regulator and compatible clock."
+      }
+    },
+    {
+      "id": "d2-mixed-leading-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-mixed-leading-2026-12-21",
+      "attempt_id": "d2-mixed-leading-2026-12-21",
+      "source": "lab/process/d2-mixed-leading-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T05:04:14.968464+00:00",
+      "registered_at": "2026-12-22T05:04:14.968464+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0728,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "statement": "Does the full native mixed response, after input preconditioning, remain bounded at large frequency in the ordered point/small-h limit?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.18
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the full native mixed response, after input preconditioning, remain bounded at large frequency in the ordered point/small-h limit?",
+        "provenance": {
+          "type": "Readiness-informed by native owner formulas and independent read-only review before new exact controls. Published 7a4cf2c2c before controls; registry copy at closeout.",
+          "ref": "lab/process/d2-mixed-leading-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "B493 W196 coupled seed and full W tensor W response on B457 constant-eta zero-matter D2 map; ordered R->0 then h->0 at fixed frequencies then |lambda|->infinity."
       }
     }
   ],

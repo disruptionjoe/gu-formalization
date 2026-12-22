@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: b7e06ddba
+revision_basis: 7a4cf2c2c
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B493 supplies a native coupled seed and exact finite forced tensor realization of the full mixed response. B494 targets its actual preconditioned estimate or another coupled existence mechanism; seed/closure alone do not prove convergence. Eight U01 obligations,U03 deferred,E1 unspent; LC495 next due.
+  continuation: B494 establishes a bounded nonzero rank-four ordered leading mixed-response limit and exact vanishing correction-correction bank. Fixed-h/fixed-regulator control remains open. LC495 next; next ordinary B targets persistence of this cancellation or remainder control. Eight U01 obligations,U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40860,3 +40860,9 @@ d2_mixed_tensor_2026_12_21:
   evidence: explorations/conditional-build/d2-mixed-tensor-2026-12-21.md
   next_condition: Evaluate the actual preconditioned mixed response and control the higher remainder, or establish another coupled existence mechanism.
   scope: Fixed small h, compatible clock and original ball; exact image minor294912, full forced kernel trace retained. Counter494/LB326; Joint17/Merge18 unchanged.
+
+d2_mixed_leading_2026_12_21:
+  status: ESTABLISHED bounded rank-four ordered leading response; fixed-parameter nonlinear inverse UNDETERMINED
+  evidence: explorations/conditional-build/d2-mixed-leading-2026-12-21.md
+  next_condition: After LC495, test finite-h persistence of the native cancellation or a controlled fixed-regulator remainder.
+  scope: R to zero then h to zero then large frequency; 1000 correction-correction coefficients zero,11 extra-label entries nonzero. Counter495/LB327; Joint17/Merge18 unchanged.

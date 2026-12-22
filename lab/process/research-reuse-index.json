@@ -14801,6 +14801,45 @@
           "owner_ref": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-mixed-leading-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "tested_statement": "ESTABLISHED bounded rank-four leading input-preconditioned mixed response in the ordered point/small-h/frequency limit; all 1000 correction-correction leading entries vanish. Fixed-parameter inverse and nonlinear convergence UNDETERMINED.",
+      "signature": {
+        "object": "d2-mixed-leading",
+        "carrier": "W196 input labels and complete forced W tensor W mixed response",
+        "convention": "R->0 then h->0 at fixed frequencies then large lambda; raw volume canceled before limits; input-frequency inverse",
+        "class": "B493 W196 coupled seed and full W tensor W response on B457 constant-eta zero-matter D2 map; ordered R->0 then h->0 at fixed frequencies then |lambda|->infinity.",
+        "premises": [
+          "d2-metric-quadratic-2026-12-21",
+          "d2-temporal-response-2026-12-21",
+          "d2-mixed-tensor-2026-12-21",
+          "d2-harmonic-inverse-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-mixed-leading-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_mixed_leading_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "All ten native leading metric shears; 1000 zero correction-correction coefficients and 11 nonzero extra-label coefficients. Full forced field retained before ordered limits. No fixed-h bound or convergence.",
+      "owner_ref": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Fixed-h fixed-regulator preconditioned mixed-response estimate and higher remainder",
+          "owner_ref": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

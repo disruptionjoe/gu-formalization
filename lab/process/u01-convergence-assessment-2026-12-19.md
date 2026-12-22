@@ -459,3 +459,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B493 update
 
 [Native mixed tensor response](../../explorations/conditional-build/d2-mixed-tensor-2026-12-21.md): ESTABLISHED independent native image seed and full finite forced mixed-response realization. This closes the explicit-seed/finite-realization prerequisite beneath the nonstationary test; no uniform inverse or nonlinear convergence follows. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter494/LB326; Joint17/Merge18 unchanged. B494 targets actual preconditioned mixing or an alternative coupled existence mechanism; LC495 next due.
+
+### December21 B494 update
+
+[Native leading mixed response](../../explorations/conditional-build/d2-mixed-leading-2026-12-21.md): ESTABLISHED bounded rank-four ordered limiting response; all1000 correction-correction coefficients vanish. The full forced mixed field contributes no leading term in the stated point/small-h limit. Fixed-h/fixed-regulator estimate and nonlinear convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter495/LB327; Joint17/Merge18 unchanged. LC495 next; then test persistence of the cancellation or fixed-parameter remainder control.

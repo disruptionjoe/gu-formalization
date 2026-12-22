@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 326,
+      "runs": 327,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 494,
+    "count": 495,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -11008,5 +11008,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED native independent extra image seed and exact finite forced tensor realization of the complete mixed metric response. Uniform preconditioned estimate, nonstationary inverse and nonlinear convergence remain UNDETERMINED.",
     "effect": "Closes the explicit-seed and finite forced-response realization prerequisite, not its uniform estimate. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "d2_mixed_leading_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-mixed-leading-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED bounded rank-four leading input-preconditioned mixed response in the ordered point/small-h/frequency limit; all 1000 correction-correction leading entries vanish. Fixed-parameter inverse and nonlinear convergence UNDETERMINED.",
+    "effect": "Supplies exact native cancellation and bounded ordered leading limit, not a fixed-parameter estimate. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }
