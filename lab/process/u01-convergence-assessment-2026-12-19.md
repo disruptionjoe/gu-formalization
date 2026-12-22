@@ -423,3 +423,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B484 update
 
 [Native frequency connection](../../explorations/conditional-build/d2-frequency-connection-2026-12-21.md): ESTABLISHED full rational scaled-frequency system and holonomic fixed-ball response; determinant zero multiplicity bounded in existence, no numerical bound computed. Quantitative inverse and nonlinear realization still open. Eight obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter485/LB319; Joint17/Merge16 unchanged. B485 continues actual response lower-control analysis.
+
+### December21 B485 update
+
+[Radial-period test](../../explorations/conditional-build/d2-radial-period-2026-12-21.md): UNDETERMINED native bounded-at-infinity realization. Exact original-ball disintegration reduces the output problem to radial algebraic-period weights; generic holonomic inheritance is refuted by an auxiliary Gaussian control. No native exclusion or inverse estimate follows. Eight obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter486/LB320; Joint17/Merge16 unchanged. B486 targets native moment closure rather than generic growth.

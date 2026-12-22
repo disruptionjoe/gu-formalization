@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 0cea3f8a5
+revision_basis: 5535c1079
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B484 puts the full native W196 response in a rational scaled-frequency connection and proves holonomic fixed-ball output with bounded zero multiplicity. Quantitative inverse and nonlinear convergence remain UNDETERMINED. Eight U01 obligations remain,U03 deferred,E1 unspent; B485 continues actual inverse analysis.
+  continuation: B485 reduces the original integrated response to radial algebraic-period weights but leaves bounded-at-infinity moment closure UNDETERMINED. The Gaussian control refutes generic inheritance only. Eight U01 obligations remain,U03 deferred,E1 unspent; B486 targets native radial closure.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40806,3 +40806,9 @@ d2_frequency_connection_2026_12_21:
   evidence: explorations/conditional-build/d2-frequency-connection-2026-12-21.md
   next_condition: Extract quantitative lower control from actual constant connection and fixed integrated output; bounded multiplicity alone is insufficient.
   scope: Native zero-matter constant-eta small-h W196 family and fixed ordinary ball. Counter485/LB319; bets Joint17/Merge16 unchanged.
+
+d2_radial_period_2026_12_21:
+  status: UNDETERMINED native bounded output realization; exact radial reduction and abstract inference countercontrol established
+  evidence: explorations/conditional-build/d2-radial-period-2026-12-21.md
+  next_condition: Close actual radial algebraic-period moments with coefficient-degree and endpoint control; then test sampled inverse and nonlinear transfer.
+  scope: B482/B484 fixed ordinary ball and full native lower terms. Counter486/LB320; Joint17/Merge16 unchanged.

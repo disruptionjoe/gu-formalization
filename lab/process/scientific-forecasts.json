@@ -2174,6 +2174,20 @@
       "test_granularity": "one native full-dilation frequency reduction and original integrated-output closure proof",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-radial-period-2026-12-21",
+      "source": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-radial-period-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does radial disintegration of the actual fixed-ball native response authenticate a bounded-at-infinity differential realization and the sampled exponential inverse route?",
+      "recorded_actual_delta": "UNDETERMINED native bounded-at-infinity output realization; exact original-ball radial disintegration and moment hierarchy established, with an abstract Gaussian countercontrol to generic inheritance.",
+      "forecast_status": "prospective",
+      "test_granularity": "one actual radial-period closure attempt and exact inheritance countercontrol",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3455,6 +3469,12 @@
       "description": "Does full native affine dilation yield a rational scaled-frequency connection and finite-order differential control of the fixed ball-integrated response?",
       "reported_attempt_ids": [
         "d2-frequency-connection-2026-12-21"
+      ]
+    },
+    "d2-radial-period-2026-12-21": {
+      "description": "Does radial disintegration of the actual fixed-ball native response authenticate a bounded-at-infinity differential realization and the sampled exponential inverse route?",
+      "reported_attempt_ids": [
+        "d2-radial-period-2026-12-21"
       ]
     }
   },
@@ -13686,6 +13706,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter constant-eta small-h D2, B482 W196 tensor-label family, all lower terms, same original weak output and fixed ordinary coordinate-ball regulator."
+      }
+    },
+    {
+      "id": "d2-radial-period-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-radial-period-2026-12-21",
+      "attempt_id": "d2-radial-period-2026-12-21",
+      "source": "lab/process/d2-radial-period-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T03:13:26.029733+00:00",
+      "registered_at": "2026-12-22T03:13:26.029733+00:00",
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.155,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "statement": "Does radial disintegration of the actual fixed-ball native response authenticate a bounded-at-infinity differential realization and the sampled exponential inverse route?",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.25,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.7
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does radial disintegration of the actual fixed-ball native response authenticate a bounded-at-infinity differential realization and the sampled exponential inverse route?",
+        "provenance": {
+          "type": "Readiness-informed by B484 and primary bounded-index theorem checks, plus hand reasoning for the Schur-coordinate reduction and Gaussian integral countercontrol. No new exact probe has run. Not a blind discovery forecast. Published 5535c1079 before exact controls; registry copy at closeout.",
+          "ref": "lab/process/d2-radial-period-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "B482/B484 zero-matter constant-eta small-h W196 family, original weak ten-row metric output and unchanged ordinary coordinate ball."
       }
     }
   ],

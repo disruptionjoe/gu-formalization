@@ -14447,6 +14447,45 @@
           "owner_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-radial-period-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "tested_statement": "UNDETERMINED native bounded-at-infinity output realization; exact original-ball radial disintegration and moment hierarchy established, with an abstract Gaussian countercontrol to generic inheritance.",
+      "signature": {
+        "object": "d2-radial-period",
+        "carrier": "B482 Hom_SO3(W196,E_real) and original integrated weak metric output",
+        "convention": "Schur radial coordinates, exact sliced fixed ball, finite algebraic-period weights, retained moving endpoints and moment hierarchy",
+        "class": "B482/B484 zero-matter constant-eta small-h W196 family, original weak ten-row metric output and unchanged ordinary coordinate ball.",
+        "premises": [
+          "d2-frequency-connection-2026-12-21",
+          "d2-tensor-response-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-quantitative-harmonics-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-radial-period-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_radial_period_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Original fixed ball exactly disintegrated, all endpoints retained. Native finite bounded moment closure remains unproved; Gaussian weight is auxiliary only.",
+      "owner_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Finite bounded-at-infinity radial moment closure for native algebraic-period weights, sampled inverse and nonlinear-compatible parameterization",
+          "owner_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
