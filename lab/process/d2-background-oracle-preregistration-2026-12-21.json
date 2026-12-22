@@ -1,0 +1,33 @@
+{
+  "id": "d2-background-oracle-2026-12-21",
+  "registered_at": "2026-12-22T05:44:14.189544+00:00",
+  "basis_revision": "554e1e835bd58b6d95fe2eccc53a778c71cf12e4",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the full native stationary background be supplied as an exact fixed-small-h coefficient oracle with a rigorous convergence and interaction-error certificate?",
+  "class_covered": "Native own-wedge invariant zero-matter branch on the flat-base K95 metric bundle, original real coefficient carrier and product-regulator metric variation.",
+  "criteria": {
+    "ESTABLISHED": "Direct native J/P/N, explicit contraction interval, exact iterates and uniform coefficient/interaction tail bounds identified with the native germ.",
+    "RULED OUT": "Exact failure of proposed contraction conditions at the declared interval.",
+    "UNDETERMINED": "Missing native identification or coefficient bound."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.18
+  },
+  "forecast_disclosure": "Readiness-informed by native owner formulas and independent read-only review before new exact controls.",
+  "selection": "B497 ordinary B native L1/L2; LC499 next.",
+  "fixed_test": "Shared Nomizu geometry and algebra only, no W2 K/N or roots. Theta=star triple insertion. Authenticate curvature source; l1 bounds M for Clifford products,S for degree13 inverse Hodge,A for invariant D,L for P,B for N. Radius1,h0=1/[2(j+L+2B)]. Exact3 Picard iterates at h0/2, maximum4 during run; arbitrary-accuracy callable oracle with rigorous geometric tail. Interaction error bound2B times background error.",
+  "reuse": [
+    "wedge-shiab-dynamics-2026-11-27",
+    "d2-native-lower-2026-12-21"
+  ],
+  "cap_grouped_controls": 45,
+  "limits": [
+    "No h=1/12 certificate or optimal coupling radius.",
+    "No W2 solution transfer, U03 followup, descriptor closure, fixed-regulator frequency estimate or nonlinear coupled theorem.",
+    "No cap, grade, SOURCE or physical-choice change."
+  ],
+  "kill_condition": "Failure of this quantitative bound does not imply native stationary nonexistence."
+}
