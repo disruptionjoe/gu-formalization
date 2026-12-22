@@ -1,0 +1,36 @@
+{
+  "id": "lc-fixed-flow-2026-12-21",
+  "registered_at": "2026-12-22T04:20:11.766037+00:00",
+  "basis_revision": "b5c1a48d955abb1e10e8d5c39ea082c4e3c9fb3b",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "question": "What is the exact permanently invisible subspace and minimal observable quotient for each real fixed amplitude of the owned six-S128 flow?",
+  "class_covered": "SPECULATIVE frozen L_lambda=-iN6-lambda C4(T45) on six complex S128 coordinates with original qpm=(f,a+/-b) and supplied unit minimum-quotient costs; every real lambda, no action-owned invariant domain presumed.",
+  "criteria": {
+    "ESTABLISHED": "Exact all-real-lambda kernel/rank classification with finite observation horizon, invariant invisible kernels and original-view descent.",
+    "RULED OUT": "Exact contradiction to the proposed fixed-flow classification.",
+    "UNDETERMINED": "Missing operator/view bridge or unresolved rank case."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.18
+  },
+  "forecast_disclosure": "Readiness-informed by hand row elimination and read-only specialist inspection of the owned matrices, before exact controls.",
+  "selection": "LC491 due; Merge and Joint tied17/24. Merge selected by readiness of the fixed-flow quotient explicitly left uncomputed in LC487.",
+  "fixed_test": "Authenticate the owned matrices and views. Eliminate f,a,b,c,d from the observation jets; test residual e coefficient A_lambda=-iI-lambda gamma5gamma6/4. Check all generic amplitudes and exceptional 0,+2,-2, invisibility invariance, exact finite-jet ranks and quotient maps. No positivity feasibility conclusion from ranks.",
+  "reuse": [
+    "lc-connection-merge-2026-12-17",
+    "lc-merge-view-descent-2026-12-21",
+    "lc-observable-cost-2026-12-21",
+    "lc-moving-merge-2026-12-21"
+  ],
+  "cap_grouped_controls": 40,
+  "action_variants": 0,
+  "limits": [
+    "No new norm or view",
+    "No actual covariance feasibility or spectrum classification",
+    "No native physical-domain/current transfer, original bet kill or matrix absorption"
+  ],
+  "kill_condition": "Different fixed-flow quotient ranks do not themselves establish or exclude positive conserved forms."
+}
