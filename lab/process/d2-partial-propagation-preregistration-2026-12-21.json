@@ -1,0 +1,30 @@
+{
+  "id": "d2-partial-propagation-2026-12-21",
+  "registered_at": "2026-12-22T00:10:04.936755+00:00",
+  "basis_revision": "1be74650ba06392fdb40cf0ae9fe6c5042a09c3d",
+  "program_target": "LB-CLASS",
+  "tier": "T1",
+  "question": "On the owned common-harmonic regulated linearized D2 system, do connection plus six spatial metric equations propagate zero initial jets of the four remaining metric residuals?",
+  "class_covered": "B456/B457 fixed sufficiently-small-positive-h constant-eta zero-matter analytic domain, off-section-centered ordinary fibre ball, original full integrated metric variation, actual finite harmonic connection tangents, metric tangent p=0.",
+  "criteria": {
+    "ESTABLISHED": "Construct actual linearized partial-equation solutions for every finite initial jet order with all six spatial rows zero for all time and nonzero subsequent remaining-row residual.",
+    "RULED OUT": "No broad physical or nonlinear class kill; absence of a witness would not prove propagation.",
+    "UNDETERMINED": "Native right-inverse or real/domain transfer does not support the claimed partial-row witness."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.14
+  },
+  "forecast_disclosure": "Readiness-informed from owned full ten-row finite-harmonic right inverse and known transient polynomial; no new native matrices sought.",
+  "fixed_test": "Rows C=(00,01,02,03), S=(11,12,13,22,23,33); for n=m+1 use Re[i^-n exp(i omega t)(exp(i omega t)-1)^n]e_a in C. Exact finite right inverse supplies actual homogeneous connection fields. Verify real jets and all-time S zero, both h/volume normalizations, no zero frequency. Two specialists, hostile reviewer, limited Lean projection lemma.",
+  "cap_grouped_controls": 60,
+  "reuse": [
+    "d2-common-harmonics-2026-12-21",
+    "d2-nonlinear-domain-2026-12-21",
+    "d2-metric-initial-jets-2026-12-21",
+    "d2-integrated-normal-2026-12-21"
+  ],
+  "kill_condition": "Only unqualified linearized six-row-to-four-row propagation on this domain. Not B469 eta-centered ball; no nonlinear partial-equation family, canonical constraint identification, physical boundary no-go or Ward/Legendre classification.",
+  "selection": "B470 counter470/LB308; LC471 next, bets15/14 unchanged."
+}
