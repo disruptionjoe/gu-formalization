@@ -14954,6 +14954,45 @@
           "owner_ref": "explorations/conditional-build/d2-background-oracle-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-label-transport-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-label-transport-2026-12-21.md",
+      "tested_statement": "ESTABLISHED executable geometric lower action on the full native W196 equivariant map domain, retaining fixed-label and dilation transport. Full descriptor inverse and fixed-regulator nonlinear estimate remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-label-transport",
+        "carrier": "Native real tensor-labelled connection families",
+        "convention": "Fixed-label output derivative; full W196; owned clock-dilation frame",
+        "class": "Native zero-matter D2 geometric connection operator on Hom_SO3(W196,Ereal) at rho1, same rational frame and B484 dilation transport.",
+        "premises": [
+          "d2-tensor-response-2026-12-21",
+          "d2-frequency-connection-2026-12-21",
+          "d2-native-lower-2026-12-21",
+          "d2-background-oracle-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-label-transport-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-label-transport-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-label-transport-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_label_transport_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-label-transport-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-label-transport-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Full-domain affine transport formula, isotropy independence, H closure proof, exact B496 dilation-weight replay; no descriptor inversion or nonlinear estimate.",
+      "owner_ref": "explorations/conditional-build/d2-label-transport-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Fixed-h fixed-regulator preconditioned mixed-response estimate and higher remainder",
+          "owner_ref": "explorations/conditional-build/d2-label-transport-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

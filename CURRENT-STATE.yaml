@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 9321c1c7a
+revision_basis: aeade144f
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B497 supplies an executable full native stationary-background oracle with explicit small-h tail and frame-transport bounds. B498 targets transport-aware field closure and actual descriptor assembly before fixed-regulator mixed-response control. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
+  continuation: B498 supplies the full native tensor-label geometric lower action in the owned dilation frame. LC499 is due; next ordinary B assembles controlled kernel/image blocks using B497 background bounds. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40884,3 +40884,9 @@ d2_background_oracle_2026_12_21:
   evidence: explorations/conditional-build/d2-background-oracle-2026-12-21.md
   next_condition: Assemble transport-aware closed field family and actual kernel/image blocks using the certified native background.
   scope: Explicit conservative small-h interval; exact native Picard iterates and coefficient transport, no h=1/12 certificate or full U01 closure. Counter498/LB329; Joint18/Merge18 unchanged.
+
+d2_label_transport_2026_12_21:
+  status: ESTABLISHED full native geometric map action and equivariant closure; descriptor inversion and nonlinear coupled solution UNDETERMINED
+  evidence: explorations/conditional-build/d2-label-transport-2026-12-21.md
+  next_condition: Assemble and control the actual kernel/image descriptor using full label transport and the certified stationary background.
+  scope: Hom_SO3(W196,Ereal), fixed-label derivatives and clock-dilation frame; no full U01 closure. Counter499/LB330; Joint18/Merge18 unchanged.

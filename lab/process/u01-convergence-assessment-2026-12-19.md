@@ -475,3 +475,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B497 update
 
 [Certified native stationary background](../../explorations/conditional-build/d2-background-oracle-2026-12-21.md): the full own-wedge background is now executable at fixed sufficiently small h with a rigorous coefficient tail and interaction-error bound; frame transport to B496 is explicit. This removes the unevaluated-background prerequisite at that scope. Field closure, full descriptor and nonlinear coupled convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter498/LB329; Joint18/Merge18 unchanged. B498 next, LC499 due after it.
+
+### December21 B498 update
+
+[Full tensor-label transport](../../explorations/conditional-build/d2-label-transport-2026-12-21.md): executable geometric lower map action and equivariant closure in the owned dilation frame, with exact inherited-column regression. This closes the field-transport implementation prerequisite; full descriptor inversion and fixed-regulator nonlinear convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter499/LB330; Joint18/Merge18 unchanged. LC499 is due next.
