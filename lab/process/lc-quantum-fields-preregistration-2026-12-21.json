@@ -1,0 +1,38 @@
+{
+  "id": "lc-quantum-fields-2026-12-21",
+  "registered_at": "2026-12-22T01:15:20.256235+00:00",
+  "basis_revision": "e99325d65a29a498921302506d8fa8f6ec351630",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T2",
+  "question": "Do the fixed smoothed quantum fields satisfy their smeared force equations for all states in the invariant Hamiltonian form domain?",
+  "class_covered": "SPECULATIVE fixed LC455/459 strict-cone full Fock/Gaussian Hamiltonian on normalized Haar T2, unchanged S,C,V and Q=D(K^.5) intersect D((V+96)^.5); real finite-Fourier smearings.",
+  "criteria": {
+    "ESTABLISHED": "Prove locally bounded strongly continuous Weyl action on Q, differentiable conjugated forms and integrated field equations on all Q; identify force as form and remaining current/endpoint obligations.",
+    "RULED OUT": "No native or original-bet kill sought.",
+    "UNDETERMINED": "A required full-Q domain or difference-quotient step fails; no silent restriction to a stronger state domain."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.24
+  },
+  "forecast_disclosure": "Readiness-informed by fixed quartic polynomial and inherited form bounds; independent review identified Q-strong-continuity as a required seam; no exact controls run.",
+  "fixed_change": "No change this run: keep LC455 V=(1/4)integral :(Sq)^4:, S=(1-Delta_T2)^(-1/2), free field, Fock representation, cone and coupling.",
+  "new_action_variants": 0,
+  "cap_grouped_controls": 40,
+  "selection": "LC475 due; both active bets15/24. Joint wins readiness tie for fixed-model field-domain bridge. B476 resumes native L1/L2 compensation.",
+  "kill_condition": "No force operator-domain, quantum local-current, endpoint or native joint realization inferred from weak smeared equations.",
+  "observer_readout_premise": "Full admitted quantum field; not autonomous slice data.",
+  "reuse": [
+    "lc-smoothed-witness-2026-12-21",
+    "lc-smoothed-limit-2026-12-21",
+    "lc-smoothed-flow-2026-12-21"
+  ],
+  "limits": [
+    "No action variant, counterterm or new representation",
+    "No polynomial operator-core assumption or unbounded field preservation of Q",
+    "Force is Q-to-Q-dual form; quantum mean equation is not classical nonlinear closure",
+    "Quantum local current/endpoint and native transfer remain separate; U01/U03/caps unchanged"
+  ],
+  "fixed_test": "Exact Weyl conjugation polynomial and free quadratic shifts, quartic-weight bounds, strong-Q continuity proof, bounded-Weyl time identity and Q-domain limit; scalar oscillator and Wick-shift sign/normalization controls. Primary Ehrenfest theorem is context, not an unproved form-domain transfer."
+}
