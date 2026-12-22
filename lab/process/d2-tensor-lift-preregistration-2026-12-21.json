@@ -1,0 +1,38 @@
+{
+  "id": "d2-tensor-lift-2026-12-21",
+  "registered_at": "2026-12-22T03:22:52.179162+00:00",
+  "basis_revision": "00c53ca52e5ad997d0346d6e36937a9fc0e134c1",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the native W196 homogeneous ODE family lift into the derivative of the existing nonlinear auxiliary-data map, with only rational/polynomial additional frequency cost?",
+  "class_covered": "B446/B457 native zero-matter constant-eta sufficiently-small-h system, rho-normal surface and B482 real W196 family on a common local collar and fixed ordinary regulator.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate a finite equivariant image-trace pencil, generic rational inverse, actual-field identity by descriptor uniqueness and raw-output normalization in DS(0); delimit frequency exceptions and domain.",
+    "RULED OUT": "An exact native trace or uniqueness obstruction prevents this proposed lift in its declared class.",
+    "UNDETERMINED": "Name the missing native coefficient, equivariance or common-domain bridge rather than asserting point-value surjectivity implies trace surjectivity."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.28
+  },
+  "forecast_disclosure": "Readiness-informed by hand comparison of owned B446,B453,B457,B482 formulas; no new exact probe before publication.",
+  "selection": "B486 ordinary B,LB320. Close the separately named nonlinear-data bridge while radial bounded moment closure remains open; LC487 retains precedence.",
+  "fixed_test": "Restrict auxiliary jet33 data to R_W=Hom_H(W,im P) at rho=1. Derive J_h(lambda)=kappa a_m q^m P_im^-1+R0+lambda R1 with full transported derivatives. Invert this finite pencil away from its finite exceptional set; compare actual homogeneous fields by the B482 descriptor initial-value uniqueness. Keep kernel reconstruction and both raw response normalization factors explicit.",
+  "reuse": [
+    "d2-right-multiplier-2026-12-21",
+    "d2-image-values-2026-12-21",
+    "d2-nonlinear-domain-2026-12-21",
+    "d2-tensor-response-2026-12-21",
+    "d2-radial-period-2026-12-21"
+  ],
+  "cap_grouped_controls": 45,
+  "limits": [
+    "No equality of Q_ODE with the old fixed ten-column response",
+    "No arbitrary analytic surface trace inversion outside finite equivariant family",
+    "No nonlinear closure of W196; use unrestricted existing S",
+    "No sampled metric inverse or nonlinear convergence from trace inversion",
+    "No numerical h=1/12, physical datum, cap or priority change"
+  ],
+  "kill_condition": "Point-value small-h invertibility alone does not establish all-frequency or unrestricted analytic trace inversion."
+}
