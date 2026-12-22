@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 2edd5e06f
+revision_basis: 3b19009f2
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B489 constrains the actual leading frequency spectrum to two clusters near plus/minus 2sqrt2 at small h, retaining full lower terms. B490 targets native endpoint visibility/noncancellation for the response inverse. Eight U01 obligations,U03 deferred,E1 unspent; LC491 next due.
+  continuation: B490 closes the native radial finite bounded-realization gate and establishes component bounded index. Next main-lane test is quantitative harmonic avoidance and the response inverse. Eight U01 obligations,U03 deferred,E1 unspent; LC491 due now.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40836,3 +40836,9 @@ d2_frequency_clusters_2026_12_21:
   evidence: explorations/conditional-build/d2-frequency-clusters-2026-12-21.md
   next_condition: Compute actual endpoint contractions and control cancellation before claiming a sampled inverse.
   scope: B484 full-lower small-h coefficient family; no finite-h reality, joint limit or h=1/12 result. Counter490/LB323; Joint17/Merge17 unchanged.
+
+d2_radial_closure_2026_12_21:
+  status: ESTABLISHED native finite bounded realization and component bounded index; harmonic inverse and nonlinear convergence UNDETERMINED
+  evidence: explorations/conditional-build/d2-radial-closure-2026-12-21.md
+  next_condition: Quantify zero neighborhoods and harmonic avoidance, then the sampled inverse and nonlinear analytic-loss argument.
+  scope: Original B485/B488 fixed ball and full lower response at fixed small nonzero h; existential period system, not assembled coefficients. Counter491/LB324; Joint17/Merge17 unchanged.

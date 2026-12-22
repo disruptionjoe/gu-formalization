@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 323,
+      "runs": 324,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 490,
+    "count": 491,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10984,5 +10984,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED analytic normalized K0 limit with spectrum contained in plus/minus 2sqrt2, and actual small-h spectral clustering retaining all lower terms. Endpoint visibility, inverse and coupled convergence remain UNDETERMINED.",
     "effect": "Restricts the actual leading frequency spectrum without an output inverse. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "d2_radial_closure_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED finite entire-vector realization with rational frequency coefficients bounded at infinity for the original native response and determinant, hence component bounded index. Harmonic inverse and coupled convergence remain UNDETERMINED.",
+    "effect": "Closes the B485 finite bounded-realization prerequisite; no output inverse yet. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }

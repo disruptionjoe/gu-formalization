@@ -443,3 +443,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B489 update
 
 [Native frequency clusters](../../explorations/conditional-build/d2-frequency-clusters-2026-12-21.md): ESTABLISHED full-lower limiting spectrum and actual small-h spectral clustering. This constrains the missing endpoint asymptotics, but does not prove output visibility, a response inverse or nonlinear convergence. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter490/LB323; Joint17/Merge17 unchanged. B490 continues native inverse/convergence; LC491 next due.
+
+### December21 B490 update
+
+[Native radial closure](../../explorations/conditional-build/d2-radial-closure-2026-12-21.md): ESTABLISHED finite bounded rational frequency realization and component bounded index for the original full response. The B485 analytic prerequisite is closed, but a sampled inverse, nonstationary inverse and nonlinear convergence remain open. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter491/LB324; Joint17/Merge17 unchanged. LC491 due now; next B tests harmonic avoidance and the native inverse.

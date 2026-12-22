@@ -14641,6 +14641,46 @@
           "owner_ref": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-radial-closure-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "tested_statement": "ESTABLISHED finite entire-vector realization with rational frequency coefficients bounded at infinity for the original native response and determinant, hence component bounded index. Harmonic inverse and coupled convergence remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-radial-closure",
+        "carrier": "B482 W196 native normal-image coefficient family",
+        "convention": "Original fixed ball, fixed lifted contour, normalized propagator, rational Fuchsian period gauge",
+        "class": "B482/B485 W196 zero-matter D2 stationary linear response at fixed sufficiently small nonzero h, original full weak output on the B488 ordinary coordinate ball, 0<R<1 inside the analytic coefficient chart.",
+        "premises": [
+          "d2-radial-period-2026-12-21",
+          "d2-radial-edge-2026-12-21",
+          "d2-frequency-connection-2026-12-21",
+          "d2-tensor-response-2026-12-21",
+          "d2-tensor-lift-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-radial-closure-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_radial_closure_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Original B485 algebraic-period weights, B488 half-integer edges, normalized B484 propagator; existential finite realization, no assembled period matrices or sampled inverse.",
+      "owner_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantitative zero-neighborhood and harmonic avoidance estimate, then sampled inverse and nonlinear convergence",
+          "owner_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

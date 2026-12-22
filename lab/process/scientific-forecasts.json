@@ -2244,6 +2244,20 @@
       "test_granularity": "one full-lower large-coupling frequency-spectrum test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-radial-closure-2026-12-21",
+      "source": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-radial-closure-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the original native radial response admit a finite entire-vector frequency realization with rational coefficients bounded at infinity?",
+      "recorded_actual_delta": "ESTABLISHED finite entire-vector realization with rational frequency coefficients bounded at infinity for the original native response and determinant, hence component bounded index. Harmonic inverse and coupled convergence remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native radial finite-realization test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3555,6 +3569,12 @@
       "description": "Does the actual leading frequency matrix have a two-cluster large-coupling limit fixed by the native symbol?",
       "reported_attempt_ids": [
         "d2-frequency-clusters-2026-12-21"
+      ]
+    },
+    "d2-radial-closure-2026-12-21": {
+      "description": "Does the original native radial response admit a finite entire-vector frequency realization with rational coefficients bounded at infinity?",
+      "reported_attempt_ids": [
+        "d2-radial-closure-2026-12-21"
       ]
     }
   },
@@ -13966,6 +13986,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B482/B484 W196 native real connection family, fixed principal flag and transported frames at rho=1, full geometric/label/frame terms and own-wedge Tstar(h), sufficiently small nonzero h."
+      }
+    },
+    {
+      "id": "d2-radial-closure-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-radial-closure-2026-12-21",
+      "attempt_id": "d2-radial-closure-2026-12-21",
+      "source": "lab/process/d2-radial-closure-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T04:11:22.729049+00:00",
+      "registered_at": "2026-12-22T04:11:22.729049+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.285,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md",
+      "statement": "Does the original native radial response admit a finite entire-vector frequency realization with rational coefficients bounded at infinity?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.6,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.35
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the original native radial response admit a finite entire-vector frequency realization with rational coefficients bounded at infinity?",
+        "provenance": {
+          "type": "Readiness-informed by hand closure identities and read-only specialist candidate review; before exact controls. Component theorem checked in the primary source during readiness. Published 3b19009f2 before exact controls; registry copy at closeout.",
+          "ref": "lab/process/d2-radial-closure-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "B482/B485 W196 zero-matter D2 stationary linear response at fixed sufficiently small nonzero h, original full weak output on the B488 ordinary coordinate ball, 0<R<1 inside the analytic coefficient chart."
       }
     }
   ],
