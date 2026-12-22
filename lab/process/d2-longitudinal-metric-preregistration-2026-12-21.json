@@ -1,0 +1,35 @@
+{
+  "id": "d2-longitudinal-metric-2026-12-21",
+  "registered_at": "2026-12-22T01:00:47.072534+00:00",
+  "basis_revision": "26e2504f69fee752cb773202f699b8490891e53e",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "What is the full leading-h original metric residual of the exact longitudinal connection lift, including the six spatial test rows?",
+  "class_covered": "Native zero-matter D2 small-h germ, basic eta, original coordinate fibre metric at y=diag(-1,4,9,16), homogeneous temporal coefficient tests, four longitudinal inputs and all ten metric rows.",
+  "criteria": {
+    "ESTABLISHED": "Certify the exact full 10-by-4 leading-h coefficient and its zero/nonzero pattern with the same-action algebraic reduction; scope point-density and any justified local regulator consequence.",
+    "RULED OUT": "No native route kill sought.",
+    "UNDETERMINED": "Full mixed curvature coefficient cannot be authenticated; preserve exact implementation and missing check."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.6,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.39
+  },
+  "forecast_disclosure": "Readiness-informed: native leading algebraic elimination and curvature contraction already owned; new full mixed curvature assembly not computed.",
+  "fixed_test": "a=e^(-t) E_alpha, p=e^t E_beta, alpha ten symmetric slots, beta00,01,02,03. Exact ambient coordinate curvature of G=Q^t diag(y,K_y)Q with all first and mixed second geometry responses. Differentiate normalized leading density +(h/2)(Ricci\u00b2+5 scalar\u00b2/2)volG; detQ=1. No fibre integration by parts. Characters mean coefficient extraction, not admissible noncompact tests. Background Ricci/scalar, curvature symmetry, alternate contraction, flat-family and planted-second-chain controls.",
+  "cap_grouped_controls": 60,
+  "search_cap": "One flat family, no new boundary law or alternate action.",
+  "selection": "B474/LB311 after B473; both bets15/24; LC475 next.",
+  "reuse": [
+    "source-action-homogeneous-analytic-vacuum-2026-11-25",
+    "wedge-shiab-dynamics-2026-11-27",
+    "d2-temporal-response-2026-12-21",
+    "d2-kernel-lower-2026-12-16",
+    "d2-field-coordinate-2026-12-13",
+    "d2-primitive-blocks-2026-12-12",
+    "d2-longitudinal-lift-2026-12-21",
+    "d2-metric-fourth-2026-12-13"
+  ],
+  "kill_condition": "No finite-h stationarity from leading-h zero; no fixed-regulator noncancellation without justified integration; no physical gauge reduction or caps reopened."
+}
