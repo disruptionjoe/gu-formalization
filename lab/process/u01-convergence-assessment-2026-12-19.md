@@ -483,3 +483,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December22 LC499 update
 
 [Fixed-cost feasibility](../../explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md) closes the due frozen-comparator test: positive conserved transport with original view costs exists exactly at zero amplitude. No native U01 obligation closes; eight unchanged, zero additions/closures. Counter500,Merge19/24,Joint18/24,LB330 unchanged. U03 deferred,E1 unspent/not ready. B500 resumes controlled kernel/image assembly with B497/B498.
+
+### December22 B500 update
+
+[Certified kernel inverse](../../explorations/conditional-build/d2-kernel-inverse-2026-12-22.md): full-domain normal splitting and mass-dominant kernel inversion now have an explicit coupling interval and executable error bounds. The actual image/output inverse and nonlinear convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter501/LB331; Joint18/Merge19 unchanged. B501 next, LC503 precedence retained.

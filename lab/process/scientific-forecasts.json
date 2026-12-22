@@ -2384,6 +2384,20 @@
       "test_granularity": "one exact fixed-feasibility observability classification",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-kernel-inverse-2026-12-22",
+      "source": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-kernel-inverse-2026-12-22"
+      ],
+      "recorded_expected_delta": "Can the actual full native kernel descriptor be inverted at certified finite coupling with explicit coefficient and truncation errors?",
+      "recorded_actual_delta": "ESTABLISHED full native normal projector, group inverse and finite-coupling kernel inverse with explicit lower-map, background and truncation error bounds. Original output inverse and nonlinear L1/L2 remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one full native kernel inverse certificate",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3755,6 +3769,12 @@
       "description": "Which real fixed amplitudes admit a positive conserved covariance on the owned observable quotient with the unchanged original unit view costs?",
       "reported_attempt_ids": [
         "lc-fixed-feasibility-2026-12-22"
+      ]
+    },
+    "d2-kernel-inverse-2026-12-22": {
+      "description": "Can the actual full native kernel descriptor be inverted at certified finite coupling with explicit coefficient and truncation errors?",
+      "reported_attempt_ids": [
+        "d2-kernel-inverse-2026-12-22"
       ]
     }
   },
@@ -14526,6 +14546,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE frozen L_lambda=-iN6-lambda C4(T45) on six complex S128 coordinates with original qpm=(f,a+/-b) and supplied unit minimum-quotient costs; every real lambda, no action-owned invariant domain presumed."
+      }
+    },
+    {
+      "id": "d2-kernel-inverse-2026-12-22",
+      "kind": "prospective",
+      "requirement": "d2-kernel-inverse-2026-12-22",
+      "attempt_id": "d2-kernel-inverse-2026-12-22",
+      "source": "lab/process/d2-kernel-inverse-preregistration-2026-12-22.json",
+      "recorded_at": "2026-12-22T06:22:59.454487+00:00",
+      "registered_at": "2026-12-22T06:22:59.454487+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1158,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "statement": "Can the actual full native kernel descriptor be inverted at certified finite coupling with explicit coefficient and truncation errors?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.23
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the actual full native kernel descriptor be inverted at certified finite coupling with explicit coefficient and truncation errors?",
+        "provenance": {
+          "type": "Readiness-informed by native owner formulas and independent read-only review before new exact controls. Published 5588d8e39 before controls; registry copy at closeout.",
+          "ref": "lab/process/d2-kernel-inverse-preregistration-2026-12-22.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2 Hom_SO3(W196,Ereal), B498 rational dilation frame at rho1; full B497 stationary background."
       }
     }
   ],

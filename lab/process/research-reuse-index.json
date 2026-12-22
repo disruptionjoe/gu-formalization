@@ -15037,6 +15037,46 @@
           "owner_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md"
         }
       ]
+    },
+    {
+      "id": "d2-kernel-inverse-2026-12-22",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "tested_statement": "ESTABLISHED full native normal projector, group inverse and finite-coupling kernel inverse with explicit lower-map, background and truncation error bounds. Original output inverse and nonlinear L1/L2 remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-kernel-inverse",
+        "carrier": "Native real tensor-labelled connection families",
+        "convention": "Native Hodge normal symbol; full W196; owned dilation frame and background",
+        "class": "Native zero-matter D2 Hom_SO3(W196,Ereal), B498 rational dilation frame at rho1; full B497 stationary background.",
+        "premises": [
+          "d2-normal-kernel-2026-12-16",
+          "d2-tensor-response-2026-12-21",
+          "d2-frequency-connection-2026-12-21",
+          "d2-label-transport-2026-12-21",
+          "d2-background-oracle-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "certificate_refs": [
+        "lab/process/d2-kernel-inverse-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_kernel_inverse_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "superseded_by": null,
+      "scope_note": "Full-domain polynomial normal splitting, coefficient l1 bounds and certified finite-h kernel inverse; no output inverse or nonlinear convergence.",
+      "owner_ref": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Fixed-h fixed-regulator preconditioned mixed-response estimate and higher remainder",
+          "owner_ref": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md"
+        }
+      ]
     }
   ]
 }

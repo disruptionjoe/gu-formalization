@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 872bbf298
+revision_basis: 5588d8e39
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: LC499 closes fixed-cost positive transport for nonzero amplitudes of the frozen merge flow; zero remains feasible. B500 resumes native controlled kernel/image assembly using B498 transport and B497 background bounds. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
+  continuation: B500 supplies the controlled native kernel inverse and group inverse. Next assemble actual eliminated image blocks and fixed-parameter mixed metric response; no output inverse inferred. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40896,3 +40896,9 @@ lc_fixed_feasibility_2026_12_22:
   evidence: explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md
   next_condition: B500 native controlled kernel/image assembly; further Merge work needs a specified admitted-state or native adapter, not amplitude or norm variants.
   scope: SPECULATIVE frozen coefficient comparator; counter500,Merge19/24,Joint18/24,LB330 unchanged. No original bet kill.
+
+d2_kernel_inverse_2026_12_22:
+  status: ESTABLISHED full native kernel inverse with certified errors; output inverse and nonlinear convergence UNDETERMINED
+  evidence: explorations/conditional-build/d2-kernel-inverse-2026-12-22.md
+  next_condition: Use certified kernel and normal-image inverses in the actual eliminated image blocks and original regulated response.
+  scope: Full Hom_SO3(W196,Ereal), positive rational h in explicit shared interval. Counter501/LB331; Joint18/Merge19 unchanged.
