@@ -2188,6 +2188,20 @@
       "test_granularity": "one actual radial-period closure attempt and exact inheritance countercontrol",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-tensor-lift-2026-12-21",
+      "source": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-tensor-lift-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the native W196 homogeneous ODE family lift into the derivative of the existing nonlinear auxiliary-data map, with only rational/polynomial additional frequency cost?",
+      "recorded_actual_delta": "ESTABLISHED finite W196 tangent-family lift into the existing nonlinear connection map, away from finite frequency exceptions, with rational/polynomial additional boundary cost. Native metric inverse and coupled convergence remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one finite native trace-pencil and actual tangent-field identification",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3475,6 +3489,12 @@
       "description": "Does radial disintegration of the actual fixed-ball native response authenticate a bounded-at-infinity differential realization and the sampled exponential inverse route?",
       "reported_attempt_ids": [
         "d2-radial-period-2026-12-21"
+      ]
+    },
+    "d2-tensor-lift-2026-12-21": {
+      "description": "Does the native W196 homogeneous ODE family lift into the derivative of the existing nonlinear auxiliary-data map, with only rational/polynomial additional frequency cost?",
+      "reported_attempt_ids": [
+        "d2-tensor-lift-2026-12-21"
       ]
     }
   },
@@ -13742,6 +13762,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B482/B484 zero-matter constant-eta small-h W196 family, original weak ten-row metric output and unchanged ordinary coordinate ball."
+      }
+    },
+    {
+      "id": "d2-tensor-lift-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-tensor-lift-2026-12-21",
+      "attempt_id": "d2-tensor-lift-2026-12-21",
+      "source": "lab/process/d2-tensor-lift-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T03:22:52.179162+00:00",
+      "registered_at": "2026-12-22T03:22:52.179162+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1688,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "statement": "Does the native W196 homogeneous ODE family lift into the derivative of the existing nonlinear auxiliary-data map, with only rational/polynomial additional frequency cost?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.28
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the native W196 homogeneous ODE family lift into the derivative of the existing nonlinear auxiliary-data map, with only rational/polynomial additional frequency cost?",
+        "provenance": {
+          "type": "Readiness-informed by hand comparison of owned B446,B453,B457,B482 formulas; no new exact probe before publication. Published 2ef82a9ea before exact controls; registry copy at closeout.",
+          "ref": "lab/process/d2-tensor-lift-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "B446/B457 native zero-matter constant-eta sufficiently-small-h system, rho-normal surface and B482 real W196 family on a common local collar and fixed ordinary regulator."
       }
     }
   ],

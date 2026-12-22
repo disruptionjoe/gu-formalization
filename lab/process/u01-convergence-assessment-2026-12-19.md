@@ -427,3 +427,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B485 update
 
 [Radial-period test](../../explorations/conditional-build/d2-radial-period-2026-12-21.md): UNDETERMINED native bounded-at-infinity realization. Exact original-ball disintegration reduces the output problem to radial algebraic-period weights; generic holonomic inheritance is refuted by an auxiliary Gaussian control. No native exclusion or inverse estimate follows. Eight obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter486/LB320; Joint17/Merge16 unchanged. B486 targets native moment closure rather than generic growth.
+
+### December21 B486 update
+
+[Tensor-family tangent lift](../../explorations/conditional-build/d2-tensor-lift-2026-12-21.md): ESTABLISHED at the finite equivariant scope. This closes the named bridge from B482 response estimates to B457 nonlinear data, outside finite frequency exceptions. A fixed common domain and raw normalization are retained; additional frequency cost is polynomial over the character norm. It does not close the metric-output inverse or actual coupled convergence. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter487/LB321; Joint17/Merge16 unchanged. LC487 Positive-Merge due next.

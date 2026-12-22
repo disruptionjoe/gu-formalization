@@ -14486,6 +14486,46 @@
           "owner_ref": "explorations/conditional-build/d2-radial-period-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-tensor-lift-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "tested_statement": "ESTABLISHED finite W196 tangent-family lift into the existing nonlinear connection map, away from finite frequency exceptions, with rational/polynomial additional boundary cost. Native metric inverse and coupled convergence remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-tensor-lift",
+        "carrier": "B482 Hom_SO3(W196,im P) in B457 analytic auxiliary data",
+        "convention": "Full normal trace, finite exceptional frequencies, fixed common collar, Qraw=v_R Q_ODE, no extra h",
+        "class": "B446/B457 native zero-matter constant-eta sufficiently-small-h system, rho-normal surface and B482 real W196 family on a common local collar and fixed ordinary regulator.",
+        "premises": [
+          "d2-right-multiplier-2026-12-21",
+          "d2-image-values-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-tensor-response-2026-12-21",
+          "d2-radial-period-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-tensor-lift-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_tensor_lift_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Finite equivariant trace pencil, descriptor uniqueness, one common local domain and raw volume normalization. Polynomial overhead only; no metric inverse or coupled convergence.",
+      "owner_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native radial-period inverse estimate and nonstationary nonlinear inverse, followed by coupled convergence",
+          "owner_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

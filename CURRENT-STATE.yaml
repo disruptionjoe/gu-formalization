@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 5535c1079
+revision_basis: 2ef82a9ea
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B485 reduces the original integrated response to radial algebraic-period weights but leaves bounded-at-infinity moment closure UNDETERMINED. The Gaussian control refutes generic inheritance only. Eight U01 obligations remain,U03 deferred,E1 unspent; B486 targets native radial closure.
+  continuation: B486 lifts the finite tensor-response family into the existing nonlinear solution-map derivative with rational boundary cost outside finite frequency exceptions. Native radial inverse and nonlinear convergence remain open; eight U01 obligations,U03 deferred,E1 unspent. LC487 Positive-Merge is due next, then native inverse work.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40812,3 +40812,9 @@ d2_radial_period_2026_12_21:
   evidence: explorations/conditional-build/d2-radial-period-2026-12-21.md
   next_condition: Close actual radial algebraic-period moments with coefficient-degree and endpoint control; then test sampled inverse and nonlinear transfer.
   scope: B482/B484 fixed ordinary ball and full native lower terms. Counter486/LB320; Joint17/Merge16 unchanged.
+
+d2_tensor_lift_2026_12_21:
+  status: ESTABLISHED finite-family tangent lift; metric inverse and nonlinear convergence UNDETERMINED
+  evidence: explorations/conditional-build/d2-tensor-lift-2026-12-21.md
+  next_condition: Prove the actual radial-period output estimate or a native nonstationary inverse; the tensor-family parameterization bridge is now available.
+  scope: Fixed sufficiently-small h, finite exceptional frequencies, one common local collar and original regulator. Counter487/LB321; Joint17/Merge16 unchanged.
