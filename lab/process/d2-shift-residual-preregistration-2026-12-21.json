@@ -1,0 +1,39 @@
+{
+  "id": "d2-shift-residual-2026-12-21",
+  "registered_at": "2026-12-22T01:33:47.048318+00:00",
+  "basis_revision": "0e2a5aa9ebd7b665d37c414bede1b3b33ef6ee8f",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the actual native natural shift family satisfy all original metric rows, as tested by the quadratic shift-amplitude coefficient at leading coupling?",
+  "class_covered": "Actual D2 zero-matter natural shift family N=1,b=(epsilon exp(t),0,0), original basic metric variations and fixed regulator, leading coupling and quadratic amplitude at y=diag(-1,4,9,16).",
+  "criteria": {
+    "ESTABLISHED": "Certify the quadratic residual and its exact scope, including a justified transfer to the actual family if nonzero.",
+    "RULED OUT": "No physical or full-native route kill sought.",
+    "UNDETERMINED": "Original row identification or exact cubic coefficient cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.29
+  },
+  "forecast_disclosure": "Readiness-informed: actual family and leading variation equivalence owned; cubic mixed curvature coefficient not computed.",
+  "fixed_test": "Three independent dual variables: metric test a=e^-2t Ealpha, two equal shift directions b=(delta+zeta)e^t. g00=-1+2delta*zeta*e2t and g01=(delta+zeta)e^t. Extract mixed test/delta/zeta coefficient and divide by2 for a*epsilon\u00b2. Four diagonal rows plus reflection proof/parity controls cover all ten. Retain nonlinear metric chain and direct coordinate curvature; no fibre IBP. Verify all flat-family invariant coefficients and planted missing-chain control.",
+  "cap_grouped_controls": 40,
+  "search_cap": "One flat family, no new boundary law or alternate action.",
+  "selection": "B477/LB313; Joint16/24, Merge15/24 unchanged; LC479 next.",
+  "reuse": [
+    "source-action-homogeneous-analytic-vacuum-2026-11-25",
+    "wedge-shiab-dynamics-2026-11-27",
+    "d2-temporal-response-2026-12-21",
+    "d2-kernel-lower-2026-12-16",
+    "d2-field-coordinate-2026-12-13",
+    "d2-primitive-blocks-2026-12-12",
+    "d2-longitudinal-lift-2026-12-21",
+    "d2-metric-fourth-2026-12-13",
+    "d2-longitudinal-metric-2026-12-21",
+    "d2-temporal-response-2026-12-21",
+    "d2-shrinking-normal-2026-12-21",
+    "d2-spatial-compensation-2026-12-21"
+  ],
+  "kill_condition": "No native class kill. Any nonzero coefficient applies to the particular uncompensated actual family with sequential fixed regulator, amplitude and then small coupling; no uniform rectangle or h=1/12 conclusion."
+}
