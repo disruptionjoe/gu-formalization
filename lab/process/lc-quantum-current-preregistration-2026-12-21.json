@@ -1,0 +1,37 @@
+{
+  "id": "lc-quantum-current-2026-12-21",
+  "registered_at": "2026-12-22T02:42:56.770036+00:00",
+  "basis_revision": "12b88e93ecec62b85da6ff019dae1fa1b02a6649",
+  "program_target": "BET-JOINT-WITNESS",
+  "tier": "T1",
+  "question": "Does the fixed spatially smeared cutoff energy have a continuous extension as a form on the existing full quantum energy domain Q?",
+  "class_covered": "SPECULATIVE LC455/475 strict-cone scalar on normalized Haar T2; same S,C,V,Fock space and Q; equal-time spatial f=cos z, constant control, standard free-vacuum Wick ordering.",
+  "criteria": {
+    "ESTABLISHED": "Prove continuous Q-form cutoff limit and its typed balance domain without strengthening Q.",
+    "RULED OUT": "An exact sequence in the existing Q proves no continuous form can agree with the fixed finite-occupation matrix elements; this kills only the stated composite/domain claim.",
+    "UNDETERMINED": "Cutoff coefficients or Q-domain bounds cannot be certified."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.15,
+    "RULED OUT": 0.7,
+    "UNDETERMINED": 0.15
+  },
+  "forecast_disclosure": "Verification forecast, not blind discovery: hand preflight suggests near-cone vacuum-to-two-particle growth; no exact controls run. Readiness review corrected the endpoint/dilation identification.",
+  "fixed_test": "E_N(f)=integral f[normal_order(p_N^2+q_x,N^2-q_z,N^2)/2+normal_order((S q_N)^4)/4], symmetric max-norm Fourier cutoff, covariance C_N in Wick polynomial. Test f=cos z and f=1, two-particle labels (n,n-1) and (-n,2-n), n>=2; compare matrix elements to Q norms. No retuning.",
+  "new_action_variants": 0,
+  "cap_grouped_controls": 40,
+  "selection": "LC483 due; both bets16/24, Joint readiness tie after Merge479. LB318 unchanged.",
+  "kill_condition": "No original-bet, Hamiltonian, all-current, native K95 or quantum history endpoint kill. Continuous Q-form is the exact target, not arbitrary stronger domains.",
+  "reuse": [
+    "lc-field-witness-2026-12-14",
+    "lc-smoothed-witness-2026-12-21",
+    "lc-smoothed-flow-2026-12-21",
+    "lc-quantum-fields-2026-12-21"
+  ],
+  "limits": [
+    "Classical theta is a one-form, not a dilation observable",
+    "Quantum Hilbert-history endpoint already owned as a method; local stress is stronger",
+    "No spacetime smearing, stronger-domain theorem or nonlocal replacement inferred",
+    "Two independent specialists and limited Lean arithmetic checks for scoped exclusion; no whole-class exhaustion"
+  ]
+}
