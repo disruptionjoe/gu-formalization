@@ -1,0 +1,34 @@
+{
+  "id": "d2-native-lower-2026-12-21",
+  "registered_at": "2026-12-22T05:34:12.961160+00:00",
+  "basis_revision": "8e72281164b44b9191eef091e40dc75db357ef27",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the actual geometric lower action on the eleven real tensor seeds and an untruncated background-interaction evaluator be assembled exactly?",
+  "class_covered": "D2 zero-matter connection operator; B482 natural tensor seeds at B454 point, constant-coordinate tensor labels; full interaction on a supplied native background.",
+  "criteria": {
+    "ESTABLISHED": "Exact geometric seed columns with full normal and label derivatives, independent covariant controls, and exact untruncated interaction polarization evaluator.",
+    "RULED OUT": "An exact failed identification in this assembly scope.",
+    "UNDETERMINED": "Missing native derivative or interaction identification prevents the assembly."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.6,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.38
+  },
+  "forecast_disclosure": "Readiness-informed by native owner formulas and independent read-only review before new exact controls.",
+  "selection": "B496 ordinary B, native L1/L2; LC499 next.",
+  "fixed_test": "B454 rational frame at y=diag(-1,4,9,16), B493 eleven labels. Compute ambient metric derivatives, Koszul connection, Hessian of rho, and P(n)^2 seed covariant derivatives including label transport. Exact product/normal controls and derivative omission controls. Implement full quadratic interaction linearization and verify exact polarization without using a truncated background as finite-h data.",
+  "reuse": [
+    "d2-clock-mixing-2026-12-20",
+    "d2-tensor-response-2026-12-21",
+    "d2-mixed-tensor-2026-12-21"
+  ],
+  "cap_grouped_controls": 45,
+  "limits": [
+    "Seed columns are not the full W196 descriptor or a closure certificate.",
+    "Full finite-h background must be supplied; T1 or W2 cannot replace it.",
+    "No fixed-regulator bound, nonlinear convergence, cap change or full U01 closure."
+  ],
+  "kill_condition": "An assembly failure does not establish native solution nonexistence."
+}
