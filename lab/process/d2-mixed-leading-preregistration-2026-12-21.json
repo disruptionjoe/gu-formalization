@@ -1,0 +1,36 @@
+{
+  "id": "d2-mixed-leading-2026-12-21",
+  "registered_at": "2026-12-22T05:04:14.968464+00:00",
+  "basis_revision": "b399dbb3b0cc3e1946d543fae62ba9356ebaf5aa",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the full native mixed response, after input preconditioning, remain bounded at large frequency in the ordered point/small-h limit?",
+  "class_covered": "B493 W196 coupled seed and full W tensor W response on B457 constant-eta zero-matter D2 map; ordered R->0 then h->0 at fixed frequencies then |lambda|->infinity.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate all ten native leading bilinear metric rows, account for full forced mixed field, and prove bounded input-preconditioned frequency limit with the coupled-seed subtraction retained.",
+    "RULED OUT": "Exact failed leading identity in this declared diagnostic.",
+    "UNDETERMINED": "Missing native variation, forced-field scaling or inverse-limit bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.18
+  },
+  "forecast_disclosure": "Readiness-informed by native owner formulas and independent read-only review before new exact controls.",
+  "selection": "B494 ordinary B, native L1/L2; LC495 remains next.",
+  "fixed_test": "B454 point/normal and B493 eleven labels. Compute ten native metric shears and full leading bilinear coefficient for eleven by ten label pairs. Retain complete H_gT Z and s0 prime in scaling proof. Volume cancels before ordered limits. Carry full Q0(nu) coupled-seed correction; prove large-lambda bound without discarding unknown lower coefficients. Include planted sign/term and nonuniform-limit controls.",
+  "reuse": [
+    "d2-metric-quadratic-2026-12-21",
+    "d2-temporal-response-2026-12-21",
+    "d2-mixed-tensor-2026-12-21",
+    "d2-harmonic-inverse-2026-12-21"
+  ],
+  "cap_grouped_controls": 45,
+  "limits": [
+    "No fixed-h or fixed-regulator uniform bound",
+    "No nonzero selected coupled-seed coefficient unless its full subtraction is evaluated",
+    "No nonlinear inverse or convergence",
+    "No exchange of limits or cap change"
+  ],
+  "kill_condition": "Failure of the diagnostic does not establish native nonexistence."
+}
