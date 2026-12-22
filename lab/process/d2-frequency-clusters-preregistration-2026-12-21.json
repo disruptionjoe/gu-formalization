@@ -1,0 +1,35 @@
+{
+  "id": "d2-frequency-clusters-2026-12-21",
+  "registered_at": "2026-12-22T03:55:40.574785+00:00",
+  "basis_revision": "7bb8edf3955584a6a58fb974b745264256f8a4f7",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the actual leading frequency matrix have a two-cluster large-coupling limit fixed by the native symbol?",
+  "class_covered": "B482/B484 W196 native real connection family, fixed principal flag and transported frames at rho=1, full geometric/label/frame terms and own-wedge Tstar(h), sufficiently small nonzero h.",
+  "criteria": {
+    "ESTABLISHED": "Analytic rescaled K0 at h=0, limiting spectrum contained in plus/minus 2sqrt2, and actual finite-h spectral clustering with all limits scoped.",
+    "RULED OUT": "Exact native contradiction to the proposed limiting spectral statement.",
+    "UNDETERMINED": "Missing coefficient normalization or symbol restriction bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.25
+  },
+  "forecast_disclosure": "Readiness-informed by hand block asymptotics and read-only independent candidate review before exact controls.",
+  "selection": "B489 ordinary B, LB-CLASS native U01 frequency estimate; full high-frequency endpoint contraction not yet assembled.",
+  "fixed_test": "Conjugate actual K0 by diag(h I_flag,I_complement); identify its analytic h=0 limit with mass-one frozen descriptor. Use the owned all-covector symbol polynomial and exact kernel/image determinant to constrain its eigenvalues, retaining the z=lambda sqrt(rho) normalization. Test defective and nonreal perturbation controls.",
+  "reuse": [
+    "d2-frequency-connection-2026-12-21",
+    "d2-tensor-response-2026-12-21",
+    "d2-clock-analytic-2026-12-20",
+    "d2-right-multiplier-2026-12-21"
+  ],
+  "cap_grouped_controls": 40,
+  "limits": [
+    "No finite-h real or semisimple spectrum or multiplicity claim",
+    "No exchange of h and frequency limits, no h=1/12 certificate",
+    "No endpoint contraction, determinant inverse, nonlinear convergence or physical-state result"
+  ],
+  "kill_condition": "A limiting frequency spectrum does not establish output visibility or a noncancelling integrated response."
+}
