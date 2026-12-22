@@ -1,0 +1,36 @@
+{
+  "id": "d2-kernel-inverse-2026-12-22",
+  "registered_at": "2026-12-22T06:22:59.454487+00:00",
+  "basis_revision": "58f2903a98c9e50c3b13e7c2c938319f427666bd",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the actual full native kernel descriptor be inverted at certified finite coupling with explicit coefficient and truncation errors?",
+  "class_covered": "Native zero-matter D2 Hom_SO3(W196,Ereal), B498 rational dilation frame at rho1; full B497 stationary background.",
+  "criteria": {
+    "ESTABLISHED": "Authenticated full-domain polynomial kernel projector/group inverse; complete lower-operator norm bounds; shared nonempty coupling interval; kernel inverse algorithm with certified background and Neumann errors.",
+    "RULED OUT": "Exact obstruction to the proposed descriptor inversion, not native solution nonexistence.",
+    "UNDETERMINED": "A missing projection, bound or background identification."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.75,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.23
+  },
+  "forecast_disclosure": "Readiness-informed by native owner formulas and independent read-only review before new exact controls.",
+  "selection": "B500 native L1/L2 prerequisite, LB-CLASS; next LC503.",
+  "fixed_test": "Use owned graph decomposition to produce rational polynomial normal projector and group inverse. Authenticate signs and q=1/2 in native Hodge convention, including zero normal slot. Bound the full map formula in coefficient l1 norm. Compress B498 geometric lower and B497 certified background interaction, shrink to a common h interval, implement Neumann application with separate errors. Exact block and native controls; no sampled norm inference.",
+  "reuse": [
+    "d2-normal-kernel-2026-12-16",
+    "d2-tensor-response-2026-12-21",
+    "d2-frequency-connection-2026-12-21",
+    "d2-label-transport-2026-12-21",
+    "d2-background-oracle-2026-12-21"
+  ],
+  "cap_grouped_controls": 80,
+  "limits": [
+    "Kernel inverse only; no original regulated-response inverse or nonlinear convergence.",
+    "Full-domain bounds, no seed-span closure inference.",
+    "No U03 followup, cap, grade, SOURCE or physical-choice change."
+  ],
+  "kill_condition": "A failed assembly does not establish native stationary or coupled solution nonexistence."
+}
