@@ -14720,6 +14720,46 @@
           "owner_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-harmonic-inverse-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "tested_statement": "ESTABLISHED exponential inverse of the original stationary response on all nonzero harmonics for compatible clocks, and a lifted right inverse with explicit analytic-width loss. Nonstationary inverse and nonlinear convergence remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-harmonic-inverse",
+        "carrier": "B482 W196 native normal-image coefficient family",
+        "convention": "Original fixed ball and weak output, all nonzero harmonics, raw volume normalization, fixed analytic-width margin",
+        "class": "Original B482/B490 stationary W196 response at fixed sufficiently small positive h and B488 ordinary coordinate ball, B486 lift into B457 nonlinear map; nonzero integer harmonics and real clocks in compact positive intervals.",
+        "premises": [
+          "d2-radial-closure-2026-12-21",
+          "d2-tensor-response-2026-12-21",
+          "d2-tensor-lift-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-common-harmonics-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-harmonic-inverse-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_harmonic_inverse_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Original B482/B490 determinant, bounded-index lower estimate, compatible clock and B486 lift; no uniform h,R constants or nonlinear inverse.",
+      "owner_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native nonstationary inverse or nonlinear analytic-loss convergence argument",
+          "owner_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

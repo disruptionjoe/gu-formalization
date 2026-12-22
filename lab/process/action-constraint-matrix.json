@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 324,
+      "runs": 325,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 492,
+    "count": 493,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10996,5 +10996,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED all-real-amplitude observable quotient dimensions:512 at zero,704 at plus/minus2,768 otherwise; exact invariant invisible kernels and finite jet decoders. Positive-cost feasibility and native transfer remain UNDETERMINED.",
     "effect": "SPECULATIVE LC classification only; no scientific matrix or ledger absorption, no original bet kill or native completion."
+  },
+  "d2_harmonic_inverse_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED exponential inverse of the original stationary response on all nonzero harmonics for compatible clocks, and a lifted right inverse with explicit analytic-width loss. Nonstationary inverse and nonlinear convergence remain UNDETERMINED.",
+    "effect": "Closes the stationary nonzero-harmonic inverse estimate; nonlinear convergence remains open. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }

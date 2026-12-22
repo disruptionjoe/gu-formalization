@@ -2272,6 +2272,20 @@
       "test_granularity": "one exact fixed-flow observability classification",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-harmonic-inverse-2026-12-21",
+      "source": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-harmonic-inverse-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does bounded index of the original native determinant yield an exponential stationary inverse on all nonzero harmonics for one compatible clock?",
+      "recorded_actual_delta": "ESTABLISHED exponential inverse of the original stationary response on all nonzero harmonics for compatible clocks, and a lifted right inverse with explicit analytic-width loss. Nonstationary inverse and nonlinear convergence remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native stationary harmonic inverse test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3595,6 +3609,12 @@
       "description": "What is the exact permanently invisible subspace and minimal observable quotient for each real fixed amplitude of the owned six-S128 flow?",
       "reported_attempt_ids": [
         "lc-fixed-flow-2026-12-21"
+      ]
+    },
+    "d2-harmonic-inverse-2026-12-21": {
+      "description": "Does bounded index of the original native determinant yield an exponential stationary inverse on all nonzero harmonics for one compatible clock?",
+      "reported_attempt_ids": [
+        "d2-harmonic-inverse-2026-12-21"
       ]
     }
   },
@@ -14078,6 +14098,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE frozen L_lambda=-iN6-lambda C4(T45) on six complex S128 coordinates with original qpm=(f,a+/-b) and supplied unit minimum-quotient costs; every real lambda, no action-owned invariant domain presumed."
+      }
+    },
+    {
+      "id": "d2-harmonic-inverse-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-harmonic-inverse-2026-12-21",
+      "attempt_id": "d2-harmonic-inverse-2026-12-21",
+      "source": "lab/process/d2-harmonic-inverse-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T04:30:14.999096+00:00",
+      "registered_at": "2026-12-22T04:30:14.999096+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1688,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md",
+      "statement": "Does bounded index of the original native determinant yield an exponential stationary inverse on all nonzero harmonics for one compatible clock?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.28
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does bounded index of the original native determinant yield an exponential stationary inverse on all nonzero harmonics for one compatible clock?",
+        "provenance": {
+          "type": "Readiness-informed by hand normalized-translate/Borel-Cantelli proof and independent read-only specialist review before controls; parameter-selection caveat incorporated before registration. Published 0ace37268 before exact controls; registry copy at closeout.",
+          "ref": "lab/process/d2-harmonic-inverse-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Original B482/B490 stationary W196 response at fixed sufficiently small positive h and B488 ordinary coordinate ball, B486 lift into B457 nonlinear map; nonzero integer harmonics and real clocks in compact positive intervals."
       }
     }
   ],
