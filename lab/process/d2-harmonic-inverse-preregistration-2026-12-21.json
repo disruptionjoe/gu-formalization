@@ -1,0 +1,37 @@
+{
+  "id": "d2-harmonic-inverse-2026-12-21",
+  "registered_at": "2026-12-22T04:30:14.999096+00:00",
+  "basis_revision": "9e929ecfafb8f83d1f53194f61e91011f6244f5e",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does bounded index of the original native determinant yield an exponential stationary inverse on all nonzero harmonics for one compatible clock?",
+  "class_covered": "Original B482/B490 stationary W196 response at fixed sufficiently small positive h and B488 ordinary coordinate ball, B486 lift into B457 nonlinear map; nonzero integer harmonics and real clocks in compact positive intervals.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate exponential harmonic determinant lower bound, adjugate inverse bound, compatible parameter selection and stationary lifted right inverse with explicit analytic loss.",
+    "RULED OUT": "Exact native contradiction to the proposed bound.",
+    "UNDETERMINED": "Missing bounded-index, frequency/parameter compatibility or native domain/lift bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.28
+  },
+  "forecast_disclosure": "Readiness-informed by hand normalized-translate/Borel-Cantelli proof and independent read-only specialist review before controls; parameter-selection caveat incorporated before registration.",
+  "selection": "B492 ordinary B, LB-CLASS U01 actual-solution inverse prerequisite, after required LC491.",
+  "fixed_test": "Derive local lower bound from bounded index using normalized translate compactness and finite zero factorization; count zeros, prove summable bad-frequency measures and absorb finite exceptions. Combine native adjugate upper bound and raw volume with B486 lift, and justify simultaneous earlier analytic exclusions by Fubini. State Fourier coefficient norm and fixed analytic-width loss.",
+  "reuse": [
+    "d2-radial-closure-2026-12-21",
+    "d2-tensor-response-2026-12-21",
+    "d2-tensor-lift-2026-12-21",
+    "d2-nonlinear-domain-2026-12-21",
+    "d2-common-harmonics-2026-12-21"
+  ],
+  "cap_grouped_controls": 40,
+  "limits": [
+    "No zero-mode inverse; reuse separately scoped cancellation only",
+    "No bound at an arbitrary preselected resonant clock",
+    "No uniform h,R constants or evaluated native numerical inverse",
+    "No nonstationary inverse or nonlinear convergence from exponential loss alone"
+  ],
+  "kill_condition": "A stationary exponentially lossy right inverse alone does not establish nonlinear coupled solutions."
+}
