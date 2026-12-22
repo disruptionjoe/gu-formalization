@@ -1,0 +1,320 @@
+{
+  "id": "d2-mixed-tensor-2026-12-21",
+  "outcome": "ESTABLISHED",
+  "check_count": 28,
+  "checks": [
+    "native ten image vectors independent",
+    "native lexicographic extra image exists",
+    "native eleven-row minor nonzero",
+    "native conormal has norm one half",
+    "all native minor entries rational",
+    "subtract input output gives coupled tangent",
+    "independent extra image prevents zero field",
+    "raw volume normalization retained",
+    "zero mixed image trace",
+    "zero mixed full trace would be false",
+    "forced kernel equation exact",
+    "forced image equation exact",
+    "homogeneous reconstruction misses kernel source",
+    "forced image sign matters",
+    "forced initial full trace generally nonzero",
+    "forced kernel derivative includes all terms",
+    "dropping source derivative changes response",
+    "Kronecker sum product evolution",
+    "triangular driven augmentation exact",
+    "tensor label dimension",
+    "SO3 tensor dimension agrees",
+    "complete mixed metric term",
+    "direct term alone insufficient",
+    "input and output inverses are distinct",
+    "sidebands for real first harmonic",
+    "zero output is distinct from zero forced field",
+    "larger finite kernel remains mass dominant",
+    "exponential losses add"
+  ],
+  "native_image": {
+    "point": [
+      -1,
+      4,
+      9,
+      16
+    ],
+    "normal_slots": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "normal_coefficients": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "ten_labels": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        10
+      ]
+    ],
+    "scan": [
+      [
+        0,
+        0,
+        11
+      ]
+    ],
+    "extra_label": [
+      0,
+      0
+    ],
+    "minor_rows": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        1,
+        256
+      ],
+      [
+        1,
+        512
+      ],
+      [
+        1,
+        1024
+      ],
+      [
+        2,
+        256
+      ],
+      [
+        2,
+        512
+      ],
+      [
+        2,
+        1024
+      ],
+      [
+        4,
+        512
+      ],
+      [
+        4,
+        1024
+      ],
+      [
+        8,
+        1024
+      ]
+    ],
+    "minor": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "24"
+      ],
+      [
+        "24",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0"
+      ]
+    ],
+    "minor_determinant": "294912"
+  },
+  "tensor_SO3_multiplicities": {
+    "0": 888,
+    "1": 2070,
+    "2": 2142,
+    "3": 1463,
+    "4": 721,
+    "5": 258,
+    "6": 66,
+    "7": 11,
+    "8": 1
+  },
+  "dependencies": {
+    "lab/process/d2-mixed-tensor-preregistration-2026-12-21.json": "8ebe42861bb8d1020d3fc5e63f83e67a9be931603d856662ec473403074213b6",
+    "tests/program-focus/d2_temporal_response_probe.py": "fa55f4da0c8c3ce2afb3bbcfd65ddf036d53b11d08b20503135f9138a1719c85",
+    "tests/program-focus/d2_principal_order_probe.py": "ff6700a881097bc39d296201850ca889328214d5ffcb7188086780d5060180dd",
+    "tests/program-focus/shiab_graded_derivation_probe.py": "d16872f9dec86b8069a9a64acd0dae01c6778692350dcba09f8c10bb66fe20e0",
+    "explorations/conditional-build/d2-nonlinear-mixing-2026-12-21.md": "18906fe2b1437d7834e08178be05a5256a05309910b371a616ff102b144c1d1d",
+    "explorations/conditional-build/d2-tensor-lift-2026-12-21.md": "0bb43e09e348fbc04e8cfa0eac7d6016093cadefafb6c9236c49a22f9b3900a5"
+  },
+  "limits": "Native image calculation plus finite algebra controls. No assembly of full mixed descriptor matrices, numerical integrated response, uniform preconditioned estimate or nonlinear convergence."
+}

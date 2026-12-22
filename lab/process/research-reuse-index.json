@@ -14760,6 +14760,47 @@
           "owner_ref": "explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-mixed-tensor-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md",
+      "tested_statement": "ESTABLISHED native independent extra image seed and exact finite forced tensor realization of the complete mixed metric response. Uniform preconditioned estimate, nonstationary inverse and nonlinear convergence remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-mixed-tensor",
+        "carrier": "W196 inputs and W196 tensor W196 forced native coefficient family",
+        "convention": "Original fixed ball, full mixed auxiliary solution with zero image trace and forced kernel trace, input-frequency inverse",
+        "class": "B457 zero-matter constant-eta small-h D2 analytic map, B482 W196 family and W196 tensor W196, same ordinary regulator and compatible clock.",
+        "premises": [
+          "d2-image-values-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-nonlinear-mixing-2026-12-21",
+          "d2-tensor-response-2026-12-21",
+          "d2-tensor-lift-2026-12-21",
+          "d2-harmonic-inverse-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-mixed-tensor-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_mixed_tensor_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Exact extra native image and finite forced W tensor W realization, retaining kernel source and full weak output. No numerical mixed matrices, uniform estimate or nonlinear inverse.",
+      "owner_ref": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Uniform native preconditioned mixed-response estimate and higher nonlinear remainder control",
+          "owner_ref": "explorations/conditional-build/d2-mixed-tensor-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

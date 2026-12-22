@@ -455,3 +455,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B492 update
 
 [Native harmonic inverse](../../explorations/conditional-build/d2-harmonic-inverse-2026-12-21.md): ESTABLISHED quantitative stationary nonzero-harmonic inverse and lifted right inverse with a fixed analytic-width margin. This closes the previously unquantified stationary inverse prerequisite; it does not close nonlinear coupled convergence or nonstationary control. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter493/LB325; Joint17/Merge18 unchanged. B493 targets the remaining nonlinear analytic-loss or nonstationary argument; LC495 next due.
+
+### December21 B493 update
+
+[Native mixed tensor response](../../explorations/conditional-build/d2-mixed-tensor-2026-12-21.md): ESTABLISHED independent native image seed and full finite forced mixed-response realization. This closes the explicit-seed/finite-realization prerequisite beneath the nonstationary test; no uniform inverse or nonlinear convergence follows. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter494/LB326; Joint17/Merge18 unchanged. B494 targets actual preconditioned mixing or an alternative coupled existence mechanism; LC495 next due.
