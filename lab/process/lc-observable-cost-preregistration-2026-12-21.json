@@ -1,0 +1,34 @@
+{
+  "id": "lc-observable-cost-2026-12-21",
+  "registered_at": "2026-12-22T03:33:58.804680+00:00",
+  "basis_revision": "6de00c3f2b7be2be3a9d509cd3c5f53a8df88949",
+  "program_target": "BET-POSITIVE-MERGE",
+  "tier": "T2",
+  "question": "Is moving positive conserved transport with each original view cost fixed equivalent to a static positive covariance on the fixed-flow observable quotient?",
+  "class_covered": "SPECULATIVE finite constant complex generator, fixed surjective view maps and positive view covariances; application to unchanged L_lambda=-iN-lambda C and qpm.",
+  "criteria": {
+    "ESTABLISHED": "Prove both directions, retain invisible states and individual costs, give exact finite feasibility procedure and correctly scope the owned-pair application.",
+    "RULED OUT": "Exact counterexample to the proposed finite equivalence, without native or bet-wide kill.",
+    "UNDETERMINED": "Name a missing observability, extension or averaging implication."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.18
+  },
+  "forecast_disclosure": "Readiness-informed by hand observability/compact averaging argument before exact controls.",
+  "selection": "LC487: Merge16/24 versus Joint17/24, most remaining time box. No new norm variants.",
+  "fixed_test": "Invisible subspace intersection ker(q L^k), k<dimE; induced observable quotient; bounded output from positive covariance, bounded quotient evolution from observability; average transported quotient covariance; lift arbitrary positive quotient covariance back to full space.",
+  "reuse": [
+    "lc-moving-merge-2026-12-21",
+    "lc-merge-family-2026-12-21",
+    "lc-merge-view-descent-2026-12-21"
+  ],
+  "cap_grouped_controls": 35,
+  "limits": [
+    "No claim that common-pair observability equals fixed combined-generator observability",
+    "No numerical amplitude classification or native domain/current bridge",
+    "No original bet kill or physical choice"
+  ],
+  "kill_condition": "Do not replace fixed view costs with adjustable costs or infer static full-state feasibility when invisible unstable states remain."
+}
