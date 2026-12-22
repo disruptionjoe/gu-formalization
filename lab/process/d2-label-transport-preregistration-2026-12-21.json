@@ -1,0 +1,35 @@
+{
+  "id": "d2-label-transport-2026-12-21",
+  "registered_at": "2026-12-22T05:58:39.432613+00:00",
+  "basis_revision": "17c51ad02a992f68a709b3b3e21f5141006b032a",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the full native W196 map action in the owned dilation frame retain all label and frame derivatives and preserve the equivariant real carrier?",
+  "class_covered": "Native zero-matter D2 geometric connection operator on Hom_SO3(W196,Ereal) at rho1, same rational frame and B484 dilation transport.",
+  "criteria": {
+    "ESTABLISHED": "Full-domain sparse map action, exact lift identities, isotropy independence and closure proof, authenticated B496 columns with dilation correction.",
+    "RULED OUT": "Exact discrepancy invalidating the proposed map action, not native solution nonexistence.",
+    "UNDETERMINED": "Missing transport, domain or closure identification."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.25
+  },
+  "forecast_disclosure": "Readiness-informed by native owner formulas and independent read-only review before new exact controls.",
+  "selection": "B498 ordinary B native L1/L2; LC499 next.",
+  "fixed_test": "Clock-ray preserving affine lifts, adapted-frame Gamma+K skew identities, fixed-label output derivative with right-label action. Full W196 natural seed map; compare eleven inherited geometric columns minus2P(n)image. Full-domain equivariant closure by naturality and lift independence; exact isotropy-generator and new full-map controls. Detect dropped label transport, transposed label convention and dropped dilation weight.",
+  "reuse": [
+    "d2-tensor-response-2026-12-21",
+    "d2-frequency-connection-2026-12-21",
+    "d2-native-lower-2026-12-21",
+    "d2-background-oracle-2026-12-21"
+  ],
+  "cap_grouped_controls": 70,
+  "limits": [
+    "No finite-h response estimate or nonlinear convergence.",
+    "No inference of full-domain closure from eleven sampled columns.",
+    "No U03 followup, cap, grade, SOURCE or physical-choice change."
+  ],
+  "kill_condition": "A failed assembly does not establish native stationary or coupled solution nonexistence."
+}
