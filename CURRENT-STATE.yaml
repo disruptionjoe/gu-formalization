@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 2ef82a9ea
+revision_basis: 423996a3f
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B486 lifts the finite tensor-response family into the existing nonlinear solution-map derivative with rational boundary cost outside finite frequency exceptions. Native radial inverse and nonlinear convergence remain open; eight U01 obligations,U03 deferred,E1 unspent. LC487 Positive-Merge is due next, then native inverse work.
+  continuation: LC487 proves fixed-cost moving transport feasibility equals static covariance feasibility on the observable quotient, with no native amplitude classification. B488 resumes native radial inverse or nonstationary nonlinear inversion; B486 tangent lift is available. Eight U01 obligations,U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40818,3 +40818,9 @@ d2_tensor_lift_2026_12_21:
   evidence: explorations/conditional-build/d2-tensor-lift-2026-12-21.md
   next_condition: Prove the actual radial-period output estimate or a native nonstationary inverse; the tensor-family parameterization bridge is now available.
   scope: Fixed sufficiently-small h, finite exceptional frequencies, one common local collar and original regulator. Counter487/LB321; Joint17/Merge16 unchanged.
+
+lc_observable_cost_2026_12_21:
+  status: ESTABLISHED finite moving-static observable feasibility equivalence; native transfer UNDETERMINED
+  evidence: explorations/conditional-build/lc-observable-cost-2026-12-21.md
+  next_condition: Native B488 inverse/convergence; further LC application requires an owned unresolved fixed-flow quotient and certified feasibility.
+  scope: SPECULATIVE finite comparator; counter488,Merge17/24,Joint17/24,LB321 unchanged.

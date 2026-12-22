@@ -1,0 +1,41 @@
+{
+  "id": "lc-observable-cost-2026-12-21",
+  "outcome": "ESTABLISHED",
+  "check_count": 26,
+  "checks": [
+    "initial covariance strictly positive",
+    "transport covariance equation",
+    "individual fixed cost 0",
+    "individual fixed cost 1",
+    "cross covariance need not be fixed",
+    "moving form conservation",
+    "positive averaged covariance",
+    "averaged stationarity",
+    "observability of stacked views",
+    "hidden flow exact",
+    "quotient intertwining",
+    "quotient time intertwining",
+    "positive extension",
+    "hidden moving form conservation",
+    "hidden growth preserves fixed visible cost",
+    "no static full positive covariance",
+    "static full candidates singular",
+    "invisible invariant kernel",
+    "single-view observability via derivatives",
+    "finite-time observation injective",
+    "finite-time left inverse reconstructs evolution",
+    "duplicate views incompatible costs",
+    "pair observable",
+    "fixed combination not observable",
+    "wrong full-state averaging detected",
+    "owned natural pair present"
+  ],
+  "coverage": "Exact finite transport, covariance extension, observability and countercontrols. Averaging theorem is a written finite-dimensional proof. Native fixed-lambda quotient and feasibility are not computed.",
+  "dependencies": {
+    "lab/process/lc-observable-cost-preregistration-2026-12-21.json": "65e366f30779dd1e9d29d787c503bf8efc30d015927561ea01848b0e54bb0252",
+    "lab/process/lc-connection-merge-certificates.json": "a892768090d40fba99ba690191ff40ee5a37fa04ea2a9267ecfa5810bc997dfb",
+    "explorations/conditional-build/lc-moving-merge-2026-12-21.md": "3de8bee8a30e7aa160709cb2ba2d66536fcba401b3b4a235d19110a4293cbb29",
+    "explorations/conditional-build/lc-merge-family-2026-12-21.md": "68fe2e64d719833768beb7d1a24477c2b2ae88ed2d275d44677cac9de8b0aba7"
+  },
+  "probe_sha256": "1bdce687a2c4cb61b04bd08bb59f116e604a4605c783168bbd095efbcdf587b2"
+}

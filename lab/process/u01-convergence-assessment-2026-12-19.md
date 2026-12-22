@@ -431,3 +431,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B486 update
 
 [Tensor-family tangent lift](../../explorations/conditional-build/d2-tensor-lift-2026-12-21.md): ESTABLISHED at the finite equivariant scope. This closes the named bridge from B482 response estimates to B457 nonlinear data, outside finite frequency exceptions. A fixed common domain and raw normalization are retained; additional frequency cost is polynomial over the character norm. It does not close the metric-output inverse or actual coupled convergence. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter487/LB321; Joint17/Merge16 unchanged. LC487 Positive-Merge due next.
+
+### December21 LC487 update
+
+[Observable transport classification](../../explorations/conditional-build/lc-observable-cost-2026-12-21.md) completes the due LC slot without native U01 closure. Eight obligations unchanged; zero additions/closures. Merge17/24,Joint17/24; counter488 and LB321 unchanged. U03 deferred,E1 unspent/not ready. B488 resumes native output inverse or nonstationary inversion with B486 tangent lift available.

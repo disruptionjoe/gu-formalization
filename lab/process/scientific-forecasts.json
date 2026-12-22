@@ -2202,6 +2202,20 @@
       "test_granularity": "one finite native trace-pencil and actual tangent-field identification",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-observable-cost-2026-12-21",
+      "source": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-observable-cost-2026-12-21"
+      ],
+      "recorded_expected_delta": "Is moving positive conserved transport with each original view cost fixed equivalent to a static positive covariance on the fixed-flow observable quotient?",
+      "recorded_actual_delta": "ESTABLISHED moving fixed-cost positive transport iff static positive covariance feasibility on the fixed-flow observable quotient. Native amplitude classification and physical adapter remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one finite observable transport equivalence and exact countercontrols",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3495,6 +3509,12 @@
       "description": "Does the native W196 homogeneous ODE family lift into the derivative of the existing nonlinear auxiliary-data map, with only rational/polynomial additional frequency cost?",
       "reported_attempt_ids": [
         "d2-tensor-lift-2026-12-21"
+      ]
+    },
+    "lc-observable-cost-2026-12-21": {
+      "description": "Is moving positive conserved transport with each original view cost fixed equivalent to a static positive covariance on the fixed-flow observable quotient?",
+      "reported_attempt_ids": [
+        "lc-observable-cost-2026-12-21"
       ]
     }
   },
@@ -13798,6 +13818,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B446/B457 native zero-matter constant-eta sufficiently-small-h system, rho-normal surface and B482 real W196 family on a common local collar and fixed ordinary regulator."
+      }
+    },
+    {
+      "id": "lc-observable-cost-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-observable-cost-2026-12-21",
+      "attempt_id": "lc-observable-cost-2026-12-21",
+      "source": "lab/process/lc-observable-cost-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T03:33:58.804680+00:00",
+      "registered_at": "2026-12-22T03:33:58.804680+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0728,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "statement": "Is moving positive conserved transport with each original view cost fixed equivalent to a static positive covariance on the fixed-flow observable quotient?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.18
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Is moving positive conserved transport with each original view cost fixed equivalent to a static positive covariance on the fixed-flow observable quotient?",
+        "provenance": {
+          "type": "Readiness-informed by hand observability/compact averaging argument before exact controls. Published423996a3f before controls.",
+          "ref": "lab/process/lc-observable-cost-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE finite constant complex generator, fixed surjective view maps and positive view covariances; application to unchanged L_lambda=-iN-lambda C and qpm."
       }
     }
   ],

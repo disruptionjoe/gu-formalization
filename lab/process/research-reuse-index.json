@@ -14526,6 +14526,44 @@
           "owner_ref": "explorations/conditional-build/d2-tensor-lift-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-observable-cost-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "tested_statement": "ESTABLISHED moving fixed-cost positive transport iff static positive covariance feasibility on the fixed-flow observable quotient. Native amplitude classification and physical adapter remain UNDETERMINED.",
+      "signature": {
+        "object": "lc-observable-cost",
+        "carrier": "Finite complex flow with fixed surjective views and observable quotient",
+        "convention": "Covariance compression, C1 moving conserved forms, fixed individual costs without fixed cross terms",
+        "class": "SPECULATIVE finite constant complex generator, fixed surjective view maps and positive view covariances; application to unchanged L_lambda=-iN-lambda C and qpm.",
+        "premises": [
+          "lc-moving-merge-2026-12-21",
+          "lc-merge-family-2026-12-21",
+          "lc-merge-view-descent-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-observable-cost-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_observable_cost_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Finite fixed-generator observable quotient, separate fixed view costs, static representative by positive averaging; no native amplitude calculation.",
+      "owner_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Exact fixed-lambda quotient feasibility for unresolved amplitudes or native action-owned adapter",
+          "owner_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
