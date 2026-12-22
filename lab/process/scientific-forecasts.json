@@ -2216,6 +2216,20 @@
       "test_granularity": "one finite observable transport equivalence and exact countercontrols",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-radial-edge-2026-12-21",
+      "source": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-radial-edge-2026-12-21"
+      ],
+      "recorded_expected_delta": "What are the exact radial support endpoints and edge profiles of the native fixed-ball period weights?",
+      "recorded_actual_delta": "ESTABLISHED exact native radial support endpoints, two boundary critical points and analytic delta^(9/2) edge amplitudes with explicit density-dependent leading coefficients. Native inverse and coupled convergence remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native ball critical-point and analytic edge-profile test",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3515,6 +3529,12 @@
       "description": "Is moving positive conserved transport with each original view cost fixed equivalent to a static positive covariance on the fixed-flow observable quotient?",
       "reported_attempt_ids": [
         "lc-observable-cost-2026-12-21"
+      ]
+    },
+    "d2-radial-edge-2026-12-21": {
+      "description": "What are the exact radial support endpoints and edge profiles of the native fixed-ball period weights?",
+      "reported_attempt_ids": [
+        "d2-radial-edge-2026-12-21"
       ]
     }
   },
@@ -13854,6 +13874,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE finite constant complex generator, fixed surjective view maps and positive view covariances; application to unchanged L_lambda=-iN-lambda C and qpm."
+      }
+    },
+    {
+      "id": "d2-radial-edge-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-radial-edge-2026-12-21",
+      "attempt_id": "d2-radial-edge-2026-12-21",
+      "source": "lab/process/d2-radial-edge-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T03:41:54.035613+00:00",
+      "registered_at": "2026-12-22T03:41:54.035613+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0728,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "statement": "What are the exact radial support endpoints and edge profiles of the native fixed-ball period weights?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.18
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What are the exact radial support endpoints and edge profiles of the native fixed-ball period weights?",
+        "provenance": {
+          "type": "Readiness-informed by hand Schur-complement/Lagrange-multiplier calculation before exact controls. Published 321286244 before exact controls; registry copy at closeout.",
+          "ref": "lab/process/d2-radial-edge-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "B485 original independent-entry Euclidean coordinate ball centered at diag(-1,4,9,16), sufficiently small R<1 inside the owned analytic chart; unchanged native analytic coefficient densities."
       }
     }
   ],

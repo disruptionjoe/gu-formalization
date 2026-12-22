@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 423996a3f
+revision_basis: 321286244
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: LC487 proves fixed-cost moving transport feasibility equals static covariance feasibility on the observable quotient, with no native amplitude classification. B488 resumes native radial inverse or nonstationary nonlinear inversion; B486 tangent lift is available. Eight U01 obligations,U03 deferred,E1 unspent.
+  continuation: B488 determines the original ball radial endpoints and delta^(9/2) analytic edge weights with exact leading coefficients. B489 targets actual endpoint spectral contractions or radial closure for the native inverse; B486 tangent lift remains available. Eight U01 obligations,U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40824,3 +40824,9 @@ lc_observable_cost_2026_12_21:
   evidence: explorations/conditional-build/lc-observable-cost-2026-12-21.md
   next_condition: Native B488 inverse/convergence; further LC application requires an owned unresolved fixed-flow quotient and certified feasibility.
   scope: SPECULATIVE finite comparator; counter488,Merge17/24,Joint17/24,LB321 unchanged.
+
+d2_radial_edge_2026_12_21:
+  status: ESTABLISHED native radial endpoints and edge profiles; inverse and coupled convergence UNDETERMINED
+  evidence: explorations/conditional-build/d2-radial-edge-2026-12-21.md
+  next_condition: Evaluate actual endpoint spectral contractions or close the radial system with coefficient control before claiming a sampled inverse.
+  scope: Original independent-entry ball with R<1 inside native analytic chart. Counter489/LB322; Joint17/Merge17 unchanged.

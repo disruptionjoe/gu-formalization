@@ -14564,6 +14564,44 @@
           "owner_ref": "explorations/conditional-build/lc-observable-cost-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-radial-edge-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "tested_statement": "ESTABLISHED exact native radial support endpoints, two boundary critical points and analytic delta^(9/2) edge amplitudes with explicit density-dependent leading coefficients. Native inverse and coupled convergence remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-radial-edge",
+        "carrier": "B485 ten metric coordinates and nine transverse slice coordinates",
+        "convention": "Original fixed ball and density, two radial endpoints, delta^(9/2) analytic amplitude, all contractions retained",
+        "class": "B485 original independent-entry Euclidean coordinate ball centered at diag(-1,4,9,16), sufficiently small R<1 inside the owned analytic chart; unchanged native analytic coefficient densities.",
+        "premises": [
+          "d2-radial-period-2026-12-21",
+          "d2-frequency-connection-2026-12-21",
+          "d2-tensor-lift-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-radial-edge-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_radial_edge_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Original independent-entry ball, R<1 within analytic chart, exact edge Hessians and leading density coefficient; no endpoint spectral contraction or inverse.",
+      "owner_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Actual edge spectral contractions or finite radial closure, then native inverse and nonlinear convergence",
+          "owner_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

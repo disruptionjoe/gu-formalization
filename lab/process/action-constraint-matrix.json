@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 321,
+      "runs": 322,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 488,
+    "count": 489,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10972,5 +10972,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED moving fixed-cost positive transport iff static positive covariance feasibility on the fixed-flow observable quotient. Native amplitude classification and physical adapter remain UNDETERMINED.",
     "effect": "SPECULATIVE LC classification only; no scientific matrix or ledger absorption, no original bet kill or native completion."
+  },
+  "d2_radial_edge_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-radial-edge-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED exact native radial support endpoints, two boundary critical points and analytic delta^(9/2) edge amplitudes with explicit density-dependent leading coefficients. Native inverse and coupled convergence remain UNDETERMINED.",
+    "effect": "Types the actual radial weight edges and first Euler boundary term only. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }

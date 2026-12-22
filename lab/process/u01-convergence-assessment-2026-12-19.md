@@ -435,3 +435,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC487 update
 
 [Observable transport classification](../../explorations/conditional-build/lc-observable-cost-2026-12-21.md) completes the due LC slot without native U01 closure. Eight obligations unchanged; zero additions/closures. Merge17/24,Joint17/24; counter488 and LB321 unchanged. U03 deferred,E1 unspent/not ready. B488 resumes native output inverse or nonstationary inversion with B486 tangent lift available.
+
+### December21 B488 update
+
+[Radial edge theorem](../../explorations/conditional-build/d2-radial-edge-2026-12-21.md): ESTABLISHED native endpoint geometry and analytic weight profiles. This supplies data for the missing frequency asymptotics but no endpoint response minor or inverse. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter489/LB322; Joint17/Merge17 unchanged. B489 continues native inverse/convergence.
