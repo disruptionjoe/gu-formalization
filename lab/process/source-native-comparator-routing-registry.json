@@ -1370,6 +1370,10 @@
     {
       "path": "explorations/conditional-build/d2-longitudinal-metric-2026-12-21.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
     }
   ],
   "supplemental_context_notes": [

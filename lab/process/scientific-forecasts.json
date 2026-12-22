@@ -2034,6 +2034,20 @@
       "test_granularity": "one exact full mixed coordinate-curvature calculation with forty coefficients and independent controls",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-quantum-fields-2026-12-21",
+      "source": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-quantum-fields-2026-12-21"
+      ],
+      "recorded_expected_delta": "Do the fixed smoothed quantum fields satisfy their smeared force equations for all states in the invariant Hamiltonian form domain?",
+      "recorded_actual_delta": "ESTABLISHED smeared quantum field equations on the full invariant energy form domain, with strongly continuous Weyl action and form-valued cubic force. Quantum local current/endpoint and native transfer remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one fixed-model all-Q quantum field/domain test, zero new variants",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3255,6 +3269,12 @@
       "description": "What is the full leading-h original metric residual of the exact longitudinal connection lift, including the six spatial test rows?",
       "reported_attempt_ids": [
         "d2-longitudinal-metric-2026-12-21"
+      ]
+    },
+    "lc-quantum-fields-2026-12-21": {
+      "description": "Do the fixed smoothed quantum fields satisfy their smeared force equations for all states in the invariant Hamiltonian form domain?",
+      "reported_attempt_ids": [
+        "lc-quantum-fields-2026-12-21"
       ]
     }
   },
@@ -13126,6 +13146,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2 small-h germ, basic eta, original coordinate fibre metric at y=diag(-1,4,9,16), homogeneous temporal coefficient tests, four longitudinal inputs and all ten metric rows."
+      }
+    },
+    {
+      "id": "lc-quantum-fields-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-quantum-fields-2026-12-21",
+      "attempt_id": "lc-quantum-fields-2026-12-21",
+      "source": "lab/process/lc-quantum-fields-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T01:15:20.256235+00:00",
+      "registered_at": "2026-12-22T01:15:20.256235+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1202,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "statement": "Do the fixed smoothed quantum fields satisfy their smeared force equations for all states in the invariant Hamiltonian form domain?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.75,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.24
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Do the fixed smoothed quantum fields satisfy their smeared force equations for all states in the invariant Hamiltonian form domain?",
+        "provenance": {
+          "type": "Readiness-informed by fixed quartic polynomial and inherited form bounds; independent review identified Q-strong-continuity as a required seam; no exact controls run. Published7ffc06924 before controls; registry copy at closeout.",
+          "ref": "lab/process/lc-quantum-fields-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE fixed LC455/459 strict-cone full Fock/Gaussian Hamiltonian on normalized Haar T2, unchanged S,C,V and Q=D(K^.5) intersect D((V+96)^.5); real finite-Fourier smearings."
       }
     }
   ],

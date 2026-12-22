@@ -1,0 +1,51 @@
+{
+  "id": "lc-quantum-fields-2026-12-21",
+  "checks": [
+    "fixed Wick translation coefficient 0",
+    "fixed Wick translation coefficient 1",
+    "fixed Wick translation coefficient 2",
+    "fixed Wick translation coefficient 3",
+    "fixed Wick translation coefficient 4",
+    "Wick force includes subtraction",
+    "square lower bound",
+    "quartic weight bound SOS",
+    "momentum phase free shift 0",
+    "momentum phase free shift 1",
+    "momentum phase free shift 2",
+    "coordinate free shift",
+    "cubic Young remainder",
+    "quadratic Young remainder",
+    "linear Young remainder",
+    "Young quadratic factors positive",
+    "Schwartz oscillator q equation 0",
+    "Schwartz oscillator p equation 0",
+    "Schwartz CCR 0",
+    "Schwartz oscillator q equation 1",
+    "Schwartz oscillator p equation 1",
+    "Schwartz CCR 1",
+    "Schwartz oscillator q equation 2",
+    "Schwartz oscillator p equation 2",
+    "Schwartz CCR 2",
+    "quantum mean need not close classically",
+    "bounded Weyl mixed identity",
+    "conjugated form derivative sign",
+    "opposite commutator sign rejected",
+    "finite unitary expectation differential"
+  ],
+  "check_count": 30,
+  "weyl_potential_coefficients": [
+    "3*C**2/4 - 3*C*x**2/2 + x**4/4",
+    "-g*(-3*C*x + x**3)",
+    "3*g**2*(-C + x**2)/2",
+    "-g**3*x",
+    "g**4/4"
+  ],
+  "producer_sha256": "c3a2918fbcf7993fb93ea7d1c52030874eea85ddb90d25c1ff09f80d66393f90",
+  "dependencies": {
+    "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md": "82e024d955ac3549508400e4ca7876a37a74c5ceb7ec97f9cf006cabcdc54b71",
+    "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md": "af96593d68978f074f2b7f83e2c2b9aa56aa2d2fc50e323f7a10c2b228871ac8",
+    "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md": "f3dc5c45fedb07b8d248afbf7b43ff5d1e389a808c13ddcc4e4ced2e5b07713a",
+    "lab/process/lc-quantum-fields-preregistration-2026-12-21.json": "643baa7d14e3abd465ca866a64914947c4ee225e6869e790cc99ba59eff660bd"
+  },
+  "scope": "Exact polynomial/oscillator/Weyl controls only. Infinite-mode full-Q domain and limit follow from the independently reviewed analytic proof; no operator core or local current inferred."
+}

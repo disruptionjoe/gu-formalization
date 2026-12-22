@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 7d576274c
+revision_basis: 7ffc06924
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: "B474 evaluates the longitudinal lift metric residual: lapse drives three spatial rows at leading h. Next native work must construct compensation using actual lower terms and a domain; eight U01 obligations remain. E1 unspent, U03 deferred; LC475 takes precedence."
+  continuation: LC475 establishes fixed-comparator quantum field equations on its full form domain. B476 resumes native spatial/connection compensation for the B474 lapse residual; eight U01 obligations remain. E1 unspent, U03 deferred.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40746,3 +40746,9 @@ d2_longitudinal_metric_2026_12_21:
   evidence: explorations/conditional-build/d2-longitudinal-metric-2026-12-21.md
   next_condition: Construct the spatial or connection compensation with actual lower terms and an admissible common domain.
   scope: Native leading-h coefficient at fixed point and temporal frequency. Counter475/LB312, both bets15/24 unchanged.
+
+lc_quantum_fields_2026_12_21:
+  status: ESTABLISHED full-Q quantum field equations; local current/endpoint and native transfer UNDETERMINED
+  evidence: explorations/conditional-build/lc-quantum-fields-2026-12-21.md
+  next_condition: B476 native compensation; future LC requires specified quantum composite-current/endpoint domains.
+  scope: SPECULATIVE unchanged scalar interaction; finite-Fourier smearings, force as form. Counter476; Joint16/24, Merge15/24, LB312 unchanged.

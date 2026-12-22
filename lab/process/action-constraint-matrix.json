@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 475,
+    "count": 476,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10894,5 +10894,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED full leading-h 10-by-4 native metric coefficient: lapse input leaves three nonzero diagonal spatial residuals. Exact connection lift does not automatically close metric equations; coupled compensation and L1/L2 remain UNDETERMINED.",
     "effect": "Exact leading original metric residual evaluated; three nonzero spatial coefficients require compensation. Full coupled existence and propagation remain open. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "lc_quantum_fields_2026_12_21": {
+    "evidence": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED smeared quantum field equations on the full invariant energy form domain, with strongly continuous Weyl action and form-valued cubic force. Quantum local current/endpoint and native transfer remain UNDETERMINED.",
+    "effect": "SPECULATIVE fixed scalar comparator; no scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap or priority change. Eight U01 obligations unchanged."
   }
 }

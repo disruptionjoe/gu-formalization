@@ -383,3 +383,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B474 update
 
 [Longitudinal metric residual](../../explorations/conditional-build/d2-longitudinal-metric-2026-12-21.md): full 10-by-4 leading-h coefficient computed at the existing point/frequency. Three diagonal spatial rows respond to the lapse input; all other37 entries vanish only in this test. The natural connection family needs metric/connection compensation. Eight open, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter475/LB312, both bets15/24; LC475 retains precedence.
+
+### December21 LC475 cadence update
+
+[Fixed quantum field equations](../../explorations/conditional-build/lc-quantum-fields-2026-12-21.md) close a comparator field/domain seam, not native L1/L2. Eight obligations unchanged, zero additions/closures. E1 unspent/not ready; U03 deferred. Counter476, Joint16/24, Merge15/24, LB312 unchanged. B476 returns to compensating the native B474 lapse residual.

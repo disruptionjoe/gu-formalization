@@ -14035,6 +14035,44 @@
           "owner_ref": "explorations/conditional-build/d2-longitudinal-metric-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-quantum-fields-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "tested_statement": "ESTABLISHED smeared quantum field equations on the full invariant energy form domain, with strongly continuous Weyl action and form-valued cubic force. Quantum local current/endpoint and native transfer remain UNDETERMINED.",
+      "signature": {
+        "object": "lc-quantum-fields",
+        "carrier": "Full scalar Fock energy form domain Q",
+        "convention": "Normalized Haar T2, fixed S,C and Wick potential, Weyl form identities",
+        "class": "SPECULATIVE fixed LC455/459 strict-cone full Fock/Gaussian Hamiltonian on normalized Haar T2, unchanged S,C,V and Q=D(K^.5) intersect D((V+96)^.5); real finite-Fourier smearings.",
+        "premises": [
+          "explorations/conditional-build/lc-smoothed-witness-2026-12-21.md",
+          "explorations/conditional-build/lc-smoothed-limit-2026-12-21.md",
+          "explorations/conditional-build/lc-smoothed-flow-2026-12-21.md"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-quantum-fields-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_quantum_fields_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "All quantum Hamiltonian form-domain states, real finite-Fourier smearings and force as bounded form; no unbounded operator-core, local current or native transfer.",
+      "owner_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantum local composite-current/endpoint domains and separate native transfer",
+          "owner_ref": "explorations/conditional-build/lc-quantum-fields-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
