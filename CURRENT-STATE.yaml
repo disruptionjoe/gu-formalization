@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 984b3682e
+revision_basis: c002f2e99
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B472 establishes uniform formal spatial-six invertibility on the actual common connection domain. B473 must construct actual all-ten-row coupled solutions or a controlled inverse; coefficient ranks alone do not propagate the remaining rows. Eight U01 obligations remain; E1 unspent, U03 deferred; LC475 next.
+  continuation: B473 gives the exact arbitrary-time longitudinal connection lift with zero reduced image forcing. B474 targets its original metric residual and spatial coupling; no all-ten-row solution or boundary law is inferred. Eight U01 obligations remain; E1 unspent, U03 follow-ups deferred; LC475 next.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40734,3 +40734,9 @@ d2_shrinking_normal_2026_12_21:
   evidence: explorations/conditional-build/d2-shrinking-normal-2026-12-21.md
   next_condition: Actual same-domain coupled evolution or inverse with remaining metric rows and fibre-face terms retained.
   scope: Uniform small h and R on B456 common domain; no physical regulator. Counter473, LB310, bets15/15 unchanged.
+
+d2_longitudinal_lift_2026_12_21:
+  status: ESTABLISHED exact longitudinal connection lift; original metric residual UNDETERMINED
+  evidence: explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md
+  next_condition: Evaluate the original metric residual and spatial coupling of this exact response, retaining fibre faces.
+  scope: Arbitrary analytic homogeneous longitudinal tangent at eta, native small-h branch. Counter474/LB311, both bets15/24 unchanged.

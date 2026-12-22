@@ -13951,6 +13951,47 @@
           "owner_ref": "explorations/conditional-build/d2-shrinking-normal-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-longitudinal-lift-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "tested_statement": "ESTABLISHED exact arbitrary-time longitudinal connection response, reduced image forcing cancellation and retained original metric boundary identity. Actual all-ten-row coupled realization and L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-longitudinal-lift",
+        "carrier": "Ten real basic metric amplitudes and full native connection coefficient carrier",
+        "convention": "Original density, natural local spin lift and primitive weak pairing with all faces retained",
+        "class": "Native zero-matter D2 small-h own-wedge invariant branch, homogeneous flat lapse/shift metric family, local oriented spin lift, fixed original fibre regulator; linearized response at eta and full native weak boundary terms.",
+        "premises": [
+          "source-action-homogeneous-analytic-vacuum-2026-11-25",
+          "wedge-shiab-dynamics-2026-11-27",
+          "d2-temporal-response-2026-12-21",
+          "d2-kernel-lower-2026-12-16",
+          "d2-field-coordinate-2026-12-13",
+          "d2-primitive-blocks-2026-12-12"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-longitudinal-lift-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_longitudinal_lift_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Arbitrary analytic homogeneous lapse/shift variation; actual connection response, original metric/boundary residual not assumed zero.",
+      "owner_ref": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain actual coupled evolution or inverse, all remaining metric rows and fibre-face terms",
+          "owner_ref": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

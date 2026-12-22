@@ -375,3 +375,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B472 update
 
 [Shrinking-domain formal coefficient](../../explorations/conditional-build/d2-shrinking-normal-2026-12-21.md): the uniform small-h/small-radius estimate includes the native face term and intersects the existing actual common harmonic domain. This closes the coefficient/domain compatibility seam, not a full U01 obligation. Eight full obligations remain, zero additions/closures. Actual coupled inverse, all-ten-row nonlinear realization and full preservation remain open. E1 unspent/not ready; U03 follow-ups deferred. Counter473/LB310, both bets15/24; LC475 next.
+
+### December21 B473 update
+
+[Exact longitudinal lift](../../explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md): arbitrary analytic lapse/shift metric variations have a local native connection response in the algebraic normal kernel; the reduced image forcing vanishes. A finite flat-metric connection family and exact mixed boundary identity support the result. The original metric residual remains uncomputed, so no full obligation closes. Eight open, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter474/LB311, both bets15/24; LC475 next.

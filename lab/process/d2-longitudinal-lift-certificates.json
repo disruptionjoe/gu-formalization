@@ -1,0 +1,46 @@
+{
+  "outcome": "ESTABLISHED",
+  "basis_revision": "5f48b40a92c2300442013a3106ef91c33caaf230",
+  "metric_determinant": "-N^2",
+  "connection_column": [
+    "N_prime/N",
+    "b1_prime-b1*N_prime/N",
+    "b2_prime-b2*N_prime/N",
+    "b3_prime-b3*N_prime/N"
+  ],
+  "boundary_control": "-1/30",
+  "checks": [
+    "flat lapse shift metric",
+    "Lorentz determinant",
+    "connection is Jacobian transport",
+    "only temporal connection matrix",
+    "only column zero",
+    "lapse connection entry",
+    "shift connection entries",
+    "curvature zero",
+    "natural fibre derivative sign",
+    "wrong fibre sign rejected",
+    "full tangent affine shear factorization",
+    "unit shear determinant",
+    "dt-only response 0",
+    "nilpotent coframe shear 0",
+    "dt-only response 1",
+    "nilpotent coframe shear 1",
+    "dt-only response 2",
+    "nilpotent coframe shear 2",
+    "dt-only response 3",
+    "nilpotent coframe shear 3",
+    "connection homogeneous control",
+    "mixed boundary Green sign",
+    "discarded face fails",
+    "reversed Green sign fails"
+  ],
+  "check_count": 24,
+  "dependencies": {
+    "explorations/conditional-build/source-action-homogeneous-analytic-vacuum-2026-11-25.md": "5ed2c3d264500bfb7e801a31c33dfef8eb179ae1f5a628d08a231c29275f17e9",
+    "explorations/conditional-build/wedge-shiab-dynamics-2026-11-27.md": "702d50332f0608e500d042c16d101bb4f5ea6d27b6eb6675598a4f022b2b8200",
+    "explorations/conditional-build/d2-temporal-response-2026-12-21.md": "60c58e434345193c8b4bc57c2d2181e1c691ef337bd1a5c7551f46a80906deec",
+    "lab/process/d2-longitudinal-lift-preregistration-2026-12-21.json": "3a1697f2c7ac423e30c98e3ca4c25d5c52d3b1bc05208a4fa9f00a20e8e68cdc"
+  },
+  "probe_sha256": "af1c0b036646918f5ae99acc7cac7bbdb81293a6c8e69bb5e0752568ae5148ab"
+}

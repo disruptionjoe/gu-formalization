@@ -2006,6 +2006,20 @@
       "test_granularity": "one exact center matrix with independent curvature implementation and uniform native face/domain proof",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-longitudinal-lift-2026-12-21",
+      "source": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-longitudinal-lift-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does native affine transport give an exact arbitrary-time longitudinal metric-to-connection response wholly in the normal kernel, and what original metric/boundary residual remains?",
+      "recorded_actual_delta": "ESTABLISHED exact arbitrary-time longitudinal connection response, reduced image forcing cancellation and retained original metric boundary identity. Actual all-ten-row coupled realization and L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one nonlinear flat-metric transport, arbitrary-time differential response and exact mixed boundary identity",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3215,6 +3229,12 @@
       "description": "Does the full formal fourth-normal spatial-six coefficient remain nonsingular uniformly on the shrinking ordinary balls of the existing native common harmonic domain?",
       "reported_attempt_ids": [
         "d2-shrinking-normal-2026-12-21"
+      ]
+    },
+    "d2-longitudinal-lift-2026-12-21": {
+      "description": "Does native affine transport give an exact arbitrary-time longitudinal metric-to-connection response wholly in the normal kernel, and what original metric/boundary residual remains?",
+      "reported_attempt_ids": [
+        "d2-longitudinal-lift-2026-12-21"
       ]
     }
   },
@@ -13014,6 +13034,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native D2 zero-matter small-h branch, basic eta, spatially homogeneous p(t), dt conormal, y0=diag(-1,4,9,16), fixed ordinary coordinate-ball class and original density; formal coefficient only."
+      }
+    },
+    {
+      "id": "d2-longitudinal-lift-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-longitudinal-lift-2026-12-21",
+      "attempt_id": "d2-longitudinal-lift-2026-12-21",
+      "source": "lab/process/d2-longitudinal-lift-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T00:46:26.986815+00:00",
+      "registered_at": "2026-12-22T00:46:26.986815+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1742,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-longitudinal-lift-2026-12-21.md",
+      "statement": "Does native affine transport give an exact arbitrary-time longitudinal metric-to-connection response wholly in the normal kernel, and what original metric/boundary residual remains?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.01,
+          "UNDETERMINED": 0.29
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does native affine transport give an exact arbitrary-time longitudinal metric-to-connection response wholly in the normal kernel, and what original metric/boundary residual remains?",
+        "provenance": {
+          "type": "Readiness-informed by full affine invariance and B454 point shear identities; arbitrary-time cancellation and mixed Green identity not yet independently checked. Published c002f2e99 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-longitudinal-lift-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2 small-h own-wedge invariant branch, homogeneous flat lapse/shift metric family, local oriented spin lift, fixed original fibre regulator; linearized response at eta and full native weak boundary terms."
       }
     }
   ],
