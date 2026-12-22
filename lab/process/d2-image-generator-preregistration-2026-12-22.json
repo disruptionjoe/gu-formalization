@@ -1,0 +1,36 @@
+{
+  "id": "d2-image-generator-2026-12-22",
+  "registered_at": "2026-12-22T06:53:13.495982+00:00",
+  "basis_revision": "32c41a96ca29abd1b94da17eab08bef9684a3d19",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can the full native image-generator frequency coefficients and reconstructed kernel be evaluated with certified errors on the actual stationary background?",
+  "class_covered": "Native zero-matter D2 Hom_SO3(W196,Ereal), B498 rational dilation frame at rho1; full B497 stationary background.",
+  "criteria": {
+    "ESTABLISHED": "Full-domain callable hA0,hA1,hA2 and kernel reconstruction with rigorous true-background errors; full W196 seed control and exact approximate descriptor residual; nonvacuous enclosure of at least one nonconstant frequency coefficient.",
+    "RULED OUT": "Exact failed bridge or assembly identity, not native nonexistence.",
+    "UNDETERMINED": "Unresolved error bound or operator typing."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.7,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.28
+  },
+  "forecast_disclosure": "Readiness-informed by native owner formulas and independent read-only review before new exact controls.",
+  "selection": "B501 native L1/L2 descriptor continuation; LC503 next.",
+  "fixed_test": "Fixed r0=P(n)^2 I on full W196; h=hmax/2 from B500. Form q0=-C^-1 Pi L r and q1=-C^-1 Pi P(dt)r, then all normalized image coefficients. Actual residual plus background error tightens kernel enclosure. Begin Picard0/Neumann1 and increase only approximation accuracy if required, up to Picard2/Neumann3 for recorded seed. An approximation is not a zero-background or leading-order result; retain its full error. General tolerance interface may iterate beyond recording cap. Exact native descriptor reconstruction and real/equivariant image checks; no seed-span restriction.",
+  "reuse": [
+    "d2-frequency-connection-2026-12-21",
+    "d2-tensor-response-2026-12-21",
+    "d2-label-transport-2026-12-21",
+    "d2-background-oracle-2026-12-21",
+    "d2-kernel-inverse-2026-12-22"
+  ],
+  "cap_grouped_controls": 55,
+  "limits": [
+    "No original regulated metric-output inverse or nonlinear coupled convergence.",
+    "Approximate backgrounds and inverses only with explicit errors for the true operator.",
+    "No U03 followup, cap, grade, SOURCE or physical-choice change."
+  ],
+  "kill_condition": "A failed assembly does not establish native stationary or coupled solution nonexistence."
+}
