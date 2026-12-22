@@ -1,0 +1,42 @@
+{
+  "id": "d2-nonlinear-mixing-2026-12-21",
+  "outcome": "UNDETERMINED",
+  "check_count": 25,
+  "checks": [
+    "native full connection polarization retains order",
+    "mixed derivative has no half factor",
+    "diagonal polarization is twice quadratic source",
+    "omitting sandwich term fails",
+    "native direct metric mixed derivative",
+    "direct metric self coefficient",
+    "all background positions retained",
+    "Hodge mass variation retained",
+    "direct metric source has no derivative of background",
+    "direct source has no cubic mixed degree-two term without background",
+    "chain derivative includes forced and direct terms",
+    "omitting forced connection response changes chain derivative",
+    "mixed forced equation sign",
+    "native h and volume normalization",
+    "omitting h fails",
+    "omitting volume fails",
+    "right inverse first derivative",
+    "data-space and output-space preconditioners have distinct domains",
+    "first variation has neighboring harmonics",
+    "output derivative annihilates zero channel",
+    "field zero channel need not vanish",
+    "higher variation is not nearest-neighbor",
+    "finite exact projected correction",
+    "finite correction preserves first tangent",
+    "finite invertibility need not give uniform neighborhood"
+  ],
+  "scope": "Exact ordered algebra and finite inference controls, not numerical native integrated response or nonlinear convergence certification",
+  "dependencies": {
+    "lab/process/d2-nonlinear-mixing-preregistration-2026-12-21.json": "7107f40b66a8f306881161a40cb7cf1d3c2bf01ef6d60e66c20c3306520328b4",
+    "explorations/conditional-build/d2-quadratic-source-2026-12-21.md": "c636c96f622e7a4a291010d26102f895ad23f61783e4144635754be07983cf0f",
+    "explorations/conditional-build/d2-metric-quadratic-2026-12-21.md": "f11e25271f5b7db800c8e49cdd7bc51d79b064e7d9c6db710a319748b3ce5e5f",
+    "explorations/conditional-build/d2-nonlinear-domain-2026-12-21.md": "d6fb3bff2ad86cd22219e0369b9587851cb9389c38e49be395c20074de229ef0",
+    "explorations/conditional-build/d2-quantitative-harmonics-2026-12-21.md": "42b9441f975535415ea1c786daea04ad30ab9ec0b4355f8947d6838a35964047",
+    "explorations/conditional-build/d2-linear-domain-2026-12-21.md": "f7a099f1630df2a8af7c79799c5d712b14ce8e433286232183dde61a5ba31db3",
+    "tests/program-focus/d2_nonlinear_mixing_probe.py": "9377cf43013f7c87770bbe48f19955a00d1967fc1d381b3950eb521009dbfeca"
+  }
+}

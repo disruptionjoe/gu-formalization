@@ -407,3 +407,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B480 update
 
 [Native infinite-harmonic linear domain](../../explorations/conditional-build/d2-linear-domain-2026-12-21.md) completes the finite-Fourier right inverse on a Gaussian analytic scale, including full metric forcing. Actual linear fields satisfy all ten metric rows and delta boundary source zero. Nonlinear integrability and actual nonlinear zero-source admission remain UNDETERMINED. Eight open, zero additions/full closures; U03 deferred,E1 unspent/not ready. Counter481/LB316; both bets16/24 unchanged. B481 returns to nonlinear realization; LC483 precedence retained.
+
+### December21 B481 update
+
+[Native nonlinear mixing](../../explorations/conditional-build/d2-nonlinear-mixing-2026-12-21.md): uniform convergence UNDETERMINED. Actual nonlinear connection families solve each finite projected metric problem exactly, but no common nonzero amplitude interval or control of the omitted tail is proved. The full mixed derivative includes both forced connection response and direct metric variation; neither alone decides convergence. Eight open, zero additions/full closures; U03 deferred,E1 unspent/not ready. Counter482/LB317; both bets16/24 unchanged. Next requires a nonstationary inverse or alternative coupled analytic theorem; LC483 precedence retained.

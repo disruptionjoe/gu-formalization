@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 01f3f6166
+revision_basis: 546ef9eab
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B480 completes actual infinite-harmonic native coupled linear solutions with zero linearized boundary source. Next is nonlinear integrability or a derived preserved trace domain; no nonlinear boundary law established. Eight U01 obligations remain,U03 deferred,E1 unspent; B481 next.
+  continuation: B481 leaves nonlinear convergence UNDETERMINED; full native mixed response and exact finite projected nonlinear families are typed. Next requires nonstationary inverse estimates or an alternative actual coupled theorem, not another finite cutoff. Eight U01 obligations remain,U03 deferred,E1 unspent; B482 next,LC483 precedence unchanged.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40782,3 +40782,9 @@ d2_linear_domain_2026_12_21:
   evidence: explorations/conditional-build/d2-linear-domain-2026-12-21.md
   next_condition: Establish nonlinear coupled existence/preservation with compatible estimates; no further weighted-linear variants needed.
   scope: Same small-h fixed-regulator zero-matter system, zero-mean ultrarapid periodic metric and connection data. Counter481/LB316; both bets16/24 unchanged.
+
+d2_nonlinear_mixing_2026_12_21:
+  status: UNDETERMINED uniform nonlinear correction; exact mixed response and finite projected nonlinear families identified
+  evidence: explorations/conditional-build/d2-nonlinear-mixing-2026-12-21.md
+  next_condition: Prove a full nonstationary right-inverse estimate on a nonlinear-compatible scale or an alternative actual coupled analytic theorem.
+  scope: Same fixed small-h zero-matter constant-eta regulator and clock; no uniform amplitude interval or tail control. Counter482/LB317; both bets16/24 unchanged.

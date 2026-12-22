@@ -2118,6 +2118,20 @@
       "test_granularity": "one native infinite-harmonic coupled linear completion with full metric forcing and exact scale controls",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-nonlinear-mixing-2026-12-21",
+      "source": "explorations/conditional-build/d2-nonlinear-mixing-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-nonlinear-mixing-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the full native nonstationary metric-response derivative admit a frequency-uniform correction estimate or exact cancellation sufficient for nonlinear coupled convergence?",
+      "recorded_actual_delta": "UNDETERMINED uniform native nonlinear correction; full mixed response identified and each finite projected metric problem has actual nonlinear connection solutions, with no uniform cutoff limit.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native nonlinear correction estimate attempt; exact mixed derivative and finite projected analytic controls",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3375,6 +3389,12 @@
       "description": "Does the owned native finite-harmonic coupled correction extend to a controlled infinite-harmonic actual linear solution/trace class with zero linearized boundary source?",
       "reported_attempt_ids": [
         "d2-linear-domain-2026-12-21"
+      ]
+    },
+    "d2-nonlinear-mixing-2026-12-21": {
+      "description": "Does the full native nonstationary metric-response derivative admit a frequency-uniform correction estimate or exact cancellation sufficient for nonlinear coupled convergence?",
+      "reported_attempt_ids": [
+        "d2-nonlinear-mixing-2026-12-21"
       ]
     }
   },
@@ -13462,6 +13482,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Same native zero-matter constant-eta small-h branch, one fixed ordinary regulator and real clock, zero-mean ultrarapid Fourier basic metric variations and auxiliary connection data, full original metric row."
+      }
+    },
+    {
+      "id": "d2-nonlinear-mixing-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-nonlinear-mixing-2026-12-21",
+      "attempt_id": "d2-nonlinear-mixing-2026-12-21",
+      "source": "lab/process/d2-nonlinear-mixing-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T02:17:59.977176+00:00",
+      "registered_at": "2026-12-22T02:17:59.977176+00:00",
+      "actual_outcome": "UNDETERMINED",
+      "brier_score": 0.105,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-nonlinear-mixing-2026-12-21.md",
+      "statement": "Does the full native nonstationary metric-response derivative admit a frequency-uniform correction estimate or exact cancellation sufficient for nonlinear coupled convergence?",
+      "forecast": {
+        "predicted_outcome": "UNDETERMINED",
+        "probabilities": {
+          "ESTABLISHED": 0.2,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.75
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the full native nonstationary metric-response derivative admit a frequency-uniform correction estimate or exact cancellation sufficient for nonlinear coupled convergence?",
+        "provenance": {
+          "type": "Readiness-informed: stationary inverse and nonlinear connection map owned, nonstationary inverse not owned. Published 546ef9eab before execution; registry copy at closeout.",
+          "ref": "lab/process/d2-nonlinear-mixing-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "B457 zero-matter constant-eta fixed small-h nonlinear connection solution map, same ordinary regulator, real clock and B480 auxiliary right inverse."
       }
     }
   ],
