@@ -1,0 +1,33 @@
+{
+  "id": "d2-regulator-balance-2026-12-21",
+  "registered_at": "2026-12-22T01:44:45.619549+00:00",
+  "basis_revision": "30cd4169ca7a85ecd5a098d3ad4e8c90d7560250",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "What exact boundary-defect source drives the four temporal original metric rows on connection solutions, and when do those rows propagate?",
+  "class_covered": "Native zero-matter D2, original base-only-IBP metric row and fixed compact fibre regulator; spatially homogeneous g(t) and fields for the propagation specialization.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate original-row boundary source, homogeneous propagation criterion and exact source on owned actual linear counterfields.",
+    "RULED OUT": "No native or physical kill sought.",
+    "UNDETERMINED": "Naturality, row convention or boundary source cannot be authenticated."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.85,
+    "RULED OUT": 0.01,
+    "UNDETERMINED": 0.14
+  },
+  "forecast_disclosure": "Verification-informed: readiness derivation of integrated identity and ODE already available; prospective exact controls and independent acceptance remain.",
+  "fixed_test": "Reuse local naturality and theta_T from owners. Derive fixed-regulator balance without double-subtracting geometric face terms; extract B_nu=Eab partial_nu gab-2partial_a(Eab gbnu). Derive homogeneous four-row ODE after six spatial rows vanish; check coordinate offdiagonal factors and apply B470 actual linear transient witnesses. No new boundaryzero law adopted, no full current cohomology or Legendre calculation.",
+  "cap_grouped_controls": 40,
+  "search_cap": "One flat family, no new boundary law or alternate action.",
+  "selection": "B478/LB314; Joint16/24, Merge15/24 unchanged; LC479 next.",
+  "reuse": [
+    "dilation-local-identity-2026-12-03",
+    "boundary-phase-space-2026-12-03",
+    "wedge-shiab-action-recheck-2026-11-27",
+    "d2-longitudinal-lift-2026-12-21",
+    "d2-partial-propagation-2026-12-21",
+    "d2-compatible-traces-2026-12-21"
+  ],
+  "kill_condition": "No native route kill or domain existence. Conditional boundary source criterion only; actual B470 fields used solely at linearized scope."
+}
