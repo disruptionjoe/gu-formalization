@@ -1,0 +1,38 @@
+{
+  "id": "d2-mixed-tensor-2026-12-21",
+  "registered_at": "2026-12-22T04:48:05.230305+00:00",
+  "basis_revision": "2e2afaa2602aa9f1f87d6dac7986f3ff417b1438",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Can an explicit native coupled tangent and its full mixed metric response be realized by a finite forced tensor descriptor on the same nonlinear map?",
+  "class_covered": "B457 zero-matter constant-eta small-h D2 analytic map, B482 W196 family and W196 tensor W196, same ordinary regulator and compatible clock.",
+  "criteria": {
+    "ESTABLISHED": "Independent extra native P\u00b2 image, explicit coupled tangent, forced finite tensor descriptor matching the complete Hessian and original metric readout on one common domain.",
+    "RULED OUT": "Exact failure of the declared finite realization.",
+    "UNDETERMINED": "Missing image independence, naturality, trace, weak-output or common-domain bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.65,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.33
+  },
+  "forecast_disclosure": "Readiness-informed by written tensor-product/forced-trace proposal and read-only specialist review before new exact controls.",
+  "selection": "B493 ordinary B; LB-CLASS U01 nonlinear-response prerequisite; LC495 precedence retained.",
+  "fixed_test": "At B454 point and normal, keep B482 ten labels and scan lexicographically all196 grade-one labels for first P\u00b2 image outside their span. Remove its output using Qraw at \u03bd=i\u03c9. Derive complete W tensor W forced descriptor, zero mixed image trace but generally nonzero kernel trace, Kronecker source evolution, original H_gT Z+B2 and input-frequency normalization. At most45 grouped exact controls; no full native coefficient census.",
+  "reuse": [
+    "d2-image-values-2026-12-21",
+    "d2-nonlinear-domain-2026-12-21",
+    "d2-nonlinear-mixing-2026-12-21",
+    "d2-tensor-response-2026-12-21",
+    "d2-tensor-lift-2026-12-21",
+    "d2-harmonic-inverse-2026-12-21"
+  ],
+  "cap_grouped_controls": 45,
+  "limits": [
+    "No uniform preconditioned Hessian or nonstationary inverse asserted",
+    "No nonlinear convergence or full U01 closure",
+    "No tuned numerical coupling or new regulator",
+    "No native huge coefficient assembly claimed"
+  ],
+  "kill_condition": "Finite tensor realization alone does not establish nonlinear convergence; no general exclusion follows from failure."
+}
