@@ -13783,6 +13783,45 @@
           "owner_ref": "explorations/conditional-build/d2-null-span-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-integrated-normal-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "tested_statement": "ESTABLISHED ordinary-ball integrated leading formal fourth-normal rank six and fixed-radius small-h persistence; Frobenius quadratic cancellation. Actual coupled inverse and L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-integrated-normal",
+        "carrier": "Ten real basic metric amplitudes and full native connection coefficient carrier",
+        "convention": "Original density, formal normal Schur order, unscaled symmetric fibre coordinates",
+        "class": "Native zero-matter D2 stationary small-h branch, eta section, base conormal dt, ordinary ball in ten independent symmetric y coordinates centered at eta. Formal normal Schur coefficient only, not an actual inverse.",
+        "premises": [
+          "d2-fourth-normal-2026-12-16",
+          "d2-normal-transfer-2026-12-17",
+          "d2-fibre-moment-2026-12-13",
+          "d2-common-harmonics-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-integrated-normal-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_integrated_normal_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Small ordinary coordinate ball first, then sufficiently small h at fixed radius. Original density retained; formal coefficient only. Frobenius leading cancellation is not an all-order exclusion.",
+      "owner_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain actual coupled evolution or inverse, all remaining metric rows and fibre-face terms",
+          "owner_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

@@ -359,3 +359,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B468 update
 
 [Full real null-seed family](../../explorations/conditional-build/d2-null-span-2026-12-21.md): uniform definite source derivative closes the exact affine shortcut for the entire inherited three-dimensional real bank. It does not exclude corrected nonlinear coupled families or decide full L1/L2. Eight full obligations remain, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter469/LB307, bets15/14 unchanged. Next actual nonlinear coupled realization; no further mixture variants in this closed bank.
+
+### December21 B469 update
+
+[Integrated formal fourth-normal coefficient](../../explorations/conditional-build/d2-integrated-normal-2026-12-21.md): six-spatial-metric block survives ordinary coordinate-ball integration and fixed-radius small-h limit, with original density and formal face terms retained. Shape control cancels the quadratic term. Actual same-domain inverse, metric evolution and four-row preservation remain open. Eight full obligations remain, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter470/LB308, bets15/14 unchanged; LC471 next.

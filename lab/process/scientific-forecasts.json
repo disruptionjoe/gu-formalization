@@ -1950,6 +1950,20 @@
       "test_granularity": "one full real quadratic-form computation with uniform actual C1 ODE transfer",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-integrated-normal-2026-12-21",
+      "source": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-integrated-normal-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does the full leading formal fourth-normal metric coefficient survive fibre integration on the existing small ordinary coordinate-ball class with a nonsingular six-spatial-metric block?",
+      "recorded_actual_delta": "ESTABLISHED ordinary-ball integrated leading formal fourth-normal rank six and fixed-radius small-h persistence; Frobenius quadratic cancellation. Actual coupled inverse and L1/L2 UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one full ten-component integrated Taylor matrix with fixed shape control and formal asymptotic transfer",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3135,6 +3149,12 @@
       "description": "Does the full real inherited three-dimensional seed span have a uniformly nonzero actual rescaled quadratic-source derivative, excluding every nonzero straight-line continuation in this family?",
       "reported_attempt_ids": [
         "d2-null-span-2026-12-21"
+      ]
+    },
+    "d2-integrated-normal-2026-12-21": {
+      "description": "Does the full leading formal fourth-normal metric coefficient survive fibre integration on the existing small ordinary coordinate-ball class with a nonsingular six-spatial-metric block?",
+      "reported_attempt_ids": [
+        "d2-integrated-normal-2026-12-21"
       ]
     }
   },
@@ -12790,6 +12810,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Actual native homogeneous small-h linearized connection solutions at exponent1, initial image in real span(r3,r4,r5), full kernel reconstruction and normal variable s=h tau. Not all native tangents or coupled solutions."
+      }
+    },
+    {
+      "id": "d2-integrated-normal-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-integrated-normal-2026-12-21",
+      "attempt_id": "d2-integrated-normal-2026-12-21",
+      "source": "lab/process/d2-integrated-normal-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-21T23:58:09.235322+00:00",
+      "registered_at": "2026-12-21T23:58:09.235322+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.215,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+      "statement": "Does the full leading formal fourth-normal metric coefficient survive fibre integration on the existing small ordinary coordinate-ball class with a nonsingular six-spatial-metric block?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.3
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does the full leading formal fourth-normal metric coefficient survive fibre integration on the existing small ordinary coordinate-ball class with a nonsingular six-spatial-metric block?",
+        "provenance": {
+          "type": "Readiness-informed by owned H=-B/8 and formal S4 leading term; averaged quadratic matrix not computed. Published 009e44458 before computation; registry copy at closeout.",
+          "ref": "lab/process/d2-integrated-normal-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2 stationary small-h branch, eta section, base conormal dt, ordinary ball in ten independent symmetric y coordinates centered at eta. Formal normal Schur coefficient only, not an actual inverse."
       }
     }
   ],

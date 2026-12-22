@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 307,
+      "runs": 308,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 469,
+    "count": 470,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10858,5 +10858,11 @@
     "tier": "T1",
     "actual_delta": "ESTABLISHED definite source-derivative form and uniform actual small-h transfer; RULED OUT exact affine continuation on the inherited real three-dimensional null-seed family only.",
     "effect": "Every nonzero real mixture in the fixed three-seed family develops source; affine shortcut closed, nonlinear correction and integrated metric preservation remain open. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "d2_integrated_normal_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED ordinary-ball integrated leading formal fourth-normal rank six and fixed-radius small-h persistence; Frobenius quadratic cancellation. Actual coupled inverse and L1/L2 UNDETERMINED.",
+    "effect": "Integrated formal evolving-metric coefficient prerequisite only; no actual inverse, CK-domain compatibility, full coupled existence or propagation. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }
