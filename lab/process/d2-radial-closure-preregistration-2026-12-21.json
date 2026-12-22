@@ -1,0 +1,36 @@
+{
+  "id": "d2-radial-closure-2026-12-21",
+  "registered_at": "2026-12-22T04:11:22.729049+00:00",
+  "basis_revision": "1cf439adfca714b7fde5537c09eabda47c19dff3",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "Does the original native radial response admit a finite entire-vector frequency realization with rational coefficients bounded at infinity?",
+  "class_covered": "B482/B485 W196 zero-matter D2 stationary linear response at fixed sufficiently small nonzero h, original full weak output on the B488 ordinary coordinate ball, 0<R<1 inside the analytic coefficient chart.",
+  "criteria": {
+    "ESTABLISHED": "Authenticate relative algebraic-period regularity, contour recovery, finite normalized moment closure, and entire-vector bounded-rational realization; verify separately any component bounded-index consequence.",
+    "RULED OUT": "Exact native contradiction to this realization.",
+    "UNDETERMINED": "Missing period, contour, normalization or closure bridge."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.6,
+    "RULED OUT": 0.05,
+    "UNDETERMINED": 0.35
+  },
+  "forecast_disclosure": "Readiness-informed by hand closure identities and read-only specialist candidate review; before exact controls. Component theorem checked in the primary source during readiness.",
+  "selection": "B490 ordinary B, LB-CLASS U01 inverse prerequisite. Native period structure supplies a route beyond B485 generic holonomicity; LC491 follows.",
+  "fixed_test": "Use a regular-singular relative-period module and rational Fuchsian gauge, retain endpoint monodromy on a fixed Pochhammer contour, normalize H=Psi(lambda s)Psi(lambda)^-1 before tensoring, close rational moments by two derivative identities, clear finite lambda poles, and retain the external right system. Test planted omissions and rational closure symbolically.",
+  "reuse": [
+    "d2-radial-period-2026-12-21",
+    "d2-radial-edge-2026-12-21",
+    "d2-frequency-connection-2026-12-21",
+    "d2-tensor-response-2026-12-21",
+    "d2-tensor-lift-2026-12-21"
+  ],
+  "cap_grouped_controls": 50,
+  "limits": [
+    "No harmonic zero avoidance or sampled inverse",
+    "No nonlinear convergence or full L1/L2 closure",
+    "No finite-h spectral reality, physical state, SOURCE, class-C or cap change"
+  ],
+  "kill_condition": "A bounded finite realization and bounded index alone do not prove a harmonic lower bound or nonlinear convergence."
+}
