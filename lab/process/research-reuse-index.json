@@ -14327,6 +14327,46 @@
           "owner_ref": "explorations/conditional-build/d2-nonlinear-mixing-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-tensor-response-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "tested_statement": "ESTABLISHED finite W196 tensor-label native ODE realization of the complete ten-row metric response, including initial singular normal jets; nonlinear inverse remains UNDETERMINED.",
+      "signature": {
+        "object": "d2-tensor-response",
+        "carrier": "Hom_SO3(W196,E_real) clock ODE and ten distinct grade-one labels at fixed basic eta",
+        "convention": "Full ambient Clifford tensor injection, exact kernel inverse and label/orbit lower terms; original metric row with singular normal derivative retained",
+        "class": "Zero-matter constant-eta sufficiently-small-h D2 branch, one clock, local W196-equivariant real connection families, ten fixed B454 labels and one ordinary regulator.",
+        "premises": [
+          "d2-clock-source-2026-12-21",
+          "d2-clock-compatibility-2026-12-21",
+          "d2-clock-analytic-2026-12-20",
+          "d2-temporal-response-2026-12-21",
+          "d2-nonlinear-mixing-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-tensor-response-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_tensor_response_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Same native zero-matter constant-eta linear equation, W196 tensor family and ten distinct labels; actual integrated rank ten and forward estimate, nonlinear inverse open.",
+      "owner_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Lower singular-value estimate for the actual ODE/output response and a nonstationary nonlinear right inverse",
+          "owner_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

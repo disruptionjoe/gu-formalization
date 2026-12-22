@@ -2132,6 +2132,20 @@
       "test_granularity": "one native nonlinear correction estimate attempt; exact mixed derivative and finite projected analytic controls",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-tensor-response-2026-12-21",
+      "source": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-tensor-response-2026-12-21"
+      ],
+      "recorded_expected_delta": "Can one lawful finite W196 tensor-label clock ODE realize the complete native ten-row response, including the singular normal-jet contribution?",
+      "recorded_actual_delta": "ESTABLISHED finite W196 tensor-label native ODE realization of the complete ten-row metric response, including initial singular normal jets; nonlinear inverse remains UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native finite ODE response realization with tensor naturality, first-jet transfer and inherited minor controls",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3395,6 +3409,12 @@
       "description": "Does the full native nonstationary metric-response derivative admit a frequency-uniform correction estimate or exact cancellation sufficient for nonlinear coupled convergence?",
       "reported_attempt_ids": [
         "d2-nonlinear-mixing-2026-12-21"
+      ]
+    },
+    "d2-tensor-response-2026-12-21": {
+      "description": "Can one lawful finite W196 tensor-label clock ODE realize the complete native ten-row response, including the singular normal-jet contribution?",
+      "reported_attempt_ids": [
+        "d2-tensor-response-2026-12-21"
       ]
     }
   },
@@ -13518,6 +13538,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B457 zero-matter constant-eta fixed small-h nonlinear connection solution map, same ordinary regulator, real clock and B480 auxiliary right inverse."
+      }
+    },
+    {
+      "id": "d2-tensor-response-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-tensor-response-2026-12-21",
+      "attempt_id": "d2-tensor-response-2026-12-21",
+      "source": "lab/process/d2-tensor-response-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T02:29:26.306487+00:00",
+      "registered_at": "2026-12-22T02:29:26.306487+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.2318,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-tensor-response-2026-12-21.md",
+      "statement": "Can one lawful finite W196 tensor-label clock ODE realize the complete native ten-row response, including the singular normal-jet contribution?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.65,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.33
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can one lawful finite W196 tensor-label clock ODE realize the complete native ten-row response, including the singular normal-jet contribution?",
+        "provenance": {
+          "type": "Readiness-informed by B436 tensor ODE and independent W196 construction review; transfer not yet certified. Published 968deee42 before execution; registry copy at closeout.",
+          "ref": "lab/process/d2-tensor-response-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Zero-matter constant-eta sufficiently-small-h D2 branch, one clock, local W196-equivariant real connection families, ten fixed B454 labels and one ordinary regulator."
       }
     }
   ],
