@@ -14602,6 +14602,45 @@
           "owner_ref": "explorations/conditional-build/d2-radial-edge-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-frequency-clusters-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md",
+      "tested_statement": "ESTABLISHED analytic normalized K0 limit with spectrum contained in plus/minus 2sqrt2, and actual small-h spectral clustering retaining all lower terms. Endpoint visibility, inverse and coupled convergence remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-frequency-clusters",
+        "carrier": "B482 W196 native normal-image coefficient family",
+        "convention": "Full lower descriptor, diag(h I_flag,I_complement) similarity, z=lambda sqrt(rho) normalization",
+        "class": "B482/B484 W196 native real connection family, fixed principal flag and transported frames at rho=1, full geometric/label/frame terms and own-wedge Tstar(h), sufficiently small nonzero h.",
+        "premises": [
+          "d2-frequency-connection-2026-12-21",
+          "d2-tensor-response-2026-12-21",
+          "d2-clock-analytic-2026-12-20",
+          "d2-right-multiplier-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-frequency-clusters-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_frequency_clusters_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Actual B484 K0(h), h-independent flag, analytic similarity normalization, native all-covector polynomial; no finite-h reality or endpoint inverse.",
+      "owner_ref": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Native endpoint mode visibility and noncancellation, then quantitative inverse and nonlinear convergence",
+          "owner_ref": "explorations/conditional-build/d2-frequency-clusters-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

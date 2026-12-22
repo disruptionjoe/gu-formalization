@@ -439,3 +439,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B488 update
 
 [Radial edge theorem](../../explorations/conditional-build/d2-radial-edge-2026-12-21.md): ESTABLISHED native endpoint geometry and analytic weight profiles. This supplies data for the missing frequency asymptotics but no endpoint response minor or inverse. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter489/LB322; Joint17/Merge17 unchanged. B489 continues native inverse/convergence.
+
+### December21 B489 update
+
+[Native frequency clusters](../../explorations/conditional-build/d2-frequency-clusters-2026-12-21.md): ESTABLISHED full-lower limiting spectrum and actual small-h spectral clustering. This constrains the missing endpoint asymptotics, but does not prove output visibility, a response inverse or nonlinear convergence. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter490/LB323; Joint17/Merge17 unchanged. B490 continues native inverse/convergence; LC491 next due.
