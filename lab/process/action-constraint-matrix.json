@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 499,
+    "count": 500,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -11038,5 +11038,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED executable geometric lower action on the full native W196 equivariant map domain, retaining fixed-label and dilation transport. Full descriptor inverse and fixed-regulator nonlinear estimate remain UNDETERMINED.",
     "effect": "Supplies the full geometric lower map action and equivariant closure, not an inverted descriptor or nonlinear estimate. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "lc_fixed_feasibility_2026_12_22": {
+    "evidence": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED fixed-cost positive covariance feasibility exactly at zero amplitude. RULED OUT fixed-cost positive transport for every nonzero real amplitude in the owned frozen class; native transfer and original bet remain UNDETERMINED.",
+    "effect": "SPECULATIVE LC classification only; no scientific matrix or ledger absorption, no original bet kill or native completion."
   }
 }

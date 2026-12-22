@@ -479,3 +479,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B498 update
 
 [Full tensor-label transport](../../explorations/conditional-build/d2-label-transport-2026-12-21.md): executable geometric lower map action and equivariant closure in the owned dilation frame, with exact inherited-column regression. This closes the field-transport implementation prerequisite; full descriptor inversion and fixed-regulator nonlinear convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter499/LB330; Joint18/Merge18 unchanged. LC499 is due next.
+
+### December22 LC499 update
+
+[Fixed-cost feasibility](../../explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md) closes the due frozen-comparator test: positive conserved transport with original view costs exists exactly at zero amplitude. No native U01 obligation closes; eight unchanged, zero additions/closures. Counter500,Merge19/24,Joint18/24,LB330 unchanged. U03 deferred,E1 unspent/not ready. B500 resumes controlled kernel/image assembly with B497/B498.

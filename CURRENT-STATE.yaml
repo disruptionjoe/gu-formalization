@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: aeade144f
+revision_basis: 872bbf298
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B498 supplies the full native tensor-label geometric lower action in the owned dilation frame. LC499 is due; next ordinary B assembles controlled kernel/image blocks using B497 background bounds. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
+  continuation: LC499 closes fixed-cost positive transport for nonzero amplitudes of the frozen merge flow; zero remains feasible. B500 resumes native controlled kernel/image assembly using B498 transport and B497 background bounds. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40890,3 +40890,9 @@ d2_label_transport_2026_12_21:
   evidence: explorations/conditional-build/d2-label-transport-2026-12-21.md
   next_condition: Assemble and control the actual kernel/image descriptor using full label transport and the certified stationary background.
   scope: Hom_SO3(W196,Ereal), fixed-label derivatives and clock-dilation frame; no full U01 closure. Counter499/LB330; Joint18/Merge18 unchanged.
+
+lc_fixed_feasibility_2026_12_22:
+  status: ESTABLISHED fixed-cost feasibility iff zero amplitude; nonzero frozen route RULED OUT, native transfer UNDETERMINED
+  evidence: explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md
+  next_condition: B500 native controlled kernel/image assembly; further Merge work needs a specified admitted-state or native adapter, not amplitude or norm variants.
+  scope: SPECULATIVE frozen coefficient comparator; counter500,Merge19/24,Joint18/24,LB330 unchanged. No original bet kill.

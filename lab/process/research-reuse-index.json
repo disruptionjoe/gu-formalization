@@ -14993,6 +14993,50 @@
           "owner_ref": "explorations/conditional-build/d2-label-transport-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-fixed-feasibility-2026-12-22",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "tested_statement": "ESTABLISHED fixed-cost positive covariance feasibility exactly at zero amplitude. RULED OUT fixed-cost positive transport for every nonzero real amplitude in the owned frozen class; native transfer and original bet remain UNDETERMINED.",
+      "signature": {
+        "object": "lc-fixed-feasibility",
+        "carrier": "Owned six-S128 coefficient flow and original two views",
+        "convention": "Exact full even-Clifford algebra, all real fixed amplitudes, original view costs",
+        "class": "SPECULATIVE frozen L_lambda=-iN6-lambda C4(T45) on six complex S128 coordinates with original qpm=(f,a+/-b) and supplied unit minimum-quotient costs; every real lambda, no action-owned invariant domain presumed.",
+        "premises": [
+          "lc-fixed-flow-2026-12-21",
+          "lc-observable-cost-2026-12-21",
+          "lc-moving-merge-2026-12-21",
+          "lc-merge-family-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "certificate_refs": [
+        "lab/process/lc-fixed-feasibility-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_fixed_feasibility_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "superseded_by": null,
+      "scope_note": "Owned six-S128 frozen generator: feasibility iff lambda0; off-axis quartic spectrum survives exceptional quotient. No physical or original-bet kill.",
+      "owner_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "exclusions": [
+        {
+          "statement": "Positive conserved fixed-cost transport at every nonzero real amplitude of the declared frozen flow",
+          "owner_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Exact positive covariance feasibility on the classified fixed-feasibility quotients or native action-owned adapter",
+          "owner_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md"
+        }
+      ]
     }
   ]
 }

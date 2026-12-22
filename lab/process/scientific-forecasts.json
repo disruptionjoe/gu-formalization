@@ -2370,6 +2370,20 @@
       "test_granularity": "one full native tensor-label transport assembly",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-fixed-feasibility-2026-12-22",
+      "source": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-fixed-feasibility-2026-12-22"
+      ],
+      "recorded_expected_delta": "Which real fixed amplitudes admit a positive conserved covariance on the owned observable quotient with the unchanged original unit view costs?",
+      "recorded_actual_delta": "ESTABLISHED fixed-cost positive covariance feasibility exactly at zero amplitude. RULED OUT fixed-cost positive transport for every nonzero real amplitude in the owned frozen class; native transfer and original bet remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one exact fixed-feasibility observability classification",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3735,6 +3749,12 @@
       "description": "Does the full native W196 map action in the owned dilation frame retain all label and frame derivatives and preserve the equivariant real carrier?",
       "reported_attempt_ids": [
         "d2-label-transport-2026-12-21"
+      ]
+    },
+    "lc-fixed-feasibility-2026-12-22": {
+      "description": "Which real fixed amplitudes admit a positive conserved covariance on the owned observable quotient with the unchanged original unit view costs?",
+      "reported_attempt_ids": [
+        "lc-fixed-feasibility-2026-12-22"
       ]
     }
   },
@@ -14470,6 +14490,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2 geometric connection operator on Hom_SO3(W196,Ereal) at rho1, same rational frame and B484 dilation transport."
+      }
+    },
+    {
+      "id": "lc-fixed-feasibility-2026-12-22",
+      "kind": "prospective",
+      "requirement": "lc-fixed-feasibility-2026-12-22",
+      "attempt_id": "lc-fixed-feasibility-2026-12-22",
+      "source": "lab/process/lc-fixed-feasibility-preregistration-2026-12-22.json",
+      "recorded_at": "2026-12-22T06:06:58.676713+00:00",
+      "registered_at": "2026-12-22T06:06:58.676713+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.365,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-fixed-feasibility-2026-12-22.md",
+      "statement": "Which real fixed amplitudes admit a positive conserved covariance on the owned observable quotient with the unchanged original unit view costs?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.55,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Which real fixed amplitudes admit a positive conserved covariance on the owned observable quotient with the unchanged original unit view costs?",
+        "provenance": {
+          "type": "Readiness-informed by owned quotient and explicit matrices before new spectral or covariance computation. Published872bbf298 before controls.",
+          "ref": "lab/process/lc-fixed-feasibility-preregistration-2026-12-22.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE frozen L_lambda=-iN6-lambda C4(T45) on six complex S128 coordinates with original qpm=(f,a+/-b) and supplied unit minimum-quotient costs; every real lambda, no action-owned invariant domain presumed."
       }
     }
   ],
