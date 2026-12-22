@@ -2258,6 +2258,20 @@
       "test_granularity": "one native radial finite-realization test",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "lc-fixed-flow-2026-12-21",
+      "source": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "lc-fixed-flow-2026-12-21"
+      ],
+      "recorded_expected_delta": "What is the exact permanently invisible subspace and minimal observable quotient for each real fixed amplitude of the owned six-S128 flow?",
+      "recorded_actual_delta": "ESTABLISHED all-real-amplitude observable quotient dimensions:512 at zero,704 at plus/minus2,768 otherwise; exact invariant invisible kernels and finite jet decoders. Positive-cost feasibility and native transfer remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one exact fixed-flow observability classification",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3575,6 +3589,12 @@
       "description": "Does the original native radial response admit a finite entire-vector frequency realization with rational coefficients bounded at infinity?",
       "reported_attempt_ids": [
         "d2-radial-closure-2026-12-21"
+      ]
+    },
+    "lc-fixed-flow-2026-12-21": {
+      "description": "What is the exact permanently invisible subspace and minimal observable quotient for each real fixed amplitude of the owned six-S128 flow?",
+      "reported_attempt_ids": [
+        "lc-fixed-flow-2026-12-21"
       ]
     }
   },
@@ -14022,6 +14042,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "B482/B485 W196 zero-matter D2 stationary linear response at fixed sufficiently small nonzero h, original full weak output on the B488 ordinary coordinate ball, 0<R<1 inside the analytic coefficient chart."
+      }
+    },
+    {
+      "id": "lc-fixed-flow-2026-12-21",
+      "kind": "prospective",
+      "requirement": "lc-fixed-flow-2026-12-21",
+      "attempt_id": "lc-fixed-flow-2026-12-21",
+      "source": "lab/process/lc-fixed-flow-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T04:20:11.766037+00:00",
+      "registered_at": "2026-12-22T04:20:11.766037+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.0728,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "statement": "What is the exact permanently invisible subspace and minimal observable quotient for each real fixed amplitude of the owned six-S128 flow?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.8,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.18
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "What is the exact permanently invisible subspace and minimal observable quotient for each real fixed amplitude of the owned six-S128 flow?",
+        "provenance": {
+          "type": "Readiness-informed by hand row elimination and read-only specialist inspection of the owned matrices, before exact controls. Published3a06290d4 before controls.",
+          "ref": "lab/process/lc-fixed-flow-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "SPECULATIVE frozen L_lambda=-iN6-lambda C4(T45) on six complex S128 coordinates with original qpm=(f,a+/-b) and supplied unit minimum-quotient costs; every real lambda, no action-owned invariant domain presumed."
       }
     }
   ],

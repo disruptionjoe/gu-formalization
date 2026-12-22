@@ -447,3 +447,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B490 update
 
 [Native radial closure](../../explorations/conditional-build/d2-radial-closure-2026-12-21.md): ESTABLISHED finite bounded rational frequency realization and component bounded index for the original full response. The B485 analytic prerequisite is closed, but a sampled inverse, nonstationary inverse and nonlinear convergence remain open. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter491/LB324; Joint17/Merge17 unchanged. LC491 due now; next B tests harmonic avoidance and the native inverse.
+
+### December21 LC491 update
+
+[Fixed-flow quotient classification](../../explorations/conditional-build/lc-fixed-flow-2026-12-21.md) completes the due LC slot without native U01 closure. Eight obligations unchanged, zero additions/closures. Merge18/24,Joint17/24; counter492,LB324 unchanged. U03 deferred,E1 unspent/not ready. B492 resumes native harmonic avoidance/inverse; B490 finite bounded realization is available.

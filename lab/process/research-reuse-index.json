@@ -14681,6 +14681,45 @@
           "owner_ref": "explorations/conditional-build/d2-radial-closure-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "lc-fixed-flow-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "tested_statement": "ESTABLISHED all-real-amplitude observable quotient dimensions:512 at zero,704 at plus/minus2,768 otherwise; exact invariant invisible kernels and finite jet decoders. Positive-cost feasibility and native transfer remain UNDETERMINED.",
+      "signature": {
+        "object": "lc-fixed-flow",
+        "carrier": "Owned six-S128 coefficient flow and original two views",
+        "convention": "Exact complex Clifford rows, real fixed amplitude, three-derivative observation jet",
+        "class": "SPECULATIVE frozen L_lambda=-iN6-lambda C4(T45) on six complex S128 coordinates with original qpm=(f,a+/-b) and supplied unit minimum-quotient costs; every real lambda, no action-owned invariant domain presumed.",
+        "premises": [
+          "lc-connection-merge-2026-12-17",
+          "lc-merge-view-descent-2026-12-21",
+          "lc-observable-cost-2026-12-21",
+          "lc-moving-merge-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/lc-fixed-flow-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/lc_fixed_flow_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Owned six-S128 fixed generator, exact amplitudes0 and plus/minus2, unchanged original views; covariance feasibility remains open.",
+      "owner_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Exact positive covariance feasibility on the classified fixed-flow quotients or native action-owned adapter",
+          "owner_ref": "explorations/conditional-build/lc-fixed-flow-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

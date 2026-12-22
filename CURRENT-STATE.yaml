@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 3b19009f2
+revision_basis: 3a06290d4
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B490 closes the native radial finite bounded-realization gate and establishes component bounded index. Next main-lane test is quantitative harmonic avoidance and the response inverse. Eight U01 obligations,U03 deferred,E1 unspent; LC491 due now.
+  continuation: LC491 classifies the unchanged fixed-flow observable quotient:512 at zero,704 at plus/minus2,768 otherwise. B492 resumes native harmonic avoidance/inverse after B490 bounded-index result. Eight U01 obligations,U03 deferred,E1 unspent; Joint leads next LC by remaining time box.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40842,3 +40842,9 @@ d2_radial_closure_2026_12_21:
   evidence: explorations/conditional-build/d2-radial-closure-2026-12-21.md
   next_condition: Quantify zero neighborhoods and harmonic avoidance, then the sampled inverse and nonlinear analytic-loss argument.
   scope: Original B485/B488 fixed ball and full lower response at fixed small nonzero h; existential period system, not assembled coefficients. Counter491/LB324; Joint17/Merge17 unchanged.
+
+lc_fixed_flow_2026_12_21:
+  status: ESTABLISHED exact fixed-flow observable quotients; positive-cost feasibility and native transfer UNDETERMINED
+  evidence: explorations/conditional-build/lc-fixed-flow-2026-12-21.md
+  next_condition: Native B492 harmonic inverse/convergence; further LC merge work requires covariance feasibility on the classified quotient, not rank or norm variants.
+  scope: SPECULATIVE finite comparator; counter492,Merge18/24,Joint17/24,LB324 unchanged.
