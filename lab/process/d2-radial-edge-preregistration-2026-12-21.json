@@ -1,0 +1,34 @@
+{
+  "id": "d2-radial-edge-2026-12-21",
+  "registered_at": "2026-12-22T03:41:54.035613+00:00",
+  "basis_revision": "504703226678586e5da96587902e2d560848ac98",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "question": "What are the exact radial support endpoints and edge profiles of the native fixed-ball period weights?",
+  "class_covered": "B485 original independent-entry Euclidean coordinate ball centered at diag(-1,4,9,16), sufficiently small R<1 inside the owned analytic chart; unchanged native analytic coefficient densities.",
+  "criteria": {
+    "ESTABLISHED": "Exact endpoints, only two boundary critical points, analytic delta^(9/2) amplitudes and correctly normalized leading edge coefficients, with vanishing/cancellation limitations.",
+    "RULED OUT": "Exact contradiction to the proposed endpoint geometry in its declared class.",
+    "UNDETERMINED": "Missing native ball or weight typing named once."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.8,
+    "RULED OUT": 0.02,
+    "UNDETERMINED": 0.18
+  },
+  "forecast_disclosure": "Readiness-informed by hand Schur-complement/Lagrange-multiplier calculation before exact controls.",
+  "selection": "B488 ordinary B; LC487 completed. Target native radial weight geometry needed for frequency asymptotics, not a new regulator or generic entire-function estimate.",
+  "fixed_test": "Use d=-a+b^T C^-1 b and s=d^-1/2, boundary ||y-y*||\u00b2=R\u00b2. Solve constrained critical points using C>=4-2R and b stationarity. In exact s,b,C coordinates compute edge quadratic forms and analytic sublevel-volume expansion with nine transverse variables.",
+  "reuse": [
+    "d2-radial-period-2026-12-21",
+    "d2-frequency-connection-2026-12-21",
+    "d2-tensor-lift-2026-12-21"
+  ],
+  "cap_grouped_controls": 40,
+  "limits": [
+    "No native endpoint coefficient census or nonzero contracted response minor",
+    "No scalar exponential kernel substituted for the native matrix propagator",
+    "No harmonic inverse, nonlinear convergence, cap or priority change"
+  ],
+  "kill_condition": "An edge profile or nonzero individual density does not prove a noncancelling ten-row frequency determinant."
+}
