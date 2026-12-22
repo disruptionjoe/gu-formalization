@@ -467,3 +467,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC495 update
 
 [Nonlocal energy comparator](../../explorations/conditional-build/lc-nonlocal-energy-2026-12-21.md): ESTABLISHED on the same scalar Q, not native D2. Positive shifted-energy form measure and distributional longitudinal flux require a changed nonlocal observable; no action variant. Eight full U01 obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter496/LB327; Joint18/Merge18. B496 resumes fixed-h/fixed-regulator native mixing control.
+
+### December21 B496 update
+
+[Native lower-action assembly](../../explorations/conditional-build/d2-native-lower-2026-12-21.md): exact geometric actions on the eleven real seeds are now executable, with a full-background interaction evaluator. The full stationary background has not been evaluated and invariant field closure is not established. The fixed-h/fixed-regulator nonlinear estimate remains UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter497/LB328; Joint18/Merge18 unchanged. B497 next.

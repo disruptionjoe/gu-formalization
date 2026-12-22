@@ -14879,6 +14879,44 @@
           "owner_ref": "explorations/conditional-build/lc-nonlocal-energy-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-native-lower-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-native-lower-2026-12-21.md",
+      "tested_statement": "ESTABLISHED exact geometric lower columns on eleven native real tensor seeds and an untruncated background-interaction evaluator. Full stationary-background evaluation, field closure and fixed-regulator nonlinear estimate remain UNDETERMINED.",
+      "signature": {
+        "object": "d2-native-lower",
+        "carrier": "W196 natural real seed fields",
+        "convention": "Fixed point with full geometric derivative; no h truncation in the supplied-background interaction evaluator",
+        "class": "D2 zero-matter connection operator; B482 natural tensor seeds at B454 point, constant-coordinate tensor labels; full interaction on a supplied native background.",
+        "premises": [
+          "d2-clock-mixing-2026-12-20",
+          "d2-tensor-response-2026-12-21",
+          "d2-mixed-tensor-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-native-lower-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-native-lower-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-native-lower-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_native_lower_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-native-lower-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-native-lower-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Full ambient Koszul and normal Hessian; actual P(n)^2 label derivatives; initial-face tangential columns; full-background interaction evaluator. No native finite-h background evaluation or closure.",
+      "owner_ref": "explorations/conditional-build/d2-native-lower-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Fixed-h fixed-regulator preconditioned mixed-response estimate and higher remainder",
+          "owner_ref": "explorations/conditional-build/d2-native-lower-2026-12-21.md"
+        }
+      ]
     }
   ]
 }
