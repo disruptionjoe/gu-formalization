@@ -13822,6 +13822,50 @@
           "owner_ref": "explorations/conditional-build/d2-integrated-normal-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-partial-propagation-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md",
+      "tested_statement": "ESTABLISHED actual linear partial-row witnesses at every finite initial jet order; RULED OUT unqualified six-spatial-row propagation of the remaining four on the B456 domain. Full nonlinear L1/L2 UNDETERMINED.",
+      "signature": {
+        "object": "d2-partial-propagation",
+        "carrier": "Ten real basic metric amplitudes and full native connection coefficient carrier",
+        "convention": "Original raw integrated metric response; explicit permutation from native S,C order to C,S; h and volume retained",
+        "class": "B456/B457 fixed sufficiently-small-positive-h constant-eta zero-matter analytic domain, off-section-centered ordinary fibre ball, original full integrated metric variation, actual finite harmonic connection tangents, metric tangent p=0.",
+        "premises": [
+          "d2-common-harmonics-2026-12-21",
+          "d2-nonlinear-domain-2026-12-21",
+          "d2-metric-initial-jets-2026-12-21",
+          "d2-integrated-normal-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T1",
+      "status_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-partial-propagation-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_partial_propagation_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "B456 common-harmonic off-section-centered domain, p=0, actual finite harmonic linear solutions. Not B469 eta-centered ball and not nonlinear propagation.",
+      "owner_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md",
+      "exclusions": [
+        {
+          "statement": "Unqualified finite-initial-jet propagation of four temporal metric residuals from original connection plus six spatial metric tangent equations on B456 broad common-harmonic domain",
+          "owner_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md"
+        }
+      ],
+      "untested_alternatives": [
+        {
+          "statement": "Same-domain actual coupled evolution or inverse, all remaining metric rows and fibre-face terms",
+          "owner_ref": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

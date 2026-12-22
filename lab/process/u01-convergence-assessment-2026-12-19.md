@@ -363,3 +363,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 B469 update
 
 [Integrated formal fourth-normal coefficient](../../explorations/conditional-build/d2-integrated-normal-2026-12-21.md): six-spatial-metric block survives ordinary coordinate-ball integration and fixed-radius small-h limit, with original density and formal face terms retained. Shape control cancels the quadratic term. Actual same-domain inverse, metric evolution and four-row preservation remain open. Eight full obligations remain, zero additions/closures; E1 unspent/not ready, U03 follow-ups deferred. Counter470/LB308, bets15/14 unchanged; LC471 next.
+
+### December21 B470 update
+
+[Partial-row propagation](../../explorations/conditional-build/d2-partial-propagation-2026-12-21.md): actual linear partial-equation witnesses exclude automatic propagation of four remaining rows from the six spatial rows on the owned B456 domain. Not a nonlinear failure or a result on B469 eta-centered balls. Eight obligations remain, zero additions/closures; E1 unspent/not ready, U03 deferred. Counter471/LB309, bets15/14 unchanged; LC471 next.

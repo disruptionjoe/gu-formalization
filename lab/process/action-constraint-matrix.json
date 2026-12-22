@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 308,
+      "runs": 309,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 470,
+    "count": 471,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -10864,5 +10864,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED ordinary-ball integrated leading formal fourth-normal rank six and fixed-radius small-h persistence; Frobenius quadratic cancellation. Actual coupled inverse and L1/L2 UNDETERMINED.",
     "effect": "Integrated formal evolving-metric coefficient prerequisite only; no actual inverse, CK-domain compatibility, full coupled existence or propagation. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "d2_partial_propagation_2026_12_21": {
+    "evidence": "explorations/conditional-build/d2-partial-propagation-2026-12-21.md",
+    "tier": "T1",
+    "actual_delta": "ESTABLISHED actual linear partial-row witnesses at every finite initial jet order; RULED OUT unqualified six-spatial-row propagation of the remaining four on the B456 domain. Full nonlinear L1/L2 UNDETERMINED.",
+    "effect": "Actual linear connection plus six spatial metric equations do not propagate the other four in the stated broad domain. No nonlinear partial-equation or physical-domain exclusion. Eight full U01 obligations remain. No scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
   }
 }
