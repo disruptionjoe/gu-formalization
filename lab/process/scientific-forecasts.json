@@ -2160,6 +2160,20 @@
       "test_granularity": "one fixed composite/domain extension test with exact near-cone sequence and domain bounds",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-frequency-connection-2026-12-21",
+      "source": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-frequency-connection-2026-12-21"
+      ],
+      "recorded_expected_delta": "Does full native affine dilation yield a rational scaled-frequency connection and finite-order differential control of the fixed ball-integrated response?",
+      "recorded_actual_delta": "ESTABLISHED full native rational scaled-frequency connection and holonomic fixed-ball integrated response, with bounded exact zero multiplicity; inverse estimates and nonlinear continuation UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native full-dilation frequency reduction and original integrated-output closure proof",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3435,6 +3449,12 @@
       "description": "Does the fixed spatially smeared cutoff energy have a continuous extension as a form on the existing full quantum energy domain Q?",
       "reported_attempt_ids": [
         "lc-quantum-current-2026-12-21"
+      ]
+    },
+    "d2-frequency-connection-2026-12-21": {
+      "description": "Does full native affine dilation yield a rational scaled-frequency connection and finite-order differential control of the fixed ball-integrated response?",
+      "reported_attempt_ids": [
+        "d2-frequency-connection-2026-12-21"
       ]
     }
   },
@@ -13630,6 +13650,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "SPECULATIVE LC455/475 strict-cone scalar on normalized Haar T2; same S,C,V,Fock space and Q; equal-time spatial f=cos z, constant control, standard free-vacuum Wick ordering."
+      }
+    },
+    {
+      "id": "d2-frequency-connection-2026-12-21",
+      "kind": "prospective",
+      "requirement": "d2-frequency-connection-2026-12-21",
+      "attempt_id": "d2-frequency-connection-2026-12-21",
+      "source": "lab/process/d2-frequency-connection-preregistration-2026-12-21.json",
+      "recorded_at": "2026-12-22T02:53:45.336528+00:00",
+      "registered_at": "2026-12-22T02:53:45.336528+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.365,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "statement": "Does full native affine dilation yield a rational scaled-frequency connection and finite-order differential control of the fixed ball-integrated response?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.55,
+          "RULED OUT": 0.05,
+          "UNDETERMINED": 0.4
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Does full native affine dilation yield a rational scaled-frequency connection and finite-order differential control of the fixed ball-integrated response?",
+        "provenance": {
+          "type": "Verification-informed by hand covariance reasoning and read-only owner audit; no exact controls run. Closure literature checked against primary Koutschan2013 Theorems1-2 and boundary discussion; not a blind discovery forecast. Published 0cea3f8a5 before exact controls; registry copy at closeout.",
+          "ref": "lab/process/d2-frequency-connection-preregistration-2026-12-21.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter constant-eta small-h D2, B482 W196 tensor-label family, all lower terms, same original weak output and fixed ordinary coordinate-ball regulator."
       }
     }
   ],

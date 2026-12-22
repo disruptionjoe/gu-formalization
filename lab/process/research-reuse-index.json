@@ -14407,6 +14407,46 @@
           "owner_ref": "explorations/conditional-build/lc-quantum-current-2026-12-21.md"
         }
       ]
+    },
+    {
+      "id": "d2-frequency-connection-2026-12-21",
+      "kind": "result",
+      "path": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "tested_statement": "ESTABLISHED full native rational scaled-frequency connection and holonomic fixed-ball integrated response, with bounded exact zero multiplicity; inverse estimates and nonlinear continuation UNDETERMINED.",
+      "signature": {
+        "object": "d2-frequency-connection",
+        "carrier": "B482 Hom_SO3(W196,E_real) and original integrated weak metric output",
+        "convention": "Full native/label/residual dilation transport, rational z=lambda sqrt(rho), fixed regulator and retained boundary contributions",
+        "class": "Native zero-matter constant-eta small-h D2, B482 W196 tensor-label family, all lower terms, same original weak output and fixed ordinary coordinate-ball regulator.",
+        "premises": [
+          "d2-tensor-response-2026-12-21",
+          "d2-clock-source-2026-12-21",
+          "d2-clock-mode-2026-12-20",
+          "d2-clock-analytic-2026-12-20",
+          "d2-quantitative-harmonics-2026-12-21"
+        ]
+      },
+      "attributed_status": "accepted_internal_T2",
+      "status_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "source_bridge_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "certificate_refs": [
+        "lab/process/d2-frequency-connection-certificates.json"
+      ],
+      "control_refs": [
+        "tests/program-focus/d2_frequency_connection_probe.py"
+      ],
+      "survivors_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "reopen_condition_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "superseded_by": null,
+      "scope_note": "Actual W196 full affine reduction and fixed algebraic ball output; existence of scalar differential relation, not computed coefficients or inverse norm.",
+      "owner_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md",
+      "exclusions": [],
+      "untested_alternatives": [
+        {
+          "statement": "Quantitative actual-frequency inverse, scalar annihilator/asymptotic output control, and nonlinear-compatible parameterization",
+          "owner_ref": "explorations/conditional-build/d2-frequency-connection-2026-12-21.md"
+        }
+      ]
     }
   ]
 }

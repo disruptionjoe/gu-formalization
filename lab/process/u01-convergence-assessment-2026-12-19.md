@@ -419,3 +419,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December21 LC483 cadence update
 
 [Quantum current domain](../../explorations/conditional-build/lc-quantum-current-2026-12-21.md) is a scalar comparator result, not a U01 bridge. Eight U01 obligations unchanged, zero additions/closures. Native frontier remains B482 full-response finite ODE and its missing inverse estimate. U03 deferred, E1 unspent/not ready. Counter484, LB318 unchanged, Joint17/24, Merge16/24.
+
+### December21 B484 update
+
+[Native frequency connection](../../explorations/conditional-build/d2-frequency-connection-2026-12-21.md): ESTABLISHED full rational scaled-frequency system and holonomic fixed-ball response; determinant zero multiplicity bounded in existence, no numerical bound computed. Quantitative inverse and nonlinear realization still open. Eight obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter485/LB319; Joint17/Merge16 unchanged. B485 continues actual response lower-control analysis.
