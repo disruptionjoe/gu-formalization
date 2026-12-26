@@ -487,3 +487,7 @@ Mandatory [Positive Merge map](../../explorations/conditional-build/lc-merge-map
 ### December22 B500 update
 
 [Certified kernel inverse](../../explorations/conditional-build/d2-kernel-inverse-2026-12-22.md): full-domain normal splitting and mass-dominant kernel inversion now have an explicit coupling interval and executable error bounds. The actual image/output inverse and nonlinear convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter501/LB331; Joint18/Merge19 unchanged. B501 next, LC503 precedence retained.
+
+### December22 B501 update
+
+[Native image generator](../../explorations/conditional-build/d2-image-generator-2026-12-22.md): actual image frequency coefficients and kernel reconstruction now have executable certified enclosures. This advances descriptor implementation; original metric-response inversion and nonlinear convergence remain UNDETERMINED. Eight full obligations unchanged, zero additions/closures. U03 deferred,E1 unspent/not ready. Counter502/LB332; Joint18/Merge19 unchanged. B502 next, LC503 precedence retained.

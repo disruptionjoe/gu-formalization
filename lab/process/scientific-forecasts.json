@@ -2398,6 +2398,20 @@
       "test_granularity": "one full native kernel inverse certificate",
       "disposition": "completed",
       "abandonment_reason": null
+    },
+    {
+      "id": "d2-image-generator-2026-12-22",
+      "source": "explorations/conditional-build/d2-image-generator-2026-12-22.md",
+      "source_commit": null,
+      "requirements": [
+        "d2-image-generator-2026-12-22"
+      ],
+      "recorded_expected_delta": "Can the full native image-generator frequency coefficients and reconstructed kernel be evaluated with certified errors on the actual stationary background?",
+      "recorded_actual_delta": "ESTABLISHED executable native image frequency coefficients and kernel reconstruction with residual-based true-background enclosures. Propagator, original output inverse and nonlinear L1/L2 remain UNDETERMINED.",
+      "forecast_status": "prospective",
+      "test_granularity": "one native image-generator enclosure",
+      "disposition": "completed",
+      "abandonment_reason": null
     }
   ],
   "requirements": {
@@ -3775,6 +3789,12 @@
       "description": "Can the actual full native kernel descriptor be inverted at certified finite coupling with explicit coefficient and truncation errors?",
       "reported_attempt_ids": [
         "d2-kernel-inverse-2026-12-22"
+      ]
+    },
+    "d2-image-generator-2026-12-22": {
+      "description": "Can the full native image-generator frequency coefficients and reconstructed kernel be evaluated with certified errors on the actual stationary background?",
+      "reported_attempt_ids": [
+        "d2-image-generator-2026-12-22"
       ]
     }
   },
@@ -14579,6 +14599,42 @@
         "provenance": {
           "type": "Readiness-informed by native owner formulas and independent read-only review before new exact controls. Published 5588d8e39 before controls; registry copy at closeout.",
           "ref": "lab/process/d2-kernel-inverse-preregistration-2026-12-22.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Native zero-matter D2 Hom_SO3(W196,Ereal), B498 rational dilation frame at rho1; full B497 stationary background."
+      }
+    },
+    {
+      "id": "d2-image-generator-2026-12-22",
+      "kind": "prospective",
+      "requirement": "d2-image-generator-2026-12-22",
+      "attempt_id": "d2-image-generator-2026-12-22",
+      "source": "lab/process/d2-image-generator-preregistration-2026-12-22.json",
+      "recorded_at": "2026-12-22T06:53:13.495982+00:00",
+      "registered_at": "2026-12-22T06:53:13.495982+00:00",
+      "actual_outcome": "ESTABLISHED",
+      "brier_score": 0.1688,
+      "score_exclusion": null,
+      "attempt_status": "completed",
+      "attempt_count_at_registration": 1,
+      "result_ref": "explorations/conditional-build/d2-image-generator-2026-12-22.md",
+      "statement": "Can the full native image-generator frequency coefficients and reconstructed kernel be evaluated with certified errors on the actual stationary background?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.7,
+          "RULED OUT": 0.02,
+          "UNDETERMINED": 0.28
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "Can the full native image-generator frequency coefficients and reconstructed kernel be evaluated with certified errors on the actual stationary background?",
+        "provenance": {
+          "type": "Readiness-informed by native owner formulas and independent read-only review before new exact controls. Published 2f4c5bb79 before controls; registry copy at closeout.",
+          "ref": "lab/process/d2-image-generator-preregistration-2026-12-22.json"
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2 Hom_SO3(W196,Ereal), B498 rational dilation frame at rho1; full B497 stationary background."

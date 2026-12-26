@@ -1,7 +1,7 @@
 schema_version: '1.0'
 repository: observerse-research-program
 branch: main
-revision_basis: 5588d8e39
+revision_basis: 2f4c5bb79
 program_focus:
   # v1 metadata: Joe Dec8 currency audit; v2 scope/order: Joe Dec8 D/E exception Go.
   # The explicit one-candidate exception below leaves other construction defaults intact.
@@ -40424,7 +40424,7 @@ u01_convergence_2026_12_19:
   exterior_and_domain: 5
   completeness: Unknown; finite inventory is not a proof of finite completion, and historical comparable counts are unavailable.
   assessment: Actual imaginary clock traces and real tensor-equivariant forced connection responses are established locally; the integrated metric equation, unrestricted L1/L2 and global domain remain UNDETERMINED.
-  continuation: B500 supplies the controlled native kernel inverse and group inverse. Next assemble actual eliminated image blocks and fixed-parameter mixed metric response; no output inverse inferred. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
+  continuation: B501 supplies certified native image-generator frequency coefficients and kernel reconstruction. Next actual propagator/original metric response; no output inverse inferred. Eight U01 obligations unchanged; U03 deferred,E1 unspent.
   checkpoint: December26 evidence checkpoint accepted by Joe direct chat2026-12-20; Joe decides E1 reachability, not an automatic stop.
   focus_update_2026_12_20:
     authority: joe_direct_chat_2026_12_20_checkpoint_focus
@@ -40902,3 +40902,9 @@ d2_kernel_inverse_2026_12_22:
   evidence: explorations/conditional-build/d2-kernel-inverse-2026-12-22.md
   next_condition: Use certified kernel and normal-image inverses in the actual eliminated image blocks and original regulated response.
   scope: Full Hom_SO3(W196,Ereal), positive rational h in explicit shared interval. Counter501/LB331; Joint18/Merge19 unchanged.
+
+d2_image_generator_2026_12_22:
+  status: ESTABLISHED actual image-generator and kernel-reconstruction enclosures; metric-output inverse and nonlinear convergence UNDETERMINED
+  evidence: explorations/conditional-build/d2-image-generator-2026-12-22.md
+  next_condition: Use the actual image coefficients in the propagator and original regulated metric response, retaining all frame and boundary terms.
+  scope: Full Hom_SO3(W196,Ereal) in the owned small-coupling interval. Counter502/LB332; Joint18/Merge19 unchanged.

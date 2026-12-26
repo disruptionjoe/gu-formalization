@@ -1474,6 +1474,10 @@
     {
       "path": "explorations/conditional-build/d2-kernel-inverse-2026-12-22.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-image-generator-2026-12-22.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
