@@ -3796,6 +3796,10 @@
       "reported_attempt_ids": [
         "d2-image-generator-2026-12-22"
       ]
+    },
+    "lc-merge-anticommutator-2026-12-30": {
+      "description": "Are the supplied exact claims (a)-(e), (g)-(i) and the algebraic part of (f) about the frozen merge pair N, C of lc-connection-merge-2026-12-17 all correct as stated, on the 48-dimensional coefficient model and, where the note scales them, on the 768-dimensional carrier?",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -14638,6 +14642,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Native zero-matter D2 Hom_SO3(W196,Ereal), B498 rational dilation frame at rho1; full B497 stationary background."
+      }
+    },
+    {
+      "id": "lc-merge-anticommutator-2026-12-30",
+      "kind": "prospective",
+      "requirement": "lc-merge-anticommutator-2026-12-30",
+      "attempt_id": "lc-merge-anticommutator-2026-12-30",
+      "source": "lab/process/lc-merge-anticommutator-preregistration-2026-12-30.json",
+      "recorded_at": "2026-12-30T21:06:07.341708+00:00",
+      "registered_at": "2026-12-30T21:06:07.341708+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Are the supplied exact claims (a)-(e), (g)-(i) and the algebraic part of (f) about the frozen merge pair N, C of lc-connection-merge-2026-12-17 all correct as stated, on the 48-dimensional coefficient model and, where the note scales them, on the 768-dimensional carrier?",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.55,
+          "RULED OUT": 0.35,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "all supplied exact claims about the frozen merge pair are correct as stated",
+        "provenance": {
+          "type": "Pre-execution judgment from owner notes and hand consistency reasoning; not GU odds",
+          "ref": "lab/process/lc-merge-anticommutator-preregistration-2026-12-30.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "Coefficient algebra of one frozen SPECULATIVE lane-C pair (natural_N, natural_C). Dimensions are coefficient dimensions, not particle or state counts. No native, physical or source claim, no positive-state or domain statement, no bet credit and no matrix-cell status follows from any outcome."
       }
     }
   ],

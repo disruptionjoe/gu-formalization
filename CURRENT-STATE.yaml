@@ -40434,6 +40434,15 @@ u01_convergence_2026_12_19:
     E1: Separate bounded follow-up remains unspent; may be attempted if actual control and existing authorization suffice. No deadline to spend it.
     checkpoint_update: Same convergence entry; report count and additions, L1/L2 outcomes, U03 if run, and evidence for or against E1 attemptability.
     limits: L3 and E2-E5 not requested for this focus window; no new cap, bet, schedule, governance or scientific status.
+  decision_2026_12_30:
+    authority: joe_direct_chat_2026_12_30_checkpoint_decision
+    evidence: lab/process/u01-convergence-assessment-2026-12-19.md
+    decision: Joe accepts the recommendation. U01 exterior retained UNDETERMINED, not RULED OUT; established local results to be written up with exact revival conditions.
+    E1: Stays unspent; no cap reset.
+    program: Not a stop of the program and not a claim that U01 is unreachable.
+    U03: Joe asks for the agent's view on a bounded allocation versus continued L1/L2; no dispatch or priority change until Joe decides.
+    bets: LC slot and both bets continue under existing rules.
+    open_obligations: 8
 
 lc_merge_visibility_2026_12_20:
   status: ESTABLISHED surjective shared F visibility of the C real-square obstruction

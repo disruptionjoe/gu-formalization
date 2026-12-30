@@ -501,3 +501,19 @@ B501 is published, not merely preregistered: [native image generator](../../expl
 **E1 remains unspent and not ready:** the required actual coupled solution/domain and current control is not established. U03's earlier bounded comparison remains as recorded; its follow-ups are deferred and it is not newly closed here. The exterior remains UNDETERMINED, not RULED OUT. My recommendation for Joe's decision is to retain that status and write up the established local results with these exact revival conditions; a further research allocation or stop remains Joe's decision, not an automatic effect of this entry.
 
 **Interruption status:** B501 validation and result publication were completed, but automatic approval review hit a usage limit during final publication attestation. Closeout resumed December27 and verified the result on main; no further scientific run is claimed during the gap. The earlier report seeing only preregistration is superseded by the verified result revision above. The [consolidated chat considerations](research-opportunity-register.md#december25-consolidated-considerations--captured-december27) are deferred capture only and do not consume a scientific slot, restart a goal or alter L1/L2/LC precedence. Counter502/LB332 and Joint18/Merge19 remain unchanged; no new scientific forecast or cap use.
+
+### December30 — Joe's checkpoint decision
+
+Authority: Joe direct chat 2026-12-30, note section 1. Basis: freshly fetched `origin/main` at `df0185b0f07961a818f7f46ba3e3209bdc33a873`. Evidence Joe used: the December27 checkpoint recovery entry above.
+
+| Item | Joe's decision or request | Disposition |
+|---|---|---|
+| U01 exterior | **Joe accepts the recommendation:** retain as UNDETERMINED, not RULED OUT, and write up the established local results with exact revival conditions | Adopted. Write-up to be published as a T3 documentary note and linked here; its scope is the agent's judgment |
+| E1 follow-up | Stays unspent. No cap reset | Adopted; no cap touched |
+| Program status | Not a stop of the program and not a claim that U01 is unreachable | Recorded |
+| U03 | Joe asks for the agent's view on a bounded U03 allocation versus continued L1/L2 work toward the propagator; he is not directing either and will decide after seeing the reasoning | View to be given with the write-up; no dispatch and no priority change until Joe decides |
+| LC slot and the two bets | Continue under existing rules | Unchanged: Merge19/24, Joint18/24, LC503 precedence |
+
+Joe's stated hope for the write-up: what is established locally (actual sector solutions, traces and matching, order-by-order nonlinear compatibility and its stated limit, the infinite-harmonic linear domain, the certified kernel inverse and image coefficients); what was ruled out along the way; the eight open obligations; and what specific evidence would justify resuming E1.
+
+No conflict with an existing rule is identified, and no Joe-only physical choice is needed to record the decision or to write the summary. Eight full U01 obligations remain open; zero closures and zero additions. K95 held; K77 control only. No SOURCE, grade, matrix or ledger verdict change. This entry consumes no scientific slot. The same note's two consider items are captured in the [opportunity register](research-opportunity-register.md#december30-capture--merge-pair-computation-for-verification-and-one-literature-lead).

@@ -258,6 +258,7 @@ Historical inventory: **170 committed report attempts**, December1–3 at `7dfd6
 |lc-fixed-feasibility-2026-12-22|1|1|UNDETERMINED|
 |d2-kernel-inverse-2026-12-22|1|1|UNDETERMINED|
 |d2-image-generator-2026-12-22|1|1|UNDETERMINED|
+|lc-merge-anticommutator-2026-12-30|0|1|UNDETERMINED|
 
 ## Forecasts
 
@@ -559,6 +560,7 @@ Historical inventory: **170 committed report attempts**, December1–3 at `7dfd6
 |lc-fixed-feasibility-2026-12-22|prospective|ESTABLISHED / 0.55|ESTABLISHED|0.365000|
 |d2-kernel-inverse-2026-12-22|prospective|ESTABLISHED / 0.75|ESTABLISHED|0.115800|
 |d2-image-generator-2026-12-22|prospective|ESTABLISHED / 0.7|ESTABLISHED|0.168800|
+|lc-merge-anticommutator-2026-12-30|prospective|ESTABLISHED / 0.55|pending|unscored|
 
 Historical qualitative expectations are backfilled and unscored. No numeric historical forecast was recovered in this bounded inventory. Replication forecasts are known-answer controls and must not be pooled with novel exploratory tests. A low replication score is not calibration of GU belief.
 
