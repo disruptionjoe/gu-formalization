@@ -1478,6 +1478,14 @@
     {
       "path": "explorations/conditional-build/d2-image-generator-2026-12-22.md",
       "classification": "INTERNAL_STRUCTURAL_ONLY"
+    },
+    {
+      "path": "explorations/conditional-build/lc-merge-anticommutator-2026-12-30.md",
+      "classification": "CONVENTIONAL_COMPARATOR"
+    },
+    {
+      "path": "lab/process/u01-local-results-writeup-2026-12-30.md",
+      "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
     }
   ],
   "supplemental_context_notes": [

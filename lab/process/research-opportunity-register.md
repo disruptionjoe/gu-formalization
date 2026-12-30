@@ -594,7 +594,7 @@ The nine supplied claims (a)–(i) are preserved verbatim in the [preregistratio
 
 Supplied reading, to accept or reject: in this frozen class the maximal autonomous quotient of the joint readout is exactly the factor on which N and C generate a compact algebra, and what is discarded is a non-compact counterpart. The supplier suggests no native, physical or particle interpretation; these are coefficient dimensions in a SPECULATIVE lane-C class.
 
-**Disposition:** one bounded exact verification, Joe-directed, T2, registered before any computation. It is verification of supplied structure in the unchanged frozen class, takes no bet credit and does not move the LC cadence. The outcome, including corrections or UNDETERMINED, will be linked here.
+**Disposition:** one bounded exact verification, Joe-directed, T2, registered before any computation. It is verification of supplied structure in the unchanged frozen class, takes no bet credit and does not move the LC cadence. **Outcome (2026-12-30):** [verification note](../../explorations/conditional-build/lc-merge-anticommutator-2026-12-30.md). Every supplied number, dimension, inclusion and polynomial is confirmed exactly. One clause of (e) is false in its natural reading and is corrected: the 128 discarded readout dimensions come from the invariant subspace W, not from the second factor, which the joint readout does not see. Under the registered criteria the all-claims question is RULED OUT on that clause; Brier .735. The offered reading is accepted in its first half and corrected in its second. No bet credit and no verdict change.
 
 ### 2. Literature lead — 3D Ising "arithmetic construction" (typed comparator only)
 

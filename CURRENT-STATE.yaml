@@ -40205,7 +40205,7 @@ prior_conditions: >-
   curvature. Do not reopen edge completion without a new second owner,
   promote algebraic BFV to physical cohomology, choose W/mirror, or infer a
   generation count.
-what_needs_joe: none
+what_needs_joe: 'Non-blocking: decide whether to give U03 a bounded allocation (agent view in lab/process/u01-local-results-writeup-2026-12-30.md section 7). The program continues under existing rules meanwhile; no dispatch or priority changes until Joe decides.'
 
 external_results_evidence_2026_11_25:
   evidence: lab/process/external-results-evidence-2026-11-25.json
@@ -40443,6 +40443,16 @@ u01_convergence_2026_12_19:
     U03: Joe asks for the agent's view on a bounded allocation versus continued L1/L2; no dispatch or priority change until Joe decides.
     bets: LC slot and both bets continue under existing rules.
     open_obligations: 8
+    writeup: lab/process/u01-local-results-writeup-2026-12-30.md
+    U03_agent_view: Recommends a bounded U03 allocation of at most two ordinary slots, then return to L1/L2. A view only; awaiting Joe's decision. No dispatch or priority change.
+    awaiting_joe: Decision on the U03 allocation.
+
+lc_merge_anticommutator_2026_12_30:
+  status: RULED OUT registered all-claims verification on one identification clause; every supplied number, dimension, inclusion and polynomial ESTABLISHED exactly
+  evidence: explorations/conditional-build/lc-merge-anticommutator-2026-12-30.md
+  result: Second two-by-two quotient factor with C squared plus one eighth; invariant subspace W of dimension 384 with quotient 256 plus 128; kernel of the owned positive map is the invariant closure of the joint-readout kernel and the preimage of the second factor; fixed-flow stationary states at amplitude plus or minus two map isomorphically onto the generator kernel on the second factor.
+  correction: The 128 discarded readout dimensions are the image of W, not the second factor, which the joint readout does not see.
+  scope: SPECULATIVE frozen coefficient comparator; Joe-directed verification, no bet credit; counter503, LB333, Merge19/24 and Joint18/24 unchanged; LC503 next. No native, physical or particle claim.
 
 lc_merge_visibility_2026_12_20:
   status: ESTABLISHED surjective shared F visibility of the C real-square obstruction

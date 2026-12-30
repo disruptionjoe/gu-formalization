@@ -508,10 +508,10 @@ Authority: Joe direct chat 2026-12-30, note section 1. Basis: freshly fetched `o
 
 | Item | Joe's decision or request | Disposition |
 |---|---|---|
-| U01 exterior | **Joe accepts the recommendation:** retain as UNDETERMINED, not RULED OUT, and write up the established local results with exact revival conditions | Adopted. Write-up to be published as a T3 documentary note and linked here; its scope is the agent's judgment |
+| U01 exterior | **Joe accepts the recommendation:** retain as UNDETERMINED, not RULED OUT, and write up the established local results with exact revival conditions | Adopted. Published: [U01 local-results write-up](u01-local-results-writeup-2026-12-30.md), T3 documentary; its scope is the agent's judgment |
 | E1 follow-up | Stays unspent. No cap reset | Adopted; no cap touched |
 | Program status | Not a stop of the program and not a claim that U01 is unreachable | Recorded |
-| U03 | Joe asks for the agent's view on a bounded U03 allocation versus continued L1/L2 work toward the propagator; he is not directing either and will decide after seeing the reasoning | View to be given with the write-up; no dispatch and no priority change until Joe decides |
+| U03 | Joe asks for the agent's view on a bounded U03 allocation versus continued L1/L2 work toward the propagator; he is not directing either and will decide after seeing the reasoning | Given in [§7 of the write-up](u01-local-results-writeup-2026-12-30.md#7-agents-view-on-u03-for-joes-decision): a bounded U03 allocation of at most two ordinary slots, then return to L1/L2. A view only; no dispatch and no priority change until Joe decides |
 | LC slot and the two bets | Continue under existing rules | Unchanged: Merge19/24, Joint18/24, LC503 precedence |
 
 Joe's stated hope for the write-up: what is established locally (actual sector solutions, traces and matching, order-by-order nonlinear compatibility and its stated limit, the infinite-harmonic linear domain, the certified kernel inverse and image coefficients); what was ruled out along the way; the eight open obligations; and what specific evidence would justify resuming E1.

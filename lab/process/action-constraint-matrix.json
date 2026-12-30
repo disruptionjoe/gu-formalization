@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 332,
+      "runs": 333,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 502,
+    "count": 503,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -11056,5 +11056,11 @@
     "tier": "T2",
     "actual_delta": "ESTABLISHED executable native image frequency coefficients and kernel reconstruction with residual-based true-background enclosures. Propagator, original output inverse and nonlinear L1/L2 remain UNDETERMINED.",
     "effect": "Supplies actual image-generator and reconstruction enclosures, not the regulated output inverse or nonlinear estimate. No full U01 obligation, scientific matrix cell/intersection, shrinkage, SOURCE, grade, ledger verdict, cap, bet or priority change."
+  },
+  "lc_merge_anticommutator_2026_12_30": {
+    "evidence": "explorations/conditional-build/lc-merge-anticommutator-2026-12-30.md",
+    "tier": "T2",
+    "actual_delta": "RULED OUT the registered all-claims verification on one identification clause of supplied claim (e): the 128 discarded readout dimensions are the image of the invariant subspace W, not the second factor. ESTABLISHED exactly every supplied number, dimension, inclusion and polynomial: nilpotent anticommutator K commuting with N; ideal(K) of dimension 60; a second two-by-two rational quotient factor with C squared equal to plus one eighth; W of dimension 384 with quotient 256 plus 128; kernel of the owned positive map equal to the invariant closure of the joint-readout kernel and to the preimage of the second factor; fixed-flow stationary states at amplitude plus or minus two isomorphic to the generator kernel on the second factor; radical 24, center 2; four sign equivalences. Native transfer UNDETERMINED and not claimed.",
+    "effect": "Joe-directed verification B502->503, LB332->333; Merge19/24 and Joint18/24 unchanged, no bet credit; LC503 next. SPECULATIVE frozen-coefficient structure only. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
   }
 }

@@ -345,8 +345,9 @@ def run(fast=False):
     ck('(c) both factors are split quaternion algebras, i.e. 2 x 2 matrix algebras over the rationals: (N + 2C)^2 lies in J, and (N + 2C)^2 - I lies in J2',
        J.has(flat(Z2sq)) and J2.has(flat(madd(Z2sq, I, 1, -1))) and not J.has(flat(Z2)) and not J2.has(flat(madd(Z2, I, 1, -1)))
        and not J2.has(flat(madd(Z2, I, 1, 1))))
-    ck('(c) N and C anticommute modulo ideal(K), with N^2 = 1/2 and C^2 = -1/8 modulo J, C^2 = +1/8 modulo J2',
-       IK.has(flat(K)) and J.has(flat(H)) and J2.has(flat(Hm)))
+    JcapJ2 = intersect(J, J2)
+    ck('(c) J and J2 intersect exactly in ideal(K) (dimension 60), so A/ideal(K) is the product of A/J and A/J2',
+       len(JcapJ2) == 60 and same(JcapJ2, IK))
 
     # ---------------- (d) module decomposition
     ops = (N, C)
@@ -371,7 +372,7 @@ def run(fast=False):
     Q = block_to_matrix(unpack(mm['selected_Q']))
     Q = {i: row for i, row in Q.items()}
     kerQ = Span(nullspace(columns(Q)))
-    ck('(e) the owned map Q has rank 16 and kernel 32 on the model, intertwines, and ker Q is that closure: the smallest invariant subspace containing ker O',
+    ck('(e) the owned map Q has kernel 32 on the model (stored rank 16), ker Q is invariant, and ker Q is that closure: the smallest invariant subspace containing ker O',
        len(kerQ) == 32 == mm['regular_kernel_dimension'] and mm['regular_rank'] == 16 and same(kerQ, Ucl)
        and all(kerQ.has(apply(G, b)) for b in kerQ.basis for G in ops))
     kerO = Span(unit)
@@ -390,6 +391,9 @@ def run(fast=False):
     ck('structure: ker Q is the sum of the C^2 eigenspaces other than -1/8, and the joint readout is injective on the -1/8 eigenspace',
        same(kerQ, join(Vp, Vc)) and len(Oimg(Vm)) == 16 and len(intersect(Vm, kerO)) == 0)
     VpW, VpO = intersect(Vp, W), intersect(Vp, kerO)
+    NkerO = Span(list(kerO.basis) + [apply(N, v) for v in kerO.basis])
+    ck('structure: ker O is C-invariant and not N-invariant, and ker O + N ker O = ker Q, so ker Q is also the smallest subspace containing ker O that is invariant under any single generator -iN - lambda C',
+       all(kerO.has(apply(C, v)) for v in kerO.basis) and not all(kerO.has(apply(N, v)) for v in kerO.basis) and same(NkerO, kerQ))
     ck('structure: the complex-pair eigenspace lies inside ker O and inside W; W is its sum with the 8-dimensional part of the +1/8 eigenspace inside W',
        all(kerO.has(v) and W.has(v) for v in Vc.basis) and len(VpW) == 8 and same(W, join(Vc, VpW)) and len(intersect(Vm, W)) == 0)
     ck('refinement of (e): W + ker O = ker Q and the +1/8 eigenspace splits as (V+ in W) + (V+ in ker O), 8 + 8',
@@ -433,7 +437,7 @@ def run(fast=False):
             M = madd(M, Abasis[k], 1, c)
         rad.append(M)
     radS = Span([flat(r) for r in rad])
-    ck('(h) trace form on the model has rank 44; its kernel, of dimension 24, is a nilpotent two-sided ideal contained in ideal(K): the radical',
+    ck('(h) trace form on the model has rank 44; its kernel, of dimension 24, is a two-sided ideal contained in ideal(K)',
        grank == 44 and len(radS) == 24 and all(radS.has(flat(P)) for r in rad for P in (mmul(N, r), mmul(r, N), mmul(C, r), mmul(r, C)))
        and all(IK.has(flat(r)) for r in rad))
     cols = []
@@ -467,12 +471,16 @@ def run(fast=False):
     cen_ss = nullspace(cols)
     # center of A/rad = {x : [x, A] in rad}/rad
     dim_center_quotient = len(cen_ss) - 24
-    ck('structure: rad^2 = 0, and the center of A/rad has dimension 3, so A/rad has three simple blocks of dimensions 4, 4 and 36, the last central simple',
+    ck('structure: the trace-form kernel has square zero, the center of A modulo it has dimension 3, and 44 = 4 + 4 + 36',
        len(rad2) == 0 and dim_center_quotient == 3 and len(A) - len(radS) == 44 == 4 + 4 + 36)
     radV = Span([c for r in rad for c in columns(r)])
     onW = Span([{D * idx + k: c for idx, w in enumerate(W.basis) for k, c in apply(B, w).items()} for B in Abasis])
     ck('structure: A acts on W through a 36-dimensional quotient and the radical acts on W as zero, so W is a semisimple module of the 36-dimensional simple block',
        len(onW) == 36 and all(not apply(r, w) for r in rad for w in W.basis))
+    Z2m = madd(Z2, I, 1, -1)
+    eigW = intersect(W, Span(nullspace(columns(Z2m))))
+    ck('structure: N + 2C has eigenvalue 1 on W with a 4-dimensional eigenspace; 4 is not divisible by 8, which excludes a quaternionic 36-dimensional block, so the block is the 6 x 6 rational matrices',
+       len(eigW) == 4)
     ck('structure: K is nilpotent but not in the radical, and neither is K^2; the radical maps V into W',
        not radS.has(flat(K)) and not radS.has(flat(K2)) and all(W.has(v) for v in radV.basis))
 
@@ -483,14 +491,15 @@ def run(fast=False):
     Pmc = Span([b for b in Pm.basis] + [{k + D: c for k, c in b.items()} for b in Pm.basis])
     kerOc = [{k: F(1)} for k in range(24, 48)] + [{k + D: F(1)} for k in range(24, 48)]
     fdata = {}
+    f_identity, f_factors = True, True
     for lam in (F(2), F(-2), F(1), F(0), F(3)):
         L = realify(madd({}, C, 1, -lam), madd({}, N, 1, -1))
         L2 = mmul(L, L)
         target = realify(madd(madd({}, I, 1, F(-1, 2)), C2, 1, lam * lam), madd({}, K, 1, lam))
-        assert L2 == target
+        f_identity = f_identity and L2 == target
         on_minus = all(Wc.has(apply(madd(L2, ident(2 * D), 1, F(1, 2) + lam * lam / 8), b)) for b in Pmc.basis)
         on_plus = all(Wc.has(apply(madd(L2, ident(2 * D), 1, F(1, 2) - lam * lam / 8), b)) for b in Ppc.basis)
-        assert on_minus and on_plus
+        f_factors = f_factors and on_minus and on_plus
         # kernel of L on the second factor Pp/W (complex dimension)
         cols_ = [Wc.reduce(apply(L, b)) for b in Ppc.basis]
         ker2 = (len(nullspace(cols_)) - len(Wc)) // 2
@@ -517,12 +526,15 @@ def run(fast=False):
                 break
             Zs = Zn
         stationary = all(not apply(L, b) for b in Zs.basis)
+        kerL = Span(nullspace(columns(L, 2 * D)))
+        kerLW = intersect(kerL, Wc)
+        kerLWvisible = len(intersect(kerLW, Span(kerOc))) == 0
         meetW = len(Zs) + len(Wc) - len(Span(list(Zs.basis) + list(Wc.basis)))
         inPp = all(Ppc.has(b) for b in Zs.basis)
         fdata[str(lam)] = {'kernel_on_second_factor': ker2, 'kernel_on_first_factor': ker1, 'invisible_complex_dimension': len(Zs) // 2,
-                           'invisible_is_stationary': stationary, 'invisible_meet_W_complex_dimension': meetW // 2, 'invisible_inside_preimage_of_second_factor': inPp}
+                           'invisible_is_stationary': stationary, 'kernel_on_V': len(kerL) // 2, 'kernel_in_W': len(kerLW) // 2, 'kernel_in_W_meets_ker_O_in_zero': kerLWvisible, 'invisible_meet_W_complex_dimension': meetW // 2, 'invisible_inside_preimage_of_second_factor': inPp}
         Zr[str(lam)] = Zs
-    ck('(f) L^2 = -1/2 + lambda^2 C^2 + i lambda K exactly; modulo W it is -1/2 - lambda^2/8 on the C^2 = -1/8 part and -1/2 + lambda^2/8 on the C^2 = +1/8 part (five amplitudes)', True)
+    ck('(f) L^2 = -1/2 + lambda^2 C^2 + i lambda K exactly; modulo W it is -1/2 - lambda^2/8 on the C^2 = -1/8 part and -1/2 + lambda^2/8 on the C^2 = +1/8 part (five amplitudes)', f_identity and f_factors)
     ck('(f) on the second factor L has a half-dimensional kernel (4 of 8) exactly at lambda = +-2 among the tested amplitudes, and is invertible on the first factor there',
        fdata['2']['kernel_on_second_factor'] == 4 == fdata['-2']['kernel_on_second_factor'] and fdata['1']['kernel_on_second_factor'] == 0
        and fdata['0']['kernel_on_second_factor'] == 0 and fdata['3']['kernel_on_second_factor'] == 0
@@ -530,6 +542,8 @@ def run(fast=False):
     ck('(f) relation to the fixed-flow owner: at lambda = +-2 the permanently invisible subspace has complex dimension 4 (64 scaled), is stationary, lies in the preimage of the second factor, meets W in zero, and so maps isomorphically onto the kernel of L on the second factor',
        all(fdata[k]['invisible_complex_dimension'] == 4 and fdata[k]['invisible_is_stationary'] and fdata[k]['invisible_meet_W_complex_dimension'] == 0
            and fdata[k]['invisible_inside_preimage_of_second_factor'] for k in ('2', '-2')))
+    ck('(f) at lambda = +-2 the full kernel of L on V has complex dimension 8: the 4 invisible stationary dimensions plus 4 inside W that meet ker O in zero',
+       all(fdata[k]['kernel_on_V'] == 8 and fdata[k]['kernel_in_W'] == 4 and fdata[k]['kernel_in_W_meets_ker_O_in_zero'] for k in ('2', '-2')))
     ff = json.loads((ROOT / 'lab/process/lc-fixed-flow-certificates.json').read_text())
     ck('(f) owned fixed-flow table reproduced: invisible complex dimensions 4 at lambda = +-2, 16 at 0, 0 at the generic test amplitudes (64, 256, 0 scaled)',
        fdata['0']['invisible_complex_dimension'] == 16 and fdata['1']['invisible_complex_dimension'] == 0 == fdata['3']['invisible_complex_dimension']
@@ -588,11 +602,11 @@ def run(fast=False):
         'dim_W_plus_kerO': len(WO), 'dim_W_cap_kerO': dim_W_cap_kerO, 'dim_O_of_W': len(OW), 'dim_O_of_kerQ': len(OkerQ),
         'dim_ker_quartic': len(kerquart),
         'trace_form_rank': grank, 'dim_radical': len(radS), 'dim_radical_squared': len(rad2), 'dim_radical_cubed': len(rad3),
-        'dim_center': len(cen), 'dim_center_of_semisimple_quotient': dim_center_quotient, 'dim_radical_image_in_V': len(radV), 'dim_image_of_A_on_W': len(onW),
+        'dim_center': len(cen), 'dim_center_of_semisimple_quotient': dim_center_quotient, 'dim_radical_image_in_V': len(radV), 'dim_image_of_A_on_W': len(onW), 'dim_eigenspace_of_N_plus_2C_for_1_on_W': len(eigW), 'dim_J_cap_J2': len(JcapJ2),
         'eigenspace_dimensions_minus_plus_complex': [len(Vm), len(Vp), len(Vc)], 'dim_plus_eigenspace_in_W': len(VpW), 'dim_plus_eigenspace_in_kerO': len(VpO),
         'minimal_polynomial_of_C_in_x_equals_C2': '(x^2 - 1/64)(x^2 - (49/288) x + 1/64)', 'cos_theta': '49/72',
         'fixed_generator': fdata, 'sign_symmetries': sym,
-        'scaling': 'Carrier dimensions are 16 times model dimensions by the owned multiplicity argument (nonidentity even monomials are traceless on S128); not recomputed here.',
+        'scaling': 'Dimensions of subspaces and subquotients of the carrier are 16 times the model dimensions by the owned multiplicity argument (nonidentity even monomials are traceless on S128); algebra dimensions do not scale and intertwiner spaces scale by 256. Not recomputed on 768 dimensions.',
         'scope': 'SPECULATIVE frozen coefficient pair. Coefficient dimensions only; no native, physical, particle, state or domain claim; no bet credit.',
         'sha256': {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in DEPS},
     }
