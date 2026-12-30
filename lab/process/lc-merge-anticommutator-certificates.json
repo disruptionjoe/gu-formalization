@@ -1,0 +1,171 @@
+{
+ "id": "lc-merge-anticommutator-2026-12-30",
+ "outcome": "RULED OUT",
+ "registered_question": "all supplied claims (a)-(e), (g)-(i) and the algebraic part of (f) correct as stated",
+ "statement": "Every supplied number, inclusion and dimension is confirmed exactly. One identification is false as stated, the last clause of (e): the discarded readout O(ker Q) is O(W), carried by the +1/8 eigenvectors of C^2 inside W, and the second factor ker Q / W is represented by vectors invisible to the joint readout. Under the registered criteria that single clause makes the registered all-claims question RULED OUT.",
+ "claims": {
+  "a": "confirmed",
+  "b": "confirmed",
+  "c": "confirmed",
+  "d": "confirmed",
+  "e": "dimensions and equalities confirmed; final identification clause corrected",
+  "f": "confirmed, and the relation to the fixed-flow stationary subspace is an isomorphism onto the kernel in the factor",
+  "g": "confirmed",
+  "h": "confirmed",
+  "i": "confirmed"
+ },
+ "check_count": 40,
+ "checks": [
+  "independent Clifford law reproduces the owned product on all 64 pairs of even monomials",
+  "matrix implementation agrees with owned block multiplication on N^2, C^2, NC and K",
+  "owned: N^2 = I/2",
+  "owned: dim A = 68, closed under left and right multiplication by N and C",
+  "owned: J = ideal(C^2 + I/8) has dimension 64 and does not contain I",
+  "(a) K = NC + CN is nonzero and commutes with N",
+  "(a) K^3 = 0 and K^2 != 0; ranks of K, K^2, K^3 are 16, 8, 0",
+  "control: K does not commute with C, and the anticommutator with the wrong sign (NC - CN) is not nilpotent of order 3",
+  "(b) ideal(K) has dimension 60",
+  "(b) ideal(K) lies strictly inside J",
+  "(b) the commutator ideal is all of A",
+  "control: a wrong generator (K + I/8) generates a different ideal",
+  "(c) (C^2)^2 - 1/64 lies in ideal(K)",
+  "(c) A/ideal(K) has dimension 8 and splits: ideal(K, C^2 + 1/8) = J (64), ideal(K, C^2 - 1/8) = J2 (64), J + J2 = A",
+  "(c) both factors are split quaternion algebras, i.e. 2 x 2 matrix algebras over the rationals: (N + 2C)^2 lies in J, and (N + 2C)^2 - I lies in J2",
+  "(c) N and C anticommute modulo ideal(K), with N^2 = 1/2 and C^2 = -1/8 modulo J, C^2 = +1/8 modulo J2",
+  "(d) W = invariant closure of im K has dimension 24",
+  "(d) on V/W, C^2 = -1/8 on a 16-dimensional part and C^2 = +1/8 on an 8-dimensional part, and these exhaust V/W",
+  "(d) W equals the invariant closure of ker(C^4 - (49/288) C^2 + 1/64)",
+  "(d) ideal(K) acts as zero on V/W and A V-images of ideal(K) fill W",
+  "(e) invariant closure of the unobserved coordinates (c,d,e) has dimension 32",
+  "(e) it equals the preimage of the C^2 = +1/8 factor",
+  "(e) the owned map Q has rank 16 and kernel 32 on the model, intertwines, and ker Q is that closure: the smallest invariant subspace containing ker O",
+  "structure: the eigenspaces of C^2 for -1/8, +1/8 and the complex pair have dimension 16 each and sum to V; each is C-invariant and none is N-invariant",
+  "structure: ker Q is the sum of the C^2 eigenspaces other than -1/8, and the joint readout is injective on the -1/8 eigenspace",
+  "structure: the complex-pair eigenspace lies inside ker O and inside W; W is its sum with the 8-dimensional part of the +1/8 eigenspace inside W",
+  "refinement of (e): W + ker O = ker Q and the +1/8 eigenspace splits as (V+ in W) + (V+ in ker O), 8 + 8",
+  "refinement of (e): the discarded readout O(ker Q), of dimension 8, is the injective image of the +1/8 eigenvectors inside W; the second factor ker Q / W is represented by +1/8 eigenvectors inside ker O, invisible to the readout",
+  "(g) minimal polynomial of C has degree 8 and equals (x^2 - 1/64)(x^2 - (49/288) x + 1/64) in x = C^2",
+  "(g) C^2 has minimal polynomial of degree 4 with four distinct roots (two real +-1/8, one complex pair of modulus 1/8, cos(theta) = 49/72), so C^2 is semisimple",
+  "(h) trace form on the model has rank 44; its kernel, of dimension 24, is a nilpotent two-sided ideal contained in ideal(K): the radical",
+  "(h) the center of A has dimension 2",
+  "structure: rad^2 = 0, and the center of A/rad has dimension 3, so A/rad has three simple blocks of dimensions 4, 4 and 36, the last central simple",
+  "structure: A acts on W through a 36-dimensional quotient and the radical acts on W as zero, so W is a semisimple module of the 36-dimensional simple block",
+  "structure: K is nilpotent but not in the radical, and neither is K^2; the radical maps V into W",
+  "(f) L^2 = -1/2 + lambda^2 C^2 + i lambda K exactly; modulo W it is -1/2 - lambda^2/8 on the C^2 = -1/8 part and -1/2 + lambda^2/8 on the C^2 = +1/8 part (five amplitudes)",
+  "(f) on the second factor L has a half-dimensional kernel (4 of 8) exactly at lambda = +-2 among the tested amplitudes, and is invertible on the first factor there",
+  "(f) relation to the fixed-flow owner: at lambda = +-2 the permanently invisible subspace has complex dimension 4 (64 scaled), is stationary, lies in the preimage of the second factor, meets W in zero, and so maps isomorphically onto the kernel of L on the second factor",
+  "(f) owned fixed-flow table reproduced: invisible complex dimensions 4 at lambda = +-2, 16 at 0, 0 at the generic test amplitudes (64, 256, 0 scaled)",
+  "(i) for each sign pair the space of X with XN = +-NX, XC = +-CX has dimension 32 and contains an invertible element, so the four pairs are equivalent"
+ ],
+ "ranks_K_K2_K3": [
+  16,
+  8,
+  0
+ ],
+ "dim_A": 68,
+ "dim_J": 64,
+ "dim_ideal_K": 60,
+ "dim_J2": 64,
+ "dim_commutator_ideal": 68,
+ "dim_W": 24,
+ "dim_minus_part": 16,
+ "dim_plus_part": 8,
+ "dim_closure_unobserved": 32,
+ "dim_ker_Q": 32,
+ "dim_W_plus_kerO": 32,
+ "dim_W_cap_kerO": 16,
+ "dim_O_of_W": 8,
+ "dim_O_of_kerQ": 8,
+ "dim_ker_quartic": 16,
+ "trace_form_rank": 44,
+ "dim_radical": 24,
+ "dim_radical_squared": 0,
+ "dim_radical_cubed": 0,
+ "dim_center": 2,
+ "dim_center_of_semisimple_quotient": 3,
+ "dim_radical_image_in_V": 24,
+ "dim_image_of_A_on_W": 36,
+ "eigenspace_dimensions_minus_plus_complex": [
+  16,
+  16,
+  16
+ ],
+ "dim_plus_eigenspace_in_W": 8,
+ "dim_plus_eigenspace_in_kerO": 8,
+ "minimal_polynomial_of_C_in_x_equals_C2": "(x^2 - 1/64)(x^2 - (49/288) x + 1/64)",
+ "cos_theta": "49/72",
+ "fixed_generator": {
+  "2": {
+   "kernel_on_second_factor": 4,
+   "kernel_on_first_factor": 0,
+   "invisible_complex_dimension": 4,
+   "invisible_is_stationary": true,
+   "invisible_meet_W_complex_dimension": 0,
+   "invisible_inside_preimage_of_second_factor": true
+  },
+  "-2": {
+   "kernel_on_second_factor": 4,
+   "kernel_on_first_factor": 0,
+   "invisible_complex_dimension": 4,
+   "invisible_is_stationary": true,
+   "invisible_meet_W_complex_dimension": 0,
+   "invisible_inside_preimage_of_second_factor": true
+  },
+  "1": {
+   "kernel_on_second_factor": 0,
+   "kernel_on_first_factor": 0,
+   "invisible_complex_dimension": 0,
+   "invisible_is_stationary": true,
+   "invisible_meet_W_complex_dimension": 0,
+   "invisible_inside_preimage_of_second_factor": true
+  },
+  "0": {
+   "kernel_on_second_factor": 0,
+   "kernel_on_first_factor": 0,
+   "invisible_complex_dimension": 16,
+   "invisible_is_stationary": false,
+   "invisible_meet_W_complex_dimension": 8,
+   "invisible_inside_preimage_of_second_factor": true
+  },
+  "3": {
+   "kernel_on_second_factor": 0,
+   "kernel_on_first_factor": 0,
+   "invisible_complex_dimension": 0,
+   "invisible_is_stationary": true,
+   "invisible_meet_W_complex_dimension": 0,
+   "invisible_inside_preimage_of_second_factor": true
+  }
+ },
+ "sign_symmetries": {
+  "+1,+1": {
+   "dimension": 32,
+   "witness_rank": 48,
+   "intertwines": true
+  },
+  "+1,-1": {
+   "dimension": 32,
+   "witness_rank": 48,
+   "intertwines": true
+  },
+  "-1,+1": {
+   "dimension": 32,
+   "witness_rank": 48,
+   "intertwines": true
+  },
+  "-1,-1": {
+   "dimension": 32,
+   "witness_rank": 48,
+   "intertwines": true
+  }
+ },
+ "scaling": "Carrier dimensions are 16 times model dimensions by the owned multiplicity argument (nonidentity even monomials are traceless on S128); not recomputed here.",
+ "scope": "SPECULATIVE frozen coefficient pair. Coefficient dimensions only; no native, physical, particle, state or domain claim; no bet credit.",
+ "sha256": {
+  "lab/process/lc-merge-anticommutator-preregistration-2026-12-30.json": "eab2b839b7f492db04ab872bc1291665bb7d88cd5f4a0f441fae9d2408113335",
+  "lab/process/lc-connection-merge-certificates.json": "a892768090d40fba99ba690191ff40ee5a37fa04ea2a9267ecfa5810bc997dfb",
+  "lab/process/lc-merge-map-certificates.json": "73064522b4da0b92826a321c90c3704ab3825ea9979b2c8a92e95a32bb39fe84",
+  "lab/process/lc-fixed-flow-certificates.json": "180737b703eb29723977c06a1ec42c04297fc7821b6392d9ee946f9ee90ddb46",
+  "lab/process/lc-merge-ideal-certificates.json": "8182e0f9e444440ed6b628fa529f3a578108256c3ec3fbdda620981a4819a64a",
+  "tests/program-focus/joint_view_cover_probe.py": "a7bba0854c94269de0f036788240cfd6a38784b52511ce6b3e0276d7ffb52582"
+ }
+}
