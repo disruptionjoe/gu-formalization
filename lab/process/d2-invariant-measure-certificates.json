@@ -1,0 +1,41 @@
+{
+ "id": "d2-invariant-measure-2026-12-31",
+ "scope": "Finite-dimensional ingredients only. The theorem is proved in the note; this certificate does not prove a statement about measures.",
+ "check_count": 17,
+ "checks": [
+  "the Lorentz bank preserves eta exactly",
+  "all 20 basis tensors are algebraic curvature tensors and the coordinate map inverts the basis",
+  "the metric bank has signature (3,1)",
+  "F is nonzero on every bank metric",
+  "equivariance: B_{L^T y L}(L.R1, L.R2) = B_y(R1, R2) for every bank metric and every Lorentz map in the bank (30 pairs)",
+  "control: a non-Lorentz shear does not preserve eta and breaks the equivariance identity",
+  "each boost generator on symmetric matrices is annihilated by X(X^2-1)(X^2-4): real-diagonalizable with weights in -2..2",
+  "each boost generator on the 20-dimensional curvature space is annihilated by X(X^2-1)(X^2-4): real-diagonalizable with weights in -2..2",
+  "control: no proper subproduct with four of the five roots annihilates the boost generator on curvature, so all five weights occur",
+  "the finite boost commutes with its generator on the curvature space, and the generator is the derivative convention used",
+  "the three boost generators and their commutators span a 6-dimensional algebra of eta-skew matrices",
+  "the symmetric matrices annihilated by the three boost generators are exactly the multiples of eta",
+  "the quadratic forms on curvature annihilated by the three boosts form a space of dimension 4",
+  "F vanishes at eta and at 2 eta and eta/3",
+  "F vanishes on a null rank-one perturbation of eta, which is not on the ray and is moved by a boost",
+  "at a diagonal metric off the ray F is not fixed by the boost generator",
+  "control (compactness is essential): the 24 cube rotations preserve eta, and the uniform measure on the orbit of a diagonal metric is invariant under them with a nonzero integrated coefficient"
+ ],
+ "equivariance_pairs": 30,
+ "boost_weights": [
+  -2,
+  -1,
+  0,
+  1,
+  2
+ ],
+ "dimension_fixed_symmetric_matrices": 1,
+ "dimension_invariant_quadratic_forms_on_curvature": 4,
+ "lorentz_algebra_dimension_from_three_boosts": 6,
+ "compact_control_orbit_size": 6,
+ "compact_control_average_nonzero_entries": 22,
+ "sha256": {
+  "lab/process/d2-invariant-measure-preregistration-2026-12-31.json": "821fa26ada89b0ce18ca5bdc208808f128163b9b305fae4d79effe721dedcb7b",
+  "tests/program-focus/d2_cone_decision_probe.py": "edc7456673b1f5b2f90600981adbbab2225b68630bd4eb3e2b214f12d852e1a4"
+ }
+}
