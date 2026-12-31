@@ -40447,6 +40447,13 @@ u01_convergence_2026_12_19:
     U03_agent_view: Recommends a bounded U03 allocation of at most two ordinary slots, then return to L1/L2. A view only; awaiting Joe's decision. No dispatch or priority change.
     awaiting_joe: Decision on the U03 allocation.
 
+d2_invariant_measure_2026_12_31:
+  status: ESTABLISHED an absolutely integrable Lorentz-invariant measure on the fibre of metrics is carried by the conformal ray of the section and the zero set of any equivariant integrand
+  evidence: explorations/conditional-build/d2-invariant-measure-2026-12-31.md
+  result: For the owned leading D2 coefficient every Lorentz-invariant measure with absolutely integrable coefficient is carried by its zero set and integrates to zero; singular measures included, completing Theorem 1 of the regulator-class note. Positive rotation-invariant, non-Lorentz-invariant measures exist with exactly Lorentz-invariant integrated coefficient of either Weyl-squared sign.
+  limit: At a point, coefficient level, absolutely integrable measures only; regularized prescriptions outside. No regulator, measure, state or physical frame adopted.
+  scope: Joe-directed T2; counter504, LB334; Merge19/24 and Joint18/24 unchanged, no bet credit. Ordinary LC slot due at counter503 is carried and takes precedence at the next ordinary selection (matrix key directed_lc_carry_2026_12_31_invariant_measure).
+
 lc_merge_anticommutator_2026_12_30:
   status: RULED OUT registered all-claims verification on one identification clause; every supplied number, dimension, inclusion and polynomial ESTABLISHED exactly
   evidence: explorations/conditional-build/lc-merge-anticommutator-2026-12-30.md

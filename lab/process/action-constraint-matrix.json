@@ -1848,7 +1848,7 @@
     },
     "LB-CLASS": {
       "zero_delta_streak": 0,
-      "runs": 333,
+      "runs": 334,
       "status": "open"
     },
     "LB-LADDER": {
@@ -2767,7 +2767,7 @@
   ],
   "program_run_counter": {
     "since": "2026-11-09",
-    "count": 503,
+    "count": 504,
     "rule": "Every hourly run increments this in its postflight, whatever its lane. Lane C runs when count % 4 == 3 before the increment."
   },
   "working_rule": "Cells are worked at the structure level: a requirement must hold for every action in class C or for a structurally defined subfamily. No cell is worked by writing down a specific action, and no gated cell is worked by building its gate object. See CURRENT-STATE.yaml program_focus.structure_not_specifics.",
@@ -11062,5 +11062,21 @@
     "tier": "T2",
     "actual_delta": "RULED OUT the registered all-claims verification on one identification clause of supplied claim (e): the 128 discarded readout dimensions are the image of the invariant subspace W, not the second factor. ESTABLISHED exactly every supplied number, dimension, inclusion and polynomial: nilpotent anticommutator K commuting with N; ideal(K) of dimension 60; a second two-by-two rational quotient factor with C squared equal to plus one eighth; W of dimension 384 with quotient 256 plus 128; kernel of the owned positive map equal to the invariant closure of the joint-readout kernel and to the preimage of the second factor; fixed-flow stationary states at amplitude plus or minus two isomorphic to the generator kernel on the second factor; radical 24, center 2; four sign equivalences. Native transfer UNDETERMINED and not claimed.",
     "effect": "Joe-directed verification B502->503, LB332->333; Merge19/24 and Joint18/24 unchanged, no bet credit; LC503 next. SPECULATIVE frozen-coefficient structure only. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority or physical-choice change."
+  },
+  "directed_lc_carry_2026_12_31_invariant_measure": {
+    "status": "pending",
+    "due_counter": 503,
+    "authority": "joe_direct_chat_2026_12_31_do_it",
+    "directed_run": "d2_invariant_measure_2026_12_31",
+    "reason": "Joe-directed LB-CLASS run occupied the counter at which the ordinary LC slot was due; it receives no bet credit.",
+    "next_regular_run": "Serve the due ordinary LC selection under the unchanged recurring rules before another ordinary B selection.",
+    "bet_attempt_credited": false,
+    "evidence": "explorations/conditional-build/d2-invariant-measure-2026-12-31.md"
+  },
+  "d2_invariant_measure_2026_12_31": {
+    "evidence": "explorations/conditional-build/d2-invariant-measure-2026-12-31.md",
+    "tier": "T2",
+    "actual_delta": "ESTABLISHED as registered: a Borel measure on the fibre of signature-(3,1) metrics that is invariant under the identity component of the Lorentz group of the section metric, and against which a Borel equivariant map into a finite-dimensional representation is absolutely integrable, is carried up to null sets by the conformal ray and the zero set of that map. For the owned leading D2 coefficient every such measure is carried by the zero set and integrates to zero, singular measures included, completing Theorem 1 of d2-regulator-class-2026-12-16. ESTABLISHED secondary: positive rotation-invariant non-Lorentz-invariant measures with exactly Lorentz-invariant integrated coefficient (Weyl-squared of either sign, scalar-squared). Regularized prescriptions, admissibility of any non-invariant measure and a physical regulator UNDETERMINED.",
+    "effect": "Joe-directed B503->504, LB333->334; Merge19/24 and Joint18/24 unchanged, no bet credit; ordinary LC due at 503 carried, see directed_lc_carry_2026_12_31_invariant_measure. No scientific cells/intersections/shrinkage, ledger verdict, SOURCE, grade, cap, priority, regulator or physical-choice change."
   }
 }

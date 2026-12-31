@@ -636,6 +636,8 @@ No Borel-density theorem is needed. The proof uses nothing about F except equiva
 
 **Dispatch condition.** One T2 run: preregister, write the proof with the measure-theoretic steps in full, add exact probe checks of the three ingredients (equivariance on samples, real-diagonalizable boost action on V, fixed points of G₀ on symmetric matrices), one specialist review. Suggested forecast question: "is the statement true as written for every G₀-invariant Borel measure?" Not selected here.
 
+**Outcome (2026-12-31, Joe-directed):** [ESTABLISHED as registered](../../explorations/conditional-build/d2-invariant-measure-2026-12-31.md), after one specialist review. The proof was simplified (no averaging or recurrence theorem is needed) and a continuity lemma was added. **Erratum to the "Reading" paragraph above:** the claim that a compact region gives a "frame-labelled" coefficient in general is wrong. What is forced to be non-invariant is the measure, not the value: the reviewer exhibited positive rotation-invariant measures whose integrated coefficient is exactly Lorentz-invariant, with either sign of the Weyl-squared coupling. The non-invariant value is specific to open regions near the section (Corollary 1 of the regulator-class note).
+
 ### 2. Candidate restatement — the merge lane is one Kalman decomposition, and positivity coincides with autonomy
 
 In the frozen class of the [anticommutator note](../../explorations/conditional-build/lc-merge-anticommutator-2026-12-30.md), take the triple (generator L_λ = −iN − λC, hidden inputs ker O, read-out O). Its certificate already gives the four blocks of the standard decomposition from linear systems theory, for every tested amplitude:

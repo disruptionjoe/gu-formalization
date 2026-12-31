@@ -10,7 +10,9 @@ arithmetic, every finite-dimensional fact the proof and its application use:
   IV   the only symmetric matrices fixed by the three boosts are the multiples of eta;
   V    F vanishes on the conformal ray and on null rank-one perturbations, and not elsewhere on the bank;
   VI   controls: a non-Lorentz map breaks equivariance; a compact (finite rotation) group has an invariant
-       measure with nonzero integrated coefficient.
+       measure with nonzero integrated coefficient;
+  VII  a positive rotation-invariant, non-Lorentz-invariant measure can have an exactly Lorentz-invariant nonzero
+       integrated coefficient (owned orbit averages), so the theorem constrains the measure, not the value.
 
     python3 tests/program-focus/d2_invariant_measure_probe.py --write
     python3 tests/program-focus/d2_invariant_measure_probe.py --verify
@@ -25,10 +27,12 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import d2_cone_decision_probe as base          # noqa: E402
+import d2_regulator_class_probe as reg         # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'lab/process/d2-invariant-measure-certificates.json'
-DEPS = ['lab/process/d2-invariant-measure-preregistration-2026-12-31.json', 'tests/program-focus/d2_cone_decision_probe.py']
+DEPS = ['lab/process/d2-invariant-measure-preregistration-2026-12-31.json', 'tests/program-focus/d2_cone_decision_probe.py',
+        'tests/program-focus/d2_regulator_class_probe.py']
 ETA = [[F(-1) if i == j == 0 else F(int(i == j)) for j in range(4)] for i in range(4)]
 SYM = [(i, j) for i in range(4) for j in range(i, 4)]
 SYM20 = [(i, j) for i in range(20) for j in range(i, 20)]
@@ -168,8 +172,27 @@ def run():
        all(not is_zero(poly_at(dR[0], [r for r in roots if r != s])) for s in roots))
     L_small = boost(1, F(1, 3))
     Dfin = on_curv(lambda R: pull(L_small, R))
-    ck('the finite boost commutes with its generator on the curvature space, and the generator is the derivative convention used',
-       base.mm(Dfin, dR[0]) == base.mm(dR[0], Dfin))
+    proj = {}
+    for k in roots:
+        Pk = poly_at(dR[0], [r for r in roots if r != k])
+        den = F(1)
+        for r in roots:
+            if r != k:
+                den *= (k - r)
+        proj[k] = [[x / den for x in row] for row in Pk]
+    spectral = [[sum(F(2) ** int(k) * proj[k][i][j] for k in roots) for j in range(20)] for i in range(20)]
+    ck('the finite boost with rapidity log 2 equals the sum over weights k of 2^k times the weight projector of its generator on the curvature space',
+       Dfin == spectral and base.mm(Dfin, dR[0]) == base.mm(dR[0], Dfin))
+    J3 = [[F(0)] * 4 for _ in range(4)]
+    J3[2][1], J3[1][2] = F(1), F(-1)
+
+    def comm4(A, B):
+        return madd(base.mm(A, B), base.mm(B, A), -1)
+    Hh = [[2 * x for x in r] for r in Ks[0]]
+    ee, ff = madd(Ks[1], J3, -1), madd(Ks[1], J3)
+    ck('sl(2,R) triple: with H = 2 K1, e = K2 - J3, f = K2 + J3 one has [H,e] = 2e, [H,f] = -2f, [e,f] = H, all eta-skew',
+       comm4(Hh, ee) == [[2 * x for x in r] for r in ee] and comm4(Hh, ff) == [[-2 * x for x in r] for r in ff] and comm4(ee, ff) == Hh
+       and all(is_zero(madd(base.mm(base.tr(M), ETA), base.mm(ETA, M))) for M in (Hh, ee, ff, J3)))
 
     # ---------------- III. three boosts generate the Lorentz algebra
     def comm(A, B):
@@ -238,11 +261,36 @@ def run():
         avg = madd(avg, gram(yp))
     avg = [[x / len(orbit) for x in r] for r in avg]
     inv_ok = True
-    for P in perms[:6] + perms[-6:]:
+    for P in perms:
         D = on_curv(lambda R, P=P: pull(P, R))
         inv_ok &= base.mm(base.mm(base.tr(D), avg), D) == avg
-    ck('control (compactness is essential): the 24 cube rotations preserve eta, and the uniform measure on the orbit of a diagonal metric is invariant under them with a nonzero integrated coefficient',
+    ck('control (compactness is essential): the 24 cube rotations preserve eta, and the uniform measure on the orbit of a diagonal metric is invariant under all 24 with a nonzero integrated coefficient',
        len(perms) == 24 and all(congr(P, ETA) == ETA for P in perms) and len(orbit) == 6 and not is_zero(avg) and inv_ok)
+    q0 = base.q_of(y0)
+    mu0 = sum(a * b for a, b in zip(base.MU, q0))
+    ck('control for the full rotation group: the owned Lorentz-invariant functional mu is positive at the diagonal metric, hence on its average over any compact group of Lorentz maps, so that average is nonzero in the coefficient quotient',
+       mu0 > 0)
+
+    # ---------------- VII. invariant value from a non-invariant measure
+    qs = [base.q_of(y) for y in base.METRICS]
+    W = base.WEIGHTS
+    c10 = {k: base.project(reg.Inv(k)) for k in ('riem', 'ric', 'scal')}
+    q7 = {k: base.reduce7(c10[k]) for k in c10}
+    weyl = [q7['riem'][i] - 2 * q7['ric'][i] + q7['scal'][i] / 3 for i in range(7)]
+    ck('owned data reproduced: the eight orbit averages balance with the owned positive weights and have rank 7',
+       len(qs) == 8 and all(w > 0 for w in W) and all(sum(w * q[k] for w, q in zip(W, qs)) == 0 for k in range(7)) and base.rank(qs) == 7)
+    targets = {'Weyl^2': weyl, '-Weyl^2': [-x for x in weyl], 'R^2': q7['scal']}
+    weights_out = {}
+    for name, tgt in targets.items():
+        # particular solution on the first seven orbit averages, then shift along the positive balancing relation
+        A7 = [[qs[i][k] for i in range(7)] for k in range(7)]
+        x = base.solve(A7, tgt) + [F(0)]
+        t = max(-xi / w for xi, w in zip(x, W)) + F(1, 10 ** 9)
+        c = [xi + t * w for xi, w in zip(x, W)]
+        assert all(ci > 0 for ci in c) and all(sum(ci * q[k] for ci, q in zip(c, qs)) == tgt[k] for k in range(7))
+        weights_out[name] = [str(ci) for ci in c]
+    ck('strictly positive combinations of the eight rotation-orbit averages equal the classes of Weyl-squared, minus Weyl-squared and scalar-squared exactly: a positive rotation-invariant measure with a Lorentz-invariant nonzero integrated coefficient',
+       len(weights_out) == 3 and any(v != 0 for v in weyl) and (sum(a * b for a, b in zip(reg.AW, weyl)), sum(a * b for a, b in zip(reg.AR, weyl))) == (1, 0))
 
     cert = {
         'id': 'd2-invariant-measure-2026-12-31',
@@ -252,6 +300,7 @@ def run():
         'dimension_fixed_symmetric_matrices': 10 - base.rank(stacked), 'dimension_invariant_quadratic_forms_on_curvature': dim_inv,
         'lorentz_algebra_dimension_from_three_boosts': base.rank(span), 'compact_control_orbit_size': len(orbit),
         'compact_control_average_nonzero_entries': sum(1 for r in avg for x in r if x != 0),
+        'mu_at_diagonal_control': str(mu0), 'positive_weights_for_invariant_values': weights_out,
         'sha256': {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in DEPS},
     }
     return cert

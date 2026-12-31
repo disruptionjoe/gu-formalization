@@ -1486,6 +1486,10 @@
     {
       "path": "lab/process/u01-local-results-writeup-2026-12-30.md",
       "classification": "BRIDGE_OR_SEMANTIC_BOUNDARY"
+    },
+    {
+      "path": "explorations/conditional-build/d2-invariant-measure-2026-12-31.md",
+      "classification": "INTERNAL_STRUCTURAL_ONLY"
     }
   ],
   "supplemental_context_notes": [
