@@ -1,0 +1,37 @@
+{
+  "id": "d2-invariant-measure-2026-12-31",
+  "registered_at": "2026-12-31T18:34:20.303245+00:00",
+  "basis_revision": "0b8f578e0d43a37b11226574c3fe251da0910618",
+  "program_target": "LB-CLASS",
+  "tier": "T2",
+  "authority": "Joe direct chat 2026-12-31: 'Do it', in reply to the agent's recommendation of one reviewed run on item 1 of the December 31 register capture.",
+  "object_class": "Fibre of metrics at a point with the Lorentz group of the section metric; arbitrary equivariant coefficient maps, and the owned leading D2 coefficient F of d2-regulator-class-2026-12-16 as the application. Coefficient level only.",
+  "question": "Is the following statement true as written? Let Y be the fibre of signature-(3,1) metrics at a point, G0 the identity component of the Lorentz group of the section metric eta acting on Y by congruence, V a finite-dimensional real representation of G0, and F: Y -> V a Borel G0-equivariant map. Let m be a G0-invariant Borel measure on Y with values in [0, infinity] such that the integral of ||F|| dm is finite. Then for m-almost every y, either y is a positive multiple of eta or F(y) = 0.",
+  "criteria": {
+    "ESTABLISHED": "A complete proof of the statement exactly as registered, accepted by one independent specialist review, with exact probe checks of every representation-theoretic ingredient the proof uses.",
+    "RULED OUT": "A counterexample, or the proof needs a hypothesis not in the registered statement (the corrected statement is then recorded).",
+    "UNDETERMINED": "A gap in the proof is identified and not closed within the cap."
+  },
+  "forecast": {
+    "ESTABLISHED": 0.82,
+    "RULED OUT": 0.08,
+    "UNDETERMINED": 0.1
+  },
+  "forecast_scope": "Proof-informed, and disclosed as such: the agent wrote a hand proof sketch before registration (published in the December 31 register capture at 0b8f578e). No probe computation has been run. The residual risk is a measure-theoretic gap, a missing hypothesis, or an error in an ingredient taken on trust (equivariance conventions, real-diagonalizable boost action, fixed points).",
+  "secondary_unscored": [
+    "Application: with F the owned leading D2 coefficient, which vanishes on the conformal ray, every invariant measure with absolutely integrable coefficient is carried by the zero set of F and integrates to zero. Relation to Theorem 1 of the regulator-class note and to the owned support classifications.",
+    "Vector integral formula: the integral of F dm equals the integral over the conformal ray, and is an invariant vector.",
+    "Signed measures through the total variation.",
+    "Sharpness: (i) noncompactness is essential, shown by a measure invariant under a compact subgroup with nonzero integrated coefficient; (ii) invariant measures off the ray with F = 0 exist (null rank-one perturbations), so the conclusion cannot be improved to 'ray only'.",
+    "Reading for the regulator question of December 16 and for Corollary 1 of the regulator-class note. Documentary."
+  ],
+  "cap": "One exact probe and certificate; one specialist review (T2). No action, regulator, measure, state or physical frame is adopted. No bet credit.",
+  "global_ceiling": "At a point, coefficient level, absolutely integrable measures. Nothing about conditionally convergent or regularized prescriptions, the full finite-h operator, evolution, states or a physical preferred frame.",
+  "controls": [
+    "Equivariance of the owned F checked exactly on a bank of metrics and Lorentz maps, with a non-Lorentz map rejected.",
+    "Boost generators checked exactly to be real-diagonalizable on the curvature space and on symmetric matrices (a product of distinct rational linear factors annihilates each).",
+    "Fixed points of the three boost generators on symmetric matrices computed exactly.",
+    "Compact-subgroup control: a finite rotation-group average of F is nonzero."
+  ],
+  "no_adoption": "No SOURCE, grade, matrix cell, ledger verdict, cap, priority or physical choice changes on any outcome."
+}

@@ -3800,6 +3800,10 @@
     "lc-merge-anticommutator-2026-12-30": {
       "description": "Are the supplied exact claims (a)-(e), (g)-(i) and the algebraic part of (f) about the frozen merge pair N, C of lc-connection-merge-2026-12-17 all correct as stated, on the 48-dimensional coefficient model and, where the note scales them, on the 768-dimensional carrier?",
       "reported_attempt_ids": []
+    },
+    "d2-invariant-measure-2026-12-31": {
+      "description": "Is the following statement true as written? Let Y be the fibre of signature-(3,1) metrics at a point, G0 the identity component of the Lorentz group of the section metric eta acting on Y by congruence, V a finite-dimensional real representation of G0, and F: Y -> V a Borel G0-equivariant map. Let m be a G0-invariant Borel measure on Y with values in [0, infinity] such that the integral of ||F|| dm is finite. Then for m-almost every y, either y is a positive multiple of eta or F(y) = 0.",
+      "reported_attempt_ids": []
     }
   },
   "entries": [
@@ -14678,6 +14682,42 @@
         },
         "timing": "pre-execution",
         "odds_scope": "Coefficient algebra of one frozen SPECULATIVE lane-C pair (natural_N, natural_C). Dimensions are coefficient dimensions, not particle or state counts. No native, physical or source claim, no positive-state or domain statement, no bet credit and no matrix-cell status follows from any outcome."
+      }
+    },
+    {
+      "id": "d2-invariant-measure-2026-12-31",
+      "kind": "prospective",
+      "requirement": "d2-invariant-measure-2026-12-31",
+      "attempt_id": "d2-invariant-measure-2026-12-31",
+      "source": "lab/process/d2-invariant-measure-preregistration-2026-12-31.json",
+      "recorded_at": "2026-12-31T18:34:20.303245+00:00",
+      "registered_at": "2026-12-31T18:34:20.303245+00:00",
+      "actual_outcome": null,
+      "brier_score": null,
+      "score_exclusion": null,
+      "attempt_status": "registered",
+      "attempt_count_at_registration": 1,
+      "result_ref": null,
+      "statement": "Is the following statement true as written? Let Y be the fibre of signature-(3,1) metrics at a point, G0 the identity component of the Lorentz group of the section metric eta acting on Y by congruence, V a finite-dimensional real representation of G0, and F: Y -> V a Borel G0-equivariant map. Let m be a G0-invariant Borel measure on Y with values in [0, infinity] such that the integral of ||F|| dm is finite. Then for m-almost every y, either y is a positive multiple of eta or F(y) = 0.",
+      "forecast": {
+        "predicted_outcome": "ESTABLISHED",
+        "probabilities": {
+          "ESTABLISHED": 0.82,
+          "RULED OUT": 0.08,
+          "UNDETERMINED": 0.1
+        },
+        "odds_multiplier_by_outcome": {
+          "ESTABLISHED": 1.0,
+          "RULED OUT": 1.0,
+          "UNDETERMINED": 1.0
+        },
+        "target_hypothesis": "an absolutely integrable Lorentz-invariant fibre measure is carried by the conformal ray and the zero set of the equivariant integrand",
+        "provenance": {
+          "type": "Proof-informed pre-computation judgment (hand proof sketch written before registration); not GU odds",
+          "ref": "lab/process/d2-invariant-measure-preregistration-2026-12-31.json"
+        },
+        "timing": "pre-execution",
+        "odds_scope": "A statement of measure theory and finite-dimensional representation theory on the fibre of metrics at a point. No physical regulator, state, frame or source claim follows from any outcome, and no matrix-cell status."
       }
     }
   ],
