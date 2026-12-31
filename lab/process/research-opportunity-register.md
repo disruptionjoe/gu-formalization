@@ -603,3 +603,59 @@ Supplied, **not verified and not fetched by the agent** (the identifiers below a
 Why Joe notes it, as context only: a symmetry (spin reversal) reorganizes an expansion that stops at zero field into one that converges everywhere; a positivity structure (Lee–Yang zeros as a positive measure) is what makes finite-order data sufficient, a contrast case to this repository's finite-jet non-determination results; and it is an example of "exact but not closed-form".
 
 **Disposition:** deferred capture. No shared object with GU or GU* is claimed, no run is selected, and nothing here is evidence for or against any repository result. Revival condition: the result survives outside review, and a future write-up has a specific place for a contrast case; then cite it as a typed comparator with its hypotheses stated. The Lee–Yang positivity contrast is the one item with a possible later use, and only as an illustration.
+
+## December31 capture — three candidate insights from an outside-method comparison
+
+Authority: Joe direct chat 2026-12-31 ("dig in for novel or profound insights relating these learnings"), following a question about Google DeepMind's D4RT video-reconstruction model (arXiv:2512.08924; read by the agent from search summaries only, not certified). D4RT shares no object with GU or GU*. It is used here only as a source of method: it stores one scene representation and puts the camera into the *query*, never into the representation.
+
+Everything below is **candidate**, T3 documentary capture. Nothing is a result of this repository until it passes a preregistered run with review. No scientific slot, forecast, cap, bet, priority, SOURCE, grade or verdict changes. K95 held; K77 control only. GU-COMPARATOR-ROUTING classification for this section: `INTERNAL_STRUCTURAL_ONLY`.
+
+### 1. Candidate theorem — a Lorentz-invariant fibre measure reads only the section
+
+**Statement.** Use the setting of the [regulator-class note](../../explorations/conditional-build/d2-regulator-class-2026-12-16.md) §2: fibre Y of signature-(3,1) metrics at a point, G₀ the identity component of the Lorentz group of the section metric η acting by y → LᵀyL, and F: Y → V any measurable G₀-equivariant map into a finite-dimensional real representation. Let m be any Borel measure on Y, invariant under G₀, with ∫‖F‖ dm finite. Then for m-almost every y, either y lies on the conformal ray {cη : c > 0} or F(y) = 0. Hence
+
+    ∫_Y F dm = ∫_ray F(cη) dm(c).
+
+Signed measures are covered through their total variation.
+
+**Consequence for the owned leading coefficient.** F vanishes on the conformal ray ([cone-decision note](../../explorations/conditional-build/d2-cone-decision-2026-12-15.md)). So a Lorentz-invariant measure for which the leading D2 coefficient is absolutely integrable is carried by the zero set of F, and the integrated coefficient is exactly zero. Three cases remain for any fibre regulator at this order: it diverges, it gives zero, or it is not Lorentz-invariant.
+
+**What is new relative to owned results.** Theorem 1 of the regulator-class note covers densities only and explicitly leaves singular measures out; this covers every invariant measure, with no restriction to the class A or to a local tube. The owned support classifications ([null support](../../explorations/conditional-build/d2-null-support-2026-12-15.md), [global zero](../../explorations/conditional-build/d2-global-zero-2026-12-17.md)) start from cancellation by a positive measure; this starts from invariance and reaches the same zero set. The statement for a general equivariant F is new and applies at every order in h, not only the leading one.
+
+**Hand proof (agent, unreviewed).**
+
+1. *Boost averaging.* Fix a boost one-parameter group a_t. By invariance of m and equivariance of F, ∫‖F‖ dm = ∫‖a_t·F(y)‖ dm(y) for every t. Average over t in [−T, T], exchange the integrals (Tonelli; {F ≠ 0} is σ-finite because ‖F‖ is integrable), and apply Fatou as T → ∞. Boosts act real-diagonalizably on V, so the time average of ‖a_t·v‖ tends to infinity unless v is fixed by a_t. So F(y) is fixed by a_t for almost every y.
+2. *Three boosts.* The boosts along three axes generate the Lie algebra, so F(y) is G₀-invariant for almost every y.
+3. *Invariant nonzero values.* The set E_ε where F(y) is invariant and ‖F(y)‖ ≥ ε is G₀-invariant and has finite measure (Chebyshev). By Poincaré recurrence for a_1 on E_ε almost every point is recurrent; a recurrent point of a real-diagonalizable linear flow on symmetric matrices is fixed. Using three boosts again, almost every point of E_ε is fixed by G₀, hence a multiple of η. So off the ray F = 0 almost everywhere.
+
+No Borel-density theorem is needed. The proof uses nothing about F except equivariance and measurability.
+
+**Reading.** Averaging over frames is impossible for a noncompact group; the only finite invariant read-out of fibre data is evaluation at the section, which is GU's pull-back. This answers, in the invariant class, question 1 of the December 16 list ("what is a regulator allowed to be?"). It also recasts Corollary 1 of the regulator-class note: a compact region near the section gives a frame-labelled, covariant coefficient, in the way a depth map is camera-labelled. The live question becomes whether that frame-labelled component drops out of frame-independent quantities, not which regulator class to try next.
+
+**Limits.** At a point, coefficient level, for absolutely integrable measures. Conditionally convergent, analytically continued or otherwise regularized prescriptions are outside it. It does not say F is the right physical integrand or that a physical regulator must be invariant. No physical preferred frame is asserted.
+
+**Dispatch condition.** One T2 run: preregister, write the proof with the measure-theoretic steps in full, add exact probe checks of the three ingredients (equivariance on samples, real-diagonalizable boost action on V, fixed points of G₀ on symmetric matrices), one specialist review. Suggested forecast question: "is the statement true as written for every G₀-invariant Borel measure?" Not selected here.
+
+### 2. Candidate restatement — the merge lane is one Kalman decomposition, and positivity coincides with autonomy
+
+In the frozen class of the [anticommutator note](../../explorations/conditional-build/lc-merge-anticommutator-2026-12-30.md), take the triple (generator L_λ = −iN − λC, hidden inputs ker O, read-out O). Its certificate already gives the four blocks of the standard decomposition from linear systems theory, for every tested amplitude:
+
+| Block | Carrier dimension | What it is |
+|---|---|---|
+| Not reachable from the hidden coordinates, observable | 256 | V / ker Q, the first factor |
+| Reachable and observable | 512 − dim Z_λ | the rest of ker Q |
+| Reachable and unobservable | dim Z_λ = 0, 64 or 256 at generic λ, λ = ±2, λ = 0 | the fixed-flow invisible subspace |
+| Not reachable and unobservable | 0 | — |
+
+Two maximal objects defined independently then coincide:
+
+- V / ker Q is the largest quotient of the read-out that evolves on its own (owned, anticommutator note §7).
+- V / ker Q is the largest quotient of the state space carrying a positive form with N self-adjoint and C skew-adjoint. Hand argument: such a form makes the module semisimple, so any admissible quotient is a sum of simple modules; the second factor and the six-dimensional simple module each contain an eigenvector of C with real nonzero eigenvalue, so only first-factor summands can occur, and V / ker Q is the largest quotient with only those.
+
+So in this class every non-unitary behaviour is downstream of the unobserved coordinates, and what the read-out sees without them is exactly the unitary part. That is the open-system principle obtained as a property of the frozen pair, not assumed. **Open question, not computed:** is the coincidence forced by how N, C and O were constructed, or is it special to this read-out? A test would vary the read-out among the other natural coordinate triples and recompute the two maximal quotients. This would be a lane-C refinement and would need the bet rules; not selected here.
+
+### 3. Candidate screening rule — check compactness before searching
+
+Items 1 and 2 are the same phenomenon. A finite invariant measure, or a positive invariant form, for a noncompact simple group exists only on the part where the group acts trivially or through a compact quotient. In item 1 that part is the fixed ray; in item 2 it is the factor where iN and C generate the quaternions. Several long searches in the record (regulator classes; positive forms on the whole merge module, on restrictions, on visible quotients) are instances.
+
+Suggested documentary use, not a rule: before a run that searches for a finite, positive or normalizable invariant object, state which group acts, whether it is compact on the search space, and where its fixed or compact part is. If the group is noncompact and the search space avoids that part, the expected outcome is RULED OUT and the forecast should say so.
